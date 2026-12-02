@@ -1,0 +1,8 @@
+[2026.10.06 21:15:30][Error][Core] CreateContentChunk chunkName 'content0' has no files after validation
+[2026.10.06 21:15:30][Error][Core] CreateFile failed to open 'C:\Users\user\Documents\The Witcher 3\\editoruser.settings' for reading. GetLastError() returned 0x2
+[2026.10.06 21:15:30][Error][Core] CreateFile failed to open 'C:\Users\user\Documents\The Witcher 3\\editoruser.settings.bak' for reading. GetLastError() returned 0x2
+[2026.10.06 21:15:31][Error][Assert] [E:\Main.Lava\dev\src\common\core\depotDirectory.cpp:11] ( Halt ). Depot directory path should end with \ or /
+[2026.10.06 21:15:31][Error][Core] CreateFile failed to open 'C:\Users\user\Documents\WitcherPlanner-Verification\20261006-g0-isolated\toolkit\r4data\dep.cache' for reading. GetLastError() returned 0x2
+[2026.10.06 21:15:31][Error][Core] Unable to open dependency cache from 'C:\Users\user\Documents\WitcherPlanner-Verification\20261006-g0-isolated\toolkit\r4data\dep.cache' - loading will be much slower
+[2026.10.06 21:15:31][Error][Assert] [E:\Main.Lava\dev\src\win32\wcc\main.cpp:584] ( !"Assertions should be disabled!" ). 
+[2026.10.06 21:15:31][Error][Core] CreateFile failed to open 'C:\Users\user\Documents\WitcherPlanner-Verification\20261006-g0-isolated\toolkit\r4data\staticshaderDx12_0.cache' for reading. GetLastError() returned 0x2

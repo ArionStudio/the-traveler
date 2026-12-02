@@ -1,0 +1,90 @@
+{
+  "kind": "native-cycle17-manual-clarity-opening-partial",
+  "recordedAtUtc": "2026-10-08T05:49:35.971612+00:00",
+  "scope": "One English fixture opening only; root continues the ordered native manual-list scenario.",
+  "actor": "Root Windows operations; independent child local screenshot/log review.",
+  "fullyAccepted": false,
+  "completeManualAcceptance": false,
+  "nativeScenarioFinished": false,
+  "editorIdentity": {
+    "pid": 26408,
+    "startedUtc": "2026-10-08T05:40:45.6517471Z",
+    "hwnd": 1317226
+  },
+  "cloneDeployment": {
+    "proof": {
+      "path": "/mnt/data/user/agent-state/the-traveler/windows-resume-20261008/clone-clarity-period-v3-deploy/receipt.json",
+      "sha256": "c2f9e05025bdd2e5398cc8b37f065b14c70415f226520932dfc7404df3867c05",
+      "bytes": 2899
+    },
+    "complete": true,
+    "editorAbsentVerified": true,
+    "installedFiles": [
+      {
+        "path": "workspace/gameplay/gui_new/swf/worldmap/panel_worldmap.redswf",
+        "sha256": "c56a7f5b0aa1df49d23eb403a09bab34d3b43e513aa1c9fa94dafbbc78915e1a"
+      },
+      {
+        "path": "LocalEditorStringDataBaseW3_UTF8_mod.db",
+        "sha256": "c4f8ab6f7642faba584da007a94c320126135c97bd4418950e8f180d5e6a7ffa"
+      }
+    ]
+  },
+  "opening": {
+    "capture": {
+      "path": "/mnt/data/user/agent-state/the-traveler/windows-resume-20261008/cycle17/cb45d323fe35469b98b2e2570c6aea46.png",
+      "sha256": "2f733bded1f6b4d930356c62f00f9b71daf035bbf54e5f6f4b54cae1287932d2",
+      "bytes": 4590290
+    },
+    "rawStep": {
+      "path": "/mnt/data/user/agent-state/the-traveler/windows-resume-20261008/cycle17/manual-step-00-open.json",
+      "sha256": "6e41d331df92e45b357a12c2f4f310f35db4365883006a5f0da6c00294036e11",
+      "bytes": 989
+    },
+    "nativeLog": {
+      "path": "/mnt/data/user/agent-state/the-traveler/windows-resume-20261008/cycle17/manual-00-open.log",
+      "sha256": "a63923adb06a91547bcb15c9d10f9eeb94b3936a6395a1188ab5b75c7dfbe128",
+      "bytes": 6811
+    },
+    "independentlyVisuallyReviewed": true,
+    "rawVisualState": "visual_pending",
+    "owner": "journal-browser:1",
+    "generation": 1,
+    "seed": "open:1",
+    "catalogueRequest": 2,
+    "quests": 6,
+    "objectives": 8,
+    "visited": 104,
+    "localMilliseconds": 2,
+    "visibleRange": "1–4 of 8",
+    "visibleMissionContext": [
+      "Ciri’s Footsteps",
+      "Pyres of Novigrad"
+    ],
+    "observed": "Readable English Known panel: objective title leads, smaller muted real mission subtitle, complete bounded totals and revealed-journal scope, Your list tab; four visible rows do not overlap or clip.",
+    "minorLayoutObservation": "Empty action strip remains below footer before initialization and slightly overlaps the native minimap top; compactness issue, not an opening blocker."
+  },
+  "worker": {
+    "sha256": "1b9d1194c59dc7e666afe44d6c1234835b6fb6987c2b29fa59feb64d1ec915e8",
+    "nativeCompileEvidence": {
+      "path": "/mnt/data/user/agent-state/the-traveler/windows-resume-20261008/worker-period-native-compile.json",
+      "sha256": "8103a3c30f37a6ed82d6f9232dadfe429b81e655e365ba298fb4bfe3b7ed6d46",
+      "bytes": 340
+    },
+    "nativePowerShellParsed": true,
+    "nativeCSharpCompiled": true,
+    "compileInjectedInput": false,
+    "commaPeriodNativeApplicationVerified": false
+  },
+  "pending": [
+    "Native PERIOD move/order visual acceptance.",
+    "Full 18-step manual scenario and current cycle cleanup/save reconciliation.",
+    "Clipping correction candidate620aa14 is source-only and has not been deployed or visually checked here.",
+    "Long localized text/all17-language native fit and dependencies/route-safe itinerary remain separate gates."
+  ],
+  "caveats": [
+    "Raw step remains visual_pending/renderedVerifiedfalse; screenshot review is independent external evidence.",
+    "Successful fixture rendering does not establish a native warning/assertion-free run.",
+    "No Windows or deployment actions by child."
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "candidate_only": true,
+  "no_deployment_gui_or_native_writes": true,
+  "source_hashes": {
+    "planner_journal_catalogue.ws": "23efaa3237430a9e49809d234cdd6ef306085e3185921866eb249a2d34706dcd",
+    "planner_objective_details.ws": "350e8c09cb3aa8f945dedd16dee475dbca4f50a7ce3d020ee128c630d4f4c619",
+    "planner_journal_browser_owner.ws": "83d009605494b90a264684fc86f17ae03e5d12e3ff3cd422dfe2193be3855aae",
+    "traveler_journal_catalogue_probe.ws": "45af722a5e5c635034b83ad017d05a3a0f2f4a0792a61780284de6118a4a483c"
+  },
+  "receipt": {
+    "Name": "compile-journal-opaque-tags-v1",
+    "Executable": "C:\\WitcherMod\\verification\\g0-isolated\\toolkit\\bin\\x64_RedKit\\wcc_lite.exe",
+    "GameLaunchRequested": false,
+    "ProcessId": 25336,
+    "StartedUtc": "2026-10-08T00:55:57.7019731Z",
+    "Status": "exited",
+    "ExitCode": 0,
+    "Arguments": "compilescripts C:\\WitcherMod\\verification\\g0-isolated\\depot\\scripts -patch=C:\\WitcherMod\\verification\\journal-opaque-tags-20261008-v1\\source -out=C:\\WitcherMod\\verification\\journal-opaque-tags-20261008-v1\\outputs\\v1\\ -agreetoterms -noninteractivecrash -uncookDir C:\\WitcherMod\\verification\\g0-isolated\\depot\\ -workspaceDir C:\\WitcherMod\\verification\\journal-opaque-tags-20261008-v1\\workspace\\"
+  },
+  "script_errors": [],
+  "bootstrap_error_lines_before_parse": 26,
+  "metadata_assert_lines": 21,
+  "generated_nodes": [
+    "1366489",
+    "5590"
+  ],
+  "artifacts": [
+    {
+      "FullName": "C:\\WitcherMod\\verification\\journal-opaque-tags-20261008-v1\\outputs\\v1\\blob.rsblob",
+      "Length": 22203
+    }
+  ],
+  "blob_bytes": 22203,
+  "blob_sha256": "e018c6cd2570ccbcb19c2e808b26fae49d9548e8df28394c4c3ad02b2d8b968b",
+  "tests": {
+    "catalogue": 53,
+    "probe": 4,
+    "catalogue_mutations": 7,
+    "details": 36,
+    "details_owner_mutations": 8
+  },
+  "test_hashes": {
+    "test-journal-catalogue.py": "07eb8309688f9cceb40638548be14fb9e241ce5794ece768453b5add045eefba",
+    "test-objective-details.py": "772bc738fe90b4e69bbfa90b406ae5a6e9ee5464acd8950ded5881a1694f43ac"
+  },
+  "identity_contract": {
+    "schemaVersion": 1,
+    "full_native_tag_max": 1024,
+    "max_qualified_quest_id": 1030,
+    "max_qualified_objective_id": 1032,
+    "identity_payload_cap": 262144,
+    "identity_payload_formula": "sum(quest.id lengths)+sum(objective.id lengths + objective.questId lengths)",
+    "no_charset_sanitization_or_normalization": true,
+    "native_get_entry_by_tag_guid_roundtrip_retained": true
+  }
+}

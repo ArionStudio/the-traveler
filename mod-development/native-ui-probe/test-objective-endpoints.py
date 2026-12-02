@@ -1,0 +1,81 @@
+#!/usr/bin/env python3
+"""Actual endpoint WS with actual bounded resolver; native APIs are mocked.
+No native bulk-query latency, AVM2, world-floor, route or rendering claim.
+"""
+import importlib.util,re,subprocess,tempfile,sys,hashlib
+from pathlib import Path
+ROOT=Path(__file__).resolve().parent;SOURCE=ROOT/'source/planner_objective_endpoints.ws';PROBE=ROOT.parent/'verification/probes/traveler_objective_endpoints_probe.ws'
+s=importlib.util.spec_from_file_location('manual_endpoint_fixture',ROOT/'test-manual-selection.py');M=importlib.util.module_from_spec(s);s.loader.exec_module(M)
+def transpile(source):
+ factories=[]
+ def struct(m):
+  name,body=m.groups();fields=[]
+  for d in re.finditer(r'var\s+([^:;]+)\s*:\s*(array<\w+>|\w+)\s*;',body):
+   kind=d[2];default='new WSArray()' if kind.startswith('array<') else {'int':'0','bool':'false','string':'""','float':'0'}.get(kind,'null');fields.extend(x.strip()+':'+default for x in d[1].split(','))
+  factories.append('function '+name+'(){return {'+','.join(fields)+'};}');return ''
+ source=re.sub(r'struct (TravelerObjectiveEndpoint\w*)\s*\{([^}]+)\}',struct,source)
+ source=re.sub(r'var\s+(\w+)\s*:\s*(TravelerObjectiveEndpoint\w*)\s*;',r'var \1 : \2 = \2();',source)
+ source=re.sub(r'var\s+(\w+)\s*:\s*(TravelerManual\w+)\s*;',r'var \1 : \2 = \2();',source)
+ source=M.NATIVE.transpile(source)
+ source=re.sub(r':\s*(?:TravelerObjectiveEndpoint\w*|TravelerManual\w*|TravelerPlannerCheckpointState|CCommonMapManager|CR4Game|CWorld|float|array<SCommonMapPinInstance>)(?=[\s,)\{])','',source)
+ source=re.sub(r'(\d+(?:\.\d*)?)f\b',r'\1',source)
+ assert not re.search(r'@|\bstruct\b|:\s*(?:TravelerObjective|float|CCommon)',source)
+ return '\n'.join(factories)+'\n'+source
+PREFIX=M.PREAMBLE+M.NATIVE.transpile(M.NATIVE.OWNER_SOURCE.read_text())+M.NATIVE.transpile(M.NATIVE.SOURCE.read_text())+M.transpile(M.SOURCE.read_text())+M.transpile(M.PROBE.read_text())
+FIXTURE=r'''
+WSArray.prototype.FindFirst=function(value){return this.indexOf(value);};
+Entry.prototype.GetRadius=function(){return this.radius??0;};Entry.prototype.GetWorld=function(){return this.area??'AN_Novigrad';};
+let nativePins,manager,mapQueryHook,loadSerial,savedRevision,worldPath,queryCount,endpointClockReads,probeSafety;
+const oldReset=reset;reset=function(){oldReset();nativePins=new WSArray();mapQueryHook=null;loadSerial=1;savedRevision=0;queryCount=0;endpointClockReads=0;probeSafety='';mapFixture.TravelerReadObjectiveEndpoints=TravelerReadObjectiveEndpoints;mapFixture.TravelerEndpointProbeCommitCurrent=TravelerEndpointProbeCommitCurrent;worldPath='levels/novigrad/novigrad.w2w';worldFixture.GetDepotPath=()=>worldPath;manager={GetWorldPathFromAreaType(area){calls.push('GetWorldPathFromAreaType');return area==='AN_Novigrad'?worldPath:area==='AN_Skellige'?'levels/skellige/skellige.w2w':'';},GetMapPinInstances(path){assert.equal(path,worldPath);calls.push('GetMapPinInstances');queryCount++;if(mapQueryHook)mapQueryHook();return nativePins;},IsQuestPinType(type){return type==='Quest';}};theGame=Object.freeze({...theGame,GetCommonMapManager(){return manager;},GetLocalTimeAsMilliseconds(){endpointClockReads++;return localClocks.length?localClocks.shift():100;},TravelerPlannerCheckpointRead(){return {success:true,loadSerial,revision:savedRevision};},TravelerTestMapSafety(){return probeSafety;},TravelerPlannerCheckpointCurrent(l,r){return l===loadSerial&&r===savedRevision;}});};
+function setup(qtag='q',otag='o',pintag='native-pin'){const p=pin(pintag);p.radius=0;const o=catalogueGoal(otag,JS_Active,[p]);const q=catalogueQuest(qtag,[o]);nativePins.PushBack({tag:pintag,type:'Quest',position:{X:12.25,Y:-32.125,Z:14.75},radius:0,visibleRadius:0,guid:o.guid,isKnown:true,isDiscovered:false,isDisabled:false});return {q,o,p};}
+function read(q='q',o='o',c=travelerJournalBrowserOwner+':e:1:g:'+travelerJournalBrowserGeneration+':catalogue',l=1,r=0){return TravelerReadObjectiveEndpoints('quest:'+q,'journal:'+o,travelerJournalBrowserOwner,travelerJournalBrowserGeneration,1,c,l,r);}
+function reject(reason){const d=read();assert.equal(d.success,false);assert.equal(d.reason,reason);assert.equal(d.endpoints.length,0);return d;}
+'''
+TESTS=r'''
+test('original native point XYZ with exact pin-tag GUID-parent join',()=>{setup();const d=read();assert.equal(d.success,true);assert.equal(d.kind,'native_markers');assert.deepEqual(d.endpoints[0].position,{X:12.25,Y:-32.125,Z:14.75});assert.equal(d.endpoints[0].kind,'point_marker');assert.equal(d.worldPath,worldPath);assert.equal(d.canNavigate,false);assert.equal(d.groundVerified,false);assert.equal(d.catalogueCorrelationVerified,false);assert.equal(queryCount,1);assert.equal(d.checkpointLoadSerial,1);assert.equal(d.checkpointRevision,0);});
+test('positive authored/native/visible radius retains area rather than precise target',()=>{for(const field of ['authored','radius','visibleRadius']){reset();const {p}=setup();if(field==='authored')p.radius=30;else nativePins[0][field]=30;const d=read();assert.equal(d.success,true);assert.equal(d.endpoints[0].kind,'search_area');assert.equal(d.endpoints[0][field==='authored'?'authoredRadius':field],30);assert.deepEqual(d.endpoints[0].position,{X:12.25,Y:-32.125,Z:14.75});}});
+test('opaque72unit native name and Unicode/pipe IDs preserved exactly',()=>{const q="STORY - Chapter 1 - Ciri's footsteps 78F7725E-43AE9EE2-361B119F-28DDF476",o='Żółć | Objective: "full"';setup(q,o,'real pin | tag');const d=read(q,o);assert.equal(d.success,true);assert.equal(d.questId,'quest:'+q);assert.equal(d.objectiveId,'journal:'+o);assert.equal(d.endpoints[0].pinTag,'real pin | tag');});
+test('same tag with wrong objective GUID cannot become endpoint',()=>{const {q}=setup();nativePins[0].guid=q.guid;reject('pin_guid_mismatch');});
+test('matched ID must be native quest pin type',()=>{setup();nativePins[0].type='RoadSign';reject('pin_not_quest_type');});
+test('no journal pin is truthful and never queries native bulk pins',()=>{const {o}=setup();o.children=[];const d=read();assert.equal(d.success,true);assert.equal(d.kind,'no_pin');assert.deepEqual([...d.endpoints],[]);assert.equal(queryCount,0);});
+test('no visible or disabled native marker remains unavailable without synthesized geometry',()=>{for(const hidden of [true,false]){reset();setup();if(hidden)nativePins[0].isKnown=false;else nativePins[0].isDisabled=true;const d=read();assert.equal(d.success,true);assert.equal(d.kind,'no_visible_native_pin');assert.equal(d.endpoints.length,0);}});
+test('empty native list is not converted to player/origin fallback',()=>{setup();nativePins.Clear();const d=read();assert.equal(d.success,true);assert.equal(d.kind,'no_visible_native_pin');assert.equal(d.endpoints.length,0);});
+test('outside actual current world returns no coordinates/no crossworld query',()=>{const {o}=setup();o.area='AN_Skellige';const d=read();assert.equal(d.success,true);assert.equal(d.kind,'outside_current_world');assert.equal(d.endpoints.length,0);assert.equal(queryCount,0);});
+test('unmapped objective area fails without guessing from quest/current area',()=>{const {o}=setup();o.area='AN_Everywhere';reject('objective_world_unresolved');assert.equal(queryCount,0);});
+test('completed or failed rows remain read but never receive navigation endpoints',()=>{for(const st of [JS_Success,JS_Failed]){reset();const {o}=setup();statuses.set(o,st);const d=read();assert.equal(d.success,true);assert.equal(d.kind,'inactive_objective');assert.equal(d.endpoints.length,0);assert.equal(queryCount,0);}});
+test('unrevealed/missing native objective does not become endpoint',()=>{const {o}=setup();statuses.set(o,JS_Inactive);reject('objective_not_revealed');});
+test('invalid full native identity/parent/duplicates are rejected by actual resolver',()=>{const {o}=setup();o.parent=catalogueQuest('foreign',[]);reject('parent_mismatch');reset();setup();catalogueQuest('other',[catalogueGoal('o')]);reject('duplicate_identity');});
+test('every original XYZ finite/bounded failure publishes no earlier geometry',()=>{for(const value of [NaN,Infinity,-Infinity,1000001]){reset();const {p,o}=setup();o.children.push(pin('second'));nativePins.PushBack({...nativePins[0],tag:'second',position:{X:value,Y:5,Z:6}});reject('invalid_native_position');}});
+test('invalid negative/nonfinite radii reject all output',()=>{for(const field of ['radius','visibleRadius']){reset();setup();nativePins[0][field]=-1;reject('invalid_native_radius');}reset();const {p}=setup();p.radius=NaN;reject('invalid_authored_radius');});
+test('duplicate native marker/authoring references reject ambiguous endpoints',()=>{setup();nativePins.PushBack({...nativePins[0]});reject('duplicate_native_pin');reset();const {o}=setup();o.children.push(pin('native-pin'));reject('duplicate_journal_pin');});
+test('8192 bulk pin hard cap is checked before loop',()=>{setup();nativePins=new WSArray(...Array.from({length:8193},()=>({})));const d=reject('native_pin_bound');assert.equal(d.visitedPins,0);});
+test('128 authored-child and32 endpoint bounds fail before geometry publication',()=>{let {o}=setup();o.children=Array.from({length:129},(_,i)=>pin('p'+i));reject('pin_child_bound');reset();({o}=setup());o.children=Array.from({length:33},(_,i)=>pin('p'+i));reject('endpoint_bound');});
+test('25ms budget after unpreemptible bulk call aborts all output',()=>{setup();mapQueryHook=()=>{localClocks=Array(100).fill(126);};reject('time_budget');});
+test('last elapsed read crossing25ms rejects without partial endpoint publication',()=>{setup();assert.equal(read().success,true);const n=endpointClockReads;reset();setup();localClocks=[...Array(n-1).fill(100),126];reject('time_budget');});
+test('clock reversal fails closed rather than bypassing elapsed limit',()=>{setup();mapQueryHook=()=>{localClocks=Array(100).fill(99);};reject('invalid_clock');});
+test('load/revision/native owner change during bulk query prevents stale geometry',()=>{for(const change of [()=>loadSerial++,()=>savedRevision++,()=>travelerJournalBrowserGeneration++]){reset();setup();mapQueryHook=change;reject('context_changed');}});
+test('native manager identity replacement prevents committing old pin snapshot',()=>{setup();mapQueryHook=()=>{manager={...manager};};reject('context_changed');});
+test('status/radius/world drift during native query invalidates snapshot',()=>{for(const mutate of [(x)=>statuses.set(x.o,JS_Success),x=>x.p.radius=7,x=>x.o.area='AN_Skellige']){reset();const x=setup();mapQueryHook=()=>mutate(x);reject('journal_changed');}});
+test('stale checkpoint and foreign catalogue context never query pins',()=>{setup();const d=read('q','o','foreign');assert.equal(d.reason,'foreign_catalogue_context');assert.equal(queryCount,0);assert.equal(read('q','o',undefined,2).reason,'context_changed');assert.equal(queryCount,0);});
+test('no game or unbound browser refuses without native pin query',()=>{setup();OnPlannerCloseJournalBrowser(travelerJournalBrowserOwner,travelerJournalBrowserGeneration);reject('context_changed');assert.equal(queryCount,0);reset();setup();theGame=null;reject('no_session');});
+test('matching multiple pins preserve all original positions and radii without selecting shortest',()=>{const {o}=setup();o.children.push(pin('b'));nativePins.PushBack({...nativePins[0],tag:'b',position:{X:23,Y:24,Z:25},visibleRadius:40});const d=read();assert.equal(d.success,true);assert.equal(d.endpoints.length,2);assert.equal(d.endpoints[0].position.X,12.25);assert.equal(d.endpoints[1].position.X,23);assert.equal(d.endpoints[1].kind,'search_area');});
+test('last elapsed clock version change cannot commit stale geometry',()=>{setup();assert.equal(read().success,true);const n=endpointClockReads;reset();setup();const prev=theGame.GetLocalTimeAsMilliseconds;theGame={...theGame,GetLocalTimeAsMilliseconds(){const v=prev.call(this);if(endpointClockReads===n)savedRevision++;return v;}};reject('context_changed');});
+test('pure read has no membership/tracking/save or rendered-state effects',()=>{setup();const before=[travelerManualSelectionEpoch,travelerManualSelectionRevision,travelerManualSelectionPairs.length];read();assert.deepEqual([travelerManualSelectionEpoch,travelerManualSelectionRevision,travelerManualSelectionPairs.length],before);assert.equal(publications.length,0);assert.ok(!calls.includes('GetTrackedQuest'));});
+test('explicit ordinal probe logs only completely validated original marker XYZ',()=>{setup();traveler_probe_objective_endpoints(900,0,0);assert.match(diagnostics.at(-2),/success=true\|count=1/);assert.match(diagnostics.at(-1),/TRAVELER_ENDPOINT_POINT\|request=900\|index=0\|kind=point_marker\|x=12.25\|y=-32.125\|z=14.75/);assert.equal(publications.length,0);});
+test('probe invalid ordinal or unsafe harness logs no geometry or queries',()=>{setup();traveler_probe_objective_endpoints(901,-1,0);assert.match(diagnostics.at(-1),/reason=invalid_request/);probeSafety='owned_lock_unavailable';traveler_probe_objective_endpoints(902,0,0);assert.match(diagnostics.at(-1),/reason=unsafe_session/);assert.equal(queryCount,0);assert.ok(!diagnostics.some(x=>x.startsWith('TRAVELER_ENDPOINT_POINT')));});
+test('probe ambiguous identity or invalid native geometry has no partial XYZ diagnostic',()=>{setup();nativePins[0].position.X=NaN;traveler_probe_objective_endpoints(903,0,0);assert.match(diagnostics.at(-1),/reason=invalid_native_position/);assert.ok(!diagnostics.some(x=>x.startsWith('TRAVELER_ENDPOINT_POINT')));});
+test('probe final elapsed clock version drift suppresses all XYZ diagnostics',()=>{setup();traveler_probe_objective_endpoints(905,0,0);const n=endpointClockReads;reset();setup();const prev=theGame.GetLocalTimeAsMilliseconds;theGame={...theGame,GetLocalTimeAsMilliseconds(){const v=prev.call(this);if(endpointClockReads===n)savedRevision++;return v;}};traveler_probe_objective_endpoints(906,0,0);assert.match(diagnostics.at(-1),/reason=context_changed/);assert.ok(!diagnostics.some(x=>x.startsWith('TRAVELER_ENDPOINT_POINT')));});
+test('ordinal probe does not pretend AS catalogue correlation is authenticated',()=>{setup();traveler_probe_objective_endpoints(904,0,0);assert.match(diagnostics.find(x=>x.startsWith('TRAVELER_ENDPOINT|')),/catalogue_correlation_verified=false\|ground_verified=false\|navigation=false/);});
+if(failed)process.exit(1);console.log(passed+' actual endpoint adapter cases passed');
+'''
+def run(source):
+ with tempfile.TemporaryDirectory(prefix='traveler-objective-endpoints-') as d:
+  p=Path(d)/'test.cjs';p.write_text(PREFIX+transpile(source)+FIXTURE+transpile(PROBE.read_text())+TESTS);return subprocess.run(['node',str(p)],text=True,capture_output=True,timeout=30)
+def main():
+ source=SOURCE.read_text();r=run(source);print(r.stdout,end='');print(r.stderr,end='');assert r.returncode==0
+ if '--mutations' in sys.argv:
+  mutations=[('GUID association ignored','!resolved || resolved.guid != objective.guid','!resolved'),('hidden marker adopted','if (!pinInstance.isKnown && !pinInstance.isDiscovered) continue;',''),('radius falsely exact','endpoint.kind = "search_area";','endpoint.kind = "point_marker";'),('partial geometry published','if (result.reason == "") { result.endpoints = candidate; result.success = true; }','result.endpoints = candidate; if (result.reason == "") result.success = true;'),('final freshness omitted','if (result.reason == "" && !TravelerObjectiveEndpointCurrent(game, world, journal, manager, owner, generation, loadSerial, revision)) result.reason = "context_changed";',''),('budget widened','result.localMs > 25','result.localMs > 2500'),('clock-following final fence removed','    if (result.reason == "" && (theGame != game || !game.TravelerPlannerCheckpointCurrent(loadSerial, revision) || !travelerJournalBrowserActive || travelerJournalBrowserOwner != owner || travelerJournalBrowserGeneration != generation || travelerJournalBrowserWorld != world || travelerJournalBrowserJournal != journal)) result.reason = "context_changed";','')]
+  for name,before,after in mutations:
+   assert before in source;r=run(source.replace(before,after,1));assert r.returncode and 'FAIL ' in (r.stdout+r.stderr) and 'SyntaxError' not in r.stderr,name;print('PASS mutation detects',name)
+ print('Source SHA256',hashlib.sha256(SOURCE.read_bytes()).hexdigest())
+if __name__=='__main__':main()

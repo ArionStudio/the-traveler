@@ -1,0 +1,32 @@
+{
+  "operation": "import-traveler-manual-ui-v3-20261008-e5c81409",
+  "privatePreparedOnly": true,
+  "windowsCallsPerformed": false,
+  "expectedCandidateSHA256": "2ca58dedefc25ddc91038a0057a4c6c2eb414683c1b181d668c4704549943c91",
+  "hashes": {
+    "import-candidate.py": "7b54d2e0f2fedcf97b6b0e08fcc86f5f06607414fc81141a43a31248ee9a1b26",
+    "VerifyImportedManual.java": "942c128439b2d3c9ca62fd2ccd8d16f17f80336228cd9f485edb3b53bb2456ea",
+    "VerifyImportedManual.class": "fd11926c2f800bf7dc5646574ca37c50c41464ee1136af803c9a1fd89f2acdef",
+    "readback-negative.log": "7e6e7b0ffe2dbd6b83a391401b039674768e233db722bc8907a65f1cc5b9e01b"
+  },
+  "pythonCompilePassed": true,
+  "javaCompilePassed": true,
+  "localImporterGuardsPassed": 5,
+  "sameArtifactReadbackControlPassed": true,
+  "differentV2ArtifactReadbackRejected": true,
+  "nativeImportedReadbackExecuted": false,
+  "commands": [
+    [
+      "python3",
+      "/tmp/witcher-audit/planner-manual-selection-v3/import-candidate.py"
+    ],
+    [
+      "java",
+      "-cp",
+      "/tmp/witcher-audit/planner-manual-selection-v3:/tmp/witcher-audit/ffdec/ffdec.jar:/tmp/witcher-audit/ffdec/lib/*",
+      "VerifyImportedManual",
+      "/tmp/witcher-audit/planner-manual-selection-v3/panel_worldmap.candidate.swf",
+      "/tmp/witcher-audit/planner-manual-selection-v3/panel_worldmap.gfx"
+    ]
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "schemaVersion": 1,
+  "files": [
+    {
+      "path": "workspace/scripts/local/witcherplanner/planner_branch_plans.ws",
+      "source": "/tmp/witcher-audit/native-storage-codec59-20261009-7893af52142a46aeaf6bec3dc82e6107/source/planner_branch_plans.ws",
+      "sourceSHA256": "5a8beda62117193f8ee2080978d4829b1df0e432ad511c9c0ab3044c12bda39a",
+      "utf8BOM": true,
+      "expectNew": false,
+      "expectedBeforeSHA256": "c24573da49c99d9054f7a7d308ea9db6bcd257fe84ac6a66f857263ffb7657ab"
+    },
+    {
+      "path": "workspace/scripts/local/witcherplanner/planner_checkpoint_library.ws",
+      "source": "/tmp/witcher-audit/native-storage-codec59-20261009-7893af52142a46aeaf6bec3dc82e6107/source/planner_checkpoint_library.ws",
+      "sourceSHA256": "a526ac417a8e7cd9c2f7de089fb08676d63b72c02cffbfbd0c044c9825f83baf",
+      "utf8BOM": true,
+      "expectNew": false,
+      "expectedBeforeSHA256": "be0e1fbeb83899991c14e38551943d9643233e24b6c2f0d6484e19ae7fb021a9"
+    },
+    {
+      "path": "workspace/scripts/local/witcherplanner/planner_settings_presets.ws",
+      "source": "/tmp/witcher-audit/native-storage-codec59-20261009-7893af52142a46aeaf6bec3dc82e6107/source/planner_settings_presets.ws",
+      "sourceSHA256": "35ddd96dc710d0a3f52cb4f56217b92b725d7f1fc396846538601853f0464459",
+      "utf8BOM": true,
+      "expectNew": false,
+      "expectedBeforeSHA256": "66df953b9a4b53cf96f8902b90827cba4c3cca607bbcc5c843666ad36e580d2e"
+    },
+    {
+      "path": "workspace/scripts/local/travelerprobes/traveler_checkpoint_snapshot.ws",
+      "source": "/tmp/witcher-audit/native-storage-codec59-20261009-7893af52142a46aeaf6bec3dc82e6107/source/traveler_checkpoint_snapshot.ws",
+      "sourceSHA256": "ab9a89d652e3c6900032c0c02a87a5563d8f1b8fdd64d36c32d581cbae5b0e0b",
+      "utf8BOM": true,
+      "expectNew": false,
+      "expectedBeforeSHA256": "644caedb152cbeb35242995dbec9369f691228cf19bc7bc6164e05ec9ca7cca9"
+    },
+    {
+      "path": "workspace/scripts/local/travelerprobes/traveler_registry_status.ws",
+      "source": "/tmp/witcher-audit/native-storage-codec59-20261009-7893af52142a46aeaf6bec3dc82e6107/source/traveler_registry_status.ws",
+      "sourceSHA256": "0ede69c21c0ee1e3dd4c3ac5ccb531a739cbcdeb6bf1f5fd61f1ae0e6ae82c55",
+      "utf8BOM": true,
+      "expectNew": true,
+      "expectedBeforeSHA256": null
+    }
+  ]
+}

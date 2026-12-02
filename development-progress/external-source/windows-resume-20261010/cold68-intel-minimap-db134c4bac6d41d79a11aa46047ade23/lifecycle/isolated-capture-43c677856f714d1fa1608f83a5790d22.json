@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "identity": {
+    "pid": 10864,
+    "startedUtc": "2026-10-11T02:02:14.6554151Z",
+    "hwnd": 202534
+  },
+  "windowRect": [
+    20,
+    40,
+    1620,
+    1040
+  ],
+  "capture": {
+    "file": "/mnt/data/user/agent-state/the-traveler/windows-resume-20261010/cold68-intel-minimap-db134c4bac6d41d79a11aa46047ade23/lifecycle/43c677856f714d1fa1608f83a5790d22.png",
+    "captureMode": "visible-screen-region",
+    "targetPixelsVerified": false,
+    "visualStateVerified": false,
+    "visualPending": true
+  },
+  "captureSHA256": "3632f38d80a37433aec27d420739738d3a331efdb18f3207f22aa65521ef8083",
+  "capturedAtUtc": "2026-10-11T02:16:51.975899Z",
+  "visualVerified": false,
+  "smokeVerified": false
+}

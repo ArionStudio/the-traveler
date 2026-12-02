@@ -1,0 +1,124 @@
+"""One-shot official import into a new isolated source/output/workspace.
+No GUI input, editor restart, live resource or localization installation.
+If disconnected, inspect this operation's receipt instead of restarting it.
+"""
+from pathlib import Path
+import datetime
+import hashlib
+import json
+import re
+import subprocess
+import sys
+
+sys.path.insert(0, '/tmp/witcher-audit')
+from remote import ps, read, TARGET
+
+BUILD = Path(__file__).resolve().parent
+NAME = 'import-traveler-minimap-20261009-7dd9e851'
+EXPECTED_SOURCE_SHA256 = '7dd9e851fbac157be57d57e6101cde72918d779dba3323c64d6008171c1fcda6'
+REMOTE = 'C:/WitcherMod/verification/native-map-slice-v1/manual-candidates/' + NAME
+SOURCE = REMOTE + '/source/hud_minimap2.swf'
+OUTPUT = REMOTE + '/outputs/hud_minimap2.redswf'
+WORKSPACE = REMOTE + '/workspace/'
+HELPER = 'C:/WitcherMod/verification/native-map-slice-v1/source/planner-bridge-v23/run-owned-tool.ps1'
+LOGROOT = 'C:/WitcherMod/verification/g0-isolated/logs/'
+PROTECTED = [
+    'C:/WitcherMod/project/the_traveler/the_traveler.w3edit',
+    'C:/WitcherMod/project/the_traveler/LocalEditorStringDataBaseW3_UTF8_mod.db',
+    'C:/WitcherMod/project/the_traveler/workspace/gameplay/gui_new/swf/worldmap/panel_worldmap.redswf',
+]
+
+
+CLONE_RESOURCE = 'C:/WitcherMod/verification/desktop-runner-v1/project/traveler_automation/workspace/gameplay/gui_new/swf/worldmap/panel_worldmap.redswf'
+PROTECTED.append(CLONE_RESOURCE)
+EXPECTED_PROTECTED = {'C:/WitcherMod/project/the_traveler/the_traveler.w3edit': '292da4a24c339d2c16fbb2aaae72206e5518a9a6ae451abc712e7b2c2107fcc1', 'C:/WitcherMod/project/the_traveler/workspace/gameplay/gui_new/swf/worldmap/panel_worldmap.redswf': '001231609222a6451ace6a381f25a4adc29b6fb27416de902cea83686c44b1fd', 'C:/WitcherMod/project/the_traveler/LocalEditorStringDataBaseW3_UTF8_mod.db': 'a65a60009f8b0a1daba326e0e9ad5f3c5a795e8c255da102a539cc6c964dc7c9', 'C:/WitcherMod/verification/desktop-runner-v1/project/traveler_automation/workspace/gameplay/gui_new/swf/worldmap/panel_worldmap.redswf': 'fa744e02deee415e7a54312bda9bbda99f136b22f421e5f19750b9f7cc6fe267'}
+
+
+def quote(value):
+    return "'" + value.replace("'", "''") + "'"
+
+
+def sha(path):
+    return hashlib.sha256(Path(path).read_bytes()).hexdigest()
+
+
+def protected_hashes():
+    values = ','.join(quote(path) for path in PROTECTED)
+    return json.loads(ps("$rows=@(" + values + ");$result=@{};foreach($path in $rows){if(!(Test-Path -LiteralPath $path)){throw ('Missing protected original '+$path)};$result[$path]=(Get-FileHash -LiteralPath $path -Algorithm SHA256).Hash.ToLower()};$result|ConvertTo-Json -Compress"))
+
+
+def main():
+    deadline = datetime.datetime(2026, 10, 9, 1, 15, tzinfo=datetime.timezone.utc)
+    if datetime.datetime.now(datetime.timezone.utc) >= deadline - datetime.timedelta(seconds=60):
+        raise RuntimeError('Operational batch deadline reached; do not start native tool')
+    plan_path = BUILD / 'native-import-plan.json'
+    if plan_path.exists():
+        raise RuntimeError('Operation already planned; inspect its recorded receipt')
+    if sha(BUILD / 'hud_minimap2.candidate.swf') != EXPECTED_SOURCE_SHA256:
+        raise RuntimeError('Reviewed minimap v10 candidate source hash changed')
+    # Private g0 toolkit/depot and new output only; no editor input or installation.
+    if ps("@(Get-Process -Name wcc_lite -ErrorAction SilentlyContinue).Count") != '0':
+        raise RuntimeError('Another WCC operation is active')
+    args = ('import -depot=local -file=' + SOURCE + ' -out=' + OUTPUT +
+            ' -agreetoterms -noninteractivecrash -uncookDir C:/WitcherMod/verification/g0-isolated/depot/' +
+            ' -workspaceDir ' + WORKSPACE)
+    plan = {'operation': NAME, 'target': TARGET, 'source': SOURCE, 'output': OUTPUT,
+            'workspace': WORKSPACE, 'helper': HELPER, 'arguments': args,
+            'sourceSHA256': sha(BUILD / 'hud_minimap2.candidate.swf'),
+            'originalProjectFiles': PROTECTED[:-1], 'protectedCloneResource': CLONE_RESOURCE,
+            'expectedProtectedBefore': EXPECTED_PROTECTED, 'nativeRuntimeVerified': False,
+            'GUIInputRequested': False, 'liveFilesChanged': False, 'deadlineUtc': deadline.isoformat()}
+    with plan_path.open('x') as stream:
+        stream.write(json.dumps(plan, indent=2) + '\n')
+    plan_path.chmod(0o600)
+    before = protected_hashes()
+    if before != EXPECTED_PROTECTED:
+        raise RuntimeError("Protected original or exact support-repaired clone resource baseline changed; no import")
+    ps("if(Test-Path -LiteralPath " + quote(REMOTE) + "){throw 'Candidate directory already exists'};$null=New-Item -ItemType Directory -Path " +
+       quote(REMOTE + '/source') + ',' + quote(REMOTE + '/outputs') + ',' + quote(WORKSPACE) + ' -Force')
+    subprocess.run(['scp', '-o', 'BatchMode=yes', '-o', 'ConnectTimeout=10',
+                    str(BUILD / 'hud_minimap2.candidate.swf'), TARGET + ':' + SOURCE],
+                   check=True, capture_output=True, timeout=30)
+    remote_hash = ps('(Get-FileHash -LiteralPath ' + quote(SOURCE) + ').Hash.ToLower()')
+    if remote_hash != plan['sourceSHA256']:
+        raise RuntimeError('Uploaded candidate SHA mismatch')
+    (BUILD / 'protected-before.json').write_text(json.dumps(before, indent=2) + '\n')
+    # Immutable helper receipt records the owned PID immediately, then its result.
+    if datetime.datetime.now(datetime.timezone.utc) >= deadline - datetime.timedelta(seconds=60):
+        raise RuntimeError('Deadline too near after preparation; do not launch tool or replay operation')
+    result = ps('& ' + quote(HELPER) + ' -Name ' + quote(NAME) + ' -Arguments ' + quote(args) + ' -TimeoutMs 60000')
+    for suffix in ['receipt.json', 'stdout.txt', 'stderr.txt']:
+        (BUILD / (NAME + '-' + suffix)).write_bytes(read(LOGROOT + NAME + '-' + suffix))
+    receipt = json.loads((BUILD / (NAME + '-receipt.json')).read_text(encoding='utf-8-sig'))
+    after = protected_hashes()
+    (BUILD / 'protected-after.json').write_text(json.dumps(after, indent=2) + '\n')
+    if after != before:
+        raise RuntimeError('Original project protected hashes changed; investigate before any integration')
+    if receipt['Status'] != 'exited' or receipt['ExitCode'] != 0:
+        raise RuntimeError('Official native import failed; inspect archived receipt/logs')
+    native = BUILD / 'hud_minimap2.redswf'
+    native.write_bytes(read(OUTPUT))
+    if native.read_bytes()[:4] != b'CR2W':
+        raise RuntimeError('Output is not a native CR2W resource')
+    log = (BUILD / (NAME + '-stdout.txt')).read_text()
+    match = re.search(r"Saving stripped SWF file as '([^']+)'", log)
+    if not match:
+        raise RuntimeError('No official stripped GFX path in tool log')
+    gfx_remote = match[1]
+    gfx = BUILD / 'hud_minimap2.gfx'
+    gfx.write_bytes(read(gfx_remote))
+    if gfx.read_bytes()[:3] not in (b'GFX', b'CFX', b'FWS', b'CWS'):
+        raise RuntimeError('Unexpected imported GFX signature')
+    evidence = {**plan, 'receipt': str(BUILD / (NAME + '-receipt.json')),
+                'exitCode': receipt['ExitCode'], 'protectedOriginalHashes': after,
+                'protectedOriginalFilesUnchanged': True, 'protectedCloneResourceUnchanged': True,
+                'redswfSHA256': sha(native), 'redswfBytes': native.stat().st_size,
+                'gfxRemote': gfx_remote, 'gfxSHA256': sha(gfx), 'gfxBytes': gfx.stat().st_size,
+                'cloneInstalled': False, 'localizationInstalled': False,
+                'nativeUIRuntimeVerified': False}
+    (BUILD / 'native-import-evidence.json').write_text(json.dumps(evidence, indent=2) + '\n')
+    print(json.dumps(evidence, indent=2), flush=True)
+
+
+if __name__ == '__main__':
+    main()

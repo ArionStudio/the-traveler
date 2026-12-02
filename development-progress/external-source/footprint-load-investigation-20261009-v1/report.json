@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "nativeFailedAttempt": "/mnt/data/user/agent-state/the-traveler/footprint-resident-cook-native-20261009-v4/cook-resident-footprint-left-stdout.txt",
+  "failure": "Start cooking exact left footprint followed by Failed to load/is this a resource, then Failed to cook, exit1.",
+  "sourceLookupVsSerializationResolved": false,
+  "serializerEvidence": "Pinned WolvenKit SMipData/CBitmap writes inline arrays when REDFlags0, but pinned CR2W reader only advertises159..163 and source texture is164. Native version164 uncooked serialization remains unverified.",
+  "resourcePropertiesObserved": {
+    "width": 256,
+    "height": 256,
+    "compression": "TCM_DXTNoAlpha",
+    "textureGroup": "WorldDiffuse",
+    "residentMipIndex": 3
+  },
+  "nextTrial": "Explicit physical-depot export exact reconstructed left to DDS, compare all43704 BC1 bytes to native observed cache. This isolates implicit cooker lookup.",
+  "trialPackage": "/tmp/witcher-audit/footprint-physical-depot-export-20261009-v1",
+  "followupIfResourceCannotLoad": "Use official import with exact decoded DDS, explicit WorldDiffuse texture group and own fresh output, then compare native generated CR2W properties/serialized mip layout. Installed binary names wcc help import for supported formats.",
+  "officialVirtualDepotDocumentation": "https://cdprojektred.atlassian.net/wiki/spaces/W3REDkit/pages/39190599/Virtual+depot+and+source+control",
+  "nativeParserVerified": false,
+  "nativeCookVerified": false,
+  "nativeRenderVerified": false,
+  "failedAttemptReplayed": false,
+  "originalOrInstalledResourceWritten": false
+}

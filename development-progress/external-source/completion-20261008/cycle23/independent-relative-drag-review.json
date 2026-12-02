@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "reviewer": "ui_data_review",
+  "scope": "independent local screenshot and receipt review",
+  "artifacts": {
+    "68537ac6a43d444e849794155fd4885d.png": "7434ea5bf39b4a8ca4129cf56b8946e79d8e0797e7885912b3945d8f3307237f",
+    "9030f08254f9462eab393ca6234ca687.png": "41b6424086f86aa8811cee987b1474cf1c8ee1e88c5193de23b9334893f18d70",
+    "25f627a33e3d4c0d8674f123b424208e.png": "9337fe9a5ba32b1bc626eb9238c9999b316b6469f55ddfe3bd13258deec9c5c4",
+    "25f627a33e3d4c0d8674f123b424208e.log": "6de7b01242940e8f38a0ba2610c003b25ab913f92965516fb4c756c4995bd020",
+    "drag-row-result.txt": "cb437e858686eed1976bc2c930c174dc03720c27f40ba7014e0b33257a962da8"
+  },
+  "beforeVisibleOrder": [
+    "Velen",
+    "Novigrad"
+  ],
+  "afterVisibleOrder": [
+    "Novigrad",
+    "Velen"
+  ],
+  "selectedCount": 2,
+  "mapLandmarksRetained": true,
+  "dragRequestId": "ab86cf9e457346f68718ac969f4a470e",
+  "requestedRelativeDelta": [
+    0,
+    48
+  ],
+  "completedIncrements": 12,
+  "osMeasuredDelta": [
+    0,
+    44
+  ],
+  "buttonReleased": true,
+  "nativeMove": {
+    "request": 11,
+    "complete": true,
+    "applied": true,
+    "rows": 2
+  },
+  "workerApplicationEffectVerified": false,
+  "independentVisualOrderVerified": true,
+  "limits": [
+    "One English Novigrad fixture and current desktop geometry",
+    "No constant OS/game pixel ratio established",
+    "Physical controller parity and broader locale/layout coverage not proven",
+    "Copied-editor launch/isolation proof remains separate"
+  ]
+}

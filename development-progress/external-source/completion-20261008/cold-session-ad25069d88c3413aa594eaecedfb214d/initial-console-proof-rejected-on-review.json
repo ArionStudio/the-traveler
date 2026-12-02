@@ -1,0 +1,8 @@
+{
+  "requestToken": 104801,
+  "accepted": false,
+  "reason": "Capture c4e34305619a4187a6b18c0c481ff387 shows inactive viewport, not open console. The proof was incorrectly constructed by the operator. Command timed out with no native receipt.",
+  "lastNativeLog": "native-load-observation.log",
+  "nativeRequestExecuted": false,
+  "reconciliation": "No TRAVELER_TEST request104801 in archived log; activate viewport before a new observed console and distinct request."
+}

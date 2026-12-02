@@ -1,0 +1,29 @@
+{
+    "Project":  "C:\\WitcherMod\\project\\the_traveler",
+    "ProjectConfigSHA256":  "FE2D31AAF14470F6B11BD5524676E336FF2E0D57A576051BD8B6C5660EE65B18",
+    "ConfigUnchanged":  true,
+    "Files":  [
+                  {
+                      "ProjectPath":  "workspace\\gameplay\\gui_new\\swf\\worldmap\\panel_worldmap.redswf",
+                      "Bytes":  8943044,
+                      "SHA256":  "975F9736E6C29DE18AB3F42743E3BEF7C28199AD2E39FFF4047833E72DB3235D"
+                  },
+                  {
+                      "ProjectPath":  "workspace\\scripts\\local\\witcherplanner\\planner_map_focus.ws",
+                      "Bytes":  975,
+                      "SHA256":  "8E88E3A790E81850651C9604B5B80F44EBFD006F3BD7D1C3893E54D06866BE14"
+                  },
+                  {
+                      "ProjectPath":  "source\\ui\\panel_worldmap.swf",
+                      "Bytes":  5144074,
+                      "SHA256":  "084C18FF43A9B544B8310A48986F5898161C29DB6CBBA59176BB57D99006844C"
+                  },
+                  {
+                      "ProjectPath":  "source\\ui\\MapMenu.as",
+                      "Bytes":  70502,
+                      "SHA256":  "89990019F6D8C0EF3504646D37330ACA97F7AEA7FA3AB1DCB9464000437A3C7F"
+                  }
+              ],
+    "GameInstalled":  false,
+    "RuntimeTested":  false
+}

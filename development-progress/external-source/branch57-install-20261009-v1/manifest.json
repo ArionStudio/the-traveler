@@ -1,0 +1,85 @@
+{
+  "schemaVersion": 1,
+  "files": [
+    {
+      "path": "workspace/scripts/local/witcherplanner/planner_branch_plans.ws",
+      "source": "/tmp/witcher-audit/branch-plans57-listready-native-20261009-v1/source/planner_branch_plans.ws",
+      "sourceSHA256": "c24573da49c99d9054f7a7d308ea9db6bcd257fe84ac6a66f857263ffb7657ab",
+      "utf8BOM": true,
+      "expectNew": true,
+      "expectedBeforeSHA256": null
+    },
+    {
+      "path": "workspace/scripts/local/witcherplanner/planner_checkpoint_library.ws",
+      "source": "/tmp/witcher-audit/branch-plans57-listready-native-20261009-v1/source/planner_checkpoint_library.ws",
+      "sourceSHA256": "be0e1fbeb83899991c14e38551943d9643233e24b6c2f0d6484e19ae7fb021a9",
+      "utf8BOM": true,
+      "expectNew": false,
+      "expectedBeforeSHA256": "6da872090c546f33e3a82183ddedc56b73a1f58e4664543436d504eaf1dc26a1"
+    },
+    {
+      "path": "workspace/scripts/local/witcherplanner/planner_checkpoint_overview.ws",
+      "source": "/tmp/witcher-audit/branch-plans57-listready-native-20261009-v1/source/planner_checkpoint_overview.ws",
+      "sourceSHA256": "af11cd4fef559f698eaf08d00a7f6dc582666e8ea4776f8af74de2c79d2b89cc",
+      "utf8BOM": true,
+      "expectNew": false,
+      "expectedBeforeSHA256": "50ce189cc734d4b029d514a7a82fa7f440289806f6aa1ca6463fe1075e6e12e7"
+    },
+    {
+      "path": "workspace/scripts/local/witcherplanner/planner_checkpoint_state.ws",
+      "source": "/tmp/witcher-audit/branch-plans57-listready-native-20261009-v1/source/planner_checkpoint_state.ws",
+      "sourceSHA256": "4244a4fa4f1100ca6d48ded538f16a92065f8b3d2b4be6ec165306dae6043ad9",
+      "utf8BOM": true,
+      "expectNew": false,
+      "expectedBeforeSHA256": "8ef7cecbeab472ed49eaea6a984635cc594047a832f5924afd7dfee4dff58fd0"
+    },
+    {
+      "path": "workspace/scripts/local/witcherplanner/planner_loaded_branch.ws",
+      "source": "/tmp/witcher-audit/branch-plans57-listready-native-20261009-v1/source/planner_loaded_branch.ws",
+      "sourceSHA256": "d770702dc9db419f24ef40c8d7d490fae17fc2bda4f7b74f647608c2f4f2294a",
+      "utf8BOM": true,
+      "expectNew": true,
+      "expectedBeforeSHA256": null
+    },
+    {
+      "path": "workspace/scripts/local/witcherplanner/planner_route_changes.ws",
+      "source": "/tmp/witcher-audit/branch-plans57-listready-native-20261009-v1/source/planner_route_changes.ws",
+      "sourceSHA256": "12addd7b3fe9c9c33038203ce50321d6b293622f36c180fd85989675ecd2fa60",
+      "utf8BOM": true,
+      "expectNew": true,
+      "expectedBeforeSHA256": null
+    },
+    {
+      "path": "workspace/scripts/local/travelerprobes/traveler_isolated_persistence.ws",
+      "source": "/tmp/witcher-audit/branch-plans57-listready-native-20261009-v1/source/traveler_isolated_persistence.ws",
+      "sourceSHA256": "d6d8ad93f0a42164147819f01567899d62b1224cc39ae0ae07a09751069cec44",
+      "utf8BOM": true,
+      "expectNew": false,
+      "expectedBeforeSHA256": "4aba1289fb5df00e61162b246267b9a036ff202047afdebeac6810c535cf43de"
+    },
+    {
+      "path": "workspace/gameplay/gui_new/swf/worldmap/panel_worldmap.redswf",
+      "source": "/mnt/data/user/agent-state/the-traveler/import-traveler-branch-plans57-worldmap-20261009-9d5f4fc5b7f74ea49935194266c5b012/panel_worldmap.redswf",
+      "sourceSHA256": "57fb7b57f76cdc8ccf6900803401e6034eec17385786b1f8d189df6af8a91896",
+      "utf8BOM": false,
+      "expectNew": false,
+      "expectedBeforeSHA256": "7c9a834884aa6ef9ddd02c607c199fa63c3eb6dc4f330b0ea62abf4213c68b67"
+    },
+    {
+      "path": "workspace/gameplay/gui_new/swf/mainmenu/panel_ingamemenu.redswf",
+      "source": "/mnt/data/user/agent-state/the-traveler/import-traveler-branch-plans57-ingamemenu-20261009-b4270e5f81a1446ca71e70addf7370b9/panel_ingamemenu.redswf",
+      "sourceSHA256": "bb23cc8b97507e19f74d9cf5100174ad22e7b6b7ac81307fbbb23898f9999ea9",
+      "utf8BOM": false,
+      "expectNew": false,
+      "expectedBeforeSHA256": "88875a03a930c512d722c61c91b4a68b0c7578823d3393459b83c774157ae85d"
+    },
+    {
+      "path": "LocalEditorStringDataBaseW3_UTF8_mod.db",
+      "source": "/tmp/witcher-audit/route-library-branch-plans-20261009-v1/LocalEditorStringDataBaseW3_UTF8_mod.db",
+      "sourceSHA256": "9dc3e2cf38eef3e0aebe7f2feb72201ad3e903a9a2461a4888ce5de32cb22047",
+      "utf8BOM": false,
+      "expectNew": false,
+      "expectedBeforeSHA256": "4ce9c45018b36ad6fe528df00335e3db87ea494f1b914999fa4ea11490274afb"
+    }
+  ]
+}

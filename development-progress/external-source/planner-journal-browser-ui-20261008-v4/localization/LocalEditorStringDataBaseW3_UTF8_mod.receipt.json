@@ -1,0 +1,47 @@
+{
+  "kind": "private-native-browser-localization-v1",
+  "source": "/home/user/projects/private/the-traveler/LocalEditorStringDataBaseW3_UTF8_mod.db",
+  "sourceSHA256": "a65a60009f8b0a1daba326e0e9ad5f3c5a795e8c255da102a539cc6c964dc7c9",
+  "sourceUnchanged": true,
+  "candidate": "/tmp/witcher-audit/planner-journal-browser-localization-v1/LocalEditorStringDataBaseW3_UTF8_mod.db",
+  "candidateSHA256": "93493d29faf7249f77f642dac28258a667e6f294bd5acc90a8f9b652cf6712b3",
+  "idSpace": 10000000,
+  "keys": {
+    "the_traveler_planner_dataUnavailable": 10000016,
+    "the_traveler_planner_incompleteMission": 10000017,
+    "the_traveler_planner_noKnownObjectives": 10000018
+  },
+  "languages": [
+    "AR",
+    "BR",
+    "CN",
+    "CZ",
+    "DE",
+    "EN",
+    "ES",
+    "ESMX",
+    "FR",
+    "HU",
+    "IT",
+    "JP",
+    "KR",
+    "PL",
+    "RU",
+    "TR",
+    "ZH"
+  ],
+  "newTextVersions": 51,
+  "existingRowsPreserved": {
+    "LANGUAGES": 18,
+    "STRING_INFO": 16,
+    "STRINGS": 272
+  },
+  "integrityCheck": "ok",
+  "foreignKeyErrors": [],
+  "nativeLocalizationDatabaseFormat": true,
+  "nativeRenderingVerified": false,
+  "remoteCloneInstalled": false,
+  "originalProjectDatabaseChanged": false,
+  "liveFilesChanged": false,
+  "requiresColdCloneStart": true
+}

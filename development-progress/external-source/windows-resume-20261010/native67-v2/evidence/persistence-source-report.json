@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 1,
+  "status": "offline_candidate_tests_pass_peer_review_pending",
+  "request": 660101,
+  "cause": "Completed-list guard incorrectly requires pre-Save slotIndex after native catalogue inserted a new save and renumbered prior slots. Both prior filenames/types and external file hashes remain unchanged.",
+  "evidence": {
+    "baselineCount": 2,
+    "manualCount": 3,
+    "missingNames": 0,
+    "typeChanges": 0,
+    "indexChanges": 2,
+    "newNames": 1,
+    "capturedNativeLogSHA256": "50c697273ed9c244c790a14042f8f41c05f784659a3f13fd2b3fdc1661296df6",
+    "capturedBytes": 12307319,
+    "bom": "none",
+    "sourceAtomicityVerified": false,
+    "priorOwnedFilesPreserved": 7,
+    "personalFilesPreserved": 89,
+    "createdFiles": [
+      "ManualSave_11eed1_7ea4a400_40c371a.json",
+      "ManualSave_11eed1_7ea4a400_40c371a.png",
+      "ManualSave_11eed1_7ea4a400_40c371a.sav"
+    ],
+    "beforeSavePhase": "armed",
+    "protectionRenewal": {
+      "requestToken": 660103,
+      "phase": "armed",
+      "healthSHA256": "e5d298b739d6a10befeb00e58eefcc30bb56569b00e9fbd3136e197bc4a28ab2"
+    },
+    "historicalAttemptRemains": "uncertain phase9; no retry or success reclassification"
+  },
+  "change": {
+    "postSave": "New filename/type baseline matcher permits opaque slot renumbering only in completed-list path. Existing uniqueness, bound, exactly-one-new-name, time, ownership and safety guards unchanged.",
+    "preSave": "Exact existing BaselineCurrent and Save bodies unchanged.",
+    "preLoad": "Exact existing Load body unchanged; current full SSavegameInfo passed to LoadGameInit after filename/type/slot check.",
+    "externalFiles": "No broker/adapter/helper changes. Prior/personal hash checks remain external; native_filesystem_verified=false."
+  },
+  "stockEvidence": {
+    "commonGame.ws": "90 LoadGameInit full SSavegameInfo;106 ListSavedGames out array;119 SaveGame type/slot.",
+    "ingameMenu.ws": "3546 overwrite captures current slotIndex;3554 new Save uses -1;3736 LoadGameInit receives full current save record.",
+    "igmUtilities.ws": "25 requests native list;41-45 separately filters native slotType.",
+    "limit": "Native implementation of slot assignment unavailable; captured request proves renumbering in this runtime, not a universal slot ordering rule."
+  },
+  "tests": {
+    "actualCapturedDelta": 12,
+    "priorCallbacks": 18,
+    "priorNativeBodies": 38,
+    "baselineReversionRejected": true,
+    "safetyMutantsRejected": 4,
+    "nativeBoundaryMocks": true,
+    "nativeCompileExecuted": false,
+    "nativeRuntimeExecuted": false
+  },
+  "inputs": {
+    "/mnt/data/user/agent-state/the-traveler/combined66-native-fix-20261010-v5/source/traveler_isolated_persistence.ws": "f08cec987a62692d1e306aa3388d07fda1f4f21e55286ed8d59f2170da12b2e8",
+    "/mnt/data/user/agent-state/the-traveler/windows-resume-20261010/cold66-intel-dda120d6187a44049089c4e3dc9c2815/state-before-save-renewed.json": "0e6e45969c8ce289d05420c12555d8858aa50b05ae44befb11b8ea89948c4cbe",
+    "/mnt/data/user/agent-state/the-traveler/windows-resume-20261010/cold66-intel-dda120d6187a44049089c4e3dc9c2815/save660101-failure-inspection.json": "d33ab20255ce0f4c657d474ef78a1c58e603d3448ffdaf3995de4014ac8d85b3",
+    "/tmp/witcher-feasibility-current/scripts/game/gui/main_menu/ingameMenu.ws": "7ff28bec9cea34b55364160df7f2929dcee0aa2e7a5c7530cc77449405e50516",
+    "/tmp/witcher-feasibility-current/scripts/game/gui/main_menu/ingamemenu/igmUtilities.ws": "1e61ddcf0d7c55828b104294afc15e976dbfabe9b738c6f159a552c47097b059",
+    "/tmp/witcher-feasibility-current/ground-route-full-imports/scripts/game/commonGame.ws": "38e17aa1dcba7a7c86cba504e19bbcac3014fcff425db1f2be78242c5350cffa",
+    "/home/user/projects/private/the-traveler/mod-development/verification/desktop-runner/test_isolated_persistence_ws.py": "bfe60dd7cbcd1f7772e121e2986aaaa147688afc5612a5ad1e07602aa6bf0f0e",
+    "/home/user/projects/private/the-traveler/mod-development/verification/desktop-runner/candidates/persistence-list-ready-v1/test-callbacks.py": "4ddef76bf4085dbb5913177fb8f9ae245877b2bbfec1d84388f33280bae32ef0"
+  },
+  "files": {
+    "traveler_isolated_persistence.ws": "fa280eaea8191588d11c1b031206dd1c5fa99b51e6a5669e5330f803e0d83eeb",
+    "test-results.txt": "890cfc63df3b88e8d620b7f397aef42f03e2ce9fd1623573a923b4db3dab6dd5",
+    "test-catalogue.py": "1b3d6dacb48f2a1ac2f07bec908f00fe8e69b8c1d3e8e52bfbbbdd7e514a7f03",
+    "captured-delta.json": "17bfb01aa06423e283f58d3977dad199c5364edee5ffd5619451799ce9ba8979",
+    "change.diff": "0ff19b70b29c68055423b84c92b48fb422d769ed6e07f7647351ad34b6ae2c48"
+  }
+}

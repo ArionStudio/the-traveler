@@ -1,0 +1,32 @@
+{
+  "foreground": 531084,
+  "windows": [
+    {
+      "hwnd": 462642,
+      "pid": 25888,
+      "startedUtc": "2026-10-08T02:27:32.7411986Z",
+      "title": "Asset Browser",
+      "enabled": true,
+      "minimized": false,
+      "rect": [
+        100,
+        279,
+        1186,
+        1085
+      ]
+    }
+  ],
+  "id": "d17bcaf7c85a46c080b1aababb520768",
+  "ok": true,
+  "elapsedMs": 109.6316,
+  "workerPid": 5436,
+  "editorProcesses": [
+    {
+      "pid": 25888,
+      "startedUtc": "2026-10-08T02:27:32.7411986Z",
+      "session": 1
+    }
+  ],
+  "session": 1,
+  "clientElapsedMs": 445.89549803640693
+}

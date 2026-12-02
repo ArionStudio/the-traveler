@@ -1,0 +1,45 @@
+{
+  "schemaVersion": 1,
+  "scope": "private opt-in read-only checkpoint memory export",
+  "sourceSHA256": "79b4429850bf474c7ba2c6b5e02aed24b3a95e7231899454142cb5bbced1fa9b",
+  "parserSHA256": "f053ecb5439c705e6e65de082eca10e9ae23d69405854055bfd21325b7d387b1",
+  "productionBaseline": "/tmp/witcher-audit/route-library-branch-plans-20261009-v1",
+  "sourceTests": {
+    "actualNativeGetterProtectedSessionCases": 14,
+    "mutationControlsRejected": 5,
+    "actualNativeToLogParserPipeline": true,
+    "parserComparisonCases": 16
+  },
+  "independentReviewApproved": true,
+  "chunking": {
+    "wholeFields": true,
+    "UTF16SurrogatePairsNotSplit": true,
+    "maximumFields": 1100,
+    "maximumFieldUnits": 4096,
+    "maximumPayloadUnits": 1048576,
+    "maximumRawLogBytes": 33554432
+  },
+  "exported": [
+    "ordered exact quest/objective pairs",
+    "eleven run preferences",
+    "run/branch names, checkpoint title/note and label schema",
+    "manual initialization/schema/revision and saved NG+ flag",
+    "activity deferrals and visit history",
+    "saved registry-local run/branch IDs, continuity witness and registry revision"
+  ],
+  "excluded": [
+    "native progress/quest status changes",
+    "raw global Library registry/config/archive copies",
+    "unread native save contents"
+  ],
+  "freshRegistryMatchVerified": false,
+  "nativeCompileVerified": false,
+  "nativeRuntimeVerified": false,
+  "nativeLogTransportVerified": false,
+  "diskDurabilityVerified": false,
+  "plannerSaveConfigLockOrProgressMutations": false,
+  "command": "traveler_checkpoint_snapshot(<current protected Begin token>, <new positive request nonce>)",
+  "parseCommand": "python3 compare-snapshots.py parse --log <fresh raw log> --session <Begin token> --request <nonce> --output <new snapshot.json>",
+  "compareCommand": "python3 compare-snapshots.py compare --before <snapshot-before.json> --after <snapshot-after.json> --output <new comparison.json>",
+  "comparisonPolicy": "Exact saved content and order; transient load serial may differ. Equality of memory observations is not by itself disk durability."
+}

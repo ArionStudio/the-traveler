@@ -1,0 +1,8 @@
+{
+    "Name":  "compile-planner-runtime-patch-v7",
+    "ProcessId":  30580,
+    "StartedUtc":  "2026-10-06T23:12:47.5265665Z",
+    "Status":  "exited",
+    "ExitCode":  1,
+    "Arguments":  "compilescripts C:\\WitcherMod\\verification\\native-map-slice-v1\\outputs\\combined-script-depot\\scripts -patch=C:\\WitcherMod\\verification\\native-map-slice-v1\\source\\planner-runtime-blob\\v7-patch -out=C:\\WitcherMod\\verification\\native-map-slice-v1/outputs/planner-runtime-patch-v7/ -agreetoterms -noninteractivecrash -uncookDir C:\\WitcherMod\\verification\\native-map-slice-v1/outputs/combined-script-depot/ -workspaceDir C:\\WitcherMod\\verification\\native-map-slice-v1/workspace/"
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "reviewedAtUtc": "2026-10-09T14:05:25.803277+00:00",
+  "decision": "approved_bounded_source_scope",
+  "scope": "native WS and bounded same-stem JSON sidecar only; cold loader/observation and official WCC/event execution remain separate",
+  "pins": [
+    {
+      "path": "/home/user/projects/private/the-traveler/mod-development/verification/desktop-runner/candidates/persistence-list-ready-v1/traveler_isolated_persistence.ws",
+      "sha256": "235ce98866d44d683e0bd4fd3adef9f2fa1ec49938afc067916c1813f8417063"
+    },
+    {
+      "path": "/home/user/projects/private/the-traveler/mod-development/verification/desktop-runner/candidates/persistence-list-ready-v1/isolated_persistence.py",
+      "sha256": "b881f190244f942926a680ecba3857b3c504669f4d2e59bfe3370f95208463cd"
+    },
+    {
+      "path": "/home/user/projects/private/the-traveler/mod-development/verification/desktop-runner/candidates/persistence-list-ready-v1/test-callbacks.py",
+      "sha256": "4ddef76bf4085dbb5913177fb8f9ae245877b2bbfec1d84388f33280bae32ef0"
+    },
+    {
+      "path": "/home/user/projects/private/the-traveler/mod-development/verification/desktop-runner/candidates/persistence-list-ready-v1/test-broker-files.py",
+      "sha256": "264b1650b08212a0af7a06a1e2349c2b93acb2cf0ede2309ef63456d68dde883"
+    }
+  ],
+  "independentChecks": {
+    "newCallbacks": 18,
+    "adaptedPriorCallbacks": 38,
+    "mutants": 7,
+    "fileAcceptance": 4,
+    "originalIndependentLastWorldRegressionsNowPass": 2
+  },
+  "concreteUnresolvedBlockers": [],
+  "nativeExecutionVerified": false,
+  "diskDurabilityVerified": false,
+  "WindowsActionsPerformed": false
+}

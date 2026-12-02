@@ -1,0 +1,9 @@
+{
+  "private_fallback_only": true,
+  "not_promoted_or_deployed": true,
+  "source_sha256": "2b042396fe1ac1171ef35e71e74210e53f67f35a3dfa06d8a23c05ad6a69a31b",
+  "actual_source_tests": 37,
+  "behavioral_mutations": 6,
+  "native_compile_covers_earlier_source_only": "17e95f70efafe21ceaf4ce009fb3754071b9afbd29d94cdccf4ab38c5d51f7ed",
+  "final_source_requires_fresh_native_compile_before_use": true
+}

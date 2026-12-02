@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "kind": "checklist_not_runner_commands",
+  "state": "pending_windows_authorization",
+  "originalProjectWritesAllowed": false,
+  "personalSaveWritesAllowed": false,
+  "cases": [
+    {
+      "id": "native-build",
+      "expect": "Compile all64 pinned scripts with isolated official WCC, inspect diagnostics; import/read back both exact SWFs."
+    },
+    {
+      "id": "migration",
+      "expect": "Load owned legacy11-preference fixture, nearby default0; persist together1, cold reload exact owned saved bytes, independently compare all captured fields."
+    },
+    {
+      "id": "onboarding",
+      "expect": "First-loaded setup and explicit Start complete once; ordinary restored save does not fabricate a new run; named styles copy preferences only."
+    },
+    {
+      "id": "acquisition",
+      "expect": "Newly revealed active objective offers explicit review; load/restored baseline is not newly revealed; no automatic manual-order mutation."
+    },
+    {
+      "id": "planner-regression",
+      "expect": "Map/list/details/Back/reopen work; native mission tracking unchanged; no reserved map keys stolen; unknown evidence cannot certify routes."
+    },
+    {
+      "id": "source-qr",
+      "expect": "Revealed GUID-matched On Deaths Bed fixture shows exact article metadata and scannable QR; wrong quest has no citation; Back restores body width/scroll/controller focus.",
+      "requiresFixture": "owned save where the reviewed quest is revealed"
+    },
+    {
+      "id": "save-menu",
+      "expect": "Filters preserve original native tags; no selected row means no Load/delete; screenshots clear; C/L2 cloud and stock popups retain priority; notes never count as immutable identity."
+    },
+    {
+      "id": "layout-input",
+      "expect": "Keyboard, mouse and controller interaction; all17 language rendering including Arabic and longer strings; native contrast, clipping, QR phone scan and frame cost."
+    },
+    {
+      "id": "cleanup",
+      "expect": "End owned diagnostics and close owned test processes; verify protected project/personal-save baseline unchanged."
+    }
+  ]
+}

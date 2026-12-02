@@ -1,0 +1,53 @@
+{
+  "kind": "manual-ui-clarity-and-pagekey-collision-candidate-v3",
+  "candidateSHA256": "c2c8fee03266ac3067a7e420fb69aa2c48054beb923bdb8519be46f1c6847183",
+  "sourceSHA256": "1380edddd1a01c41f5ce9ce239f6c752833fb8946c06cc6c06967f53463ed850",
+  "fragmentSHA256": "ea1608e0abba0953dbffcc48d5926c55f91e5df153d04ce7decb8f2c0b1226b0",
+  "composerSHA256": "2dc6511210cdbf13be5e019979f70e99e89b02b092adcd54607de61d494a0571",
+  "testSHA256": "f413ef19e2403138d7df4ed053466c10d8524f9e9987d2d07ac62affe75301cc",
+  "behaviorCases": 28,
+  "mutationControls": 14,
+  "localizationCases": 8,
+  "bytecodeGate": {
+    "schemaVersion": 1,
+    "valid": true,
+    "methodsChecked": 150,
+    "instructionsChecked": 12279,
+    "reachableInstructions": 12278,
+    "exceptionMethods": 0,
+    "exceptionHandlersSupported": true,
+    "exceptionEdgesConservative": true,
+    "typeVerification": false,
+    "nativeRuntimeVerified": false,
+    "failureCount": 0,
+    "failures": [],
+    "artifact": "/tmp/witcher-audit/planner-manual-clarity-v3/panel_worldmap.candidate.swf",
+    "artifactSHA256": "c2c8fee03266ac3067a7e420fb69aa2c48054beb923bdb8519be46f1c6847183",
+    "validatorSourceSHA256": "5a6907979f5ad256c389ff8e57acfa02a49b7d4fa6a6bfc87992f9cd7ec91915",
+    "ffdecJarSHA256": "2e368522ea8ae2b5644851a5dad3ead4053d978b247af3d4a3b1ae152817592d",
+    "ownedClasses": [
+      "TravelerJournalBrowser",
+      "TravelerManualSelection"
+    ],
+    "ownedMapPrefixes": [
+      "wm",
+      "wj",
+      "wp",
+      "ConfigureTravelerJournalBrowser",
+      "RefreshTravelerJournalBrowser"
+    ]
+  },
+  "assetAudit": "OnlyMapMenuABCChanged=1 SupportABCByteIdentical=true NativeAssetTagsByteIdentical=852",
+  "nativeInputChange": {
+    "up": "COMMA188",
+    "down": "PERIOD190",
+    "gamepad": "unchangedL3R3",
+    "stockPageKeyBindingSource": "/tmp/witcher-feasibility-current/ground-route-full-imports/scripts/game/localizedContent.ws:877"
+  },
+  "localizationCandidate": "/tmp/witcher-audit/manual-selection-clarity-localization-v2/LocalEditorStringDataBaseW3_UTF8_mod.db",
+  "localizationCandidateSHA256": "c4f8ab6f7642faba584da007a94c320126135c97bd4418950e8f180d5e6a7ffa",
+  "nativeRuntimeVerified": false,
+  "nativeInputCollisionResolved": false,
+  "liveFilesChanged": false,
+  "review": "preview_context independently approved ea1608 keydelta and re-ran28cases+14mutants; prior clarity ce7c reviewed; nativevisual/keycollisiontrial still pending"
+}

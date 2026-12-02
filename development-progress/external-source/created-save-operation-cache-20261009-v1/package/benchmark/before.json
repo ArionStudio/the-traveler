@@ -1,0 +1,16 @@
+{
+  "label": "before",
+  "package": "/tmp/witcher-audit/created-save-chain-20261009-v4",
+  "seconds": [
+    81.8411709369393,
+    84.3516052979976,
+    81.90425009897444
+  ],
+  "target": [
+    "C:/Users/user/Documents/TheTraveler-Verification-568ae3db125749a98cd6387147e5eaf9/gamesaves/ManualSave_11eed1_7ea4a000_3f37cba.sav",
+    "ManualSave_11eed1_7ea4a000_3f37cba.sav"
+  ],
+  "contextBytes": 115873943,
+  "nativeCalls": 0,
+  "scope": "pure guarded local load_target refresh=False over exact copied actual cold58 context/session/attachment"
+}

@@ -1,0 +1,136 @@
+{
+  "schemaVersion": 1,
+  "createdAtUtc": "2026-10-08T08:47:20.730178+00:00",
+  "purpose": "Bounded candidate policy explicitly connected to native journal/manual-list/checkpoint pipeline, not a route geometry engine.",
+  "sources": [
+    {
+      "path": "mod-development/native-ui-probe/source/TravelerRouteEligibility.as",
+      "sha256": "c8d9408a9aa1c98fd2f1dd556376dee4eb4ca51809d35a9026c9aa175687bde3"
+    },
+    {
+      "path": "mod-development/native-ui-probe/source/TravelerRouteCandidateAdapter.as",
+      "sha256": "10cce632be3fb05a6cefdd99afa1e3578d28c67ea33d816231213e77e2d35499"
+    },
+    {
+      "path": "mod-development/native-ui-probe/source/PlannerRouteCandidates.as.inc",
+      "sha256": "06c97bb49182d039694cb33b54bda22b0574f0cc0be5839cd7ca9fe9ebcdf146"
+    },
+    {
+      "path": "mod-development/native-ui-probe/source/planner_route_policy.ws",
+      "sha256": "11f6cf6fc9ff3bbcd348ca0e0c9d26c7c10856ef8e9bbaf6cac528c0424728f8"
+    },
+    {
+      "path": "mod-development/native-ui-probe/test-route-candidates.py",
+      "sha256": "5e7438098675805f0db74f6f6e94c53c1146114324cec16ad02783b96042af89"
+    },
+    {
+      "path": "mod-development/native-ui-probe/test-route-policy-glue.py",
+      "sha256": "0e350187bfd38c88899b4e81096d7d37a0480345d1c0e94c5f450b59a5f9436f"
+    },
+    {
+      "path": "mod-development/native-ui-probe/compose-route-candidates.py",
+      "sha256": "d9cda8741bb76af717ccb9eadeaff2268ee8800a89955cc1e79c18ef5384bfa9"
+    },
+    {
+      "path": "mod-development/verification/probes/traveler_route_policy_probe.ws",
+      "sha256": "70fc10401ad3f6e91054aa48181020f9ac88b597586c80800008a40c7afd3461"
+    }
+  ],
+  "tests": {
+    "actualASPolicyCases": 23,
+    "actualNativeSourceToManualASPolicyPipelines": 1,
+    "policyMutationControls": 7,
+    "actualASDriverCases": 13,
+    "actualWSHandshakeAndProbeScenarios": 11,
+    "driverMutationControls": 5,
+    "passed": true,
+    "nativeAPIsMocked": true
+  },
+  "candidate": {
+    "path": "/mnt/data/user/agent-state/the-traveler/route-candidates-20261008-v1/panel_worldmap.candidate.swf",
+    "sha256": "6c0e38f4a3de81d2da2a013032b9668f9bc2b348550bf13abaa449c5a1a5fff6",
+    "composedMapMenuSHA256": "d2a1dbe70755053874301cf3476cfb8d3e8a2b2df011997574e4e9996e4a3a29",
+    "ffdecCompileExit": 0,
+    "bytecodeGate": {
+      "schemaVersion": 1,
+      "valid": true,
+      "methodsChecked": 190,
+      "instructionsChecked": 16601,
+      "reachableInstructions": 16600,
+      "exceptionMethods": 0,
+      "exceptionHandlersSupported": true,
+      "exceptionEdgesConservative": true,
+      "typeVerification": false,
+      "nativeRuntimeVerified": false,
+      "failureCount": 0,
+      "failures": [],
+      "artifact": "/tmp/traveler-route-policy-map-v4/panel_worldmap.candidate.swf",
+      "artifactSHA256": "6c0e38f4a3de81d2da2a013032b9668f9bc2b348550bf13abaa449c5a1a5fff6",
+      "validatorSourceSHA256": "5a6907979f5ad256c389ff8e57acfa02a49b7d4fa6a6bfc87992f9cd7ec91915",
+      "ffdecJarSHA256": "2e368522ea8ae2b5644851a5dad3ead4053d978b247af3d4a3b1ae152817592d",
+      "ownedClasses": [
+        "TravelerJournalBrowser",
+        "TravelerManualSelection",
+        "TravelerRouteEligibility",
+        "TravelerRouteCandidateAdapter"
+      ],
+      "ownedMapPrefixes": [
+        "wm",
+        "wj",
+        "wp",
+        "rp",
+        "ConfigureTraveler",
+        "RequestTravelerRouteCandidate",
+        "GetTravelerRouteCandidate"
+      ]
+    },
+    "assetReadback": {
+      "valid": true,
+      "nativeNonABCTagsByteIdentical": 852,
+      "browserManualSupportABCByteIdentical": true,
+      "oneEachOwnedFourClassesAndMapMenu": true,
+      "nativeRuntimeVerified": false
+    }
+  },
+  "nativeCarrierCompilation": {
+    "status": "official_WCC_complete_package_pass",
+    "receiptPath": "/mnt/data/user/agent-state/the-traveler/checkpoint-integration-20261008-v5/compile-checkpoint-integration-v5-receipt.json",
+    "receiptSHA256": "40fc4314a285ce313244eae63aba5d8095f93926ed3ff20fbb15b93532f2f273",
+    "sourceManifestPath": "/mnt/data/user/agent-state/the-traveler/checkpoint-integration-20261008-v5/compile-source-hashes.json",
+    "sourceManifestSHA256": "52f4d9fd2c6af1d07499d02c8b1b2cfcffa3603750f15493cc5200bbf6f10a38",
+    "compiledCarrierSHA256": "11f6cf6fc9ff3bbcd348ca0e0c9d26c7c10856ef8e9bbaf6cac528c0424728f8",
+    "compiledProbeSHA256": "70fc10401ad3f6e91054aa48181020f9ac88b597586c80800008a40c7afd3461",
+    "generatedCodeNodes": 23732,
+    "scriptErrorLines": 0,
+    "compilerAssertionLines": 133,
+    "assertionCaveat": "Native compiler emits baseline scriptCompiledCode.cpp assertions; exit0/blob success is not a zero-warning/runtime claim.",
+    "blobSHA256": "04427f7b02f99037a9d2d1a81e58caa02cbe40599f72e12bc352114c8e806a0b",
+    "nativeRuntimeVerified": false,
+    "ownRemoteActions": false
+  },
+  "independentReviews": {
+    "eligibilityAndAdapter": "journal_adapter approved c8d9408a/10cce632",
+    "cancellationReentry": "ui_data_review independently 13AS+5WS+5mutations passed on7f3fcd8a, final06c differs only bounded row-count receipt",
+    "checkpointFinal": "ce523813 independently31cases+9mutation controls passed; native identity fence after Facts reviewed, serializer mocked"
+  },
+  "limits": [
+    "This is policy/candidate projection; optimized=false, canNavigate=false, ground_verified=false.",
+    "No source-backed metadata is fabricated: native bridge projection provides empty verified dependency/activity-level evidence, so eligibility remains unknown rather than certified.",
+    "Candidate data covers native acquired/revealed objectives, not the full authored catalogue.",
+    "Checkpoint loadSerial is transient load generation, not a playthrough identity.",
+    "Saved checkpoint serialization and actual native policy/input-parity acceptance remain pending.",
+    "Structural bytecode verification is not AVM2 type or runtime proof.",
+    "Private candidate only; no live resources or Windows state changed by this child."
+  ],
+  "nativeRuntimeVerified": false,
+  "liveResourcesChanged": false,
+  "nativeRuntimeSliceEvidence": {
+    "path": "/mnt/data/user/agent-state/the-traveler/route-candidates-20261008-v1/native-checkpoint-policy-cycle22.json",
+    "knownProjectionRows": 8,
+    "selectedProjectionRows": 2,
+    "inMemoryCheckpointVerified": true,
+    "diskDurabilityVerified": false,
+    "sameStackFlashWarningObserved": true,
+    "frameDeferredRepairNativeRetestPending": true
+  }
+}

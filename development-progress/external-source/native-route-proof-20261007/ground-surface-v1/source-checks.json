@@ -1,0 +1,118 @@
+{
+  "kind": "ground-surface-source-and-control-flow-audit-v1",
+  "probe": "mod-development/verification/probes/traveler_ground_surface.ws",
+  "probeSHA256": "cc29cc04f2dbee5eb575ff37197df12ca214b6499e831142de8169f7c7a1211e",
+  "nativeDeclarations": [
+    {
+      "file": "scripts/engine/game.ws",
+      "symbol": "GetWorld",
+      "line": 155,
+      "sha256": "bd08072a0d58b33cde9ee67d32193491989a4a4becaaa3988868e69262137af4"
+    },
+    {
+      "file": "scripts/engine/game.ws",
+      "symbol": "GetEngineTimeAsSeconds",
+      "line": 58,
+      "sha256": "bd08072a0d58b33cde9ee67d32193491989a4a4becaaa3988868e69262137af4"
+    },
+    {
+      "file": "scripts/engine/world.ws",
+      "symbol": "GetDepotPath",
+      "line": 80,
+      "sha256": "543a33b221ede62447c90d2db2a6e818dc56f7b83d3b3c77fd1d2340f9fc133c"
+    },
+    {
+      "file": "scripts/engine/node.ws",
+      "symbol": "GetWorldPosition",
+      "line": 24,
+      "sha256": "ff72fe14c92add35d54442caa71fd5ffe5823f92156e048b3b20c63fa153b659"
+    },
+    {
+      "file": "scripts/engine/world.ws",
+      "symbol": "NavigationComputeZ",
+      "line": 74,
+      "sha256": "543a33b221ede62447c90d2db2a6e818dc56f7b83d3b3c77fd1d2340f9fc133c"
+    },
+    {
+      "file": "scripts/engine/world.ws",
+      "symbol": "NavigationCircleTest",
+      "line": 47,
+      "sha256": "543a33b221ede62447c90d2db2a6e818dc56f7b83d3b3c77fd1d2340f9fc133c"
+    },
+    {
+      "file": "scripts/engine/world.ws",
+      "symbol": "NavigationLineTest",
+      "line": 43,
+      "sha256": "543a33b221ede62447c90d2db2a6e818dc56f7b83d3b3c77fd1d2340f9fc133c"
+    },
+    {
+      "file": "scripts/core/math.ws",
+      "symbol": "AbsF",
+      "line": 97,
+      "sha256": "e4c280fb193cc1e8c3f25f332b611d55c33bbec39535661cdc607accaf63920b"
+    },
+    {
+      "file": "scripts/core/misc.ws",
+      "symbol": "LogChannel",
+      "line": 9,
+      "sha256": "60273aebc25f572f26318102e146cdd80cc086504d2e16a9c66d5d04b71d82f3"
+    }
+  ],
+  "sourceControlFlowExecutedWithMocks": true,
+  "behaviorChecksPassed": 35,
+  "behaviorChecks": [
+    "no game",
+    "no player",
+    "no world",
+    "invalid origin X nan",
+    "invalid origin X inf",
+    "invalid origin X -inf",
+    "invalid origin X 1000001.0",
+    "invalid origin Y nan",
+    "invalid origin Y inf",
+    "invalid origin Y -inf",
+    "invalid origin Y 1000001.0",
+    "invalid origin Z nan",
+    "invalid origin Z inf",
+    "invalid origin Z -inf",
+    "invalid origin Z 1000001.0",
+    "nine fixed samples and 26 bounded native calls with original band and native Z",
+    "center stops: z_unavailable (False, nan)",
+    "center stops: invalid_native_z (True, nan)",
+    "center stops: invalid_native_z (True, inf)",
+    "center stops: invalid_native_z (True, 8.9)",
+    "center stops: invalid_native_z (True, 11.1)",
+    "blocked center circle stops before any line",
+    "unavailable or invalid non-center nodes never fabricate circle/line; later samples continue",
+    "bridge/lower floor is not projected into valid center links",
+    "inclusive original Z boundary 9.0",
+    "inclusive original Z boundary 11.0",
+    "time budget stops after native z",
+    "time budget stops after native circle",
+    "time budget stops after native line",
+    "time budget prevents native before_z",
+    "time budget prevents native before_circle",
+    "time budget prevents native before_line",
+    "invalid/backwards engine clock nan",
+    "invalid/backwards engine clock inf",
+    "invalid/backwards engine clock 9.0"
+  ],
+  "sampleCap": 9,
+  "nativeCallCaps": {
+    "ComputeZ": 9,
+    "CircleTest": 9,
+    "LineTest": 8,
+    "total": 26
+  },
+  "elapsedBudgetSeconds": 0.025,
+  "sourceAuditPassed": true,
+  "compileVerified": false,
+  "runtimeVerified": false,
+  "groundRouteVerified": false,
+  "limitations": [
+    "Mock source execution is not REDkit VM execution.",
+    "The elapsed-time guard cannot preempt an individual synchronous native call.",
+    "Engine-time progression while paused must be checked in native runtime.",
+    "Valid local Z/circle/segment diagnostics do not prove complete routes or floor identity."
+  ]
+}

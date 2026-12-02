@@ -1,0 +1,60 @@
+{
+  "foreground": 1251488,
+  "windows": [
+    {
+      "hwnd": 1251488,
+      "pid": 12368,
+      "startedUtc": "2026-10-09T14:27:03.6986188Z",
+      "title": "Closing the game...",
+      "enabled": true,
+      "minimized": false,
+      "rect": [
+        755,
+        1808,
+        1404,
+        1973
+      ]
+    },
+    {
+      "hwnd": 1053594,
+      "pid": 12368,
+      "startedUtc": "2026-10-09T14:27:03.6986188Z",
+      "title": "traveler_automation - The Witcher 3 REDkit - Build  (D3D12) 5.0.1044630  (Oct  1 2026)",
+      "enabled": true,
+      "minimized": false,
+      "rect": [
+        20,
+        40,
+        1620,
+        1040
+      ]
+    },
+    {
+      "hwnd": 987672,
+      "pid": 12368,
+      "startedUtc": "2026-10-09T14:27:03.6986188Z",
+      "title": "Asset Browser",
+      "enabled": true,
+      "minimized": false,
+      "rect": [
+        100,
+        279,
+        1186,
+        1085
+      ]
+    }
+  ],
+  "id": "43cccaea9a5a45959feabe2c6abaf0ae",
+  "ok": true,
+  "elapsedMs": 133.3869,
+  "workerPid": 17788,
+  "editorProcesses": [
+    {
+      "pid": 12368,
+      "startedUtc": "2026-10-09T14:27:03.6986188Z",
+      "session": 1
+    }
+  ],
+  "session": 1,
+  "clientElapsedMs": 454.62491700891405
+}

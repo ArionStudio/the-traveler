@@ -1,0 +1,3480 @@
+{
+  "format": "witcher-planner-structural-audit-v1",
+  "atUtc": "2026-10-06T11:57:51.526150+00:00",
+  "sources": [
+    {
+      "path": "/home/user/Desktop/Witcher3-Velen/app/src/world.json",
+      "sha256": "7365473d4865067400c24ca0d403f6a8ed64507af43397bd9d0a309d13cf6ed8"
+    },
+    {
+      "path": "/home/user/Desktop/Witcher3-Velen/app/src/save-choice-rules.json",
+      "sha256": "c0c3131dae67c2ac047f014eb2c50f345edf658d27963573303f1a70daaca2b9"
+    },
+    {
+      "path": "/tmp/witcher-world/journals.json",
+      "sha256": "ba6ab4463dcf4e671659c1c16147308dea665df19ddb1028cd97c36c719a5228"
+    },
+    {
+      "path": "/home/user/Desktop/Witcher3-Velen/mod-development/verification/audit-planner-data.py",
+      "sha256": "f5f487c9776cc861ffc9cc7ae34acc49198d0fd8ffe74352734b8e521f19b2d8"
+    }
+  ],
+  "scope": "Existing planner catalogue and cached native journal index; current native build and complete game coverage are not proven.",
+  "counts": {
+    "quests": 452,
+    "decisions": 60,
+    "options": 132,
+    "rules": 83,
+    "uniqueRuleGuids": 93,
+    "nativeReferenceClasses": {
+      "CJournalQuestDescriptionEntry": 86,
+      "CJournalQuestObjective": 8,
+      "CJournalQuest": 3
+    },
+    "rulesNeedingQuestActivationTest": 11,
+    "sharedGuids": 4,
+    "questsWithDeadlines": 55,
+    "deadlineRules": 58,
+    "effects": 79,
+    "optionsWithEffects": 51
+  },
+  "referenceErrors": [],
+  "rules": [
+    {
+      "decisionId": "arsonist",
+      "optionId": "escort",
+      "references": [
+        {
+          "guid": "86d534274ede7f1bb99ad28f7a31bf98",
+          "field": "journalAny",
+          "class": "CJournalQuestDescriptionEntry",
+          "file": "gameplay\\journal\\quests\\mq0005dwarfsmith.journal",
+          "entry": "MQ0005 Ending Brought Arsonist",
+          "nativeIndex": 7
+        },
+        {
+          "guid": "eb19307548cfb3a74a0b3fae3c7872f4",
+          "field": "successAny",
+          "class": "CJournalQuestObjective",
+          "file": "gameplay\\journal\\quests\\mq0005dwarfsmith.journal",
+          "entry": "Escort arsonist to dwarf",
+          "nativeIndex": 36
+        }
+      ],
+      "requiresQuestActivationTest": true,
+      "semanticsValidated": false
+    },
+    {
+      "decisionId": "cargo-truth",
+      "optionId": "return",
+      "references": [
+        {
+          "guid": "389494824a0cd3e74a1be1ad6ac05f4d",
+          "field": "journalAny",
+          "class": "CJournalQuestDescriptionEntry",
+          "file": "gameplay\\journal\\quests\\mq0002thefield.journal",
+          "entry": "MQ0002 Scam Succeeded",
+          "nativeIndex": 5
+        }
+      ],
+      "requiresQuestActivationTest": false,
+      "semanticsValidated": false
+    },
+    {
+      "decisionId": "cargo-truth",
+      "optionId": "accuse",
+      "references": [
+        {
+          "guid": "04731a43492fc270a6fa8b8f40a3d52d",
+          "field": "journalAny",
+          "class": "CJournalQuestDescriptionEntry",
+          "file": "gameplay\\journal\\quests\\mq0002thefield.journal",
+          "entry": "MQ0002 Scam Failed",
+          "nativeIndex": 6
+        },
+        {
+          "guid": "0a817f114a9e85b0f64c7e9a3ba4cc1f",
+          "field": "successAny",
+          "class": "CJournalQuestObjective",
+          "file": "gameplay\\journal\\quests\\mq0002thefield.journal",
+          "entry": "Chase down the merchant",
+          "nativeIndex": 26
+        }
+      ],
+      "requiresQuestActivationTest": true,
+      "semanticsValidated": false
+    },
+    {
+      "decisionId": "cargo-captive",
+      "optionId": "free",
+      "references": [
+        {
+          "guid": "defa795048a156ed8d11c0a07a283ab8",
+          "field": "journalAny",
+          "class": "CJournalQuestDescriptionEntry",
+          "file": "gameplay\\journal\\quests\\mq0002thefield.journal",
+          "entry": "MQ0002 Ending Struck a Deal",
+          "nativeIndex": 7
+        }
+      ],
+      "requiresQuestActivationTest": false,
+      "semanticsValidated": false
+    },
+    {
+      "decisionId": "cargo-captive",
+      "optionId": "keep-herbs",
+      "references": [
+        {
+          "guid": "70b5a98646d43f0e9a302dbfff47269f",
+          "field": "journalAny",
+          "class": "CJournalQuestDescriptionEntry",
+          "file": "gameplay\\journal\\quests\\mq0002thefield.journal",
+          "entry": "MQ0002 Ending Took All",
+          "nativeIndex": 8
+        }
+      ],
+      "requiresQuestActivationTest": false,
+      "semanticsValidated": false
+    },
+    {
+      "decisionId": "cargo-captive",
+      "optionId": "hand-over",
+      "references": [
+        {
+          "guid": "8612e605400492c75eedd280de4e9a9c",
+          "field": "journalAny",
+          "class": "CJournalQuestDescriptionEntry",
+          "file": "gameplay\\journal\\quests\\mq0002thefield.journal",
+          "entry": "MQ0002 Ending To Nilfgaardians",
+          "nativeIndex": 9
+        }
+      ],
+      "requiresQuestActivationTest": false,
+      "semanticsValidated": false
+    },
+    {
+      "decisionId": "keira",
+      "optionId": "fight",
+      "references": [
+        {
+          "guid": "9547127446f19021e77356af0ed9d2b6",
+          "field": "journalAny",
+          "class": "CJournalQuestDescriptionEntry",
+          "file": "gameplay\\journal\\quests\\q109wrapup.journal",
+          "entry": "Q109 Ending Keira Died",
+          "nativeIndex": 12
+        }
+      ],
+      "requiresQuestActivationTest": false,
+      "semanticsValidated": false
+    },
+    {
+      "decisionId": "keira",
+      "optionId": "radovid",
+      "references": [
+        {
+          "guid": "16a96683461c87a81f50288795a295b0",
+          "field": "journalAny",
+          "class": "CJournalQuestDescriptionEntry",
+          "file": "gameplay\\journal\\quests\\q109wrapup.journal",
+          "entry": "Q109 Ending Keira Left | Outcome",
+          "nativeIndex": 14
+        }
+      ],
+      "requiresQuestActivationTest": false,
+      "semanticsValidated": false
+    },
+    {
+      "decisionId": "keira",
+      "optionId": "kaer-morhen",
+      "references": [
+        {
+          "guid": "37de0178436aab7ab7e5fe8133076913",
+          "field": "journalAny",
+          "class": "CJournalQuestDescriptionEntry",
+          "file": "gameplay\\journal\\quests\\q109wrapup.journal",
+          "entry": "Q109 Ending Keira Left for Kaer Morhen",
+          "nativeIndex": 15
+        }
+      ],
+      "requiresQuestActivationTest": false,
+      "semanticsValidated": false
+    },
+    {
+      "decisionId": "anabelle",
+      "optionId": "bones",
+      "references": [
+        {
+          "guid": "8f16b3ff4537fa02e8f5a995ede307bc",
+          "field": "journalAny",
+          "class": "CJournalQuestDescriptionEntry",
+          "file": "gameplay\\journal\\quests\\q106tower.journal",
+          "entry": "Q106 Ending Morowa Free",
+          "nativeIndex": 49
+        }
+      ],
+      "requiresQuestActivationTest": false,
+      "semanticsValidated": false
+    },
+    {
+      "decisionId": "anabelle",
+      "optionId": "doubt",
+      "references": [
+        {
+          "guid": "32f48b89425eb27a6142488842200afc",
+          "field": "journalAny",
+          "class": "CJournalQuestDescriptionEntry",
+          "file": "gameplay\\journal\\quests\\q106tower.journal",
+          "entry": "Q106 Ending Lovers Together",
+          "nativeIndex": 50
+        }
+      ],
+      "requiresQuestActivationTest": false,
+      "semanticsValidated": false
+    },
+    {
+      "decisionId": "anna-doll",
+      "optionId": "wrong",
+      "references": [
+        {
+          "guid": "54ce13014308c6f431b33c95c6ed7e3a",
+          "field": "journalAny",
+          "class": "CJournalQuestDescriptionEntry",
+          "file": "gameplay\\journal\\quests\\q107swamps.journal",
+          "entry": "Q107 Uncurse failed",
+          "nativeIndex": 7
+        }
+      ],
+      "requiresQuestActivationTest": false,
+      "semanticsValidated": false
+    },
+    {
+      "decisionId": "anna-doll",
+      "optionId": "flower",
+      "references": [
+        {
+          "guid": "bc2b37d548bb6e867fadc9b1ca0154ff",
+          "field": "journalAny",
+          "class": "CJournalQuestDescriptionEntry",
+          "file": "gameplay\\journal\\quests\\q107swamps.journal",
+          "entry": "Q107 Uncurse success",
+          "nativeIndex": 8
+        }
+      ],
+      "requiresQuestActivationTest": false,
+      "semanticsValidated": false
+    },
+    {
+      "decisionId": "vivienne-cure",
+      "optionId": "transfer",
+      "references": [
+        {
+          "guid": "15c3555f4c823924bc537b84a820a6aa",
+          "field": "journalAny",
+          "class": "CJournalQuestDescriptionEntry",
+          "file": "dlc\\bob\\journal\\quests\\sq701tournament.journal",
+          "entry": "Mirror",
+          "nativeIndex": 148
+        },
+        {
+          "guid": "13f609574ea94cde1e9be682da0d9503",
+          "field": "journalAny",
+          "class": "CJournalQuestDescriptionEntry",
+          "file": "dlc\\bob\\journal\\quests\\sq701tournament.journal",
+          "entry": "Mirror Epilogue",
+          "nativeIndex": 150
+        }
+      ],
+      "requiresQuestActivationTest": false,
+      "semanticsValidated": false
+    },
+    {
+      "decisionId": "vivienne-cure",
+      "optionId": "egg",
+      "references": [
+        {
+          "guid": "e7a15f544029248bceddc6b009cace78",
+          "field": "journalAny",
+          "class": "CJournalQuestDescriptionEntry",
+          "file": "dlc\\bob\\journal\\quests\\sq701tournament.journal",
+          "entry": "Egg",
+          "nativeIndex": 149
+        }
+      ],
+      "requiresQuestActivationTest": false,
+      "semanticsValidated": false
+    },
+    {
+      "decisionId": "botchling",
+      "optionId": "lubberkin",
+      "references": [
+        {
+          "guid": "b156cef1451771d93bbf328e157e22e7",
+          "field": "journalAny",
+          "class": "CJournalQuestDescriptionEntry",
+          "file": "gameplay\\journal\\quests\\family.journal",
+          "entry": "Q103 After buring poroniec",
+          "nativeIndex": 97
+        }
+      ],
+      "requiresQuestActivationTest": false,
+      "semanticsValidated": false
+    },
+    {
+      "decisionId": "botchling",
+      "optionId": "kill",
+      "references": [
+        {
+          "guid": "2faf12614e400307daf65f972eaa8b11",
+          "field": "journalAny",
+          "class": "CJournalQuestDescriptionEntry",
+          "file": "gameplay\\journal\\quests\\family.journal",
+          "entry": "Q103 After kiling poroniec",
+          "nativeIndex": 98
+        }
+      ],
+      "requiresQuestActivationTest": false,
+      "semanticsValidated": false
+    },
+    {
+      "decisionId": "iris-rose",
+      "optionId": "take",
+      "references": [
+        {
+          "guid": "ab6692044bb8f6efd5fa9cbc7e125bae",
+          "field": "journalAny",
+          "class": "CJournalQuestDescriptionEntry",
+          "file": "dlc\\ep1\\journal\\quests\\q604mansion.journal",
+          "entry": "End flower",
+          "nativeIndex": 5
+        }
+      ],
+      "requiresQuestActivationTest": false,
+      "semanticsValidated": false
+    },
+    {
+      "decisionId": "iris-rose",
+      "optionId": "leave",
+      "references": [
+        {
+          "guid": "47b2403a461eec5c69cb548a940b206e",
+          "field": "journalAny",
+          "class": "CJournalQuestDescriptionEntry",
+          "file": "dlc\\ep1\\journal\\quests\\q604mansion.journal",
+          "entry": "End painting",
+          "nativeIndex": 6
+        }
+      ],
+      "requiresQuestActivationTest": false,
+      "semanticsValidated": false
+    },
+    {
+      "decisionId": "olgierd",
+      "optionId": "save",
+      "references": [
+        {
+          "guid": "e6faef834941c681b37144b1bd65ec0e",
+          "field": "journalAny",
+          "class": "CJournalQuestDescriptionEntry",
+          "file": "dlc\\ep1\\journal\\quests\\q605finale.journal",
+          "entry": "quest ended - Olgierd saved",
+          "nativeIndex": 6
+        }
+      ],
+      "requiresQuestActivationTest": false,
+      "semanticsValidated": false
+    },
+    {
+      "decisionId": "olgierd",
+      "optionId": "claim",
+      "references": [
+        {
+          "guid": "11e6b6394e86c22906beba9ced3255a8",
+          "field": "journalAny",
+          "class": "CJournalQuestDescriptionEntry",
+          "file": "dlc\\ep1\\journal\\quests\\q605finale.journal",
+          "entry": "quest ended - Olgierd dead",
+          "nativeIndex": 7
+        }
+      ],
+      "requiresQuestActivationTest": false,
+      "semanticsValidated": false
+    },
+    {
+      "decisionId": "north-ruler",
+      "optionId": "defend",
+      "references": [
+        {
+          "guid": "b12cd3584b83eb963f00b29eb1a2a781",
+          "field": "journalAny",
+          "class": "CJournalQuestDescriptionEntry",
+          "file": "gameplay\\journal\\quests\\mq3035_emhyr.journal",
+          "entry": "mq3035_roche_alive",
+          "nativeIndex": 6
+        }
+      ],
+      "requiresQuestActivationTest": false,
+      "semanticsValidated": false
+    },
+    {
+      "decisionId": "north-ruler",
+      "optionId": "leave",
+      "references": [
+        {
+          "guid": "266ad7ca44bfb61989dab7b31ed7308a",
+          "field": "journalAny",
+          "class": "CJournalQuestDescriptionEntry",
+          "file": "gameplay\\journal\\quests\\mq3035_emhyr.journal",
+          "entry": "mq3035_roche_dead",
+          "nativeIndex": 5
+        }
+      ],
+      "requiresQuestActivationTest": false,
+      "semanticsValidated": false
+    },
+    {
+      "decisionId": "wight",
+      "optionId": "lift",
+      "references": [
+        {
+          "guid": "3a2029104281f9bfdf5ba3af4e40e598",
+          "field": "journalAny",
+          "class": "CJournalQuestDescriptionEntry",
+          "file": "dlc\\bob\\journal\\quests\\q702hunt.journal",
+          "entry": "Q702 Wight curse lifted",
+          "nativeIndex": 8
+        }
+      ],
+      "requiresQuestActivationTest": false,
+      "semanticsValidated": false
+    },
+    {
+      "decisionId": "wight-spoons",
+      "optionId": "no-spoons",
+      "references": [
+        {
+          "guid": "3a2029104281f9bfdf5ba3af4e40e598",
+          "field": "journalAny",
+          "class": "CJournalQuestDescriptionEntry",
+          "file": "dlc\\bob\\journal\\quests\\q702hunt.journal",
+          "entry": "Q702 Wight curse lifted",
+          "nativeIndex": 8
+        }
+      ],
+      "requiresQuestActivationTest": false,
+      "semanticsValidated": false
+    },
+    {
+      "decisionId": "triss-romance",
+      "optionId": "love",
+      "references": [
+        {
+          "guid": "65f21aea4fa8809d70bbac8d91042be3",
+          "field": "journalAny",
+          "class": "CJournalQuestDescriptionEntry",
+          "file": "gameplay\\journal\\quests\\q309mages.journal",
+          "entry": "Q309 Ending Triss Stayed",
+          "nativeIndex": 7
+        }
+      ],
+      "requiresQuestActivationTest": false,
+      "semanticsValidated": false
+    },
+    {
+      "decisionId": "skellige-ruler",
+      "optionId": "cerys",
+      "references": [
+        {
+          "guid": "e829b08048a282388de34aa00201604b",
+          "field": "journalAny",
+          "class": "CJournalQuestDescriptionEntry",
+          "file": "gameplay\\journal\\quests\\q206berserkers.journal",
+          "entry": "Q206 Ending - Bran Killed",
+          "nativeIndex": 35
+        }
+      ],
+      "requiresQuestActivationTest": false,
+      "semanticsValidated": false
+    },
+    {
+      "decisionId": "skellige-ruler",
+      "optionId": "hjalmar",
+      "references": [
+        {
+          "guid": "830e2ab34a6a637202a89b97ccd470a9",
+          "field": "journalAny",
+          "class": "CJournalQuestDescriptionEntry",
+          "file": "gameplay\\journal\\quests\\q206berserkers.journal",
+          "entry": "Q206 Ending - Vildkaarls Defeated",
+          "nativeIndex": 36
+        }
+      ],
+      "requiresQuestActivationTest": false,
+      "semanticsValidated": false
+    },
+    {
+      "decisionId": "skellige-ruler",
+      "optionId": "neither",
+      "references": [
+        {
+          "guid": "088c46b04a58907160e66bbafb53f5ae",
+          "field": "journalAny",
+          "class": "CJournalQuestDescriptionEntry",
+          "file": "gameplay\\journal\\quests\\q206berserkers.journal",
+          "entry": "Q206 Fail - Geralt left after massacre",
+          "nativeIndex": 38
+        }
+      ],
+      "requiresQuestActivationTest": false,
+      "semanticsValidated": false
+    },
+    {
+      "decisionId": "rhosyn",
+      "optionId": "help",
+      "references": [
+        {
+          "guid": "9e9a6fa2463ea0d3c2bf5db143632523",
+          "field": "journalAny",
+          "class": "CJournalQuestDescriptionEntry",
+          "file": "gameplay\\journal\\quests\\mq0001battlefieldmother.journal",
+          "entry": "MQ0001 Ending Brought Nilfgaardian",
+          "nativeIndex": 9
+        }
+      ],
+      "requiresQuestActivationTest": false,
+      "semanticsValidated": false
+    },
+    {
+      "decisionId": "rhosyn",
+      "optionId": "refuse",
+      "references": [
+        {
+          "guid": "5da52006433f244df5babfb7e952c053",
+          "field": "journalAny",
+          "class": "CJournalQuestDescriptionEntry",
+          "file": "gameplay\\journal\\quests\\mq0001battlefieldmother.journal",
+          "entry": "MQ0001 Ending Left Nilfgaardian",
+          "nativeIndex": 8
+        }
+      ],
+      "requiresQuestActivationTest": false,
+      "semanticsValidated": false
+    },
+    {
+      "decisionId": "letho-ruse",
+      "optionId": "wait",
+      "references": [
+        {
+          "guid": "7b79984b4cb87b8b41ba1b8928716c2d",
+          "field": "journalAny",
+          "class": "CJournalQuestDescriptionEntry",
+          "file": "gameplay\\journal\\quests\\sq102letho.journal",
+          "entry": "SQ102 L Ending Assassins Left",
+          "nativeIndex": 5
+        }
+      ],
+      "requiresQuestActivationTest": false,
+      "semanticsValidated": false
+    },
+    {
+      "decisionId": "letho-ruse",
+      "optionId": "attack",
+      "references": [
+        {
+          "guid": "771ac76745cda275291927b895708fd7",
+          "field": "journalAny",
+          "class": "CJournalQuestDescriptionEntry",
+          "file": "gameplay\\journal\\quests\\sq102letho.journal",
+          "entry": "SQ102 L Ending Assassins Dead",
+          "nativeIndex": 6
+        }
+      ],
+      "requiresQuestActivationTest": false,
+      "semanticsValidated": false
+    },
+    {
+      "decisionId": "letho-ally",
+      "optionId": "invite",
+      "references": [
+        {
+          "guid": "52b7ddb1482a04b865fbc4b0b35ba56f",
+          "field": "journalAny",
+          "class": "CJournalQuestDescriptionEntry",
+          "file": "gameplay\\journal\\quests\\sq102letho.journal",
+          "entry": "SQ102 L To Kaer Morhen",
+          "nativeIndex": 7
+        }
+      ],
+      "requiresQuestActivationTest": false,
+      "semanticsValidated": false
+    },
+    {
+      "decisionId": "allgod",
+      "optionId": "kill",
+      "references": [
+        {
+          "guid": "844e108b4142c0888c9dddacf3febd49",
+          "field": "journalAny",
+          "class": "CJournalQuestDescriptionEntry",
+          "file": "gameplay\\journal\\quests\\mq1057fugas.journal",
+          "entry": "Fugas Killed",
+          "nativeIndex": 6
+        }
+      ],
+      "requiresQuestActivationTest": false,
+      "semanticsValidated": false
+    },
+    {
+      "decisionId": "allgod",
+      "optionId": "reduce",
+      "references": [
+        {
+          "guid": "5b41a11b4ad0c019422dfbb67eac243f",
+          "field": "journalAny",
+          "class": "CJournalQuestDescriptionEntry",
+          "file": "gameplay\\journal\\quests\\mq1057fugas.journal",
+          "entry": "Fugas Convinced",
+          "nativeIndex": 7
+        }
+      ],
+      "requiresQuestActivationTest": false,
+      "semanticsValidated": false
+    },
+    {
+      "decisionId": "allgod",
+      "optionId": "leave",
+      "references": [
+        {
+          "guid": "93c00a00445e6615fa8dc1a3313b0179",
+          "field": "journalAny",
+          "class": "CJournalQuestDescriptionEntry",
+          "file": "gameplay\\journal\\quests\\mq1057fugas.journal",
+          "entry": "Fugas Not Convinced",
+          "nativeIndex": 8
+        }
+      ],
+      "requiresQuestActivationTest": false,
+      "semanticsValidated": false
+    },
+    {
+      "decisionId": "gaetan",
+      "optionId": "kill",
+      "references": [
+        {
+          "guid": "3d38a3bb43644405d5d870837731411c",
+          "field": "journalAny",
+          "class": "CJournalQuestDescriptionEntry",
+          "file": "dlc\\dlc15\\journal\\quests\\dlcmq1058lynxwitcher.journal",
+          "entry": "End Killed",
+          "nativeIndex": 7
+        }
+      ],
+      "requiresQuestActivationTest": false,
+      "semanticsValidated": false
+    },
+    {
+      "decisionId": "gaetan",
+      "optionId": "spare",
+      "references": [
+        {
+          "guid": "177114874c77a949fa6499965b974ee4",
+          "field": "journalAny",
+          "class": "CJournalQuestDescriptionEntry",
+          "file": "dlc\\dlc15\\journal\\quests\\dlcmq1058lynxwitcher.journal",
+          "entry": "End Cat Lives",
+          "nativeIndex": 8
+        }
+      ],
+      "requiresQuestActivationTest": false,
+      "semanticsValidated": false
+    },
+    {
+      "decisionId": "tree-spirit",
+      "optionId": "free",
+      "references": [
+        {
+          "guid": "dc64407a44efad7ca3e5c9bd3b841395",
+          "field": "journalAny",
+          "class": "CJournalQuestDescriptionEntry",
+          "file": "gameplay\\journal\\quests\\q105evilspirit.journal",
+          "entry": "Q105 End free spirit",
+          "nativeIndex": 5
+        }
+      ],
+      "requiresQuestActivationTest": false,
+      "semanticsValidated": false
+    },
+    {
+      "decisionId": "junior",
+      "optionId": "kill",
+      "references": [
+        {
+          "guid": "65d4580048660d2fb0f853bcbaa18cb0",
+          "field": "journalAny",
+          "class": "CJournalQuestDescriptionEntry",
+          "file": "gameplay\\journal\\quests\\q302mafia.journal",
+          "entry": "q302 - Whoreson Dead",
+          "nativeIndex": 72
+        }
+      ],
+      "requiresQuestActivationTest": false,
+      "semanticsValidated": false
+    },
+    {
+      "decisionId": "junior",
+      "optionId": "spare",
+      "references": [
+        {
+          "guid": "1d6bc757440193facb47d3b601fc66ba",
+          "field": "journalAny",
+          "class": "CJournalQuestDescriptionEntry",
+          "file": "gameplay\\journal\\quests\\q302mafia.journal",
+          "entry": "q302 - Whoreson Spared",
+          "nativeIndex": 73
+        }
+      ],
+      "requiresQuestActivationTest": false,
+      "semanticsValidated": false
+    },
+    {
+      "decisionId": "ves",
+      "optionId": "save",
+      "references": [
+        {
+          "guid": "3e9b1fe14091527e22471a85b1b90c45",
+          "field": "journalAny",
+          "class": "CJournalQuestDescriptionEntry",
+          "file": "gameplay\\journal\\quests\\sq312vincentves.journal",
+          "entry": "Ves Saved Nilfgaardian Dead",
+          "nativeIndex": 5
+        },
+        {
+          "guid": "4fcf0f984e4f7a59e02f3d82351e9fb2",
+          "field": "journalAny",
+          "class": "CJournalQuestDescriptionEntry",
+          "file": "gameplay\\journal\\quests\\sq312vincentves.journal",
+          "entry": "Ves Saved Nilfgaardian Lives",
+          "nativeIndex": 6
+        }
+      ],
+      "requiresQuestActivationTest": false,
+      "semanticsValidated": false
+    },
+    {
+      "decisionId": "ves",
+      "optionId": "lose",
+      "references": [
+        {
+          "guid": "afcfca4d414ca29fa9bd2da26dda9413",
+          "field": "journalAny",
+          "class": "CJournalQuestDescriptionEntry",
+          "file": "gameplay\\journal\\quests\\sq312vincentves.journal",
+          "entry": "Ves Dead",
+          "nativeIndex": 7
+        }
+      ],
+      "requiresQuestActivationTest": false,
+      "semanticsValidated": false
+    },
+    {
+      "decisionId": "mages-pair",
+      "optionId": "rescue",
+      "references": [
+        {
+          "guid": "a47ef20948648dfc0ddd40800f4acc51",
+          "field": "journalAny",
+          "class": "CJournalQuestObjective",
+          "file": "gameplay\\journal\\quests\\q309mages.journal",
+          "entry": "To the rescue",
+          "nativeIndex": 63
+        }
+      ],
+      "requiresQuestActivationTest": true,
+      "semanticsValidated": false
+    },
+    {
+      "decisionId": "nathaniel",
+      "optionId": "question",
+      "references": [
+        {
+          "guid": "cfc1f7db4edf214c7f1b1b9588b45bf8",
+          "field": "journalAny",
+          "class": "CJournalQuestDescriptionEntry",
+          "file": "gameplay\\journal\\quests\\q308psycho.journal",
+          "entry": "Quest turn - we killed Nathanel but know hes no psycho",
+          "nativeIndex": 57
+        },
+        {
+          "guid": "fd0fbea1433479119bbfea9f5c47f53e",
+          "field": "journalAny",
+          "class": "CJournalQuestDescriptionEntry",
+          "file": "gameplay\\journal\\quests\\q308psycho.journal",
+          "entry": "Quest turn - we let Nathanel live and know hes no psycho",
+          "nativeIndex": 58
+        }
+      ],
+      "requiresQuestActivationTest": false,
+      "semanticsValidated": false
+    },
+    {
+      "decisionId": "nathaniel",
+      "optionId": "kill-now",
+      "references": [
+        {
+          "guid": "aeccb8ce4ae9a24608750d965d9a1c18",
+          "field": "journalAny",
+          "class": "CJournalQuestDescriptionEntry",
+          "file": "gameplay\\journal\\quests\\q308psycho.journal",
+          "entry": "Quest End - nathanel killed",
+          "nativeIndex": 56
+        }
+      ],
+      "requiresQuestActivationTest": false,
+      "semanticsValidated": false
+    },
+    {
+      "decisionId": "borsodi",
+      "optionId": "ewald",
+      "references": [
+        {
+          "guid": "2d517f2147a9b5bc11fc05bfdadfbc70",
+          "field": "journalAny",
+          "class": "CJournalQuestDescriptionEntry",
+          "file": "dlc\\ep1\\journal\\quests\\q603bank.journal",
+          "entry": "Pro Ewald",
+          "nativeIndex": 8
+        }
+      ],
+      "requiresQuestActivationTest": false,
+      "semanticsValidated": false
+    },
+    {
+      "decisionId": "borsodi",
+      "optionId": "horst",
+      "references": [
+        {
+          "guid": "2722d24a4abedaebf6f6b6a605676def",
+          "field": "journalAny",
+          "class": "CJournalQuestDescriptionEntry",
+          "file": "dlc\\ep1\\journal\\quests\\q603bank.journal",
+          "entry": "Pro Horst",
+          "nativeIndex": 9
+        }
+      ],
+      "requiresQuestActivationTest": false,
+      "semanticsValidated": false
+    },
+    {
+      "decisionId": "borsodi-box",
+      "optionId": "empty",
+      "references": [
+        {
+          "guid": "498d7ac54dbcc83e8ac740b0b417808b",
+          "field": "journalAny",
+          "class": "CJournalQuestDescriptionEntry",
+          "file": "dlc\\ep1\\journal\\quests\\q603bank.journal",
+          "entry": "Ending Horst Wins",
+          "nativeIndex": 10
+        },
+        {
+          "guid": "7de107ca445e5582b6632ca7f0eb985c",
+          "field": "journalAny",
+          "class": "CJournalQuestDescriptionEntry",
+          "file": "dlc\\ep1\\journal\\quests\\q603bank.journal",
+          "entry": "Ending Ewald Wins",
+          "nativeIndex": 11
+        }
+      ],
+      "requiresQuestActivationTest": false,
+      "semanticsValidated": false
+    },
+    {
+      "decisionId": "borsodi-box",
+      "optionId": "all",
+      "references": [
+        {
+          "guid": "55e45f9b455ba2e9774ca9bd2e27e0e4",
+          "field": "journalAny",
+          "class": "CJournalQuestDescriptionEntry",
+          "file": "dlc\\ep1\\journal\\quests\\q603bank.journal",
+          "entry": "Ending Borsodys Dead",
+          "nativeIndex": 12
+        }
+      ],
+      "requiresQuestActivationTest": false,
+      "semanticsValidated": false
+    },
+    {
+      "decisionId": "safecracker",
+      "optionId": "casimir",
+      "references": [
+        {
+          "guid": "b3f4e2ae418a81d2bc4cae91618acd0d",
+          "field": "journalAny",
+          "class": "CJournalQuestDescriptionEntry",
+          "file": "dlc\\ep1\\journal\\quests\\q603vaultspecialist.journal",
+          "entry": "Demo Dwarf recruited",
+          "nativeIndex": 5
+        }
+      ],
+      "requiresQuestActivationTest": false,
+      "semanticsValidated": false
+    },
+    {
+      "decisionId": "safecracker",
+      "optionId": "quinto",
+      "references": [
+        {
+          "guid": "5c23ef1f4c6bcb1b6dcdab80e8c46e2d",
+          "field": "journalAny",
+          "class": "CJournalQuestDescriptionEntry",
+          "file": "dlc\\ep1\\journal\\quests\\q603vaultspecialist.journal",
+          "entry": "Safecracker recruited",
+          "nativeIndex": 6
+        }
+      ],
+      "requiresQuestActivationTest": false,
+      "semanticsValidated": false
+    },
+    {
+      "decisionId": "karadin",
+      "optionId": "kill",
+      "references": [
+        {
+          "guid": "bfbc33d34e790bcb7101d4b17fac61d3",
+          "field": "journalAny",
+          "class": "CJournalQuestDescriptionEntry",
+          "file": "gameplay\\journal\\quests\\sq106killbill.journal",
+          "entry": "Quest End Kill",
+          "nativeIndex": 6
+        }
+      ],
+      "requiresQuestActivationTest": false,
+      "semanticsValidated": false
+    },
+    {
+      "decisionId": "karadin",
+      "optionId": "spare",
+      "references": [
+        {
+          "guid": "1e01ecd74d1c0c8efe6ba4addb3491bb",
+          "field": "journalAny",
+          "class": "CJournalQuestDescriptionEntry",
+          "file": "gameplay\\journal\\quests\\sq106killbill.journal",
+          "entry": "Quest End Live",
+          "nativeIndex": 7
+        }
+      ],
+      "requiresQuestActivationTest": false,
+      "semanticsValidated": false
+    },
+    {
+      "decisionId": "nithing",
+      "optionId": "reflect",
+      "references": [
+        {
+          "guid": "7fd9f8c4407a8271ee2bd3828d9b2457",
+          "field": "journalAny",
+          "class": "CJournalQuestDescriptionEntry",
+          "file": "gameplay\\journal\\quests\\mq2030nithing.journal",
+          "entry": "Quest end curse reversed",
+          "nativeIndex": 5
+        }
+      ],
+      "requiresQuestActivationTest": false,
+      "semanticsValidated": false
+    },
+    {
+      "decisionId": "nithing",
+      "optionId": "return",
+      "references": [
+        {
+          "guid": "b3aedb004a5d322237d3bda5cf3063b5",
+          "field": "journalAny",
+          "class": "CJournalQuestDescriptionEntry",
+          "file": "gameplay\\journal\\quests\\mq2030nithing.journal",
+          "entry": "Quest end curse lifted",
+          "nativeIndex": 6
+        }
+      ],
+      "requiresQuestActivationTest": false,
+      "semanticsValidated": false
+    },
+    {
+      "decisionId": "yen-romance",
+      "optionId": "love",
+      "references": [
+        {
+          "guid": "80cf3d9a4fe5b6258bd859970f9c2424",
+          "field": "journalAny",
+          "class": "CJournalQuestDescriptionEntry",
+          "file": "gameplay\\journal\\quests\\sq202yen.journal",
+          "entry": "SQ202 End - In Love",
+          "nativeIndex": 7
+        }
+      ],
+      "requiresQuestActivationTest": false,
+      "semanticsValidated": false
+    },
+    {
+      "decisionId": "yen-romance",
+      "optionId": "end",
+      "references": [
+        {
+          "guid": "b2fc33394b2cd2c529990cad034b4f6b",
+          "field": "journalAny",
+          "class": "CJournalQuestDescriptionEntry",
+          "file": "gameplay\\journal\\quests\\sq202yen.journal",
+          "entry": "Q202 End - Not So In Love",
+          "nativeIndex": 8
+        }
+      ],
+      "requiresQuestActivationTest": false,
+      "semanticsValidated": false
+    },
+    {
+      "decisionId": "morkvarg",
+      "optionId": "meat",
+      "references": [
+        {
+          "guid": "84a6a7ec4088872d08104197e39b620c",
+          "field": "journalAny",
+          "class": "CJournalQuestDescriptionEntry",
+          "file": "gameplay\\journal\\quests\\sq201curse.journal",
+          "entry": "Quest Finished - werewolf killed",
+          "nativeIndex": 7
+        }
+      ],
+      "requiresQuestActivationTest": false,
+      "semanticsValidated": false
+    },
+    {
+      "decisionId": "hym",
+      "optionId": "trust",
+      "references": [
+        {
+          "guid": "1999651c474c1a3205892c8ddf993b99",
+          "field": "journalAny",
+          "class": "CJournalQuestDescriptionEntry",
+          "file": "gameplay\\journal\\quests\\q203him.journal",
+          "entry": "Q203 Ending Cerys way",
+          "nativeIndex": 79
+        }
+      ],
+      "requiresQuestActivationTest": false,
+      "semanticsValidated": false
+    },
+    {
+      "decisionId": "hym",
+      "optionId": "refuse",
+      "references": [
+        {
+          "guid": "733d818940bbef5caf84ae98cdaeac12",
+          "field": "journalAny",
+          "class": "CJournalQuestDescriptionEntry",
+          "file": "gameplay\\journal\\quests\\q203him.journal",
+          "entry": "Q203 Ending Witcher way",
+          "nativeIndex": 80
+        }
+      ],
+      "requiresQuestActivationTest": false,
+      "semanticsValidated": false
+    },
+    {
+      "decisionId": "ciri-snowball",
+      "optionId": "snowball",
+      "references": [
+        {
+          "guid": "681908d24ba862084c42148de5940dfa",
+          "field": "journalAny",
+          "class": "CJournalQuestDescriptionEntry",
+          "file": "gameplay\\journal\\quests\\q110postbattle.journal",
+          "entry": "Q110 Calming Ciri - Snowballs",
+          "nativeIndex": 5
+        }
+      ],
+      "requiresQuestActivationTest": false,
+      "semanticsValidated": false
+    },
+    {
+      "decisionId": "ciri-snowball",
+      "optionId": "drink",
+      "references": [
+        {
+          "guid": "fbfd996e4de88db933c093a7bdf73f5f",
+          "field": "journalAny",
+          "class": "CJournalQuestDescriptionEntry",
+          "file": "gameplay\\journal\\quests\\q110postbattle.journal",
+          "entry": "Q110 Calming Ciri - Drinking",
+          "nativeIndex": 6
+        }
+      ],
+      "requiresQuestActivationTest": false,
+      "semanticsValidated": false
+    },
+    {
+      "decisionId": "ciri-emhyr",
+      "optionId": "emhyr",
+      "references": [
+        {
+          "guid": "c38371b4430b2e1de6efdba0a55e2231",
+          "field": "journalAny",
+          "class": "CJournalQuestDescriptionEntry",
+          "file": "gameplay\\journal\\quests\\q110postbattle.journal",
+          "entry": "Q110 Vizima",
+          "nativeIndex": 9
+        },
+        {
+          "guid": "cac8c46941cfb7f2b40eb6a143754dcd",
+          "field": "journalAny",
+          "class": "CJournalQuestDescriptionEntry",
+          "file": "gameplay\\journal\\quests\\q110postbattle.journal",
+          "entry": "Q110 Emhyr's Reward - Refused",
+          "nativeIndex": 7
+        },
+        {
+          "guid": "0908bd7147e36cd43ac04c8f0955d466",
+          "field": "journalAny",
+          "class": "CJournalQuestDescriptionEntry",
+          "file": "gameplay\\journal\\quests\\q110postbattle.journal",
+          "entry": "Q110 Emhyr's Reward - Accepted",
+          "nativeIndex": 8
+        }
+      ],
+      "requiresQuestActivationTest": false,
+      "semanticsValidated": false
+    },
+    {
+      "decisionId": "ciri-payment",
+      "optionId": "refuse",
+      "references": [
+        {
+          "guid": "cac8c46941cfb7f2b40eb6a143754dcd",
+          "field": "journalAny",
+          "class": "CJournalQuestDescriptionEntry",
+          "file": "gameplay\\journal\\quests\\q110postbattle.journal",
+          "entry": "Q110 Emhyr's Reward - Refused",
+          "nativeIndex": 7
+        }
+      ],
+      "requiresQuestActivationTest": false,
+      "semanticsValidated": false
+    },
+    {
+      "decisionId": "ciri-payment",
+      "optionId": "accept",
+      "references": [
+        {
+          "guid": "0908bd7147e36cd43ac04c8f0955d466",
+          "field": "journalAny",
+          "class": "CJournalQuestDescriptionEntry",
+          "file": "gameplay\\journal\\quests\\q110postbattle.journal",
+          "entry": "Q110 Emhyr's Reward - Accepted",
+          "nativeIndex": 8
+        }
+      ],
+      "requiresQuestActivationTest": false,
+      "semanticsValidated": false
+    },
+    {
+      "decisionId": "ciri-skjall",
+      "optionId": "visit",
+      "references": [
+        {
+          "guid": "3f0842124393456a3defd5bc7d72b12c",
+          "field": "journalAny",
+          "class": "CJournalQuestDescriptionEntry",
+          "file": "gameplay\\journal\\quests\\q210skjallgrave.journal",
+          "entry": "Q210 Beggning",
+          "nativeIndex": 4
+        },
+        {
+          "guid": "6bb2166343d794b92416809bb5d2e87c",
+          "field": "journalAny",
+          "class": "CJournalQuestDescriptionEntry",
+          "file": "gameplay\\journal\\quests\\q210skjallgrave.journal",
+          "entry": "Q210 Ending",
+          "nativeIndex": 5
+        }
+      ],
+      "requiresQuestActivationTest": false,
+      "semanticsValidated": false
+    },
+    {
+      "decisionId": "blood-wine-path",
+      "optionId": "syanna",
+      "references": [
+        {
+          "guid": "e458aac74c80112b0c1e6694113e60b1",
+          "field": "journalAny",
+          "class": "CJournalQuest",
+          "file": "dlc\\bob\\journal\\quests\\q704bfairyland.journal",
+          "entry": "Q704B Fairy Land",
+          "nativeIndex": 2
+        }
+      ],
+      "requiresQuestActivationTest": true,
+      "semanticsValidated": false
+    },
+    {
+      "decisionId": "blood-wine-path",
+      "optionId": "elder",
+      "references": [
+        {
+          "guid": "6893de9946fce9aacc0df087e2aa1046",
+          "field": "journalAny",
+          "class": "CJournalQuestDescriptionEntry",
+          "file": "dlc\\bob\\journal\\quests\\q704vampires.journal",
+          "entry": "Elder vampire done",
+          "nativeIndex": 34
+        },
+        {
+          "guid": "090be9e64c8382e5e59e60a078f279ec",
+          "field": "journalAny",
+          "class": "CJournalQuestDescriptionEntry",
+          "file": "dlc\\bob\\journal\\quests\\q704adettlaff.journal",
+          "entry": "Syanna not found, Dettlaff dies",
+          "nativeIndex": 8
+        }
+      ],
+      "requiresQuestActivationTest": false,
+      "semanticsValidated": false
+    },
+    {
+      "decisionId": "dettlaff",
+      "optionId": "spare",
+      "references": [
+        {
+          "guid": "a476a9dc443ef44df92944999a9bf946",
+          "field": "journalAny",
+          "class": "CJournalQuestDescriptionEntry",
+          "file": "dlc\\bob\\journal\\quests\\q704adettlaff.journal",
+          "entry": "Syanna dies, Dettlaff lives",
+          "nativeIndex": 6
+        }
+      ],
+      "requiresQuestActivationTest": false,
+      "semanticsValidated": false
+    },
+    {
+      "decisionId": "dettlaff",
+      "optionId": "fight",
+      "references": [
+        {
+          "guid": "684135194ca60b82578487a052d22612",
+          "field": "journalAny",
+          "class": "CJournalQuestDescriptionEntry",
+          "file": "dlc\\bob\\journal\\quests\\q704adettlaff.journal",
+          "entry": "Syanna dies, Dettlaff dies",
+          "nativeIndex": 5
+        }
+      ],
+      "requiresQuestActivationTest": false,
+      "semanticsValidated": false
+    },
+    {
+      "decisionId": "sisters",
+      "optionId": "forgive",
+      "references": [
+        {
+          "guid": "a5e03154439999e9ef153bb33548c6a1",
+          "field": "journalAny",
+          "class": "CJournalQuestDescriptionEntry",
+          "file": "dlc\\bob\\journal\\quests\\q705ceremony.journal",
+          "entry": "henrietta lives",
+          "nativeIndex": 9
+        }
+      ],
+      "requiresQuestActivationTest": false,
+      "semanticsValidated": false
+    },
+    {
+      "decisionId": "silver-basilisk",
+      "optionId": "spare",
+      "references": [
+        {
+          "guid": "653350484123c21fa377bcb5a096f692",
+          "field": "journalAny",
+          "class": "CJournalQuestDescriptionEntry",
+          "file": "dlc\\bob\\journal\\quests\\mq7018lastone.journal",
+          "entry": "Count's Side",
+          "nativeIndex": 6
+        }
+      ],
+      "requiresQuestActivationTest": false,
+      "semanticsValidated": false
+    },
+    {
+      "decisionId": "silver-basilisk",
+      "optionId": "kill",
+      "references": [
+        {
+          "guid": "2585ab5e4403b8a2399998897234dc19",
+          "field": "journalAny",
+          "class": "CJournalQuestDescriptionEntry",
+          "file": "dlc\\bob\\journal\\quests\\mq7018lastone.journal",
+          "entry": "Hunter's side",
+          "nativeIndex": 7
+        }
+      ],
+      "requiresQuestActivationTest": false,
+      "semanticsValidated": false
+    },
+    {
+      "decisionId": "vigi",
+      "optionId": "rescue",
+      "references": [
+        {
+          "guid": "2dd2ccd546c3b0d4515d1385bb09115a",
+          "field": "successAny",
+          "class": "CJournalQuestObjective",
+          "file": "gameplay\\journal\\quests\\giant.journal",
+          "entry": "Free Hjalmar - in ice giant lair",
+          "nativeIndex": 106
+        }
+      ],
+      "requiresQuestActivationTest": true,
+      "semanticsValidated": false
+    },
+    {
+      "decisionId": "fifth-victim",
+      "optionId": "investigate",
+      "references": [
+        {
+          "guid": "34821961439031e8361a0799210c21a9",
+          "field": "journalAll",
+          "class": "CJournalQuestDescriptionEntry",
+          "file": "dlc\\bob\\journal\\quests\\q705ceremony.journal",
+          "entry": "found letter",
+          "nativeIndex": 5
+        },
+        {
+          "guid": "83cae86747ba5399a389779e9d0543ff",
+          "field": "journalAll",
+          "class": "CJournalQuestDescriptionEntry",
+          "file": "dlc\\bob\\journal\\quests\\q705ceremony.journal",
+          "entry": "syanna talked",
+          "nativeIndex": 6
+        }
+      ],
+      "requiresQuestActivationTest": false,
+      "semanticsValidated": false
+    },
+    {
+      "decisionId": "reginald-stones",
+      "optionId": "borrow",
+      "references": [
+        {
+          "guid": "47ab3c7e4cd9152395710993e81f5356",
+          "field": "journalAny",
+          "class": "CJournalQuestObjective",
+          "file": "dlc\\bob\\journal\\quests\\mq7015souvenir.journal",
+          "entry": "Wait for 1 day",
+          "nativeIndex": 37
+        }
+      ],
+      "requiresQuestActivationTest": true,
+      "semanticsValidated": false
+    },
+    {
+      "decisionId": "reginald-stones",
+      "optionId": "keep",
+      "references": [
+        {
+          "guid": "2d67c65a480f2d434cbc89b279d62b10",
+          "field": "journalAny",
+          "class": "CJournalQuestObjective",
+          "file": "dlc\\bob\\journal\\quests\\mq7015souvenir.journal",
+          "entry": "Wait 7 days untill Monsieur Hugues has the rest of your reward",
+          "nativeIndex": 42
+        }
+      ],
+      "requiresQuestActivationTest": true,
+      "semanticsValidated": false
+    },
+    {
+      "decisionId": "simun-prison",
+      "optionId": "help",
+      "references": [
+        {
+          "guid": "f6f7da814bb1ca70184d33bb91b73fed",
+          "field": "journalAny",
+          "class": "CJournalQuestDescriptionEntry",
+          "file": "gameplay\\journal\\quests\\mq2051unfinishedbusiness.journal",
+          "entry": "Start",
+          "nativeIndex": 4
+        },
+        {
+          "guid": "ee2acb454c52a699085ece956283c648",
+          "field": "journalAny",
+          "class": "CJournalQuest",
+          "file": "gameplay\\journal\\quests\\mq2051unfinishedbusiness.journal",
+          "entry": "MQ2051 Unfinished Business",
+          "nativeIndex": 2
+        }
+      ],
+      "requiresQuestActivationTest": true,
+      "semanticsValidated": false
+    },
+    {
+      "decisionId": "simun-debt",
+      "optionId": "accept",
+      "references": [
+        {
+          "guid": "ee2acb454c52a699085ece956283c648",
+          "field": "journalAny",
+          "class": "CJournalQuest",
+          "file": "gameplay\\journal\\quests\\mq2051unfinishedbusiness.journal",
+          "entry": "MQ2051 Unfinished Business",
+          "nativeIndex": 2
+        }
+      ],
+      "requiresQuestActivationTest": true,
+      "semanticsValidated": false
+    },
+    {
+      "decisionId": "simun-lake",
+      "optionId": "volund",
+      "references": [
+        {
+          "guid": "4fc8d36d4b396f926d78cd9da9610595",
+          "field": "journalAny",
+          "class": "CJournalQuestDescriptionEntry",
+          "file": "gameplay\\journal\\quests\\mq2051unfinishedbusiness.journal",
+          "entry": "EndProWarrior",
+          "nativeIndex": 5
+        },
+        {
+          "guid": "bc17a72a4638900a5560c3bef11aa956",
+          "field": "successAny",
+          "class": "CJournalQuestObjective",
+          "file": "gameplay\\journal\\quests\\mq2051unfinishedbusiness.journal",
+          "entry": "Kill Simun",
+          "nativeIndex": 12
+        }
+      ],
+      "requiresQuestActivationTest": true,
+      "semanticsValidated": false
+    },
+    {
+      "decisionId": "simun-lake",
+      "optionId": "simun",
+      "references": [
+        {
+          "guid": "0e7fca774c29e11120320e8beb997b62",
+          "field": "journalAny",
+          "class": "CJournalQuestDescriptionEntry",
+          "file": "gameplay\\journal\\quests\\mq2051unfinishedbusiness.journal",
+          "entry": "EndProSimun",
+          "nativeIndex": 6
+        },
+        {
+          "guid": "be011d86449ca740e26adfbce49258f2",
+          "field": "successAny",
+          "class": "CJournalQuestObjective",
+          "file": "gameplay\\journal\\quests\\mq2051unfinishedbusiness.journal",
+          "entry": "Kill Simun's enemy",
+          "nativeIndex": 10
+        }
+      ],
+      "requiresQuestActivationTest": true,
+      "semanticsValidated": false
+    }
+  ],
+  "sharedEvidence": [
+    {
+      "guid": "3a2029104281f9bfdf5ba3af4e40e598",
+      "users": [
+        {
+          "decisionId": "wight",
+          "optionId": "lift",
+          "field": "journalAny"
+        },
+        {
+          "decisionId": "wight-spoons",
+          "optionId": "no-spoons",
+          "field": "journalAny"
+        }
+      ]
+    },
+    {
+      "guid": "cac8c46941cfb7f2b40eb6a143754dcd",
+      "users": [
+        {
+          "decisionId": "ciri-emhyr",
+          "optionId": "emhyr",
+          "field": "journalAny"
+        },
+        {
+          "decisionId": "ciri-payment",
+          "optionId": "refuse",
+          "field": "journalAny"
+        }
+      ]
+    },
+    {
+      "guid": "0908bd7147e36cd43ac04c8f0955d466",
+      "users": [
+        {
+          "decisionId": "ciri-emhyr",
+          "optionId": "emhyr",
+          "field": "journalAny"
+        },
+        {
+          "decisionId": "ciri-payment",
+          "optionId": "accept",
+          "field": "journalAny"
+        }
+      ]
+    },
+    {
+      "guid": "ee2acb454c52a699085ece956283c648",
+      "users": [
+        {
+          "decisionId": "simun-prison",
+          "optionId": "help",
+          "field": "journalAny"
+        },
+        {
+          "decisionId": "simun-debt",
+          "optionId": "accept",
+          "field": "journalAny"
+        }
+      ]
+    }
+  ],
+  "deadlines": [
+    {
+      "questKey": "quest-19",
+      "questName": "Zaginiony w akcji",
+      "rule": {
+        "beforeQuestKey": "quest-3",
+        "when": "Przed wyjazdem z Białego Sadu",
+        "note": "Zakończ przed rozmową z Vesemirem o wyjeździe w gospodzie. Powrót po wyjeździe nie przywraca zadania.",
+        "kind": "fail",
+        "sourceUrl": "https://witcher.fandom.com/wiki/Missing_in_Action",
+        "checkpointIds": [
+          "quest-3:160fe8dd4942d6321296c29a6e67f2df"
+        ],
+        "routePointId": "finish:quest-3"
+      },
+      "nativeCutoffValidated": false
+    },
+    {
+      "questKey": "quest-37",
+      "questName": "Zabawy z ogniem",
+      "rule": {
+        "beforeQuestKey": "quest-3",
+        "when": "Przed wyjazdem z Białego Sadu",
+        "note": "Zakończ przed rozmową z Vesemirem o wyjeździe w gospodzie. Powrót po wyjeździe nie przywraca zadania.",
+        "kind": "fail",
+        "sourceUrl": "https://witcher.fandom.com/wiki/Twisted_Firestarter",
+        "checkpointIds": [
+          "quest-3:160fe8dd4942d6321296c29a6e67f2df"
+        ],
+        "routePointId": "finish:quest-3"
+      },
+      "nativeCutoffValidated": false
+    },
+    {
+      "questKey": "quest-38",
+      "questName": "Zlecenie: Licho przy studni",
+      "rule": {
+        "beforeQuestKey": "quest-296",
+        "when": "Przed Na cienkim lodzie",
+        "note": "Wyjazd z Białego Sadu sam nie zamyka tego zlecenia. Dokończ je jednak przed rozpoczęciem finałowej bitwy.",
+        "kind": "fail",
+        "sourceUrl": "https://witcher.fandom.com/wiki/Contract%3A_Devil_by_the_Well",
+        "boundaryState": "started",
+        "checkpointIds": [
+          "quest-296:f98b7d8d4fa892bdfd4bddb5e58a52d2",
+          "quest-296:dae2f98f432adbdf1bfe89b9fa83eb16",
+          "quest-296:0e11430a4e1452e18b84eea4d09e18c3",
+          "quest-296:17e57e4947bb90fffd0a5393a2fa8e52",
+          "quest-296:dc0b98b942930015f82c5c94940f9990",
+          "quest-296:21cdcba644aa39c00c586989ec2cf313",
+          "quest-296:30c33a8b4ebb45ecdc39f8879fc7ec72",
+          "quest-296:fadf35cc4b70491bf92b299a696b8cba",
+          "quest-296:457a754843d93850f9f006b77085c97a",
+          "quest-296:809bd27540c21efa93a4dca2a3b46af8"
+        ]
+      },
+      "nativeCutoffValidated": false
+    },
+    {
+      "questKey": "quest-42",
+      "questName": "Na łożu śmierci",
+      "rule": {
+        "beforeQuestKey": "quest-3",
+        "when": "Przed wyjazdem z Białego Sadu",
+        "note": "Zakończ przed rozmową z Vesemirem o wyjeździe w gospodzie. Powrót po wyjeździe nie przywraca zadania.",
+        "kind": "fail",
+        "sourceUrl": "https://witcher.fandom.com/wiki/On_Death%27s_Bed",
+        "checkpointIds": [
+          "quest-3:160fe8dd4942d6321296c29a6e67f2df"
+        ],
+        "routePointId": "finish:quest-3"
+      },
+      "nativeCutoffValidated": false
+    },
+    {
+      "questKey": "quest-82",
+      "questName": "Zagłada domu Reardonów",
+      "rule": {
+        "beforeQuestKey": "quest-249",
+        "when": "Przed wpłynięciem na Wyspę Mgieł",
+        "note": "Zakończ przed potwierdzeniem komunikatu gry i wpłynięciem na wyspę. Samo pojawienie się „Wyspy Mgieł” w dzienniku nie zamyka zadań.",
+        "kind": "fail",
+        "sourceUrl": "https://witcher.fandom.com/wiki/The_Isle_of_Mists_%28quest%29",
+        "checkpointIds": [
+          "quest-249:cf33ebd84113d71ca4bcb1a78394e958"
+        ]
+      },
+      "nativeCutoffValidated": false
+    },
+    {
+      "questKey": "quest-83",
+      "questName": "Duchy przeszłości",
+      "rule": {
+        "beforeQuestKey": "quest-249",
+        "when": "Przed wpłynięciem na Wyspę Mgieł",
+        "note": "Dotyczy tylko runu, w którym Letho przeżył Wiedźmina 2. Jeżeli jest w stodole, dokończ jego zadanie przed wpłynięciem na Wyspę Mgieł.",
+        "kind": "fail",
+        "sourceUrl": "https://witcher.fandom.com/wiki/The_Isle_of_Mists_%28quest%29",
+        "checkpointIds": [
+          "quest-249:cf33ebd84113d71ca4bcb1a78394e958"
+        ]
+      },
+      "nativeCutoffValidated": false
+    },
+    {
+      "questKey": "quest-88",
+      "questName": "Samosąd",
+      "rule": {
+        "beforeQuestKey": "quest-81",
+        "when": "Przed rozpoczęciem Przyjacielskiej przysługi",
+        "note": "Rozpoczęcie kolejnego zadania Keiry usuwa scenę samosądu. Zajmij się dezerterem wcześniej.",
+        "kind": "fail",
+        "sourceUrl": "https://witcher.fandom.com/wiki/A_Favor_for_a_Friend",
+        "boundaryState": "started"
+      },
+      "nativeCutoffValidated": false
+    },
+    {
+      "questKey": "quest-78",
+      "questName": "Magiczny kaganek",
+      "rule": {
+        "beforeQuestKey": "quest-249",
+        "when": "Przed wpłynięciem na Wyspę Mgieł",
+        "note": "Zdobądź kaganek razem z Keirą. Po przyjęciu pomocy opuszczenie ruin może zawalić misję wcześniej. Samo aktywowanie Wyspy Mgieł w dzienniku nie zamyka tej możliwości.",
+        "kind": "fail",
+        "sourceUrl": "https://witcher.fandom.com/wiki/Magic_Lamp_%28quest%29",
+        "checkpointIds": [
+          "quest-249:cf33ebd84113d71ca4bcb1a78394e958"
+        ]
+      },
+      "nativeCutoffValidated": false
+    },
+    {
+      "questKey": "quest-79",
+      "questName": "Zaproszenie od Keiry Metz",
+      "rule": {
+        "beforeQuestKey": "quest-249",
+        "when": "Przed wpłynięciem na Wyspę Mgieł",
+        "note": "Zakończ przed potwierdzeniem komunikatu gry i wpłynięciem na wyspę. Samo pojawienie się „Wyspy Mgieł” w dzienniku nie zamyka zadań.",
+        "kind": "fail",
+        "sourceUrl": "https://witcher.fandom.com/wiki/The_Isle_of_Mists_%28quest%29",
+        "checkpointIds": [
+          "quest-249:cf33ebd84113d71ca4bcb1a78394e958"
+        ]
+      },
+      "nativeCutoffValidated": false
+    },
+    {
+      "questKey": "quest-80",
+      "questName": "Mysia wieża",
+      "rule": {
+        "beforeQuestKey": "quest-249",
+        "when": "Przed wpłynięciem na Wyspę Mgieł",
+        "note": "Zakończ przed potwierdzeniem komunikatu gry i wpłynięciem na wyspę. Samo pojawienie się „Wyspy Mgieł” w dzienniku nie zamyka zadań.",
+        "kind": "fail",
+        "sourceUrl": "https://witcher.fandom.com/wiki/The_Isle_of_Mists_%28quest%29",
+        "checkpointIds": [
+          "quest-249:cf33ebd84113d71ca4bcb1a78394e958"
+        ]
+      },
+      "nativeCutoffValidated": false
+    },
+    {
+      "questKey": "quest-81",
+      "questName": "Przyjacielska przysługa",
+      "rule": {
+        "beforeQuestKey": "quest-249",
+        "when": "Przed wpłynięciem na Wyspę Mgieł",
+        "note": "Zakończ przed potwierdzeniem komunikatu gry i wpłynięciem na wyspę. Samo pojawienie się „Wyspy Mgieł” w dzienniku nie zamyka zadań.",
+        "kind": "fail",
+        "sourceUrl": "https://witcher.fandom.com/wiki/The_Isle_of_Mists_%28quest%29",
+        "checkpointIds": [
+          "quest-249:cf33ebd84113d71ca4bcb1a78394e958"
+        ]
+      },
+      "nativeCutoffValidated": false
+    },
+    {
+      "questKey": "quest-99",
+      "questName": "Dla dobra nauki",
+      "rule": {
+        "beforeQuestKey": "quest-249",
+        "when": "Przed wpłynięciem na Wyspę Mgieł",
+        "note": "Zakończ przed potwierdzeniem komunikatu gry i wpłynięciem na wyspę. Samo pojawienie się „Wyspy Mgieł” w dzienniku nie zamyka zadań.",
+        "kind": "fail",
+        "sourceUrl": "https://witcher.fandom.com/wiki/The_Isle_of_Mists_%28quest%29",
+        "checkpointIds": [
+          "quest-249:cf33ebd84113d71ca4bcb1a78394e958"
+        ]
+      },
+      "nativeCutoffValidated": false
+    },
+    {
+      "questKey": "quest-69",
+      "questName": "Pokój Ciri",
+      "rule": {
+        "beforeQuestKey": "quest-249",
+        "when": "Przed wpłynięciem na Wyspę Mgieł",
+        "note": "Zakończ przed potwierdzeniem komunikatu gry i wpłynięciem na wyspę. Samo pojawienie się „Wyspy Mgieł” w dzienniku nie zamyka zadań.",
+        "kind": "fail",
+        "sourceUrl": "https://witcher.fandom.com/wiki/The_Isle_of_Mists_%28quest%29",
+        "checkpointIds": [
+          "quest-249:cf33ebd84113d71ca4bcb1a78394e958"
+        ]
+      },
+      "nativeCutoffValidated": false
+    },
+    {
+      "questKey": "quest-107",
+      "questName": "Powrót na Krzywuchowe Moczary",
+      "rule": {
+        "beforeQuestKey": "quest-249",
+        "when": "Przed wpłynięciem na Wyspę Mgieł",
+        "note": "Zakończ przed potwierdzeniem komunikatu gry i wpłynięciem na wyspę. Samo pojawienie się „Wyspy Mgieł” w dzienniku nie zamyka zadań.",
+        "kind": "fail",
+        "sourceUrl": "https://witcher.fandom.com/wiki/The_Isle_of_Mists_%28quest%29",
+        "checkpointIds": [
+          "quest-249:cf33ebd84113d71ca4bcb1a78394e958"
+        ]
+      },
+      "nativeCutoffValidated": false
+    },
+    {
+      "questKey": "quest-142",
+      "questName": "Spacer po nadbrzeżu",
+      "rule": {
+        "beforeQuestKey": "guide-skarbhrabiegoreuvena",
+        "when": "Przed akcją z Triss w koszarach łowców",
+        "note": "Pomóż Ginterowi na nabrzeżu przed wyprawą do Mengego. Po rozpoczęciu eskorty nie odchodź od niego.",
+        "kind": "fail",
+        "sourceUrl": "https://witcher.fandom.com/wiki/A_Walk_on_the_Waterfront",
+        "checkpointIds": [
+          "guide-skarbhrabiegoreuvena:6"
+        ]
+      },
+      "nativeCutoffValidated": false
+    },
+    {
+      "questKey": "quest-237",
+      "questName": "Nalot łowców czarownic",
+      "rule": {
+        "beforeQuestKey": "quest-182",
+        "when": "Przed Teraz albo nigdy",
+        "note": "Załatw naloty łowców czarownic przed ewakuacją magów.",
+        "kind": "unavailable",
+        "sourceUrl": "https://witcher.fandom.com/wiki/Now_or_Never"
+      },
+      "nativeCutoffValidated": false
+    },
+    {
+      "questKey": "quest-143",
+      "questName": "Lekcja szermierki",
+      "rule": {
+        "beforeQuestKey": "quest-249",
+        "when": "Przed wpłynięciem na Wyspę Mgieł",
+        "note": "Zakończ przed potwierdzeniem komunikatu gry i wpłynięciem na wyspę. Samo pojawienie się „Wyspy Mgieł” w dzienniku nie zamyka zadań.",
+        "kind": "fail",
+        "sourceUrl": "https://witcher.fandom.com/wiki/The_Isle_of_Mists_%28quest%29",
+        "checkpointIds": [
+          "quest-249:cf33ebd84113d71ca4bcb1a78394e958"
+        ]
+      },
+      "nativeCutoffValidated": false
+    },
+    {
+      "questKey": "quest-147",
+      "questName": "Niebezpieczna gra",
+      "rule": {
+        "beforeQuestKey": "quest-249",
+        "when": "Przed wpłynięciem na Wyspę Mgieł",
+        "note": "Zakończ przed potwierdzeniem komunikatu gry i wpłynięciem na wyspę. Samo pojawienie się „Wyspy Mgieł” w dzienniku nie zamyka zadań.",
+        "kind": "fail",
+        "sourceUrl": "https://witcher.fandom.com/wiki/The_Isle_of_Mists_%28quest%29",
+        "checkpointIds": [
+          "quest-249:cf33ebd84113d71ca4bcb1a78394e958"
+        ]
+      },
+      "nativeCutoffValidated": false
+    },
+    {
+      "questKey": "quest-147",
+      "questName": "Niebezpieczna gra",
+      "rule": {
+        "beforeQuestKey": "quest-248",
+        "when": "Przed poproszeniem Zoltana o pomoc",
+        "note": "Sprawę trzech kart Zoltana zakończ przed jego rekrutacją. Sama rekrutacja może zamknąć zadanie wcześniej niż Wyspa Mgieł.",
+        "kind": "fail",
+        "sourceUrl": "https://witcher.fandom.com/wiki/A_Dangerous_Game",
+        "checkpointIds": [
+          "quest-248:611abd1f463b63159e9812a51f3d81c2"
+        ]
+      },
+      "nativeCutoffValidated": false
+    },
+    {
+      "questKey": "guide-ganginovigradu",
+      "questName": "Gangi Novigradu",
+      "rule": {
+        "beforeQuestKey": "guide-dorwacjuniora",
+        "when": "Przed spotkaniem z kontaktem Roche’a w klubie szachowym",
+        "note": "Przyjmij ofertę Tasaka i użyj jego ludzi w kasynie oraz na arenie przed spotkaniem w klubie szachowym. Czytanie dokumentów z areny za wcześnie może zamknąć cele kasyna.",
+        "kind": "fail",
+        "sourceUrl": "https://witcher.fandom.com/wiki/Get_Junior",
+        "checkpointIds": [
+          "guide-dorwacjuniora:6"
+        ]
+      },
+      "nativeCutoffValidated": false
+    },
+    {
+      "questKey": "quest-145",
+      "questName": "Kwestia życia i śmierci",
+      "rule": {
+        "beforeQuestKey": "quest-249",
+        "when": "Przed wpłynięciem na Wyspę Mgieł",
+        "note": "Zakończ przed potwierdzeniem komunikatu gry i wpłynięciem na wyspę. Samo pojawienie się „Wyspy Mgieł” w dzienniku nie zamyka zadań.",
+        "kind": "fail",
+        "sourceUrl": "https://witcher.fandom.com/wiki/The_Isle_of_Mists_%28quest%29",
+        "checkpointIds": [
+          "quest-249:cf33ebd84113d71ca4bcb1a78394e958"
+        ]
+      },
+      "nativeCutoffValidated": false
+    },
+    {
+      "questKey": "quest-186",
+      "questName": "Spisek",
+      "rule": {
+        "beforeQuestKey": "quest-249",
+        "when": "Przed wpłynięciem na Wyspę Mgieł",
+        "note": "Zakończ przed potwierdzeniem komunikatu gry i wpłynięciem na wyspę. Samo pojawienie się „Wyspy Mgieł” w dzienniku nie zamyka zadań.",
+        "kind": "fail",
+        "sourceUrl": "https://witcher.fandom.com/wiki/The_Isle_of_Mists_%28quest%29",
+        "checkpointIds": [
+          "quest-249:cf33ebd84113d71ca4bcb1a78394e958"
+        ]
+      },
+      "nativeCutoffValidated": false
+    },
+    {
+      "questKey": "quest-148",
+      "questName": "Oko za oko",
+      "rule": {
+        "beforeQuestKey": "quest-249",
+        "when": "Przed wpłynięciem na Wyspę Mgieł",
+        "note": "Zakończ przed potwierdzeniem komunikatu gry i wpłynięciem na wyspę. Samo pojawienie się „Wyspy Mgieł” w dzienniku nie zamyka zadań.",
+        "kind": "fail",
+        "sourceUrl": "https://witcher.fandom.com/wiki/The_Isle_of_Mists_%28quest%29",
+        "checkpointIds": [
+          "quest-249:cf33ebd84113d71ca4bcb1a78394e958"
+        ]
+      },
+      "nativeCutoffValidated": false
+    },
+    {
+      "questKey": "quest-180",
+      "questName": "Statuetka szlachcica",
+      "rule": {
+        "beforeQuestKey": "guide-ostatnieprzygotowania",
+        "when": "Przed ukończeniem wszystkich trzech spraw: Wyrównanie rachunków, Najciemniej jest pod latarnią, Wielka ucieczka",
+        "note": "Po ukończeniu tych trzech spraw uruchamia się rozmowa Ciri o Loży, która zamyka figurki. Nie czekaj do ręcznego odhaczenia rozmowy.",
+        "kind": "fail",
+        "sourceUrl": "https://witcher.fandom.com/wiki/The_Nobleman_Statuette",
+        "checkpointIds": [
+          "guide-ostatnieprzygotowania:lodge",
+          "guide-ostatnieprzygotowania:6"
+        ],
+        "beforeAllQuestKeys": [
+          "guide-wyrownanierachunkow",
+          "guide-najciemniejjestpodlatarnia",
+          "guide-wielkaucieczka"
+        ]
+      },
+      "nativeCutoffValidated": false
+    },
+    {
+      "questKey": "quest-179",
+      "questName": "Statuetka żołnierza",
+      "rule": {
+        "beforeQuestKey": "guide-ostatnieprzygotowania",
+        "when": "Przed ukończeniem wszystkich trzech spraw: Wyrównanie rachunków, Najciemniej jest pod latarnią, Wielka ucieczka",
+        "note": "Po ukończeniu tych trzech spraw uruchamia się rozmowa Ciri o Loży, która zamyka figurki. Nie czekaj do ręcznego odhaczenia rozmowy.",
+        "kind": "fail",
+        "sourceUrl": "https://witcher.fandom.com/wiki/The_Soldier_Statuette",
+        "checkpointIds": [
+          "guide-ostatnieprzygotowania:lodge",
+          "guide-ostatnieprzygotowania:6"
+        ],
+        "beforeAllQuestKeys": [
+          "guide-wyrownanierachunkow",
+          "guide-najciemniejjestpodlatarnia",
+          "guide-wielkaucieczka"
+        ]
+      },
+      "nativeCutoffValidated": false
+    },
+    {
+      "questKey": "quest-185",
+      "questName": "Kabaret",
+      "rule": {
+        "beforeQuestKey": "quest-249",
+        "when": "Przed wpłynięciem na Wyspę Mgieł",
+        "note": "Zakończ przed potwierdzeniem komunikatu gry i wpłynięciem na wyspę. Samo pojawienie się „Wyspy Mgieł” w dzienniku nie zamyka zadań.",
+        "kind": "fail",
+        "sourceUrl": "https://witcher.fandom.com/wiki/The_Isle_of_Mists_%28quest%29",
+        "checkpointIds": [
+          "quest-249:cf33ebd84113d71ca4bcb1a78394e958"
+        ]
+      },
+      "nativeCutoffValidated": false
+    },
+    {
+      "questKey": "quest-182",
+      "questName": "Teraz albo nigdy",
+      "rule": {
+        "beforeQuestKey": "quest-249",
+        "when": "Przed wpłynięciem na Wyspę Mgieł",
+        "note": "Zakończ przed potwierdzeniem komunikatu gry i wpłynięciem na wyspę. Samo pojawienie się „Wyspy Mgieł” w dzienniku nie zamyka zadań.",
+        "kind": "fail",
+        "sourceUrl": "https://witcher.fandom.com/wiki/The_Isle_of_Mists_%28quest%29",
+        "checkpointIds": [
+          "quest-249:cf33ebd84113d71ca4bcb1a78394e958"
+        ]
+      },
+      "nativeCutoffValidated": false
+    },
+    {
+      "questKey": "quest-208",
+      "questName": "Śmiertelne grzechy",
+      "rule": {
+        "beforeQuestKey": "quest-249",
+        "when": "Przed wpłynięciem na Wyspę Mgieł",
+        "note": "Zakończ przed potwierdzeniem komunikatu gry i wpłynięciem na wyspę. Samo pojawienie się „Wyspy Mgieł” w dzienniku nie zamyka zadań.",
+        "kind": "fail",
+        "sourceUrl": "https://witcher.fandom.com/wiki/The_Isle_of_Mists_%28quest%29",
+        "checkpointIds": [
+          "quest-249:cf33ebd84113d71ca4bcb1a78394e958"
+        ]
+      },
+      "nativeCutoffValidated": false
+    },
+    {
+      "questKey": "quest-146",
+      "questName": "Wróg publiczny",
+      "rule": {
+        "beforeQuestKey": "quest-249",
+        "when": "Przed wpłynięciem na Wyspę Mgieł",
+        "note": "Zakończ przed potwierdzeniem komunikatu gry i wpłynięciem na wyspę. Samo pojawienie się „Wyspy Mgieł” w dzienniku nie zamyka zadań.",
+        "kind": "fail",
+        "sourceUrl": "https://witcher.fandom.com/wiki/The_Isle_of_Mists_%28quest%29",
+        "checkpointIds": [
+          "quest-249:cf33ebd84113d71ca4bcb1a78394e958"
+        ]
+      },
+      "nativeCutoffValidated": false
+    },
+    {
+      "questKey": "quest-317",
+      "questName": "W księżycową jasną noc",
+      "rule": {
+        "beforeQuestKey": "quest-315",
+        "when": "Przed opuszczeniem wesela",
+        "note": "Po odpędzeniu Witolda zostań z Shani i dokończ spotkanie od razu. Wyjście z wesela zamyka tę okazję.",
+        "kind": "fail",
+        "sourceUrl": "https://witcher.fandom.com/wiki/Dead_Man%27s_Party",
+        "routePointId": "finish:quest-315",
+        "checkpointIds": [
+          "quest-315:0f5198204940bc0d5a891695b98a3808"
+        ]
+      },
+      "nativeCutoffValidated": false
+    },
+    {
+      "questKey": "quest-325",
+      "questName": "Kolekcjoner",
+      "rule": {
+        "beforeQuestKey": "quest-320",
+        "when": "Kup obraz podczas aukcji Borsodych",
+        "note": "Najpierw poprawnie rozpoznaj portret kupca w rozmowie z Yaromirem, potem wylicytuj obraz van Rogha. Jeśli zadanie już jest aktywne, obraz możesz sprzedać później.",
+        "kind": "unavailable",
+        "sourceUrl": "https://witcher.fandom.com/wiki/Open_Sesame%21_%28Hearts_of_Stone%29",
+        "checkpointIds": [
+          "quest-320:7881dea34c21ecd00094f98d59db5239"
+        ],
+        "unlessStarted": true
+      },
+      "nativeCutoffValidated": false
+    },
+    {
+      "questKey": "quest-355",
+      "questName": "Mroczne dziedzictwo",
+      "rule": {
+        "beforeQuestKey": "quest-320",
+        "when": "Kup figurkę orła podczas aukcji Borsodych",
+        "note": "Wylicytuj figurkę orła za 300 koron i rozmontuj ją u rzemieślnika. Jeżeli zadanie nie jest aktywne, ale figurka jest w ekwipunku, nadal można je rozpocząć. Odczyt nie sprawdza tego przedmiotu.",
+        "kind": "content",
+        "sourceUrl": "https://witcher.fandom.com/wiki/Open_Sesame%21_%28Hearts_of_Stone%29",
+        "checkpointIds": [
+          "quest-320:7881dea34c21ecd00094f98d59db5239"
+        ],
+        "unlessStarted": true
+      },
+      "nativeCutoffValidated": false
+    },
+    {
+      "questKey": "quest-133",
+      "questName": "Szemrane interesy",
+      "rule": {
+        "beforeQuestKey": "quest-141",
+        "when": "Przed rozmową z Lambertem w Siedmiu Kotach",
+        "note": "Najpierw wykonaj Szemrane interesy na Faroe. Rozmowa z Lambertem w Siedmiu Kotach blokuje to zadanie.",
+        "kind": "unavailable",
+        "sourceUrl": "https://witcher.fandom.com/wiki/Flesh_for_Sale",
+        "checkpointIds": [
+          "quest-141:4"
+        ]
+      },
+      "nativeCutoffValidated": false
+    },
+    {
+      "questKey": "quest-141",
+      "questName": "Po nitce do kłębka",
+      "rule": {
+        "beforeQuestKey": "quest-229",
+        "when": "Przed zabraniem Umy",
+        "note": "Zakończ sprawę Lamberta przed odebraniem Umy we Wrońcach. Lambert przeniesie się wtedy do Kaer Morhen.",
+        "kind": "fail",
+        "sourceUrl": "https://witcher.fandom.com/wiki/Ugly_Baby",
+        "checkpointIds": [
+          "quest-229:5f4457a24f5b8ebe392cdc82e2c32138",
+          "quest-229:ac561d6945c12dd7fd64d6bc73e4f0f1"
+        ]
+      },
+      "nativeCutoffValidated": false
+    },
+    {
+      "questKey": "quest-184",
+      "questName": "Obcy w obcym kraju",
+      "rule": {
+        "beforeQuestKey": "quest-219",
+        "when": "Przed Królewskim gambitem",
+        "note": "Ukończenie lub porażka Królewskiego gambitu odbiera dostęp do tej sekwencji. Zlecenie z Eldbergu i sprawę Lugosów załatw wcześniej.",
+        "kind": "fail",
+        "sourceUrl": "https://www.neoseeker.com/the-witcher-3-wild-hunt/Kings_Gambit",
+        "boundaryState": "started",
+        "checkpointIds": [
+          "quest-219:dd8dd9bb495fa8ee51fe75af685a41c9",
+          "quest-219:0238f17f4bf81f5de85283acba6e330e",
+          "quest-219:54f011fc406c0f27583d46ad64761567",
+          "quest-219:2af61ba9499d39024e0f93b2249023ae",
+          "quest-219:6ed441654653682fb3dcfcba08d72c72",
+          "quest-219:7502bf5c4d55ba4136110f871aab851e",
+          "quest-219:31069aaf47aebcb32a5df2b7fb82ea34",
+          "quest-219:776589964659b15b214d19a1b7b00b12",
+          "quest-219:fd68afe241778a539d734da29f6ff10c",
+          "quest-219:c09b799c4e4821107dc0c19fef59a86a",
+          "quest-219:38a378864142bd525af09aa3fd8e34df",
+          "quest-219:066f6d2348824b21f50237bcd329119c",
+          "quest-219:5fb4be194d9476463aa46185acaac77f",
+          "quest-219:a7ce2a294e0bd1c7efbb0aa6196f7f95",
+          "quest-219:0d16d9a44b0777d722766f871cdd2db6",
+          "quest-219:eecd7a7b44de4b18ff1cb0a8a65a94af",
+          "quest-219:27ff34674f0d76331b535ca9a0e27748",
+          "quest-219:bb7b261f4e2384fd17f5fb8b95ae5dcf",
+          "quest-219:7675c5c44706b90685f2858317a95bb1",
+          "quest-219:2fe5809d43719627faa055910f82383f",
+          "quest-219:4e5dae6f4d556ef5f470a1a2df00b72d",
+          "quest-219:94f304534cc5fd23b9d83198a4f33c03",
+          "quest-219:abbd208e478cf4bd76ba1d8e43b25c5c",
+          "quest-219:442a311d431263b08d1c31961f36d60f",
+          "quest-219:883c934e40f37d1be8fbabbd6dbbf4e4",
+          "quest-219:7f88ad1e4883ca04b23b18ba3ccf2686",
+          "quest-219:df569958479c137b0c7de7b4ea4fd2c6",
+          "quest-219:10a804a6444e6b7ec758aeac19701f55",
+          "quest-219:ea6aee0743d060a2a095a5a44dafaadd",
+          "quest-219:83201bcd4015a156b9a6aaa742f9f9d2",
+          "quest-219:70202ce741de3284556093b58c7dafa1",
+          "quest-219:8a663ea04d146746be1a6c9f0e2347e9",
+          "quest-219:990479a94c80818c9e7515b432ec81fb",
+          "quest-219:5b2faa3f479e79663942f0b3e3d27eae",
+          "quest-219:04115df34ed50e14510162a9d7cbf06c",
+          "quest-219:59ab5a2a4779c6325824dcbd9c348bc6",
+          "quest-219:85dbfba048e6ed9d4959039ef1571c2f",
+          "quest-219:1d7d77964d94dae46bc6be8ea25149e0",
+          "quest-219:ebebb3614077da555c4b4c8d406bd85c",
+          "quest-219:9290c013492bab2cf6f58a893f0ba5d9",
+          "quest-219:4839617646428188002415bf64f7f6e2"
+        ]
+      },
+      "nativeCutoffValidated": false
+    },
+    {
+      "questKey": "quest-183",
+      "questName": "Jaskinia Snów",
+      "rule": {
+        "beforeQuestKey": "quest-219",
+        "when": "Przed Królewskim gambitem",
+        "note": "Wykonaj wyprawę z Niebieskim Lugosem przed wydarzeniami uczty sukcesyjnej.",
+        "kind": "fail",
+        "sourceUrl": "https://witcher.fandom.com/wiki/The_Cave_of_Dreams",
+        "boundaryState": "started",
+        "checkpointIds": [
+          "quest-219:dd8dd9bb495fa8ee51fe75af685a41c9",
+          "quest-219:0238f17f4bf81f5de85283acba6e330e",
+          "quest-219:54f011fc406c0f27583d46ad64761567",
+          "quest-219:2af61ba9499d39024e0f93b2249023ae",
+          "quest-219:6ed441654653682fb3dcfcba08d72c72",
+          "quest-219:7502bf5c4d55ba4136110f871aab851e",
+          "quest-219:31069aaf47aebcb32a5df2b7fb82ea34",
+          "quest-219:776589964659b15b214d19a1b7b00b12",
+          "quest-219:fd68afe241778a539d734da29f6ff10c",
+          "quest-219:c09b799c4e4821107dc0c19fef59a86a",
+          "quest-219:38a378864142bd525af09aa3fd8e34df",
+          "quest-219:066f6d2348824b21f50237bcd329119c",
+          "quest-219:5fb4be194d9476463aa46185acaac77f",
+          "quest-219:a7ce2a294e0bd1c7efbb0aa6196f7f95",
+          "quest-219:0d16d9a44b0777d722766f871cdd2db6",
+          "quest-219:eecd7a7b44de4b18ff1cb0a8a65a94af",
+          "quest-219:27ff34674f0d76331b535ca9a0e27748",
+          "quest-219:bb7b261f4e2384fd17f5fb8b95ae5dcf",
+          "quest-219:7675c5c44706b90685f2858317a95bb1",
+          "quest-219:2fe5809d43719627faa055910f82383f",
+          "quest-219:4e5dae6f4d556ef5f470a1a2df00b72d",
+          "quest-219:94f304534cc5fd23b9d83198a4f33c03",
+          "quest-219:abbd208e478cf4bd76ba1d8e43b25c5c",
+          "quest-219:442a311d431263b08d1c31961f36d60f",
+          "quest-219:883c934e40f37d1be8fbabbd6dbbf4e4",
+          "quest-219:7f88ad1e4883ca04b23b18ba3ccf2686",
+          "quest-219:df569958479c137b0c7de7b4ea4fd2c6",
+          "quest-219:10a804a6444e6b7ec758aeac19701f55",
+          "quest-219:ea6aee0743d060a2a095a5a44dafaadd",
+          "quest-219:83201bcd4015a156b9a6aaa742f9f9d2",
+          "quest-219:70202ce741de3284556093b58c7dafa1",
+          "quest-219:8a663ea04d146746be1a6c9f0e2347e9",
+          "quest-219:990479a94c80818c9e7515b432ec81fb",
+          "quest-219:5b2faa3f479e79663942f0b3e3d27eae",
+          "quest-219:04115df34ed50e14510162a9d7cbf06c",
+          "quest-219:59ab5a2a4779c6325824dcbd9c348bc6",
+          "quest-219:85dbfba048e6ed9d4959039ef1571c2f",
+          "quest-219:1d7d77964d94dae46bc6be8ea25149e0",
+          "quest-219:ebebb3614077da555c4b4c8d406bd85c",
+          "quest-219:9290c013492bab2cf6f58a893f0ba5d9",
+          "quest-219:4839617646428188002415bf64f7f6e2"
+        ]
+      },
+      "nativeCutoffValidated": false
+    },
+    {
+      "questKey": "quest-200",
+      "questName": "Ostatnie życzenie",
+      "rule": {
+        "beforeQuestKey": "quest-229",
+        "when": "Przed zabraniem Umy",
+        "note": "Dokończ spotkanie z Yennefer, zanim odbierzesz Umę we Wrońcach.",
+        "kind": "fail",
+        "sourceUrl": "https://witcher.fandom.com/wiki/The_Last_Wish_%28quest%29",
+        "checkpointIds": [
+          "quest-229:5f4457a24f5b8ebe392cdc82e2c32138",
+          "quest-229:ac561d6945c12dd7fd64d6bc73e4f0f1"
+        ]
+      },
+      "nativeCutoffValidated": false
+    },
+    {
+      "questKey": "quest-213",
+      "questName": "Władca Undvik",
+      "rule": {
+        "beforeQuestKey": "quest-249",
+        "when": "Przed wpłynięciem na Wyspę Mgieł",
+        "note": "Zakończ przed potwierdzeniem komunikatu gry i wpłynięciem na wyspę. Samo pojawienie się „Wyspy Mgieł” w dzienniku nie zamyka zadań.",
+        "kind": "fail",
+        "sourceUrl": "https://witcher.fandom.com/wiki/The_Isle_of_Mists_%28quest%29",
+        "checkpointIds": [
+          "quest-249:cf33ebd84113d71ca4bcb1a78394e958"
+        ]
+      },
+      "nativeCutoffValidated": false
+    },
+    {
+      "questKey": "quest-214",
+      "questName": "Wybraniec bogów",
+      "rule": {
+        "beforeQuestKey": "quest-249",
+        "when": "Przed wpłynięciem na Wyspę Mgieł",
+        "note": "Zakończ przed potwierdzeniem komunikatu gry i wpłynięciem na wyspę. Samo pojawienie się „Wyspy Mgieł” w dzienniku nie zamyka zadań.",
+        "kind": "fail",
+        "sourceUrl": "https://witcher.fandom.com/wiki/The_Isle_of_Mists_%28quest%29",
+        "checkpointIds": [
+          "quest-249:cf33ebd84113d71ca4bcb1a78394e958"
+        ]
+      },
+      "nativeCutoffValidated": false
+    },
+    {
+      "questKey": "quest-219",
+      "questName": "Królewski gambit",
+      "rule": {
+        "beforeQuestKey": "quest-249",
+        "when": "Przed wpłynięciem na Wyspę Mgieł",
+        "note": "Zakończ przed potwierdzeniem komunikatu gry i wpłynięciem na wyspę. Samo pojawienie się „Wyspy Mgieł” w dzienniku nie zamyka zadań.",
+        "kind": "fail",
+        "sourceUrl": "https://witcher.fandom.com/wiki/The_Isle_of_Mists_%28quest%29",
+        "checkpointIds": [
+          "quest-249:cf33ebd84113d71ca4bcb1a78394e958"
+        ]
+      },
+      "nativeCutoffValidated": false
+    },
+    {
+      "questKey": "quest-220",
+      "questName": "Koronacja",
+      "rule": {
+        "beforeQuestKey": "quest-285",
+        "when": "Przed rozpoczęciem Przygotowań do bitwy",
+        "note": "Koronacja nie przepada przy samej Wyspie Mgieł. Weź udział, zanim rozpoczną się Przygotowania do bitwy.",
+        "kind": "fail",
+        "sourceUrl": "https://witcher.fandom.com/wiki/Coronation",
+        "boundaryState": "started",
+        "checkpointIds": [
+          "quest-285:6adaf3fa4d1227fd25b50093b550c9c4",
+          "quest-285:1a07f1c447c21e71b4eaec89ed023207",
+          "quest-285:c2c953ec4cd99cc855c45b83ccdd39ce",
+          "quest-285:da62dd4e4bbaa9469eb58f81b90cd547",
+          "quest-285:4b103a6842bf1acf94f9099021d15170",
+          "quest-285:8c4d9da04210fb0b8b06cdb5eb5f0926"
+        ]
+      },
+      "nativeCutoffValidated": false
+    },
+    {
+      "questKey": "quest-280",
+      "questName": "Miecz Berengara",
+      "rule": {
+        "beforeQuestKey": "quest-249",
+        "when": "Rozmowa z Vesemirem przed Wyspą Mgieł",
+        "note": "Rozmowę z Vesemirem załatw przed wyjazdem. Sam schemat może również zakończyć zadanie bez tej rozmowy.",
+        "kind": "content",
+        "sourceUrl": "https://witcher.fandom.com/wiki/Berengar%27s_Blade",
+        "unlessCheckpointIds": [
+          "quest-280:4e46350647a8491f8df394af7e79684e"
+        ]
+      },
+      "nativeCutoffValidated": false
+    },
+    {
+      "questKey": "quest-280",
+      "questName": "Miecz Berengara",
+      "rule": {
+        "beforeQuestKey": "quest-257",
+        "when": "Przed naradą rozpoczynającą obronę Kaer Morhen",
+        "note": "Zabierz schemat przed rozpoczęciem narady w Bitwie w Kaer Morhen. Wcześniejsza rozmowa z Vesemirem nie przedłuża tego terminu.",
+        "kind": "fail",
+        "sourceUrl": "https://witcher.fandom.com/wiki/Berengar%27s_Blade",
+        "checkpointIds": [
+          "quest-257:f34e39054835229b4373c390cf178869"
+        ]
+      },
+      "nativeCutoffValidated": false
+    },
+    {
+      "questKey": "quest-245",
+      "questName": "Towarzysze broni: Nilfgaard",
+      "rule": {
+        "beforeQuestKey": "quest-249",
+        "when": "Przed wpłynięciem na Wyspę Mgieł",
+        "note": "Zakończ przed potwierdzeniem komunikatu gry i wpłynięciem na wyspę. Samo pojawienie się „Wyspy Mgieł” w dzienniku nie zamyka zadań.",
+        "kind": "fail",
+        "sourceUrl": "https://witcher.fandom.com/wiki/The_Isle_of_Mists_%28quest%29",
+        "checkpointIds": [
+          "quest-249:cf33ebd84113d71ca4bcb1a78394e958"
+        ]
+      },
+      "nativeCutoffValidated": false
+    },
+    {
+      "questKey": "quest-246",
+      "questName": "Towarzysze broni: Skellige",
+      "rule": {
+        "beforeQuestKey": "quest-249",
+        "when": "Przed wpłynięciem na Wyspę Mgieł",
+        "note": "Zakończ przed potwierdzeniem komunikatu gry i wpłynięciem na wyspę. Samo pojawienie się „Wyspy Mgieł” w dzienniku nie zamyka zadań.",
+        "kind": "fail",
+        "sourceUrl": "https://witcher.fandom.com/wiki/The_Isle_of_Mists_%28quest%29",
+        "checkpointIds": [
+          "quest-249:cf33ebd84113d71ca4bcb1a78394e958"
+        ]
+      },
+      "nativeCutoffValidated": false
+    },
+    {
+      "questKey": "quest-247",
+      "questName": "Towarzysze broni: Velen",
+      "rule": {
+        "beforeQuestKey": "quest-249",
+        "when": "Przed wpłynięciem na Wyspę Mgieł",
+        "note": "Zakończ przed potwierdzeniem komunikatu gry i wpłynięciem na wyspę. Samo pojawienie się „Wyspy Mgieł” w dzienniku nie zamyka zadań.",
+        "kind": "fail",
+        "sourceUrl": "https://witcher.fandom.com/wiki/The_Isle_of_Mists_%28quest%29",
+        "checkpointIds": [
+          "quest-249:cf33ebd84113d71ca4bcb1a78394e958"
+        ]
+      },
+      "nativeCutoffValidated": false
+    },
+    {
+      "questKey": "quest-248",
+      "questName": "Towarzysze broni: Novigrad",
+      "rule": {
+        "beforeQuestKey": "quest-249",
+        "when": "Przed wpłynięciem na Wyspę Mgieł",
+        "note": "Zakończ przed potwierdzeniem komunikatu gry i wpłynięciem na wyspę. Samo pojawienie się „Wyspy Mgieł” w dzienniku nie zamyka zadań.",
+        "kind": "fail",
+        "sourceUrl": "https://witcher.fandom.com/wiki/The_Isle_of_Mists_%28quest%29",
+        "checkpointIds": [
+          "quest-249:cf33ebd84113d71ca4bcb1a78394e958"
+        ]
+      },
+      "nativeCutoffValidated": false
+    },
+    {
+      "questKey": "quest-144",
+      "questName": "Ostatnia przysługa",
+      "rule": {
+        "beforeQuestKey": "guide-ostatnieprzygotowania",
+        "when": "Przed zakończeniem Ostatnich przygotowań",
+        "note": "Jeśli Triss oferuje odzyskanie ciała Keiry, załatw to od razu. Po zakończeniu przygotowań ta jednorazowa przysługa przepada.",
+        "kind": "fail",
+        "sourceUrl": "https://witcher.fandom.com/wiki/A_Final_Kindness"
+      },
+      "nativeCutoffValidated": false
+    },
+    {
+      "questKey": "quest-301",
+      "questName": "Racja stanu",
+      "rule": {
+        "beforeQuestKey": "quest-296",
+        "when": "Przed Na cienkim lodzie",
+        "note": "Ukończ spisek i rozstrzygnij los Roche’a, Vesa, Talara oraz Dijkstry przed rozpoczęciem finałowej bitwy.",
+        "kind": "fail",
+        "sourceUrl": "https://witcher.fandom.com/wiki/Reason_of_State",
+        "boundaryState": "started",
+        "checkpointIds": [
+          "quest-296:f98b7d8d4fa892bdfd4bddb5e58a52d2",
+          "quest-296:dae2f98f432adbdf1bfe89b9fa83eb16",
+          "quest-296:0e11430a4e1452e18b84eea4d09e18c3",
+          "quest-296:17e57e4947bb90fffd0a5393a2fa8e52",
+          "quest-296:dc0b98b942930015f82c5c94940f9990",
+          "quest-296:21cdcba644aa39c00c586989ec2cf313",
+          "quest-296:30c33a8b4ebb45ecdc39f8879fc7ec72",
+          "quest-296:fadf35cc4b70491bf92b299a696b8cba",
+          "quest-296:457a754843d93850f9f006b77085c97a",
+          "quest-296:809bd27540c21efa93a4dca2a3b46af8"
+        ]
+      },
+      "nativeCutoffValidated": false
+    },
+    {
+      "questKey": "quest-10",
+      "questName": "Wierny przyjaciel",
+      "rule": {
+        "beforeQuestKey": "quest-299",
+        "when": "Podczas epilogu cesarzowej, przed jego końcem",
+        "note": "Po wyjściu z gospody natychmiast schwytaj konia. Zakończenie epilogu usuwa to zdarzenie.",
+        "kind": "fail",
+        "sourceUrl": "https://witcher.fandom.com/wiki/Faithful_Friend"
+      },
+      "nativeCutoffValidated": false
+    },
+    {
+      "questKey": "quest-419",
+      "questName": "Skarby spod celi",
+      "rule": {
+        "beforeQuestKey": "quest-418",
+        "when": "Przed wyjściem z więzienia",
+        "note": "Zostaw młotek i dłutko w skrytce. Po siedmiu dniach odbierz plakat z luźnej cegły, zanim wyjdziesz za strażnikiem.",
+        "kind": "fail",
+        "sourceUrl": "https://witcher.fandom.com/wiki/The_Perks_of_Being_a_Jailbird",
+        "checkpointIds": [
+          "quest-418:c57e04474f8e878608caaeb8854273a2"
+        ],
+        "routePointId": "finish:quest-418"
+      },
+      "nativeCutoffValidated": false
+    },
+    {
+      "questKey": "quest-408",
+      "questName": "Gę, gę, gę!",
+      "rule": {
+        "beforeQuestKey": "quest-407",
+        "when": "Przed opuszczeniem Krainy Tysiąca Baśni",
+        "note": "Odszukaj Balbinę po piórach, pokonaj Rumtzaysa, zabierz klucz i otwórz klatkę. Zjedz złote jajo przed wyjściem: poza krainą znika.",
+        "kind": "fail",
+        "sourceUrl": "https://witcher.fandom.com/wiki/Duck%2C_Duck%2C_Goosed%21",
+        "checkpointIds": [
+          "quest-407:2546c3874d926f4e0fc062bbe67ab00f"
+        ],
+        "routePointId": "finish:quest-407"
+      },
+      "nativeCutoffValidated": false
+    },
+    {
+      "questKey": "quest-367",
+      "questName": "W starym młynie",
+      "rule": {
+        "beforeQuestKey": "quest-387",
+        "when": "Przed ukończeniem Leża Bestii",
+        "note": "To krótkie okno po „Pogłosie”: obejrzyj młyn przed ukończeniem kolejnej misji „Leże Bestii”, nie dopiero przed „Wino rzecz święta”.",
+        "kind": "fail",
+        "sourceUrl": "https://witcher.fandom.com/wiki/Where_Children_Toil%2C_Toys_Waste_Away"
+      },
+      "nativeCutoffValidated": false
+    },
+    {
+      "questKey": "quest-335",
+      "questName": "Pieśń rycerskiego serca",
+      "rule": {
+        "beforeQuestKey": "quest-403",
+        "when": "Przed spotkaniem z kapitanem de la Tour",
+        "note": "Ukończ turniej przed spotkaniem z kapitanem w „Szturmie na Dun Tynne”.",
+        "kind": "fail",
+        "sourceUrl": "https://witcher.fandom.com/wiki/The_Warble_of_a_Smitten_Knight",
+        "checkpointIds": [
+          "quest-403:dcd29f044632a35d29d1049af3e7da8c",
+          "quest-403:22796cec4f26dbee51996aac51218389"
+        ]
+      },
+      "nativeCutoffValidated": false
+    },
+    {
+      "questKey": "quest-390",
+      "questName": "Awantura o wino: Nieczysta gra",
+      "rule": {
+        "beforeQuestKey": "quest-353",
+        "when": "Przed oddaniem raportu o winnicy",
+        "note": "Zakończ śledztwo przed oddaniem raportu. Później samo zadanie może nadal być dostępne, lecz zmienia się wynik i nagroda.",
+        "kind": "content",
+        "sourceUrl": "https://witcher.fandom.com/wiki/Wine_Wars%3A_The_Deus_in_the_Machina",
+        "checkpointIds": [
+          "quest-353:c58aa4cf40745cfd614b92a79e9cdb8f"
+        ]
+      },
+      "nativeCutoffValidated": false
+    },
+    {
+      "questKey": "quest-390",
+      "questName": "Awantura o wino: Nieczysta gra",
+      "rule": {
+        "beforeQuestKey": "quest-354",
+        "when": "Przed oddaniem raportu o winnicy",
+        "note": "Zakończ śledztwo przed oddaniem raportu. Później samo zadanie może nadal być dostępne, lecz zmienia się wynik i nagroda.",
+        "kind": "content",
+        "sourceUrl": "https://witcher.fandom.com/wiki/Wine_Wars%3A_The_Deus_in_the_Machina",
+        "checkpointIds": [
+          "quest-354:a0030c71470178ace2005d8569d51ce1"
+        ]
+      },
+      "nativeCutoffValidated": false
+    },
+    {
+      "questKey": "native-ef8415f648a57c62555ac2bb2c4492d5",
+      "questName": "Towarzysze broni",
+      "rule": {
+        "beforeQuestKey": "quest-249",
+        "when": "Przed wpłynięciem na Wyspę Mgieł",
+        "note": "Porozmawiaj z sojusznikami przed wyruszeniem. Zamknięty termin nie oznacza, że zwerbowałeś wszystkich ani że wariant Keiry był dostępny.",
+        "kind": "fail",
+        "sourceUrl": "https://witcher.fandom.com/wiki/Brothers_In_Arms",
+        "checkpointIds": [
+          "quest-249:cf33ebd84113d71ca4bcb1a78394e958"
+        ]
+      },
+      "nativeCutoffValidated": false
+    },
+    {
+      "questKey": "native-449136a0441ee01cbac32d885ba3012f",
+      "questName": "Tajemniczy pasażer łodzi",
+      "rule": {
+        "beforeQuestKey": "quest-62",
+        "when": "Przed historią Ciri: Wyjście z cienia",
+        "note": "Najpierw dokończ śledztwo na Skellige i porozmawiaj z Donarem. Po ostatniej historii Ciri opowiedzianej przez Barona ten dodatkowy trop nie jest dostępny.",
+        "kind": "fail",
+        "sourceUrl": "https://witcher.fandom.com/wiki/A_Mysterious_Passenger",
+        "routeAlternative": true
+      },
+      "nativeCutoffValidated": false
+    }
+  ],
+  "effects": [
+    {
+      "decisionId": "cargo-truth",
+      "optionId": "return",
+      "effect": {
+        "kind": "exclude-checkpoints",
+        "questKey": "quest-36",
+        "note": "Nie oskarżasz kupca, więc pomijasz pościg i schwytanie.",
+        "checkpointIds": [
+          "quest-36:0a817f114a9e85b0f64c7e9a3ba4cc1f",
+          "quest-36:adbc67cc41dcf45ddeaedda6325715b0",
+          "quest-36:7bcc1c924bf0cccded65c1ac16d24693",
+          "quest-36:7653b75f4b0bc8716e41da990e745321"
+        ]
+      },
+      "nativeOutcomeValidated": false
+    },
+    {
+      "decisionId": "arsonist",
+      "optionId": "bribe",
+      "effect": {
+        "kind": "exclude-checkpoints",
+        "questKey": "quest-37",
+        "note": "Nie doprowadzasz podpalacza do Willisa. Pomijasz walkę na pięści i eskortę.",
+        "checkpointIds": [
+          "quest-37:cc013ecd44a666fd2a6b8ab49e23c8ce",
+          "quest-37:eb19307548cfb3a74a0b3fae3c7872f4"
+        ]
+      },
+      "nativeOutcomeValidated": false
+    },
+    {
+      "decisionId": "arsonist",
+      "optionId": "bribe",
+      "effect": {
+        "kind": "update-checkpoint",
+        "questKey": "quest-37",
+        "note": "Powrót kończy wariant z łapówką.",
+        "checkpointIds": [
+          "quest-37:135e994d46171d4ba43a8fa002cc4991"
+        ],
+        "title": "Wróć do Willisa bez ujawniania podpalacza"
+      },
+      "nativeOutcomeValidated": false
+    },
+    {
+      "decisionId": "gaetan",
+      "optionId": "spare",
+      "effect": {
+        "kind": "quest-note",
+        "questKey": "guide-bierzcochcesz",
+        "note": "Oszczędzenie Gaetana zachowuje możliwość przyjęcia zadania o skrytce. Zapytaj go o wynagrodzenie."
+      },
+      "nativeOutcomeValidated": false
+    },
+    {
+      "decisionId": "gaetan",
+      "optionId": "kill",
+      "effect": {
+        "kind": "exclude-quest",
+        "questKey": "guide-bierzcochcesz",
+        "note": "Po śmierci Gaetana nie dostaniesz od niego zadania o skrytce. Teigr można zdobyć z jego ciała."
+      },
+      "nativeOutcomeValidated": false
+    },
+    {
+      "decisionId": "keira",
+      "optionId": "kaer-morhen",
+      "effect": {
+        "kind": "exclude-quest",
+        "questKey": "quest-144",
+        "note": "Ten los Keiry pomija odzyskanie jej ciała z rynku w Novigradzie."
+      },
+      "nativeOutcomeValidated": false
+    },
+    {
+      "decisionId": "keira",
+      "optionId": "kaer-morhen",
+      "effect": {
+        "kind": "quest-note",
+        "questKey": "quest-257",
+        "note": "Keira przybywa do obrony warowni i automatycznie ratuje Lamberta."
+      },
+      "nativeOutcomeValidated": false
+    },
+    {
+      "decisionId": "keira",
+      "optionId": "radovid",
+      "effect": {
+        "kind": "quest-note",
+        "questKey": "quest-144",
+        "note": "Radowid każe stracić Keirę. Podczas Ostatnich przygotowań możesz pomóc Triss odzyskać ciało."
+      },
+      "nativeOutcomeValidated": false
+    },
+    {
+      "decisionId": "keira",
+      "optionId": "radovid",
+      "effect": {
+        "kind": "exclude-quest",
+        "questKey": "quest-247",
+        "note": "Keira nie może zostać zwerbowana do obrony Kaer Morhen."
+      },
+      "nativeOutcomeValidated": false
+    },
+    {
+      "decisionId": "keira",
+      "optionId": "radovid",
+      "effect": {
+        "kind": "quest-note",
+        "questKey": "quest-257",
+        "note": "Bez Keiry musisz osobiście pomóc Lambertowi podczas walki. Jego śmierć nie jest przesądzona."
+      },
+      "nativeOutcomeValidated": false
+    },
+    {
+      "decisionId": "keira",
+      "optionId": "fight",
+      "effect": {
+        "kind": "exclude-quest",
+        "questKey": "quest-144",
+        "note": "Ten los Keiry pomija odzyskanie jej ciała z rynku w Novigradzie."
+      },
+      "nativeOutcomeValidated": false
+    },
+    {
+      "decisionId": "keira",
+      "optionId": "fight",
+      "effect": {
+        "kind": "exclude-quest",
+        "questKey": "quest-247",
+        "note": "Keira nie może zostać zwerbowana do obrony Kaer Morhen."
+      },
+      "nativeOutcomeValidated": false
+    },
+    {
+      "decisionId": "keira",
+      "optionId": "fight",
+      "effect": {
+        "kind": "quest-note",
+        "questKey": "quest-257",
+        "note": "Bez Keiry musisz osobiście pomóc Lambertowi podczas walki. Jego śmierć nie jest przesądzona."
+      },
+      "nativeOutcomeValidated": false
+    },
+    {
+      "decisionId": "tree-spirit",
+      "optionId": "free",
+      "effect": {
+        "kind": "update-checkpoint",
+        "questKey": "guide-szepczacewzgorze",
+        "note": "Składniki i czarny koń pozostają w planie.",
+        "checkpointIds": [
+          "guide-szepczacewzgorze:6"
+        ],
+        "title": "Przeprowadź obrzęd i uwolnij ducha"
+      },
+      "nativeOutcomeValidated": false
+    },
+    {
+      "decisionId": "tree-spirit",
+      "optionId": "free",
+      "effect": {
+        "kind": "quest-note",
+        "questKey": "quest-107",
+        "note": "W standardowym przebiegu trzeba zdjąć klątwę z Anny. Wybór lalki nie ocali jej życia. Wczesne uwolnienie ducha może zmienić przebieg."
+      },
+      "nativeOutcomeValidated": false
+    },
+    {
+      "decisionId": "tree-spirit",
+      "optionId": "kill",
+      "effect": {
+        "kind": "exclude-checkpoints",
+        "questKey": "guide-szepczacewzgorze",
+        "note": "Zniszczenie serca pomija składniki obrzędu uwolnienia.",
+        "checkpointIds": [
+          "guide-szepczacewzgorze:3",
+          "guide-szepczacewzgorze:4",
+          "guide-szepczacewzgorze:5"
+        ]
+      },
+      "nativeOutcomeValidated": false
+    },
+    {
+      "decisionId": "tree-spirit",
+      "optionId": "kill",
+      "effect": {
+        "kind": "update-checkpoint",
+        "questKey": "guide-szepczacewzgorze",
+        "note": "Kończysz wariant walki z duchem.",
+        "checkpointIds": [
+          "guide-szepczacewzgorze:6"
+        ],
+        "title": "Zniszcz serce i wróć do sołtysa"
+      },
+      "nativeOutcomeValidated": false
+    },
+    {
+      "decisionId": "tree-spirit",
+      "optionId": "kill",
+      "effect": {
+        "kind": "quest-note",
+        "questKey": "quest-107",
+        "note": "W standardowym przebiegu Anna pozostaje przy życiu, lecz potrzebuje leczenia. Baron wyrusza z nią po pomoc."
+      },
+      "nativeOutcomeValidated": false
+    },
+    {
+      "decisionId": "tree-spirit",
+      "optionId": "trick",
+      "effect": {
+        "kind": "update-checkpoint",
+        "questKey": "guide-szepczacewzgorze",
+        "note": "Oszustwo nadal wymaga przygotowania obrzędu.",
+        "checkpointIds": [
+          "guide-szepczacewzgorze:6"
+        ],
+        "title": "Przygotuj obrzęd, potem oszukaj ducha"
+      },
+      "nativeOutcomeValidated": false
+    },
+    {
+      "decisionId": "tree-spirit",
+      "optionId": "trick",
+      "effect": {
+        "kind": "quest-note",
+        "questKey": "quest-107",
+        "note": "W standardowym przebiegu Anna pozostaje przy życiu, lecz potrzebuje leczenia. Baron wyrusza z nią po pomoc."
+      },
+      "nativeOutcomeValidated": false
+    },
+    {
+      "decisionId": "triss-kiss",
+      "optionId": "wait",
+      "effect": {
+        "kind": "exclude-quest",
+        "questKey": "quest-25",
+        "note": "Brak pełnego romansu z jedną z czarodziejek pomija ich wspólne rozliczenie Geralta."
+      },
+      "nativeOutcomeValidated": false
+    },
+    {
+      "decisionId": "ves",
+      "optionId": "save",
+      "effect": {
+        "kind": "quest-note",
+        "questKey": "quest-248",
+        "note": "Po pomocy Ves poproś Roche’a o wsparcie obrony warowni."
+      },
+      "nativeOutcomeValidated": false
+    },
+    {
+      "decisionId": "ves",
+      "optionId": "lose",
+      "effect": {
+        "kind": "exclude-checkpoints",
+        "questKey": "quest-248",
+        "note": "Po śmierci Ves Roche odmawia pomocy w Kaer Morhen. To nie zamyka automatycznie Racji stanu.",
+        "checkpointIds": [
+          "quest-248:39782c2245543d849de9acbd5893c82f",
+          "quest-248:3e787d8b42fe75008d46b389887b5d0b"
+        ]
+      },
+      "nativeOutcomeValidated": false
+    },
+    {
+      "decisionId": "triss-romance",
+      "optionId": "love",
+      "effect": {
+        "kind": "quest-note",
+        "questKey": "quest-25",
+        "note": "To spotkanie wystąpi tylko przy pełnym romansie z obiema czarodziejkami. Obie wtedy odrzucą Geralta."
+      },
+      "nativeOutcomeValidated": false
+    },
+    {
+      "decisionId": "triss-romance",
+      "optionId": "goodbye",
+      "effect": {
+        "kind": "exclude-quest",
+        "questKey": "quest-25",
+        "note": "Brak pełnego romansu z jedną z czarodziejek pomija ich wspólne rozliczenie Geralta."
+      },
+      "nativeOutcomeValidated": false
+    },
+    {
+      "decisionId": "nathaniel",
+      "optionId": "kill-now",
+      "effect": {
+        "kind": "exclude-checkpoints",
+        "questKey": "quest-208",
+        "note": "Śledztwo kończy się na błędnym podejrzanym. Nie odwiedzasz magazynu Huberta.",
+        "checkpointIds": [
+          "quest-208:8"
+        ]
+      },
+      "nativeOutcomeValidated": false
+    },
+    {
+      "decisionId": "nathaniel",
+      "optionId": "kill-now",
+      "effect": {
+        "kind": "update-checkpoint",
+        "questKey": "quest-208",
+        "note": "Prawdziwy zabójca pozostaje na wolności.",
+        "checkpointIds": [
+          "quest-208:9"
+        ],
+        "title": "Wróć do szpitala po zabiciu Nataniela"
+      },
+      "nativeOutcomeValidated": false
+    },
+    {
+      "decisionId": "olgierd",
+      "optionId": "claim",
+      "effect": {
+        "kind": "exclude-checkpoints",
+        "questKey": "quest-361",
+        "note": "Bez wyzwania dla O’Dima nie rozwiązujesz jego zagadki.",
+        "checkpointIds": [
+          "quest-361:3938f4f14a6a09cd576968a478be9089"
+        ]
+      },
+      "nativeOutcomeValidated": false
+    },
+    {
+      "decisionId": "simun-prison",
+      "optionId": "axii",
+      "effect": {
+        "kind": "exclude-quest",
+        "questKey": "quest-197",
+        "note": "Wyjście dzięki Axii nie tworzy długu wobec Simuna."
+      },
+      "nativeOutcomeValidated": false
+    },
+    {
+      "decisionId": "simun-prison",
+      "optionId": "fight",
+      "effect": {
+        "kind": "exclude-quest",
+        "questKey": "quest-197",
+        "note": "Samodzielne wyjście z więzienia nie tworzy długu wobec Simuna."
+      },
+      "nativeOutcomeValidated": false
+    },
+    {
+      "decisionId": "simun-debt",
+      "optionId": "refuse",
+      "effect": {
+        "kind": "exclude-quest",
+        "questKey": "quest-197",
+        "note": "Odmowa przysługi przed gospodą zamyka zadanie przed jego rozpoczęciem."
+      },
+      "nativeOutcomeValidated": false
+    },
+    {
+      "decisionId": "simun-lake",
+      "optionId": "volund",
+      "effect": {
+        "kind": "exclude-checkpoints",
+        "questKey": "quest-197",
+        "note": "Wybrano walkę z Simunem, nie z Volundem.",
+        "checkpointIds": [
+          "quest-197:be011d86449ca740e26adfbce49258f2"
+        ]
+      },
+      "nativeOutcomeValidated": false
+    },
+    {
+      "decisionId": "simun-lake",
+      "optionId": "simun",
+      "effect": {
+        "kind": "exclude-checkpoints",
+        "questKey": "quest-197",
+        "note": "Wybrano walkę z Volundem, nie z Simunem.",
+        "checkpointIds": [
+          "quest-197:bc17a72a4638900a5560c3bef11aa956"
+        ]
+      },
+      "nativeOutcomeValidated": false
+    },
+    {
+      "decisionId": "yen-romance",
+      "optionId": "love",
+      "effect": {
+        "kind": "quest-note",
+        "questKey": "quest-25",
+        "note": "To spotkanie wystąpi tylko przy pełnym romansie z obiema czarodziejkami. Obie wtedy odrzucą Geralta."
+      },
+      "nativeOutcomeValidated": false
+    },
+    {
+      "decisionId": "yen-romance",
+      "optionId": "end",
+      "effect": {
+        "kind": "exclude-quest",
+        "questKey": "quest-25",
+        "note": "Brak pełnego romansu z jedną z czarodziejek pomija ich wspólne rozliczenie Geralta."
+      },
+      "nativeOutcomeValidated": false
+    },
+    {
+      "decisionId": "morkvarg",
+      "optionId": "meat",
+      "effect": {
+        "kind": "exclude-checkpoints",
+        "questKey": "quest-199",
+        "note": "Wariant z mięsem pomija odczarowanie kłem i nagrodę lichwiarza.",
+        "checkpointIds": [
+          "quest-199:9caf1b7b4cc36bf15b362d99360de03e",
+          "quest-199:685b87024f0db15bbeb036a305d8f10f"
+        ]
+      },
+      "nativeOutcomeValidated": false
+    },
+    {
+      "decisionId": "morkvarg",
+      "optionId": "fang",
+      "effect": {
+        "kind": "exclude-checkpoints",
+        "questKey": "quest-199",
+        "note": "Odczarowanie kłem zastępuje karmienie własnym mięsem.",
+        "checkpointIds": [
+          "quest-199:0073a0ed47c56b78d23fefb2f072bd1e"
+        ]
+      },
+      "nativeOutcomeValidated": false
+    },
+    {
+      "decisionId": "skellige-ruler",
+      "optionId": "cerys",
+      "effect": {
+        "kind": "quest-note",
+        "questKey": "quest-220",
+        "note": "Weź udział w koronacji przed rozpoczęciem Przygotowań do bitwy."
+      },
+      "nativeOutcomeValidated": false
+    },
+    {
+      "decisionId": "skellige-ruler",
+      "optionId": "hjalmar",
+      "effect": {
+        "kind": "quest-note",
+        "questKey": "quest-220",
+        "note": "Weź udział w koronacji przed rozpoczęciem Przygotowań do bitwy."
+      },
+      "nativeOutcomeValidated": false
+    },
+    {
+      "decisionId": "skellige-ruler",
+      "optionId": "neither",
+      "effect": {
+        "kind": "exclude-quest",
+        "questKey": "quest-220",
+        "note": "Bez pomocy w dochodzeniu tron przejmuje Svanrige. Geralt nie dostaje zadania udziału w koronacji."
+      },
+      "nativeOutcomeValidated": false
+    },
+    {
+      "decisionId": "ciri-snowball",
+      "optionId": "drink",
+      "effect": {
+        "kind": "exclude-checkpoints",
+        "questKey": "quest-235",
+        "note": "Wspólne picie zastępuje bitwę na śnieżki.",
+        "checkpointIds": [
+          "quest-235:3bf1977446105f2d45e1dea83488b9dc",
+          "quest-235:df8e7a2548967bb2c8557b862a634d6f",
+          "quest-235:07ef879c4e178cfde2ea81b29ea2d8d1",
+          "quest-235:d256ca3f45bab38dca54aebe92d8ca1a"
+        ]
+      },
+      "nativeOutcomeValidated": false
+    },
+    {
+      "decisionId": "ciri-emhyr",
+      "optionId": "mountain",
+      "effect": {
+        "kind": "exclude-quest",
+        "questKey": "quest-299",
+        "note": "Bez wizyty Ciri u Emhyra nie wystąpi epilog cesarzowej."
+      },
+      "nativeOutcomeValidated": false
+    },
+    {
+      "decisionId": "ciri-emhyr",
+      "optionId": "mountain",
+      "effect": {
+        "kind": "exclude-quest",
+        "questKey": "quest-10",
+        "note": "Ten epilog nie zawiera pościgu za koniem w Wiernym przyjacielu."
+      },
+      "nativeOutcomeValidated": false
+    },
+    {
+      "decisionId": "dijkstra-diplomacy",
+      "optionId": "talk",
+      "effect": {
+        "kind": "quest-note",
+        "questKey": "quest-301",
+        "note": "Rozmowa zachowuje możliwość udziału w spisku. Nadal wymagane są wcześniejsze zadania spiskowców."
+      },
+      "nativeOutcomeValidated": false
+    },
+    {
+      "decisionId": "dijkstra-diplomacy",
+      "optionId": "force",
+      "effect": {
+        "kind": "exclude-quest",
+        "questKey": "quest-301",
+        "note": "Złamanie nogi Dijkstrze blokuje udział w końcowym spisku."
+      },
+      "nativeOutcomeValidated": false
+    },
+    {
+      "decisionId": "north-ruler",
+      "optionId": "leave",
+      "effect": {
+        "kind": "exclude-quest",
+        "questKey": "quest-299",
+        "note": "Zwycięstwo Dijkstry wyklucza epilog cesarzowej."
+      },
+      "nativeOutcomeValidated": false
+    },
+    {
+      "decisionId": "north-ruler",
+      "optionId": "leave",
+      "effect": {
+        "kind": "exclude-quest",
+        "questKey": "quest-10",
+        "note": "Wierny przyjaciel występuje tylko w epilogu cesarzowej."
+      },
+      "nativeOutcomeValidated": false
+    },
+    {
+      "decisionId": "ciri-skjall",
+      "optionId": "visit",
+      "effect": {
+        "kind": "quest-note",
+        "questKey": "quest-286",
+        "note": "Po zgodzie na wizytę zadanie pozostaje w trasie. Udaj się z Ciri na cmentarz."
+      },
+      "nativeOutcomeValidated": false
+    },
+    {
+      "decisionId": "ciri-skjall",
+      "optionId": "refuse",
+      "effect": {
+        "kind": "exclude-quest",
+        "questKey": "quest-286",
+        "note": "Odmowa wizyty usuwa pogrzeb Skjalla z dalszego planu."
+      },
+      "nativeOutcomeValidated": false
+    },
+    {
+      "decisionId": "wight",
+      "optionId": "kill",
+      "effect": {
+        "kind": "exclude-quest",
+        "questKey": "quest-389",
+        "note": "Zabicie wichta uniemożliwia uratowanie Marleny i jej późniejsze zadanie."
+      },
+      "nativeOutcomeValidated": false
+    },
+    {
+      "decisionId": "wight",
+      "optionId": "kill",
+      "effect": {
+        "kind": "exclude-checkpoints",
+        "questKey": "quest-366",
+        "note": "Nie szukasz uratowanej Marleny po śladach odoru.",
+        "checkpointIds": [
+          "quest-366:5ea60e75473eeeee270601a161567add",
+          "quest-366:86d73531447be91285e1b0990456bb0e"
+        ]
+      },
+      "nativeOutcomeValidated": false
+    },
+    {
+      "decisionId": "wight-spoons",
+      "optionId": "no-spoons",
+      "effect": {
+        "kind": "exclude-checkpoints",
+        "questKey": "quest-366",
+        "note": "Po udanym zdjęciu klątwy pomijasz zabijanie wichta i pozyskanie ślinianek.",
+        "checkpointIds": [
+          "quest-366:cdbd3232410da807b25dc184c75d2d8f",
+          "quest-366:e77c23a2427d7fba974213a6c6642a10",
+          "quest-366:d7bb66ce459634e9ed3e9a8b1a30ba9d"
+        ]
+      },
+      "nativeOutcomeValidated": false
+    },
+    {
+      "decisionId": "wight-spoons",
+      "optionId": "no-spoons",
+      "effect": {
+        "kind": "quest-note",
+        "questKey": "quest-389",
+        "note": "Zadanie będzie dostępne dopiero po odnalezieniu Marleny, zabraniu jej do Corvo Bianco i odczekaniu. Sam wybór bez łyżek go nie rozpoczyna."
+      },
+      "nativeOutcomeValidated": false
+    },
+    {
+      "decisionId": "blood-wine-path",
+      "optionId": "syanna",
+      "effect": {
+        "kind": "exclude-quest",
+        "questKey": "quest-406",
+        "note": "Ścieżka Syanny pomija wizytę w jaskini Ukrytego."
+      },
+      "nativeOutcomeValidated": false
+    },
+    {
+      "decisionId": "blood-wine-path",
+      "optionId": "syanna",
+      "effect": {
+        "kind": "exclude-checkpoints",
+        "questKey": "quest-405",
+        "note": "W tym planie szukasz Damiena, zamiast pytać Orianę o Ukrytego.",
+        "checkpointIds": [
+          "quest-405:ca2c4ec34afa168535a631967f9976fb"
+        ]
+      },
+      "nativeOutcomeValidated": false
+    },
+    {
+      "decisionId": "blood-wine-path",
+      "optionId": "elder",
+      "effect": {
+        "kind": "exclude-quest",
+        "questKey": "quest-407",
+        "note": "Ostateczne spotkanie z Ukrytym pomija Krainę Tysiąca Baśni."
+      },
+      "nativeOutcomeValidated": false
+    },
+    {
+      "decisionId": "blood-wine-path",
+      "optionId": "elder",
+      "effect": {
+        "kind": "exclude-quest",
+        "questKey": "quest-418",
+        "note": "Na zakończonej ścieżce Ukrytego Geralt nie trafia do więzienia."
+      },
+      "nativeOutcomeValidated": false
+    },
+    {
+      "decisionId": "blood-wine-path",
+      "optionId": "elder",
+      "effect": {
+        "kind": "exclude-quest",
+        "questKey": "quest-419",
+        "note": "Na zakończonej ścieżce Ukrytego Geralt nie trafia do więzienia."
+      },
+      "nativeOutcomeValidated": false
+    },
+    {
+      "decisionId": "blood-wine-path",
+      "optionId": "elder",
+      "effect": {
+        "kind": "exclude-checkpoints",
+        "questKey": "quest-405",
+        "note": "W tym planie pomijasz poszukiwanie Damiena i wejście do baśni.",
+        "checkpointIds": [
+          "quest-405:d660e2c14fe1205a62f9d49532a11093",
+          "quest-405:b4df37a84edbf515fa9c0e8673a59de6",
+          "quest-405:794369ab4fe5b29780322fa1b6401e5f",
+          "quest-405:1a04e6fc45183278ee5c54bae1b0c341",
+          "quest-405:78130c134a5bb579445a62a7a451239c",
+          "quest-405:c77a74c6493af8a86804b9aa9fe99aa1"
+        ]
+      },
+      "nativeOutcomeValidated": false
+    },
+    {
+      "decisionId": "blood-wine-path",
+      "optionId": "elder",
+      "effect": {
+        "kind": "quest-note",
+        "questKey": "quest-416",
+        "note": "Ten finał prowadzi do śmierci obu sióstr. Wstążka i późniejsze śledztwo nie zmienią wyniku."
+      },
+      "nativeOutcomeValidated": false
+    },
+    {
+      "decisionId": "syanna-ribbon",
+      "optionId": "gwent",
+      "effect": {
+        "kind": "exclude-quest",
+        "questKey": "quest-418",
+        "note": "Wstążka ratuje Syannę przed Dettlaffem, więc więzienny wariant wypada z trasy."
+      },
+      "nativeOutcomeValidated": false
+    },
+    {
+      "decisionId": "syanna-ribbon",
+      "optionId": "gwent",
+      "effect": {
+        "kind": "exclude-quest",
+        "questKey": "quest-419",
+        "note": "Wstążka ratuje Syannę przed Dettlaffem, więc więzienny wariant wypada z trasy."
+      },
+      "nativeOutcomeValidated": false
+    },
+    {
+      "decisionId": "syanna-ribbon",
+      "optionId": "gwent",
+      "effect": {
+        "kind": "quest-note",
+        "questKey": "quest-415",
+        "note": "Wstążka ratuje Syannę. Walka z Dettlaffem jest obowiązkowa."
+      },
+      "nativeOutcomeValidated": false
+    },
+    {
+      "decisionId": "syanna-ribbon",
+      "optionId": "buy",
+      "effect": {
+        "kind": "exclude-quest",
+        "questKey": "quest-418",
+        "note": "Wstążka ratuje Syannę przed Dettlaffem, więc więzienny wariant wypada z trasy."
+      },
+      "nativeOutcomeValidated": false
+    },
+    {
+      "decisionId": "syanna-ribbon",
+      "optionId": "buy",
+      "effect": {
+        "kind": "exclude-quest",
+        "questKey": "quest-419",
+        "note": "Wstążka ratuje Syannę przed Dettlaffem, więc więzienny wariant wypada z trasy."
+      },
+      "nativeOutcomeValidated": false
+    },
+    {
+      "decisionId": "syanna-ribbon",
+      "optionId": "buy",
+      "effect": {
+        "kind": "quest-note",
+        "questKey": "quest-415",
+        "note": "Wstążka ratuje Syannę. Walka z Dettlaffem jest obowiązkowa."
+      },
+      "nativeOutcomeValidated": false
+    },
+    {
+      "decisionId": "syanna-ribbon",
+      "optionId": "skip",
+      "effect": {
+        "kind": "exclude-quest",
+        "questKey": "quest-416",
+        "note": "Bez wstążki Syanna ginie w Tesham Mutna. Zamiast ceremonii plan prowadzi do więzienia."
+      },
+      "nativeOutcomeValidated": false
+    },
+    {
+      "decisionId": "syanna-ribbon",
+      "optionId": "skip",
+      "effect": {
+        "kind": "quest-note",
+        "questKey": "quest-418",
+        "note": "Po śmierci Syanny Geralt trafia do więzienia. To zadanie pozostaje w planie."
+      },
+      "nativeOutcomeValidated": false
+    },
+    {
+      "decisionId": "dettlaff",
+      "optionId": "spare",
+      "effect": {
+        "kind": "exclude-checkpoints",
+        "questKey": "quest-415",
+        "note": "Pozwalasz mu odejść. Plan pomija przygotowania i walkę.",
+        "checkpointIds": [
+          "quest-415:fb462cc04d63edf41150a29a65a39bea",
+          "quest-415:638b2de342a25be8b63d88a48af62221",
+          "quest-415:281d367343940f12a1bcbca1c57c23ac"
+        ]
+      },
+      "nativeOutcomeValidated": false
+    },
+    {
+      "decisionId": "fifth-victim",
+      "optionId": "skip",
+      "effect": {
+        "kind": "exclude-checkpoints",
+        "questKey": "quest-416",
+        "note": "Idziesz na ceremonię bez śledztwa i rozmowy w celi.",
+        "checkpointIds": [
+          "quest-416:31ced2f84bcba209cbaf85b576a25860",
+          "quest-416:2a8b11c5435eccfc13d6feab533491b0",
+          "quest-416:a0a9ecf448814787426805a0d3f1119b",
+          "quest-416:a0b941624a465ae51452678cfd455305"
+        ]
+      },
+      "nativeOutcomeValidated": false
+    },
+    {
+      "decisionId": "sisters",
+      "optionId": "forgive",
+      "effect": {
+        "kind": "exclude-checkpoints",
+        "questKey": "quest-416",
+        "note": "Pojednanie sióstr pomija składanie kwiatów na grobie Anny Henrietty.",
+        "checkpointIds": [
+          "quest-416:d5612027448671fb9800a285fd6cd8ec"
+        ],
+        "requires": [
+          {
+            "decisionId": "blood-wine-path",
+            "optionIds": [
+              "syanna"
+            ]
+          },
+          {
+            "decisionId": "syanna-ribbon",
+            "optionIds": [
+              "gwent",
+              "buy"
+            ]
+          },
+          {
+            "decisionId": "fifth-victim",
+            "optionIds": [
+              "investigate"
+            ]
+          },
+          {
+            "decisionId": "syanna-journal",
+            "optionIds": [
+              "read"
+            ]
+          },
+          {
+            "decisionId": "syanna-story",
+            "optionIds": [
+              "listen"
+            ]
+          }
+        ]
+      },
+      "nativeOutcomeValidated": false
+    },
+    {
+      "decisionId": "vivienne-cure",
+      "optionId": "transfer",
+      "effect": {
+        "kind": "exclude-checkpoints",
+        "questKey": "quest-335",
+        "note": "Wariant przeniesienia klątwy pomija obrzęd samej Vivienne na polanie.",
+        "checkpointIds": [
+          "quest-335:6a139fc14bf2d7c65f02c892ab58e4a5",
+          "quest-335:4485ee9d40853eedec9c4ea06f377213"
+        ]
+      },
+      "nativeOutcomeValidated": false
+    },
+    {
+      "decisionId": "vivienne-cure",
+      "optionId": "egg",
+      "effect": {
+        "kind": "exclude-checkpoints",
+        "questKey": "quest-335",
+        "note": "Wariant z jajem pomija wspólny obrzęd z Guillaumem.",
+        "checkpointIds": [
+          "quest-335:5cd14edc474ce49ce3cf9cbd76d67fb1"
+        ]
+      },
+      "nativeOutcomeValidated": false
+    },
+    {
+      "decisionId": "reginald-stones",
+      "optionId": "return",
+      "effect": {
+        "kind": "exclude-checkpoints",
+        "questKey": "quest-340",
+        "note": "Odbierasz od razu, więc pomijasz oba terminy powrotu.",
+        "checkpointIds": [
+          "quest-340:47ab3c7e4cd9152395710993e81f5356",
+          "quest-340:3a2ba007415607a1d1527bb83ea3aecf",
+          "quest-340:1fa18f0640b09461f02d6e8bec025363",
+          "quest-340:2d67c65a480f2d434cbc89b279d62b10"
+        ]
+      },
+      "nativeOutcomeValidated": false
+    },
+    {
+      "decisionId": "reginald-stones",
+      "optionId": "return",
+      "effect": {
+        "kind": "quest-note",
+        "questKey": "quest-424",
+        "note": "Ten wariant może potwierdzić honor. Nadal potrzebujesz pozostałych cnót i próby pustelnika."
+      },
+      "nativeOutcomeValidated": false
+    },
+    {
+      "decisionId": "reginald-stones",
+      "optionId": "borrow",
+      "effect": {
+        "kind": "exclude-checkpoints",
+        "questKey": "quest-340",
+        "note": "Pozostaje powrót po jednym dniu; nie czekasz na drugą nagrodę po tygodniu.",
+        "checkpointIds": [
+          "quest-340:1fa18f0640b09461f02d6e8bec025363",
+          "quest-340:2d67c65a480f2d434cbc89b279d62b10"
+        ]
+      },
+      "nativeOutcomeValidated": false
+    },
+    {
+      "decisionId": "reginald-stones",
+      "optionId": "borrow",
+      "effect": {
+        "kind": "quest-note",
+        "questKey": "quest-424",
+        "note": "Ten wariant może potwierdzić honor. Nadal potrzebujesz pozostałych cnót i próby pustelnika."
+      },
+      "nativeOutcomeValidated": false
+    },
+    {
+      "decisionId": "reginald-stones",
+      "optionId": "keep",
+      "effect": {
+        "kind": "exclude-checkpoints",
+        "questKey": "quest-340",
+        "note": "Pozostaje powrót po tygodniu. Kamieni nie odzyskasz.",
+        "checkpointIds": [
+          "quest-340:47ab3c7e4cd9152395710993e81f5356",
+          "quest-340:3a2ba007415607a1d1527bb83ea3aecf"
+        ]
+      },
+      "nativeOutcomeValidated": false
+    },
+    {
+      "decisionId": "reginald-stones",
+      "optionId": "keep",
+      "effect": {
+        "kind": "quest-note",
+        "questKey": "quest-424",
+        "note": "Ten wariant potwierdza współczucie. Nadal potrzebujesz pozostałych cnót i próby pustelnika."
+      },
+      "nativeOutcomeValidated": false
+    }
+  ],
+  "nativeRuntimeTested": false,
+  "semanticValidationComplete": false,
+  "next": "Verify quest graph activation conditions, opposite-choice save pairs and each native cutoff. Shared evidence can be valid but is not an independent second decision proof."
+}

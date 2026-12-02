@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "kind": "world_route_header_diagnostic_trial",
+  "operationId": "df38050a087e40a3a1becef75f1d85d4",
+  "remoteRoot": "C:/WitcherMod/verification/world-route-bundle-headers-df38050a087e40a3a1becef75f1d85d4",
+  "hashes": {
+    "inspect-headers.ps1": "5efbeb37ccdf49b3c89f865e5d3709bb7c91cc8672a18dc8b8193f3a38914f9e",
+    "test-native.ps1": "24b766b934afcf4d02ec53a00582b3aade94237ed2081cab334d899d44d8870b"
+  },
+  "prefixBytes": 672,
+  "totalPrefixBytesBound": 1048576,
+  "stockWritten": false,
+  "extraction": false,
+  "tableLayoutVerified": false
+}

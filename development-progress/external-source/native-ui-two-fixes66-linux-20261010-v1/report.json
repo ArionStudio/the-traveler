@@ -1,0 +1,62 @@
+{
+  "schemaVersion": 1,
+  "baseline": "/mnt/data/user/agent-state/the-traveler/combined66-choice-diagnostics-20261010-v1",
+  "baselineMapSHA256": "befd4cd3f95e0be0f61215c211e1234032f0a0ff2052f26a378a3cff6ef63d64",
+  "candidateMapSHA256": "8f12eeb89db806e1fbcb03eeafde301bda3dde63bc25f6eb3dae5d007b82b00c",
+  "sourceSHA256": "4f5db16b572f23fee9a8a6e917f5b3d71bcb31c8a2d2c8a012af5e755a2b0faf",
+  "changedMapMethods": [
+    "cfDraw",
+    "cpInfo"
+  ],
+  "addedMethods": [],
+  "nativeSourceChanges": [],
+  "localizationChanges": [],
+  "menuChanges": [],
+  "baselineInputs": {
+    "choice-build/MapMenu.as": "e7f1b86b809b3d8fe6cf87af8773f91817026425fe2610ddf8f58946d2b6a082",
+    "choice-build/panel_worldmap.candidate.swf": "befd4cd3f95e0be0f61215c211e1234032f0a0ff2052f26a378a3cff6ef63d64",
+    "payload/panel_worldmap.candidate.swf": "befd4cd3f95e0be0f61215c211e1234032f0a0ff2052f26a378a3cff6ef63d64",
+    "choice-build/gate/VerifyManagement.java": "950f21511efd4a4f434926bfcfea4efc9c8c258b53cf918304cba9b00a2dc333",
+    "choice-build/gate/VerifyOwnedBytecode.java": "5a6907979f5ad256c389ff8e57acfa02a49b7d4fa6a6bfc87992f9cd7ec91915",
+    "choice-build/gate/VerifyAllMap.java": "38de1c3b5213072c307a0985e22a3fd621154a496ea5411d525a391762cbb71a",
+    "choice-build/gate/MutateInsertionArtifact.java": "31e914dee1e35969ae54e05d8698436a2214456fb91db82e10fbff5d31e7cd9a",
+    "choice-build/gate/VerifyChoicePlansAssets.java": "ffa6370680a90616c5e1e024d0760e4348e052384f5d77dbd0d0049f88a0da5a"
+  },
+  "preservation": {
+    "assetsByteIdentical": 852,
+    "unchangedABCsByteIdentical": 7,
+    "unchangedBodiesEquivalent": 5751,
+    "unchangedBodiesByteIdentical": 5651,
+    "debugSourcePositionOperandChanges": 410,
+    "serializedTypeAliases": 3,
+    "addedMethods": 0,
+    "nativeRuntimeVerified": false
+  },
+  "structure": {
+    "schemaVersion": 1,
+    "valid": true,
+    "methodsChecked": 502,
+    "instructionsChecked": 49304,
+    "reachableInstructions": 49292,
+    "exceptionMethods": 3,
+    "exceptionHandlersSupported": true,
+    "exceptionEdgesConservative": true,
+    "typeVerification": false,
+    "nativeRuntimeVerified": false,
+    "failureCount": 0,
+    "failures": []
+  },
+  "sourceCases": 7,
+  "sourceRegressionMutantsRejected": 2,
+  "emittedCases": 7,
+  "nativeVerified": false,
+  "WindowsOperationsPerformed": false,
+  "installedFilesChanged": false,
+  "behavior": [
+    "Render unavailable planned-choice sentence once while preserving distinct loading/failure status.",
+    "For plain action buttons, measure visible background bounds for the controller outline; preserve native feedback button measurement and selection-art registration compensation."
+  ],
+  "limits": [
+    "Visual improvement awaits native screenshot verification; emitted tests model display bounds without rendering Flash."
+  ]
+}

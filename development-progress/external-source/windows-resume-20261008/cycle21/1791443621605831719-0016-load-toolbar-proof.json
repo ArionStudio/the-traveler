@@ -1,0 +1,34 @@
+{
+  "anchor": {
+    "id": "-31269",
+    "name": "novigrad_part1.redgame",
+    "rect": [
+      620,
+      95,
+      135,
+      29
+    ],
+    "isPassword": false,
+    "type": "ControlType.Pane",
+    "nativeHandle": 1314532
+  },
+  "candidateRelative": [
+    883,
+    119
+  ],
+  "tooltip": {
+    "hwnd": 1382878,
+    "pid": 25608,
+    "startedUtc": "2026-10-08T07:10:23.4016087Z",
+    "title": "",
+    "enabled": true,
+    "minimized": false,
+    "rect": [
+      873,
+      131,
+      1016,
+      156
+    ]
+  },
+  "tooltipName": "Load a saved game"
+}

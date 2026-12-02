@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "sourceToken": "native-storage-controls-v1",
+  "source": "/tmp/witcher-audit/run-preferences-copy60-20261009-v6/source",
+  "sources": {
+    "planner_checkpoint_library.ws": {
+      "beforeSHA256": "a526ac417a8e7cd9c2f7de089fb08676d63b72c02cffbfbd0c044c9825f83baf",
+      "afterSHA256": "ea61fa000030e4298e0156e9282c5e32e528b8739f69ab59e9eeacfeb9fa3fb4",
+      "bytes": 44841
+    },
+    "traveler_registry_status.ws": {
+      "beforeSHA256": "28f2d308b4d3b99348ba2333503b6f4152fe0a4029808881bcfc9d16346143de",
+      "afterSHA256": "a4d7b9e1cd626a5d8994a400a53a7708c30e19a95ba84aeda4b0c6ba3f238b71",
+      "bytes": 17845
+    }
+  },
+  "nativeCompiled": false,
+  "nativeControlConstructionVerified": false,
+  "nativeRuntimeRoundtripVerified": false,
+  "nativeUTF8RuntimeVerified": false,
+  "unsupportedControls": "retained rejection; no all-control support claim",
+  "storageVersionUnchanged": "v2",
+  "saveLoadOrSettingsCallsAdded": false
+}

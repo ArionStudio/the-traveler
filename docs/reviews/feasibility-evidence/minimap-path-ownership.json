@@ -1,0 +1,97 @@
+{
+  "format": "witcher-minimap-path-ownership-evidence-v1",
+  "atUtc": "2026-10-06T12:46:35.983665+00:00",
+  "source": {
+    "file": "scripts/game/gui/hud/modules/hudModuleMinimap2.ws",
+    "sha256": "d8b49731fd10b1004252d7276d02bd57db967da9b8b11cf4f6e7ece3344690ec",
+    "addLines": [
+      278,
+      305
+    ],
+    "deleteByIdLines": [
+      308,
+      318,
+      321
+    ]
+  },
+  "observations": [
+    "AddMapPath forwards id, position X/Y, color, width and spline point X/Y. No Z field is serialized by this bridge.",
+    "DeleteMapPaths takes an integer ID list and serializes those IDs; it is not an unqualified clear-all operation.",
+    "Installed REDkit CommonMap.AddPath rejects an existing ID rather than replacing its geometry. Add is not an update operation.",
+    "MapPath adds each spline XY offset to the supplied global XY origin before world-to-minimap conversion; absolute coordinates cannot be supplied twice.",
+    "Paths share a private dictionary and native pin container in CommonMap; no dedicated planner ID namespace exists in this observed source.",
+    "MapPath color alpha uses signed right shift; verify color packing and rendered alpha before selecting planner colors."
+  ],
+  "proposedContract": [
+    "Own path IDs/collection must be isolated and tested against native and other-mod IDs; no arbitrary negative/range assumption.",
+    "Keep native markers and existing game path instances; disable/removal/quickload removes only owned overlay state.",
+    "Use world/interior/floor-aware route geometry before 2D projection. Different floors sharing XY are not interchangeable.",
+    "Validate update/replace and callback ordering; stale generations cannot delete or redraw a newer route.",
+    "Prefer existing renderer with isolated owned collection; dedicated AS channel is a candidate if safe shared-ID allocation cannot be proved.",
+    "Use a separate owned planner collection/update callback candidate, reusing native transforms while keeping native paths untouched. Reject stale route generations before replacing geometry."
+  ],
+  "notProven": [
+    "Dedicated planner collection compile/import/runtime, callback ordering and coexistence with other UI mods.",
+    "Native interior/floor selection and rendered alpha/color packing."
+  ],
+  "nativeRuntimeTested": false,
+  "actionScriptSources": [
+    {
+      "file": "r4data/gameplay/gui_new/actionscript/red/game/witcher3/hud/modules/minimap2/CommonMap.as",
+      "sha256": "3e0b3c5386b773d9ba92e46e51a951174c5e6438999b8df681659f865a2426ae"
+    },
+    {
+      "file": "r4data/gameplay/gui_new/actionscript/red/game/witcher3/hud/modules/minimap2/MapPath.as",
+      "sha256": "5cc6e675e5748623c52530352ea0fa546337629fb05a4f30da90681098d3b172"
+    }
+  ],
+  "updatedAtUtc": "2026-10-06T13:14:43.431833+00:00",
+  "nativeBreadcrumbs": {
+    "sources": [
+      {
+        "file": "scripts/game/commonMapManager.ws",
+        "sha256": "e64cabf2a1dc155fa81d7ae0207865cdb3f27d8a2fe4f4bd33e3c9243a90bb50"
+      },
+      {
+        "file": "scripts/game/gui/hud/modules/hudModuleMinimap2.ws",
+        "sha256": "d8b49731fd10b1004252d7276d02bd57db967da9b8b11cf4f6e7ece3344690ec"
+      },
+      {
+        "file": "r4data/gameplay/gui_new/actionscript/red/game/witcher3/hud/modules/HudModuleMinimap2.as",
+        "sha256": "09031397f1664219398e96639d4925f8d2538c804e50e7c14eb571879363236f"
+      },
+      {
+        "file": "r4data/gameplay/gui_new/actionscript/red/game/witcher3/hud/modules/minimap2/CommonMap.as",
+        "sha256": "3e0b3c5386b773d9ba92e46e51a951174c5e6438999b8df681659f865a2426ae"
+      },
+      {
+        "file": "r4data/gameplay/gui_new/actionscript/red/game/witcher3/hud/modules/minimap2/Waypoint.as",
+        "sha256": "1064321a0581e079a421a44b66ea11d89b3eab3496d14be74f73c6c0a0640cbb"
+      },
+      {
+        "file": "r4data/gameplay/gui_new/actionscript/red/game/witcher3/hud/modules/minimap2/WaypointInstance.as",
+        "sha256": "ce7458fb3f0eff2ac5f5a379815414da42d5dd72379991467e1f592f0186279a"
+      }
+    ],
+    "observations": [
+      "CommonMapManager imports ShowHintWaypoints(optional show:bool), but its native body is not in this copied script source. It is a display-control candidate, not a proven independent runtime layer switch.",
+      "HudModuleMinimap2 exposes C++ AddWaypoint/ClearWaypoints callbacks separately from MapPin and MapPath operations. Add converts world XY to minimap XY.",
+      "CommonMap.AddWaypoint reuses a private Vector<Waypoint> pool or creates a WaypointInstance, then increments _realWaypointsCount and shows/positions that item.",
+      "CommonMap.ClearWaypoints hides pooled items from startingFrom to the pool length, keeps children allocated and resets _realWaypointsCount to zero. It is not a planner-owned removal operation.",
+      "Waypoint.Show caches requested visibility. One-time forced hiding cannot establish persistent display policy when native callbacks continue refreshing points.",
+      "Native HINT_WAYPOINTS_MAX_COUNT is 8 breadcrumb points. It is not the user-selected 5 itinerary content visits; neither point spacing nor native max count implements the planner window."
+    ],
+    "proposedContract": [
+      "Keep native breadcrumbs, script MapPath lines, original place/quest markers and planner geometry separate in ownership and lifetime.",
+      "Use a separate planner pool/container/update channel while reusing available native glyphs and coordinate transforms; do not append to the native breadcrumb pool.",
+      "Verify ShowHintWaypoints scope and restoration before choosing it. Otherwise verify persistent visibility gating that leaves native pin/path state and internal breadcrumb refresh intact.",
+      "Restore the established native display policy when planner guidance is disabled, world/HUD is rebuilt, or a save is loaded. Respect other-mod ownership rather than forcing an assumed default.",
+      "Count planner content visits independently of rendered geometry samples and transport-only substeps. Test departure, arrival, teleport, discovery signpost and grouped activity cases."
+    ],
+    "notProven": [
+      "Imported native visibility-control semantics, callback timing and restoration on the actual game build.",
+      "Isolated planner rendering compile/import, rotation/zoom/clipping/floor filtering and coexistence with native directions or other UI mods."
+    ],
+    "nativeRuntimeTested": false
+  }
+}

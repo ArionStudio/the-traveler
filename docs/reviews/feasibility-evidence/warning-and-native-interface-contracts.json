@@ -1,0 +1,501 @@
+{
+  "format": "witcher-warning-and-native-interface-contracts-v1",
+  "atUtc": "2026-10-06T18:57:10.818399+00:00",
+  "scope": {
+    "readOnlySourceInvestigation": true,
+    "nativeToolsExecuted": false,
+    "nativeRuntimeTested": false,
+    "applicationChanged": false,
+    "windowsFilesChanged": false,
+    "allCutoffsSemanticallyVerified": false
+  },
+  "versionEvidence": {
+    "manifests": [
+      {
+        "appId": "292030",
+        "buildId": "25646871"
+      },
+      {
+        "appId": "2684660",
+        "buildId": "25651183"
+      }
+    ],
+    "scriptSamples": [
+      {
+        "root": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3\\content\\content0\\scripts",
+        "sha256": "38e17aa1dcba7a7c86cba504e19bbcac3014fcff425db1f2be78242c5350cffa",
+        "relative": "game\\commonGame.ws"
+      },
+      {
+        "root": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3 REDkit\\r4data\\scripts",
+        "sha256": "38e17aa1dcba7a7c86cba504e19bbcac3014fcff425db1f2be78242c5350cffa",
+        "relative": "game\\commonGame.ws"
+      },
+      {
+        "root": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3\\content\\content0\\scripts",
+        "sha256": "5da801b6ddeee1b2f5825098fac5ca2ee6801d0da005e042da8bc6c57f48a678",
+        "relative": "game\\gui\\menus\\mapMenu.ws"
+      },
+      {
+        "root": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3 REDkit\\r4data\\scripts",
+        "sha256": "5da801b6ddeee1b2f5825098fac5ca2ee6801d0da005e042da8bc6c57f48a678",
+        "relative": "game\\gui\\menus\\mapMenu.ws"
+      },
+      {
+        "root": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3\\content\\content0\\scripts",
+        "sha256": "7393bd3965a311789f3d57d954e7c64f1bdd7c87d3fe0d1539223438a9515202",
+        "relative": "game\\inGameConfigWrapper.ws"
+      },
+      {
+        "root": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3 REDkit\\r4data\\scripts",
+        "sha256": "7393bd3965a311789f3d57d954e7c64f1bdd7c87d3fe0d1539223438a9515202",
+        "relative": "game\\inGameConfigWrapper.ws"
+      },
+      {
+        "root": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3\\content\\content0\\scripts",
+        "sha256": "543a33b221ede62447c90d2db2a6e818dc56f7b83d3b3c77fd1d2340f9fc133c",
+        "relative": "engine\\world.ws"
+      },
+      {
+        "root": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3 REDkit\\r4data\\scripts",
+        "sha256": "543a33b221ede62447c90d2db2a6e818dc56f7b83d3b3c77fd1d2340f9fc133c",
+        "relative": "engine\\world.ws"
+      },
+      {
+        "root": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3\\content\\content0\\scripts",
+        "sha256": "bd08072a0d58b33cde9ee67d32193491989a4a4becaaa3988868e69262137af4",
+        "relative": "engine\\game.ws"
+      },
+      {
+        "root": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3 REDkit\\r4data\\scripts",
+        "sha256": "bd08072a0d58b33cde9ee67d32193491989a4a4becaaa3988868e69262137af4",
+        "relative": "engine\\game.ws"
+      }
+    ],
+    "versions": [
+      {
+        "version": "5.0.0.1044392(Build Machine)",
+        "path": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3\\bin\\x64_dx12\\witcher3.exe"
+      }
+    ],
+    "samplePairsEqual": 5,
+    "meaning": "Exact five source samples match. Game and editor have distinct Steam app/build IDs. Raw quest/scenes versus installed cooked runtime resource equivalence not established. No executable invoked."
+  },
+  "preLossWarningCandidates": [
+    {
+      "case": "Lena",
+      "questGuid": "da94cd0c432b1ff98fe93c9479b4b234",
+      "writerResource": "quests/prologue/q002_emhyr.w2phase",
+      "writerBlock": 1639,
+      "fact": "q002_village_ending_sequence_started",
+      "writerSequence": [
+        {
+          "edge": 1650,
+          "source": 1651,
+          "sourceSocketIndex": 1652,
+          "destinationSocketIndex": 1649,
+          "sourceSocket": "Output",
+          "destination": 1647,
+          "destinationSocket": "Activate",
+          "serializedEdgeAliases": [
+            1650,
+            2508
+          ]
+        },
+        {
+          "edge": 1646,
+          "source": 1647,
+          "sourceSocketIndex": 1648,
+          "destinationSocketIndex": 1645,
+          "sourceSocket": "Out",
+          "destination": 1643,
+          "destinationSocket": "In",
+          "serializedEdgeAliases": [
+            1646,
+            2515
+          ]
+        },
+        {
+          "edge": 1642,
+          "source": 1643,
+          "sourceSocketIndex": 1644,
+          "destinationSocketIndex": 1641,
+          "sourceSocket": "Out",
+          "destination": 1639,
+          "destinationSocket": "In",
+          "serializedEdgeAliases": [
+            1642,
+            2527
+          ]
+        }
+      ],
+      "writerContext": "Interaction dialog Output, activate bandit objective, native checkpoint then fact write. This is after dialogue, before the fight sequence. This fact is too late to be the only warning trigger.",
+      "consumerResource": "quests/part_1/part_1_sidequests.w2phase",
+      "consumerConditionBlock": 2993,
+      "condition": {
+        "fact": "q002_village_ending_sequence_started",
+        "comparison": "CF_GreaterEqual",
+        "value": 1,
+        "queryMode": "not explicitly serialized; default requires verification"
+      },
+      "failureSequence": [
+        {
+          "edge": 2992,
+          "source": 2993,
+          "sourceSocketIndex": 2994,
+          "destinationSocketIndex": 2991,
+          "sourceSocket": null,
+          "destination": 2989,
+          "destinationSocket": "Activate",
+          "serializedEdgeAliases": [
+            2992,
+            2999
+          ]
+        },
+        {
+          "edge": 2988,
+          "source": 2989,
+          "sourceSocketIndex": 2990,
+          "destinationSocketIndex": 2987,
+          "sourceSocket": "Out",
+          "destination": 2983,
+          "destinationSocket": "Failure",
+          "serializedEdgeAliases": [
+            2988,
+            3006
+          ]
+        }
+      ],
+      "failureTargets": {
+        "description": "77c516f14e4f887c325efa871eae0fac",
+        "wholeQuest": "da94cd0c432b1ff98fe93c9479b4b234"
+      },
+      "activationContext": "The native context-dialog and cut-control phase governs reachability. Do not declare completed Lena failed solely from the later fact.",
+      "warningCandidate": "Verified active final inn conversation / before accepting departure, with unfinished Lena evidence. Interception hook and actual return/no-save timing unproved.",
+      "source": "https://witcher.fandom.com/wiki/On_Death%27s_Bed",
+      "runtimeRequired": [
+        "Unstarted, active and already completed Lena before and after dialogue.",
+        "Cancel/return from native dialogue, save locked and older-save rollback."
+      ]
+    },
+    {
+      "case": "Lodge and both statuettes",
+      "resource": "quests/part_3/q310_pregeels_new.w2phase",
+      "joinBlock": 1228,
+      "joinInputs": [
+        {
+          "phaseBlock": 1224,
+          "name": "Oxenfurt",
+          "inputSocket": "In 1"
+        },
+        {
+          "phaseBlock": 1232,
+          "name": "Journal Controller",
+          "inputSocket": "In 0"
+        },
+        {
+          "phaseBlock": 3,
+          "name": "Ciri",
+          "inputSocket": "In 2"
+        }
+      ],
+      "startSequence": [
+        {
+          "edge": 5202,
+          "source": 1228,
+          "sourceSocketIndex": 5201,
+          "destinationSocketIndex": 5204,
+          "sourceSocket": "Out",
+          "destination": 5203,
+          "destinationSocket": "In",
+          "serializedEdgeAliases": [
+            5202,
+            6123
+          ]
+        },
+        {
+          "edge": 5206,
+          "source": 5203,
+          "sourceSocketIndex": 5205,
+          "destinationSocketIndex": 5208,
+          "sourceSocket": "Out",
+          "destination": 5207,
+          "destinationSocket": "In",
+          "serializedEdgeAliases": [
+            5206,
+            6122
+          ]
+        }
+      ],
+      "startFact": "q310_lodge_start",
+      "nativeMeetingObjective": "5251fb1b4c949b48695221804a9930ee",
+      "objectiveActivation": [
+        {
+          "edge": 5837,
+          "source": 5834,
+          "sourceSocketIndex": 5835,
+          "destinationSocketIndex": 5839,
+          "sourceSocket": " ",
+          "destination": 5838,
+          "destinationSocket": "Activate",
+          "serializedEdgeAliases": [
+            5837,
+            6099
+          ]
+        }
+      ],
+      "insideTriggerSuccess": [
+        {
+          "edge": 5841,
+          "source": 5842,
+          "sourceSocketIndex": 5843,
+          "destinationSocketIndex": 5840,
+          "sourceSocket": null,
+          "destination": 5838,
+          "destinationSocket": "Success",
+          "serializedEdgeAliases": [
+            5841,
+            5867
+          ]
+        }
+      ],
+      "beforeCiriScene": [
+        {
+          "edge": 5868,
+          "source": 5842,
+          "sourceSocketIndex": 5843,
+          "destinationSocketIndex": 5870,
+          "sourceSocket": null,
+          "destination": 5869,
+          "destinationSocket": "In",
+          "serializedEdgeAliases": [
+            5868,
+            6092
+          ]
+        },
+        {
+          "edge": 5873,
+          "source": 5869,
+          "sourceSocketIndex": 5872,
+          "destinationSocketIndex": 5875,
+          "sourceSocket": "Out",
+          "destination": 5874,
+          "destinationSocket": "Input",
+          "serializedEdgeAliases": [
+            5873,
+            6091
+          ]
+        }
+      ],
+      "trigger": "q310_tr_lodge_talk",
+      "scene": "quests/part_3/quest_files/q310_pregeels/scenes/q310_43_ciri_to_sorceress_talk.w2scene",
+      "important": "Meeting objective Success is set when inside the trigger and immediately feeds scene start, not necessarily after making the Ciri choice. Native child order is not a prerequisite graph. Join inputs cannot be equated to three current authored quest roots from labels alone.",
+      "otherBranch": "Resolution contains a Ciri-for-Lodge conditional and despawn branch. Native activation scope remains required.",
+      "statueLossEquivalenceVerified": false,
+      "warningCandidate": "Before entry into verified scene-start trigger, using validated preparation/Triss availability requirements; warnings cannot wait for whole Final Preparations completion.",
+      "sources": [
+        "https://witcher.fandom.com/wiki/Final_Preparations",
+        "https://witcher.fandom.com/wiki/The_Nobleman_Statuette",
+        "https://witcher.fandom.com/wiki/The_Soldier_Statuette"
+      ]
+    },
+    {
+      "case": "Junior and Lambert",
+      "sourceTraceReport": "docs/reviews/feasibility-evidence/native-cutoff-graph-source-review.json",
+      "candidateMeaning": "Junior found flag follows Radovid phase output; Hammond-known flag follows imported Hammond phase initialization behind a Skellige world condition. Both are post-event detection candidates; earliest wiki-described boundaries still require independent proof.",
+      "warningBeforeLossVerified": false
+    }
+  ],
+  "typedFactReadContract": {
+    "source": "scripts/game/facts.ws",
+    "sha256": "5dac2120120657b38e346612d4de48656ba107362c413c8076d3b493bfc85fe9",
+    "observedSymbols": [
+      {
+        "symbol": "FactsQuerySum",
+        "line": 17,
+        "result": "int"
+      },
+      {
+        "symbol": "FactsQuerySumSince",
+        "line": 21,
+        "result": "int, requires native EngineTime origin"
+      },
+      {
+        "symbol": "FactsQueryLatestValue",
+        "line": 24,
+        "result": "int"
+      },
+      {
+        "symbol": "FactsDoesExist",
+        "line": 27,
+        "result": "bool"
+      }
+    ],
+    "proposal": "Evidence stores query kind, exact comparison, activation scope and timing. Explicit QF_DoesExist uses the native existence query candidate; never substitute Sum>0. Sum, latest, since and temporary GameplayFacts remain distinct. Missing serialized defaults or unknown time origin remain unresolved. All are read candidates, no game facts modified."
+  },
+  "moduleOwnership": [
+    {
+      "module": "Native observation adapter",
+      "owns": "Generation-scoped actual journal, typed fact reads, pins, world/time, inventory and recipes.",
+      "invariants": [
+        "Read manager data without map UI handlers or tracking side effects.",
+        "Load/world change invalidates pending old results; current loaded state drives routing.",
+        "Do not use file modification time to infer the currently loaded save."
+      ]
+    },
+    {
+      "module": "Verified content catalogue",
+      "owns": "Native identities, authored quest dependencies, decision options, loss rules, item timing and linked sources.",
+      "invariants": [
+        "Identity, source graph presence, semantic mapping and runtime verification are separate evidence levels.",
+        "A warning event before loss is a different field from a post-loss predicate.",
+        "No source match means unknown, never false/no consequences."
+      ]
+    },
+    {
+      "module": "State reconciliation",
+      "owns": "Availability and actual-vs-planned decision projection.",
+      "invariants": [
+        "Keep quest-root and objective states separately.",
+        "Root completion wins over derived deadline; conflicting native observations remain visible and require diagnosis.",
+        "Consumed flags/item absence never prove never collected.",
+        "Inferred miss is not written into native journal or save."
+      ]
+    },
+    {
+      "module": "Travel and itinerary",
+      "owns": "Visits/actions, prerequisite order, forced sequences, eligible scope and supported travel modes.",
+      "invariants": [
+        "Unknown route geometry has no fake traversable line.",
+        "Automatic mode reconciles relevant completed visits; manual mode keeps list/order and skips checked stops.",
+        "Current-stop retention and accepted urgent detour stay distinct."
+      ]
+    },
+    {
+      "module": "Owned native presentation",
+      "owns": "Compact map entry, optional existing-pane replacement, minimap lines, dedicated planner/load views and projected spoiler-safe text.",
+      "invariants": [
+        "Browse does not move map or change tracked quest.",
+        "Mouse row focuses; dedicated details action opens step. Controller Confirm opens/focuses, Follow is separate.",
+        "Native markers remain; only owned route resources are removed."
+      ]
+    },
+    {
+      "module": "Independent run registry",
+      "owns": "Run/branch identities, checkpoint observations, notes, shared preferences and planned choices.",
+      "invariants": [
+        "Must be independently durable across older save loads and available before first load.",
+        "Unknown keys/Unicode size, persistence and recovery require G3 evidence.",
+        "Unloaded-save preview uses only identity-matched records; missing historical evidence is not fabricated.",
+        "Explicitly absent official binary copy API proof means no Protected copy badge."
+      ]
+    }
+  ],
+  "feasibilityDecisions": [
+    {
+      "feature": "Ground route",
+      "sourceFinding": "Volume path API is used by flying/underwater NPCs; actor reachability query exposes no arbitrary target-vector waypoint list in audited signature. Surface raycasts do not establish ground navigation.",
+      "decision": "Do not select volume flight path plus ground projection as final architecture. Keep native traversable ground/horse route gate before implementation.",
+      "futureEvidence": "G2-ground-world/G2-travel-level with bridges, one-way boundaries, cave entry, horse restrictions and unsupported geometry."
+    },
+    {
+      "feature": "Independent history",
+      "sourceFinding": "Raw config strings and photo-mode dynamic keys are a candidate. They do not prove large durable Unicode history or atomic persistence.",
+      "decision": "Separate small global preferences and growing checkpoint history. Bounded encoded records/recovery generations remain a proposal until G3; do not pick INI as proved database.",
+      "futureEvidence": "G3-registry before-load access, restart/crash/older-save, Unicode/chunk/limit/corruption and no other namespace writes."
+    },
+    {
+      "feature": "Unloaded-save preview",
+      "sourceFinding": "Native save list/UI exposes save metadata; audited interfaces do not establish arbitrary historical journal/fact extraction.",
+      "decision": "Identity-bound recorded snapshot preview is supported as a design; old unrecorded save remains explicit missing-data state unless read capability is demonstrated. No hidden loading or later-branch union.",
+      "futureEvidence": "G3-branches-load-menu before-install saves, observed save, overwritten slot, cloud refresh and distinct loaded generation."
+    },
+    {
+      "feature": "Protected checkpoint copy",
+      "sourceFinding": "Native normal SaveGame is not immutable byte-copy/restore. Official archive API not identified in bounded search.",
+      "decision": "Preserve requirement and mark feasibility unproved. No DLL, companion or silent second-save substitute.",
+      "futureEvidence": "G3-checkpoint-identity with official mechanism, immutable copy integrity and correct native restore registration."
+    }
+  ],
+  "uiStateContract": [
+    {
+      "state": "Known active objective, partial catalogue",
+      "primary": "Bieżący cel znany",
+      "secondary": "Wybory i terminy: niezweryfikowane",
+      "available": "Native localized current help, focus known point, Follow, inspect coverage/source.",
+      "unavailable": "Do not certify the entire mission or show guessed choices/deadlines."
+    },
+    {
+      "state": "Verified permanent loss",
+      "primary": "Przepadło; Nieudane only for observed native root Failure",
+      "secondary": "Verified practical cause, chronological boundary and evidence source.",
+      "available": "Read description/cause without marking completed; inspect an appropriate earlier checkpoint if recorded.",
+      "unavailable": "Do not offer route action as currently completable or fake completion; preserve user option to view unavailable entries."
+    },
+    {
+      "state": "Verified actual choice exclusion",
+      "primary": "Zablokowane wyborem",
+      "secondary": "Actual verified choice responsible, shown under spoiler policy.",
+      "available": "Inspect the excluded path and cause; compare an identity-matched earlier/alternative history.",
+      "unavailable": "Do not use planned choices to assert actual blocking or erase this entry from the catalogue."
+    },
+    {
+      "state": "Prerequisite not performed",
+      "primary": "Wymaga wcześniejszego zadania",
+      "secondary": "Known prerequisite under spoiler policy.",
+      "available": "See that content exists and inspect currently allowed prerequisites.",
+      "unavailable": "Do not reveal protected full details before prerequisite, delete the entry or mark permanent loss."
+    },
+    {
+      "state": "Failed objective but completed quest root",
+      "primary": "Ukończone",
+      "secondary": "Optional objective state remains separate in details.",
+      "available": "Actual root completion and step history; report conflicting evidence separately if necessary.",
+      "unavailable": "A later cutoff or removed completion fact does not undo completion."
+    },
+    {
+      "state": "Known point, unknown path",
+      "primary": "Cel znany",
+      "secondary": "Dokładna droga niepotwierdzona",
+      "available": "Native marker, distance and map help; existing native search area preserved if supplied.",
+      "unavailable": "Do not draw fake line or add search area around a precisely known point."
+    },
+    {
+      "state": "Future choice-specific content",
+      "primary": "Warunkowe",
+      "secondary": "Requires the named prerequisite/choice under spoiler policy.",
+      "available": "Preview practical effects and set planned option when desired.",
+      "unavailable": "Planned excluded path is not actually failed; do not expose protected plot or unavailable mission details before prerequisite."
+    },
+    {
+      "state": "Unrecorded historical save",
+      "primary": "Brak danych o decyzjach",
+      "secondary": "Native metadata stays readable; identity/assignment may be unknown.",
+      "available": "Native load, manual run assignment and notes when storage is verified; separate actual from user-confirmed evidence.",
+      "unavailable": "No zero-percent progress, false never-chosen badge or decisions copied from later save."
+    },
+    {
+      "state": "Unknown/conflicting loss evidence",
+      "primary": "Status nieustalony",
+      "secondary": "Explain the specific missing/conflicting signal in details.",
+      "available": "Known help and native status, coverage and linked source.",
+      "unavailable": "Do not silently classify missed, complete or safe; unknown warning coverage is explicit."
+    },
+    {
+      "state": "No independently verified backup capability",
+      "primary": "Kopia ochronna niepotwierdzona",
+      "secondary": "Normal save/label outcome is shown separately.",
+      "available": "Save through native system if allowed, confirm identity before label.",
+      "unavailable": "No Protected copy badge or restore action without an actual verified copy."
+    }
+  ],
+  "reviewFindingsResolvedInDesign": [
+    "Separate early warning from after-loss flag.",
+    "Do not equate joined phase labels to authored quest prerequisites.",
+    "Use typed native existence/latest/sum/time-based reads.",
+    "Keep incomplete quest coverage usable without false assurance.",
+    "Unknown historical records remain distinct from zero progress.",
+    "Preserve compact map space and input/tracking separation."
+  ],
+  "remainingGates": "Source-only work cannot establish runtime warning interception, native ground route, official UI pipeline, independent history durability, unloaded historical extraction or checkpoint backups. No G0-G3 native probe executed."
+}

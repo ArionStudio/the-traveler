@@ -1,0 +1,18 @@
+{
+  "device": "work",
+  "project": "the-traveler",
+  "kind": "knowledge",
+  "subject": "the-traveler:windows-automation-session-and-cost",
+  "text": "Read-only Windows audit: REDkit and explorer run in session1; SSH PowerShell runs in session0. Fresh SSH+PowerShell read requests measured median918.42ms across5samples. Existing helper restarts scheduled task/PowerShell for each input, waits3s and capturesPNG. Persistent interactive worker is the proposed replacement, not yet implemented; persistent stdio echo probe timed out.",
+  "value": {
+    "externalTarget": "user@windows-pc",
+    "evidenceReport": "docs/reviews/feasibility-evidence/native-automation-research.json",
+    "sshSession": 0,
+    "editorSession": 1,
+    "coldRequestMedianMs": 918.42,
+    "newAutomationVerified": false
+  },
+  "source": "Read-only SSH inventory and timed constant-output probes 2026-10-07; local helper source inspection",
+  "tool": "native-redkit-verification",
+  "ttl": 86400
+}

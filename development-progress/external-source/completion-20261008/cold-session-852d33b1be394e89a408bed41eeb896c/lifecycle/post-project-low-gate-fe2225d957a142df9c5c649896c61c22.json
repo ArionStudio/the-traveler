@@ -1,0 +1,389 @@
+{
+  "blockingDifferences": [],
+  "completeInMemoryPresetVerified": false,
+  "criticalUnobserved": [],
+  "differences": [
+    {
+      "expected": "3",
+      "key": "SSAOEnabled",
+      "observed": "0",
+      "section": "PostProcess"
+    }
+  ],
+  "engineConfigGetterVerified": false,
+  "exceptions": [
+    {
+      "definition": "Graphics/VisibleVars/SSAOEnabled/OptionsArray/Option[@id='0']",
+      "expected": "3",
+      "key": "SSAOEnabled",
+      "meaning": "Screen-space ambient occlusion explicitly disabled",
+      "name": "native_ssao_disabled",
+      "nativeDisplayName": "panel_mainmenu_option_value_off",
+      "nativeOptionId": 0,
+      "observed": "0",
+      "performanceMeasured": false,
+      "section": "PostProcess"
+    }
+  ],
+  "expectedCount": 57,
+  "fixtureLoadAllowed": true,
+  "fullPersistedPresetVerified": false,
+  "matched": [
+    {
+      "expected": "4",
+      "key": "MaxVisibilityDepth",
+      "observed": "4",
+      "section": "Foliage"
+    },
+    {
+      "expected": "75",
+      "key": "SpawnedLimit",
+      "observed": "75",
+      "section": "Gameplay/EntityPool"
+    },
+    {
+      "expected": "15",
+      "key": "DecalsHideDistance",
+      "observed": "15",
+      "section": "LevelOfDetail"
+    },
+    {
+      "expected": "0",
+      "key": "SharpenAmount",
+      "observed": "0",
+      "section": "PostProcess"
+    },
+    {
+      "expected": "2",
+      "key": "AtlasTextureDownscale",
+      "observed": "2",
+      "section": "Rendering"
+    },
+    {
+      "expected": "1.0",
+      "key": "CascadeShadowDistanceScale0",
+      "observed": "1",
+      "section": "Rendering"
+    },
+    {
+      "expected": "1.0",
+      "key": "CascadeShadowDistanceScale1",
+      "observed": "1",
+      "section": "Rendering"
+    },
+    {
+      "expected": "1.0",
+      "key": "CascadeShadowDistanceScale2",
+      "observed": "1",
+      "section": "Rendering"
+    },
+    {
+      "expected": "1.0",
+      "key": "CascadeShadowDistanceScale3",
+      "observed": "1",
+      "section": "Rendering"
+    },
+    {
+      "expected": "2.0",
+      "key": "CascadeShadowFadeTreshold",
+      "observed": "2",
+      "section": "Rendering"
+    },
+    {
+      "expected": "2",
+      "key": "DetailTextureDownscale",
+      "observed": "2",
+      "section": "Rendering"
+    },
+    {
+      "expected": "8",
+      "key": "GlobalOceanTesselationFactor",
+      "observed": "8",
+      "section": "Rendering"
+    },
+    {
+      "expected": "1400.0",
+      "key": "GrassDensity",
+      "observed": "1400",
+      "section": "Rendering"
+    },
+    {
+      "expected": "0",
+      "key": "HairWorksAALevel",
+      "observed": "0",
+      "section": "Rendering"
+    },
+    {
+      "expected": "0.75",
+      "key": "HairWorksGlobalDensityQuality",
+      "observed": "0.75",
+      "section": "Rendering"
+    },
+    {
+      "expected": "0.65",
+      "key": "HairWorksGlobalDetailLODFactor",
+      "observed": "0.65",
+      "section": "Rendering"
+    },
+    {
+      "expected": "2",
+      "key": "HairWorksGlobalStrandSmoothness",
+      "observed": "2",
+      "section": "Rendering"
+    },
+    {
+      "expected": "2.25",
+      "key": "HairWorksGlobalWidthLimit",
+      "observed": "2.25",
+      "section": "Rendering"
+    },
+    {
+      "expected": "0",
+      "key": "HairWorksLevel",
+      "observed": "0",
+      "section": "Rendering"
+    },
+    {
+      "expected": "0.35",
+      "key": "HairWorkstGlobalDensityLimit",
+      "observed": "0.35",
+      "section": "Rendering"
+    },
+    {
+      "expected": "3",
+      "key": "MaxCascadeCount",
+      "observed": "3",
+      "section": "Rendering"
+    },
+    {
+      "expected": "256",
+      "key": "MaxCubeShadowSize",
+      "observed": "256",
+      "section": "Rendering"
+    },
+    {
+      "expected": "256",
+      "key": "MaxSpotShadowSize",
+      "observed": "256",
+      "section": "Rendering"
+    },
+    {
+      "expected": "2",
+      "key": "MaxTerrainShadowAtlasCount",
+      "observed": "2",
+      "section": "Rendering"
+    },
+    {
+      "expected": "1",
+      "key": "MaxTextureAnizotropy",
+      "observed": "1",
+      "section": "Rendering"
+    },
+    {
+      "expected": "1024",
+      "key": "MaxTextureSize",
+      "observed": "1024",
+      "section": "Rendering"
+    },
+    {
+      "expected": "1",
+      "key": "MeshLODDistanceScale",
+      "observed": "1",
+      "section": "Rendering"
+    },
+    {
+      "expected": "1.5",
+      "key": "MeshRenderingDistanceScale",
+      "observed": "1.5",
+      "section": "Rendering"
+    },
+    {
+      "expected": "false",
+      "key": "SSREnabled",
+      "observed": "false",
+      "section": "Rendering"
+    },
+    {
+      "expected": "30",
+      "key": "TerrainErrorMetricMultiplier",
+      "observed": "30",
+      "section": "Rendering"
+    },
+    {
+      "expected": "4.0",
+      "key": "TerrainScreenSpaceErrorThreshold",
+      "observed": "4",
+      "section": "Rendering"
+    },
+    {
+      "expected": "8.0",
+      "key": "TerrainScreenSpaceErrorThresholdFar",
+      "observed": "8",
+      "section": "Rendering"
+    },
+    {
+      "expected": "2",
+      "key": "TextureDownscale",
+      "observed": "2",
+      "section": "Rendering"
+    },
+    {
+      "expected": "400",
+      "key": "TextureMemoryBudget",
+      "observed": "400",
+      "section": "Rendering"
+    },
+    {
+      "expected": "false",
+      "key": "UseDynamicWaterSimulation",
+      "observed": "false",
+      "section": "Rendering"
+    },
+    {
+      "expected": "false",
+      "key": "EnableRT",
+      "observed": "false",
+      "section": "Rendering/RT"
+    },
+    {
+      "expected": "false",
+      "key": "EnableRtRadiance",
+      "observed": "false",
+      "section": "Rendering/RT"
+    },
+    {
+      "expected": "false",
+      "key": "RTAOEnabled",
+      "observed": "false",
+      "section": "Rendering/RT"
+    },
+    {
+      "expected": "false",
+      "key": "RTGIPreset",
+      "observed": "false",
+      "section": "Rendering/RT"
+    },
+    {
+      "expected": "0",
+      "key": "Shadows",
+      "observed": "0",
+      "section": "Rendering/RT"
+    },
+    {
+      "expected": "0",
+      "key": "PTHairQualityMode",
+      "observed": "0",
+      "section": "Rendering/RT/PathTracer"
+    },
+    {
+      "expected": "true",
+      "key": "ScreenShadows",
+      "observed": "true",
+      "section": "Rendering/Shadows"
+    },
+    {
+      "expected": "1",
+      "key": "FoliageDistanceScale",
+      "observed": "1",
+      "section": "Rendering/SpeedTree"
+    },
+    {
+      "expected": "8.0",
+      "key": "FoliageShadowDistanceScale",
+      "observed": "8",
+      "section": "Rendering/SpeedTree"
+    },
+    {
+      "expected": "1",
+      "key": "GrassDistanceScale",
+      "observed": "1",
+      "section": "Rendering/SpeedTree"
+    },
+    {
+      "expected": "2097152",
+      "key": "GrassRingSize",
+      "observed": "2097152",
+      "section": "Rendering/SpeedTree"
+    },
+    {
+      "expected": "1",
+      "key": "CinematicModeMipBias",
+      "observed": "1",
+      "section": "Streaming/Textures"
+    }
+  ],
+  "matchedCount": 47,
+  "nativeSettingsUIActionVerified": false,
+  "observationId": "fe2225d957a142df9c5c649896c61c22",
+  "operationId": "568ae3db125749a98cd6387147e5eaf9",
+  "persistedLowSelectorsVerified": true,
+  "personalFilesModified": false,
+  "pid": 27816,
+  "presetId": 0,
+  "presetName": "low",
+  "receiptArtifact": "post-project-low-gate-fe2225d957a142df9c5c649896c61c22.json",
+  "schemaVersion": 1,
+  "selectorPolicy": "stock_low_with_xml_proven_ssao_disabled_exception",
+  "settingsArtifact": "post-project-low-fe2225d957a142df9c5c649896c61c22.settings",
+  "settingsBytes": 7778,
+  "settingsSHA256": "073dce62c5feb62d252b725d3b2de7ca267af51fd1af6ff20701f63bf0486a43",
+  "startedUtc": "2026-10-09T01:46:44.7530999Z",
+  "state": "post_project_low_persisted_values_checked",
+  "unobserved": [
+    {
+      "expected": "0",
+      "key": "GTAOQuality",
+      "observed": null,
+      "section": "PostProcess"
+    },
+    {
+      "expected": "0",
+      "key": "CascadeShadowQuality",
+      "observed": null,
+      "section": "Rendering"
+    },
+    {
+      "expected": "1024",
+      "key": "CascadeShadowmapSize",
+      "observed": null,
+      "section": "Rendering"
+    },
+    {
+      "expected": "2048",
+      "key": "MaxAtlasTextureSize",
+      "observed": null,
+      "section": "Rendering"
+    },
+    {
+      "expected": "500",
+      "key": "TextureInFlightBudget",
+      "observed": null,
+      "section": "Rendering"
+    },
+    {
+      "expected": "80",
+      "key": "TextureMemoryGUIBudget",
+      "observed": null,
+      "section": "Rendering"
+    },
+    {
+      "expected": "0",
+      "key": "TextureMipBias",
+      "observed": null,
+      "section": "Rendering"
+    },
+    {
+      "expected": "10",
+      "key": "TextureTimeBudget",
+      "observed": null,
+      "section": "Rendering"
+    },
+    {
+      "expected": "6",
+      "key": "MaxResidentMipMap",
+      "observed": null,
+      "section": "TextureStreaming"
+    }
+  ],
+  "xmlSHA256": "bed2d938803828f82aa47c262053f7401016a74206a4e3c08ff077fd2bd7c522"
+}

@@ -1,0 +1,21 @@
+{
+  "status": "queued_retry",
+  "attempts": 2,
+  "error": "devicectl: 'NoneType' object is not subscriptable",
+  "request": {
+    "device": "work",
+    "kind": "knowledge",
+    "subject": "the-traveler:private-proof-storage",
+    "text": "Native REDkit verification evidence is preserved at /mnt/data/user/agent-state/the-traveler. Previous /home/user/.local/state/the-traveler is a directory symlink. Relocation preserved 1139 files after ENOSPC; project and Windows files were not moved or deleted.",
+    "value": {
+      "physicalPath": "/mnt/data/user/agent-state/the-traveler",
+      "compatiblePath": "/home/user/.local/state/the-traveler",
+      "preservedFileCount": 1139,
+      "projectFilesMoved": false
+    },
+    "source": "Verified relocation receipt storage-relocation-20261007.json",
+    "tool": "native-redkit-verification",
+    "ttl": 2592000,
+    "author": "codex:/root"
+  }
+}

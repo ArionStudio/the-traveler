@@ -1,0 +1,83 @@
+{
+  "atUtc": "2026-10-06T14:03:30.570408+00:00",
+  "method": "Static read of private copies of installed native game scripts. No editor/game/compiler execution or settings/save writes.",
+  "nativeRuntimeTested": false,
+  "sources": [
+    {
+      "relative": "scripts/game/r4Game.ws",
+      "sha256": "d800caaf40fff71901f7c056b2fa1397b573710563a27ef766e466d5a2469431",
+      "bytes": 66319
+    },
+    {
+      "relative": "scripts/engine/game.ws",
+      "sha256": "bd08072a0d58b33cde9ee67d32193491989a4a4becaaa3988868e69262137af4",
+      "bytes": 10617
+    },
+    {
+      "relative": "scripts/game/gui/main_menu/ingameMenu.ws",
+      "sha256": "7ff28bec9cea34b55364160df7f2929dcee0aa2e7a5c7530cc77449405e50516",
+      "bytes": 163906
+    },
+    {
+      "relative": "scripts/game/inGameConfigWrapper.ws",
+      "sha256": "7393bd3965a311789f3d57d954e7c64f1bdd7c87d3fe0d1539223438a9515202",
+      "bytes": 7573
+    },
+    {
+      "relative": "scripts/game/gui/main_menu/ingamemenu/igmOptions.ws",
+      "sha256": "00e9cc8ff44bfef7f446417fbd2edae8739e4ae56f594eb6a419a48ea636524c",
+      "bytes": 64194
+    }
+  ],
+  "observations": [
+    {
+      "source": "scripts/game/r4Game.ws",
+      "lines": "117-138,191-194",
+      "finding": "Load-init event checks load result and can return while not ready; successful completion event closes root menu. Opening onboarding in a wrong hook/order may be immediately dismissed."
+    },
+    {
+      "source": "scripts/game/r4Game.ws",
+      "lines": "774-802,836-882",
+      "finding": "OnGameStarted initializes focus/map systems; OnAfterLoadingScreenGameStart resumes sound and dispatches native stash/death tutorial messages. This later hook is an integration candidate, not proof of ordering or safe UI creation."
+    },
+    {
+      "source": "scripts/engine/game.ws",
+      "lines": "22-49",
+      "finding": "Imported IsPausedForReason, Pause(reason), Unpause(reason), loading-video and active-pause state. Signatures support reason-specific candidate ownership; runtime nesting/supported contexts still need tests."
+    },
+    {
+      "source": "scripts/game/gui/main_menu/ingameMenu.ws",
+      "lines": "404-408,650-654",
+      "finding": "Native save-menu case stores EMPTY_CONTEXT and pauses using IngameMenu reason; later teardown restores context and unpauses that reason when managingPause is set. Do not copy reason ownership into planner or release native pause accidentally."
+    },
+    {
+      "source": "scripts/game/gui/main_menu/ingameMenu.ws",
+      "lines": "1884-1900,2180-2204",
+      "finding": "Option change applies either buffered or direct native setting based on tags, then calls OnConfigValueChanged. Reusing ordinary callbacks can cause live changes before onboarding Start."
+    },
+    {
+      "source": "scripts/game/inGameConfigWrapper.ws",
+      "lines": "100-105,144-189,206-255",
+      "finding": "Native script buffer stages entries until ApplyNewValues/FlushBuffer; ClearBuffer discards without writing. UndoAndFlushBuffer restores start values through native setters and is not equivalent to no-write draft cancel. Flush is sequential setters, not proven atomic/durable transaction."
+    },
+    {
+      "source": "scripts/game/gui/main_menu/ingamemenu/igmOptions.ws",
+      "lines": "33-80",
+      "finding": "Existing display-type mapping supports toggle, slider, options, conditional options, button, stepper and separators. Native visual controls are reuse candidates; planner-specific handlers and data binding remain necessary."
+    }
+  ],
+  "proposedContract": [
+    "Schedule first-use opening after successful load/readiness and final native menu teardown. Preserve native tutorial notifications; do not mark them seen or hijack game tutorial facts. Exact event order must be logged/proved later.",
+    "Show one temporary native-style configuration surface; supported native pause/input semantics and independent ownership must prevent gameplay advancing while configuring. Restore only owned reason/context on Start/back/load; never clear all pauses or release IngameMenu reason owned by another menu.",
+    "Own staged planner preferences with separate shared/run scopes; native controls may be reused visually without their live game-setting callbacks. Commit only on Start; ClearBuffer-like discard semantics if no live setters have run.",
+    "Do not claim native config FlushBuffer is atomic persistence for run/branch metadata. Cross-scope commit and onboarding-complete marker need validated own storage/recovery. Completion marker only after success.",
+    "Check load-generation and current run identity before committing; draft opened on one save must not apply to another. Unknown membership stays unassigned.",
+    "No modification to native user graphics/gameplay choices during onboarding; planner config is its own domain. Exact new config group/action integration remains unverified."
+  ],
+  "futureVerification": [
+    "Native first-load event ordering and safe screen creation.",
+    "Nested pause/input restoration, keyboard/controller focus and tutorial coexistence.",
+    "Planner-only preference registration, per-run persistence and partial commit recovery.",
+    "First existing save, new game/NG+, combat/forced scene, quickload while open, cancellation/restart."
+  ]
+}

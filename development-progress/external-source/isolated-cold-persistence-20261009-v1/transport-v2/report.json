@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "scope": "Cold/schema1 readonly inspection transport for oversized Windows OpenSSH command line",
+  "sources": [
+    {
+      "path": "/home/user/projects/private/the-traveler/mod-development/verification/desktop-runner/isolated_persistence.py",
+      "sha256": "41dbf361f958e2bab76e2ca1df2c3a204112ca3294ca5ccb522da247a1c87158"
+    },
+    {
+      "path": "/home/user/projects/private/the-traveler/mod-development/verification/desktop-runner/test_isolated_read_transport.py",
+      "sha256": "b8b0549399dcff9bd0d63341d8ce02c4166df2624a5b11527f5eb0536f5c93ec"
+    }
+  ],
+  "tests": [
+    {
+      "name": "test_isolated_read_transport.py",
+      "cases": 5,
+      "exitCode": 0
+    },
+    {
+      "name": "test_isolated_cold_persistence.py",
+      "cases": 22,
+      "exitCode": 0
+    },
+    {
+      "name": "test_isolated_persistence.py",
+      "cases": 26,
+      "exitCode": 0
+    }
+  ],
+  "independentReview": {
+    "reviewer": "/root/ui_data_review",
+    "approved": true,
+    "checks": 53
+  },
+  "fix": "Large readonly script arrives once through unbuffered UTF8 stdin; short wrapper checks size/SHA/strictdecode/currentdeadline before executing; original small command path retained",
+  "nativeReadOnlyInspectionPassed": true,
+  "nativeObservationSource": "Relayed by /root: real OpenSSH/PowerShell _inspect returned accepted process/nativeLog/personal/owned/coldProfile, native receipt archival pending",
+  "saveExecutedByThisChange": false,
+  "inputExecutedByThisChange": false,
+  "remoteStagedFilesWritten": false,
+  "diskDurabilityVerified": false
+}

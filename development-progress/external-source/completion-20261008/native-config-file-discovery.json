@@ -1,0 +1,238 @@
+{
+    "configs":  [
+                    {
+                        "content":  "[InGameConfig]\r\nMatrixPath=\"r4game\\user_config_matrix\\\"",
+                        "path":  "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3 REDkit\\bin\\config\\r4game\\ingameconfig.ini"
+                    }
+                ],
+    "names":  [
+                  {
+                      "FullName":  "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3 REDkit\\bin\\config\\config_description.xml"
+                  },
+                  {
+                      "FullName":  "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3 REDkit\\bin\\config\\io_priority_table.xml"
+                  },
+                  {
+                      "FullName":  "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3 REDkit\\bin\\config\\item_icon_generation.xml"
+                  },
+                  {
+                      "FullName":  "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3 REDkit\\bin\\config\\keyboard_layouts_description.xml"
+                  },
+                  {
+                      "FullName":  "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3 REDkit\\bin\\config\\performance.xml"
+                  },
+                  {
+                      "FullName":  "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3 REDkit\\bin\\config\\readme.txt"
+                  },
+                  {
+                      "FullName":  "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3 REDkit\\bin\\config\\base\\audio.ini"
+                  },
+                  {
+                      "FullName":  "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3 REDkit\\bin\\config\\base\\dlc.ini"
+                  },
+                  {
+                      "FullName":  "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3 REDkit\\bin\\config\\base\\engine.ini"
+                  },
+                  {
+                      "FullName":  "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3 REDkit\\bin\\config\\base\\freecamera.ini"
+                  },
+                  {
+                      "FullName":  "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3 REDkit\\bin\\config\\base\\gameplay.ini"
+                  },
+                  {
+                      "FullName":  "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3 REDkit\\bin\\config\\base\\gc.ini"
+                  },
+                  {
+                      "FullName":  "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3 REDkit\\bin\\config\\base\\general.ini"
+                  },
+                  {
+                      "FullName":  "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3 REDkit\\bin\\config\\base\\hidden.ini"
+                  },
+                  {
+                      "FullName":  "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3 REDkit\\bin\\config\\base\\hud.ini"
+                  },
+                  {
+                      "FullName":  "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3 REDkit\\bin\\config\\base\\localization.ini"
+                  },
+                  {
+                      "FullName":  "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3 REDkit\\bin\\config\\base\\profiler.ini"
+                  },
+                  {
+                      "FullName":  "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3 REDkit\\bin\\config\\base\\rendering.ini"
+                  },
+                  {
+                      "FullName":  "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3 REDkit\\bin\\config\\base\\resources.ini"
+                  },
+                  {
+                      "FullName":  "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3 REDkit\\bin\\config\\base\\visuals.ini"
+                  },
+                  {
+                      "FullName":  "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3 REDkit\\bin\\config\\developer\\database.ini"
+                  },
+                  {
+                      "FullName":  "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3 REDkit\\bin\\config\\platform\\pc\\base_hud.ini"
+                  },
+                  {
+                      "FullName":  "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3 REDkit\\bin\\config\\platform\\pc\\GalaxyPeer.json"
+                  },
+                  {
+                      "FullName":  "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3 REDkit\\bin\\config\\platform\\pc\\handheld_hud.ini"
+                  },
+                  {
+                      "FullName":  "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3 REDkit\\bin\\config\\platform\\pc\\platformgameplay.ini"
+                  },
+                  {
+                      "FullName":  "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3 REDkit\\bin\\config\\platform\\pc\\readme.txt"
+                  },
+                  {
+                      "FullName":  "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3 REDkit\\bin\\config\\platform\\pc\\REDGalaxyPeer.json"
+                  },
+                  {
+                      "FullName":  "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3 REDkit\\bin\\config\\platform\\pc\\rendering.ini"
+                  },
+                  {
+                      "FullName":  "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3 REDkit\\bin\\config\\platform\\ps5pro\\rendering.ini"
+                  },
+                  {
+                      "FullName":  "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3 REDkit\\bin\\config\\platform\\switch2\\hud.ini"
+                  },
+                  {
+                      "FullName":  "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3 REDkit\\bin\\config\\platform\\switch2\\platformgameplay.ini"
+                  },
+                  {
+                      "FullName":  "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3 REDkit\\bin\\config\\platform\\switch2\\rendering.ini"
+                  },
+                  {
+                      "FullName":  "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3 REDkit\\bin\\config\\platform\\switch2\\patterns\\bombthrow.json"
+                  },
+                  {
+                      "FullName":  "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3 REDkit\\bin\\config\\platform\\switch2\\patterns\\callhorse.json"
+                  },
+                  {
+                      "FullName":  "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3 REDkit\\bin\\config\\platform\\switch2\\patterns\\crossbow.json"
+                  },
+                  {
+                      "FullName":  "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3 REDkit\\bin\\config\\platform\\switch2\\patterns\\horseacceleration.json"
+                  },
+                  {
+                      "FullName":  "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3 REDkit\\bin\\config\\platform\\switch2\\patterns\\horsestop.json"
+                  },
+                  {
+                      "FullName":  "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3 REDkit\\bin\\config\\platform\\switch2\\patterns\\signgeneral.json"
+                  },
+                  {
+                      "FullName":  "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3 REDkit\\bin\\config\\platform\\switch2\\patterns\\useconsumabledown.json"
+                  },
+                  {
+                      "FullName":  "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3 REDkit\\bin\\config\\platform\\switch2\\patterns\\useconsumableup.json"
+                  },
+                  {
+                      "FullName":  "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3 REDkit\\bin\\config\\platform\\switch2\\profiles\\console_performance.ini"
+                  },
+                  {
+                      "FullName":  "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3 REDkit\\bin\\config\\platform\\switch2\\profiles\\console_quality.ini"
+                  },
+                  {
+                      "FullName":  "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3 REDkit\\bin\\config\\platform\\switch2\\profiles\\handheld_performance.ini"
+                  },
+                  {
+                      "FullName":  "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3 REDkit\\bin\\config\\platform\\switch2\\profiles\\handheld_quality.ini"
+                  },
+                  {
+                      "FullName":  "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3 REDkit\\bin\\config\\r4game\\ingameconfig.ini"
+                  },
+                  {
+                      "FullName":  "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3 REDkit\\bin\\config\\r4game\\readme.txt"
+                  },
+                  {
+                      "FullName":  "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3 REDkit\\bin\\config\\r4game\\scenes.ini"
+                  },
+                  {
+                      "FullName":  "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3 REDkit\\bin\\config\\r4game\\legacy\\readme.txt"
+                  },
+                  {
+                      "FullName":  "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3 REDkit\\bin\\config\\r4game\\legacy\\base\\community.ini"
+                  },
+                  {
+                      "FullName":  "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3 REDkit\\bin\\config\\r4game\\legacy\\base\\debug_data_service_config.ini"
+                  },
+                  {
+                      "FullName":  "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3 REDkit\\bin\\config\\r4game\\legacy\\base\\explorations.ini"
+                  },
+                  {
+                      "FullName":  "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3 REDkit\\bin\\config\\r4game\\legacy\\base\\gameplay.ini"
+                  },
+                  {
+                      "FullName":  "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3 REDkit\\bin\\config\\r4game\\legacy\\base\\google_analytics_config.ini"
+                  },
+                  {
+                      "FullName":  "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3 REDkit\\bin\\config\\r4game\\legacy\\base\\input_azerty.ini"
+                  },
+                  {
+                      "FullName":  "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3 REDkit\\bin\\config\\r4game\\legacy\\base\\input_qwerty.ini"
+                  },
+                  {
+                      "FullName":  "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3 REDkit\\bin\\config\\r4game\\legacy\\base\\input_qwertz.ini"
+                  },
+                  {
+                      "FullName":  "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3 REDkit\\bin\\config\\r4game\\legacy\\base\\override_input_switch2.ini"
+                  },
+                  {
+                      "FullName":  "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3 REDkit\\bin\\config\\r4game\\legacy\\base\\telemetry_service_config.ini"
+                  },
+                  {
+                      "FullName":  "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3 REDkit\\bin\\config\\r4game\\legacy\\base\\user.ini"
+                  },
+                  {
+                      "FullName":  "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3 REDkit\\bin\\config\\r4game\\user_config_matrix\\pc\\audio.xml"
+                  },
+                  {
+                      "FullName":  "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3 REDkit\\bin\\config\\r4game\\user_config_matrix\\pc\\display.xml"
+                  },
+                  {
+                      "FullName":  "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3 REDkit\\bin\\config\\r4game\\user_config_matrix\\pc\\gameplay.xml"
+                  },
+                  {
+                      "FullName":  "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3 REDkit\\bin\\config\\r4game\\user_config_matrix\\pc\\gamma.xml"
+                  },
+                  {
+                      "FullName":  "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3 REDkit\\bin\\config\\r4game\\user_config_matrix\\pc\\graphics.xml"
+                  },
+                  {
+                      "FullName":  "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3 REDkit\\bin\\config\\r4game\\user_config_matrix\\pc\\hdr.xml"
+                  },
+                  {
+                      "FullName":  "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3 REDkit\\bin\\config\\r4game\\user_config_matrix\\pc\\hidden.xml"
+                  },
+                  {
+                      "FullName":  "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3 REDkit\\bin\\config\\r4game\\user_config_matrix\\pc\\hud.xml"
+                  },
+                  {
+                      "FullName":  "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3 REDkit\\bin\\config\\r4game\\user_config_matrix\\pc\\input.xml"
+                  },
+                  {
+                      "FullName":  "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3 REDkit\\bin\\config\\r4game\\user_config_matrix\\pc\\localization.xml"
+                  },
+                  {
+                      "FullName":  "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3 REDkit\\bin\\config\\r4game\\user_config_matrix\\switch2\\audio.xml"
+                  },
+                  {
+                      "FullName":  "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3 REDkit\\bin\\config\\r4game\\user_config_matrix\\switch2\\gameplay.xml"
+                  },
+                  {
+                      "FullName":  "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3 REDkit\\bin\\config\\r4game\\user_config_matrix\\switch2\\hdr.xml"
+                  },
+                  {
+                      "FullName":  "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3 REDkit\\bin\\config\\r4game\\user_config_matrix\\switch2\\hidden.xml"
+                  },
+                  {
+                      "FullName":  "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3 REDkit\\bin\\config\\r4game\\user_config_matrix\\switch2\\hud.xml"
+                  },
+                  {
+                      "FullName":  "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3 REDkit\\bin\\config\\r4game\\user_config_matrix\\switch2\\localization.xml"
+                  },
+                  {
+                      "FullName":  "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3 REDkit\\bin\\config\\r4game\\user_config_matrix\\switch2\\rendering.xml"
+                  }
+              ]
+}

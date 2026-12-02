@@ -1,0 +1,27 @@
+{
+  "evidence": "confirmation_dismissed_owned_main_enabled",
+  "nativeStopVerified": false,
+  "session": {
+    "pid": 10864,
+    "startedUtc": "2026-10-11T02:02:14.6554151Z",
+    "project": "C:/WitcherMod/verification/desktop-runner-v1/project/traveler_automation/traveler_automation.w3edit",
+    "fixture": "C:/WitcherMod/verification/desktop-runner-v1/baseline/gamesaves/AutoSave_11eed1_7ea49800_4ee2eca.sav",
+    "state": "game_closed",
+    "isolatedOperationId": "568ae3db125749a98cd6387147e5eaf9",
+    "isolatedExecutable": "C:/WitcherMod/verification/desktop-runner-v1/runtime/568ae3db125749a98cd6387147e5eaf9/bin/x64_RedKit/editor.exe",
+    "isolatedExecutableSHA256": "422cebbcefde36375908cdd78d097a4672ef26f28494b2f1dc09b66b7a72aa46",
+    "isolatedManifestSHA256": "0ecca3619fb591aaf1fdb333529c2ec0ded33bff46aa61fa52694508a9b05829",
+    "isolatedProofSHA256": "f5a341cf8a8e0a4e449b842f070505065c04731abaeb9af2d81292d39f992a37",
+    "isolatedSaveRoot": "C:/Users/user/Documents/TheTraveler-Verification-568ae3db125749a98cd6387147e5eaf9/gamesaves",
+    "isolatedSaveTrialAuthorized": false,
+    "isolatedRequireProtectionHeld": true,
+    "isolatedRelaunchAttemptId": "db134c4bac6d41d79a11aa46047ade23",
+    "isolatedRelaunchSpecSHA256": "282461354f8c4b17670be196876c14a37b1a0d63a57eb6bf552390deb39343ca",
+    "notAfterUtc": "2026-10-11T02:49:50Z",
+    "createdSaveLoadSHA256": "498fceb83bc0c6ff1cf06f0d90a4f3a890e6a7ad02974cac59d01ee10acbf4cb",
+    "startupFocusAttempted": true,
+    "beforeFixtureLoadRequired": true,
+    "projectFocusAttempted": true,
+    "viewportActivationAttempted": true
+  }
+}

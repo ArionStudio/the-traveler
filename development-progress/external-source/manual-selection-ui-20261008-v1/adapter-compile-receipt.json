@@ -1,0 +1,17 @@
+{
+  "atUtc": "2026-10-08T03:49:26.113203+00:00",
+  "compiler": "FFDec ActionScript3Parser / CompileItinerary",
+  "sourceOrder": [
+    "mod-development/native-ui-probe/source/TravelerJournalBrowser.as",
+    "mod-development/native-ui-probe/source/TravelerManualSelection.as"
+  ],
+  "exitCode": 0,
+  "stdout": "Compiled classes=2 methodBodies=57 bytes=17472",
+  "files": {
+    "mod-development/native-ui-probe/source/TravelerJournalBrowser.as": "65bde6a4cb8fa4b3572c27dade002a1dde9d1c79a42ba0c82a9602e13eff3559",
+    "mod-development/native-ui-probe/source/TravelerManualSelection.as": "1326348d546fef074a1593347a776c1221afda7e682f4ffaf699dc729ec65dc6",
+    "/mnt/data/user/agent-state/the-traveler/manual-selection-ui-20261008-v1/TravelerManualSelection.abc": "f9c44f371cb06ccf5eb77314da4f5df04503fcfd8bc2ec7a8f1976dd93546355"
+  },
+  "nativeRuntimeVerified": false,
+  "windowsContacted": false
+}

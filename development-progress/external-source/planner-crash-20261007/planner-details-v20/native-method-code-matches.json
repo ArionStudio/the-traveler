@@ -1,0 +1,56 @@
+[
+  {
+    "name": "red.game.witcher3.menus.worldmap:MapMenu/private/wpRowClick",
+    "bytes": 111,
+    "dumpOffset": "0x3a503c0",
+    "nativeAddress": "0x15c0d96efd2"
+  },
+  {
+    "name": "red.game.witcher3.menus.worldmap:MapMenu/private/wpOpenDetailsClick",
+    "bytes": 38,
+    "dumpOffset": "0x3a50438",
+    "nativeAddress": "0x15c0d96f04a"
+  },
+  {
+    "name": "red.game.witcher3.menus.worldmap:MapMenu/private/wpBackClick",
+    "bytes": 55,
+    "dumpOffset": "0x3a50467",
+    "nativeAddress": "0x15c0d96f079"
+  },
+  {
+    "name": "red.game.witcher3.menus.worldmap:MapMenu/private/wpSetText",
+    "bytes": 755,
+    "dumpOffset": "0x3a504a8",
+    "nativeAddress": "0x15c0d96f0ba"
+  },
+  {
+    "name": "red.game.witcher3.menus.worldmap:MapMenu/private/wpDraw",
+    "bytes": 657,
+    "dumpOffset": "0x3a507a5",
+    "nativeAddress": "0x15c0d96f3b7"
+  },
+  {
+    "name": "red.game.witcher3.menus.worldmap:MapMenu/private/UpdateLayers",
+    "bytes": 157,
+    "dumpOffset": "0x3a5d35e",
+    "nativeAddress": "0x15c0d9712bb"
+  },
+  {
+    "name": "red.game.witcher3.menus.worldmap:MapMenu/handleDebugInput",
+    "bytes": 172,
+    "dumpOffset": "0x3a5dc0a",
+    "nativeAddress": "0x15c0d97199e"
+  },
+  {
+    "name": "red.game.witcher3.menus.worldmap:MapMenu/protected/handleInputNavigate",
+    "bytes": 33,
+    "dumpOffset": "0x3a5dcbf",
+    "nativeAddress": "0x15c0d971a53"
+  },
+  {
+    "name": "red.game.witcher3.menus.worldmap:MapMenu/protected/switchMap",
+    "bytes": 366,
+    "dumpOffset": "0x3a5dcea",
+    "nativeAddress": "0x15c0d971a7e"
+  }
+]

@@ -1,0 +1,172 @@
+{
+  "EN": {
+    "title": "Copy settings between runs",
+    "scope": "Copies routing settings only. Lists, notes, goals, choices and progress are unchanged.",
+    "capture": "Capture current run settings",
+    "capture_confirm": "Replace this run’s previous captured settings?",
+    "copy": "Copy settings from another run",
+    "empty": "No captured settings from another run.",
+    "source": "Captured source · load / revision",
+    "confirm": "Apply these settings to the loaded run?"
+  },
+  "PL": {
+    "title": "Kopiuj ustawienia między rozgrywkami",
+    "scope": "Kopiuje tylko ustawienia tras. Listy, notatki, cele, wybory i postęp pozostają bez zmian.",
+    "capture": "Zapisz ustawienia bieżącej rozgrywki",
+    "capture_confirm": "Zastąpić poprzednio zapisane ustawienia tej rozgrywki?",
+    "copy": "Kopiuj ustawienia z innej rozgrywki",
+    "empty": "Brak zapisanych ustawień innej rozgrywki.",
+    "source": "Zapisane źródło · wczytanie / rewizja",
+    "confirm": "Zastosować te ustawienia do wczytanej rozgrywki?"
+  },
+  "DE": {
+    "title": "Einstellungen zwischen Spieldurchläufen kopieren",
+    "scope": "Kopiert nur Routeneinstellungen. Listen, Notizen, Ziele, Entscheidungen und Fortschritt bleiben unverändert.",
+    "capture": "Einstellungen des aktuellen Spieldurchlaufs erfassen",
+    "capture_confirm": "Die zuvor erfassten Einstellungen dieses Spieldurchlaufs ersetzen?",
+    "copy": "Einstellungen eines anderen Spieldurchlaufs kopieren",
+    "empty": "Keine erfassten Einstellungen eines anderen Spieldurchlaufs.",
+    "source": "Erfasste Quelle · Laden / Revision",
+    "confirm": "Diese Einstellungen auf den geladenen Spieldurchlauf anwenden?"
+  },
+  "IT": {
+    "title": "Copia impostazioni tra partite",
+    "scope": "Copia solo le impostazioni del percorso. Liste, note, obiettivi, scelte e progressi restano invariati.",
+    "capture": "Acquisisci impostazioni della partita attuale",
+    "capture_confirm": "Sostituire le impostazioni già acquisite di questa partita?",
+    "copy": "Copia impostazioni da un’altra partita",
+    "empty": "Nessuna impostazione acquisita da un’altra partita.",
+    "source": "Fonte acquisita · caricamento / revisione",
+    "confirm": "Applicare queste impostazioni alla partita caricata?"
+  },
+  "FR": {
+    "title": "Copier les paramètres entre parties",
+    "scope": "Copie uniquement les paramètres de trajet. Listes, notes, objectifs, choix et progression restent inchangés.",
+    "capture": "Capturer les paramètres de la partie actuelle",
+    "capture_confirm": "Remplacer les paramètres précédemment capturés de cette partie ?",
+    "copy": "Copier les paramètres d’une autre partie",
+    "empty": "Aucun paramètre capturé d’une autre partie.",
+    "source": "Source capturée · chargement / révision",
+    "confirm": "Appliquer ces paramètres à la partie chargée ?"
+  },
+  "CZ": {
+    "title": "Kopírovat nastavení mezi průchody",
+    "scope": "Kopíruje pouze nastavení trasy. Seznamy, poznámky, cíle, volby a postup zůstávají beze změny.",
+    "capture": "Zachytit nastavení aktuálního průchodu",
+    "capture_confirm": "Nahradit dříve zachycené nastavení tohoto průchodu?",
+    "copy": "Kopírovat nastavení z jiného průchodu",
+    "empty": "Žádné zachycené nastavení z jiného průchodu.",
+    "source": "Zachycený zdroj · načtení / revize",
+    "confirm": "Použít toto nastavení v načteném průchodu?"
+  },
+  "ES": {
+    "title": "Copiar ajustes entre partidas",
+    "scope": "Solo copia los ajustes de ruta. Las listas, notas, objetivos, decisiones y el progreso no cambian.",
+    "capture": "Capturar ajustes de la partida actual",
+    "capture_confirm": "¿Reemplazar los ajustes capturados de esta partida?",
+    "copy": "Copiar ajustes de otra partida",
+    "empty": "No hay ajustes capturados de otra partida.",
+    "source": "Origen capturado · carga / revisión",
+    "confirm": "¿Aplicar estos ajustes a la partida cargada?"
+  },
+  "BR": {
+    "title": "Copiar configurações entre partidas",
+    "scope": "Copia apenas as configurações de rota. Listas, notas, objetivos, escolhas e progresso não mudam.",
+    "capture": "Capturar configurações da partida atual",
+    "capture_confirm": "Substituir as configurações já capturadas desta partida?",
+    "copy": "Copiar configurações de outra partida",
+    "empty": "Nenhuma configuração capturada de outra partida.",
+    "source": "Origem capturada · carregamento / revisão",
+    "confirm": "Aplicar estas configurações à partida carregada?"
+  },
+  "RU": {
+    "title": "Копировать настройки между прохождениями",
+    "scope": "Копируются только настройки маршрутов. Списки, заметки, цели, выборы и прогресс не меняются.",
+    "capture": "Сохранить настройки текущего прохождения",
+    "capture_confirm": "Заменить ранее сохранённые настройки этого прохождения?",
+    "copy": "Копировать настройки другого прохождения",
+    "empty": "Нет сохранённых настроек другого прохождения.",
+    "source": "Сохранённый источник · загрузка / ревизия",
+    "confirm": "Применить эти настройки к загруженному прохождению?"
+  },
+  "HU": {
+    "title": "Beállítások másolása végigjátszások között",
+    "scope": "Csak az útvonalbeállításokat másolja. A listák, jegyzetek, célok, döntések és haladás nem változnak.",
+    "capture": "Aktuális végigjátszás beállításainak rögzítése",
+    "capture_confirm": "Felülírja e végigjátszás korábban rögzített beállításait?",
+    "copy": "Beállítások másolása másik végigjátszásból",
+    "empty": "Nincs másik végigjátszásból rögzített beállítás.",
+    "source": "Rögzített forrás · betöltés / változat",
+    "confirm": "Alkalmazza ezeket a beállításokat a betöltött végigjátszásra?"
+  },
+  "TR": {
+    "title": "Oyunlar arasında ayar kopyala",
+    "scope": "Yalnızca rota ayarlarını kopyalar. Listeler, notlar, hedefler, seçimler ve ilerleme değişmez.",
+    "capture": "Mevcut oyunun ayarlarını kaydet",
+    "capture_confirm": "Bu oyunun önceden kaydedilen ayarları değiştirilsin mi?",
+    "copy": "Başka bir oyundan ayar kopyala",
+    "empty": "Başka bir oyundan kaydedilmiş ayar yok.",
+    "source": "Kaydedilen kaynak · yükleme / sürüm",
+    "confirm": "Bu ayarlar yüklenen oyuna uygulansın mı?"
+  },
+  "JP": {
+    "title": "プレイ間で設定をコピー",
+    "scope": "ルート設定のみコピーします。リスト、メモ、目標、選択、進行状況は変わりません。",
+    "capture": "現在のプレイの設定を記録",
+    "capture_confirm": "このプレイで以前記録した設定を置き換えますか？",
+    "copy": "別のプレイから設定をコピー",
+    "empty": "別のプレイの記録済み設定はありません。",
+    "source": "記録元 · 読み込み / 版",
+    "confirm": "この設定を読み込まれたプレイに適用しますか？"
+  },
+  "KR": {
+    "title": "플레이 간 설정 복사",
+    "scope": "경로 설정만 복사합니다. 목록, 메모, 목표, 선택 및 진행 상황은 바뀌지 않습니다.",
+    "capture": "현재 플레이 설정 기록",
+    "capture_confirm": "이 플레이에 이전에 기록한 설정을 대체하시겠습니까?",
+    "copy": "다른 플레이의 설정 복사",
+    "empty": "다른 플레이에서 기록한 설정이 없습니다.",
+    "source": "기록된 원본 · 불러오기 / 개정",
+    "confirm": "이 설정을 불러온 플레이에 적용하시겠습니까?"
+  },
+  "CN": {
+    "title": "在不同流程间复制设置",
+    "scope": "仅复制路线设置。列表、笔记、目标、选择和进度保持不变。",
+    "capture": "记录当前流程的设置",
+    "capture_confirm": "替换此流程此前记录的设置？",
+    "copy": "复制其他流程的设置",
+    "empty": "没有其他流程的已记录设置。",
+    "source": "记录来源 · 载入 / 修订",
+    "confirm": "将这些设置应用于已载入的流程？"
+  },
+  "ZH": {
+    "title": "在不同流程間複製設定",
+    "scope": "僅複製路線設定。清單、筆記、目標、選擇與進度保持不變。",
+    "capture": "記錄目前流程的設定",
+    "capture_confirm": "取代此流程先前記錄的設定？",
+    "copy": "複製其他流程的設定",
+    "empty": "沒有其他流程的已記錄設定。",
+    "source": "記錄來源 · 載入 / 修訂",
+    "confirm": "將這些設定套用至已載入的流程？"
+  },
+  "AR": {
+    "title": "نسخ الإعدادات بين مرات اللعب",
+    "scope": "تنسخ إعدادات المسار فقط. لا تتغير القوائم والملاحظات والأهداف والاختيارات والتقدم.",
+    "capture": "حفظ إعدادات اللعب الحالي",
+    "capture_confirm": "هل تريد استبدال الإعدادات المحفوظة سابقًا لهذه المرة؟",
+    "copy": "نسخ الإعدادات من مرة لعب أخرى",
+    "empty": "لا توجد إعدادات محفوظة من مرة لعب أخرى.",
+    "source": "المصدر المحفوظ · تحميل / مراجعة",
+    "confirm": "هل تريد تطبيق هذه الإعدادات على اللعب المحمّل؟"
+  },
+  "ESMX": {
+    "title": "Copiar ajustes entre partidas",
+    "scope": "Solo copia los ajustes de ruta. Las listas, notas, objetivos, decisiones y el progreso no cambian.",
+    "capture": "Capturar ajustes de la partida actual",
+    "capture_confirm": "¿Reemplazar los ajustes capturados de esta partida?",
+    "copy": "Copiar ajustes de otra partida",
+    "empty": "No hay ajustes capturados de otra partida.",
+    "source": "Origen capturado · carga / revisión",
+    "confirm": "¿Aplicar estos ajustes a la partida cargada?"
+  }
+}

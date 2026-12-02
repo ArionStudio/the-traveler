@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "sourceToken": "created-save-confirmed-intermediary-v1",
+  "packageManifestSHA256": "727dded5245f88f9a9ea6469fc2c36681c5516a034eb98af96e876748765cb19",
+  "sourceReviewApproved": true,
+  "reviewer": "preview_context",
+  "newActualHistoricalTests": 8,
+  "retainedCacheTests": 10,
+  "unchangedModulesAndWorker": 9,
+  "changedModules": [
+    "created_save_chain.py",
+    "created_save_operation.py"
+  ],
+  "historicalPinCount": 13,
+  "historicalAttachmentDates": 2,
+  "actual60SelectedLoadEvidenceUsed": true,
+  "testCloseFixtureOnly": true,
+  "productionSelectionPublished": false,
+  "actual60NormalCloseVerified": false,
+  "originalSavePID": 28620,
+  "nativeMemoPhase": 9,
+  "nativeAcceptedPhase4": false,
+  "checkpointRestorationVerified": false,
+  "diskDurabilityVerified": false,
+  "nativeExecuted": false,
+  "recursiveExtensionsAllowed": false
+}

@@ -1,0 +1,210 @@
+{
+  "atUtc": "2026-10-06T11:40:08.998873+00:00",
+  "tool": "Cached FFDec 26.3.0, Java headless CLI",
+  "source": "/tmp/witcher-audit/witcher-fonts.gfx",
+  "sourceSha256": "4af62f00ea80fd96284a9250004ec95d90f36c588d84b9e97bd3ce9d13f11001",
+  "outputSha256": "f012ae5b993882213c20cc94d24da204b9a08a07f324ca606ed3160dfdbff749",
+  "inputUnchanged": true,
+  "commandsSucceeded": true,
+  "xmlRoundtripIdentical": false,
+  "binaryRoundtripIdentical": false,
+  "originalXmlNodes": 38969,
+  "roundtripXmlNodes": 38969,
+  "xmlDifferences": 1154,
+  "differenceExamples": [
+    {
+      "index": 18,
+      "tag": "item",
+      "originalAttributes": {
+        "type": "SHAPE",
+        "numFillBits": "1",
+        "numLineBits": "0"
+      },
+      "roundtripAttributes": {
+        "type": "SHAPE",
+        "numFillBits": "0",
+        "numLineBits": "0"
+      },
+      "originalText": "\n          ",
+      "roundtripText": "\n          "
+    },
+    {
+      "index": 2232,
+      "tag": "item",
+      "originalAttributes": {
+        "type": "SHAPE",
+        "numFillBits": "1",
+        "numLineBits": "0"
+      },
+      "roundtripAttributes": {
+        "type": "SHAPE",
+        "numFillBits": "0",
+        "numLineBits": "0"
+      },
+      "originalText": "\n          ",
+      "roundtripText": "\n          "
+    },
+    {
+      "index": 12335,
+      "tag": "item",
+      "originalAttributes": {
+        "type": "RECT",
+        "Xmax": "0",
+        "Xmin": "0",
+        "Ymax": "0",
+        "Ymin": "0",
+        "nbits": "1"
+      },
+      "roundtripAttributes": {
+        "type": "RECT",
+        "Xmax": "0",
+        "Xmin": "0",
+        "Ymax": "0",
+        "Ymin": "0",
+        "nbits": "0"
+      },
+      "originalText": "",
+      "roundtripText": ""
+    },
+    {
+      "index": 12336,
+      "tag": "item",
+      "originalAttributes": {
+        "type": "RECT",
+        "Xmax": "0",
+        "Xmin": "0",
+        "Ymax": "0",
+        "Ymin": "0",
+        "nbits": "1"
+      },
+      "roundtripAttributes": {
+        "type": "RECT",
+        "Xmax": "0",
+        "Xmin": "0",
+        "Ymax": "0",
+        "Ymin": "0",
+        "nbits": "0"
+      },
+      "originalText": "",
+      "roundtripText": ""
+    },
+    {
+      "index": 12337,
+      "tag": "item",
+      "originalAttributes": {
+        "type": "RECT",
+        "Xmax": "0",
+        "Xmin": "0",
+        "Ymax": "0",
+        "Ymin": "0",
+        "nbits": "1"
+      },
+      "roundtripAttributes": {
+        "type": "RECT",
+        "Xmax": "0",
+        "Xmin": "0",
+        "Ymax": "0",
+        "Ymin": "0",
+        "nbits": "0"
+      },
+      "originalText": "",
+      "roundtripText": ""
+    },
+    {
+      "index": 12338,
+      "tag": "item",
+      "originalAttributes": {
+        "type": "RECT",
+        "Xmax": "0",
+        "Xmin": "0",
+        "Ymax": "0",
+        "Ymin": "0",
+        "nbits": "1"
+      },
+      "roundtripAttributes": {
+        "type": "RECT",
+        "Xmax": "0",
+        "Xmin": "0",
+        "Ymax": "0",
+        "Ymin": "0",
+        "nbits": "0"
+      },
+      "originalText": "",
+      "roundtripText": ""
+    },
+    {
+      "index": 12339,
+      "tag": "item",
+      "originalAttributes": {
+        "type": "RECT",
+        "Xmax": "0",
+        "Xmin": "0",
+        "Ymax": "0",
+        "Ymin": "0",
+        "nbits": "1"
+      },
+      "roundtripAttributes": {
+        "type": "RECT",
+        "Xmax": "0",
+        "Xmin": "0",
+        "Ymax": "0",
+        "Ymin": "0",
+        "nbits": "0"
+      },
+      "originalText": "",
+      "roundtripText": ""
+    },
+    {
+      "index": 12340,
+      "tag": "item",
+      "originalAttributes": {
+        "type": "RECT",
+        "Xmax": "0",
+        "Xmin": "0",
+        "Ymax": "0",
+        "Ymin": "0",
+        "nbits": "1"
+      },
+      "roundtripAttributes": {
+        "type": "RECT",
+        "Xmax": "0",
+        "Xmin": "0",
+        "Ymax": "0",
+        "Ymin": "0",
+        "nbits": "0"
+      },
+      "originalText": "",
+      "roundtripText": ""
+    },
+    {
+      "index": 12341,
+      "tag": "item",
+      "originalAttributes": {
+        "type": "RECT",
+        "Xmax": "0",
+        "Xmin": "0",
+        "Ymax": "0",
+        "Ymin": "0",
+        "nbits": "1"
+      },
+      "roundtripAttributes": {
+        "type": "RECT",
+        "Xmax": "0",
+        "Xmin": "0",
+        "Ymax": "0",
+        "Ymin": "0",
+        "nbits": "0"
+      },
+      "originalText": "",
+      "roundtripText": ""
+    }
+  ],
+  "coverage": "Commands and roundtrip parse succeeded. Strict XML/binary differ only in recorded packing-width attributes in this font fixture; remaining XML is identical. Native visual fidelity and full ActionScript/FLA authoring remain unverified.",
+  "nextCheck": "Test actual map/menu ActionScript and native rendering, then REDSWF cook. Do not select full free UI authoring pipeline from a font-only test.",
+  "gameInstalledOrModified": false,
+  "logicalXmlEqualAfterIgnoringPackingWidths": true,
+  "changedAttributes": {
+    "numFillBits": 5,
+    "nbits": 1149
+  }
+}

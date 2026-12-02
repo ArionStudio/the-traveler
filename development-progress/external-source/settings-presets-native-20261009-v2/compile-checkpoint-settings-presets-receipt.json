@@ -1,0 +1,10 @@
+{
+    "Name":  "compile-checkpoint-settings-presets",
+    "Executable":  "C:\\WitcherMod\\verification\\g0-isolated\\toolkit\\bin\\x64_RedKit\\wcc_lite.exe",
+    "GameLaunchRequested":  false,
+    "ProcessId":  29152,
+    "StartedUtc":  "2026-10-09T10:47:23.6067085Z",
+    "Status":  "exited",
+    "ExitCode":  0,
+    "Arguments":  "compilescripts C:/WitcherMod/verification/g0-isolated/depot/scripts -patch=C:/WitcherMod/verification/checkpoint-settings-presets-20261009-6bd437e575a64d2bada73cd5a4c97ef5/source -out=C:/WitcherMod/verification/checkpoint-settings-presets-20261009-6bd437e575a64d2bada73cd5a4c97ef5/outputs/v1/ -agreetoterms -noninteractivecrash -uncookDir C:/WitcherMod/verification/g0-isolated/depot/ -workspaceDir C:/WitcherMod/verification/checkpoint-settings-presets-20261009-6bd437e575a64d2bada73cd5a4c97ef5/workspace/"
+}

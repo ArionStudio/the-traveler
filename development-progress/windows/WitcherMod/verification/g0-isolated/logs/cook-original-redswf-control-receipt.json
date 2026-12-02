@@ -1,0 +1,11 @@
+{
+    "Name":  "cook-original-redswf-control",
+    "ProcessId":  24396,
+    "Executable":  "C:\\Users\\user\\Documents\\WitcherPlanner-Verification\\20261006-g0-isolated\\toolkit\\bin\\x64_RedKit\\wcc_lite.exe",
+    "Arguments":  "cook -platform=pc -file=gameplay/gui_new/swf/worldmap/panel_worldmap.redswf -outdir=C:\\Users\\user\\Documents\\WitcherPlanner-Verification\\20261006-g0-isolated/outputs/cook-original/ -agreetoterms -noasserts -noerrors -noninteractivecrash -uncookDir C:\\Users\\user\\Documents\\WitcherPlanner-Verification\\20261006-g0-isolated/depot/ -workspaceDir C:\\Users\\user\\Documents\\WitcherPlanner-Verification\\20261006-g0-isolated/workspace/",
+    "StartedUtc":  "2026-10-06T19:51:36.2223549Z",
+    "EndedUtc":  "2026-10-06T19:51:46.7231083Z",
+    "Status":  "exited",
+    "ExitCode":  0,
+    "GameLaunchRequested":  false
+}

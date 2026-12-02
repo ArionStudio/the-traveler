@@ -1,0 +1,24 @@
+{
+  "atUtc": "2026-10-07T14:46:06.451025+00:00",
+  "screenshot": "/home/user/.t3/userdata/attachments/f376a793-9ace-4eef-a4f9-d3bda59fff28-3472b66d-1082-4294-8226-75e0da4c4209.png",
+  "logEvidence": "/mnt/data/user/agent-state/the-traveler/native-route-proof-20261007/ground-surface-v1/native-first-surface-log.txt",
+  "logSHA256": "2be78c93b7045f3df155da48cd6b3f3c88c0eadc18e6d17136a513752c61432d",
+  "command": "traveler_probe_ground_surface()",
+  "world": "levels\\novigrad\\novigrad.w2w",
+  "originalPosition": {
+    "x": 801.562988,
+    "y": 1781.900024,
+    "z": 9.729698
+  },
+  "nodeCount": 9,
+  "nativeHeightSuccessCount": 9,
+  "nativeCircleSuccessCount": 9,
+  "nativeLineSuccessCount": 8,
+  "status": "complete",
+  "nativeQueryExecutionVerified": true,
+  "obstacleRejectionVerified": false,
+  "floorIdentityVerified": false,
+  "elapsedWallTimeMeasured": false,
+  "groundRouteVerified": false,
+  "notes": "All nine sampled nodes passed in this location. Engine-clock progress during paused console and actual wall time were not measured. Does not establish a route solver or mounted traversability."
+}

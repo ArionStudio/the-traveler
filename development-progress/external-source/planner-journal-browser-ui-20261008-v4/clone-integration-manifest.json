@@ -1,0 +1,44 @@
+{
+  "kind": "closed-verification-clone-integration-candidate-v4",
+  "candidateReady": true,
+  "installed": false,
+  "originalProjectNeverDestination": true,
+  "normallyClosedEditorRequired": true,
+  "nativeRuntimeVerified": false,
+  "nativeVisibleUIVerified": false,
+  "resource": {
+    "source": "/mnt/data/user/agent-state/the-traveler/planner-journal-browser-ui-20261008-v4/panel_worldmap.redswf",
+    "sha256": "3a8ae44b5d0cbcb9b72f21aabe94b1be4b3426ffda6cd59bf75737597f8bb785",
+    "relativeCloneDestination": "workspace/gameplay/gui_new/swf/worldmap/panel_worldmap.redswf",
+    "expectedCurrentBaselineSHA256": "001231609222a6451ace6a381f25a4adc29b6fb27416de902cea83686c44b1fd"
+  },
+  "localization": {
+    "source": "/mnt/data/user/agent-state/the-traveler/planner-journal-browser-ui-20261008-v4/localization/LocalEditorStringDataBaseW3_UTF8_mod.db",
+    "sha256": "93493d29faf7249f77f642dac28258a667e6f294bd5acc90a8f9b652cf6712b3",
+    "relativeCloneDestination": "LocalEditorStringDataBaseW3_UTF8_mod.db",
+    "expectedCurrentBaselineSHA256": "a65a60009f8b0a1daba326e0e9ad5f3c5a795e8c255da102a539cc6c964dc7c9",
+    "newKeys": 3,
+    "newNativeTextVersions": 51,
+    "allGameLanguages": 17,
+    "coldStartRequired": true
+  },
+  "nativeSources": {
+    "planner_journal_catalogue.ws": "23efaa3237430a9e49809d234cdd6ef306085e3185921866eb249a2d34706dcd",
+    "planner_objective_details.ws": "859e1601a0dae1662bcba626c5934c5a1522aca438fb8b8f20c3df771417b566",
+    "planner_journal_browser_owner.ws": "5b4511dbf87db507121fca8a2ecadd59249f48907f48f4e6ac3e6fd8f6bbf9e8",
+    "traveler_journal_catalogue_probe.ws": "45af722a5e5c635034b83ad017d05a3a0f2f4a0792a61780284de6118a4a483c"
+  },
+  "nativeSourcesDirectory": "/mnt/data/user/agent-state/the-traveler/planner-journal-browser-ui-20261008-v4/source/native",
+  "officialNativeCompileEvidence": "/mnt/data/user/agent-state/the-traveler/planner-journal-browser-ui-20261008-v4/native-script-compile-evidence.json",
+  "existingRouteMethodsByteIdentical": 25,
+  "existingFormatterActionbarInputFourRowsPreserved": true,
+  "scope": "Revealed journal objective catalogue; no itinerary autoadd, prerequisites proof or autonomous route navigation.",
+  "refresh": "one request on explicit panel open/Refresh; no catalogue timer polling/retries",
+  "requiredReceipts": [
+    "UI open/configure accepted/catalogue dispatch/receive accepted/draw_rows",
+    "native owner_configure_submitted/request accepted/detail published/focus_list_submitted",
+    "fresh screenshot of list/detail/focus output; stage receipt alone is not rendering proof",
+    "close/cancel invalidates own pending context; saves manifest unchanged"
+  ],
+  "evidence": "/mnt/data/user/agent-state/the-traveler/planner-journal-browser-ui-20261008-v4/build-evidence.json"
+}

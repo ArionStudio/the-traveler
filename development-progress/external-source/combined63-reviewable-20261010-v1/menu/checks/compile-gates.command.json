@@ -1,0 +1,11 @@
+[
+  "javac",
+  "-cp",
+  "/tmp/witcher-audit/ffdec/ffdec-cli.jar",
+  "/tmp/witcher-audit/onboarding-avm2-v4/gate/MutateLibraryUnowned.java",
+  "/tmp/witcher-audit/onboarding-avm2-v4/gate/NormalizeLibraryDebug.java",
+  "/tmp/witcher-audit/onboarding-avm2-v4/gate/VerifyAllMenu.java",
+  "/tmp/witcher-audit/onboarding-avm2-v4/gate/VerifyLibraryOnly.java",
+  "/tmp/witcher-audit/onboarding-avm2-v4/gate/VerifyManagement.java",
+  "/tmp/witcher-audit/onboarding-avm2-v4/gate/VerifyOwnedBytecode.java"
+]

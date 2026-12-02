@@ -1,0 +1,67 @@
+{
+  "schemaVersion": 1,
+  "kind": "native-click-only-input-candidate",
+  "baselineSHA256": "2ffe86826d1eee2f6858842fe881d6a25895982eb35daf8d50328e3388ba72b9",
+  "inputPolicyCandidateSHA256": "e5139f537c0cffc0fdaa1ff06d3fabc45f81ac0ecd956472ac6f0d3f7b026318",
+  "sources": {
+    "source/PlannerDestination.as.inc": "6a5041f983f896fec3187e596550f8e22cfff59c06adc142b4518557e41637a4",
+    "source/PlannerRunPreferences.as.inc": "19e7bc59c91bd590519c78012f6f74b906e608efbfb076b704660a36533d4f67",
+    "source/PlannerManualSelection.as.inc": "7cd58fd88403273352ff193816e2c65f3627a24863ef086bd1e18b9e2a80a247",
+    "compose-destination.py": "95a1f0f404623332d1ac0e01f7558ac61a0f6dc2ba72eda2b8511184c57d2a49",
+    "compose-run-preferences.py": "5c5a426cf080916ca55872953959e8b7c14c9aeccd76dd82d9f1648d9012bbbe",
+    "compose-manual-selection.py": "597fa22a4bc959fde71fb4e1185c3d8e321f7572b6786f4b540ba552d2ac9df4",
+    "refresh-input-actions.py": "9e398b49b4eb7415e1eb5400b061f3cc53e855bbab2ca47b964e27b6349648e9",
+    "test-destination-glue.py": "5d764baf0d4797db2e53593cebc821b26e7cab36f762d665c801a598625f31d8",
+    "test-run-preferences-ui.py": "fc0fbe251ac43789820ee43235078cefc91b4131ad8f3124dff9db12dad0dcdd",
+    "native-click-actions-acceptance.txt": "6bc83498f590f8555744947acc4d9125f6c3c9acc1ea1acceb348d1f043ba403"
+  },
+  "artifacts": {
+    "MapMenu.as": "eca0bca24de9feddd55540a76fc88a071e7be598e1ba85d4654208153489bbbb",
+    "panel_worldmap.candidate.swf": "4f4a6d6b9bc57d4e73b994311addfbe03a7f3fd9c7140f05b02567fcc07c2fbf",
+    "compose.json": "da2ed9e8d6ed08901820523aa647d54bc81256fe4d7b0fd57e02441917fc90d0"
+  },
+  "ffdecCompile": {
+    "exitCode": 0,
+    "baselineSWF": "/tmp/traveler-run-preferences-map-v1/panel_worldmap.candidate.swf",
+    "candidateSWF": "/mnt/data/user/agent-state/the-traveler/click-only-ui-20261008-v8/panel_worldmap.candidate.swf"
+  },
+  "structureGate": {
+    "valid": true,
+    "methodsChecked": 264,
+    "instructionsChecked": 25538,
+    "failureCount": 0,
+    "typeVerification": false,
+    "nativeRuntimeVerified": false
+  },
+  "assetAudit": {
+    "valid": true,
+    "nativeNonABCTagsByteIdentical": 852,
+    "allPreexistingSupportABCByteIdentical": true,
+    "oneEachOwnedFiveClassesAndMapMenu": true
+  },
+  "tests": {
+    "destinationActualAS": 19,
+    "destinationMutants": 7,
+    "actualNativeFollowPipelines": 5,
+    "settingsActualAS": 20,
+    "settingsActualWSPipelines": 5,
+    "settingsMutants": 8,
+    "manualActualAS": 55,
+    "manualMutationControlsPassed": true
+  },
+  "review": {
+    "reviewer": "/root/ui_data_review",
+    "sourceOnlyApproved": true,
+    "concreteBlockers": []
+  },
+  "nativeRenderingVerified": false,
+  "controllerActionReachabilityVerified": false,
+  "liveFilesChangedByThisBuild": false,
+  "nativeSettingsAPIChanged": false,
+  "limitations": [
+    "Plain native rows require actual mouse/render/layout acceptance.",
+    "No controller entry/Next/Follow/Apply focus reachability claim.",
+    "No route/floor validity or disk durability claim.",
+    "Retains every existing wp method and route protocol from the reviewed input-policy candidate; its deliberate native global-input changes are recorded separately."
+  ]
+}

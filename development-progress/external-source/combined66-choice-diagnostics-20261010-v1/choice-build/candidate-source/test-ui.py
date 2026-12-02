@@ -1,0 +1,54 @@
+from pathlib import Path
+import importlib.util,re,subprocess,argparse
+HERE=Path(__file__).resolve().parent;ROOT=HERE.parents[1]
+def load(n,p):
+ s=importlib.util.spec_from_file_location(n,p);m=importlib.util.module_from_spec(s);s.loader.exec_module(m);return m
+C=load('planned_contract',HERE.parent/'conditional-choice-v1/test-choice.py');X=load('planned_compose',HERE/'compose.py')
+PRE=r'''
+let wpPanel,scView,piPreview,coActive,rsActive,wmMove,wmQueued,wmPendingCommand,wpDetails,wpInfo,cfZone,cfAction,cfStamp,cpClock,events,clockHook;
+const GameEvent=class {static REGISTER='register';static CALL='call';constructor(type,name,args){Object.assign(this,{type,name,args});}};
+const Event={ENTER_FRAME:'frame'};const KeyCode={ENTER:13,PAD_A_CROSS:1,LEFT:37,PAD_DIGIT_LEFT:5,RIGHT:39,PAD_DIGIT_RIGHT:6,ESCAPE:27,PAD_B_CIRCLE:2,UP:38,PAD_DIGIT_UP:3,DOWN:40,PAD_DIGIT_DOWN:4};const InputValue={KEY_UP:'up',KEY_DOWN:'down'};function wmNativeReservedInput(code){return code===99;}function input(code,value='down'){return {details:{code,value},handled:false,stopImmediatePropagation(){}};}function addEventListener(){}function dispatchEvent(e){events.push(e);}
+function getTimer(){if(clockHook){const f=clockHook;clockHook=null;f();}return cpClock;}
+function wjUsable(){return wpOpen&&wjLive&&stage!=null;}function cfReset(){}function cfCapture(){return {};}
+function wmEscape(s){return s;}const CommonUtils={getLocalization(k){return k;}};
+function epInt(n,min,max){return Number.isInteger(n)&&n>=min&&n<=max;}
+function wpDraw(){}function dsScroll(n){}function dfCheckpointObserved(load,rev,changed){ccReset();}
+let rpLastToken=1,wmTab='selected';function rpCancel(){ccReset();rpProjection=null;}function RequestTravelerRouteCandidatePolicy(token,selected){events.push({name:'refresh',token,selected});return true;}
+const oldSetup=setup;setup=function(){oldSetup();scView=piPreview=wmMove=wmQueued=wmPendingCommand=null;coActive=rsActive=wpDetails=false;wpInfo={tfObjective:{scrollV:3}};cpClock=100;events=[];clockHook=null;cpView=cpPending=cpCancel=null;cpRead=cpSerial=cpLifecycle=0;cfZone="rows";cpSaved=null;cpHeld={};cpButtons=[];};
+function opened(){accept();assert.equal(cpOpen(),true);cpFrame(null);return cpPending;}
+function reply(p=cpPending,extra={}){return {schemaVersion:1,requestId:p.token,owner:p.owner,bindingGeneration:p.generation,kind:p.kind,success:true,reason:'',applied:p.kind==='apply',checkpointLoadSerial:p.load,checkpointRevision:p.revision+(p.kind==='apply'?1:0),payload:p.kind==='apply'?p.payload:cpPack([]),...extra};}
+function ready(plans=[]){opened();cpReceive(reply(cpPending,{payload:cpPack(plans)}));assert.equal(cpRead,1);}
+'''
+CASES=r'''
+test('bounded ASCII codec roundtrips colon delimiters and maximum records',()=>{for(const plans of [[],[{decisionId:'a:._-X',optionId:'option:zero'}],Array.from({length:32},(_,i)=>({decisionId:String(i).padEnd(128,'x'),optionId:'q'.repeat(128)}))])assert.deepEqual(cpParse(cpPack(plans)),plans);for(const p of [cpPack([{decisionId:'☃',optionId:'a'}]),cpPack([{decisionId:'a',optionId:'x|y'}]),'1:110:4294967296','1:110:4294967297','1:110:8589934592','','1:12:33','01:1','1:11:01:a1:bextra',cpPack([{decisionId:'x',optionId:'a'},{decisionId:'x',optionId:'b'}])])assert.equal(cpParse(p),null,p);});
+test('fresh native read restores only accepted reviewed options without changing actual projection',()=>{accept();const before=structuredClone(rpProjection);cpOpen();cpFrame(null);const old=ccState.revision;cpReceive(reply(cpPending,{payload:cpPack([{decisionId:'synthetic-choice',optionId:'right'},{decisionId:'unknown',optionId:'secret'}])}));assert.deepEqual(ccView().plans,[{decisionId:'synthetic-choice',optionId:'right'}]);assert.deepEqual(rpProjection,before);assert.ok(ccState.revision>old);assert.equal(cpView.revision,ccState.revision);});
+test('explicit apply carries expected revision and remains a draft until native acknowledgement',()=>{ready();const old=ccState.revision;assert.ok(cpApply());assert.deepEqual(ccView().plans,[]);assert.equal(cpPending.expected,old);assert.deepEqual(cpParse(cpPending.payload),[{decisionId:'synthetic-choice',optionId:'left'}]);cpFrame(null);cpReceive(reply());assert.equal(cpView,null);assert.equal(rpProjection,null);assert.ok(events.some(e=>e.name==='refresh'));assert.equal(ccRemember.plans[0].optionId,'left');});
+test('native rejection leaves local plan and history unchanged',()=>{ready([{decisionId:'synthetic-choice',optionId:'right'}]);const old=ccView();cpApply();cpFrame(null);cpReceive(reply(cpPending,{success:false,applied:false,reason:'choice_mapping_unavailable',checkpointRevision:9,payload:null}));assert.deepEqual(ccView(),old);assert.equal(cpRead,0);assert.equal(cpView.message,'failed');});
+test('fresh read cannot overwrite a newer ccPlan revision',()=>{opened();assert.ok(plan('right').applied);cpReceive(reply(cpPending,{payload:cpPack([{decisionId:'synthetic-choice',optionId:'left'}])}));assert.equal(ccView().plans[0].optionId,'right');assert.equal(cpRead,0);});
+test('foreign stale malformed and changed payload replies never publish a plan',()=>{for(const patch of [{requestId:90},{bindingGeneration:2},{checkpointLoadSerial:8},{checkpointRevision:100},{payload:'bad'},{schemaVersion:2}]){setup();ready();cpApply();cpFrame(null);cpReceive(reply(cpPending,patch));assert.deepEqual(ccView().plans,[]);}});
+test('hidden intents survive edited payload but never become visible or actual',()=>{ready([{decisionId:'hidden-choice',optionId:'hidden-option'}]);assert.equal(ccView().plans.length,0);cpApply();assert.deepEqual(cpParse(cpPending.payload),[{decisionId:'hidden-choice',optionId:'hidden-option'},{decisionId:'synthetic-choice',optionId:'left'}]);});
+test('explicit clear removes just that intent and requests native CAS',()=>{ready([{decisionId:'synthetic-choice',optionId:'left'}]);assert.ok(cpApply(true));assert.deepEqual(cpParse(cpPending.payload),[]);assert.equal(ccView().plans.length,1);assert.equal(cpPending.option,null);});
+test('closed view discards replies and sends cancellation without later pending overwrite',()=>{opened();const data=reply();cpClose();cpReceive(data);assert.equal(cpView,null);cpFrame(null);assert.equal(events.at(-1).name,'OnPlannerCancelChoiceIntents');assert.deepEqual(ccView().plans,[]);});
+test('queue/frame callbacks cannot resurrect retired pending work',()=>{accept();clockHook=()=>cpClose();assert.ok(cpOpen());assert.equal(cpPending,null);assert.equal(cpView,null);setup();opened();cpPending.sent=false;clockHook=()=>cpClose();const n=events.length;cpFrame(null);assert.equal(events.length,n);assert.equal(cpPending,null);});
+test('final receive context getter replacement cannot overwrite successor',()=>{opened();const data=reply();hook=()=>cpClose();cpReceive(data);assert.equal(cpView,null);assert.equal(cpSaved,null);});
+test('production unavailable view is explicit without any synthetic options or write request',()=>{accept(base(),null);cpOpen();cpFrame(null);cpReceive(reply());assert.equal(cpOptions(cpView).length,0);assert.equal(cpApply(),false);assert.ok(cpInfo('').includes('unavailable'));assert.equal(events.filter(e=>e.name==='OnPlannerApplyChoiceIntents').length,0);});
+test('practical effects display first and story remains explicit unavailable only after expansion',()=>{ready();let text=cpInfo('');assert.ok(text.includes('fixture_left'));assert.ok(!text.includes('storyUnavailable'));cpActivate('choiceStory');text=cpInfo('');assert.ok(text.indexOf('fixture_left')<text.indexOf('storyUnavailable'));});
+test('new native load or retired policy closes view and cannot write its old draft',()=>{ready();rpProjection.checkpointLoadSerial++;assert.equal(cpApply(),false);cpFrame(null);assert.equal(cpView,null);});
+test('Back callback cannot restore old scroll into reopened view',()=>{ready();cpView.controller=true;const original=cfCapture;let newer;cfCapture=()=>{cpOpen();newer=cpView;wpInfo.tfObjective.scrollV=17;return {};};cpActivate('choiceBack');cfCapture=original;assert.equal(cpView,newer);assert.equal(wpInfo.tfObjective.scrollV,17);});
+test('existing action navigation retains directional input and Back owns release',()=>{ready();cfZone='actions';assert.equal(cpHandleInput(input(KeyCode.UP)),false);assert.equal(cpHandleInput(input(KeyCode.DOWN)),false);assert.equal(cpHandleInput(input(99)),false);assert.equal(cpHandleInput(input(KeyCode.ESCAPE)),true);assert.equal(cpView,null);assert.equal(cpHandleInput(input(KeyCode.ESCAPE,'up')),true);assert.equal(cpHandleInput(input(KeyCode.ESCAPE,'up')),false);});
+test('retired draw and info callbacks preserve replacement view',()=>{for(const method of [cpDraw,cpInfo]){setup();ready();cpEntry={};wpPanel={};let newer;hook=()=>{cpClose();cpOpen();newer=cpView;};method('original');assert.equal(cpView,newer);}});
+test('view identifies empty and stored plans independently of the inspected option',()=>{ready();assert.ok(cpInfo('').includes('notPlanned'));setup();ready([{decisionId:'synthetic-choice',optionId:'right'}]);const info=cpInfo('');assert.ok(info.includes('planned 2'));assert.ok(!info.includes('notPlanned'));assert.equal(cpView.index,0);assert.ok(info.includes('fixture_left'));});
+test('recorded actual choice and conflict are displayed without rewriting planned intent',()=>{const p=base(),e=evidence(p);e.decisions[0].actual={optionId:'right',evidenceKind:'native_verified',sourceReference:'fixture:actual'};accept(p,e);cpOpen();cpFrame(null);cpReceive(reply(cpPending,{payload:cpPack([{decisionId:'synthetic-choice',optionId:'left'}])}));const info=cpInfo('');assert.ok(info.includes('planned 1'));assert.ok(info.includes('actual 2'));assert.ok(info.includes('actualWins'));assert.deepEqual(ccView().plans,[{decisionId:'synthetic-choice',optionId:'left'}]);assert.equal(ccView().projection.rows[2].choiceBasis,'native_verified');});
+console.log(count+' planned-choice UI cases; synthetic evidence isolated to tests');
+'''
+def run(fragment,cc):
+ source=C.PRE+PRE+C.B.lower(cc)+C.B.lower(fragment)+CASES
+ return subprocess.run(['node','-e',source],capture_output=True,text=True,timeout=30)
+if __name__=='__main__':
+ p=argparse.ArgumentParser();p.add_argument('--emitted',type=Path);a=p.parse_args();fragment=(HERE/'PlannerChoicePlans.as.inc').read_text();cc=(HERE.parent/'conditional-choice-v1/PlannerConditionalChoices.as.inc').read_text()
+ if a.emitted:
+  methods=X.J.methods(a.emitted.read_text(),r'\w+',None)
+  fragment=fragment[:fragment.index('        private function cpInit')]+ '\n'.join(v for k,v in methods.items()if k.startswith('cp'))
+  cc=cc[:cc.index('        private function ccReset')]+ '\n'.join(v for k,v in methods.items()if k.startswith('cc'))
+  fragment=re.sub(r':\s+(\w+)',r':\1',fragment);cc=re.sub(r':\s+(\w+)',r':\1',cc)
+ r=run(fragment,cc);print(r.stdout,end='');print(r.stderr,end='');assert r.returncode==0

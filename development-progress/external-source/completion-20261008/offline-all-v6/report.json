@@ -1,0 +1,652 @@
+{
+  "atUtc": "2026-10-08T11:29:27.082399+00:00",
+  "suite": "all",
+  "passed": true,
+  "sourceChangedDuringRun": false,
+  "sources": {
+    "mod-development/native-ui-probe/CompileItinerary.java": "803b0467c31e401da4c8f1fe1d094d103a077bd209301d60787e2d4d4242a630",
+    "mod-development/native-ui-probe/VerifyOwnedBytecode.java": "5a6907979f5ad256c389ff8e57acfa02a49b7d4fa6a6bfc87992f9cd7ec91915",
+    "mod-development/native-ui-probe/build-review.json": "91d1d6d57252ffa2ea6680511401f91e3b7a8adf448eee36548912e209a8b976",
+    "mod-development/native-ui-probe/build.ps1": "4abb78627923a83704d0655124ff905a7d952671736fb8589cdd316f108ff888",
+    "mod-development/native-ui-probe/compose-destination.py": "1192ff252bf8fe4609f718c0232415a9e27a9f9ebb45a7fd46c46c9f28c28374",
+    "mod-development/native-ui-probe/compose-journal-browser.py": "e4b0f20821ed7afddb7298c7933fc525e1b7914c2473554add240c532761a80a",
+    "mod-development/native-ui-probe/compose-manual-selection.py": "c0421bcfcf70c596dcc95c659cbab10368ed5d045a37cf39f14a79fdba03fbc5",
+    "mod-development/native-ui-probe/compose-objective-endpoints.py": "0f4c4fbd954b05469c7866fa87647ae1c8269077214de31b4f1c4c8354d12b34",
+    "mod-development/native-ui-probe/compose-route-candidates.py": "d9cda8741bb76af717ccb9eadeaff2268ee8800a89955cc1e79c18ef5384bfa9",
+    "mod-development/native-ui-probe/compose-route-probe.py": "4357521b8979ae83d6f4cd54ce31bb055c8b0f293e79e897c4a05fb927014a9f",
+    "mod-development/native-ui-probe/compose-run-preferences.py": "c66c54ba1c844d1e75a06eaefcf14475febd39cdbeb6e570d5c761997d61a37f",
+    "mod-development/native-ui-probe/compose.py": "b5588209dab58038c77fa94ce01806ed71daf16d563c1e81ba236cf763f31eed",
+    "mod-development/native-ui-probe/game-baseline-check.json": "84c661890e09a5cc99f40508caf5f075b777b44c20cead8ce4f88cc7fbe47be2",
+    "mod-development/native-ui-probe/generate-localization.py": "6d879a36620ce5c760c1cc6b8c15d58f1259022d8b3828376897295dbcc4bcc7",
+    "mod-development/native-ui-probe/prepare-browser-localization.py": "497d84ac886941dea0987db4992c099e3e7063c58271aa6aa684f80c0530c58c",
+    "mod-development/native-ui-probe/prepare-destination-localization.py": "0a575a29e041bdebfe852f3e04d8d0882e5cbbf85b6d35beb824ef682cc91f09",
+    "mod-development/native-ui-probe/prepare-manual-localization.py": "0e047b016d0ff695e1519b718afc50f820ea20c30fa3c667a2bd0b24beb8c803",
+    "mod-development/native-ui-probe/prepare-run-preferences-localization.py": "2ae8cc738a17ef9c3f78a1ba78f3149f8f8f35e476afd521fd33cae3989f6f3e",
+    "mod-development/native-ui-probe/prepare-shared-preferences-registration.py": "f86d7b741add35b7a109eac882c9cf8ac55190abaf4398954ee89fcf2a1deeff",
+    "mod-development/native-ui-probe/project-staging.json": "29eb5ca980a2f497b1737a0d9e9f7e821542428d85a9fa3e78c9803cce80f00f",
+    "mod-development/native-ui-probe/run-tool.ps1": "45f11e8d30310c441aec49bdbf50d04296272b7e2841acfe8f9cd9a1ea2277ef",
+    "mod-development/native-ui-probe/source/PlannerDestination.as.inc": "1d8c29ae5a8cd600c5b132e980923ccd479e5ce8597ae61bf428b28e2de7dd9e",
+    "mod-development/native-ui-probe/source/PlannerJournalBrowser.as.inc": "9a0f118a278c5c239bbd7884c871b09107c052451e37d574c3a8b1dc901d8beb",
+    "mod-development/native-ui-probe/source/PlannerManualSelection.as.inc": "05470e733558dd4eff83e0b9db74edf3138fcbecc04c485480c6b81ad1215702",
+    "mod-development/native-ui-probe/source/PlannerMapActionBar.as.inc": "61227c6e0df4eaf39c168d906b0f4658d6af371b2fd44a5493a9f252a6c5554c",
+    "mod-development/native-ui-probe/source/PlannerMapLocalization.as.inc": "b5c378061456a5a69e8fd862f108c2260a4dc469af6ae13f798b1e6d04b1ba04",
+    "mod-development/native-ui-probe/source/PlannerMapSlice.as.inc": "63186a4e872affa97a054ebcff1364a0212e3767d537faeeb4a0e4711d568508",
+    "mod-development/native-ui-probe/source/PlannerObjectiveEndpoints.as.inc": "44a7f75b2bfebf8298936b41cd823e1495f516b243a63c587cd3af65f49d2ddf",
+    "mod-development/native-ui-probe/source/PlannerRouteCandidates.as.inc": "ea41e6eb77a2d59ef969c3baf2101f52a59b9bf8f867f7aae22bbd27f83c27fd",
+    "mod-development/native-ui-probe/source/PlannerRouteDisplayProbe.as.inc": "5cfe70df0ed692ac5f244b6c8444351057252a267c58e8913bca4eaddfa0bff1",
+    "mod-development/native-ui-probe/source/PlannerRouteRequestProbe.as.inc": "fb62e7b4ab2ce21bc6619e715c9da852b8ca848cb5e4c5c0a4450086e01603d6",
+    "mod-development/native-ui-probe/source/PlannerRunPreferences.as.inc": "313fa1fe37efc6763ecd5c21c9aa545879201bfaebe4e9eaa2cda87eeb3642d9",
+    "mod-development/native-ui-probe/source/TravelerItinerary.as": "c65b28fdd95d0665eca9ddd510650e889f202fd5711ad971c17fe1b5d4d67f17",
+    "mod-development/native-ui-probe/source/TravelerJournalBrowser.as": "65bde6a4cb8fa4b3572c27dade002a1dde9d1c79a42ba0c82a9602e13eff3559",
+    "mod-development/native-ui-probe/source/TravelerJournalSession.as": "f55bb3f9bf6477f01297bb7e32a7385477672ecd6f1b41f4123d7c3f19f91c07",
+    "mod-development/native-ui-probe/source/TravelerManualSelection.as": "04e7f221662c52518d641b433bf8fcc178227a26b7e09b45d9986e0d8c3086a7",
+    "mod-development/native-ui-probe/source/TravelerNextDestination.as": "409e6d2ad747ecc9ff54e5043c0d6c5dfc1ab6e0c44fc98efeb4c7bf568eb7f2",
+    "mod-development/native-ui-probe/source/TravelerRouteCandidateAdapter.as": "10cce632be3fb05a6cefdd99afa1e3578d28c67ea33d816231213e77e2d35499",
+    "mod-development/native-ui-probe/source/TravelerRouteEligibility.as": "c8d9408a9aa1c98fd2f1dd556376dee4eb4ca51809d35a9026c9aa175687bde3",
+    "mod-development/native-ui-probe/source/planner-browser-locales.json": "59868570c1fc2685b9be311f26c3fd441117a7dabc9647813dde4e0026ee39f0",
+    "mod-development/native-ui-probe/source/planner-destination-locales.json": "2440e94dd4dfe5397e6e7bb08048dcb182c4190127182daa3831699ded63103f",
+    "mod-development/native-ui-probe/source/planner-locales.json": "f0044e25e019a5b967d91f66116ac6c6ca66dc65ea47b4e7892aff456e100c6c",
+    "mod-development/native-ui-probe/source/planner-manual-locales.json": "f274c84c0367f125237e71fec37a64c23d2c88a88888c9da11269fbd9e80795f",
+    "mod-development/native-ui-probe/source/planner-run-preferences-locales.json": "3eb2467d0c39211154900794476ce4622177269c17e54932385fd8a5dcba1f87",
+    "mod-development/native-ui-probe/source/planner-shared-settings-schema.json": "db6e4d079413b9b13e95180b91bc3824f7d9e0fd2c9e541c279e61c848ff484c",
+    "mod-development/native-ui-probe/source/planner_checkpoint_state.ws": "ce5238137bdda6d657f6fb210ed25063e333ae778b8147c5d814ba852be81606",
+    "mod-development/native-ui-probe/source/planner_journal_browser_owner.ws": "5b4511dbf87db507121fca8a2ecadd59249f48907f48f4e6ac3e6fd8f6bbf9e8",
+    "mod-development/native-ui-probe/source/planner_journal_catalogue.ws": "23efaa3237430a9e49809d234cdd6ef306085e3185921866eb249a2d34706dcd",
+    "mod-development/native-ui-probe/source/planner_journal_session_registry.ws": "2b042396fe1ac1171ef35e71e74210e53f67f35a3dfa06d8a23c05ad6a69a31b",
+    "mod-development/native-ui-probe/source/planner_manual_selection.ws": "fe9dafe0b84e60293ff4e90520b3b93f04bfacd2c3b5dba56203d933eeb5fc87",
+    "mod-development/native-ui-probe/source/planner_manual_selection_bridge.ws": "66d436404771cdfa1853270d8d50901f7a59d8c24af92ab30ed6a4f33fcc4021",
+    "mod-development/native-ui-probe/source/planner_map_focus.ws": "a7610d7b0e8b9fce06e7f54b416da8bc91f7d0b394257f0de6bb0537e5eb7802",
+    "mod-development/native-ui-probe/source/planner_objective_details.ws": "859e1601a0dae1662bcba626c5934c5a1522aca438fb8b8f20c3df771417b566",
+    "mod-development/native-ui-probe/source/planner_objective_endpoint_bridge.ws": "ebec1ed7abb64ee2cd8049d078f5186f981058d5893e14e5213f592f2b4e50cd",
+    "mod-development/native-ui-probe/source/planner_objective_endpoints.ws": "6c394bb5e1dcd0d52b8b5cdb9f2ca057573da7cdd28f26a4f21346c28425f686",
+    "mod-development/native-ui-probe/source/planner_objective_follow.ws": "d57509249f42d7470a80be3769556e597d7e6ba8b9dee707aa89b7ee390cbf0a",
+    "mod-development/native-ui-probe/source/planner_route_policy.ws": "11f6cf6fc9ff3bbcd348ca0e0c9d26c7c10856ef8e9bbaf6cac528c0424728f8",
+    "mod-development/native-ui-probe/source/planner_run_preferences_bridge.ws": "d214b1157509ac2a4c541d325db1bd2ff91b5a1a163d21436db3e5695bc4c568",
+    "mod-development/native-ui-probe/source/planner_shared_preferences.ws": "772ce056637cc8afb67557cbebbd336c19c54d8c09fb6b499e646854860a69ff",
+    "mod-development/native-ui-probe/source-methods-check.json": "3fe7388f1bd19496667bc00557e700181deec12cbc721560fc379ac0a5b938d0",
+    "mod-development/native-ui-probe/static-check.json": "8b99c4ad70f337105f5a37cb2c22e0314791fbf5f118237b1237b2c92a077dc3",
+    "mod-development/native-ui-probe/test-browser-localization.py": "643e409b315259e7d4709871fcbd5d06d3e79944f84768e420ad23d8fcd76d1f",
+    "mod-development/native-ui-probe/test-bytecode-structure.py": "1b5a15a91660a2ea41d21e8db3ac202a2a91cfcc411f98688194b6ebad27047b",
+    "mod-development/native-ui-probe/test-checkpoint-probe.py": "441658febff7b4d8efb2304f9805088d27dc4ac1e932279ff43e9c7de45d2c9f",
+    "mod-development/native-ui-probe/test-checkpoint-state.py": "1b7f9d68fe2003cb176e03b23cbcc2766d49f4712cc3f73fdaadf90a674c2b6d",
+    "mod-development/native-ui-probe/test-destination-glue.py": "c2ab9b3cb456735391da11980a0fe3594d71e029074686a0d4f82af5efdc9cb0",
+    "mod-development/native-ui-probe/test-destination-localization.py": "5a5a504e8ff24c20901970aef7f23cef80683847d905a761a816e77dcf2ee13f",
+    "mod-development/native-ui-probe/test-destination-pipeline.py": "6ef90e09fea5e0a9ef817120a92b5f15e23321b0b93df95d4938618635db31c9",
+    "mod-development/native-ui-probe/test-itinerary.py": "8ed910d239741aca54bead6917f095c32a95196443bd4d18fb75e904a4b88a5d",
+    "mod-development/native-ui-probe/test-journal-adapter.py": "8da03fec45cc237724b570e54dfe7b07caed41be43136618dd90fe8071b12605",
+    "mod-development/native-ui-probe/test-journal-browser-glue.py": "5c6eb9278c19b891a33e56536134462adf8aae9c22f83482d12985b27d75690d",
+    "mod-development/native-ui-probe/test-journal-browser.py": "4ca3eeee28e786717f991bcf4f95ef77e8fcc06fa8032ec3fd2c8f0ff45ad09b",
+    "mod-development/native-ui-probe/test-journal-catalogue.py": "07eb8309688f9cceb40638548be14fb9e241ce5794ece768453b5add045eefba",
+    "mod-development/native-ui-probe/test-journal-pipeline.py": "3f53c251b89043a2b7eb069c7c3bf068a72341005bf57d1d2ce10481493adf4a",
+    "mod-development/native-ui-probe/test-journal-session-registry.py": "41e706607395b6683e99a52c45acca5615a78387cdc79fc33c220a638a589848",
+    "mod-development/native-ui-probe/test-journal-session.py": "f71ae37d76709058e0dc6d1be8c0806b8edb6414ebdcd4d8a06cfc18aba0e094",
+    "mod-development/native-ui-probe/test-localization.py": "df56bf932e4aad9f6c755e04e823e2315b148a1a9bcceefa11e1321e67bca022",
+    "mod-development/native-ui-probe/test-manual-localization.py": "9911d9d90e8f0311f2d52f58165893dd7710c1e0600b7660c10cfd041857e382",
+    "mod-development/native-ui-probe/test-manual-selection-adapter.py": "d7b52321b0b5c75fe60ed92ca283e2cd53e50c0ad3f2d6594606ccf3e6f44767",
+    "mod-development/native-ui-probe/test-manual-selection-bridge.py": "681b8ced936294a47ef9538b4f998813ff76f260f8086c35e3415b5b4ca0cbff",
+    "mod-development/native-ui-probe/test-manual-selection-ui.py": "622e9cdb98004daa4d7bf2fda31a03b9c47b21c2449ac07d1bc81ce7a7c6c862",
+    "mod-development/native-ui-probe/test-manual-selection.py": "fdf3dcc2b2c2ccb8571dabbb6e57b6ae474f991b98ecb5a349a583eba6582d5a",
+    "mod-development/native-ui-probe/test-next-destination.py": "c58f9a51a3dbd663046508d4641e0139e3c48d84a522591f77cf03bf26464ab4",
+    "mod-development/native-ui-probe/test-objective-details.py": "33ac3914c7ab1905dce4901fb00bba71e2a121f3765a63ce7abb1de941dd3a68",
+    "mod-development/native-ui-probe/test-objective-endpoint-glue.py": "2043b2672d996cc4e283f290a9cc837fde3902ffb9d873adc9eff14a6f74a46a",
+    "mod-development/native-ui-probe/test-objective-endpoints.py": "10e84cb0123de2088f5c670aa3ab9b726ff140d05134a1de051c2e5c2b7b1324",
+    "mod-development/native-ui-probe/test-objective-follow.py": "220d7742a92f2d359c76082bfbc28ed96a372acd07bb2338b15dc5dadb047ed8",
+    "mod-development/native-ui-probe/test-projection.py": "51deee889223aad619a1bae93b3f7f27eff6c819028a8b83a937bff5be509b95",
+    "mod-development/native-ui-probe/test-route-candidates.py": "5e7438098675805f0db74f6f6e94c53c1146114324cec16ad02783b96042af89",
+    "mod-development/native-ui-probe/test-route-display-probe.py": "e088f7174b1cbf1a748bc10fa1b82a895eed20c737ac9e2d9e34ec241a058bf9",
+    "mod-development/native-ui-probe/test-route-policy-glue.py": "40d7db1794eced110ffb7431b903047eb3b0be2637b8a7cde00e1bc0f4304247",
+    "mod-development/native-ui-probe/test-route-request-probe.py": "16e790761a5a9409c4e8f2bcedd0435df6b8be06cb8fea94b89f9228ded9d199",
+    "mod-development/native-ui-probe/test-run-preferences-bridge.py": "3afede227d5fd6bd37739e660d6b982138d357f24ac194be3c8db20101d38e27",
+    "mod-development/native-ui-probe/test-run-preferences-localization.py": "3e4020eedda51d2412d544210bcb8e657b1118e8dd46a9fcde988558cc5e8587",
+    "mod-development/native-ui-probe/test-run-preferences-ui.py": "5dab398c870b7ca674174750618644ba027abc71c84994a7d928166e16ecc060",
+    "mod-development/native-ui-probe/test-shared-preferences-registration.py": "a7adfd5c07da7a844268f2535bffdcffaef8bf345d6a079160f94808eea35b91",
+    "mod-development/native-ui-probe/test-shared-preferences.py": "632f960391e034b46d2a5a7eea937c694d6992bd07c1b4cd94534fdd2e28ea8b",
+    "mod-development/native-ui-probe/verify-owned-bytecode.py": "e3d53e6d3b97c07a569414e47db97fda600567d56a5ee605b5ca84e494f4ff6c",
+    "mod-development/native-ui-probe/verify-ui-assets.py": "b1c7fa2a828ec57566c5c935a8a3f368c0e0ac3812d16fc4f5cae4e0ccff8153",
+    "mod-development/verification/audit-planner-data.py": "f5f487c9776cc861ffc9cc7ae34acc49198d0fd8ffe74352734b8e521f19b2d8",
+    "mod-development/verification/desktop-runner/acceptance.py": "6d28a3899e3101994df7c1b13408ad012cfcb65382a5f8eebcca5c59c479097c",
+    "mod-development/verification/desktop-runner/client.py": "a6dd64f915846bcb948081976ca121bbc78fa6e2ea7308c7c00d77fde7e6bb94",
+    "mod-development/verification/desktop-runner/console_state.py": "f8dab84c2f9a99f2fc0a4fa054bf735ad03d0934980343e6f7d361e8769f17c7",
+    "mod-development/verification/desktop-runner/deploy.py": "7c3c738fee3f8d727b82aa1c3f64ee3862fc7eaca6914fd741a8dc14f70ae27f",
+    "mod-development/verification/desktop-runner/install.py": "fa8bd0a58d22e7378a70c5567efa51fa05b71b4942cf974b57848013bdf22d06",
+    "mod-development/verification/desktop-runner/isolated_bootstrap.py": "c4af52bc25eebd4f36ced2d20e48d2f8a7b60d4651fef41bdcb9d0436e7efd95",
+    "mod-development/verification/desktop-runner/isolated_bootstrap_observation.py": "3a95207c0d68522f5b355ad28cd715e7ac9c8fb28847509a2dea41e4adaeeff1",
+    "mod-development/verification/desktop-runner/isolated_copy_filesystem.cs": "49a967a3b966b293f814405fd5728898c8e544a90f178374dabd48de1a9bf615",
+    "mod-development/verification/desktop-runner/isolated_copy_native.cs": "1ae461ca7ebc9d8963cfc4acd5ed8bd21dee689b522f45605ace36f6f888b79f",
+    "mod-development/verification/desktop-runner/isolated_fixture_native.cs": "0686379e889290cb6def9b1f1deecbf911be4d3ac69d01a97084a0aa73fb6929",
+    "mod-development/verification/desktop-runner/isolated_launch.py": "6a59afedd084d93a21c436a6dc8500a53f1c4c3a05c671817956c9f5362722c5",
+    "mod-development/verification/desktop-runner/isolated_lifecycle.py": "f9e66c5569a18a29d320a4b8821dad421b86a58e96045f7706458e6d24318022",
+    "mod-development/verification/desktop-runner/isolated_persistence.py": "4839aef66459ff2ab7ff7487a99110d3540066ba4e8b394d51cd897c500e69db",
+    "mod-development/verification/desktop-runner/isolated_profile.py": "be52e9dadf3252848047f60b1fe9f0d50ef29ab353afd5eaff473f8a198c5fe2",
+    "mod-development/verification/desktop-runner/isolated_relaunch.py": "caf657823d9e9ac79d2e7d79d3a0c34961681d48e0b1b3e6ec9cb512b3182b2d",
+    "mod-development/verification/desktop-runner/lifecycle.py": "cff4068c9edf3c33c3145a98b83c162cfb125b52702dbe2d5e2529fb2d5ca51a",
+    "mod-development/verification/desktop-runner/manual_acceptance.py": "93d408bbbecadad137175f62498301e7eb10659e235ba18a855dbeba26f8d440",
+    "mod-development/verification/desktop-runner/native_map.py": "9fce37891c147a53dbe59e950f1375de0e7d28958246a4bc2da4af7a63db6a87",
+    "mod-development/verification/desktop-runner/save_snapshot.py": "be377e5266d1ce56ed3e74509c5abaf76313908f7a6bfe6dcc9315e1e6247f2f",
+    "mod-development/verification/desktop-runner/scenario.py": "07b9ecf3b843ecd34594fcf0e901fa930d3d458741cf4f4634063a18947b1c80",
+    "mod-development/verification/desktop-runner/smoke.py": "09222ff09e119667836d563d3f86631bffea6bc14ba6bc676d6eca2a819262b0",
+    "mod-development/verification/desktop-runner/test_acceptance.py": "dab85dcdb170b331b7ad9fc0cb72562c4c0ef2eedd1cae0ff730deb7aa70f371",
+    "mod-development/verification/desktop-runner/test_client.py": "237e5b099aab2207394da42fe737af280614e183dcb4c1602cc16ff5fab94e72",
+    "mod-development/verification/desktop-runner/test_console_state.py": "73e571993a4489dc4e70d57be00c3410cc2b2286454e2f5d760f5c2527a0e98a",
+    "mod-development/verification/desktop-runner/test_deploy.py": "ab6b09a588d9284d1243ef363fd94ee83ed0ed869511914e84645332b13e93b6",
+    "mod-development/verification/desktop-runner/test_fresh_log.py": "f27067b9b0f70f40c62dae0b1fa8490763c618c1da6ba8eb2b768b5c18c4b99a",
+    "mod-development/verification/desktop-runner/test_installed_launch_guard.ps1": "b89835f34a82aea6a5ab84bd56253d96e4d855d2ace31149e3ce1a1f1047f496",
+    "mod-development/verification/desktop-runner/test_isolated_bootstrap.py": "fc9badeba78d349d2d8a3b367f89779a594923b60b1ad410082bec290b4b1570",
+    "mod-development/verification/desktop-runner/test_isolated_bootstrap_observation.py": "0ceff4f32805bfe1c4dc345ffdc197550be33274be5559f4f8069ea0a71fb6f7",
+    "mod-development/verification/desktop-runner/test_isolated_launch.py": "1d43d94d9836406218583d7a5a1f412504b18538ad0988cbf36ce5d642d9cd97",
+    "mod-development/verification/desktop-runner/test_isolated_lifecycle.py": "700e16c0c0305e4ec11a332d499ffedce94b772294573dffff1925d51fb16962",
+    "mod-development/verification/desktop-runner/test_isolated_persistence.py": "7f0741bc0c9e2f7750c0dca8efbda6ac9d41641dc35a27c95bcd1cf6fcda4227",
+    "mod-development/verification/desktop-runner/test_isolated_persistence_ws.py": "9c48084a5f64a9b3fd28edd3258af1bd425ab6ca65cae46662af473be46112d1",
+    "mod-development/verification/desktop-runner/test_isolated_profile.py": "cfd011fb6821d805fa1ed138d2b6ef07ca975f0b8d57a99040e8763f752e60e4",
+    "mod-development/verification/desktop-runner/test_isolated_relaunch.py": "b032f65796e7b0e96ad77392d08b80a1ad323b81b8be6d6a8f9f9a86e8afd249",
+    "mod-development/verification/desktop-runner/test_lifecycle.py": "d2f29755fdf81c5a74893c515fccbfa6106d948003ef18f75bab4ec142a4ebcc",
+    "mod-development/verification/desktop-runner/test_manual_acceptance.py": "9a3f141220473de993d5a645eadee3370d13aeebb8dd99a33feb33e901e551cf",
+    "mod-development/verification/desktop-runner/test_map_lifecycle.py": "6bcb44203683d60e59ee3a374ff8f65b71d3e06bf694bbd2c470111093063eb5",
+    "mod-development/verification/desktop-runner/test_native_map_driver.py": "7129756d2a212f316064d67b748b579223fc1827252e16ce701782cb34c9bccc",
+    "mod-development/verification/desktop-runner/test_save_snapshot.py": "857ebbc37bc57f21d3c1cbdaa9291fdb67b2b4c1c666d90ba905cdff35175241",
+    "mod-development/verification/desktop-runner/test_scenario.py": "524943e59065e0b56cd41bab690bed8b16033ba9f64e2c5a40b3d6781182ed91",
+    "mod-development/verification/desktop-runner/test_session.py": "b2fd2a890658c72a2209ae051b2d95e3431874fbfa335d4a9d8c14003d122901",
+    "mod-development/verification/desktop-runner/test_smoke.py": "a0d7e9e7fe6beffb83c2b346f015cfc88a3c5c2a0d9d47ceda7ddc5508db7dd1",
+    "mod-development/verification/desktop-runner/test_worker_input.py": "05723228d4f0995d505ff1c90ac7975dde64486cd1ec433bafc5d19d875f1d13",
+    "mod-development/verification/desktop-runner/test_worker_relative.py": "c36ba39c89391ad3d441bd4a9522411d31b14ff42c63826daf708424f315a638",
+    "mod-development/verification/desktop-runner/test_worker_status.ps1": "3caaad5d3d7629c86a8fba1f6778d713a53b6178301e704a77e45ad13fc03c91",
+    "mod-development/verification/desktop-runner/traveler_isolated_persistence.ws": "af9ee1bd23fe418452cc57277683d2a0e3bf0521db0a8e19f131260d53d7937f",
+    "mod-development/verification/desktop-runner/traveler_test_map_lifecycle.ws": "372c9d860835493c0987cb3cf6b0b74e4589d3488d0354d9ef966bbfcc1e4a15",
+    "mod-development/verification/desktop-runner/traveler_test_session.ws": "d350e8d96b1cdaa6e1227142e2d864864bb376c370b7ef57a7e2db91c0ab7b44",
+    "mod-development/verification/desktop-runner/worker.ps1": "ee38d684cf69901ad1a17affa12538361e03dbabb3fc80d9a302d7955704e01d",
+    "mod-development/verification/native-probes.json": "58ae25ed3fc1045a2254187cd1bd451269185afd3ef7a9719c85ea7e5399e513",
+    "mod-development/verification/probes/main-menu-registration-evidence.json": "1ac0ea22e6f910bd3efdefb599f9435fae57e6885ff14311e0b569918f1eedde",
+    "mod-development/verification/probes/traveler_authored_path.ws": "a80e2c933702359848ae37ce06b03952c5abf0c2cb0fdf056551f99168fab2f6",
+    "mod-development/verification/probes/traveler_checkpoint_probe.ws": "d886c81ad6182fec7a24c10346e058adea17ea356ff4d841c80564288c23f46f",
+    "mod-development/verification/probes/traveler_ground_surface.ws": "cc29cc04f2dbee5eb575ff37197df12ca214b6499e831142de8169f7c7a1211e",
+    "mod-development/verification/probes/traveler_journal_catalogue_probe.ws": "45af722a5e5c635034b83ad017d05a3a0f2f4a0792a61780284de6118a4a483c",
+    "mod-development/verification/probes/traveler_local_route.ws": "9967cf5269eab2e401467821444eced3fc5c42f8e333273a41e27886b14ba0b5",
+    "mod-development/verification/probes/traveler_manual_selection_probe.ws": "7e29317ca65f3a8bd7bd34a46730143b6b4872c0287ee2c05beba4ba3e1efc7a",
+    "mod-development/verification/probes/traveler_map_route_bridge.ws": "de7c76d8b8958a4e81b1552384a35972aff0d4029f1d5d01859a5872d4c63756",
+    "mod-development/verification/probes/traveler_map_route_corridor_library.ws": "266db435fc015aa49f996cb0df53ef2052387622e10fd4d7ae1d7a5b3203ecc2",
+    "mod-development/verification/probes/traveler_map_route_library.ws": "c0fadb2e3c0f65c5242427f45f1328219804f6d7ccffa32819eb462b85dd9752",
+    "mod-development/verification/probes/traveler_objective_endpoints_probe.ws": "764b5d9750e313ea0c9715dc88989876b82b8d96d9fc26210160973908b11b15",
+    "mod-development/verification/probes/traveler_objective_follow_probe.ws": "a6b893a417c76f6e338e77e6a9e4e96596af9f0b911b43e7f333aebd87a79446",
+    "mod-development/verification/probes/traveler_path_query.ws": "59c0c0b0091ccfa116bdf1c331dff86c2b7d4c4f253b2c04b0b97f03a7eb1e17",
+    "mod-development/verification/probes/traveler_profile_preferences.ws": "aeb02e185bb93ae2e291f656028394a7b9b685d4aab729a4b496b54445510462",
+    "mod-development/verification/probes/traveler_route_policy_probe.ws": "70fc10401ad3f6e91054aa48181020f9ac88b597586c80800008a40c7afd3461",
+    "mod-development/verification/probes/traveler_selected_endpoint_probe.ws": "69cc1c990660651d8c6c670556cd9731e71c2634a5cdae80455edccc9306f71d",
+    "mod-development/verification/probes/verify_authored_path_probe.py": "7304f4faa9b879742b441dc52ecb4c6dda4c377c7e0493c886701ce25ab2fe0d",
+    "mod-development/verification/probes/verify_ground_surface_probe.py": "5c26be27b8b5ec987f248682fa198c8fc44fc915ff9f4bd014057a9b482022d7",
+    "mod-development/verification/probes/verify_local_route_probe.py": "0419422064fd7855b633f08cf8c25e99392620c67921f2615a502a87757fce71",
+    "mod-development/verification/probes/verify_map_route_bridge.py": "35a5030ac2abc8d06d64d579c5b5a880e7806b39a909050112ff4194b2b599f6",
+    "mod-development/verification/probes/verify_map_route_corridor.py": "babf001e147f42db14a2d42ba40d40fe3eb093e3301a7c5a6b05d16db329c6fa",
+    "mod-development/verification/probes/verify_path_probe.py": "61356265f1b468d454a6cbc42cc07900405ce176292eab237f6450afec751186",
+    "mod-development/verification/probes/verify_profile_probe.py": "5abe4ba2f3fde66563220ef0ddbd9190236633af8e6870ddbec20558942777f6",
+    "mod-development/verification/remote-redkit/control.py": "20814b4d51ccf28989556f4ac0f9e32d645438ed044bd0c5dea059780a2b5b0e",
+    "mod-development/verification/remote-redkit/test_control.py": "ff94d3f145b5d23f5f703afa4d1e537b023ea4e6d7d20cff07d8e773a8931c06",
+    "mod-development/verification/remote-redkit/worker.ps1": "0488bc52996602aa6a9b21151a15906313bfb854fbac613608be283e7f4259e8",
+    "mod-development/verification/test_offline.py": "b589a9cfea72637141a9fbf1cacf64bd9111d1f930bd5048731736ca5e9e97fc",
+    "mod-development/verification/verify-copied-save.py": "f86d9230952053ce1d531a0d4e14ff36e164abde38e0dc054f269fdcde7144ce",
+    "mod-development/verification/verify-offline.py": "bf18b48787a355a1ea9c7fb088dd3b3c99c4d92fd06cf2a057fe3875d2c01414",
+    "source/ui/MapMenu.as": "f89f456652af7f1f7c5664326c7f18de2dd482e6352cbbd1c779cc13c9703050"
+  },
+  "checks": [
+    {
+      "name": "desktop-runner",
+      "status": "passed",
+      "exitCode": 0,
+      "elapsedSeconds": 14.192,
+      "command": [
+        "/usr/bin/python3",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "/home/user/projects/private/the-traveler/mod-development/verification/desktop-runner",
+        "-p",
+        "test_*.py"
+      ],
+      "log": "/mnt/data/user/agent-state/the-traveler/completion-20261008/offline-all-v6/desktop-runner.log"
+    },
+    {
+      "name": "offline-runner",
+      "status": "passed",
+      "exitCode": 0,
+      "elapsedSeconds": 2.67,
+      "command": [
+        "/usr/bin/python3",
+        "/home/user/projects/private/the-traveler/mod-development/verification/test_offline.py"
+      ],
+      "log": "/mnt/data/user/agent-state/the-traveler/completion-20261008/offline-all-v6/offline-runner.log"
+    },
+    {
+      "name": "native-test-session",
+      "status": "passed",
+      "exitCode": 0,
+      "elapsedSeconds": 0.314,
+      "command": [
+        "/usr/bin/python3",
+        "/home/user/projects/private/the-traveler/mod-development/verification/desktop-runner/test_session.py",
+        "--mutations"
+      ],
+      "log": "/mnt/data/user/agent-state/the-traveler/completion-20261008/offline-all-v6/native-test-session.log"
+    },
+    {
+      "name": "planner-ui-state",
+      "status": "passed",
+      "exitCode": 0,
+      "elapsedSeconds": 0.114,
+      "command": [
+        "/usr/bin/python3",
+        "/home/user/projects/private/the-traveler/mod-development/native-ui-probe/test-projection.py"
+      ],
+      "log": "/mnt/data/user/agent-state/the-traveler/completion-20261008/offline-all-v6/planner-ui-state.log"
+    },
+    {
+      "name": "journal-adapter",
+      "status": "passed",
+      "exitCode": 0,
+      "elapsedSeconds": 0.214,
+      "command": [
+        "/usr/bin/python3",
+        "/home/user/projects/private/the-traveler/mod-development/native-ui-probe/test-journal-adapter.py",
+        "--verify-mutations"
+      ],
+      "log": "/mnt/data/user/agent-state/the-traveler/completion-20261008/offline-all-v6/journal-adapter.log"
+    },
+    {
+      "name": "localization",
+      "status": "passed",
+      "exitCode": 0,
+      "elapsedSeconds": 0.114,
+      "command": [
+        "/usr/bin/python3",
+        "/home/user/projects/private/the-traveler/mod-development/native-ui-probe/test-localization.py"
+      ],
+      "log": "/mnt/data/user/agent-state/the-traveler/completion-20261008/offline-all-v6/localization.log"
+    },
+    {
+      "name": "manual-itinerary",
+      "status": "passed",
+      "exitCode": 0,
+      "elapsedSeconds": 0.314,
+      "command": [
+        "/usr/bin/python3",
+        "/home/user/projects/private/the-traveler/mod-development/native-ui-probe/test-itinerary.py",
+        "--mutations"
+      ],
+      "log": "/mnt/data/user/agent-state/the-traveler/completion-20261008/offline-all-v6/manual-itinerary.log"
+    },
+    {
+      "name": "checkpoint-probe",
+      "status": "passed",
+      "exitCode": 0,
+      "elapsedSeconds": 0.515,
+      "command": [
+        "/usr/bin/python3",
+        "/home/user/projects/private/the-traveler/mod-development/native-ui-probe/test-checkpoint-probe.py",
+        "--mutations"
+      ],
+      "log": "/mnt/data/user/agent-state/the-traveler/completion-20261008/offline-all-v6/checkpoint-probe.log"
+    },
+    {
+      "name": "checkpoint-state",
+      "status": "passed",
+      "exitCode": 0,
+      "elapsedSeconds": 0.615,
+      "command": [
+        "/usr/bin/python3",
+        "/home/user/projects/private/the-traveler/mod-development/native-ui-probe/test-checkpoint-state.py",
+        "--mutations"
+      ],
+      "log": "/mnt/data/user/agent-state/the-traveler/completion-20261008/offline-all-v6/checkpoint-state.log"
+    },
+    {
+      "name": "shared-preferences",
+      "status": "passed",
+      "exitCode": 0,
+      "elapsedSeconds": 0.064,
+      "command": [
+        "/usr/bin/python3",
+        "/home/user/projects/private/the-traveler/mod-development/native-ui-probe/test-shared-preferences.py"
+      ],
+      "log": "/mnt/data/user/agent-state/the-traveler/completion-20261008/offline-all-v6/shared-preferences.log"
+    },
+    {
+      "name": "shared-preferences-registration",
+      "status": "passed",
+      "exitCode": 0,
+      "elapsedSeconds": 0.114,
+      "command": [
+        "/usr/bin/python3",
+        "/home/user/projects/private/the-traveler/mod-development/native-ui-probe/test-shared-preferences-registration.py"
+      ],
+      "log": "/mnt/data/user/agent-state/the-traveler/completion-20261008/offline-all-v6/shared-preferences-registration.log"
+    },
+    {
+      "name": "run-preferences-bridge",
+      "status": "passed",
+      "exitCode": 0,
+      "elapsedSeconds": 0.565,
+      "command": [
+        "/usr/bin/python3",
+        "/home/user/projects/private/the-traveler/mod-development/native-ui-probe/test-run-preferences-bridge.py",
+        "--mutations"
+      ],
+      "log": "/mnt/data/user/agent-state/the-traveler/completion-20261008/offline-all-v6/run-preferences-bridge.log"
+    },
+    {
+      "name": "run-preferences-ui",
+      "status": "passed",
+      "exitCode": 0,
+      "elapsedSeconds": 0.415,
+      "command": [
+        "/usr/bin/python3",
+        "/home/user/projects/private/the-traveler/mod-development/native-ui-probe/test-run-preferences-ui.py",
+        "--mutations"
+      ],
+      "log": "/mnt/data/user/agent-state/the-traveler/completion-20261008/offline-all-v6/run-preferences-ui.log"
+    },
+    {
+      "name": "run-preferences-localization",
+      "status": "passed",
+      "exitCode": 0,
+      "elapsedSeconds": 0.214,
+      "command": [
+        "/usr/bin/python3",
+        "/home/user/projects/private/the-traveler/mod-development/native-ui-probe/test-run-preferences-localization.py"
+      ],
+      "log": "/mnt/data/user/agent-state/the-traveler/completion-20261008/offline-all-v6/run-preferences-localization.log"
+    },
+    {
+      "name": "destination-localization",
+      "status": "passed",
+      "exitCode": 0,
+      "elapsedSeconds": 0.214,
+      "command": [
+        "/usr/bin/python3",
+        "/home/user/projects/private/the-traveler/mod-development/native-ui-probe/test-destination-localization.py"
+      ],
+      "log": "/mnt/data/user/agent-state/the-traveler/completion-20261008/offline-all-v6/destination-localization.log"
+    },
+    {
+      "name": "manual-selection",
+      "status": "passed",
+      "exitCode": 0,
+      "elapsedSeconds": 0.865,
+      "command": [
+        "/usr/bin/python3",
+        "/home/user/projects/private/the-traveler/mod-development/native-ui-probe/test-manual-selection.py",
+        "--mutations"
+      ],
+      "log": "/mnt/data/user/agent-state/the-traveler/completion-20261008/offline-all-v6/manual-selection.log"
+    },
+    {
+      "name": "manual-selection-bridge",
+      "status": "passed",
+      "exitCode": 0,
+      "elapsedSeconds": 0.715,
+      "command": [
+        "/usr/bin/python3",
+        "/home/user/projects/private/the-traveler/mod-development/native-ui-probe/test-manual-selection-bridge.py",
+        "--mutations"
+      ],
+      "log": "/mnt/data/user/agent-state/the-traveler/completion-20261008/offline-all-v6/manual-selection-bridge.log"
+    },
+    {
+      "name": "manual-selection-adapter",
+      "status": "passed",
+      "exitCode": 0,
+      "elapsedSeconds": 0.615,
+      "command": [
+        "/usr/bin/python3",
+        "/home/user/projects/private/the-traveler/mod-development/native-ui-probe/test-manual-selection-adapter.py",
+        "--mutations"
+      ],
+      "log": "/mnt/data/user/agent-state/the-traveler/completion-20261008/offline-all-v6/manual-selection-adapter.log"
+    },
+    {
+      "name": "manual-selection-ui",
+      "status": "passed",
+      "exitCode": 0,
+      "elapsedSeconds": 8.48,
+      "command": [
+        "/usr/bin/python3",
+        "/home/user/projects/private/the-traveler/mod-development/native-ui-probe/test-manual-selection-ui.py",
+        "--mutations"
+      ],
+      "log": "/mnt/data/user/agent-state/the-traveler/completion-20261008/offline-all-v6/manual-selection-ui.log"
+    },
+    {
+      "name": "bytecode-structure",
+      "status": "passed",
+      "exitCode": 0,
+      "elapsedSeconds": 30.684,
+      "command": [
+        "/usr/bin/python3",
+        "/home/user/projects/private/the-traveler/mod-development/native-ui-probe/test-bytecode-structure.py"
+      ],
+      "log": "/mnt/data/user/agent-state/the-traveler/completion-20261008/offline-all-v6/bytecode-structure.log"
+    },
+    {
+      "name": "manual-localization",
+      "status": "passed",
+      "exitCode": 0,
+      "elapsedSeconds": 0.264,
+      "command": [
+        "/usr/bin/python3",
+        "/home/user/projects/private/the-traveler/mod-development/native-ui-probe/test-manual-localization.py"
+      ],
+      "log": "/mnt/data/user/agent-state/the-traveler/completion-20261008/offline-all-v6/manual-localization.log"
+    },
+    {
+      "name": "journal-catalogue",
+      "status": "passed",
+      "exitCode": 0,
+      "elapsedSeconds": 1.066,
+      "command": [
+        "/usr/bin/python3",
+        "/home/user/projects/private/the-traveler/mod-development/native-ui-probe/test-journal-catalogue.py",
+        "--mutations"
+      ],
+      "log": "/mnt/data/user/agent-state/the-traveler/completion-20261008/offline-all-v6/journal-catalogue.log"
+    },
+    {
+      "name": "journal-session",
+      "status": "passed",
+      "exitCode": 0,
+      "elapsedSeconds": 0.665,
+      "command": [
+        "/usr/bin/python3",
+        "/home/user/projects/private/the-traveler/mod-development/native-ui-probe/test-journal-session.py",
+        "--mutations"
+      ],
+      "log": "/mnt/data/user/agent-state/the-traveler/completion-20261008/offline-all-v6/journal-session.log"
+    },
+    {
+      "name": "journal-pipeline",
+      "status": "passed",
+      "exitCode": 0,
+      "elapsedSeconds": 0.114,
+      "command": [
+        "/usr/bin/python3",
+        "/home/user/projects/private/the-traveler/mod-development/native-ui-probe/test-journal-pipeline.py"
+      ],
+      "log": "/mnt/data/user/agent-state/the-traveler/completion-20261008/offline-all-v6/journal-pipeline.log"
+    },
+    {
+      "name": "journal-browser",
+      "status": "passed",
+      "exitCode": 0,
+      "elapsedSeconds": 0.615,
+      "command": [
+        "/usr/bin/python3",
+        "/home/user/projects/private/the-traveler/mod-development/native-ui-probe/test-journal-browser.py",
+        "--mutations"
+      ],
+      "log": "/mnt/data/user/agent-state/the-traveler/completion-20261008/offline-all-v6/journal-browser.log"
+    },
+    {
+      "name": "objective-details",
+      "status": "passed",
+      "exitCode": 0,
+      "elapsedSeconds": 0.565,
+      "command": [
+        "/usr/bin/python3",
+        "/home/user/projects/private/the-traveler/mod-development/native-ui-probe/test-objective-details.py",
+        "--mutations"
+      ],
+      "log": "/mnt/data/user/agent-state/the-traveler/completion-20261008/offline-all-v6/objective-details.log"
+    },
+    {
+      "name": "browser-localization",
+      "status": "passed",
+      "exitCode": 0,
+      "elapsedSeconds": 0.214,
+      "command": [
+        "/usr/bin/python3",
+        "/home/user/projects/private/the-traveler/mod-development/native-ui-probe/test-browser-localization.py"
+      ],
+      "log": "/mnt/data/user/agent-state/the-traveler/completion-20261008/offline-all-v6/browser-localization.log"
+    },
+    {
+      "name": "objective-follow",
+      "status": "passed",
+      "exitCode": 0,
+      "elapsedSeconds": 0.665,
+      "command": [
+        "/usr/bin/python3",
+        "/home/user/projects/private/the-traveler/mod-development/native-ui-probe/test-objective-follow.py",
+        "--mutations"
+      ],
+      "log": "/mnt/data/user/agent-state/the-traveler/completion-20261008/offline-all-v6/objective-follow.log"
+    },
+    {
+      "name": "next-destination",
+      "status": "passed",
+      "exitCode": 0,
+      "elapsedSeconds": 0.415,
+      "command": [
+        "/usr/bin/python3",
+        "/home/user/projects/private/the-traveler/mod-development/native-ui-probe/test-next-destination.py",
+        "--mutations"
+      ],
+      "log": "/mnt/data/user/agent-state/the-traveler/completion-20261008/offline-all-v6/next-destination.log"
+    },
+    {
+      "name": "destination-glue",
+      "status": "passed",
+      "exitCode": 0,
+      "elapsedSeconds": 0.615,
+      "command": [
+        "/usr/bin/python3",
+        "/home/user/projects/private/the-traveler/mod-development/native-ui-probe/test-destination-glue.py",
+        "--mutations"
+      ],
+      "log": "/mnt/data/user/agent-state/the-traveler/completion-20261008/offline-all-v6/destination-glue.log"
+    },
+    {
+      "name": "destination-pipeline",
+      "status": "passed",
+      "exitCode": 0,
+      "elapsedSeconds": 0.164,
+      "command": [
+        "/usr/bin/python3",
+        "/home/user/projects/private/the-traveler/mod-development/native-ui-probe/test-destination-pipeline.py"
+      ],
+      "log": "/mnt/data/user/agent-state/the-traveler/completion-20261008/offline-all-v6/destination-pipeline.log"
+    },
+    {
+      "name": "objective-endpoints",
+      "status": "passed",
+      "exitCode": 0,
+      "elapsedSeconds": 0.415,
+      "command": [
+        "/usr/bin/python3",
+        "/home/user/projects/private/the-traveler/mod-development/native-ui-probe/test-objective-endpoints.py",
+        "--mutations"
+      ],
+      "log": "/mnt/data/user/agent-state/the-traveler/completion-20261008/offline-all-v6/objective-endpoints.log"
+    },
+    {
+      "name": "objective-endpoint-glue",
+      "status": "passed",
+      "exitCode": 0,
+      "elapsedSeconds": 0.515,
+      "command": [
+        "/usr/bin/python3",
+        "/home/user/projects/private/the-traveler/mod-development/native-ui-probe/test-objective-endpoint-glue.py",
+        "--mutations"
+      ],
+      "log": "/mnt/data/user/agent-state/the-traveler/completion-20261008/offline-all-v6/objective-endpoint-glue.log"
+    },
+    {
+      "name": "route-candidates",
+      "status": "passed",
+      "exitCode": 0,
+      "elapsedSeconds": 0.715,
+      "command": [
+        "/usr/bin/python3",
+        "/home/user/projects/private/the-traveler/mod-development/native-ui-probe/test-route-candidates.py",
+        "--mutations"
+      ],
+      "log": "/mnt/data/user/agent-state/the-traveler/completion-20261008/offline-all-v6/route-candidates.log"
+    },
+    {
+      "name": "route-policy-glue",
+      "status": "passed",
+      "exitCode": 0,
+      "elapsedSeconds": 0.565,
+      "command": [
+        "/usr/bin/python3",
+        "/home/user/projects/private/the-traveler/mod-development/native-ui-probe/test-route-policy-glue.py",
+        "--mutations"
+      ],
+      "log": "/mnt/data/user/agent-state/the-traveler/completion-20261008/offline-all-v6/route-policy-glue.log"
+    },
+    {
+      "name": "route-display",
+      "status": "passed",
+      "exitCode": 0,
+      "elapsedSeconds": 0.114,
+      "command": [
+        "/usr/bin/python3",
+        "/home/user/projects/private/the-traveler/mod-development/native-ui-probe/test-route-display-probe.py"
+      ],
+      "log": "/mnt/data/user/agent-state/the-traveler/completion-20261008/offline-all-v6/route-display.log"
+    },
+    {
+      "name": "route-request",
+      "status": "passed",
+      "exitCode": 0,
+      "elapsedSeconds": 0.114,
+      "command": [
+        "/usr/bin/python3",
+        "/home/user/projects/private/the-traveler/mod-development/native-ui-probe/test-route-request-probe.py"
+      ],
+      "log": "/mnt/data/user/agent-state/the-traveler/completion-20261008/offline-all-v6/route-request.log"
+    },
+    {
+      "name": "route-corridor",
+      "status": "passed",
+      "exitCode": 0,
+      "elapsedSeconds": 0.666,
+      "command": [
+        "/usr/bin/python3",
+        "/home/user/projects/private/the-traveler/mod-development/verification/probes/verify_map_route_corridor.py"
+      ],
+      "log": "/mnt/data/user/agent-state/the-traveler/completion-20261008/offline-all-v6/route-corridor.log"
+    },
+    {
+      "name": "route-bridge",
+      "status": "passed",
+      "exitCode": 0,
+      "elapsedSeconds": 0.215,
+      "command": [
+        "/usr/bin/python3",
+        "/home/user/projects/private/the-traveler/mod-development/verification/probes/verify_map_route_bridge.py"
+      ],
+      "log": "/mnt/data/user/agent-state/the-traveler/completion-20261008/offline-all-v6/route-bridge.log"
+    }
+  ],
+  "windowsContacted": false,
+  "nativeRuntimeVerified": false,
+  "nativeCompilationVerified": false,
+  "limits": "Actual owned logic executed with fixtures; does not prove native VM, renderer, gameplay, or deployment."
+}

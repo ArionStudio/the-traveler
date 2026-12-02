@@ -1,0 +1,164 @@
+{
+  "kind": "native-ground-surface-probe-build-v1",
+  "atUtc": "2026-10-07T14:26:12.967090+00:00",
+  "source": "mod-development/verification/probes/traveler_ground_surface.ws",
+  "sourceSHA256": "cc29cc04f2dbee5eb575ff37197df12ca214b6499e831142de8169f7c7a1211e",
+  "stagedSourceSHA256": "461ae8bc85be44543b0ee7e22e8e13c23487b46336c1ef1bb0a9c8dcdadf74ce",
+  "nativeSignaturesMatched": 9,
+  "offlineBehaviorChecksPassed": 35,
+  "sampleCap": 9,
+  "nativeCallCap": 26,
+  "elapsedBudgetSeconds": 0.025,
+  "officialCompile": {
+    "Name": "compile-traveler-ground-surface-v1",
+    "ProcessId": 21604,
+    "Executable": "C:\\WitcherMod\\verification\\g0-isolated\\toolkit\\bin\\x64_RedKit\\wcc_lite.exe",
+    "Arguments": "compilescripts C:\\WitcherMod\\verification\\g0-isolated\\depot\\scripts -patch=C:\\WitcherMod\\verification\\native-map-slice-v1\\source\\traveler-ground-surface-v1 -out=C:\\WitcherMod\\verification\\native-map-slice-v1\\outputs\\traveler-ground-surface-v1\\ -agreetoterms -noninteractivecrash -uncookDir C:\\WitcherMod\\verification\\g0-isolated\\depot\\ -workspaceDir C:\\WitcherMod\\verification\\native-map-slice-v1\\workspace\\",
+    "StartedUtc": "2026-10-07T14:25:03.7929625Z",
+    "EndedUtc": "2026-10-07T14:25:22.9643371Z",
+    "Status": "exited",
+    "ExitCode": 0,
+    "GameLaunchRequested": false
+  },
+  "ownCodeNodes": 859,
+  "patchBlobSaved": true,
+  "probeInstalled": true,
+  "liveProjectChanged": true,
+  "gameLaunched": false,
+  "guiControlled": false,
+  "nativeRuntimeVerified": true,
+  "groundRoutingVerified": false,
+  "privateEvidence": "/mnt/data/user/agent-state/the-traveler/native-route-proof-20261007/ground-surface-v1",
+  "next": "Implement isolated bounded short-route probe from native height/circle/line queries. Segment rejection, bridge/floor identity, map display and full-route coverage remain separate gates.",
+  "limitations": [
+    "Mock source execution is not REDkit VM execution.",
+    "The elapsed-time guard cannot preempt an individual synchronous native call.",
+    "Engine-time progression while paused must be checked in native runtime.",
+    "Valid local Z/circle/segment diagnostics do not prove complete routes or floor identity.",
+    "Official tool logs contain unrelated bootstrap errors and existing sourceFile.Empty assertions. Zero exit and script load are not an error-free log."
+  ],
+  "installation": {
+    "Status": "installed",
+    "Target": "C:/WitcherMod/project/the_traveler/workspace/scripts/local/travelerprobes/traveler_ground_surface.ws",
+    "SHA256": "461ae8bc85be44543b0ee7e22e8e13c23487b46336c1ef1bb0a9c8dcdadf74ce",
+    "FilesAdded": 1,
+    "ProtectedFilesUnchanged": true,
+    "ProtectedFilesCount": 9,
+    "Backup": "C:/WitcherMod/verification/native-map-slice-v1/backups/ground-surface-v1-20261007T144120Z",
+    "EditorProcessAbsent": true,
+    "GameLaunched": false,
+    "NativeRuntimeVerified": false,
+    "AtUtc": "2026-10-07T14:41:20.3424281Z"
+  },
+  "firstNativeTrial": {
+    "atUtc": "2026-10-07T14:46:06.451025+00:00",
+    "screenshot": "/home/user/.t3/userdata/attachments/f376a793-9ace-4eef-a4f9-d3bda59fff28-3472b66d-1082-4294-8226-75e0da4c4209.png",
+    "logEvidence": "/mnt/data/user/agent-state/the-traveler/native-route-proof-20261007/ground-surface-v1/native-first-surface-log.txt",
+    "logSHA256": "2be78c93b7045f3df155da48cd6b3f3c88c0eadc18e6d17136a513752c61432d",
+    "command": "traveler_probe_ground_surface()",
+    "world": "levels\\novigrad\\novigrad.w2w",
+    "originalPosition": {
+      "x": 801.562988,
+      "y": 1781.900024,
+      "z": 9.729698
+    },
+    "nodeCount": 9,
+    "nativeHeightSuccessCount": 9,
+    "nativeCircleSuccessCount": 9,
+    "nativeLineSuccessCount": 8,
+    "status": "complete",
+    "nativeQueryExecutionVerified": true,
+    "obstacleRejectionVerified": false,
+    "floorIdentityVerified": false,
+    "elapsedWallTimeMeasured": false,
+    "groundRouteVerified": false,
+    "notes": "All nine sampled nodes passed in this location. Engine-clock progress during paused console and actual wall time were not measured. Does not establish a route solver or mounted traversability."
+  },
+  "wallNativeTrial": {
+    "atUtc": "2026-10-07T14:47:28.300642+00:00",
+    "screenshot": "/home/user/.t3/userdata/attachments/f376a793-9ace-4eef-a4f9-d3bda59fff28-ffc8270e-7e14-4c60-9bd8-886ed1c22bce.png",
+    "logEvidence": "/mnt/data/user/agent-state/the-traveler/native-route-proof-20261007/ground-surface-v1/native-wall-surface-log.txt",
+    "logSHA256": "8e68bbe7dda8866189c7c2184ac763a3e4ae0bb065205286ea4f654387e7213e",
+    "command": "traveler_probe_ground_surface()",
+    "world": "levels\\novigrad\\novigrad.w2w",
+    "originalPosition": {
+      "x": 794.530579,
+      "y": 1774.849365,
+      "z": 9.511185
+    },
+    "nativeCenterHeight": 9.487358,
+    "status": "circle_blocked",
+    "centerCircleRejectionVerified": true,
+    "noLineCallLogged": true,
+    "centerFailureStoppedSamples": true,
+    "lineObstacleRejectionVerified": false,
+    "floorIdentityVerified": false,
+    "groundRouteVerified": false,
+    "notes": "Native circle query rejects current center near the wall. No segment was tested; this does not prove line rejection across the wall."
+  },
+  "stepBackNativeTrial": {
+    "atUtc": "2026-10-07T14:48:50.620610+00:00",
+    "screenshot": "/home/user/.t3/userdata/attachments/f376a793-9ace-4eef-a4f9-d3bda59fff28-5558a761-cdd1-4c29-b093-27775d05e69c.png",
+    "logEvidence": "/mnt/data/user/agent-state/the-traveler/native-route-proof-20261007/ground-surface-v1/native-wall-stepback-log.txt",
+    "originalPosition": {
+      "x": 798.480408,
+      "y": 1771.623169,
+      "z": 9.335437
+    },
+    "horizontalDistanceFromPreviousBlockedCenter": 5.099949976191692,
+    "sampleMaximumHorizontalRadius": 2.8284271247461903,
+    "status": "complete",
+    "nativeHeightSuccessCount": 9,
+    "nativeCircleSuccessCount": 9,
+    "nativeLineSuccessCount": 8,
+    "lineObstacleRejectionVerified": false,
+    "groundRouteVerified": false,
+    "inference": "Previous blocked center is outside every current segment footprint. Exact wall geometry is not known; this clear sample does not prove wall-crossing rejection."
+  },
+  "offsetWallNativeTrials": {
+    "atUtc": "2026-10-07T14:50:49.883598+00:00",
+    "screenshots": [
+      "/home/user/.t3/userdata/attachments/f376a793-9ace-4eef-a4f9-d3bda59fff28-5ef96698-80dd-4689-9222-e82a714fa3f1.png",
+      "/home/user/.t3/userdata/attachments/f376a793-9ace-4eef-a4f9-d3bda59fff28-777f1d30-d505-402e-aa42-8da492024609.png"
+    ],
+    "logEvidence": "/mnt/data/user/agent-state/the-traveler/native-route-proof-20261007/ground-surface-v1/native-wall-offsets-log.txt",
+    "trials": [
+      {
+        "originalPosition": {
+          "x": 796.76709,
+          "y": 1774.293091,
+          "z": 9.40273
+        },
+        "centerClear": true,
+        "circleBlockedIndices": [
+          7
+        ],
+        "clearLineCount": 7,
+        "blockedNodesSkippedLine": true,
+        "status": "complete"
+      },
+      {
+        "originalPosition": {
+          "x": 793.788147,
+          "y": 1773.660034,
+          "z": 9.500939
+        },
+        "centerClear": true,
+        "circleBlockedIndices": [
+          2,
+          3,
+          7
+        ],
+        "clearLineCount": 5,
+        "blockedNodesSkippedLine": true,
+        "status": "complete"
+      }
+    ],
+    "offCenterCircleRejectionVerified": true,
+    "blockedNodesSkippedLineVerified": true,
+    "remainingNodesContinuedVerified": true,
+    "lineObstacleRejectionVerified": false,
+    "floorIdentityVerified": false,
+    "groundRouteVerified": false
+  }
+}

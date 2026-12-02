@@ -1,0 +1,78 @@
+{
+  "schemaVersion": 1,
+  "reviewedAtUtc": "2026-10-09T14:37:14.369399+00:00",
+  "reviewer": "preview_context",
+  "scope": "Frozen57 package and emitted menu artifact preservation; independent Linux-only review",
+  "decision": "approved_bounded_source_artifact_scope",
+  "package": "/tmp/witcher-audit/route-library-branch-plans-20261009-v1",
+  "packageManifestSHA256": "e7e1e1df517aaaa1e04999fce8f10902cd5650fe645c6b0f715e6568227cd39a",
+  "pinsVerified": 167,
+  "nativeSourceCount": 57,
+  "unchangedNativeSourceCount": 52,
+  "nativeReplacements": [
+    "planner_checkpoint_state.ws",
+    "planner_checkpoint_overview.ws",
+    "planner_checkpoint_library.ws"
+  ],
+  "nativeAdditions": [
+    "planner_loaded_branch.ws",
+    "planner_branch_plans.ws"
+  ],
+  "MapSourceAndSWFByteIdenticalToBaseline": true,
+  "presetSourceConfigManifestArchivesByteIdentical": true,
+  "presetArchiveMenuAndDBRefreshedToFinalPackage": true,
+  "menuSHA256": "598f39a841442b4b7b8a0f0187a45e7ae8343871c905ee4e0203a581ba8eae6f",
+  "sourceSHA256": "ca449331dd8e8a71fed49b515453ff8dca127434ba8dae28c13940511ff11109",
+  "independentGates": {
+    "validatorsRecompiledInNewTemporaryDirectory": true,
+    "allMenuMethods": 217,
+    "instructions": 19698,
+    "structuralFailures": 0,
+    "unchangedMenuMethodsRecursivelyEquivalent": 197,
+    "otherBodiesByteIdentical": 4525,
+    "nativeAssetTagsByteIdentical": 1003,
+    "rawNormalizationReproducesExactCandidate": true,
+    "restoredDebugOperands": 263,
+    "opcodeAndMaxStackEmittedMutationsRejectedWithoutOutput": true
+  },
+  "tests": {
+    "nativeActual": 29,
+    "nativeMutations": 10,
+    "UIActual": 17,
+    "UIActualNativePipeline": 1,
+    "UIMutations": 7,
+    "actualExportedUI": 17,
+    "registration": 5,
+    "localeGenerator": 4,
+    "actualPackagedLocaleLookups": 187
+  },
+  "localization": {
+    "candidateSHA256": "9dc3e2cf38eef3e0aebe7f2feb72201ad3e903a9a2461a4888ce5de32cb22047",
+    "allPreviousLanguagesStringsAndInfoRowsPreserved": true,
+    "newIDs": 11,
+    "newTextVersions": 187,
+    "languageCount": 17,
+    "integrityCheck": "ok",
+    "foreignKeyErrors": []
+  },
+  "registration": {
+    "exactFiles": 2,
+    "fields": 131,
+    "twoBanks": true,
+    "byteHashSizePinsVerified": true
+  },
+  "WindowsOperationsPerformed": false,
+  "nativeBuildVerifiedByThisReview": false,
+  "nativeImportVerifiedByThisReview": false,
+  "nativeInstalledVerifiedByThisReview": false,
+  "nativeRenderingVerified": false,
+  "diskDurabilityVerified": false,
+  "remainingGates": [
+    "Official source build/import/readback and current-live CAS must use separate root evidence",
+    "Native automatic config registration/discovery and current effective config root",
+    "Actual archive configuration cold-process durability",
+    "Native keyboard delivery/controller/render/localized panel fit",
+    "Actual disk Save\u2192cold Load restores new fields; registry IDs are not immutable native save bytes"
+  ],
+  "eightOverlayIndependentReview": "/mnt/data/user/agent-state/the-traveler/branch-plans-eight-overlays-independent-20261009-v1/report.json"
+}

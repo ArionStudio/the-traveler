@@ -1,0 +1,20 @@
+{
+  "imageBase": "0x140000000",
+  "refs": [
+    {
+      "instruction": "0x40e2c13",
+      "target": "0x7bd5408",
+      "string": "adapter3"
+    },
+    {
+      "instruction": "0x41092e0",
+      "target": "0x7bdced8",
+      "string": "GpuApi:  Using adapter"
+    },
+    {
+      "instruction": "0x410b4e7",
+      "target": "0x7bdbe00",
+      "string": "GpuApi:  Found D3D12 adapter"
+    }
+  ]
+}

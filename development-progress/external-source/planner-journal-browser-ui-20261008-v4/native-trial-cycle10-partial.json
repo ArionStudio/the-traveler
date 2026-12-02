@@ -1,0 +1,151 @@
+{
+  "kind": "native-browser-v4-cycle10-independent-evidence-review",
+  "recordedAtUtc": "2026-10-08T02:56:53.197065+00:00",
+  "cycleDirectory": "/mnt/data/user/agent-state/the-traveler/windows-resume-20261008/cycle-10",
+  "fullyAccepted": false,
+  "nativeScenarioFinished": true,
+  "status": "manual_membership_and_two_key_delivery_proved_map_reopen_failed_normal_cleanup_confirmed",
+  "singlePhaseManualMembership": {
+    "request": 1002,
+    "tested": true,
+    "cleanup": true,
+    "finalCount": 0,
+    "epoch": 1,
+    "revision": 7,
+    "nativeReadResolved": 2,
+    "nativeReadCompleted": 0,
+    "nativeReadAvailable": 2,
+    "visited": 96,
+    "localMilliseconds": 1,
+    "membershipOps": [
+      "begin_empty",
+      "add",
+      "add",
+      "move_unverified",
+      "read",
+      "remove",
+      "remove"
+    ],
+    "dependencyVerified": false,
+    "navigationVerified": false,
+    "newHoldResumePhaseVerified": false,
+    "scope": "Two real revealed objectives on one fixture; exact native add/order/read/remove plumbing returned to empty. No persistence, dependency-safe itinerary or lifecycle/reopen proof."
+  },
+  "keySequence": {
+    "completedIncrements": 2,
+    "inputDispatched": true,
+    "released": true,
+    "partialDispatched": false,
+    "workerElapsedMilliseconds": 668.2294,
+    "clientReceiptElapsedMilliseconds": 1300.0002949265763,
+    "outerCommandElapsedSeconds": 2.4866940199863166,
+    "nativeDetailsRequests": [
+      3,
+      4
+    ],
+    "independentlyVisibleFirstRowRestored": true,
+    "screenshot": "/mnt/data/user/agent-state/the-traveler/windows-resume-20261008/cycle-10/ffcea1c7653e427793ccf8d845ae35a3.png",
+    "scope": "One two-key native selection trial; separate latency observations are not guaranteed timings, a repeated benchmark or wheel/drag proof."
+  },
+  "acceptance": {
+    "rootReviewedSuccessfulSteps": [
+      "planner_list",
+      "planner_details",
+      "planner_return",
+      "planner_close",
+      "map_close"
+    ],
+    "nextIndex": 5,
+    "failedStep": "map_open",
+    "failurePersisted": true,
+    "failureError": "Request outcome unknown; recover ID d4e154f203764616a0220b6fdc8e682b",
+    "nativeMapInitialized": false,
+    "unknownRequestId": "d4e154f203764616a0220b6fdc8e682b",
+    "unknownRequestWasReadOnlyStatus": true,
+    "statusRecoveredReadOnly": true,
+    "unknownInputReplayed": false,
+    "oneClickMapTabRecoverySucceeded": false,
+    "fullSequenceAccepted": false,
+    "note": "Map-open logs contain CommonMenu config without subsequent MapMenu config/readiness. The timed-out status RPC was recovered read-only; the acceptance reservation remains failed_or_unknown."
+  },
+  "cleanup": {
+    "nativeEndRequest": 1004,
+    "ownedPauseReleased": true,
+    "ownedSaveLockReleased": true,
+    "nativeSavesLockedAtEnd": true,
+    "editorClosedNormally": true,
+    "baselineCount": 71,
+    "saveDifferences": [],
+    "extraSaveFiles": []
+  },
+  "phaseCompilationEvidence": "/mnt/data/user/agent-state/the-traveler/manual-selection-phase-20261008-v1/compile-evidence.json",
+  "proof": [
+    {
+      "path": "/mnt/data/user/agent-state/the-traveler/windows-resume-20261008/cycle-10/manual-selection-native-receipt.log",
+      "sha256": "8fa08ffb704e3049c50071b40c1680012287453e01fc4b543ce01880969f3fac",
+      "bytes": 1680
+    },
+    {
+      "path": "/mnt/data/user/agent-state/the-traveler/windows-resume-20261008/cycle-10/key-sequence-native.json",
+      "sha256": "41bfe766a5a83306acdf4206bceff460ada368a42cff5649f8cb4e7f38aca9aa",
+      "bytes": 540
+    },
+    {
+      "path": "/mnt/data/user/agent-state/the-traveler/windows-resume-20261008/cycle-10/key-sequence-native.log",
+      "sha256": "5e46a131a90778f6335ae29da912a38897f1a39473354d0b898a6992138ec473",
+      "bytes": 6059
+    },
+    {
+      "path": "/mnt/data/user/agent-state/the-traveler/windows-resume-20261008/cycle-10/ffcea1c7653e427793ccf8d845ae35a3.png",
+      "sha256": "f5c8fa3fa8c5f1d2b4cc9b28d29f06f15f8a5dd20c108b7ad3d4beed88bdeb3b",
+      "bytes": 4655902
+    },
+    {
+      "path": "/mnt/data/user/agent-state/the-traveler/windows-resume-20261008/cycle-10/acceptance-state.json",
+      "sha256": "a96f34a630a824192945300c35b2da9bff2d5be09fbafbc412bd49a1c6015385",
+      "bytes": 5890
+    },
+    {
+      "path": "/mnt/data/user/agent-state/the-traveler/windows-resume-20261008/cycle-10/acceptance-05-map_open.log",
+      "sha256": "8978c4ecd26fab9c8f1876f597dad01c861d880aa8830bbc3db0c57fc346eee8",
+      "bytes": 13523
+    },
+    {
+      "path": "/mnt/data/user/agent-state/the-traveler/windows-resume-20261008/cycle-10/map-reopen-recovered-status.json",
+      "sha256": "9a3c1c0e9253e80bfe98875e73df922891cff042261355431456b11f69c6dc9b",
+      "bytes": 909
+    },
+    {
+      "path": "/mnt/data/user/agent-state/the-traveler/windows-resume-20261008/cycle-10/map-tab-recovery.log",
+      "sha256": "2d5f43eb0f7b2d6674cd6beafc3d93907e02e1b2b32adae5254327fcc0b21b2b",
+      "bytes": 341
+    },
+    {
+      "path": "/mnt/data/user/agent-state/the-traveler/windows-resume-20261008/cycle-10/console-receipts.log",
+      "sha256": "3d37d398537246f10187bd4109192e294553639d05aefa2d00112bece1816e4f",
+      "bytes": 20148
+    },
+    {
+      "path": "/mnt/data/user/agent-state/the-traveler/windows-resume-20261008/cycle-10/session.json",
+      "sha256": "c983531957ffe1b3cf5d99928ae5177d8644419f8ac785488199deaac5614ee0",
+      "bytes": 501
+    },
+    {
+      "path": "/mnt/data/user/agent-state/the-traveler/windows-resume-20261008/cycle-10/1791427947075826284-0035-close-complete.json",
+      "sha256": "536f230c8a3a94ad6dba05fbf56af80b55fb86b8ea94e03f3e0a3f4e3950c5ba",
+      "bytes": 79
+    },
+    {
+      "path": "/mnt/data/user/agent-state/the-traveler/windows-resume-20261008/after-cycle10-saves.json",
+      "sha256": "07a0b82297b21789914c37039205349e51ce27baa86b7864ecb7fe1bd285dad5",
+      "bytes": 49
+    }
+  ],
+  "limits": [
+    "One English fixture only.",
+    "Five cold acceptance cycles and twenty full map reloads remain incomplete.",
+    "Native hold/resume/new-owner persistence across menu reopen and lifecycle invalidation remain unproved.",
+    "Wheel/drag delivery, dependency-verified manual itinerary, durable storage, full routing and final original INI restoration remain separate gates.",
+    "Native localizationCache assertions and bootstrap compiler failures remain documented; this is not an error-free native-run claim."
+  ]
+}

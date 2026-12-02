@@ -1,0 +1,34 @@
+{
+  "schemaVersion": 1,
+  "operationId": "b4622633cb6d466bac09c4c90f7db5af",
+  "root": "C:/WitcherMod/verification/footprint-v7-payload-b4622633cb6d466bac09c4c90f7db5af",
+  "sourceCache": "C:/Program Files (x86)/Steam/steamapps/common/The Witcher 3/content/content0/texture.cache",
+  "sourceObservationSHA256": "978913fcfd970bbd806e5c576c249e9213a6f35bdcafcb25b045ab32b912b3f5",
+  "expectedBytes": 31255704789,
+  "expectedModifiedUtc": "2026-10-08T15:09:34.8298944Z",
+  "footerSHA256": "e4ceea4ac9eaf69cb2b117dbb3c547d33b859c8460dfe8d74ff369f6c15fd875",
+  "tableSHA256": "768867262da894f7aa70256f6f64729e896809258f2374aaac390ac4c02e1aaa",
+  "rowSHA256": [
+    "0914b5dc140ed4b4fa2ab9c09ce84eae81fd86a3923aa61e42d86d7aa165e568",
+    "3f8d25327d0eaa0fbd0dc8b3a2f59820a3a698e32a9974798f47f8b503a9df6c"
+  ],
+  "readerSHA256": "a1802079b1430c9a90bc69ed3ef0da19e130f7c87df4f20968f565cb36c0a572",
+  "metadataReaderSHA256": "c7a544cc0fef76bf01fe3c89b1f65a053f0b2d5c54275abfba65865d0da3867d",
+  "limits": {
+    "seconds": 180,
+    "nativeBytesRead": 134217728,
+    "payloadBytes": 65536,
+    "selectedEntries": 2,
+    "parts": 8
+  },
+  "nativeCommand": "powershell.exe -NoProfile -ExecutionPolicy Bypass -File C:/WitcherMod/verification/footprint-v7-payload-b4622633cb6d466bac09c4c90f7db5af/read-cache.ps1 -NotAfterUtc <fresh UTC cutoff>",
+  "nativeFixtureCommand": "powershell.exe -NoProfile -ExecutionPolicy Bypass -File C:/WitcherMod/verification/footprint-v7-payload-b4622633cb6d466bac09c4c90f7db5af/test-native.ps1 -Root C:/WitcherMod/verification/footprint-v7-payload-b4622633cb6d466bac09c4c90f7db5af -TestRoot <new owned fixture dir>",
+  "version7LayoutGrounding": "matched native editor loader: count ushort at36; compression byte38=1 zlib; first mipIndex and relative offsets; exact captured name/start/ordinal/row/table/footer pins",
+  "nativeTextureParserVerified": false,
+  "nativeCookVerified": false,
+  "nativeRenderVerified": false,
+  "originalUpperMipAuthorshipVerified": false,
+  "footerChecksumVerified": false,
+  "cacheSnapshotAtomic": false,
+  "WindowsOperationsPerformed": false
+}

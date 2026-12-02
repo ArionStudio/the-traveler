@@ -1,0 +1,37 @@
+{
+  "schemaVersion": 1,
+  "files": [
+    {
+      "path": "workspace/scripts/local/witcherplanner/planner_checkpoint_library.ws",
+      "source": "/tmp/witcher-audit/checkpoint-text-native-20261009-9049d038d50a4dcdb7bd1c6a4b6115cd/source/planner_checkpoint_library.ws",
+      "sourceSHA256": "c67cf3bac27f39f8812e851615bfc5943a7a17719901efd1ac17afda42b54da9",
+      "utf8BOM": true,
+      "expectNew": false,
+      "expectedBeforeSHA256": "4baf8292b5951cede5419095e0ce7616eb9aa5fbf09f01fc7ef0aaa265dff3ad"
+    },
+    {
+      "path": "workspace/scripts/local/witcherplanner/planner_checkpoint_overview.ws",
+      "source": "/tmp/witcher-audit/checkpoint-text-native-20261009-9049d038d50a4dcdb7bd1c6a4b6115cd/source/planner_checkpoint_overview.ws",
+      "sourceSHA256": "fb0ec79050e345a492f3ad8a380c678a09849e77f0088c174ee231a50867dc69",
+      "utf8BOM": true,
+      "expectNew": false,
+      "expectedBeforeSHA256": "cd7f7d06d021930cfdfbd8dbae31d48e24855cc56224d98b292a122df0ac4aeb"
+    },
+    {
+      "path": "workspace/gameplay/gui_new/swf/worldmap/panel_worldmap.redswf",
+      "source": "/mnt/data/user/agent-state/the-traveler/import-traveler-worldmap-20261009-1e0f1d589590466d88c903219b51bd82/panel_worldmap.redswf",
+      "sourceSHA256": "28e80a142c5773764d2de4fabade5fe2925cc48d1efb0754fa055486577ce461",
+      "utf8BOM": false,
+      "expectNew": false,
+      "expectedBeforeSHA256": "45d9338a369ebc8b783abe5a0efef06d94bf69b480fd55c3f0ef78ad280f1107"
+    },
+    {
+      "path": "workspace/gameplay/gui_new/swf/mainmenu/panel_ingamemenu.redswf",
+      "source": "/mnt/data/user/agent-state/the-traveler/import-traveler-ingamemenu-20261009-c832ce0b8b81479c8f81d6ba7a1cb4d2/panel_ingamemenu.redswf",
+      "sourceSHA256": "54fa9303a5d6b6aef0f7ababd36867af6acc93aad58c95c29e4d9d40bc1b17b6",
+      "utf8BOM": false,
+      "expectNew": false,
+      "expectedBeforeSHA256": "f07f6e4199e3508a5f3c26ae1a282b9e6c24e8725e6920d158e9914c88e4696f"
+    }
+  ]
+}

@@ -1,0 +1,4000 @@
+{
+  "format": "witcher-native-deadline-reference-audit-v1",
+  "atUtc": "2026-10-06T17:42:47.625528+00:00",
+  "gameVersion": "5.00c",
+  "method": "Read-only reconciliation of every existing catalogue deadline rule and protection exception against copied native journal index, plus static importer/deadline code inspection. No quest-graph extraction, game launch, import execution or current-save evaluation.",
+  "sources": [
+    {
+      "kind": "current-world-catalogue",
+      "sha256": "7365473d4865067400c24ca0d403f6a8ed64507af43397bd9d0a309d13cf6ed8"
+    },
+    {
+      "kind": "private-native-journal-index",
+      "sha256": "ba6ab4463dcf4e671659c1c16147308dea665df19ddb1028cd97c36c719a5228"
+    },
+    {
+      "kind": "current-web-save-importer",
+      "sha256": "5e685ddf494303f95211b082f5fb1c963d4cac59b867ff4b05ef9c9143b2e866"
+    },
+    {
+      "kind": "current-web-deadline-derivation",
+      "sha256": "6ed4f6ae8c770b9e828f9626d6e7a3e1aad21ae8f3f466fbcb07d92b69071f4a"
+    }
+  ],
+  "counts": {
+    "questsWithDeadlines": 55,
+    "rules": 58,
+    "checkpointReferenceOccurrences": 160,
+    "uniqueCheckpointReferences": 77,
+    "nativeIdentityMatchedOccurrences": 153,
+    "authoredGuidMissingOccurrences": 7,
+    "uniqueAuthoredGuidMissingSteps": 5,
+    "rulesWithMissingGuidSteps": 5,
+    "rulesWithoutCheckpointBoundary": 7,
+    "rulesWithStartedBoundary": 6,
+    "rulesWithUnlessStartedException": 2,
+    "unresolvedNativeGuidReferences": 0,
+    "questReferenceOccurrences": 64,
+    "unresolvedNativeQuestReferences": 0
+  },
+  "missingStepMappings": [
+    {
+      "questKey": "quest-142",
+      "deadlineIndex": 0,
+      "field": "checkpointIds",
+      "checkpointId": "guide-skarbhrabiegoreuvena:6",
+      "nativeGuid": null,
+      "nativeMatches": [],
+      "identityVerified": false,
+      "sourceIdentityStatus": "authored step lacks native objective GUID",
+      "cutoffSemanticsVerified": false
+    },
+    {
+      "questKey": "guide-ganginovigradu",
+      "deadlineIndex": 0,
+      "field": "checkpointIds",
+      "checkpointId": "guide-dorwacjuniora:6",
+      "nativeGuid": null,
+      "nativeMatches": [],
+      "identityVerified": false,
+      "sourceIdentityStatus": "authored step lacks native objective GUID",
+      "cutoffSemanticsVerified": false
+    },
+    {
+      "questKey": "quest-180",
+      "deadlineIndex": 0,
+      "field": "checkpointIds",
+      "checkpointId": "guide-ostatnieprzygotowania:lodge",
+      "nativeGuid": null,
+      "nativeMatches": [],
+      "identityVerified": false,
+      "sourceIdentityStatus": "authored step lacks native objective GUID",
+      "cutoffSemanticsVerified": false
+    },
+    {
+      "questKey": "quest-180",
+      "deadlineIndex": 0,
+      "field": "checkpointIds",
+      "checkpointId": "guide-ostatnieprzygotowania:6",
+      "nativeGuid": null,
+      "nativeMatches": [],
+      "identityVerified": false,
+      "sourceIdentityStatus": "authored step lacks native objective GUID",
+      "cutoffSemanticsVerified": false
+    },
+    {
+      "questKey": "quest-179",
+      "deadlineIndex": 0,
+      "field": "checkpointIds",
+      "checkpointId": "guide-ostatnieprzygotowania:lodge",
+      "nativeGuid": null,
+      "nativeMatches": [],
+      "identityVerified": false,
+      "sourceIdentityStatus": "authored step lacks native objective GUID",
+      "cutoffSemanticsVerified": false
+    },
+    {
+      "questKey": "quest-179",
+      "deadlineIndex": 0,
+      "field": "checkpointIds",
+      "checkpointId": "guide-ostatnieprzygotowania:6",
+      "nativeGuid": null,
+      "nativeMatches": [],
+      "identityVerified": false,
+      "sourceIdentityStatus": "authored step lacks native objective GUID",
+      "cutoffSemanticsVerified": false
+    },
+    {
+      "questKey": "quest-133",
+      "deadlineIndex": 0,
+      "field": "checkpointIds",
+      "checkpointId": "quest-141:4",
+      "nativeGuid": null,
+      "nativeMatches": [],
+      "identityVerified": false,
+      "sourceIdentityStatus": "authored step lacks native objective GUID",
+      "cutoffSemanticsVerified": false
+    }
+  ],
+  "nativeReferenceErrors": [],
+  "rules": [
+    {
+      "questKey": "quest-19",
+      "questName": "Zaginiony w akcji",
+      "deadlineIndex": 0,
+      "kind": "fail",
+      "sourceUrl": "https://witcher.fandom.com/wiki/Missing_in_Action",
+      "boundaryState": "completion/step-based default",
+      "questReferences": [
+        {
+          "questKey": "quest-3",
+          "nativeGuid": "768a197c4630dc8a735a4bb3c9535b0b",
+          "identityVerified": true
+        }
+      ],
+      "checkpointReferences": [
+        {
+          "questKey": "quest-19",
+          "deadlineIndex": 0,
+          "field": "checkpointIds",
+          "checkpointId": "quest-3:160fe8dd4942d6321296c29a6e67f2df",
+          "nativeGuid": "160fe8dd4942d6321296c29a6e67f2df",
+          "nativeMatches": [
+            {
+              "class": "CJournalQuestObjective",
+              "file": "gameplay\\journal\\quests\\q001yennsearch.journal",
+              "index": 16
+            }
+          ],
+          "identityVerified": true,
+          "sourceIdentityStatus": "native objective identity matched",
+          "cutoffSemanticsVerified": false
+        }
+      ],
+      "hasCheckpointBoundary": true,
+      "unlessStarted": false,
+      "cutoffSemanticsVerified": false
+    },
+    {
+      "questKey": "quest-37",
+      "questName": "Zabawy z ogniem",
+      "deadlineIndex": 0,
+      "kind": "fail",
+      "sourceUrl": "https://witcher.fandom.com/wiki/Twisted_Firestarter",
+      "boundaryState": "completion/step-based default",
+      "questReferences": [
+        {
+          "questKey": "quest-3",
+          "nativeGuid": "768a197c4630dc8a735a4bb3c9535b0b",
+          "identityVerified": true
+        }
+      ],
+      "checkpointReferences": [
+        {
+          "questKey": "quest-37",
+          "deadlineIndex": 0,
+          "field": "checkpointIds",
+          "checkpointId": "quest-3:160fe8dd4942d6321296c29a6e67f2df",
+          "nativeGuid": "160fe8dd4942d6321296c29a6e67f2df",
+          "nativeMatches": [
+            {
+              "class": "CJournalQuestObjective",
+              "file": "gameplay\\journal\\quests\\q001yennsearch.journal",
+              "index": 16
+            }
+          ],
+          "identityVerified": true,
+          "sourceIdentityStatus": "native objective identity matched",
+          "cutoffSemanticsVerified": false
+        }
+      ],
+      "hasCheckpointBoundary": true,
+      "unlessStarted": false,
+      "cutoffSemanticsVerified": false
+    },
+    {
+      "questKey": "quest-38",
+      "questName": "Zlecenie: Licho przy studni",
+      "deadlineIndex": 0,
+      "kind": "fail",
+      "sourceUrl": "https://witcher.fandom.com/wiki/Contract%3A_Devil_by_the_Well",
+      "boundaryState": "started",
+      "questReferences": [
+        {
+          "questKey": "quest-296",
+          "nativeGuid": "1234b2584a8ef7c73e0f979d8e8331d3",
+          "identityVerified": true
+        }
+      ],
+      "checkpointReferences": [
+        {
+          "questKey": "quest-38",
+          "deadlineIndex": 0,
+          "field": "checkpointIds",
+          "checkpointId": "quest-296:f98b7d8d4fa892bdfd4bddb5e58a52d2",
+          "nativeGuid": "f98b7d8d4fa892bdfd4bddb5e58a52d2",
+          "nativeMatches": [
+            {
+              "class": "CJournalQuestObjective",
+              "file": "gameplay\\journal\\quests\\q501eredin.journal",
+              "index": 7
+            }
+          ],
+          "identityVerified": true,
+          "sourceIdentityStatus": "native objective identity matched",
+          "cutoffSemanticsVerified": false
+        },
+        {
+          "questKey": "quest-38",
+          "deadlineIndex": 0,
+          "field": "checkpointIds",
+          "checkpointId": "quest-296:dae2f98f432adbdf1bfe89b9fa83eb16",
+          "nativeGuid": "dae2f98f432adbdf1bfe89b9fa83eb16",
+          "nativeMatches": [
+            {
+              "class": "CJournalQuestObjective",
+              "file": "gameplay\\journal\\quests\\q501eredin.journal",
+              "index": 9
+            }
+          ],
+          "identityVerified": true,
+          "sourceIdentityStatus": "native objective identity matched",
+          "cutoffSemanticsVerified": false
+        },
+        {
+          "questKey": "quest-38",
+          "deadlineIndex": 0,
+          "field": "checkpointIds",
+          "checkpointId": "quest-296:0e11430a4e1452e18b84eea4d09e18c3",
+          "nativeGuid": "0e11430a4e1452e18b84eea4d09e18c3",
+          "nativeMatches": [
+            {
+              "class": "CJournalQuestObjective",
+              "file": "gameplay\\journal\\quests\\q501eredin.journal",
+              "index": 16
+            }
+          ],
+          "identityVerified": true,
+          "sourceIdentityStatus": "native objective identity matched",
+          "cutoffSemanticsVerified": false
+        },
+        {
+          "questKey": "quest-38",
+          "deadlineIndex": 0,
+          "field": "checkpointIds",
+          "checkpointId": "quest-296:17e57e4947bb90fffd0a5393a2fa8e52",
+          "nativeGuid": "17e57e4947bb90fffd0a5393a2fa8e52",
+          "nativeMatches": [
+            {
+              "class": "CJournalQuestObjective",
+              "file": "gameplay\\journal\\quests\\q501eredin.journal",
+              "index": 18
+            }
+          ],
+          "identityVerified": true,
+          "sourceIdentityStatus": "native objective identity matched",
+          "cutoffSemanticsVerified": false
+        },
+        {
+          "questKey": "quest-38",
+          "deadlineIndex": 0,
+          "field": "checkpointIds",
+          "checkpointId": "quest-296:dc0b98b942930015f82c5c94940f9990",
+          "nativeGuid": "dc0b98b942930015f82c5c94940f9990",
+          "nativeMatches": [
+            {
+              "class": "CJournalQuestObjective",
+              "file": "gameplay\\journal\\quests\\q501eredin.journal",
+              "index": 20
+            }
+          ],
+          "identityVerified": true,
+          "sourceIdentityStatus": "native objective identity matched",
+          "cutoffSemanticsVerified": false
+        },
+        {
+          "questKey": "quest-38",
+          "deadlineIndex": 0,
+          "field": "checkpointIds",
+          "checkpointId": "quest-296:21cdcba644aa39c00c586989ec2cf313",
+          "nativeGuid": "21cdcba644aa39c00c586989ec2cf313",
+          "nativeMatches": [
+            {
+              "class": "CJournalQuestObjective",
+              "file": "gameplay\\journal\\quests\\q501eredin.journal",
+              "index": 21
+            }
+          ],
+          "identityVerified": true,
+          "sourceIdentityStatus": "native objective identity matched",
+          "cutoffSemanticsVerified": false
+        },
+        {
+          "questKey": "quest-38",
+          "deadlineIndex": 0,
+          "field": "checkpointIds",
+          "checkpointId": "quest-296:30c33a8b4ebb45ecdc39f8879fc7ec72",
+          "nativeGuid": "30c33a8b4ebb45ecdc39f8879fc7ec72",
+          "nativeMatches": [
+            {
+              "class": "CJournalQuestObjective",
+              "file": "gameplay\\journal\\quests\\q501eredin.journal",
+              "index": 23
+            }
+          ],
+          "identityVerified": true,
+          "sourceIdentityStatus": "native objective identity matched",
+          "cutoffSemanticsVerified": false
+        },
+        {
+          "questKey": "quest-38",
+          "deadlineIndex": 0,
+          "field": "checkpointIds",
+          "checkpointId": "quest-296:fadf35cc4b70491bf92b299a696b8cba",
+          "nativeGuid": "fadf35cc4b70491bf92b299a696b8cba",
+          "nativeMatches": [
+            {
+              "class": "CJournalQuestObjective",
+              "file": "gameplay\\journal\\quests\\q501eredin.journal",
+              "index": 30
+            }
+          ],
+          "identityVerified": true,
+          "sourceIdentityStatus": "native objective identity matched",
+          "cutoffSemanticsVerified": false
+        },
+        {
+          "questKey": "quest-38",
+          "deadlineIndex": 0,
+          "field": "checkpointIds",
+          "checkpointId": "quest-296:457a754843d93850f9f006b77085c97a",
+          "nativeGuid": "457a754843d93850f9f006b77085c97a",
+          "nativeMatches": [
+            {
+              "class": "CJournalQuestObjective",
+              "file": "gameplay\\journal\\quests\\q501eredin.journal",
+              "index": 32
+            }
+          ],
+          "identityVerified": true,
+          "sourceIdentityStatus": "native objective identity matched",
+          "cutoffSemanticsVerified": false
+        },
+        {
+          "questKey": "quest-38",
+          "deadlineIndex": 0,
+          "field": "checkpointIds",
+          "checkpointId": "quest-296:809bd27540c21efa93a4dca2a3b46af8",
+          "nativeGuid": "809bd27540c21efa93a4dca2a3b46af8",
+          "nativeMatches": [
+            {
+              "class": "CJournalQuestObjective",
+              "file": "gameplay\\journal\\quests\\q501eredin.journal",
+              "index": 34
+            }
+          ],
+          "identityVerified": true,
+          "sourceIdentityStatus": "native objective identity matched",
+          "cutoffSemanticsVerified": false
+        }
+      ],
+      "hasCheckpointBoundary": true,
+      "unlessStarted": false,
+      "cutoffSemanticsVerified": false
+    },
+    {
+      "questKey": "quest-42",
+      "questName": "Na łożu śmierci",
+      "deadlineIndex": 0,
+      "kind": "fail",
+      "sourceUrl": "https://witcher.fandom.com/wiki/On_Death%27s_Bed",
+      "boundaryState": "completion/step-based default",
+      "questReferences": [
+        {
+          "questKey": "quest-3",
+          "nativeGuid": "768a197c4630dc8a735a4bb3c9535b0b",
+          "identityVerified": true
+        }
+      ],
+      "checkpointReferences": [
+        {
+          "questKey": "quest-42",
+          "deadlineIndex": 0,
+          "field": "checkpointIds",
+          "checkpointId": "quest-3:160fe8dd4942d6321296c29a6e67f2df",
+          "nativeGuid": "160fe8dd4942d6321296c29a6e67f2df",
+          "nativeMatches": [
+            {
+              "class": "CJournalQuestObjective",
+              "file": "gameplay\\journal\\quests\\q001yennsearch.journal",
+              "index": 16
+            }
+          ],
+          "identityVerified": true,
+          "sourceIdentityStatus": "native objective identity matched",
+          "cutoffSemanticsVerified": false
+        }
+      ],
+      "hasCheckpointBoundary": true,
+      "unlessStarted": false,
+      "cutoffSemanticsVerified": false
+    },
+    {
+      "questKey": "quest-82",
+      "questName": "Zagłada domu Reardonów",
+      "deadlineIndex": 0,
+      "kind": "fail",
+      "sourceUrl": "https://witcher.fandom.com/wiki/The_Isle_of_Mists_%28quest%29",
+      "boundaryState": "completion/step-based default",
+      "questReferences": [
+        {
+          "questKey": "quest-249",
+          "nativeGuid": "1ac2e15c4bcbb955bf0697b986a21fd1",
+          "identityVerified": true
+        }
+      ],
+      "checkpointReferences": [
+        {
+          "questKey": "quest-82",
+          "deadlineIndex": 0,
+          "field": "checkpointIds",
+          "checkpointId": "quest-249:cf33ebd84113d71ca4bcb1a78394e958",
+          "nativeGuid": "cf33ebd84113d71ca4bcb1a78394e958",
+          "nativeMatches": [
+            {
+              "class": "CJournalQuestObjective",
+              "file": "gameplay\\journal\\quests\\q402ciri.journal",
+              "index": 9
+            }
+          ],
+          "identityVerified": true,
+          "sourceIdentityStatus": "native objective identity matched",
+          "cutoffSemanticsVerified": false
+        }
+      ],
+      "hasCheckpointBoundary": true,
+      "unlessStarted": false,
+      "cutoffSemanticsVerified": false
+    },
+    {
+      "questKey": "quest-83",
+      "questName": "Duchy przeszłości",
+      "deadlineIndex": 0,
+      "kind": "fail",
+      "sourceUrl": "https://witcher.fandom.com/wiki/The_Isle_of_Mists_%28quest%29",
+      "boundaryState": "completion/step-based default",
+      "questReferences": [
+        {
+          "questKey": "quest-249",
+          "nativeGuid": "1ac2e15c4bcbb955bf0697b986a21fd1",
+          "identityVerified": true
+        }
+      ],
+      "checkpointReferences": [
+        {
+          "questKey": "quest-83",
+          "deadlineIndex": 0,
+          "field": "checkpointIds",
+          "checkpointId": "quest-249:cf33ebd84113d71ca4bcb1a78394e958",
+          "nativeGuid": "cf33ebd84113d71ca4bcb1a78394e958",
+          "nativeMatches": [
+            {
+              "class": "CJournalQuestObjective",
+              "file": "gameplay\\journal\\quests\\q402ciri.journal",
+              "index": 9
+            }
+          ],
+          "identityVerified": true,
+          "sourceIdentityStatus": "native objective identity matched",
+          "cutoffSemanticsVerified": false
+        }
+      ],
+      "hasCheckpointBoundary": true,
+      "unlessStarted": false,
+      "cutoffSemanticsVerified": false
+    },
+    {
+      "questKey": "quest-88",
+      "questName": "Samosąd",
+      "deadlineIndex": 0,
+      "kind": "fail",
+      "sourceUrl": "https://witcher.fandom.com/wiki/A_Favor_for_a_Friend",
+      "boundaryState": "started",
+      "questReferences": [
+        {
+          "questKey": "quest-81",
+          "nativeGuid": "1ee3c26047de26f37d422fa394ee84c7",
+          "identityVerified": true
+        }
+      ],
+      "checkpointReferences": [],
+      "hasCheckpointBoundary": false,
+      "unlessStarted": false,
+      "cutoffSemanticsVerified": false
+    },
+    {
+      "questKey": "quest-78",
+      "questName": "Magiczny kaganek",
+      "deadlineIndex": 0,
+      "kind": "fail",
+      "sourceUrl": "https://witcher.fandom.com/wiki/Magic_Lamp_%28quest%29",
+      "boundaryState": "completion/step-based default",
+      "questReferences": [
+        {
+          "questKey": "quest-249",
+          "nativeGuid": "1ac2e15c4bcbb955bf0697b986a21fd1",
+          "identityVerified": true
+        }
+      ],
+      "checkpointReferences": [
+        {
+          "questKey": "quest-78",
+          "deadlineIndex": 0,
+          "field": "checkpointIds",
+          "checkpointId": "quest-249:cf33ebd84113d71ca4bcb1a78394e958",
+          "nativeGuid": "cf33ebd84113d71ca4bcb1a78394e958",
+          "nativeMatches": [
+            {
+              "class": "CJournalQuestObjective",
+              "file": "gameplay\\journal\\quests\\q402ciri.journal",
+              "index": 9
+            }
+          ],
+          "identityVerified": true,
+          "sourceIdentityStatus": "native objective identity matched",
+          "cutoffSemanticsVerified": false
+        }
+      ],
+      "hasCheckpointBoundary": true,
+      "unlessStarted": false,
+      "cutoffSemanticsVerified": false
+    },
+    {
+      "questKey": "quest-79",
+      "questName": "Zaproszenie od Keiry Metz",
+      "deadlineIndex": 0,
+      "kind": "fail",
+      "sourceUrl": "https://witcher.fandom.com/wiki/The_Isle_of_Mists_%28quest%29",
+      "boundaryState": "completion/step-based default",
+      "questReferences": [
+        {
+          "questKey": "quest-249",
+          "nativeGuid": "1ac2e15c4bcbb955bf0697b986a21fd1",
+          "identityVerified": true
+        }
+      ],
+      "checkpointReferences": [
+        {
+          "questKey": "quest-79",
+          "deadlineIndex": 0,
+          "field": "checkpointIds",
+          "checkpointId": "quest-249:cf33ebd84113d71ca4bcb1a78394e958",
+          "nativeGuid": "cf33ebd84113d71ca4bcb1a78394e958",
+          "nativeMatches": [
+            {
+              "class": "CJournalQuestObjective",
+              "file": "gameplay\\journal\\quests\\q402ciri.journal",
+              "index": 9
+            }
+          ],
+          "identityVerified": true,
+          "sourceIdentityStatus": "native objective identity matched",
+          "cutoffSemanticsVerified": false
+        }
+      ],
+      "hasCheckpointBoundary": true,
+      "unlessStarted": false,
+      "cutoffSemanticsVerified": false
+    },
+    {
+      "questKey": "quest-80",
+      "questName": "Mysia wieża",
+      "deadlineIndex": 0,
+      "kind": "fail",
+      "sourceUrl": "https://witcher.fandom.com/wiki/The_Isle_of_Mists_%28quest%29",
+      "boundaryState": "completion/step-based default",
+      "questReferences": [
+        {
+          "questKey": "quest-249",
+          "nativeGuid": "1ac2e15c4bcbb955bf0697b986a21fd1",
+          "identityVerified": true
+        }
+      ],
+      "checkpointReferences": [
+        {
+          "questKey": "quest-80",
+          "deadlineIndex": 0,
+          "field": "checkpointIds",
+          "checkpointId": "quest-249:cf33ebd84113d71ca4bcb1a78394e958",
+          "nativeGuid": "cf33ebd84113d71ca4bcb1a78394e958",
+          "nativeMatches": [
+            {
+              "class": "CJournalQuestObjective",
+              "file": "gameplay\\journal\\quests\\q402ciri.journal",
+              "index": 9
+            }
+          ],
+          "identityVerified": true,
+          "sourceIdentityStatus": "native objective identity matched",
+          "cutoffSemanticsVerified": false
+        }
+      ],
+      "hasCheckpointBoundary": true,
+      "unlessStarted": false,
+      "cutoffSemanticsVerified": false
+    },
+    {
+      "questKey": "quest-81",
+      "questName": "Przyjacielska przysługa",
+      "deadlineIndex": 0,
+      "kind": "fail",
+      "sourceUrl": "https://witcher.fandom.com/wiki/The_Isle_of_Mists_%28quest%29",
+      "boundaryState": "completion/step-based default",
+      "questReferences": [
+        {
+          "questKey": "quest-249",
+          "nativeGuid": "1ac2e15c4bcbb955bf0697b986a21fd1",
+          "identityVerified": true
+        }
+      ],
+      "checkpointReferences": [
+        {
+          "questKey": "quest-81",
+          "deadlineIndex": 0,
+          "field": "checkpointIds",
+          "checkpointId": "quest-249:cf33ebd84113d71ca4bcb1a78394e958",
+          "nativeGuid": "cf33ebd84113d71ca4bcb1a78394e958",
+          "nativeMatches": [
+            {
+              "class": "CJournalQuestObjective",
+              "file": "gameplay\\journal\\quests\\q402ciri.journal",
+              "index": 9
+            }
+          ],
+          "identityVerified": true,
+          "sourceIdentityStatus": "native objective identity matched",
+          "cutoffSemanticsVerified": false
+        }
+      ],
+      "hasCheckpointBoundary": true,
+      "unlessStarted": false,
+      "cutoffSemanticsVerified": false
+    },
+    {
+      "questKey": "quest-99",
+      "questName": "Dla dobra nauki",
+      "deadlineIndex": 0,
+      "kind": "fail",
+      "sourceUrl": "https://witcher.fandom.com/wiki/The_Isle_of_Mists_%28quest%29",
+      "boundaryState": "completion/step-based default",
+      "questReferences": [
+        {
+          "questKey": "quest-249",
+          "nativeGuid": "1ac2e15c4bcbb955bf0697b986a21fd1",
+          "identityVerified": true
+        }
+      ],
+      "checkpointReferences": [
+        {
+          "questKey": "quest-99",
+          "deadlineIndex": 0,
+          "field": "checkpointIds",
+          "checkpointId": "quest-249:cf33ebd84113d71ca4bcb1a78394e958",
+          "nativeGuid": "cf33ebd84113d71ca4bcb1a78394e958",
+          "nativeMatches": [
+            {
+              "class": "CJournalQuestObjective",
+              "file": "gameplay\\journal\\quests\\q402ciri.journal",
+              "index": 9
+            }
+          ],
+          "identityVerified": true,
+          "sourceIdentityStatus": "native objective identity matched",
+          "cutoffSemanticsVerified": false
+        }
+      ],
+      "hasCheckpointBoundary": true,
+      "unlessStarted": false,
+      "cutoffSemanticsVerified": false
+    },
+    {
+      "questKey": "quest-69",
+      "questName": "Pokój Ciri",
+      "deadlineIndex": 0,
+      "kind": "fail",
+      "sourceUrl": "https://witcher.fandom.com/wiki/The_Isle_of_Mists_%28quest%29",
+      "boundaryState": "completion/step-based default",
+      "questReferences": [
+        {
+          "questKey": "quest-249",
+          "nativeGuid": "1ac2e15c4bcbb955bf0697b986a21fd1",
+          "identityVerified": true
+        }
+      ],
+      "checkpointReferences": [
+        {
+          "questKey": "quest-69",
+          "deadlineIndex": 0,
+          "field": "checkpointIds",
+          "checkpointId": "quest-249:cf33ebd84113d71ca4bcb1a78394e958",
+          "nativeGuid": "cf33ebd84113d71ca4bcb1a78394e958",
+          "nativeMatches": [
+            {
+              "class": "CJournalQuestObjective",
+              "file": "gameplay\\journal\\quests\\q402ciri.journal",
+              "index": 9
+            }
+          ],
+          "identityVerified": true,
+          "sourceIdentityStatus": "native objective identity matched",
+          "cutoffSemanticsVerified": false
+        }
+      ],
+      "hasCheckpointBoundary": true,
+      "unlessStarted": false,
+      "cutoffSemanticsVerified": false
+    },
+    {
+      "questKey": "quest-107",
+      "questName": "Powrót na Krzywuchowe Moczary",
+      "deadlineIndex": 0,
+      "kind": "fail",
+      "sourceUrl": "https://witcher.fandom.com/wiki/The_Isle_of_Mists_%28quest%29",
+      "boundaryState": "completion/step-based default",
+      "questReferences": [
+        {
+          "questKey": "quest-249",
+          "nativeGuid": "1ac2e15c4bcbb955bf0697b986a21fd1",
+          "identityVerified": true
+        }
+      ],
+      "checkpointReferences": [
+        {
+          "questKey": "quest-107",
+          "deadlineIndex": 0,
+          "field": "checkpointIds",
+          "checkpointId": "quest-249:cf33ebd84113d71ca4bcb1a78394e958",
+          "nativeGuid": "cf33ebd84113d71ca4bcb1a78394e958",
+          "nativeMatches": [
+            {
+              "class": "CJournalQuestObjective",
+              "file": "gameplay\\journal\\quests\\q402ciri.journal",
+              "index": 9
+            }
+          ],
+          "identityVerified": true,
+          "sourceIdentityStatus": "native objective identity matched",
+          "cutoffSemanticsVerified": false
+        }
+      ],
+      "hasCheckpointBoundary": true,
+      "unlessStarted": false,
+      "cutoffSemanticsVerified": false
+    },
+    {
+      "questKey": "quest-142",
+      "questName": "Spacer po nadbrzeżu",
+      "deadlineIndex": 0,
+      "kind": "fail",
+      "sourceUrl": "https://witcher.fandom.com/wiki/A_Walk_on_the_Waterfront",
+      "boundaryState": "completion/step-based default",
+      "questReferences": [
+        {
+          "questKey": "guide-skarbhrabiegoreuvena",
+          "nativeGuid": "0292f0654622c52c4b7c3492c7b3fa8e",
+          "identityVerified": true
+        }
+      ],
+      "checkpointReferences": [
+        {
+          "questKey": "quest-142",
+          "deadlineIndex": 0,
+          "field": "checkpointIds",
+          "checkpointId": "guide-skarbhrabiegoreuvena:6",
+          "nativeGuid": null,
+          "nativeMatches": [],
+          "identityVerified": false,
+          "sourceIdentityStatus": "authored step lacks native objective GUID",
+          "cutoffSemanticsVerified": false
+        }
+      ],
+      "hasCheckpointBoundary": true,
+      "unlessStarted": false,
+      "cutoffSemanticsVerified": false
+    },
+    {
+      "questKey": "quest-237",
+      "questName": "Nalot łowców czarownic",
+      "deadlineIndex": 0,
+      "kind": "unavailable",
+      "sourceUrl": "https://witcher.fandom.com/wiki/Now_or_Never",
+      "boundaryState": "completion/step-based default",
+      "questReferences": [
+        {
+          "questKey": "quest-182",
+          "nativeGuid": "06950c40442252df03c669813fd2b4f3",
+          "identityVerified": true
+        }
+      ],
+      "checkpointReferences": [],
+      "hasCheckpointBoundary": false,
+      "unlessStarted": false,
+      "cutoffSemanticsVerified": false
+    },
+    {
+      "questKey": "quest-143",
+      "questName": "Lekcja szermierki",
+      "deadlineIndex": 0,
+      "kind": "fail",
+      "sourceUrl": "https://witcher.fandom.com/wiki/The_Isle_of_Mists_%28quest%29",
+      "boundaryState": "completion/step-based default",
+      "questReferences": [
+        {
+          "questKey": "quest-249",
+          "nativeGuid": "1ac2e15c4bcbb955bf0697b986a21fd1",
+          "identityVerified": true
+        }
+      ],
+      "checkpointReferences": [
+        {
+          "questKey": "quest-143",
+          "deadlineIndex": 0,
+          "field": "checkpointIds",
+          "checkpointId": "quest-249:cf33ebd84113d71ca4bcb1a78394e958",
+          "nativeGuid": "cf33ebd84113d71ca4bcb1a78394e958",
+          "nativeMatches": [
+            {
+              "class": "CJournalQuestObjective",
+              "file": "gameplay\\journal\\quests\\q402ciri.journal",
+              "index": 9
+            }
+          ],
+          "identityVerified": true,
+          "sourceIdentityStatus": "native objective identity matched",
+          "cutoffSemanticsVerified": false
+        }
+      ],
+      "hasCheckpointBoundary": true,
+      "unlessStarted": false,
+      "cutoffSemanticsVerified": false
+    },
+    {
+      "questKey": "quest-147",
+      "questName": "Niebezpieczna gra",
+      "deadlineIndex": 0,
+      "kind": "fail",
+      "sourceUrl": "https://witcher.fandom.com/wiki/The_Isle_of_Mists_%28quest%29",
+      "boundaryState": "completion/step-based default",
+      "questReferences": [
+        {
+          "questKey": "quest-249",
+          "nativeGuid": "1ac2e15c4bcbb955bf0697b986a21fd1",
+          "identityVerified": true
+        }
+      ],
+      "checkpointReferences": [
+        {
+          "questKey": "quest-147",
+          "deadlineIndex": 0,
+          "field": "checkpointIds",
+          "checkpointId": "quest-249:cf33ebd84113d71ca4bcb1a78394e958",
+          "nativeGuid": "cf33ebd84113d71ca4bcb1a78394e958",
+          "nativeMatches": [
+            {
+              "class": "CJournalQuestObjective",
+              "file": "gameplay\\journal\\quests\\q402ciri.journal",
+              "index": 9
+            }
+          ],
+          "identityVerified": true,
+          "sourceIdentityStatus": "native objective identity matched",
+          "cutoffSemanticsVerified": false
+        }
+      ],
+      "hasCheckpointBoundary": true,
+      "unlessStarted": false,
+      "cutoffSemanticsVerified": false
+    },
+    {
+      "questKey": "quest-147",
+      "questName": "Niebezpieczna gra",
+      "deadlineIndex": 1,
+      "kind": "fail",
+      "sourceUrl": "https://witcher.fandom.com/wiki/A_Dangerous_Game",
+      "boundaryState": "completion/step-based default",
+      "questReferences": [
+        {
+          "questKey": "quest-248",
+          "nativeGuid": "f461db29415d50ddbe8990a8ea5bf2b2",
+          "identityVerified": true
+        }
+      ],
+      "checkpointReferences": [
+        {
+          "questKey": "quest-147",
+          "deadlineIndex": 1,
+          "field": "checkpointIds",
+          "checkpointId": "quest-248:611abd1f463b63159e9812a51f3d81c2",
+          "nativeGuid": "611abd1f463b63159e9812a51f3d81c2",
+          "nativeMatches": [
+            {
+              "class": "CJournalQuestObjective",
+              "file": "gameplay\\journal\\quests\\q402novigradallies.journal",
+              "index": 7
+            }
+          ],
+          "identityVerified": true,
+          "sourceIdentityStatus": "native objective identity matched",
+          "cutoffSemanticsVerified": false
+        }
+      ],
+      "hasCheckpointBoundary": true,
+      "unlessStarted": false,
+      "cutoffSemanticsVerified": false
+    },
+    {
+      "questKey": "guide-ganginovigradu",
+      "questName": "Gangi Novigradu",
+      "deadlineIndex": 0,
+      "kind": "fail",
+      "sourceUrl": "https://witcher.fandom.com/wiki/Get_Junior",
+      "boundaryState": "completion/step-based default",
+      "questReferences": [
+        {
+          "questKey": "guide-dorwacjuniora",
+          "nativeGuid": "5e9e0041463e3ecdc72d1b985cf5d6c6",
+          "identityVerified": true
+        }
+      ],
+      "checkpointReferences": [
+        {
+          "questKey": "guide-ganginovigradu",
+          "deadlineIndex": 0,
+          "field": "checkpointIds",
+          "checkpointId": "guide-dorwacjuniora:6",
+          "nativeGuid": null,
+          "nativeMatches": [],
+          "identityVerified": false,
+          "sourceIdentityStatus": "authored step lacks native objective GUID",
+          "cutoffSemanticsVerified": false
+        }
+      ],
+      "hasCheckpointBoundary": true,
+      "unlessStarted": false,
+      "cutoffSemanticsVerified": false
+    },
+    {
+      "questKey": "quest-145",
+      "questName": "Kwestia życia i śmierci",
+      "deadlineIndex": 0,
+      "kind": "fail",
+      "sourceUrl": "https://witcher.fandom.com/wiki/The_Isle_of_Mists_%28quest%29",
+      "boundaryState": "completion/step-based default",
+      "questReferences": [
+        {
+          "questKey": "quest-249",
+          "nativeGuid": "1ac2e15c4bcbb955bf0697b986a21fd1",
+          "identityVerified": true
+        }
+      ],
+      "checkpointReferences": [
+        {
+          "questKey": "quest-145",
+          "deadlineIndex": 0,
+          "field": "checkpointIds",
+          "checkpointId": "quest-249:cf33ebd84113d71ca4bcb1a78394e958",
+          "nativeGuid": "cf33ebd84113d71ca4bcb1a78394e958",
+          "nativeMatches": [
+            {
+              "class": "CJournalQuestObjective",
+              "file": "gameplay\\journal\\quests\\q402ciri.journal",
+              "index": 9
+            }
+          ],
+          "identityVerified": true,
+          "sourceIdentityStatus": "native objective identity matched",
+          "cutoffSemanticsVerified": false
+        }
+      ],
+      "hasCheckpointBoundary": true,
+      "unlessStarted": false,
+      "cutoffSemanticsVerified": false
+    },
+    {
+      "questKey": "quest-186",
+      "questName": "Spisek",
+      "deadlineIndex": 0,
+      "kind": "fail",
+      "sourceUrl": "https://witcher.fandom.com/wiki/The_Isle_of_Mists_%28quest%29",
+      "boundaryState": "completion/step-based default",
+      "questReferences": [
+        {
+          "questKey": "quest-249",
+          "nativeGuid": "1ac2e15c4bcbb955bf0697b986a21fd1",
+          "identityVerified": true
+        }
+      ],
+      "checkpointReferences": [
+        {
+          "questKey": "quest-186",
+          "deadlineIndex": 0,
+          "field": "checkpointIds",
+          "checkpointId": "quest-249:cf33ebd84113d71ca4bcb1a78394e958",
+          "nativeGuid": "cf33ebd84113d71ca4bcb1a78394e958",
+          "nativeMatches": [
+            {
+              "class": "CJournalQuestObjective",
+              "file": "gameplay\\journal\\quests\\q402ciri.journal",
+              "index": 9
+            }
+          ],
+          "identityVerified": true,
+          "sourceIdentityStatus": "native objective identity matched",
+          "cutoffSemanticsVerified": false
+        }
+      ],
+      "hasCheckpointBoundary": true,
+      "unlessStarted": false,
+      "cutoffSemanticsVerified": false
+    },
+    {
+      "questKey": "quest-148",
+      "questName": "Oko za oko",
+      "deadlineIndex": 0,
+      "kind": "fail",
+      "sourceUrl": "https://witcher.fandom.com/wiki/The_Isle_of_Mists_%28quest%29",
+      "boundaryState": "completion/step-based default",
+      "questReferences": [
+        {
+          "questKey": "quest-249",
+          "nativeGuid": "1ac2e15c4bcbb955bf0697b986a21fd1",
+          "identityVerified": true
+        }
+      ],
+      "checkpointReferences": [
+        {
+          "questKey": "quest-148",
+          "deadlineIndex": 0,
+          "field": "checkpointIds",
+          "checkpointId": "quest-249:cf33ebd84113d71ca4bcb1a78394e958",
+          "nativeGuid": "cf33ebd84113d71ca4bcb1a78394e958",
+          "nativeMatches": [
+            {
+              "class": "CJournalQuestObjective",
+              "file": "gameplay\\journal\\quests\\q402ciri.journal",
+              "index": 9
+            }
+          ],
+          "identityVerified": true,
+          "sourceIdentityStatus": "native objective identity matched",
+          "cutoffSemanticsVerified": false
+        }
+      ],
+      "hasCheckpointBoundary": true,
+      "unlessStarted": false,
+      "cutoffSemanticsVerified": false
+    },
+    {
+      "questKey": "quest-180",
+      "questName": "Statuetka szlachcica",
+      "deadlineIndex": 0,
+      "kind": "fail",
+      "sourceUrl": "https://witcher.fandom.com/wiki/The_Nobleman_Statuette",
+      "boundaryState": "completion/step-based default",
+      "questReferences": [
+        {
+          "questKey": "guide-ostatnieprzygotowania",
+          "nativeGuid": "edcccdf649d327d0307cdabad4db1f8a",
+          "identityVerified": true
+        },
+        {
+          "questKey": "guide-wyrownanierachunkow",
+          "nativeGuid": "c4c78d014fb49e3660bb90b6a53adcf5",
+          "identityVerified": true
+        },
+        {
+          "questKey": "guide-najciemniejjestpodlatarnia",
+          "nativeGuid": "9ed9d47a499af66afe90398debb01fab",
+          "identityVerified": true
+        },
+        {
+          "questKey": "guide-wielkaucieczka",
+          "nativeGuid": "5b8586844a646e08258af3ad635e235b",
+          "identityVerified": true
+        }
+      ],
+      "checkpointReferences": [
+        {
+          "questKey": "quest-180",
+          "deadlineIndex": 0,
+          "field": "checkpointIds",
+          "checkpointId": "guide-ostatnieprzygotowania:lodge",
+          "nativeGuid": null,
+          "nativeMatches": [],
+          "identityVerified": false,
+          "sourceIdentityStatus": "authored step lacks native objective GUID",
+          "cutoffSemanticsVerified": false
+        },
+        {
+          "questKey": "quest-180",
+          "deadlineIndex": 0,
+          "field": "checkpointIds",
+          "checkpointId": "guide-ostatnieprzygotowania:6",
+          "nativeGuid": null,
+          "nativeMatches": [],
+          "identityVerified": false,
+          "sourceIdentityStatus": "authored step lacks native objective GUID",
+          "cutoffSemanticsVerified": false
+        }
+      ],
+      "hasCheckpointBoundary": true,
+      "unlessStarted": false,
+      "cutoffSemanticsVerified": false
+    },
+    {
+      "questKey": "quest-179",
+      "questName": "Statuetka żołnierza",
+      "deadlineIndex": 0,
+      "kind": "fail",
+      "sourceUrl": "https://witcher.fandom.com/wiki/The_Soldier_Statuette",
+      "boundaryState": "completion/step-based default",
+      "questReferences": [
+        {
+          "questKey": "guide-ostatnieprzygotowania",
+          "nativeGuid": "edcccdf649d327d0307cdabad4db1f8a",
+          "identityVerified": true
+        },
+        {
+          "questKey": "guide-wyrownanierachunkow",
+          "nativeGuid": "c4c78d014fb49e3660bb90b6a53adcf5",
+          "identityVerified": true
+        },
+        {
+          "questKey": "guide-najciemniejjestpodlatarnia",
+          "nativeGuid": "9ed9d47a499af66afe90398debb01fab",
+          "identityVerified": true
+        },
+        {
+          "questKey": "guide-wielkaucieczka",
+          "nativeGuid": "5b8586844a646e08258af3ad635e235b",
+          "identityVerified": true
+        }
+      ],
+      "checkpointReferences": [
+        {
+          "questKey": "quest-179",
+          "deadlineIndex": 0,
+          "field": "checkpointIds",
+          "checkpointId": "guide-ostatnieprzygotowania:lodge",
+          "nativeGuid": null,
+          "nativeMatches": [],
+          "identityVerified": false,
+          "sourceIdentityStatus": "authored step lacks native objective GUID",
+          "cutoffSemanticsVerified": false
+        },
+        {
+          "questKey": "quest-179",
+          "deadlineIndex": 0,
+          "field": "checkpointIds",
+          "checkpointId": "guide-ostatnieprzygotowania:6",
+          "nativeGuid": null,
+          "nativeMatches": [],
+          "identityVerified": false,
+          "sourceIdentityStatus": "authored step lacks native objective GUID",
+          "cutoffSemanticsVerified": false
+        }
+      ],
+      "hasCheckpointBoundary": true,
+      "unlessStarted": false,
+      "cutoffSemanticsVerified": false
+    },
+    {
+      "questKey": "quest-185",
+      "questName": "Kabaret",
+      "deadlineIndex": 0,
+      "kind": "fail",
+      "sourceUrl": "https://witcher.fandom.com/wiki/The_Isle_of_Mists_%28quest%29",
+      "boundaryState": "completion/step-based default",
+      "questReferences": [
+        {
+          "questKey": "quest-249",
+          "nativeGuid": "1ac2e15c4bcbb955bf0697b986a21fd1",
+          "identityVerified": true
+        }
+      ],
+      "checkpointReferences": [
+        {
+          "questKey": "quest-185",
+          "deadlineIndex": 0,
+          "field": "checkpointIds",
+          "checkpointId": "quest-249:cf33ebd84113d71ca4bcb1a78394e958",
+          "nativeGuid": "cf33ebd84113d71ca4bcb1a78394e958",
+          "nativeMatches": [
+            {
+              "class": "CJournalQuestObjective",
+              "file": "gameplay\\journal\\quests\\q402ciri.journal",
+              "index": 9
+            }
+          ],
+          "identityVerified": true,
+          "sourceIdentityStatus": "native objective identity matched",
+          "cutoffSemanticsVerified": false
+        }
+      ],
+      "hasCheckpointBoundary": true,
+      "unlessStarted": false,
+      "cutoffSemanticsVerified": false
+    },
+    {
+      "questKey": "quest-182",
+      "questName": "Teraz albo nigdy",
+      "deadlineIndex": 0,
+      "kind": "fail",
+      "sourceUrl": "https://witcher.fandom.com/wiki/The_Isle_of_Mists_%28quest%29",
+      "boundaryState": "completion/step-based default",
+      "questReferences": [
+        {
+          "questKey": "quest-249",
+          "nativeGuid": "1ac2e15c4bcbb955bf0697b986a21fd1",
+          "identityVerified": true
+        }
+      ],
+      "checkpointReferences": [
+        {
+          "questKey": "quest-182",
+          "deadlineIndex": 0,
+          "field": "checkpointIds",
+          "checkpointId": "quest-249:cf33ebd84113d71ca4bcb1a78394e958",
+          "nativeGuid": "cf33ebd84113d71ca4bcb1a78394e958",
+          "nativeMatches": [
+            {
+              "class": "CJournalQuestObjective",
+              "file": "gameplay\\journal\\quests\\q402ciri.journal",
+              "index": 9
+            }
+          ],
+          "identityVerified": true,
+          "sourceIdentityStatus": "native objective identity matched",
+          "cutoffSemanticsVerified": false
+        }
+      ],
+      "hasCheckpointBoundary": true,
+      "unlessStarted": false,
+      "cutoffSemanticsVerified": false
+    },
+    {
+      "questKey": "quest-208",
+      "questName": "Śmiertelne grzechy",
+      "deadlineIndex": 0,
+      "kind": "fail",
+      "sourceUrl": "https://witcher.fandom.com/wiki/The_Isle_of_Mists_%28quest%29",
+      "boundaryState": "completion/step-based default",
+      "questReferences": [
+        {
+          "questKey": "quest-249",
+          "nativeGuid": "1ac2e15c4bcbb955bf0697b986a21fd1",
+          "identityVerified": true
+        }
+      ],
+      "checkpointReferences": [
+        {
+          "questKey": "quest-208",
+          "deadlineIndex": 0,
+          "field": "checkpointIds",
+          "checkpointId": "quest-249:cf33ebd84113d71ca4bcb1a78394e958",
+          "nativeGuid": "cf33ebd84113d71ca4bcb1a78394e958",
+          "nativeMatches": [
+            {
+              "class": "CJournalQuestObjective",
+              "file": "gameplay\\journal\\quests\\q402ciri.journal",
+              "index": 9
+            }
+          ],
+          "identityVerified": true,
+          "sourceIdentityStatus": "native objective identity matched",
+          "cutoffSemanticsVerified": false
+        }
+      ],
+      "hasCheckpointBoundary": true,
+      "unlessStarted": false,
+      "cutoffSemanticsVerified": false
+    },
+    {
+      "questKey": "quest-146",
+      "questName": "Wróg publiczny",
+      "deadlineIndex": 0,
+      "kind": "fail",
+      "sourceUrl": "https://witcher.fandom.com/wiki/The_Isle_of_Mists_%28quest%29",
+      "boundaryState": "completion/step-based default",
+      "questReferences": [
+        {
+          "questKey": "quest-249",
+          "nativeGuid": "1ac2e15c4bcbb955bf0697b986a21fd1",
+          "identityVerified": true
+        }
+      ],
+      "checkpointReferences": [
+        {
+          "questKey": "quest-146",
+          "deadlineIndex": 0,
+          "field": "checkpointIds",
+          "checkpointId": "quest-249:cf33ebd84113d71ca4bcb1a78394e958",
+          "nativeGuid": "cf33ebd84113d71ca4bcb1a78394e958",
+          "nativeMatches": [
+            {
+              "class": "CJournalQuestObjective",
+              "file": "gameplay\\journal\\quests\\q402ciri.journal",
+              "index": 9
+            }
+          ],
+          "identityVerified": true,
+          "sourceIdentityStatus": "native objective identity matched",
+          "cutoffSemanticsVerified": false
+        }
+      ],
+      "hasCheckpointBoundary": true,
+      "unlessStarted": false,
+      "cutoffSemanticsVerified": false
+    },
+    {
+      "questKey": "quest-317",
+      "questName": "W księżycową jasną noc",
+      "deadlineIndex": 0,
+      "kind": "fail",
+      "sourceUrl": "https://witcher.fandom.com/wiki/Dead_Man%27s_Party",
+      "boundaryState": "completion/step-based default",
+      "questReferences": [
+        {
+          "questKey": "quest-315",
+          "nativeGuid": "78053f6b498256aef9c0229fb9ef3972",
+          "identityVerified": true
+        }
+      ],
+      "checkpointReferences": [
+        {
+          "questKey": "quest-317",
+          "deadlineIndex": 0,
+          "field": "checkpointIds",
+          "checkpointId": "quest-315:0f5198204940bc0d5a891695b98a3808",
+          "nativeGuid": "0f5198204940bc0d5a891695b98a3808",
+          "nativeMatches": [
+            {
+              "class": "CJournalQuestObjective",
+              "file": "dlc\\ep1\\journal\\quests\\q602wedding.journal",
+              "index": 69
+            }
+          ],
+          "identityVerified": true,
+          "sourceIdentityStatus": "native objective identity matched",
+          "cutoffSemanticsVerified": false
+        }
+      ],
+      "hasCheckpointBoundary": true,
+      "unlessStarted": false,
+      "cutoffSemanticsVerified": false
+    },
+    {
+      "questKey": "quest-325",
+      "questName": "Kolekcjoner",
+      "deadlineIndex": 0,
+      "kind": "unavailable",
+      "sourceUrl": "https://witcher.fandom.com/wiki/Open_Sesame%21_%28Hearts_of_Stone%29",
+      "boundaryState": "completion/step-based default",
+      "questReferences": [
+        {
+          "questKey": "quest-320",
+          "nativeGuid": "b554fbe941969ab77123a48a258002c0",
+          "identityVerified": true
+        }
+      ],
+      "checkpointReferences": [
+        {
+          "questKey": "quest-325",
+          "deadlineIndex": 0,
+          "field": "checkpointIds",
+          "checkpointId": "quest-320:7881dea34c21ecd00094f98d59db5239",
+          "nativeGuid": "7881dea34c21ecd00094f98d59db5239",
+          "nativeMatches": [
+            {
+              "class": "CJournalQuestObjective",
+              "file": "dlc\\ep1\\journal\\quests\\q603bank.journal",
+              "index": 28
+            }
+          ],
+          "identityVerified": true,
+          "sourceIdentityStatus": "native objective identity matched",
+          "cutoffSemanticsVerified": false
+        }
+      ],
+      "hasCheckpointBoundary": true,
+      "unlessStarted": true,
+      "cutoffSemanticsVerified": false
+    },
+    {
+      "questKey": "quest-355",
+      "questName": "Mroczne dziedzictwo",
+      "deadlineIndex": 0,
+      "kind": "content",
+      "sourceUrl": "https://witcher.fandom.com/wiki/Open_Sesame%21_%28Hearts_of_Stone%29",
+      "boundaryState": "completion/step-based default",
+      "questReferences": [
+        {
+          "questKey": "quest-320",
+          "nativeGuid": "b554fbe941969ab77123a48a258002c0",
+          "identityVerified": true
+        }
+      ],
+      "checkpointReferences": [
+        {
+          "questKey": "quest-355",
+          "deadlineIndex": 0,
+          "field": "checkpointIds",
+          "checkpointId": "quest-320:7881dea34c21ecd00094f98d59db5239",
+          "nativeGuid": "7881dea34c21ecd00094f98d59db5239",
+          "nativeMatches": [
+            {
+              "class": "CJournalQuestObjective",
+              "file": "dlc\\ep1\\journal\\quests\\q603bank.journal",
+              "index": 28
+            }
+          ],
+          "identityVerified": true,
+          "sourceIdentityStatus": "native objective identity matched",
+          "cutoffSemanticsVerified": false
+        }
+      ],
+      "hasCheckpointBoundary": true,
+      "unlessStarted": true,
+      "cutoffSemanticsVerified": false
+    },
+    {
+      "questKey": "quest-133",
+      "questName": "Szemrane interesy",
+      "deadlineIndex": 0,
+      "kind": "unavailable",
+      "sourceUrl": "https://witcher.fandom.com/wiki/Flesh_for_Sale",
+      "boundaryState": "completion/step-based default",
+      "questReferences": [
+        {
+          "questKey": "quest-141",
+          "nativeGuid": "23ebf49c4cd2bfb5a2d8fb94b27040a6",
+          "identityVerified": true
+        }
+      ],
+      "checkpointReferences": [
+        {
+          "questKey": "quest-133",
+          "deadlineIndex": 0,
+          "field": "checkpointIds",
+          "checkpointId": "quest-141:4",
+          "nativeGuid": null,
+          "nativeMatches": [],
+          "identityVerified": false,
+          "sourceIdentityStatus": "authored step lacks native objective GUID",
+          "cutoffSemanticsVerified": false
+        }
+      ],
+      "hasCheckpointBoundary": true,
+      "unlessStarted": false,
+      "cutoffSemanticsVerified": false
+    },
+    {
+      "questKey": "quest-141",
+      "questName": "Po nitce do kłębka",
+      "deadlineIndex": 0,
+      "kind": "fail",
+      "sourceUrl": "https://witcher.fandom.com/wiki/Ugly_Baby",
+      "boundaryState": "completion/step-based default",
+      "questReferences": [
+        {
+          "questKey": "quest-229",
+          "nativeGuid": "ca9f7d30404727defa4173b3c7766a6a",
+          "identityVerified": true
+        }
+      ],
+      "checkpointReferences": [
+        {
+          "questKey": "quest-141",
+          "deadlineIndex": 0,
+          "field": "checkpointIds",
+          "checkpointId": "quest-229:5f4457a24f5b8ebe392cdc82e2c32138",
+          "nativeGuid": "5f4457a24f5b8ebe392cdc82e2c32138",
+          "nativeMatches": [
+            {
+              "class": "CJournalQuestObjective",
+              "file": "gameplay\\journal\\quests\\q401_konsylium.journal",
+              "index": 19
+            }
+          ],
+          "identityVerified": true,
+          "sourceIdentityStatus": "native objective identity matched",
+          "cutoffSemanticsVerified": false
+        },
+        {
+          "questKey": "quest-141",
+          "deadlineIndex": 0,
+          "field": "checkpointIds",
+          "checkpointId": "quest-229:ac561d6945c12dd7fd64d6bc73e4f0f1",
+          "nativeGuid": "ac561d6945c12dd7fd64d6bc73e4f0f1",
+          "nativeMatches": [
+            {
+              "class": "CJournalQuestObjective",
+              "file": "gameplay\\journal\\quests\\q401_konsylium.journal",
+              "index": 23
+            }
+          ],
+          "identityVerified": true,
+          "sourceIdentityStatus": "native objective identity matched",
+          "cutoffSemanticsVerified": false
+        }
+      ],
+      "hasCheckpointBoundary": true,
+      "unlessStarted": false,
+      "cutoffSemanticsVerified": false
+    },
+    {
+      "questKey": "quest-184",
+      "questName": "Obcy w obcym kraju",
+      "deadlineIndex": 0,
+      "kind": "fail",
+      "sourceUrl": "https://www.neoseeker.com/the-witcher-3-wild-hunt/Kings_Gambit",
+      "boundaryState": "started",
+      "questReferences": [
+        {
+          "questKey": "quest-219",
+          "nativeGuid": "b5130ae1468a21710b7bd3b03fbe5499",
+          "identityVerified": true
+        }
+      ],
+      "checkpointReferences": [
+        {
+          "questKey": "quest-184",
+          "deadlineIndex": 0,
+          "field": "checkpointIds",
+          "checkpointId": "quest-219:dd8dd9bb495fa8ee51fe75af685a41c9",
+          "nativeGuid": "dd8dd9bb495fa8ee51fe75af685a41c9",
+          "nativeMatches": [
+            {
+              "class": "CJournalQuestObjective",
+              "file": "gameplay\\journal\\quests\\q206berserkers.journal",
+              "index": 4
+            }
+          ],
+          "identityVerified": true,
+          "sourceIdentityStatus": "native objective identity matched",
+          "cutoffSemanticsVerified": false
+        },
+        {
+          "questKey": "quest-184",
+          "deadlineIndex": 0,
+          "field": "checkpointIds",
+          "checkpointId": "quest-219:0238f17f4bf81f5de85283acba6e330e",
+          "nativeGuid": "0238f17f4bf81f5de85283acba6e330e",
+          "nativeMatches": [
+            {
+              "class": "CJournalQuestObjective",
+              "file": "gameplay\\journal\\quests\\q206berserkers.journal",
+              "index": 6
+            }
+          ],
+          "identityVerified": true,
+          "sourceIdentityStatus": "native objective identity matched",
+          "cutoffSemanticsVerified": false
+        },
+        {
+          "questKey": "quest-184",
+          "deadlineIndex": 0,
+          "field": "checkpointIds",
+          "checkpointId": "quest-219:54f011fc406c0f27583d46ad64761567",
+          "nativeGuid": "54f011fc406c0f27583d46ad64761567",
+          "nativeMatches": [
+            {
+              "class": "CJournalQuestObjective",
+              "file": "gameplay\\journal\\quests\\q206berserkers.journal",
+              "index": 10
+            }
+          ],
+          "identityVerified": true,
+          "sourceIdentityStatus": "native objective identity matched",
+          "cutoffSemanticsVerified": false
+        },
+        {
+          "questKey": "quest-184",
+          "deadlineIndex": 0,
+          "field": "checkpointIds",
+          "checkpointId": "quest-219:2af61ba9499d39024e0f93b2249023ae",
+          "nativeGuid": "2af61ba9499d39024e0f93b2249023ae",
+          "nativeMatches": [
+            {
+              "class": "CJournalQuestObjective",
+              "file": "gameplay\\journal\\quests\\q206berserkers.journal",
+              "index": 12
+            }
+          ],
+          "identityVerified": true,
+          "sourceIdentityStatus": "native objective identity matched",
+          "cutoffSemanticsVerified": false
+        },
+        {
+          "questKey": "quest-184",
+          "deadlineIndex": 0,
+          "field": "checkpointIds",
+          "checkpointId": "quest-219:6ed441654653682fb3dcfcba08d72c72",
+          "nativeGuid": "6ed441654653682fb3dcfcba08d72c72",
+          "nativeMatches": [
+            {
+              "class": "CJournalQuestObjective",
+              "file": "gameplay\\journal\\quests\\q206berserkers.journal",
+              "index": 14
+            }
+          ],
+          "identityVerified": true,
+          "sourceIdentityStatus": "native objective identity matched",
+          "cutoffSemanticsVerified": false
+        },
+        {
+          "questKey": "quest-184",
+          "deadlineIndex": 0,
+          "field": "checkpointIds",
+          "checkpointId": "quest-219:7502bf5c4d55ba4136110f871aab851e",
+          "nativeGuid": "7502bf5c4d55ba4136110f871aab851e",
+          "nativeMatches": [
+            {
+              "class": "CJournalQuestObjective",
+              "file": "gameplay\\journal\\quests\\q206berserkers.journal",
+              "index": 19
+            }
+          ],
+          "identityVerified": true,
+          "sourceIdentityStatus": "native objective identity matched",
+          "cutoffSemanticsVerified": false
+        },
+        {
+          "questKey": "quest-184",
+          "deadlineIndex": 0,
+          "field": "checkpointIds",
+          "checkpointId": "quest-219:31069aaf47aebcb32a5df2b7fb82ea34",
+          "nativeGuid": "31069aaf47aebcb32a5df2b7fb82ea34",
+          "nativeMatches": [
+            {
+              "class": "CJournalQuestObjective",
+              "file": "gameplay\\journal\\quests\\q206berserkers.journal",
+              "index": 21
+            }
+          ],
+          "identityVerified": true,
+          "sourceIdentityStatus": "native objective identity matched",
+          "cutoffSemanticsVerified": false
+        },
+        {
+          "questKey": "quest-184",
+          "deadlineIndex": 0,
+          "field": "checkpointIds",
+          "checkpointId": "quest-219:776589964659b15b214d19a1b7b00b12",
+          "nativeGuid": "776589964659b15b214d19a1b7b00b12",
+          "nativeMatches": [
+            {
+              "class": "CJournalQuestObjective",
+              "file": "gameplay\\journal\\quests\\q206berserkers.journal",
+              "index": 42
+            }
+          ],
+          "identityVerified": true,
+          "sourceIdentityStatus": "native objective identity matched",
+          "cutoffSemanticsVerified": false
+        },
+        {
+          "questKey": "quest-184",
+          "deadlineIndex": 0,
+          "field": "checkpointIds",
+          "checkpointId": "quest-219:fd68afe241778a539d734da29f6ff10c",
+          "nativeGuid": "fd68afe241778a539d734da29f6ff10c",
+          "nativeMatches": [
+            {
+              "class": "CJournalQuestObjective",
+              "file": "gameplay\\journal\\quests\\q206berserkers.journal",
+              "index": 44
+            }
+          ],
+          "identityVerified": true,
+          "sourceIdentityStatus": "native objective identity matched",
+          "cutoffSemanticsVerified": false
+        },
+        {
+          "questKey": "quest-184",
+          "deadlineIndex": 0,
+          "field": "checkpointIds",
+          "checkpointId": "quest-219:c09b799c4e4821107dc0c19fef59a86a",
+          "nativeGuid": "c09b799c4e4821107dc0c19fef59a86a",
+          "nativeMatches": [
+            {
+              "class": "CJournalQuestObjective",
+              "file": "gameplay\\journal\\quests\\q206berserkers.journal",
+              "index": 47
+            }
+          ],
+          "identityVerified": true,
+          "sourceIdentityStatus": "native objective identity matched",
+          "cutoffSemanticsVerified": false
+        },
+        {
+          "questKey": "quest-184",
+          "deadlineIndex": 0,
+          "field": "checkpointIds",
+          "checkpointId": "quest-219:38a378864142bd525af09aa3fd8e34df",
+          "nativeGuid": "38a378864142bd525af09aa3fd8e34df",
+          "nativeMatches": [
+            {
+              "class": "CJournalQuestObjective",
+              "file": "gameplay\\journal\\quests\\q206berserkers.journal",
+              "index": 51
+            }
+          ],
+          "identityVerified": true,
+          "sourceIdentityStatus": "native objective identity matched",
+          "cutoffSemanticsVerified": false
+        },
+        {
+          "questKey": "quest-184",
+          "deadlineIndex": 0,
+          "field": "checkpointIds",
+          "checkpointId": "quest-219:066f6d2348824b21f50237bcd329119c",
+          "nativeGuid": "066f6d2348824b21f50237bcd329119c",
+          "nativeMatches": [
+            {
+              "class": "CJournalQuestObjective",
+              "file": "gameplay\\journal\\quests\\q206berserkers.journal",
+              "index": 53
+            }
+          ],
+          "identityVerified": true,
+          "sourceIdentityStatus": "native objective identity matched",
+          "cutoffSemanticsVerified": false
+        },
+        {
+          "questKey": "quest-184",
+          "deadlineIndex": 0,
+          "field": "checkpointIds",
+          "checkpointId": "quest-219:5fb4be194d9476463aa46185acaac77f",
+          "nativeGuid": "5fb4be194d9476463aa46185acaac77f",
+          "nativeMatches": [
+            {
+              "class": "CJournalQuestObjective",
+              "file": "gameplay\\journal\\quests\\q206berserkers.journal",
+              "index": 55
+            }
+          ],
+          "identityVerified": true,
+          "sourceIdentityStatus": "native objective identity matched",
+          "cutoffSemanticsVerified": false
+        },
+        {
+          "questKey": "quest-184",
+          "deadlineIndex": 0,
+          "field": "checkpointIds",
+          "checkpointId": "quest-219:a7ce2a294e0bd1c7efbb0aa6196f7f95",
+          "nativeGuid": "a7ce2a294e0bd1c7efbb0aa6196f7f95",
+          "nativeMatches": [
+            {
+              "class": "CJournalQuestObjective",
+              "file": "gameplay\\journal\\quests\\q206berserkers.journal",
+              "index": 62
+            }
+          ],
+          "identityVerified": true,
+          "sourceIdentityStatus": "native objective identity matched",
+          "cutoffSemanticsVerified": false
+        },
+        {
+          "questKey": "quest-184",
+          "deadlineIndex": 0,
+          "field": "checkpointIds",
+          "checkpointId": "quest-219:0d16d9a44b0777d722766f871cdd2db6",
+          "nativeGuid": "0d16d9a44b0777d722766f871cdd2db6",
+          "nativeMatches": [
+            {
+              "class": "CJournalQuestObjective",
+              "file": "gameplay\\journal\\quests\\q206berserkers.journal",
+              "index": 64
+            }
+          ],
+          "identityVerified": true,
+          "sourceIdentityStatus": "native objective identity matched",
+          "cutoffSemanticsVerified": false
+        },
+        {
+          "questKey": "quest-184",
+          "deadlineIndex": 0,
+          "field": "checkpointIds",
+          "checkpointId": "quest-219:eecd7a7b44de4b18ff1cb0a8a65a94af",
+          "nativeGuid": "eecd7a7b44de4b18ff1cb0a8a65a94af",
+          "nativeMatches": [
+            {
+              "class": "CJournalQuestObjective",
+              "file": "gameplay\\journal\\quests\\q206berserkers.journal",
+              "index": 66
+            }
+          ],
+          "identityVerified": true,
+          "sourceIdentityStatus": "native objective identity matched",
+          "cutoffSemanticsVerified": false
+        },
+        {
+          "questKey": "quest-184",
+          "deadlineIndex": 0,
+          "field": "checkpointIds",
+          "checkpointId": "quest-219:27ff34674f0d76331b535ca9a0e27748",
+          "nativeGuid": "27ff34674f0d76331b535ca9a0e27748",
+          "nativeMatches": [
+            {
+              "class": "CJournalQuestObjective",
+              "file": "gameplay\\journal\\quests\\q206berserkers.journal",
+              "index": 69
+            }
+          ],
+          "identityVerified": true,
+          "sourceIdentityStatus": "native objective identity matched",
+          "cutoffSemanticsVerified": false
+        },
+        {
+          "questKey": "quest-184",
+          "deadlineIndex": 0,
+          "field": "checkpointIds",
+          "checkpointId": "quest-219:bb7b261f4e2384fd17f5fb8b95ae5dcf",
+          "nativeGuid": "bb7b261f4e2384fd17f5fb8b95ae5dcf",
+          "nativeMatches": [
+            {
+              "class": "CJournalQuestObjective",
+              "file": "gameplay\\journal\\quests\\q206berserkers.journal",
+              "index": 71
+            }
+          ],
+          "identityVerified": true,
+          "sourceIdentityStatus": "native objective identity matched",
+          "cutoffSemanticsVerified": false
+        },
+        {
+          "questKey": "quest-184",
+          "deadlineIndex": 0,
+          "field": "checkpointIds",
+          "checkpointId": "quest-219:7675c5c44706b90685f2858317a95bb1",
+          "nativeGuid": "7675c5c44706b90685f2858317a95bb1",
+          "nativeMatches": [
+            {
+              "class": "CJournalQuestObjective",
+              "file": "gameplay\\journal\\quests\\q206berserkers.journal",
+              "index": 74
+            }
+          ],
+          "identityVerified": true,
+          "sourceIdentityStatus": "native objective identity matched",
+          "cutoffSemanticsVerified": false
+        },
+        {
+          "questKey": "quest-184",
+          "deadlineIndex": 0,
+          "field": "checkpointIds",
+          "checkpointId": "quest-219:2fe5809d43719627faa055910f82383f",
+          "nativeGuid": "2fe5809d43719627faa055910f82383f",
+          "nativeMatches": [
+            {
+              "class": "CJournalQuestObjective",
+              "file": "gameplay\\journal\\quests\\q206berserkers.journal",
+              "index": 104
+            }
+          ],
+          "identityVerified": true,
+          "sourceIdentityStatus": "native objective identity matched",
+          "cutoffSemanticsVerified": false
+        },
+        {
+          "questKey": "quest-184",
+          "deadlineIndex": 0,
+          "field": "checkpointIds",
+          "checkpointId": "quest-219:4e5dae6f4d556ef5f470a1a2df00b72d",
+          "nativeGuid": "4e5dae6f4d556ef5f470a1a2df00b72d",
+          "nativeMatches": [
+            {
+              "class": "CJournalQuestObjective",
+              "file": "gameplay\\journal\\quests\\q206berserkers.journal",
+              "index": 106
+            }
+          ],
+          "identityVerified": true,
+          "sourceIdentityStatus": "native objective identity matched",
+          "cutoffSemanticsVerified": false
+        },
+        {
+          "questKey": "quest-184",
+          "deadlineIndex": 0,
+          "field": "checkpointIds",
+          "checkpointId": "quest-219:94f304534cc5fd23b9d83198a4f33c03",
+          "nativeGuid": "94f304534cc5fd23b9d83198a4f33c03",
+          "nativeMatches": [
+            {
+              "class": "CJournalQuestObjective",
+              "file": "gameplay\\journal\\quests\\q206berserkers.journal",
+              "index": 108
+            }
+          ],
+          "identityVerified": true,
+          "sourceIdentityStatus": "native objective identity matched",
+          "cutoffSemanticsVerified": false
+        },
+        {
+          "questKey": "quest-184",
+          "deadlineIndex": 0,
+          "field": "checkpointIds",
+          "checkpointId": "quest-219:abbd208e478cf4bd76ba1d8e43b25c5c",
+          "nativeGuid": "abbd208e478cf4bd76ba1d8e43b25c5c",
+          "nativeMatches": [
+            {
+              "class": "CJournalQuestObjective",
+              "file": "gameplay\\journal\\quests\\q206berserkers.journal",
+              "index": 110
+            }
+          ],
+          "identityVerified": true,
+          "sourceIdentityStatus": "native objective identity matched",
+          "cutoffSemanticsVerified": false
+        },
+        {
+          "questKey": "quest-184",
+          "deadlineIndex": 0,
+          "field": "checkpointIds",
+          "checkpointId": "quest-219:442a311d431263b08d1c31961f36d60f",
+          "nativeGuid": "442a311d431263b08d1c31961f36d60f",
+          "nativeMatches": [
+            {
+              "class": "CJournalQuestObjective",
+              "file": "gameplay\\journal\\quests\\q206berserkers.journal",
+              "index": 112
+            }
+          ],
+          "identityVerified": true,
+          "sourceIdentityStatus": "native objective identity matched",
+          "cutoffSemanticsVerified": false
+        },
+        {
+          "questKey": "quest-184",
+          "deadlineIndex": 0,
+          "field": "checkpointIds",
+          "checkpointId": "quest-219:883c934e40f37d1be8fbabbd6dbbf4e4",
+          "nativeGuid": "883c934e40f37d1be8fbabbd6dbbf4e4",
+          "nativeMatches": [
+            {
+              "class": "CJournalQuestObjective",
+              "file": "gameplay\\journal\\quests\\q206berserkers.journal",
+              "index": 115
+            }
+          ],
+          "identityVerified": true,
+          "sourceIdentityStatus": "native objective identity matched",
+          "cutoffSemanticsVerified": false
+        },
+        {
+          "questKey": "quest-184",
+          "deadlineIndex": 0,
+          "field": "checkpointIds",
+          "checkpointId": "quest-219:7f88ad1e4883ca04b23b18ba3ccf2686",
+          "nativeGuid": "7f88ad1e4883ca04b23b18ba3ccf2686",
+          "nativeMatches": [
+            {
+              "class": "CJournalQuestObjective",
+              "file": "gameplay\\journal\\quests\\q206berserkers.journal",
+              "index": 118
+            }
+          ],
+          "identityVerified": true,
+          "sourceIdentityStatus": "native objective identity matched",
+          "cutoffSemanticsVerified": false
+        },
+        {
+          "questKey": "quest-184",
+          "deadlineIndex": 0,
+          "field": "checkpointIds",
+          "checkpointId": "quest-219:df569958479c137b0c7de7b4ea4fd2c6",
+          "nativeGuid": "df569958479c137b0c7de7b4ea4fd2c6",
+          "nativeMatches": [
+            {
+              "class": "CJournalQuestObjective",
+              "file": "gameplay\\journal\\quests\\q206berserkers.journal",
+              "index": 121
+            }
+          ],
+          "identityVerified": true,
+          "sourceIdentityStatus": "native objective identity matched",
+          "cutoffSemanticsVerified": false
+        },
+        {
+          "questKey": "quest-184",
+          "deadlineIndex": 0,
+          "field": "checkpointIds",
+          "checkpointId": "quest-219:10a804a6444e6b7ec758aeac19701f55",
+          "nativeGuid": "10a804a6444e6b7ec758aeac19701f55",
+          "nativeMatches": [
+            {
+              "class": "CJournalQuestObjective",
+              "file": "gameplay\\journal\\quests\\q206berserkers.journal",
+              "index": 124
+            }
+          ],
+          "identityVerified": true,
+          "sourceIdentityStatus": "native objective identity matched",
+          "cutoffSemanticsVerified": false
+        },
+        {
+          "questKey": "quest-184",
+          "deadlineIndex": 0,
+          "field": "checkpointIds",
+          "checkpointId": "quest-219:ea6aee0743d060a2a095a5a44dafaadd",
+          "nativeGuid": "ea6aee0743d060a2a095a5a44dafaadd",
+          "nativeMatches": [
+            {
+              "class": "CJournalQuestObjective",
+              "file": "gameplay\\journal\\quests\\q206berserkers.journal",
+              "index": 126
+            }
+          ],
+          "identityVerified": true,
+          "sourceIdentityStatus": "native objective identity matched",
+          "cutoffSemanticsVerified": false
+        },
+        {
+          "questKey": "quest-184",
+          "deadlineIndex": 0,
+          "field": "checkpointIds",
+          "checkpointId": "quest-219:83201bcd4015a156b9a6aaa742f9f9d2",
+          "nativeGuid": "83201bcd4015a156b9a6aaa742f9f9d2",
+          "nativeMatches": [
+            {
+              "class": "CJournalQuestObjective",
+              "file": "gameplay\\journal\\quests\\q206berserkers.journal",
+              "index": 129
+            }
+          ],
+          "identityVerified": true,
+          "sourceIdentityStatus": "native objective identity matched",
+          "cutoffSemanticsVerified": false
+        },
+        {
+          "questKey": "quest-184",
+          "deadlineIndex": 0,
+          "field": "checkpointIds",
+          "checkpointId": "quest-219:70202ce741de3284556093b58c7dafa1",
+          "nativeGuid": "70202ce741de3284556093b58c7dafa1",
+          "nativeMatches": [
+            {
+              "class": "CJournalQuestObjective",
+              "file": "gameplay\\journal\\quests\\q206berserkers.journal",
+              "index": 131
+            }
+          ],
+          "identityVerified": true,
+          "sourceIdentityStatus": "native objective identity matched",
+          "cutoffSemanticsVerified": false
+        },
+        {
+          "questKey": "quest-184",
+          "deadlineIndex": 0,
+          "field": "checkpointIds",
+          "checkpointId": "quest-219:8a663ea04d146746be1a6c9f0e2347e9",
+          "nativeGuid": "8a663ea04d146746be1a6c9f0e2347e9",
+          "nativeMatches": [
+            {
+              "class": "CJournalQuestObjective",
+              "file": "gameplay\\journal\\quests\\q206berserkers.journal",
+              "index": 133
+            }
+          ],
+          "identityVerified": true,
+          "sourceIdentityStatus": "native objective identity matched",
+          "cutoffSemanticsVerified": false
+        },
+        {
+          "questKey": "quest-184",
+          "deadlineIndex": 0,
+          "field": "checkpointIds",
+          "checkpointId": "quest-219:990479a94c80818c9e7515b432ec81fb",
+          "nativeGuid": "990479a94c80818c9e7515b432ec81fb",
+          "nativeMatches": [
+            {
+              "class": "CJournalQuestObjective",
+              "file": "gameplay\\journal\\quests\\q206berserkers.journal",
+              "index": 136
+            }
+          ],
+          "identityVerified": true,
+          "sourceIdentityStatus": "native objective identity matched",
+          "cutoffSemanticsVerified": false
+        },
+        {
+          "questKey": "quest-184",
+          "deadlineIndex": 0,
+          "field": "checkpointIds",
+          "checkpointId": "quest-219:5b2faa3f479e79663942f0b3e3d27eae",
+          "nativeGuid": "5b2faa3f479e79663942f0b3e3d27eae",
+          "nativeMatches": [
+            {
+              "class": "CJournalQuestObjective",
+              "file": "gameplay\\journal\\quests\\q206berserkers.journal",
+              "index": 137
+            }
+          ],
+          "identityVerified": true,
+          "sourceIdentityStatus": "native objective identity matched",
+          "cutoffSemanticsVerified": false
+        },
+        {
+          "questKey": "quest-184",
+          "deadlineIndex": 0,
+          "field": "checkpointIds",
+          "checkpointId": "quest-219:04115df34ed50e14510162a9d7cbf06c",
+          "nativeGuid": "04115df34ed50e14510162a9d7cbf06c",
+          "nativeMatches": [
+            {
+              "class": "CJournalQuestObjective",
+              "file": "gameplay\\journal\\quests\\q206berserkers.journal",
+              "index": 139
+            }
+          ],
+          "identityVerified": true,
+          "sourceIdentityStatus": "native objective identity matched",
+          "cutoffSemanticsVerified": false
+        },
+        {
+          "questKey": "quest-184",
+          "deadlineIndex": 0,
+          "field": "checkpointIds",
+          "checkpointId": "quest-219:59ab5a2a4779c6325824dcbd9c348bc6",
+          "nativeGuid": "59ab5a2a4779c6325824dcbd9c348bc6",
+          "nativeMatches": [
+            {
+              "class": "CJournalQuestObjective",
+              "file": "gameplay\\journal\\quests\\q206berserkers.journal",
+              "index": 141
+            }
+          ],
+          "identityVerified": true,
+          "sourceIdentityStatus": "native objective identity matched",
+          "cutoffSemanticsVerified": false
+        },
+        {
+          "questKey": "quest-184",
+          "deadlineIndex": 0,
+          "field": "checkpointIds",
+          "checkpointId": "quest-219:85dbfba048e6ed9d4959039ef1571c2f",
+          "nativeGuid": "85dbfba048e6ed9d4959039ef1571c2f",
+          "nativeMatches": [
+            {
+              "class": "CJournalQuestObjective",
+              "file": "gameplay\\journal\\quests\\q206berserkers.journal",
+              "index": 143
+            }
+          ],
+          "identityVerified": true,
+          "sourceIdentityStatus": "native objective identity matched",
+          "cutoffSemanticsVerified": false
+        },
+        {
+          "questKey": "quest-184",
+          "deadlineIndex": 0,
+          "field": "checkpointIds",
+          "checkpointId": "quest-219:1d7d77964d94dae46bc6be8ea25149e0",
+          "nativeGuid": "1d7d77964d94dae46bc6be8ea25149e0",
+          "nativeMatches": [
+            {
+              "class": "CJournalQuestObjective",
+              "file": "gameplay\\journal\\quests\\q206berserkers.journal",
+              "index": 145
+            }
+          ],
+          "identityVerified": true,
+          "sourceIdentityStatus": "native objective identity matched",
+          "cutoffSemanticsVerified": false
+        },
+        {
+          "questKey": "quest-184",
+          "deadlineIndex": 0,
+          "field": "checkpointIds",
+          "checkpointId": "quest-219:ebebb3614077da555c4b4c8d406bd85c",
+          "nativeGuid": "ebebb3614077da555c4b4c8d406bd85c",
+          "nativeMatches": [
+            {
+              "class": "CJournalQuestObjective",
+              "file": "gameplay\\journal\\quests\\q206berserkers.journal",
+              "index": 148
+            }
+          ],
+          "identityVerified": true,
+          "sourceIdentityStatus": "native objective identity matched",
+          "cutoffSemanticsVerified": false
+        },
+        {
+          "questKey": "quest-184",
+          "deadlineIndex": 0,
+          "field": "checkpointIds",
+          "checkpointId": "quest-219:9290c013492bab2cf6f58a893f0ba5d9",
+          "nativeGuid": "9290c013492bab2cf6f58a893f0ba5d9",
+          "nativeMatches": [
+            {
+              "class": "CJournalQuestObjective",
+              "file": "gameplay\\journal\\quests\\q206berserkers.journal",
+              "index": 150
+            }
+          ],
+          "identityVerified": true,
+          "sourceIdentityStatus": "native objective identity matched",
+          "cutoffSemanticsVerified": false
+        },
+        {
+          "questKey": "quest-184",
+          "deadlineIndex": 0,
+          "field": "checkpointIds",
+          "checkpointId": "quest-219:4839617646428188002415bf64f7f6e2",
+          "nativeGuid": "4839617646428188002415bf64f7f6e2",
+          "nativeMatches": [
+            {
+              "class": "CJournalQuestObjective",
+              "file": "gameplay\\journal\\quests\\q206berserkers.journal",
+              "index": 156
+            }
+          ],
+          "identityVerified": true,
+          "sourceIdentityStatus": "native objective identity matched",
+          "cutoffSemanticsVerified": false
+        }
+      ],
+      "hasCheckpointBoundary": true,
+      "unlessStarted": false,
+      "cutoffSemanticsVerified": false
+    },
+    {
+      "questKey": "quest-183",
+      "questName": "Jaskinia Snów",
+      "deadlineIndex": 0,
+      "kind": "fail",
+      "sourceUrl": "https://witcher.fandom.com/wiki/The_Cave_of_Dreams",
+      "boundaryState": "started",
+      "questReferences": [
+        {
+          "questKey": "quest-219",
+          "nativeGuid": "b5130ae1468a21710b7bd3b03fbe5499",
+          "identityVerified": true
+        }
+      ],
+      "checkpointReferences": [
+        {
+          "questKey": "quest-183",
+          "deadlineIndex": 0,
+          "field": "checkpointIds",
+          "checkpointId": "quest-219:dd8dd9bb495fa8ee51fe75af685a41c9",
+          "nativeGuid": "dd8dd9bb495fa8ee51fe75af685a41c9",
+          "nativeMatches": [
+            {
+              "class": "CJournalQuestObjective",
+              "file": "gameplay\\journal\\quests\\q206berserkers.journal",
+              "index": 4
+            }
+          ],
+          "identityVerified": true,
+          "sourceIdentityStatus": "native objective identity matched",
+          "cutoffSemanticsVerified": false
+        },
+        {
+          "questKey": "quest-183",
+          "deadlineIndex": 0,
+          "field": "checkpointIds",
+          "checkpointId": "quest-219:0238f17f4bf81f5de85283acba6e330e",
+          "nativeGuid": "0238f17f4bf81f5de85283acba6e330e",
+          "nativeMatches": [
+            {
+              "class": "CJournalQuestObjective",
+              "file": "gameplay\\journal\\quests\\q206berserkers.journal",
+              "index": 6
+            }
+          ],
+          "identityVerified": true,
+          "sourceIdentityStatus": "native objective identity matched",
+          "cutoffSemanticsVerified": false
+        },
+        {
+          "questKey": "quest-183",
+          "deadlineIndex": 0,
+          "field": "checkpointIds",
+          "checkpointId": "quest-219:54f011fc406c0f27583d46ad64761567",
+          "nativeGuid": "54f011fc406c0f27583d46ad64761567",
+          "nativeMatches": [
+            {
+              "class": "CJournalQuestObjective",
+              "file": "gameplay\\journal\\quests\\q206berserkers.journal",
+              "index": 10
+            }
+          ],
+          "identityVerified": true,
+          "sourceIdentityStatus": "native objective identity matched",
+          "cutoffSemanticsVerified": false
+        },
+        {
+          "questKey": "quest-183",
+          "deadlineIndex": 0,
+          "field": "checkpointIds",
+          "checkpointId": "quest-219:2af61ba9499d39024e0f93b2249023ae",
+          "nativeGuid": "2af61ba9499d39024e0f93b2249023ae",
+          "nativeMatches": [
+            {
+              "class": "CJournalQuestObjective",
+              "file": "gameplay\\journal\\quests\\q206berserkers.journal",
+              "index": 12
+            }
+          ],
+          "identityVerified": true,
+          "sourceIdentityStatus": "native objective identity matched",
+          "cutoffSemanticsVerified": false
+        },
+        {
+          "questKey": "quest-183",
+          "deadlineIndex": 0,
+          "field": "checkpointIds",
+          "checkpointId": "quest-219:6ed441654653682fb3dcfcba08d72c72",
+          "nativeGuid": "6ed441654653682fb3dcfcba08d72c72",
+          "nativeMatches": [
+            {
+              "class": "CJournalQuestObjective",
+              "file": "gameplay\\journal\\quests\\q206berserkers.journal",
+              "index": 14
+            }
+          ],
+          "identityVerified": true,
+          "sourceIdentityStatus": "native objective identity matched",
+          "cutoffSemanticsVerified": false
+        },
+        {
+          "questKey": "quest-183",
+          "deadlineIndex": 0,
+          "field": "checkpointIds",
+          "checkpointId": "quest-219:7502bf5c4d55ba4136110f871aab851e",
+          "nativeGuid": "7502bf5c4d55ba4136110f871aab851e",
+          "nativeMatches": [
+            {
+              "class": "CJournalQuestObjective",
+              "file": "gameplay\\journal\\quests\\q206berserkers.journal",
+              "index": 19
+            }
+          ],
+          "identityVerified": true,
+          "sourceIdentityStatus": "native objective identity matched",
+          "cutoffSemanticsVerified": false
+        },
+        {
+          "questKey": "quest-183",
+          "deadlineIndex": 0,
+          "field": "checkpointIds",
+          "checkpointId": "quest-219:31069aaf47aebcb32a5df2b7fb82ea34",
+          "nativeGuid": "31069aaf47aebcb32a5df2b7fb82ea34",
+          "nativeMatches": [
+            {
+              "class": "CJournalQuestObjective",
+              "file": "gameplay\\journal\\quests\\q206berserkers.journal",
+              "index": 21
+            }
+          ],
+          "identityVerified": true,
+          "sourceIdentityStatus": "native objective identity matched",
+          "cutoffSemanticsVerified": false
+        },
+        {
+          "questKey": "quest-183",
+          "deadlineIndex": 0,
+          "field": "checkpointIds",
+          "checkpointId": "quest-219:776589964659b15b214d19a1b7b00b12",
+          "nativeGuid": "776589964659b15b214d19a1b7b00b12",
+          "nativeMatches": [
+            {
+              "class": "CJournalQuestObjective",
+              "file": "gameplay\\journal\\quests\\q206berserkers.journal",
+              "index": 42
+            }
+          ],
+          "identityVerified": true,
+          "sourceIdentityStatus": "native objective identity matched",
+          "cutoffSemanticsVerified": false
+        },
+        {
+          "questKey": "quest-183",
+          "deadlineIndex": 0,
+          "field": "checkpointIds",
+          "checkpointId": "quest-219:fd68afe241778a539d734da29f6ff10c",
+          "nativeGuid": "fd68afe241778a539d734da29f6ff10c",
+          "nativeMatches": [
+            {
+              "class": "CJournalQuestObjective",
+              "file": "gameplay\\journal\\quests\\q206berserkers.journal",
+              "index": 44
+            }
+          ],
+          "identityVerified": true,
+          "sourceIdentityStatus": "native objective identity matched",
+          "cutoffSemanticsVerified": false
+        },
+        {
+          "questKey": "quest-183",
+          "deadlineIndex": 0,
+          "field": "checkpointIds",
+          "checkpointId": "quest-219:c09b799c4e4821107dc0c19fef59a86a",
+          "nativeGuid": "c09b799c4e4821107dc0c19fef59a86a",
+          "nativeMatches": [
+            {
+              "class": "CJournalQuestObjective",
+              "file": "gameplay\\journal\\quests\\q206berserkers.journal",
+              "index": 47
+            }
+          ],
+          "identityVerified": true,
+          "sourceIdentityStatus": "native objective identity matched",
+          "cutoffSemanticsVerified": false
+        },
+        {
+          "questKey": "quest-183",
+          "deadlineIndex": 0,
+          "field": "checkpointIds",
+          "checkpointId": "quest-219:38a378864142bd525af09aa3fd8e34df",
+          "nativeGuid": "38a378864142bd525af09aa3fd8e34df",
+          "nativeMatches": [
+            {
+              "class": "CJournalQuestObjective",
+              "file": "gameplay\\journal\\quests\\q206berserkers.journal",
+              "index": 51
+            }
+          ],
+          "identityVerified": true,
+          "sourceIdentityStatus": "native objective identity matched",
+          "cutoffSemanticsVerified": false
+        },
+        {
+          "questKey": "quest-183",
+          "deadlineIndex": 0,
+          "field": "checkpointIds",
+          "checkpointId": "quest-219:066f6d2348824b21f50237bcd329119c",
+          "nativeGuid": "066f6d2348824b21f50237bcd329119c",
+          "nativeMatches": [
+            {
+              "class": "CJournalQuestObjective",
+              "file": "gameplay\\journal\\quests\\q206berserkers.journal",
+              "index": 53
+            }
+          ],
+          "identityVerified": true,
+          "sourceIdentityStatus": "native objective identity matched",
+          "cutoffSemanticsVerified": false
+        },
+        {
+          "questKey": "quest-183",
+          "deadlineIndex": 0,
+          "field": "checkpointIds",
+          "checkpointId": "quest-219:5fb4be194d9476463aa46185acaac77f",
+          "nativeGuid": "5fb4be194d9476463aa46185acaac77f",
+          "nativeMatches": [
+            {
+              "class": "CJournalQuestObjective",
+              "file": "gameplay\\journal\\quests\\q206berserkers.journal",
+              "index": 55
+            }
+          ],
+          "identityVerified": true,
+          "sourceIdentityStatus": "native objective identity matched",
+          "cutoffSemanticsVerified": false
+        },
+        {
+          "questKey": "quest-183",
+          "deadlineIndex": 0,
+          "field": "checkpointIds",
+          "checkpointId": "quest-219:a7ce2a294e0bd1c7efbb0aa6196f7f95",
+          "nativeGuid": "a7ce2a294e0bd1c7efbb0aa6196f7f95",
+          "nativeMatches": [
+            {
+              "class": "CJournalQuestObjective",
+              "file": "gameplay\\journal\\quests\\q206berserkers.journal",
+              "index": 62
+            }
+          ],
+          "identityVerified": true,
+          "sourceIdentityStatus": "native objective identity matched",
+          "cutoffSemanticsVerified": false
+        },
+        {
+          "questKey": "quest-183",
+          "deadlineIndex": 0,
+          "field": "checkpointIds",
+          "checkpointId": "quest-219:0d16d9a44b0777d722766f871cdd2db6",
+          "nativeGuid": "0d16d9a44b0777d722766f871cdd2db6",
+          "nativeMatches": [
+            {
+              "class": "CJournalQuestObjective",
+              "file": "gameplay\\journal\\quests\\q206berserkers.journal",
+              "index": 64
+            }
+          ],
+          "identityVerified": true,
+          "sourceIdentityStatus": "native objective identity matched",
+          "cutoffSemanticsVerified": false
+        },
+        {
+          "questKey": "quest-183",
+          "deadlineIndex": 0,
+          "field": "checkpointIds",
+          "checkpointId": "quest-219:eecd7a7b44de4b18ff1cb0a8a65a94af",
+          "nativeGuid": "eecd7a7b44de4b18ff1cb0a8a65a94af",
+          "nativeMatches": [
+            {
+              "class": "CJournalQuestObjective",
+              "file": "gameplay\\journal\\quests\\q206berserkers.journal",
+              "index": 66
+            }
+          ],
+          "identityVerified": true,
+          "sourceIdentityStatus": "native objective identity matched",
+          "cutoffSemanticsVerified": false
+        },
+        {
+          "questKey": "quest-183",
+          "deadlineIndex": 0,
+          "field": "checkpointIds",
+          "checkpointId": "quest-219:27ff34674f0d76331b535ca9a0e27748",
+          "nativeGuid": "27ff34674f0d76331b535ca9a0e27748",
+          "nativeMatches": [
+            {
+              "class": "CJournalQuestObjective",
+              "file": "gameplay\\journal\\quests\\q206berserkers.journal",
+              "index": 69
+            }
+          ],
+          "identityVerified": true,
+          "sourceIdentityStatus": "native objective identity matched",
+          "cutoffSemanticsVerified": false
+        },
+        {
+          "questKey": "quest-183",
+          "deadlineIndex": 0,
+          "field": "checkpointIds",
+          "checkpointId": "quest-219:bb7b261f4e2384fd17f5fb8b95ae5dcf",
+          "nativeGuid": "bb7b261f4e2384fd17f5fb8b95ae5dcf",
+          "nativeMatches": [
+            {
+              "class": "CJournalQuestObjective",
+              "file": "gameplay\\journal\\quests\\q206berserkers.journal",
+              "index": 71
+            }
+          ],
+          "identityVerified": true,
+          "sourceIdentityStatus": "native objective identity matched",
+          "cutoffSemanticsVerified": false
+        },
+        {
+          "questKey": "quest-183",
+          "deadlineIndex": 0,
+          "field": "checkpointIds",
+          "checkpointId": "quest-219:7675c5c44706b90685f2858317a95bb1",
+          "nativeGuid": "7675c5c44706b90685f2858317a95bb1",
+          "nativeMatches": [
+            {
+              "class": "CJournalQuestObjective",
+              "file": "gameplay\\journal\\quests\\q206berserkers.journal",
+              "index": 74
+            }
+          ],
+          "identityVerified": true,
+          "sourceIdentityStatus": "native objective identity matched",
+          "cutoffSemanticsVerified": false
+        },
+        {
+          "questKey": "quest-183",
+          "deadlineIndex": 0,
+          "field": "checkpointIds",
+          "checkpointId": "quest-219:2fe5809d43719627faa055910f82383f",
+          "nativeGuid": "2fe5809d43719627faa055910f82383f",
+          "nativeMatches": [
+            {
+              "class": "CJournalQuestObjective",
+              "file": "gameplay\\journal\\quests\\q206berserkers.journal",
+              "index": 104
+            }
+          ],
+          "identityVerified": true,
+          "sourceIdentityStatus": "native objective identity matched",
+          "cutoffSemanticsVerified": false
+        },
+        {
+          "questKey": "quest-183",
+          "deadlineIndex": 0,
+          "field": "checkpointIds",
+          "checkpointId": "quest-219:4e5dae6f4d556ef5f470a1a2df00b72d",
+          "nativeGuid": "4e5dae6f4d556ef5f470a1a2df00b72d",
+          "nativeMatches": [
+            {
+              "class": "CJournalQuestObjective",
+              "file": "gameplay\\journal\\quests\\q206berserkers.journal",
+              "index": 106
+            }
+          ],
+          "identityVerified": true,
+          "sourceIdentityStatus": "native objective identity matched",
+          "cutoffSemanticsVerified": false
+        },
+        {
+          "questKey": "quest-183",
+          "deadlineIndex": 0,
+          "field": "checkpointIds",
+          "checkpointId": "quest-219:94f304534cc5fd23b9d83198a4f33c03",
+          "nativeGuid": "94f304534cc5fd23b9d83198a4f33c03",
+          "nativeMatches": [
+            {
+              "class": "CJournalQuestObjective",
+              "file": "gameplay\\journal\\quests\\q206berserkers.journal",
+              "index": 108
+            }
+          ],
+          "identityVerified": true,
+          "sourceIdentityStatus": "native objective identity matched",
+          "cutoffSemanticsVerified": false
+        },
+        {
+          "questKey": "quest-183",
+          "deadlineIndex": 0,
+          "field": "checkpointIds",
+          "checkpointId": "quest-219:abbd208e478cf4bd76ba1d8e43b25c5c",
+          "nativeGuid": "abbd208e478cf4bd76ba1d8e43b25c5c",
+          "nativeMatches": [
+            {
+              "class": "CJournalQuestObjective",
+              "file": "gameplay\\journal\\quests\\q206berserkers.journal",
+              "index": 110
+            }
+          ],
+          "identityVerified": true,
+          "sourceIdentityStatus": "native objective identity matched",
+          "cutoffSemanticsVerified": false
+        },
+        {
+          "questKey": "quest-183",
+          "deadlineIndex": 0,
+          "field": "checkpointIds",
+          "checkpointId": "quest-219:442a311d431263b08d1c31961f36d60f",
+          "nativeGuid": "442a311d431263b08d1c31961f36d60f",
+          "nativeMatches": [
+            {
+              "class": "CJournalQuestObjective",
+              "file": "gameplay\\journal\\quests\\q206berserkers.journal",
+              "index": 112
+            }
+          ],
+          "identityVerified": true,
+          "sourceIdentityStatus": "native objective identity matched",
+          "cutoffSemanticsVerified": false
+        },
+        {
+          "questKey": "quest-183",
+          "deadlineIndex": 0,
+          "field": "checkpointIds",
+          "checkpointId": "quest-219:883c934e40f37d1be8fbabbd6dbbf4e4",
+          "nativeGuid": "883c934e40f37d1be8fbabbd6dbbf4e4",
+          "nativeMatches": [
+            {
+              "class": "CJournalQuestObjective",
+              "file": "gameplay\\journal\\quests\\q206berserkers.journal",
+              "index": 115
+            }
+          ],
+          "identityVerified": true,
+          "sourceIdentityStatus": "native objective identity matched",
+          "cutoffSemanticsVerified": false
+        },
+        {
+          "questKey": "quest-183",
+          "deadlineIndex": 0,
+          "field": "checkpointIds",
+          "checkpointId": "quest-219:7f88ad1e4883ca04b23b18ba3ccf2686",
+          "nativeGuid": "7f88ad1e4883ca04b23b18ba3ccf2686",
+          "nativeMatches": [
+            {
+              "class": "CJournalQuestObjective",
+              "file": "gameplay\\journal\\quests\\q206berserkers.journal",
+              "index": 118
+            }
+          ],
+          "identityVerified": true,
+          "sourceIdentityStatus": "native objective identity matched",
+          "cutoffSemanticsVerified": false
+        },
+        {
+          "questKey": "quest-183",
+          "deadlineIndex": 0,
+          "field": "checkpointIds",
+          "checkpointId": "quest-219:df569958479c137b0c7de7b4ea4fd2c6",
+          "nativeGuid": "df569958479c137b0c7de7b4ea4fd2c6",
+          "nativeMatches": [
+            {
+              "class": "CJournalQuestObjective",
+              "file": "gameplay\\journal\\quests\\q206berserkers.journal",
+              "index": 121
+            }
+          ],
+          "identityVerified": true,
+          "sourceIdentityStatus": "native objective identity matched",
+          "cutoffSemanticsVerified": false
+        },
+        {
+          "questKey": "quest-183",
+          "deadlineIndex": 0,
+          "field": "checkpointIds",
+          "checkpointId": "quest-219:10a804a6444e6b7ec758aeac19701f55",
+          "nativeGuid": "10a804a6444e6b7ec758aeac19701f55",
+          "nativeMatches": [
+            {
+              "class": "CJournalQuestObjective",
+              "file": "gameplay\\journal\\quests\\q206berserkers.journal",
+              "index": 124
+            }
+          ],
+          "identityVerified": true,
+          "sourceIdentityStatus": "native objective identity matched",
+          "cutoffSemanticsVerified": false
+        },
+        {
+          "questKey": "quest-183",
+          "deadlineIndex": 0,
+          "field": "checkpointIds",
+          "checkpointId": "quest-219:ea6aee0743d060a2a095a5a44dafaadd",
+          "nativeGuid": "ea6aee0743d060a2a095a5a44dafaadd",
+          "nativeMatches": [
+            {
+              "class": "CJournalQuestObjective",
+              "file": "gameplay\\journal\\quests\\q206berserkers.journal",
+              "index": 126
+            }
+          ],
+          "identityVerified": true,
+          "sourceIdentityStatus": "native objective identity matched",
+          "cutoffSemanticsVerified": false
+        },
+        {
+          "questKey": "quest-183",
+          "deadlineIndex": 0,
+          "field": "checkpointIds",
+          "checkpointId": "quest-219:83201bcd4015a156b9a6aaa742f9f9d2",
+          "nativeGuid": "83201bcd4015a156b9a6aaa742f9f9d2",
+          "nativeMatches": [
+            {
+              "class": "CJournalQuestObjective",
+              "file": "gameplay\\journal\\quests\\q206berserkers.journal",
+              "index": 129
+            }
+          ],
+          "identityVerified": true,
+          "sourceIdentityStatus": "native objective identity matched",
+          "cutoffSemanticsVerified": false
+        },
+        {
+          "questKey": "quest-183",
+          "deadlineIndex": 0,
+          "field": "checkpointIds",
+          "checkpointId": "quest-219:70202ce741de3284556093b58c7dafa1",
+          "nativeGuid": "70202ce741de3284556093b58c7dafa1",
+          "nativeMatches": [
+            {
+              "class": "CJournalQuestObjective",
+              "file": "gameplay\\journal\\quests\\q206berserkers.journal",
+              "index": 131
+            }
+          ],
+          "identityVerified": true,
+          "sourceIdentityStatus": "native objective identity matched",
+          "cutoffSemanticsVerified": false
+        },
+        {
+          "questKey": "quest-183",
+          "deadlineIndex": 0,
+          "field": "checkpointIds",
+          "checkpointId": "quest-219:8a663ea04d146746be1a6c9f0e2347e9",
+          "nativeGuid": "8a663ea04d146746be1a6c9f0e2347e9",
+          "nativeMatches": [
+            {
+              "class": "CJournalQuestObjective",
+              "file": "gameplay\\journal\\quests\\q206berserkers.journal",
+              "index": 133
+            }
+          ],
+          "identityVerified": true,
+          "sourceIdentityStatus": "native objective identity matched",
+          "cutoffSemanticsVerified": false
+        },
+        {
+          "questKey": "quest-183",
+          "deadlineIndex": 0,
+          "field": "checkpointIds",
+          "checkpointId": "quest-219:990479a94c80818c9e7515b432ec81fb",
+          "nativeGuid": "990479a94c80818c9e7515b432ec81fb",
+          "nativeMatches": [
+            {
+              "class": "CJournalQuestObjective",
+              "file": "gameplay\\journal\\quests\\q206berserkers.journal",
+              "index": 136
+            }
+          ],
+          "identityVerified": true,
+          "sourceIdentityStatus": "native objective identity matched",
+          "cutoffSemanticsVerified": false
+        },
+        {
+          "questKey": "quest-183",
+          "deadlineIndex": 0,
+          "field": "checkpointIds",
+          "checkpointId": "quest-219:5b2faa3f479e79663942f0b3e3d27eae",
+          "nativeGuid": "5b2faa3f479e79663942f0b3e3d27eae",
+          "nativeMatches": [
+            {
+              "class": "CJournalQuestObjective",
+              "file": "gameplay\\journal\\quests\\q206berserkers.journal",
+              "index": 137
+            }
+          ],
+          "identityVerified": true,
+          "sourceIdentityStatus": "native objective identity matched",
+          "cutoffSemanticsVerified": false
+        },
+        {
+          "questKey": "quest-183",
+          "deadlineIndex": 0,
+          "field": "checkpointIds",
+          "checkpointId": "quest-219:04115df34ed50e14510162a9d7cbf06c",
+          "nativeGuid": "04115df34ed50e14510162a9d7cbf06c",
+          "nativeMatches": [
+            {
+              "class": "CJournalQuestObjective",
+              "file": "gameplay\\journal\\quests\\q206berserkers.journal",
+              "index": 139
+            }
+          ],
+          "identityVerified": true,
+          "sourceIdentityStatus": "native objective identity matched",
+          "cutoffSemanticsVerified": false
+        },
+        {
+          "questKey": "quest-183",
+          "deadlineIndex": 0,
+          "field": "checkpointIds",
+          "checkpointId": "quest-219:59ab5a2a4779c6325824dcbd9c348bc6",
+          "nativeGuid": "59ab5a2a4779c6325824dcbd9c348bc6",
+          "nativeMatches": [
+            {
+              "class": "CJournalQuestObjective",
+              "file": "gameplay\\journal\\quests\\q206berserkers.journal",
+              "index": 141
+            }
+          ],
+          "identityVerified": true,
+          "sourceIdentityStatus": "native objective identity matched",
+          "cutoffSemanticsVerified": false
+        },
+        {
+          "questKey": "quest-183",
+          "deadlineIndex": 0,
+          "field": "checkpointIds",
+          "checkpointId": "quest-219:85dbfba048e6ed9d4959039ef1571c2f",
+          "nativeGuid": "85dbfba048e6ed9d4959039ef1571c2f",
+          "nativeMatches": [
+            {
+              "class": "CJournalQuestObjective",
+              "file": "gameplay\\journal\\quests\\q206berserkers.journal",
+              "index": 143
+            }
+          ],
+          "identityVerified": true,
+          "sourceIdentityStatus": "native objective identity matched",
+          "cutoffSemanticsVerified": false
+        },
+        {
+          "questKey": "quest-183",
+          "deadlineIndex": 0,
+          "field": "checkpointIds",
+          "checkpointId": "quest-219:1d7d77964d94dae46bc6be8ea25149e0",
+          "nativeGuid": "1d7d77964d94dae46bc6be8ea25149e0",
+          "nativeMatches": [
+            {
+              "class": "CJournalQuestObjective",
+              "file": "gameplay\\journal\\quests\\q206berserkers.journal",
+              "index": 145
+            }
+          ],
+          "identityVerified": true,
+          "sourceIdentityStatus": "native objective identity matched",
+          "cutoffSemanticsVerified": false
+        },
+        {
+          "questKey": "quest-183",
+          "deadlineIndex": 0,
+          "field": "checkpointIds",
+          "checkpointId": "quest-219:ebebb3614077da555c4b4c8d406bd85c",
+          "nativeGuid": "ebebb3614077da555c4b4c8d406bd85c",
+          "nativeMatches": [
+            {
+              "class": "CJournalQuestObjective",
+              "file": "gameplay\\journal\\quests\\q206berserkers.journal",
+              "index": 148
+            }
+          ],
+          "identityVerified": true,
+          "sourceIdentityStatus": "native objective identity matched",
+          "cutoffSemanticsVerified": false
+        },
+        {
+          "questKey": "quest-183",
+          "deadlineIndex": 0,
+          "field": "checkpointIds",
+          "checkpointId": "quest-219:9290c013492bab2cf6f58a893f0ba5d9",
+          "nativeGuid": "9290c013492bab2cf6f58a893f0ba5d9",
+          "nativeMatches": [
+            {
+              "class": "CJournalQuestObjective",
+              "file": "gameplay\\journal\\quests\\q206berserkers.journal",
+              "index": 150
+            }
+          ],
+          "identityVerified": true,
+          "sourceIdentityStatus": "native objective identity matched",
+          "cutoffSemanticsVerified": false
+        },
+        {
+          "questKey": "quest-183",
+          "deadlineIndex": 0,
+          "field": "checkpointIds",
+          "checkpointId": "quest-219:4839617646428188002415bf64f7f6e2",
+          "nativeGuid": "4839617646428188002415bf64f7f6e2",
+          "nativeMatches": [
+            {
+              "class": "CJournalQuestObjective",
+              "file": "gameplay\\journal\\quests\\q206berserkers.journal",
+              "index": 156
+            }
+          ],
+          "identityVerified": true,
+          "sourceIdentityStatus": "native objective identity matched",
+          "cutoffSemanticsVerified": false
+        }
+      ],
+      "hasCheckpointBoundary": true,
+      "unlessStarted": false,
+      "cutoffSemanticsVerified": false
+    },
+    {
+      "questKey": "quest-200",
+      "questName": "Ostatnie życzenie",
+      "deadlineIndex": 0,
+      "kind": "fail",
+      "sourceUrl": "https://witcher.fandom.com/wiki/The_Last_Wish_%28quest%29",
+      "boundaryState": "completion/step-based default",
+      "questReferences": [
+        {
+          "questKey": "quest-229",
+          "nativeGuid": "ca9f7d30404727defa4173b3c7766a6a",
+          "identityVerified": true
+        }
+      ],
+      "checkpointReferences": [
+        {
+          "questKey": "quest-200",
+          "deadlineIndex": 0,
+          "field": "checkpointIds",
+          "checkpointId": "quest-229:5f4457a24f5b8ebe392cdc82e2c32138",
+          "nativeGuid": "5f4457a24f5b8ebe392cdc82e2c32138",
+          "nativeMatches": [
+            {
+              "class": "CJournalQuestObjective",
+              "file": "gameplay\\journal\\quests\\q401_konsylium.journal",
+              "index": 19
+            }
+          ],
+          "identityVerified": true,
+          "sourceIdentityStatus": "native objective identity matched",
+          "cutoffSemanticsVerified": false
+        },
+        {
+          "questKey": "quest-200",
+          "deadlineIndex": 0,
+          "field": "checkpointIds",
+          "checkpointId": "quest-229:ac561d6945c12dd7fd64d6bc73e4f0f1",
+          "nativeGuid": "ac561d6945c12dd7fd64d6bc73e4f0f1",
+          "nativeMatches": [
+            {
+              "class": "CJournalQuestObjective",
+              "file": "gameplay\\journal\\quests\\q401_konsylium.journal",
+              "index": 23
+            }
+          ],
+          "identityVerified": true,
+          "sourceIdentityStatus": "native objective identity matched",
+          "cutoffSemanticsVerified": false
+        }
+      ],
+      "hasCheckpointBoundary": true,
+      "unlessStarted": false,
+      "cutoffSemanticsVerified": false
+    },
+    {
+      "questKey": "quest-213",
+      "questName": "Władca Undvik",
+      "deadlineIndex": 0,
+      "kind": "fail",
+      "sourceUrl": "https://witcher.fandom.com/wiki/The_Isle_of_Mists_%28quest%29",
+      "boundaryState": "completion/step-based default",
+      "questReferences": [
+        {
+          "questKey": "quest-249",
+          "nativeGuid": "1ac2e15c4bcbb955bf0697b986a21fd1",
+          "identityVerified": true
+        }
+      ],
+      "checkpointReferences": [
+        {
+          "questKey": "quest-213",
+          "deadlineIndex": 0,
+          "field": "checkpointIds",
+          "checkpointId": "quest-249:cf33ebd84113d71ca4bcb1a78394e958",
+          "nativeGuid": "cf33ebd84113d71ca4bcb1a78394e958",
+          "nativeMatches": [
+            {
+              "class": "CJournalQuestObjective",
+              "file": "gameplay\\journal\\quests\\q402ciri.journal",
+              "index": 9
+            }
+          ],
+          "identityVerified": true,
+          "sourceIdentityStatus": "native objective identity matched",
+          "cutoffSemanticsVerified": false
+        }
+      ],
+      "hasCheckpointBoundary": true,
+      "unlessStarted": false,
+      "cutoffSemanticsVerified": false
+    },
+    {
+      "questKey": "quest-214",
+      "questName": "Wybraniec bogów",
+      "deadlineIndex": 0,
+      "kind": "fail",
+      "sourceUrl": "https://witcher.fandom.com/wiki/The_Isle_of_Mists_%28quest%29",
+      "boundaryState": "completion/step-based default",
+      "questReferences": [
+        {
+          "questKey": "quest-249",
+          "nativeGuid": "1ac2e15c4bcbb955bf0697b986a21fd1",
+          "identityVerified": true
+        }
+      ],
+      "checkpointReferences": [
+        {
+          "questKey": "quest-214",
+          "deadlineIndex": 0,
+          "field": "checkpointIds",
+          "checkpointId": "quest-249:cf33ebd84113d71ca4bcb1a78394e958",
+          "nativeGuid": "cf33ebd84113d71ca4bcb1a78394e958",
+          "nativeMatches": [
+            {
+              "class": "CJournalQuestObjective",
+              "file": "gameplay\\journal\\quests\\q402ciri.journal",
+              "index": 9
+            }
+          ],
+          "identityVerified": true,
+          "sourceIdentityStatus": "native objective identity matched",
+          "cutoffSemanticsVerified": false
+        }
+      ],
+      "hasCheckpointBoundary": true,
+      "unlessStarted": false,
+      "cutoffSemanticsVerified": false
+    },
+    {
+      "questKey": "quest-219",
+      "questName": "Królewski gambit",
+      "deadlineIndex": 0,
+      "kind": "fail",
+      "sourceUrl": "https://witcher.fandom.com/wiki/The_Isle_of_Mists_%28quest%29",
+      "boundaryState": "completion/step-based default",
+      "questReferences": [
+        {
+          "questKey": "quest-249",
+          "nativeGuid": "1ac2e15c4bcbb955bf0697b986a21fd1",
+          "identityVerified": true
+        }
+      ],
+      "checkpointReferences": [
+        {
+          "questKey": "quest-219",
+          "deadlineIndex": 0,
+          "field": "checkpointIds",
+          "checkpointId": "quest-249:cf33ebd84113d71ca4bcb1a78394e958",
+          "nativeGuid": "cf33ebd84113d71ca4bcb1a78394e958",
+          "nativeMatches": [
+            {
+              "class": "CJournalQuestObjective",
+              "file": "gameplay\\journal\\quests\\q402ciri.journal",
+              "index": 9
+            }
+          ],
+          "identityVerified": true,
+          "sourceIdentityStatus": "native objective identity matched",
+          "cutoffSemanticsVerified": false
+        }
+      ],
+      "hasCheckpointBoundary": true,
+      "unlessStarted": false,
+      "cutoffSemanticsVerified": false
+    },
+    {
+      "questKey": "quest-220",
+      "questName": "Koronacja",
+      "deadlineIndex": 0,
+      "kind": "fail",
+      "sourceUrl": "https://witcher.fandom.com/wiki/Coronation",
+      "boundaryState": "started",
+      "questReferences": [
+        {
+          "questKey": "quest-285",
+          "nativeGuid": "3ffaca7e489a30a5824e488721a507de",
+          "identityVerified": true
+        }
+      ],
+      "checkpointReferences": [
+        {
+          "questKey": "quest-220",
+          "deadlineIndex": 0,
+          "field": "checkpointIds",
+          "checkpointId": "quest-285:6adaf3fa4d1227fd25b50093b550c9c4",
+          "nativeGuid": "6adaf3fa4d1227fd25b50093b550c9c4",
+          "nativeMatches": [
+            {
+              "class": "CJournalQuestObjective",
+              "file": "gameplay\\journal\\quests\\q210preparations.journal",
+              "index": 7
+            }
+          ],
+          "identityVerified": true,
+          "sourceIdentityStatus": "native objective identity matched",
+          "cutoffSemanticsVerified": false
+        },
+        {
+          "questKey": "quest-220",
+          "deadlineIndex": 0,
+          "field": "checkpointIds",
+          "checkpointId": "quest-285:1a07f1c447c21e71b4eaec89ed023207",
+          "nativeGuid": "1a07f1c447c21e71b4eaec89ed023207",
+          "nativeMatches": [
+            {
+              "class": "CJournalQuestObjective",
+              "file": "gameplay\\journal\\quests\\q210preparations.journal",
+              "index": 10
+            }
+          ],
+          "identityVerified": true,
+          "sourceIdentityStatus": "native objective identity matched",
+          "cutoffSemanticsVerified": false
+        },
+        {
+          "questKey": "quest-220",
+          "deadlineIndex": 0,
+          "field": "checkpointIds",
+          "checkpointId": "quest-285:c2c953ec4cd99cc855c45b83ccdd39ce",
+          "nativeGuid": "c2c953ec4cd99cc855c45b83ccdd39ce",
+          "nativeMatches": [
+            {
+              "class": "CJournalQuestObjective",
+              "file": "gameplay\\journal\\quests\\q210preparations.journal",
+              "index": 11
+            }
+          ],
+          "identityVerified": true,
+          "sourceIdentityStatus": "native objective identity matched",
+          "cutoffSemanticsVerified": false
+        },
+        {
+          "questKey": "quest-220",
+          "deadlineIndex": 0,
+          "field": "checkpointIds",
+          "checkpointId": "quest-285:da62dd4e4bbaa9469eb58f81b90cd547",
+          "nativeGuid": "da62dd4e4bbaa9469eb58f81b90cd547",
+          "nativeMatches": [
+            {
+              "class": "CJournalQuestObjective",
+              "file": "gameplay\\journal\\quests\\q210preparations.journal",
+              "index": 14
+            }
+          ],
+          "identityVerified": true,
+          "sourceIdentityStatus": "native objective identity matched",
+          "cutoffSemanticsVerified": false
+        },
+        {
+          "questKey": "quest-220",
+          "deadlineIndex": 0,
+          "field": "checkpointIds",
+          "checkpointId": "quest-285:4b103a6842bf1acf94f9099021d15170",
+          "nativeGuid": "4b103a6842bf1acf94f9099021d15170",
+          "nativeMatches": [
+            {
+              "class": "CJournalQuestObjective",
+              "file": "gameplay\\journal\\quests\\q210preparations.journal",
+              "index": 15
+            }
+          ],
+          "identityVerified": true,
+          "sourceIdentityStatus": "native objective identity matched",
+          "cutoffSemanticsVerified": false
+        },
+        {
+          "questKey": "quest-220",
+          "deadlineIndex": 0,
+          "field": "checkpointIds",
+          "checkpointId": "quest-285:8c4d9da04210fb0b8b06cdb5eb5f0926",
+          "nativeGuid": "8c4d9da04210fb0b8b06cdb5eb5f0926",
+          "nativeMatches": [
+            {
+              "class": "CJournalQuestObjective",
+              "file": "gameplay\\journal\\quests\\q210preparations.journal",
+              "index": 17
+            }
+          ],
+          "identityVerified": true,
+          "sourceIdentityStatus": "native objective identity matched",
+          "cutoffSemanticsVerified": false
+        }
+      ],
+      "hasCheckpointBoundary": true,
+      "unlessStarted": false,
+      "cutoffSemanticsVerified": false
+    },
+    {
+      "questKey": "quest-280",
+      "questName": "Miecz Berengara",
+      "deadlineIndex": 0,
+      "kind": "content",
+      "sourceUrl": "https://witcher.fandom.com/wiki/Berengar%27s_Blade",
+      "boundaryState": "completion/step-based default",
+      "questReferences": [
+        {
+          "questKey": "quest-249",
+          "nativeGuid": "1ac2e15c4bcbb955bf0697b986a21fd1",
+          "identityVerified": true
+        }
+      ],
+      "checkpointReferences": [
+        {
+          "questKey": "quest-280",
+          "deadlineIndex": 0,
+          "field": "unlessCheckpointIds",
+          "checkpointId": "quest-280:4e46350647a8491f8df394af7e79684e",
+          "nativeGuid": "4e46350647a8491f8df394af7e79684e",
+          "nativeMatches": [
+            {
+              "class": "CJournalQuestObjective",
+              "file": "gameplay\\journal\\quests\\mq4005sword.journal",
+              "index": 8
+            }
+          ],
+          "identityVerified": true,
+          "sourceIdentityStatus": "native objective identity matched",
+          "cutoffSemanticsVerified": false
+        }
+      ],
+      "hasCheckpointBoundary": false,
+      "unlessStarted": false,
+      "cutoffSemanticsVerified": false
+    },
+    {
+      "questKey": "quest-280",
+      "questName": "Miecz Berengara",
+      "deadlineIndex": 1,
+      "kind": "fail",
+      "sourceUrl": "https://witcher.fandom.com/wiki/Berengar%27s_Blade",
+      "boundaryState": "completion/step-based default",
+      "questReferences": [
+        {
+          "questKey": "quest-257",
+          "nativeGuid": "0b4f80af4a65793f4ea8bf818a2a4139",
+          "identityVerified": true
+        }
+      ],
+      "checkpointReferences": [
+        {
+          "questKey": "quest-280",
+          "deadlineIndex": 1,
+          "field": "checkpointIds",
+          "checkpointId": "quest-257:f34e39054835229b4373c390cf178869",
+          "nativeGuid": "f34e39054835229b4373c390cf178869",
+          "nativeMatches": [
+            {
+              "class": "CJournalQuestObjective",
+              "file": "gameplay\\journal\\quests\\q403battle.journal",
+              "index": 4
+            }
+          ],
+          "identityVerified": true,
+          "sourceIdentityStatus": "native objective identity matched",
+          "cutoffSemanticsVerified": false
+        }
+      ],
+      "hasCheckpointBoundary": true,
+      "unlessStarted": false,
+      "cutoffSemanticsVerified": false
+    },
+    {
+      "questKey": "quest-245",
+      "questName": "Towarzysze broni: Nilfgaard",
+      "deadlineIndex": 0,
+      "kind": "fail",
+      "sourceUrl": "https://witcher.fandom.com/wiki/The_Isle_of_Mists_%28quest%29",
+      "boundaryState": "completion/step-based default",
+      "questReferences": [
+        {
+          "questKey": "quest-249",
+          "nativeGuid": "1ac2e15c4bcbb955bf0697b986a21fd1",
+          "identityVerified": true
+        }
+      ],
+      "checkpointReferences": [
+        {
+          "questKey": "quest-245",
+          "deadlineIndex": 0,
+          "field": "checkpointIds",
+          "checkpointId": "quest-249:cf33ebd84113d71ca4bcb1a78394e958",
+          "nativeGuid": "cf33ebd84113d71ca4bcb1a78394e958",
+          "nativeMatches": [
+            {
+              "class": "CJournalQuestObjective",
+              "file": "gameplay\\journal\\quests\\q402ciri.journal",
+              "index": 9
+            }
+          ],
+          "identityVerified": true,
+          "sourceIdentityStatus": "native objective identity matched",
+          "cutoffSemanticsVerified": false
+        }
+      ],
+      "hasCheckpointBoundary": true,
+      "unlessStarted": false,
+      "cutoffSemanticsVerified": false
+    },
+    {
+      "questKey": "quest-246",
+      "questName": "Towarzysze broni: Skellige",
+      "deadlineIndex": 0,
+      "kind": "fail",
+      "sourceUrl": "https://witcher.fandom.com/wiki/The_Isle_of_Mists_%28quest%29",
+      "boundaryState": "completion/step-based default",
+      "questReferences": [
+        {
+          "questKey": "quest-249",
+          "nativeGuid": "1ac2e15c4bcbb955bf0697b986a21fd1",
+          "identityVerified": true
+        }
+      ],
+      "checkpointReferences": [
+        {
+          "questKey": "quest-246",
+          "deadlineIndex": 0,
+          "field": "checkpointIds",
+          "checkpointId": "quest-249:cf33ebd84113d71ca4bcb1a78394e958",
+          "nativeGuid": "cf33ebd84113d71ca4bcb1a78394e958",
+          "nativeMatches": [
+            {
+              "class": "CJournalQuestObjective",
+              "file": "gameplay\\journal\\quests\\q402ciri.journal",
+              "index": 9
+            }
+          ],
+          "identityVerified": true,
+          "sourceIdentityStatus": "native objective identity matched",
+          "cutoffSemanticsVerified": false
+        }
+      ],
+      "hasCheckpointBoundary": true,
+      "unlessStarted": false,
+      "cutoffSemanticsVerified": false
+    },
+    {
+      "questKey": "quest-247",
+      "questName": "Towarzysze broni: Velen",
+      "deadlineIndex": 0,
+      "kind": "fail",
+      "sourceUrl": "https://witcher.fandom.com/wiki/The_Isle_of_Mists_%28quest%29",
+      "boundaryState": "completion/step-based default",
+      "questReferences": [
+        {
+          "questKey": "quest-249",
+          "nativeGuid": "1ac2e15c4bcbb955bf0697b986a21fd1",
+          "identityVerified": true
+        }
+      ],
+      "checkpointReferences": [
+        {
+          "questKey": "quest-247",
+          "deadlineIndex": 0,
+          "field": "checkpointIds",
+          "checkpointId": "quest-249:cf33ebd84113d71ca4bcb1a78394e958",
+          "nativeGuid": "cf33ebd84113d71ca4bcb1a78394e958",
+          "nativeMatches": [
+            {
+              "class": "CJournalQuestObjective",
+              "file": "gameplay\\journal\\quests\\q402ciri.journal",
+              "index": 9
+            }
+          ],
+          "identityVerified": true,
+          "sourceIdentityStatus": "native objective identity matched",
+          "cutoffSemanticsVerified": false
+        }
+      ],
+      "hasCheckpointBoundary": true,
+      "unlessStarted": false,
+      "cutoffSemanticsVerified": false
+    },
+    {
+      "questKey": "quest-248",
+      "questName": "Towarzysze broni: Novigrad",
+      "deadlineIndex": 0,
+      "kind": "fail",
+      "sourceUrl": "https://witcher.fandom.com/wiki/The_Isle_of_Mists_%28quest%29",
+      "boundaryState": "completion/step-based default",
+      "questReferences": [
+        {
+          "questKey": "quest-249",
+          "nativeGuid": "1ac2e15c4bcbb955bf0697b986a21fd1",
+          "identityVerified": true
+        }
+      ],
+      "checkpointReferences": [
+        {
+          "questKey": "quest-248",
+          "deadlineIndex": 0,
+          "field": "checkpointIds",
+          "checkpointId": "quest-249:cf33ebd84113d71ca4bcb1a78394e958",
+          "nativeGuid": "cf33ebd84113d71ca4bcb1a78394e958",
+          "nativeMatches": [
+            {
+              "class": "CJournalQuestObjective",
+              "file": "gameplay\\journal\\quests\\q402ciri.journal",
+              "index": 9
+            }
+          ],
+          "identityVerified": true,
+          "sourceIdentityStatus": "native objective identity matched",
+          "cutoffSemanticsVerified": false
+        }
+      ],
+      "hasCheckpointBoundary": true,
+      "unlessStarted": false,
+      "cutoffSemanticsVerified": false
+    },
+    {
+      "questKey": "quest-144",
+      "questName": "Ostatnia przysługa",
+      "deadlineIndex": 0,
+      "kind": "fail",
+      "sourceUrl": "https://witcher.fandom.com/wiki/A_Final_Kindness",
+      "boundaryState": "completion/step-based default",
+      "questReferences": [
+        {
+          "questKey": "guide-ostatnieprzygotowania",
+          "nativeGuid": "edcccdf649d327d0307cdabad4db1f8a",
+          "identityVerified": true
+        }
+      ],
+      "checkpointReferences": [],
+      "hasCheckpointBoundary": false,
+      "unlessStarted": false,
+      "cutoffSemanticsVerified": false
+    },
+    {
+      "questKey": "quest-301",
+      "questName": "Racja stanu",
+      "deadlineIndex": 0,
+      "kind": "fail",
+      "sourceUrl": "https://witcher.fandom.com/wiki/Reason_of_State",
+      "boundaryState": "started",
+      "questReferences": [
+        {
+          "questKey": "quest-296",
+          "nativeGuid": "1234b2584a8ef7c73e0f979d8e8331d3",
+          "identityVerified": true
+        }
+      ],
+      "checkpointReferences": [
+        {
+          "questKey": "quest-301",
+          "deadlineIndex": 0,
+          "field": "checkpointIds",
+          "checkpointId": "quest-296:f98b7d8d4fa892bdfd4bddb5e58a52d2",
+          "nativeGuid": "f98b7d8d4fa892bdfd4bddb5e58a52d2",
+          "nativeMatches": [
+            {
+              "class": "CJournalQuestObjective",
+              "file": "gameplay\\journal\\quests\\q501eredin.journal",
+              "index": 7
+            }
+          ],
+          "identityVerified": true,
+          "sourceIdentityStatus": "native objective identity matched",
+          "cutoffSemanticsVerified": false
+        },
+        {
+          "questKey": "quest-301",
+          "deadlineIndex": 0,
+          "field": "checkpointIds",
+          "checkpointId": "quest-296:dae2f98f432adbdf1bfe89b9fa83eb16",
+          "nativeGuid": "dae2f98f432adbdf1bfe89b9fa83eb16",
+          "nativeMatches": [
+            {
+              "class": "CJournalQuestObjective",
+              "file": "gameplay\\journal\\quests\\q501eredin.journal",
+              "index": 9
+            }
+          ],
+          "identityVerified": true,
+          "sourceIdentityStatus": "native objective identity matched",
+          "cutoffSemanticsVerified": false
+        },
+        {
+          "questKey": "quest-301",
+          "deadlineIndex": 0,
+          "field": "checkpointIds",
+          "checkpointId": "quest-296:0e11430a4e1452e18b84eea4d09e18c3",
+          "nativeGuid": "0e11430a4e1452e18b84eea4d09e18c3",
+          "nativeMatches": [
+            {
+              "class": "CJournalQuestObjective",
+              "file": "gameplay\\journal\\quests\\q501eredin.journal",
+              "index": 16
+            }
+          ],
+          "identityVerified": true,
+          "sourceIdentityStatus": "native objective identity matched",
+          "cutoffSemanticsVerified": false
+        },
+        {
+          "questKey": "quest-301",
+          "deadlineIndex": 0,
+          "field": "checkpointIds",
+          "checkpointId": "quest-296:17e57e4947bb90fffd0a5393a2fa8e52",
+          "nativeGuid": "17e57e4947bb90fffd0a5393a2fa8e52",
+          "nativeMatches": [
+            {
+              "class": "CJournalQuestObjective",
+              "file": "gameplay\\journal\\quests\\q501eredin.journal",
+              "index": 18
+            }
+          ],
+          "identityVerified": true,
+          "sourceIdentityStatus": "native objective identity matched",
+          "cutoffSemanticsVerified": false
+        },
+        {
+          "questKey": "quest-301",
+          "deadlineIndex": 0,
+          "field": "checkpointIds",
+          "checkpointId": "quest-296:dc0b98b942930015f82c5c94940f9990",
+          "nativeGuid": "dc0b98b942930015f82c5c94940f9990",
+          "nativeMatches": [
+            {
+              "class": "CJournalQuestObjective",
+              "file": "gameplay\\journal\\quests\\q501eredin.journal",
+              "index": 20
+            }
+          ],
+          "identityVerified": true,
+          "sourceIdentityStatus": "native objective identity matched",
+          "cutoffSemanticsVerified": false
+        },
+        {
+          "questKey": "quest-301",
+          "deadlineIndex": 0,
+          "field": "checkpointIds",
+          "checkpointId": "quest-296:21cdcba644aa39c00c586989ec2cf313",
+          "nativeGuid": "21cdcba644aa39c00c586989ec2cf313",
+          "nativeMatches": [
+            {
+              "class": "CJournalQuestObjective",
+              "file": "gameplay\\journal\\quests\\q501eredin.journal",
+              "index": 21
+            }
+          ],
+          "identityVerified": true,
+          "sourceIdentityStatus": "native objective identity matched",
+          "cutoffSemanticsVerified": false
+        },
+        {
+          "questKey": "quest-301",
+          "deadlineIndex": 0,
+          "field": "checkpointIds",
+          "checkpointId": "quest-296:30c33a8b4ebb45ecdc39f8879fc7ec72",
+          "nativeGuid": "30c33a8b4ebb45ecdc39f8879fc7ec72",
+          "nativeMatches": [
+            {
+              "class": "CJournalQuestObjective",
+              "file": "gameplay\\journal\\quests\\q501eredin.journal",
+              "index": 23
+            }
+          ],
+          "identityVerified": true,
+          "sourceIdentityStatus": "native objective identity matched",
+          "cutoffSemanticsVerified": false
+        },
+        {
+          "questKey": "quest-301",
+          "deadlineIndex": 0,
+          "field": "checkpointIds",
+          "checkpointId": "quest-296:fadf35cc4b70491bf92b299a696b8cba",
+          "nativeGuid": "fadf35cc4b70491bf92b299a696b8cba",
+          "nativeMatches": [
+            {
+              "class": "CJournalQuestObjective",
+              "file": "gameplay\\journal\\quests\\q501eredin.journal",
+              "index": 30
+            }
+          ],
+          "identityVerified": true,
+          "sourceIdentityStatus": "native objective identity matched",
+          "cutoffSemanticsVerified": false
+        },
+        {
+          "questKey": "quest-301",
+          "deadlineIndex": 0,
+          "field": "checkpointIds",
+          "checkpointId": "quest-296:457a754843d93850f9f006b77085c97a",
+          "nativeGuid": "457a754843d93850f9f006b77085c97a",
+          "nativeMatches": [
+            {
+              "class": "CJournalQuestObjective",
+              "file": "gameplay\\journal\\quests\\q501eredin.journal",
+              "index": 32
+            }
+          ],
+          "identityVerified": true,
+          "sourceIdentityStatus": "native objective identity matched",
+          "cutoffSemanticsVerified": false
+        },
+        {
+          "questKey": "quest-301",
+          "deadlineIndex": 0,
+          "field": "checkpointIds",
+          "checkpointId": "quest-296:809bd27540c21efa93a4dca2a3b46af8",
+          "nativeGuid": "809bd27540c21efa93a4dca2a3b46af8",
+          "nativeMatches": [
+            {
+              "class": "CJournalQuestObjective",
+              "file": "gameplay\\journal\\quests\\q501eredin.journal",
+              "index": 34
+            }
+          ],
+          "identityVerified": true,
+          "sourceIdentityStatus": "native objective identity matched",
+          "cutoffSemanticsVerified": false
+        }
+      ],
+      "hasCheckpointBoundary": true,
+      "unlessStarted": false,
+      "cutoffSemanticsVerified": false
+    },
+    {
+      "questKey": "quest-10",
+      "questName": "Wierny przyjaciel",
+      "deadlineIndex": 0,
+      "kind": "fail",
+      "sourceUrl": "https://witcher.fandom.com/wiki/Faithful_Friend",
+      "boundaryState": "completion/step-based default",
+      "questReferences": [
+        {
+          "questKey": "quest-299",
+          "nativeGuid": "e8d3e37e443da208f6407683aa607416",
+          "identityVerified": true
+        }
+      ],
+      "checkpointReferences": [],
+      "hasCheckpointBoundary": false,
+      "unlessStarted": false,
+      "cutoffSemanticsVerified": false
+    },
+    {
+      "questKey": "quest-419",
+      "questName": "Skarby spod celi",
+      "deadlineIndex": 0,
+      "kind": "fail",
+      "sourceUrl": "https://witcher.fandom.com/wiki/The_Perks_of_Being_a_Jailbird",
+      "boundaryState": "completion/step-based default",
+      "questReferences": [
+        {
+          "questKey": "quest-418",
+          "nativeGuid": "fd761cac44df78838a45c9af50163cdf",
+          "identityVerified": true
+        }
+      ],
+      "checkpointReferences": [
+        {
+          "questKey": "quest-419",
+          "deadlineIndex": 0,
+          "field": "checkpointIds",
+          "checkpointId": "quest-418:c57e04474f8e878608caaeb8854273a2",
+          "nativeGuid": "c57e04474f8e878608caaeb8854273a2",
+          "nativeMatches": [
+            {
+              "class": "CJournalQuestObjective",
+              "file": "dlc\\bob\\journal\\quests\\q705prison.journal",
+              "index": 22
+            }
+          ],
+          "identityVerified": true,
+          "sourceIdentityStatus": "native objective identity matched",
+          "cutoffSemanticsVerified": false
+        }
+      ],
+      "hasCheckpointBoundary": true,
+      "unlessStarted": false,
+      "cutoffSemanticsVerified": false
+    },
+    {
+      "questKey": "quest-408",
+      "questName": "Gę, gę, gę!",
+      "deadlineIndex": 0,
+      "kind": "fail",
+      "sourceUrl": "https://witcher.fandom.com/wiki/Duck%2C_Duck%2C_Goosed%21",
+      "boundaryState": "completion/step-based default",
+      "questReferences": [
+        {
+          "questKey": "quest-407",
+          "nativeGuid": "e458aac74c80112b0c1e6694113e60b1",
+          "identityVerified": true
+        }
+      ],
+      "checkpointReferences": [
+        {
+          "questKey": "quest-408",
+          "deadlineIndex": 0,
+          "field": "checkpointIds",
+          "checkpointId": "quest-407:2546c3874d926f4e0fc062bbe67ab00f",
+          "nativeGuid": "2546c3874d926f4e0fc062bbe67ab00f",
+          "nativeMatches": [
+            {
+              "class": "CJournalQuestObjective",
+              "file": "dlc\\bob\\journal\\quests\\q704bfairyland.journal",
+              "index": 34
+            }
+          ],
+          "identityVerified": true,
+          "sourceIdentityStatus": "native objective identity matched",
+          "cutoffSemanticsVerified": false
+        }
+      ],
+      "hasCheckpointBoundary": true,
+      "unlessStarted": false,
+      "cutoffSemanticsVerified": false
+    },
+    {
+      "questKey": "quest-367",
+      "questName": "W starym młynie",
+      "deadlineIndex": 0,
+      "kind": "fail",
+      "sourceUrl": "https://witcher.fandom.com/wiki/Where_Children_Toil%2C_Toys_Waste_Away",
+      "boundaryState": "completion/step-based default",
+      "questReferences": [
+        {
+          "questKey": "quest-387",
+          "nativeGuid": "b4d11a9c4ddeb849238459811887e867",
+          "identityVerified": true
+        }
+      ],
+      "checkpointReferences": [],
+      "hasCheckpointBoundary": false,
+      "unlessStarted": false,
+      "cutoffSemanticsVerified": false
+    },
+    {
+      "questKey": "quest-335",
+      "questName": "Pieśń rycerskiego serca",
+      "deadlineIndex": 0,
+      "kind": "fail",
+      "sourceUrl": "https://witcher.fandom.com/wiki/The_Warble_of_a_Smitten_Knight",
+      "boundaryState": "completion/step-based default",
+      "questReferences": [
+        {
+          "questKey": "quest-403",
+          "nativeGuid": "b0e1312043a56e4483d0f5a0ee26759e",
+          "identityVerified": true
+        }
+      ],
+      "checkpointReferences": [
+        {
+          "questKey": "quest-335",
+          "deadlineIndex": 0,
+          "field": "checkpointIds",
+          "checkpointId": "quest-403:dcd29f044632a35d29d1049af3e7da8c",
+          "nativeGuid": "dcd29f044632a35d29d1049af3e7da8c",
+          "nativeMatches": [
+            {
+              "class": "CJournalQuestObjective",
+              "file": "dlc\\bob\\journal\\quests\\q703allforone.journal",
+              "index": 15
+            }
+          ],
+          "identityVerified": true,
+          "sourceIdentityStatus": "native objective identity matched",
+          "cutoffSemanticsVerified": false
+        },
+        {
+          "questKey": "quest-335",
+          "deadlineIndex": 0,
+          "field": "checkpointIds",
+          "checkpointId": "quest-403:22796cec4f26dbee51996aac51218389",
+          "nativeGuid": "22796cec4f26dbee51996aac51218389",
+          "nativeMatches": [
+            {
+              "class": "CJournalQuestObjective",
+              "file": "dlc\\bob\\journal\\quests\\q703allforone.journal",
+              "index": 17
+            }
+          ],
+          "identityVerified": true,
+          "sourceIdentityStatus": "native objective identity matched",
+          "cutoffSemanticsVerified": false
+        }
+      ],
+      "hasCheckpointBoundary": true,
+      "unlessStarted": false,
+      "cutoffSemanticsVerified": false
+    },
+    {
+      "questKey": "quest-390",
+      "questName": "Awantura o wino: Nieczysta gra",
+      "deadlineIndex": 0,
+      "kind": "content",
+      "sourceUrl": "https://witcher.fandom.com/wiki/Wine_Wars%3A_The_Deus_in_the_Machina",
+      "boundaryState": "completion/step-based default",
+      "questReferences": [
+        {
+          "questKey": "quest-353",
+          "nativeGuid": "e0ad810b4517493b1d1ad1b36b79080f",
+          "identityVerified": true
+        }
+      ],
+      "checkpointReferences": [
+        {
+          "questKey": "quest-390",
+          "deadlineIndex": 0,
+          "field": "checkpointIds",
+          "checkpointId": "quest-353:c58aa4cf40745cfd614b92a79e9cdb8f",
+          "nativeGuid": "c58aa4cf40745cfd614b92a79e9cdb8f",
+          "nativeMatches": [
+            {
+              "class": "CJournalQuestObjective",
+              "file": "dlc\\bob\\journal\\quests\\wwcoronata.journal",
+              "index": 19
+            }
+          ],
+          "identityVerified": true,
+          "sourceIdentityStatus": "native objective identity matched",
+          "cutoffSemanticsVerified": false
+        }
+      ],
+      "hasCheckpointBoundary": true,
+      "unlessStarted": false,
+      "cutoffSemanticsVerified": false
+    },
+    {
+      "questKey": "quest-390",
+      "questName": "Awantura o wino: Nieczysta gra",
+      "deadlineIndex": 1,
+      "kind": "content",
+      "sourceUrl": "https://witcher.fandom.com/wiki/Wine_Wars%3A_The_Deus_in_the_Machina",
+      "boundaryState": "completion/step-based default",
+      "questReferences": [
+        {
+          "questKey": "quest-354",
+          "nativeGuid": "7a0007ee4b89daf950d6589342fe261b",
+          "identityVerified": true
+        }
+      ],
+      "checkpointReferences": [
+        {
+          "questKey": "quest-390",
+          "deadlineIndex": 1,
+          "field": "checkpointIds",
+          "checkpointId": "quest-354:a0030c71470178ace2005d8569d51ce1",
+          "nativeGuid": "a0030c71470178ace2005d8569d51ce1",
+          "nativeMatches": [
+            {
+              "class": "CJournalQuestObjective",
+              "file": "dlc\\bob\\journal\\quests\\wwvermentino.journal",
+              "index": 19
+            }
+          ],
+          "identityVerified": true,
+          "sourceIdentityStatus": "native objective identity matched",
+          "cutoffSemanticsVerified": false
+        }
+      ],
+      "hasCheckpointBoundary": true,
+      "unlessStarted": false,
+      "cutoffSemanticsVerified": false
+    },
+    {
+      "questKey": "native-ef8415f648a57c62555ac2bb2c4492d5",
+      "questName": "Towarzysze broni",
+      "deadlineIndex": 0,
+      "kind": "fail",
+      "sourceUrl": "https://witcher.fandom.com/wiki/Brothers_In_Arms",
+      "boundaryState": "completion/step-based default",
+      "questReferences": [
+        {
+          "questKey": "quest-249",
+          "nativeGuid": "1ac2e15c4bcbb955bf0697b986a21fd1",
+          "identityVerified": true
+        }
+      ],
+      "checkpointReferences": [
+        {
+          "questKey": "native-ef8415f648a57c62555ac2bb2c4492d5",
+          "deadlineIndex": 0,
+          "field": "checkpointIds",
+          "checkpointId": "quest-249:cf33ebd84113d71ca4bcb1a78394e958",
+          "nativeGuid": "cf33ebd84113d71ca4bcb1a78394e958",
+          "nativeMatches": [
+            {
+              "class": "CJournalQuestObjective",
+              "file": "gameplay\\journal\\quests\\q402ciri.journal",
+              "index": 9
+            }
+          ],
+          "identityVerified": true,
+          "sourceIdentityStatus": "native objective identity matched",
+          "cutoffSemanticsVerified": false
+        }
+      ],
+      "hasCheckpointBoundary": true,
+      "unlessStarted": false,
+      "cutoffSemanticsVerified": false
+    },
+    {
+      "questKey": "native-449136a0441ee01cbac32d885ba3012f",
+      "questName": "Tajemniczy pasażer łodzi",
+      "deadlineIndex": 0,
+      "kind": "fail",
+      "sourceUrl": "https://witcher.fandom.com/wiki/A_Mysterious_Passenger",
+      "boundaryState": "completion/step-based default",
+      "questReferences": [
+        {
+          "questKey": "quest-62",
+          "nativeGuid": "bade38254750a89233cbe2805f980c38",
+          "identityVerified": true
+        }
+      ],
+      "checkpointReferences": [],
+      "hasCheckpointBoundary": false,
+      "unlessStarted": false,
+      "cutoffSemanticsVerified": false
+    }
+  ],
+  "findings": [
+    "Five distinct authored boundary steps, used in seven rule references across five quests, lack native objective GUIDs. Existing importer reads step GUID or a 32-hex ID suffix only; it cannot directly mark those steps from native journal state.",
+    "Whole-quest state still has native quest identity and may be imported. This does not identify the earlier authored boundary step or prove cutoff timing; no claim that every affected save currently displays incorrect availability.",
+    "Rules without objective boundaries are not automatically invalid: quest completion/activation may be the correct trigger. Their predicates, exceptions and source claims still require per-rule quest-graph/native paired-state verification.",
+    "Matched journal node identity is separate from reached/active/failed semantics. A native objective activated or completed at one boundary does not alone prove an unfinished dependent quest has failed.",
+    "Existing current-web availability code preserves done/failed states before derived deadline status; that precedence does not repair an unverified cutoff predicate."
+  ],
+  "requiredWork": [
+    "Map each authored boundary to verified native quest graph/objective/fact signals. Retain separate early-warning threshold and actual lost-content predicate.",
+    "Audit all 58 rule semantics, not just missing GUID rows. Validate unlessCheckpointIds/unlessStarted, actual quest failure versus unavailable content, and completed-task protection.",
+    "Use state pairs before/after boundary and earlier reload, plus both choice histories where relevant, when native trials are authorized. Incomplete mapping stays unknown and never certifies all warnings."
+  ],
+  "nativeRuntimeTested": false,
+  "applicationChanged": false,
+  "windowsFilesChanged": false,
+  "semanticValidationComplete": false
+}

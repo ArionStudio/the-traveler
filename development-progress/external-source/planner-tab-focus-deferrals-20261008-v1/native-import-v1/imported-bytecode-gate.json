@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "valid": true,
+  "methodsChecked": 332,
+  "instructionsChecked": 33507,
+  "reachableInstructions": 33502,
+  "exceptionMethods": 1,
+  "exceptionHandlersSupported": true,
+  "exceptionEdgesConservative": true,
+  "typeVerification": false,
+  "nativeRuntimeVerified": false,
+  "failureCount": 0,
+  "failures": [],
+  "artifact": "/tmp/witcher-audit/planner-tab-focus-deferrals-v2/panel_worldmap.gfx",
+  "artifactSHA256": "83491d89b49e49208f2f21bf7d84dba9ff8b020a688dfa7a6e68d312455f1f98",
+  "validatorSourceSHA256": "5a6907979f5ad256c389ff8e57acfa02a49b7d4fa6a6bfc87992f9cd7ec91915",
+  "ffdecJarSHA256": "2e368522ea8ae2b5644851a5dad3ead4053d978b247af3d4a3b1ae152817592d",
+  "ownedClasses": [
+    "TravelerJournalBrowser",
+    "TravelerManualSelection",
+    "TravelerRouteCandidateAdapter",
+    "TravelerRouteEligibility",
+    "TravelerNextDestination",
+    "TravelerDeferredStops"
+  ],
+  "ownedMapPrefixes": [
+    "wp",
+    "wm",
+    "wj",
+    "nd",
+    "rp",
+    "ep",
+    "rs",
+    "df",
+    "cf",
+    "pt",
+    "Configure",
+    "Request",
+    "Get",
+    "Open",
+    "ApplyTraveler"
+  ]
+}

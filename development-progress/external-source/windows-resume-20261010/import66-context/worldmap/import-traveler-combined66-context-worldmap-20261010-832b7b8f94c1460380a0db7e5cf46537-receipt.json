@@ -1,0 +1,1848 @@
+{
+    "Name":  "import-traveler-combined66-context-worldmap-20261010-832b7b8f94c1460380a0db7e5cf46537",
+    "ProcessId":  18028,
+    "Executable":  "C:\\WitcherMod\\verification\\g0-isolated\\toolkit\\bin\\x64_RedKit\\wcc_lite.exe",
+    "Arguments":  "import -depot=local -file=C:/WitcherMod/verification/native-map-slice-v1/manual-candidates/import-traveler-combined66-context-worldmap-20261010-832b7b8f94c1460380a0db7e5cf46537/source/panel_worldmap.swf -out=C:/WitcherMod/verification/native-map-slice-v1/manual-candidates/import-traveler-combined66-context-worldmap-20261010-832b7b8f94c1460380a0db7e5cf46537/outputs/panel_worldmap.redswf -agreetoterms -noninteractivecrash -uncookDir C:/WitcherMod/verification/g0-isolated/depot/ -workspaceDir C:/WitcherMod/verification/native-map-slice-v1/manual-candidates/import-traveler-combined66-context-worldmap-20261010-832b7b8f94c1460380a0db7e5cf46537/workspace/",
+    "StartedUtc":  "2026-10-10T11:56:45.8378913Z",
+    "EndedUtc":  "2026-10-10T11:58:16.1228852Z",
+    "Status":  "timeout-owned-process-stopped",
+    "ExitCode":  -1,
+    "GameLaunchRequested":  false,
+    "NoWccActiveBeforeStart":  true,
+    "LogicalProcessors":  28,
+    "ContextSampling":  true,
+    "ReadOnlyProcessAccess":  1040,
+    "ThreadsPerSample":  4,
+    "ThreadSelection":  "top3-cpu-plus-earliest-created",
+    "StackBytesPerThread":  256,
+    "DiagnosticError":  null,
+    "CleanupError":  null,
+    "TimeoutMs":  90000,
+    "Samples":  [
+                    {
+                        "Label":  "thread-context-20s",
+                        "ElapsedMilliseconds":  20013,
+                        "Utc":  "2026-10-10T11:57:05.8502930Z",
+                        "Exited":  false,
+                        "TotalCpuMilliseconds":  118062.5,
+                        "UserCpuMilliseconds":  117156.25,
+                        "PrivilegedCpuMilliseconds":  1109.375,
+                        "Affinity":  268435455,
+                        "Threads":  [
+                                        {
+                                            "Id":  8716,
+                                            "StartUtc":  "2026-10-10T11:56:45.8378928Z",
+                                            "TotalCpuMilliseconds":  17296.875,
+                                            "UserCpuMilliseconds":  16875,
+                                            "PrivilegedCpuMilliseconds":  421.875,
+                                            "State":  "Running"
+                                        },
+                                        {
+                                            "Id":  4924,
+                                            "StartUtc":  "2026-10-10T11:56:45.8522324Z",
+                                            "TotalCpuMilliseconds":  0,
+                                            "UserCpuMilliseconds":  0,
+                                            "PrivilegedCpuMilliseconds":  0,
+                                            "State":  "Wait"
+                                        },
+                                        {
+                                            "Id":  15164,
+                                            "StartUtc":  "2026-10-10T11:56:45.8524310Z",
+                                            "TotalCpuMilliseconds":  0,
+                                            "UserCpuMilliseconds":  0,
+                                            "PrivilegedCpuMilliseconds":  0,
+                                            "State":  "Wait"
+                                        },
+                                        {
+                                            "Id":  13820,
+                                            "StartUtc":  "2026-10-10T11:56:45.8525334Z",
+                                            "TotalCpuMilliseconds":  0,
+                                            "UserCpuMilliseconds":  0,
+                                            "PrivilegedCpuMilliseconds":  0,
+                                            "State":  "Wait"
+                                        },
+                                        {
+                                            "Id":  14744,
+                                            "StartUtc":  "2026-10-10T11:56:45.8647009Z",
+                                            "TotalCpuMilliseconds":  0,
+                                            "UserCpuMilliseconds":  0,
+                                            "PrivilegedCpuMilliseconds":  0,
+                                            "State":  "Wait"
+                                        },
+                                        {
+                                            "Id":  5684,
+                                            "StartUtc":  "2026-10-10T11:56:45.8660671Z",
+                                            "TotalCpuMilliseconds":  0,
+                                            "UserCpuMilliseconds":  0,
+                                            "PrivilegedCpuMilliseconds":  0,
+                                            "State":  "Wait"
+                                        },
+                                        {
+                                            "Id":  12848,
+                                            "StartUtc":  "2026-10-10T11:56:45.9461024Z",
+                                            "TotalCpuMilliseconds":  0,
+                                            "UserCpuMilliseconds":  0,
+                                            "PrivilegedCpuMilliseconds":  0,
+                                            "State":  "Wait"
+                                        },
+                                        {
+                                            "Id":  3732,
+                                            "StartUtc":  "2026-10-10T11:56:45.9461382Z",
+                                            "TotalCpuMilliseconds":  0,
+                                            "UserCpuMilliseconds":  0,
+                                            "PrivilegedCpuMilliseconds":  0,
+                                            "State":  "Wait"
+                                        },
+                                        {
+                                            "Id":  13304,
+                                            "StartUtc":  "2026-10-10T11:56:45.9464795Z",
+                                            "TotalCpuMilliseconds":  0,
+                                            "UserCpuMilliseconds":  0,
+                                            "PrivilegedCpuMilliseconds":  0,
+                                            "State":  "Wait"
+                                        },
+                                        {
+                                            "Id":  6916,
+                                            "StartUtc":  "2026-10-10T11:56:46.0641955Z",
+                                            "TotalCpuMilliseconds":  5406.25,
+                                            "UserCpuMilliseconds":  5406.25,
+                                            "PrivilegedCpuMilliseconds":  0,
+                                            "State":  "Ready"
+                                        },
+                                        {
+                                            "Id":  13120,
+                                            "StartUtc":  "2026-10-10T11:56:46.0642279Z",
+                                            "TotalCpuMilliseconds":  6250,
+                                            "UserCpuMilliseconds":  5984.375,
+                                            "PrivilegedCpuMilliseconds":  265.625,
+                                            "State":  "Running"
+                                        },
+                                        {
+                                            "Id":  17064,
+                                            "StartUtc":  "2026-10-10T11:56:46.0642427Z",
+                                            "TotalCpuMilliseconds":  4937.5,
+                                            "UserCpuMilliseconds":  4937.5,
+                                            "PrivilegedCpuMilliseconds":  0,
+                                            "State":  "Ready"
+                                        },
+                                        {
+                                            "Id":  10940,
+                                            "StartUtc":  "2026-10-10T11:56:46.0642720Z",
+                                            "TotalCpuMilliseconds":  8375,
+                                            "UserCpuMilliseconds":  8328.125,
+                                            "PrivilegedCpuMilliseconds":  46.875,
+                                            "State":  "Running"
+                                        },
+                                        {
+                                            "Id":  13004,
+                                            "StartUtc":  "2026-10-10T11:56:46.0642876Z",
+                                            "TotalCpuMilliseconds":  8328.125,
+                                            "UserCpuMilliseconds":  8296.875,
+                                            "PrivilegedCpuMilliseconds":  31.25,
+                                            "State":  "Running"
+                                        },
+                                        {
+                                            "Id":  17864,
+                                            "StartUtc":  "2026-10-10T11:56:46.0643020Z",
+                                            "TotalCpuMilliseconds":  8312.5,
+                                            "UserCpuMilliseconds":  8281.25,
+                                            "PrivilegedCpuMilliseconds":  31.25,
+                                            "State":  "Running"
+                                        },
+                                        {
+                                            "Id":  15128,
+                                            "StartUtc":  "2026-10-10T11:56:46.0643163Z",
+                                            "TotalCpuMilliseconds":  8359.375,
+                                            "UserCpuMilliseconds":  8328.125,
+                                            "PrivilegedCpuMilliseconds":  31.25,
+                                            "State":  "Running"
+                                        },
+                                        {
+                                            "Id":  5124,
+                                            "StartUtc":  "2026-10-10T11:56:46.0643366Z",
+                                            "TotalCpuMilliseconds":  8375,
+                                            "UserCpuMilliseconds":  8359.375,
+                                            "PrivilegedCpuMilliseconds":  15.625,
+                                            "State":  "Running"
+                                        },
+                                        {
+                                            "Id":  14524,
+                                            "StartUtc":  "2026-10-10T11:56:46.0643521Z",
+                                            "TotalCpuMilliseconds":  8312.5,
+                                            "UserCpuMilliseconds":  8281.25,
+                                            "PrivilegedCpuMilliseconds":  31.25,
+                                            "State":  "Running"
+                                        },
+                                        {
+                                            "Id":  11444,
+                                            "StartUtc":  "2026-10-10T11:56:46.0643725Z",
+                                            "TotalCpuMilliseconds":  4906.25,
+                                            "UserCpuMilliseconds":  4890.625,
+                                            "PrivilegedCpuMilliseconds":  15.625,
+                                            "State":  "Ready"
+                                        },
+                                        {
+                                            "Id":  6048,
+                                            "StartUtc":  "2026-10-10T11:56:46.0643887Z",
+                                            "TotalCpuMilliseconds":  4953.125,
+                                            "UserCpuMilliseconds":  4937.5,
+                                            "PrivilegedCpuMilliseconds":  15.625,
+                                            "State":  "Running"
+                                        },
+                                        {
+                                            "Id":  11832,
+                                            "StartUtc":  "2026-10-10T11:56:46.0644084Z",
+                                            "TotalCpuMilliseconds":  4750,
+                                            "UserCpuMilliseconds":  4734.375,
+                                            "PrivilegedCpuMilliseconds":  15.625,
+                                            "State":  "Running"
+                                        },
+                                        {
+                                            "Id":  8080,
+                                            "StartUtc":  "2026-10-10T11:56:46.0644217Z",
+                                            "TotalCpuMilliseconds":  4906.25,
+                                            "UserCpuMilliseconds":  4906.25,
+                                            "PrivilegedCpuMilliseconds":  0,
+                                            "State":  "Ready"
+                                        },
+                                        {
+                                            "Id":  17516,
+                                            "StartUtc":  "2026-10-10T11:56:46.0644335Z",
+                                            "TotalCpuMilliseconds":  5046.875,
+                                            "UserCpuMilliseconds":  5031.25,
+                                            "PrivilegedCpuMilliseconds":  15.625,
+                                            "State":  "Ready"
+                                        },
+                                        {
+                                            "Id":  7732,
+                                            "StartUtc":  "2026-10-10T11:56:46.0644457Z",
+                                            "TotalCpuMilliseconds":  5046.875,
+                                            "UserCpuMilliseconds":  5031.25,
+                                            "PrivilegedCpuMilliseconds":  15.625,
+                                            "State":  "Running"
+                                        },
+                                        {
+                                            "Id":  12980,
+                                            "StartUtc":  "2026-10-10T11:56:46.0644588Z",
+                                            "TotalCpuMilliseconds":  4718.75,
+                                            "UserCpuMilliseconds":  4703.125,
+                                            "PrivilegedCpuMilliseconds":  15.625,
+                                            "State":  "Running"
+                                        },
+                                        {
+                                            "Id":  10732,
+                                            "StartUtc":  "2026-10-10T11:56:46.0648042Z",
+                                            "TotalCpuMilliseconds":  0,
+                                            "UserCpuMilliseconds":  0,
+                                            "PrivilegedCpuMilliseconds":  0,
+                                            "State":  "Wait"
+                                        },
+                                        {
+                                            "Id":  16944,
+                                            "StartUtc":  "2026-10-10T11:56:46.0651729Z",
+                                            "TotalCpuMilliseconds":  0,
+                                            "UserCpuMilliseconds":  0,
+                                            "PrivilegedCpuMilliseconds":  0,
+                                            "State":  "Wait"
+                                        },
+                                        {
+                                            "Id":  14292,
+                                            "StartUtc":  "2026-10-10T11:56:46.0652411Z",
+                                            "TotalCpuMilliseconds":  46.875,
+                                            "UserCpuMilliseconds":  15.625,
+                                            "PrivilegedCpuMilliseconds":  31.25,
+                                            "State":  "Wait"
+                                        },
+                                        {
+                                            "Id":  9648,
+                                            "StartUtc":  "2026-10-10T11:56:46.0652945Z",
+                                            "TotalCpuMilliseconds":  312.5,
+                                            "UserCpuMilliseconds":  203.125,
+                                            "PrivilegedCpuMilliseconds":  109.375,
+                                            "State":  "Wait"
+                                        },
+                                        {
+                                            "Id":  7872,
+                                            "StartUtc":  "2026-10-10T11:56:46.0658365Z",
+                                            "TotalCpuMilliseconds":  0,
+                                            "UserCpuMilliseconds":  0,
+                                            "PrivilegedCpuMilliseconds":  0,
+                                            "State":  "Wait"
+                                        },
+                                        {
+                                            "Id":  12412,
+                                            "StartUtc":  "2026-10-10T11:56:46.0664698Z",
+                                            "TotalCpuMilliseconds":  0,
+                                            "UserCpuMilliseconds":  0,
+                                            "PrivilegedCpuMilliseconds":  0,
+                                            "State":  "Wait"
+                                        },
+                                        {
+                                            "Id":  2908,
+                                            "StartUtc":  "2026-10-10T11:56:46.0664888Z",
+                                            "TotalCpuMilliseconds":  0,
+                                            "UserCpuMilliseconds":  0,
+                                            "PrivilegedCpuMilliseconds":  0,
+                                            "State":  "Wait"
+                                        },
+                                        {
+                                            "Id":  3924,
+                                            "StartUtc":  "2026-10-10T11:56:46.0937719Z",
+                                            "TotalCpuMilliseconds":  0,
+                                            "UserCpuMilliseconds":  0,
+                                            "PrivilegedCpuMilliseconds":  0,
+                                            "State":  "Wait"
+                                        },
+                                        {
+                                            "Id":  8684,
+                                            "StartUtc":  "2026-10-10T11:56:46.0938705Z",
+                                            "TotalCpuMilliseconds":  0,
+                                            "UserCpuMilliseconds":  0,
+                                            "PrivilegedCpuMilliseconds":  0,
+                                            "State":  "Wait"
+                                        },
+                                        {
+                                            "Id":  7940,
+                                            "StartUtc":  "2026-10-10T11:56:55.6801143Z",
+                                            "TotalCpuMilliseconds":  0,
+                                            "UserCpuMilliseconds":  0,
+                                            "PrivilegedCpuMilliseconds":  0,
+                                            "State":  "Wait"
+                                        },
+                                        {
+                                            "Id":  12976,
+                                            "StartUtc":  "2026-10-10T11:56:57.0831345Z",
+                                            "TotalCpuMilliseconds":  0,
+                                            "UserCpuMilliseconds":  0,
+                                            "PrivilegedCpuMilliseconds":  0,
+                                            "State":  "Wait"
+                                        }
+                                    ],
+                        "Modules":  [
+                                        {
+                                            "Name":  "wcc_lite.exe",
+                                            "Path":  "C:\\WitcherMod\\verification\\g0-isolated\\toolkit\\bin\\x64_RedKit\\wcc_lite.exe",
+                                            "BaseAddress":  140695562223616,
+                                            "Bytes":  188235776
+                                        },
+                                        {
+                                            "Name":  "ntdll.dll",
+                                            "Path":  "C:\\WINDOWS\\SYSTEM32\\ntdll.dll",
+                                            "BaseAddress":  140725963718656,
+                                            "Bytes":  2519040
+                                        },
+                                        {
+                                            "Name":  "KERNEL32.DLL",
+                                            "Path":  "C:\\WINDOWS\\System32\\KERNEL32.DLL",
+                                            "BaseAddress":  140725936324608,
+                                            "Bytes":  831488
+                                        },
+                                        {
+                                            "Name":  "KERNELBASE.dll",
+                                            "Path":  "C:\\WINDOWS\\System32\\KERNELBASE.dll",
+                                            "BaseAddress":  140725919285248,
+                                            "Bytes":  4202496
+                                        },
+                                        {
+                                            "Name":  "USER32.dll",
+                                            "Path":  "C:\\WINDOWS\\System32\\USER32.dll",
+                                            "BaseAddress":  140725942550528,
+                                            "Bytes":  1896448
+                                        },
+                                        {
+                                            "Name":  "win32u.dll",
+                                            "Path":  "C:\\WINDOWS\\System32\\win32u.dll",
+                                            "BaseAddress":  140725925380096,
+                                            "Bytes":  159744
+                                        },
+                                        {
+                                            "Name":  "GDI32.dll",
+                                            "Path":  "C:\\WINDOWS\\System32\\GDI32.dll",
+                                            "BaseAddress":  140725935079424,
+                                            "Bytes":  176128
+                                        },
+                                        {
+                                            "Name":  "gdi32full.dll",
+                                            "Path":  "C:\\WINDOWS\\System32\\gdi32full.dll",
+                                            "BaseAddress":  140725924134912,
+                                            "Bytes":  1216512
+                                        },
+                                        {
+                                            "Name":  "msvcp_win.dll",
+                                            "Path":  "C:\\WINDOWS\\System32\\msvcp_win.dll",
+                                            "BaseAddress":  140725915484160,
+                                            "Bytes":  667648
+                                        },
+                                        {
+                                            "Name":  "ucrtbase.dll",
+                                            "Path":  "C:\\WINDOWS\\System32\\ucrtbase.dll",
+                                            "BaseAddress":  140725917843456,
+                                            "Bytes":  1359872
+                                        },
+                                        {
+                                            "Name":  "ADVAPI32.dll",
+                                            "Path":  "C:\\WINDOWS\\System32\\ADVAPI32.dll",
+                                            "BaseAddress":  140725940518912,
+                                            "Bytes":  770048
+                                        },
+                                        {
+                                            "Name":  "msvcrt.dll",
+                                            "Path":  "C:\\WINDOWS\\System32\\msvcrt.dll",
+                                            "BaseAddress":  140725937635328,
+                                            "Bytes":  692224
+                                        },
+                                        {
+                                            "Name":  "sechost.dll",
+                                            "Path":  "C:\\WINDOWS\\System32\\sechost.dll",
+                                            "BaseAddress":  140725933309952,
+                                            "Bytes":  692224
+                                        },
+                                        {
+                                            "Name":  "RPCRT4.dll",
+                                            "Path":  "C:\\WINDOWS\\System32\\RPCRT4.dll",
+                                            "BaseAddress":  140725941370880,
+                                            "Bytes":  1146880
+                                        },
+                                        {
+                                            "Name":  "SHELL32.dll",
+                                            "Path":  "C:\\WINDOWS\\System32\\SHELL32.dll",
+                                            "BaseAddress":  140725944647680,
+                                            "Bytes":  7962624
+                                        },
+                                        {
+                                            "Name":  "WS2_32.dll",
+                                            "Path":  "C:\\WINDOWS\\System32\\WS2_32.dll",
+                                            "BaseAddress":  140725954347008,
+                                            "Bytes":  524288
+                                        },
+                                        {
+                                            "Name":  "IMM32.dll",
+                                            "Path":  "C:\\WINDOWS\\System32\\IMM32.dll",
+                                            "BaseAddress":  140725935276032,
+                                            "Bytes":  200704
+                                        },
+                                        {
+                                            "Name":  "WINMM.dll",
+                                            "Path":  "C:\\WINDOWS\\SYSTEM32\\WINMM.dll",
+                                            "BaseAddress":  140724588904448,
+                                            "Bytes":  221184
+                                        },
+                                        {
+                                            "Name":  "VCOMP140.DLL",
+                                            "Path":  "C:\\WINDOWS\\SYSTEM32\\VCOMP140.DLL",
+                                            "BaseAddress":  140725820981248,
+                                            "Bytes":  217088
+                                        },
+                                        {
+                                            "Name":  "COMCTL32.dll",
+                                            "Path":  "C:\\WINDOWS\\WinSxS\\amd64_microsoft.windows.common-controls_6595b64144ccf1df_6.0.26100.9278_none_3e0d1ba8e3303201\\COMCTL32.dll",
+                                            "BaseAddress":  140725693841408,
+                                            "Bytes":  2686976
+                                        },
+                                        {
+                                            "Name":  "SHLWAPI.dll",
+                                            "Path":  "C:\\WINDOWS\\System32\\SHLWAPI.dll",
+                                            "BaseAddress":  140725932326912,
+                                            "Bytes":  417792
+                                        },
+                                        {
+                                            "Name":  "shcore.dll",
+                                            "Path":  "C:\\WINDOWS\\System32\\shcore.dll",
+                                            "BaseAddress":  140725939470336,
+                                            "Bytes":  1028096
+                                        },
+                                        {
+                                            "Name":  "sl.interposer.dll",
+                                            "Path":  "C:\\WitcherMod\\verification\\g0-isolated\\toolkit\\bin\\x64_RedKit\\sl.interposer.dll",
+                                            "BaseAddress":  140725322973184,
+                                            "Bytes":  663552
+                                        },
+                                        {
+                                            "Name":  "dbghelp.dll",
+                                            "Path":  "C:\\WINDOWS\\SYSTEM32\\dbghelp.dll",
+                                            "BaseAddress":  140725781069824,
+                                            "Bytes":  2408448
+                                        },
+                                        {
+                                            "Name":  "ole32.dll",
+                                            "Path":  "C:\\WINDOWS\\System32\\ole32.dll",
+                                            "BaseAddress":  140725930622976,
+                                            "Bytes":  1679360
+                                        },
+                                        {
+                                            "Name":  "combase.dll",
+                                            "Path":  "C:\\WINDOWS\\System32\\combase.dll",
+                                            "BaseAddress":  140725959720960,
+                                            "Bytes":  3690496
+                                        },
+                                        {
+                                            "Name":  "OLEAUT32.dll",
+                                            "Path":  "C:\\WINDOWS\\System32\\OLEAUT32.dll",
+                                            "BaseAddress":  140725938487296,
+                                            "Bytes":  888832
+                                        },
+                                        {
+                                            "Name":  "WININET.dll",
+                                            "Path":  "C:\\WINDOWS\\SYSTEM32\\WININET.dll",
+                                            "BaseAddress":  140725663432704,
+                                            "Bytes":  2699264
+                                        },
+                                        {
+                                            "Name":  "libfbxsdk.dll",
+                                            "Path":  "C:\\WitcherMod\\verification\\g0-isolated\\toolkit\\bin\\x64_RedKit\\libfbxsdk.dll",
+                                            "BaseAddress":  140725281095680,
+                                            "Bytes":  8085504
+                                        },
+                                        {
+                                            "Name":  "SETUPAPI.dll",
+                                            "Path":  "C:\\WINDOWS\\System32\\SETUPAPI.dll",
+                                            "BaseAddress":  140725954936832,
+                                            "Bytes":  4747264
+                                        },
+                                        {
+                                            "Name":  "POWRPROF.dll",
+                                            "Path":  "C:\\WINDOWS\\SYSTEM32\\POWRPROF.dll",
+                                            "BaseAddress":  140725913911296,
+                                            "Bytes":  385024
+                                        },
+                                        {
+                                            "Name":  "DSOUND.dll",
+                                            "Path":  "C:\\WINDOWS\\SYSTEM32\\DSOUND.dll",
+                                            "BaseAddress":  140725322317824,
+                                            "Bytes":  606208
+                                        },
+                                        {
+                                            "Name":  "libcurl.dll",
+                                            "Path":  "C:\\WitcherMod\\verification\\g0-isolated\\toolkit\\bin\\x64_RedKit\\libcurl.dll",
+                                            "BaseAddress":  140725321859072,
+                                            "Bytes":  438272
+                                        },
+                                        {
+                                            "Name":  "MarkersSystemDB_x64.dll",
+                                            "Path":  "C:\\WitcherMod\\verification\\g0-isolated\\toolkit\\bin\\x64_RedKit\\MarkersSystemDB_x64.dll",
+                                            "BaseAddress":  140725765799936,
+                                            "Bytes":  278528
+                                        },
+                                        {
+                                            "Name":  "WLDAP32.dll",
+                                            "Path":  "C:\\WINDOWS\\System32\\WLDAP32.dll",
+                                            "BaseAddress":  140725932785664,
+                                            "Bytes":  475136
+                                        },
+                                        {
+                                            "Name":  "USP10.dll",
+                                            "Path":  "C:\\WINDOWS\\SYSTEM32\\USP10.dll",
+                                            "BaseAddress":  140725376057344,
+                                            "Bytes":  102400
+                                        },
+                                        {
+                                            "Name":  "CRYPT32.dll",
+                                            "Path":  "C:\\WINDOWS\\System32\\CRYPT32.dll",
+                                            "BaseAddress":  140725916205056,
+                                            "Bytes":  1564672
+                                        },
+                                        {
+                                            "Name":  "Normaliz.dll",
+                                            "Path":  "C:\\WINDOWS\\System32\\Normaliz.dll",
+                                            "BaseAddress":  140725927149568,
+                                            "Bytes":  32768
+                                        },
+                                        {
+                                            "Name":  "d3d11.dll",
+                                            "Path":  "C:\\WINDOWS\\SYSTEM32\\d3d11.dll",
+                                            "BaseAddress":  140725843263488,
+                                            "Bytes":  2490368
+                                        },
+                                        {
+                                            "Name":  "D3DCOMPILER_47.dll",
+                                            "Path":  "C:\\WitcherMod\\verification\\g0-isolated\\toolkit\\bin\\x64_RedKit\\D3DCOMPILER_47.dll",
+                                            "BaseAddress":  140725317271552,
+                                            "Bytes":  4530176
+                                        },
+                                        {
+                                            "Name":  "GFSDK_SSAO_D3D12.win64.dll",
+                                            "Path":  "C:\\WitcherMod\\verification\\g0-isolated\\toolkit\\bin\\x64_RedKit\\GFSDK_SSAO_D3D12.win64.dll",
+                                            "BaseAddress":  140725279850496,
+                                            "Bytes":  1236992
+                                        },
+                                        {
+                                            "Name":  "libxell.dll",
+                                            "Path":  "C:\\WitcherMod\\verification\\g0-isolated\\toolkit\\bin\\x64_RedKit\\libxell.dll",
+                                            "BaseAddress":  140725279457280,
+                                            "Bytes":  376832
+                                        },
+                                        {
+                                            "Name":  "GFSDK_Aftermath_Lib.x64.dll",
+                                            "Path":  "C:\\WitcherMod\\verification\\g0-isolated\\toolkit\\bin\\x64_RedKit\\GFSDK_Aftermath_Lib.x64.dll",
+                                            "BaseAddress":  140724371062784,
+                                            "Bytes":  5849088
+                                        },
+                                        {
+                                            "Name":  "MSVCP140.dll",
+                                            "Path":  "C:\\WINDOWS\\SYSTEM32\\MSVCP140.dll",
+                                            "BaseAddress":  140725668216832,
+                                            "Bytes":  643072
+                                        },
+                                        {
+                                            "Name":  "VCRUNTIME140_1.dll",
+                                            "Path":  "C:\\WINDOWS\\SYSTEM32\\VCRUNTIME140_1.dll",
+                                            "BaseAddress":  140725742862336,
+                                            "Bytes":  49152
+                                        },
+                                        {
+                                            "Name":  "VCRUNTIME140.dll",
+                                            "Path":  "C:\\WINDOWS\\SYSTEM32\\VCRUNTIME140.dll",
+                                            "BaseAddress":  140725669855232,
+                                            "Bytes":  180224
+                                        },
+                                        {
+                                            "Name":  "dxcompiler.dll",
+                                            "Path":  "C:\\WitcherMod\\verification\\g0-isolated\\toolkit\\bin\\x64_RedKit\\dxcompiler.dll",
+                                            "BaseAddress":  140722970230784,
+                                            "Bytes":  17969152
+                                        },
+                                        {
+                                            "Name":  "libxess_fg.dll",
+                                            "Path":  "C:\\WitcherMod\\verification\\g0-isolated\\toolkit\\bin\\x64_RedKit\\libxess_fg.dll",
+                                            "BaseAddress":  140722753503232,
+                                            "Bytes":  47157248
+                                        },
+                                        {
+                                            "Name":  "amd_ags_x64.dll",
+                                            "Path":  "C:\\WitcherMod\\verification\\g0-isolated\\toolkit\\bin\\x64_RedKit\\amd_ags_x64.dll",
+                                            "BaseAddress":  140725820784640,
+                                            "Bytes":  188416
+                                        },
+                                        {
+                                            "Name":  "REDGalaxy64.dll",
+                                            "Path":  "C:\\WitcherMod\\verification\\g0-isolated\\toolkit\\bin\\x64_RedKit\\REDGalaxy64.dll",
+                                            "BaseAddress":  140722962169856,
+                                            "Bytes":  8024064
+                                        },
+                                        {
+                                            "Name":  "XAudio2_9Redist.dll",
+                                            "Path":  "C:\\WitcherMod\\verification\\g0-isolated\\toolkit\\bin\\x64_RedKit\\XAudio2_9Redist.dll",
+                                            "BaseAddress":  140725278408704,
+                                            "Bytes":  1019904
+                                        },
+                                        {
+                                            "Name":  "libxess.dll",
+                                            "Path":  "C:\\WitcherMod\\verification\\g0-isolated\\toolkit\\bin\\x64_RedKit\\libxess.dll",
+                                            "BaseAddress":  140722800689152,
+                                            "Bytes":  77836288
+                                        },
+                                        {
+                                            "Name":  "PhysX3Common_x64.dll",
+                                            "Path":  "C:\\WitcherMod\\verification\\g0-isolated\\toolkit\\bin\\x64_RedKit\\PhysX3Common_x64.dll",
+                                            "BaseAddress":  140725276442624,
+                                            "Bytes":  1961984
+                                        },
+                                        {
+                                            "Name":  "XINPUT9_1_0.dll",
+                                            "Path":  "C:\\WINDOWS\\SYSTEM32\\XINPUT9_1_0.dll",
+                                            "BaseAddress":  140725862662144,
+                                            "Bytes":  36864
+                                        },
+                                        {
+                                            "Name":  "WINHTTP.dll",
+                                            "Path":  "C:\\WINDOWS\\SYSTEM32\\WINHTTP.dll",
+                                            "BaseAddress":  140725776416768,
+                                            "Bytes":  1220608
+                                        },
+                                        {
+                                            "Name":  "DINPUT8.dll",
+                                            "Path":  "C:\\WINDOWS\\SYSTEM32\\DINPUT8.dll",
+                                            "BaseAddress":  140725294006272,
+                                            "Bytes":  307200
+                                        },
+                                        {
+                                            "Name":  "HID.DLL",
+                                            "Path":  "C:\\WINDOWS\\SYSTEM32\\HID.DLL",
+                                            "BaseAddress":  140725885075456,
+                                            "Bytes":  61440
+                                        },
+                                        {
+                                            "Name":  "ResampleDmo.DLL",
+                                            "Path":  "C:\\WINDOWS\\SYSTEM32\\ResampleDmo.DLL",
+                                            "BaseAddress":  140724439154688,
+                                            "Bytes":  749568
+                                        },
+                                        {
+                                            "Name":  "winmmbase.dll",
+                                            "Path":  "C:\\WINDOWS\\SYSTEM32\\winmmbase.dll",
+                                            "BaseAddress":  140725328084992,
+                                            "Bytes":  225280
+                                        },
+                                        {
+                                            "Name":  "dxgi.dll",
+                                            "Path":  "C:\\WINDOWS\\SYSTEM32\\dxgi.dll",
+                                            "BaseAddress":  140725867315200,
+                                            "Bytes":  1290240
+                                        },
+                                        {
+                                            "Name":  "CRYPTSP.dll",
+                                            "Path":  "C:\\WINDOWS\\SYSTEM32\\CRYPTSP.dll",
+                                            "BaseAddress":  140725905326080,
+                                            "Bytes":  110592
+                                        },
+                                        {
+                                            "Name":  "d3d12.dll",
+                                            "Path":  "C:\\WINDOWS\\SYSTEM32\\d3d12.dll",
+                                            "BaseAddress":  140725746925568,
+                                            "Bytes":  143360
+                                        },
+                                        {
+                                            "Name":  "CFGMGR32.dll",
+                                            "Path":  "C:\\WINDOWS\\SYSTEM32\\CFGMGR32.dll",
+                                            "BaseAddress":  140725910634496,
+                                            "Bytes":  335872
+                                        },
+                                        {
+                                            "Name":  "VERSION.dll",
+                                            "Path":  "C:\\WINDOWS\\SYSTEM32\\VERSION.dll",
+                                            "BaseAddress":  140725758984192,
+                                            "Bytes":  45056
+                                        },
+                                        {
+                                            "Name":  "bcrypt.dll",
+                                            "Path":  "C:\\WINDOWS\\SYSTEM32\\bcrypt.dll",
+                                            "BaseAddress":  140725914370048,
+                                            "Bytes":  172032
+                                        },
+                                        {
+                                            "Name":  "AVRT.dll",
+                                            "Path":  "C:\\WINDOWS\\SYSTEM32\\AVRT.dll",
+                                            "BaseAddress":  140725758132224,
+                                            "Bytes":  45056
+                                        },
+                                        {
+                                            "Name":  "msdmo.dll",
+                                            "Path":  "C:\\WINDOWS\\SYSTEM32\\msdmo.dll",
+                                            "BaseAddress":  140723531939840,
+                                            "Bytes":  57344
+                                        },
+                                        {
+                                            "Name":  "dbgcore.DLL",
+                                            "Path":  "C:\\WINDOWS\\SYSTEM32\\dbgcore.DLL",
+                                            "BaseAddress":  140725308686336,
+                                            "Bytes":  241664
+                                        },
+                                        {
+                                            "Name":  "UMPDC.dll",
+                                            "Path":  "C:\\WINDOWS\\SYSTEM32\\UMPDC.dll",
+                                            "BaseAddress":  140725913780224,
+                                            "Bytes":  86016
+                                        },
+                                        {
+                                            "Name":  "kernel.appcore.dll",
+                                            "Path":  "C:\\WINDOWS\\SYSTEM32\\kernel.appcore.dll",
+                                            "BaseAddress":  140725895102464,
+                                            "Bytes":  110592
+                                        },
+                                        {
+                                            "Name":  "bcryptPrimitives.dll",
+                                            "Path":  "C:\\WINDOWS\\System32\\bcryptPrimitives.dll",
+                                            "BaseAddress":  140725926363136,
+                                            "Bytes":  704512
+                                        },
+                                        {
+                                            "Name":  "inputhost.dll",
+                                            "Path":  "C:\\WINDOWS\\SYSTEM32\\inputhost.dll",
+                                            "BaseAddress":  140725372649472,
+                                            "Bytes":  1978368
+                                        },
+                                        {
+                                            "Name":  "CoreMessaging.dll",
+                                            "Path":  "C:\\WINDOWS\\SYSTEM32\\CoreMessaging.dll",
+                                            "BaseAddress":  140725854666752,
+                                            "Bytes":  1224704
+                                        },
+                                        {
+                                            "Name":  "windows.storage.dll",
+                                            "Path":  "C:\\WINDOWS\\SYSTEM32\\windows.storage.dll",
+                                            "BaseAddress":  140725875900416,
+                                            "Bytes":  9101312
+                                        },
+                                        {
+                                            "Name":  "mswsock.dll",
+                                            "Path":  "C:\\WINDOWS\\system32\\mswsock.dll",
+                                            "BaseAddress":  140725901000704,
+                                            "Bytes":  442368
+                                        },
+                                        {
+                                            "Name":  "clbcatq.dll",
+                                            "Path":  "C:\\WINDOWS\\System32\\clbcatq.dll",
+                                            "BaseAddress":  140725935538176,
+                                            "Bytes":  712704
+                                        },
+                                        {
+                                            "Name":  "MMDevApi.dll",
+                                            "Path":  "C:\\WINDOWS\\System32\\MMDevApi.dll",
+                                            "BaseAddress":  140725779628032,
+                                            "Bytes":  675840
+                                        },
+                                        {
+                                            "Name":  "DEVOBJ.dll",
+                                            "Path":  "C:\\WINDOWS\\System32\\DEVOBJ.dll",
+                                            "BaseAddress":  140725910372352,
+                                            "Bytes":  192512
+                                        },
+                                        {
+                                            "Name":  "WINTRUST.dll",
+                                            "Path":  "C:\\WINDOWS\\System32\\WINTRUST.dll",
+                                            "BaseAddress":  140725923545088,
+                                            "Bytes":  532480
+                                        },
+                                        {
+                                            "Name":  "MSASN1.dll",
+                                            "Path":  "C:\\WINDOWS\\SYSTEM32\\MSASN1.dll",
+                                            "BaseAddress":  140725905784832,
+                                            "Bytes":  77824
+                                        },
+                                        {
+                                            "Name":  "GameInput.dll",
+                                            "Path":  "C:\\WINDOWS\\system32\\GameInput.dll",
+                                            "BaseAddress":  140725685190656,
+                                            "Bytes":  417792
+                                        },
+                                        {
+                                            "Name":  "dxcore.dll",
+                                            "Path":  "C:\\WINDOWS\\SYSTEM32\\dxcore.dll",
+                                            "BaseAddress":  140725866987520,
+                                            "Bytes":  278528
+                                        },
+                                        {
+                                            "Name":  "directxdatabasehelper.dll",
+                                            "Path":  "C:\\WINDOWS\\SYSTEM32\\directxdatabasehelper.dll",
+                                            "BaseAddress":  140725768355840,
+                                            "Bytes":  385024
+                                        },
+                                        {
+                                            "Name":  "cryptnet.dll",
+                                            "Path":  "C:\\WINDOWS\\SYSTEM32\\cryptnet.dll",
+                                            "BaseAddress":  140725737095168,
+                                            "Bytes":  241664
+                                        },
+                                        {
+                                            "Name":  "cryptbase.dll",
+                                            "Path":  "C:\\WINDOWS\\SYSTEM32\\cryptbase.dll",
+                                            "BaseAddress":  140725903491072,
+                                            "Bytes":  49152
+                                        },
+                                        {
+                                            "Name":  "wldp.dll",
+                                            "Path":  "C:\\WINDOWS\\SYSTEM32\\wldp.dll",
+                                            "BaseAddress":  140725904277504,
+                                            "Bytes":  434176
+                                        },
+                                        {
+                                            "Name":  "drvstore.dll",
+                                            "Path":  "C:\\WINDOWS\\SYSTEM32\\drvstore.dll",
+                                            "BaseAddress":  140725741289472,
+                                            "Bytes":  1548288
+                                        },
+                                        {
+                                            "Name":  "D3D12Core.dll",
+                                            "Path":  "C:\\WitcherMod\\verification\\g0-isolated\\toolkit\\bin\\x64_RedKit\\D3D12_0\\D3D12Core.dll",
+                                            "BaseAddress":  140722957058048,
+                                            "Bytes":  5087232
+                                        },
+                                        {
+                                            "Name":  "igc64.dll",
+                                            "Path":  "C:\\WINDOWS\\System32\\DriverStore\\FileRepository\\iigd_dch.inf_amd64_289d02e75bd0bd43\\igc64.dll",
+                                            "BaseAddress":  140725421277184,
+                                            "Bytes":  59301888
+                                        },
+                                        {
+                                            "Name":  "d3d10warp.dll",
+                                            "Path":  "C:\\WINDOWS\\SYSTEM32\\d3d10warp.dll",
+                                            "BaseAddress":  140725723398144,
+                                            "Bytes":  5963776
+                                        },
+                                        {
+                                            "Name":  "D3DSCache.dll",
+                                            "Path":  "C:\\WINDOWS\\SYSTEM32\\D3DSCache.dll",
+                                            "BaseAddress":  140724370079744,
+                                            "Bytes":  913408
+                                        },
+                                        {
+                                            "Name":  "USERENV.dll",
+                                            "Path":  "C:\\WINDOWS\\SYSTEM32\\USERENV.dll",
+                                            "BaseAddress":  140725901721600,
+                                            "Bytes":  212992
+                                        }
+                                    ],
+                        "Contexts":  [
+                                         {
+                                             "ProcessId":  18028,
+                                             "ThreadId":  8716,
+                                             "SuspendPreviousCount":  0,
+                                             "ResumePreviousCount":  1,
+                                             "Suspended":  true,
+                                             "ResumeAttempted":  true,
+                                             "ResumeSucceeded":  true,
+                                             "StackReadSucceeded":  true,
+                                             "Rip":  "00007FF63FAF5A16",
+                                             "Rsp":  "0000005C947FF210",
+                                             "ContextBase64":  "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAQAQAAAAAAAzAAAAAAAAAAAAKwCHAgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAQ8n+UXAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAWWq8/9n8AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=",
+                                             "StackBase64":  "wPJ/lFwAAADA8n+UXAAAAM3BaUL2fwAAgPJ/lFwAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAQAAAAAAAAAOxwFD/2fwAAAACfoVUCAAAAAAAAAAAAAAkAAAAAAAAAAAAAAAAAAABQAC6gQQIAAODRLaBFAgAAAQAAAAAAAAAQYqVF9n8AAA==",
+                                             "Error":  null,
+                                             "ResumeError":  null,
+                                             "StackBytes":  256,
+                                             "StackReadError":  0
+                                         },
+                                         {
+                                             "ProcessId":  18028,
+                                             "ThreadId":  10940,
+                                             "SuspendPreviousCount":  0,
+                                             "ResumePreviousCount":  1,
+                                             "Suspended":  true,
+                                             "ResumeAttempted":  true,
+                                             "ResumeSucceeded":  true,
+                                             "StackReadSucceeded":  true,
+                                             "Rip":  "00007FF63FAF6280",
+                                             "Rsp":  "0000005C9F3FFCF8",
+                                             "ContextBase64":  "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAQAQAAAAAAAzAAAAAAAAAAAAKwCHAgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAD4/D+fXAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACAYq8/9n8AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=",
+                                             "StackBase64":  "IhepP/Z/AAAAAAAARQIAAAUAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAICLjp9FAgAARE2vP/Z/AADgMamfRQIAAOAxqZ9FAgAAAAAAAAAAAACAi46fRQIAAAAAAAAAAAAAoPJyPfZ/AACAi46fRQIAAAAAAAAAAAAAAAAAAAAAAACAi46fRQIAAP7/////////AAAAAAAAAACAtSafQQIAADDNWk79fwAAgLUmn0ECAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAIfNdE/9fwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+                                             "Error":  null,
+                                             "ResumeError":  null,
+                                             "StackBytes":  256,
+                                             "StackReadError":  0
+                                         },
+                                         {
+                                             "ProcessId":  18028,
+                                             "ThreadId":  5124,
+                                             "SuspendPreviousCount":  0,
+                                             "ResumePreviousCount":  1,
+                                             "Suspended":  true,
+                                             "ResumeAttempted":  true,
+                                             "ResumeSucceeded":  true,
+                                             "StackReadSucceeded":  true,
+                                             "Rip":  "00007FF63FAF6289",
+                                             "Rsp":  "0000005C9FBFF6C8",
+                                             "ContextBase64":  "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAQAQAAAAAAAzAAAAAAAAAAAAKwCHAgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAADI9r+fXAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACJYq8/9n8AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=",
+                                             "StackBase64":  "IhepP/Z/AAAAAAAARQIAAAUAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAMBkjp9FAgAARE2vP/Z/AADgO6mfRQIAAOA7qZ9FAgAAAAAAAAAAAADAZI6fRQIAAAAAAAAAAAAAoPJyPfZ/AADAZI6fRQIAAAAAAAAAAAAAAAAAAAAAAADAZI6fRQIAAP7/////////AAAAAAAAAABgriafQQIAADDNWk79fwAAYK4mn0ECAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAIfNdE/9fwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+                                             "Error":  null,
+                                             "ResumeError":  null,
+                                             "StackBytes":  256,
+                                             "StackReadError":  0
+                                         }
+                                     ],
+                        "Error":  null
+                    },
+                    {
+                        "Label":  "thread-context-30s",
+                        "ElapsedMilliseconds":  30005,
+                        "Utc":  "2026-10-10T11:57:15.8418404Z",
+                        "Exited":  false,
+                        "TotalCpuMilliseconds":  246500,
+                        "UserCpuMilliseconds":  245281.25,
+                        "PrivilegedCpuMilliseconds":  1218.75,
+                        "Affinity":  268435455,
+                        "Threads":  [
+                                        {
+                                            "Id":  8716,
+                                            "StartUtc":  "2026-10-10T11:56:45.8378928Z",
+                                            "TotalCpuMilliseconds":  27250,
+                                            "UserCpuMilliseconds":  26812.5,
+                                            "PrivilegedCpuMilliseconds":  437.5,
+                                            "State":  "Running"
+                                        },
+                                        {
+                                            "Id":  4924,
+                                            "StartUtc":  "2026-10-10T11:56:45.8522324Z",
+                                            "TotalCpuMilliseconds":  0,
+                                            "UserCpuMilliseconds":  0,
+                                            "PrivilegedCpuMilliseconds":  0,
+                                            "State":  "Wait"
+                                        },
+                                        {
+                                            "Id":  15164,
+                                            "StartUtc":  "2026-10-10T11:56:45.8524310Z",
+                                            "TotalCpuMilliseconds":  0,
+                                            "UserCpuMilliseconds":  0,
+                                            "PrivilegedCpuMilliseconds":  0,
+                                            "State":  "Wait"
+                                        },
+                                        {
+                                            "Id":  13820,
+                                            "StartUtc":  "2026-10-10T11:56:45.8525334Z",
+                                            "TotalCpuMilliseconds":  0,
+                                            "UserCpuMilliseconds":  0,
+                                            "PrivilegedCpuMilliseconds":  0,
+                                            "State":  "Wait"
+                                        },
+                                        {
+                                            "Id":  14744,
+                                            "StartUtc":  "2026-10-10T11:56:45.8647009Z",
+                                            "TotalCpuMilliseconds":  0,
+                                            "UserCpuMilliseconds":  0,
+                                            "PrivilegedCpuMilliseconds":  0,
+                                            "State":  "Wait"
+                                        },
+                                        {
+                                            "Id":  5684,
+                                            "StartUtc":  "2026-10-10T11:56:45.8660671Z",
+                                            "TotalCpuMilliseconds":  0,
+                                            "UserCpuMilliseconds":  0,
+                                            "PrivilegedCpuMilliseconds":  0,
+                                            "State":  "Wait"
+                                        },
+                                        {
+                                            "Id":  12848,
+                                            "StartUtc":  "2026-10-10T11:56:45.9461024Z",
+                                            "TotalCpuMilliseconds":  0,
+                                            "UserCpuMilliseconds":  0,
+                                            "PrivilegedCpuMilliseconds":  0,
+                                            "State":  "Wait"
+                                        },
+                                        {
+                                            "Id":  3732,
+                                            "StartUtc":  "2026-10-10T11:56:45.9461382Z",
+                                            "TotalCpuMilliseconds":  0,
+                                            "UserCpuMilliseconds":  0,
+                                            "PrivilegedCpuMilliseconds":  0,
+                                            "State":  "Wait"
+                                        },
+                                        {
+                                            "Id":  13304,
+                                            "StartUtc":  "2026-10-10T11:56:45.9464795Z",
+                                            "TotalCpuMilliseconds":  0,
+                                            "UserCpuMilliseconds":  0,
+                                            "PrivilegedCpuMilliseconds":  0,
+                                            "State":  "Wait"
+                                        },
+                                        {
+                                            "Id":  6916,
+                                            "StartUtc":  "2026-10-10T11:56:46.0641955Z",
+                                            "TotalCpuMilliseconds":  11500,
+                                            "UserCpuMilliseconds":  11500,
+                                            "PrivilegedCpuMilliseconds":  0,
+                                            "State":  "Ready"
+                                        },
+                                        {
+                                            "Id":  13120,
+                                            "StartUtc":  "2026-10-10T11:56:46.0642279Z",
+                                            "TotalCpuMilliseconds":  12296.875,
+                                            "UserCpuMilliseconds":  12000,
+                                            "PrivilegedCpuMilliseconds":  296.875,
+                                            "State":  "Running"
+                                        },
+                                        {
+                                            "Id":  17064,
+                                            "StartUtc":  "2026-10-10T11:56:46.0642427Z",
+                                            "TotalCpuMilliseconds":  10906.25,
+                                            "UserCpuMilliseconds":  10906.25,
+                                            "PrivilegedCpuMilliseconds":  0,
+                                            "State":  "Ready"
+                                        },
+                                        {
+                                            "Id":  10940,
+                                            "StartUtc":  "2026-10-10T11:56:46.0642720Z",
+                                            "TotalCpuMilliseconds":  18203.125,
+                                            "UserCpuMilliseconds":  18156.25,
+                                            "PrivilegedCpuMilliseconds":  46.875,
+                                            "State":  "Running"
+                                        },
+                                        {
+                                            "Id":  13004,
+                                            "StartUtc":  "2026-10-10T11:56:46.0642876Z",
+                                            "TotalCpuMilliseconds":  18203.125,
+                                            "UserCpuMilliseconds":  18171.875,
+                                            "PrivilegedCpuMilliseconds":  31.25,
+                                            "State":  "Running"
+                                        },
+                                        {
+                                            "Id":  17864,
+                                            "StartUtc":  "2026-10-10T11:56:46.0643020Z",
+                                            "TotalCpuMilliseconds":  18171.875,
+                                            "UserCpuMilliseconds":  18140.625,
+                                            "PrivilegedCpuMilliseconds":  31.25,
+                                            "State":  "Running"
+                                        },
+                                        {
+                                            "Id":  15128,
+                                            "StartUtc":  "2026-10-10T11:56:46.0643163Z",
+                                            "TotalCpuMilliseconds":  18187.5,
+                                            "UserCpuMilliseconds":  18140.625,
+                                            "PrivilegedCpuMilliseconds":  46.875,
+                                            "State":  "Running"
+                                        },
+                                        {
+                                            "Id":  5124,
+                                            "StartUtc":  "2026-10-10T11:56:46.0643366Z",
+                                            "TotalCpuMilliseconds":  18218.75,
+                                            "UserCpuMilliseconds":  18203.125,
+                                            "PrivilegedCpuMilliseconds":  15.625,
+                                            "State":  "Running"
+                                        },
+                                        {
+                                            "Id":  14524,
+                                            "StartUtc":  "2026-10-10T11:56:46.0643521Z",
+                                            "TotalCpuMilliseconds":  18171.875,
+                                            "UserCpuMilliseconds":  18140.625,
+                                            "PrivilegedCpuMilliseconds":  31.25,
+                                            "State":  "Running"
+                                        },
+                                        {
+                                            "Id":  11444,
+                                            "StartUtc":  "2026-10-10T11:56:46.0643725Z",
+                                            "TotalCpuMilliseconds":  10453.125,
+                                            "UserCpuMilliseconds":  10437.5,
+                                            "PrivilegedCpuMilliseconds":  15.625,
+                                            "State":  "Running"
+                                        },
+                                        {
+                                            "Id":  6048,
+                                            "StartUtc":  "2026-10-10T11:56:46.0643887Z",
+                                            "TotalCpuMilliseconds":  10921.875,
+                                            "UserCpuMilliseconds":  10906.25,
+                                            "PrivilegedCpuMilliseconds":  15.625,
+                                            "State":  "Running"
+                                        },
+                                        {
+                                            "Id":  11832,
+                                            "StartUtc":  "2026-10-10T11:56:46.0644084Z",
+                                            "TotalCpuMilliseconds":  10406.25,
+                                            "UserCpuMilliseconds":  10390.625,
+                                            "PrivilegedCpuMilliseconds":  15.625,
+                                            "State":  "Ready"
+                                        },
+                                        {
+                                            "Id":  8080,
+                                            "StartUtc":  "2026-10-10T11:56:46.0644217Z",
+                                            "TotalCpuMilliseconds":  10843.75,
+                                            "UserCpuMilliseconds":  10828.125,
+                                            "PrivilegedCpuMilliseconds":  15.625,
+                                            "State":  "Ready"
+                                        },
+                                        {
+                                            "Id":  17516,
+                                            "StartUtc":  "2026-10-10T11:56:46.0644335Z",
+                                            "TotalCpuMilliseconds":  11000,
+                                            "UserCpuMilliseconds":  10984.375,
+                                            "PrivilegedCpuMilliseconds":  15.625,
+                                            "State":  "Running"
+                                        },
+                                        {
+                                            "Id":  7732,
+                                            "StartUtc":  "2026-10-10T11:56:46.0644457Z",
+                                            "TotalCpuMilliseconds":  10875,
+                                            "UserCpuMilliseconds":  10859.375,
+                                            "PrivilegedCpuMilliseconds":  15.625,
+                                            "State":  "Ready"
+                                        },
+                                        {
+                                            "Id":  12980,
+                                            "StartUtc":  "2026-10-10T11:56:46.0644588Z",
+                                            "TotalCpuMilliseconds":  10531.25,
+                                            "UserCpuMilliseconds":  10515.625,
+                                            "PrivilegedCpuMilliseconds":  15.625,
+                                            "State":  "Running"
+                                        },
+                                        {
+                                            "Id":  10732,
+                                            "StartUtc":  "2026-10-10T11:56:46.0648042Z",
+                                            "TotalCpuMilliseconds":  15.625,
+                                            "UserCpuMilliseconds":  0,
+                                            "PrivilegedCpuMilliseconds":  15.625,
+                                            "State":  "Wait"
+                                        },
+                                        {
+                                            "Id":  16944,
+                                            "StartUtc":  "2026-10-10T11:56:46.0651729Z",
+                                            "TotalCpuMilliseconds":  0,
+                                            "UserCpuMilliseconds":  0,
+                                            "PrivilegedCpuMilliseconds":  0,
+                                            "State":  "Wait"
+                                        },
+                                        {
+                                            "Id":  14292,
+                                            "StartUtc":  "2026-10-10T11:56:46.0652411Z",
+                                            "TotalCpuMilliseconds":  46.875,
+                                            "UserCpuMilliseconds":  15.625,
+                                            "PrivilegedCpuMilliseconds":  31.25,
+                                            "State":  "Wait"
+                                        },
+                                        {
+                                            "Id":  9648,
+                                            "StartUtc":  "2026-10-10T11:56:46.0652945Z",
+                                            "TotalCpuMilliseconds":  437.5,
+                                            "UserCpuMilliseconds":  312.5,
+                                            "PrivilegedCpuMilliseconds":  125,
+                                            "State":  "Wait"
+                                        },
+                                        {
+                                            "Id":  7872,
+                                            "StartUtc":  "2026-10-10T11:56:46.0658365Z",
+                                            "TotalCpuMilliseconds":  0,
+                                            "UserCpuMilliseconds":  0,
+                                            "PrivilegedCpuMilliseconds":  0,
+                                            "State":  "Wait"
+                                        },
+                                        {
+                                            "Id":  12412,
+                                            "StartUtc":  "2026-10-10T11:56:46.0664698Z",
+                                            "TotalCpuMilliseconds":  0,
+                                            "UserCpuMilliseconds":  0,
+                                            "PrivilegedCpuMilliseconds":  0,
+                                            "State":  "Wait"
+                                        },
+                                        {
+                                            "Id":  2908,
+                                            "StartUtc":  "2026-10-10T11:56:46.0664888Z",
+                                            "TotalCpuMilliseconds":  0,
+                                            "UserCpuMilliseconds":  0,
+                                            "PrivilegedCpuMilliseconds":  0,
+                                            "State":  "Wait"
+                                        },
+                                        {
+                                            "Id":  3924,
+                                            "StartUtc":  "2026-10-10T11:56:46.0937719Z",
+                                            "TotalCpuMilliseconds":  0,
+                                            "UserCpuMilliseconds":  0,
+                                            "PrivilegedCpuMilliseconds":  0,
+                                            "State":  "Wait"
+                                        },
+                                        {
+                                            "Id":  8684,
+                                            "StartUtc":  "2026-10-10T11:56:46.0938705Z",
+                                            "TotalCpuMilliseconds":  0,
+                                            "UserCpuMilliseconds":  0,
+                                            "PrivilegedCpuMilliseconds":  0,
+                                            "State":  "Wait"
+                                        },
+                                        {
+                                            "Id":  7940,
+                                            "StartUtc":  "2026-10-10T11:56:55.6801143Z",
+                                            "TotalCpuMilliseconds":  0,
+                                            "UserCpuMilliseconds":  0,
+                                            "PrivilegedCpuMilliseconds":  0,
+                                            "State":  "Wait"
+                                        },
+                                        {
+                                            "Id":  12976,
+                                            "StartUtc":  "2026-10-10T11:56:57.0831345Z",
+                                            "TotalCpuMilliseconds":  0,
+                                            "UserCpuMilliseconds":  0,
+                                            "PrivilegedCpuMilliseconds":  0,
+                                            "State":  "Wait"
+                                        }
+                                    ],
+                        "Modules":  [
+                                        {
+                                            "Name":  "wcc_lite.exe",
+                                            "Path":  "C:\\WitcherMod\\verification\\g0-isolated\\toolkit\\bin\\x64_RedKit\\wcc_lite.exe",
+                                            "BaseAddress":  140695562223616,
+                                            "Bytes":  188235776
+                                        },
+                                        {
+                                            "Name":  "ntdll.dll",
+                                            "Path":  "C:\\WINDOWS\\SYSTEM32\\ntdll.dll",
+                                            "BaseAddress":  140725963718656,
+                                            "Bytes":  2519040
+                                        },
+                                        {
+                                            "Name":  "KERNEL32.DLL",
+                                            "Path":  "C:\\WINDOWS\\System32\\KERNEL32.DLL",
+                                            "BaseAddress":  140725936324608,
+                                            "Bytes":  831488
+                                        },
+                                        {
+                                            "Name":  "KERNELBASE.dll",
+                                            "Path":  "C:\\WINDOWS\\System32\\KERNELBASE.dll",
+                                            "BaseAddress":  140725919285248,
+                                            "Bytes":  4202496
+                                        },
+                                        {
+                                            "Name":  "USER32.dll",
+                                            "Path":  "C:\\WINDOWS\\System32\\USER32.dll",
+                                            "BaseAddress":  140725942550528,
+                                            "Bytes":  1896448
+                                        },
+                                        {
+                                            "Name":  "win32u.dll",
+                                            "Path":  "C:\\WINDOWS\\System32\\win32u.dll",
+                                            "BaseAddress":  140725925380096,
+                                            "Bytes":  159744
+                                        },
+                                        {
+                                            "Name":  "GDI32.dll",
+                                            "Path":  "C:\\WINDOWS\\System32\\GDI32.dll",
+                                            "BaseAddress":  140725935079424,
+                                            "Bytes":  176128
+                                        },
+                                        {
+                                            "Name":  "gdi32full.dll",
+                                            "Path":  "C:\\WINDOWS\\System32\\gdi32full.dll",
+                                            "BaseAddress":  140725924134912,
+                                            "Bytes":  1216512
+                                        },
+                                        {
+                                            "Name":  "msvcp_win.dll",
+                                            "Path":  "C:\\WINDOWS\\System32\\msvcp_win.dll",
+                                            "BaseAddress":  140725915484160,
+                                            "Bytes":  667648
+                                        },
+                                        {
+                                            "Name":  "ucrtbase.dll",
+                                            "Path":  "C:\\WINDOWS\\System32\\ucrtbase.dll",
+                                            "BaseAddress":  140725917843456,
+                                            "Bytes":  1359872
+                                        },
+                                        {
+                                            "Name":  "ADVAPI32.dll",
+                                            "Path":  "C:\\WINDOWS\\System32\\ADVAPI32.dll",
+                                            "BaseAddress":  140725940518912,
+                                            "Bytes":  770048
+                                        },
+                                        {
+                                            "Name":  "msvcrt.dll",
+                                            "Path":  "C:\\WINDOWS\\System32\\msvcrt.dll",
+                                            "BaseAddress":  140725937635328,
+                                            "Bytes":  692224
+                                        },
+                                        {
+                                            "Name":  "sechost.dll",
+                                            "Path":  "C:\\WINDOWS\\System32\\sechost.dll",
+                                            "BaseAddress":  140725933309952,
+                                            "Bytes":  692224
+                                        },
+                                        {
+                                            "Name":  "RPCRT4.dll",
+                                            "Path":  "C:\\WINDOWS\\System32\\RPCRT4.dll",
+                                            "BaseAddress":  140725941370880,
+                                            "Bytes":  1146880
+                                        },
+                                        {
+                                            "Name":  "SHELL32.dll",
+                                            "Path":  "C:\\WINDOWS\\System32\\SHELL32.dll",
+                                            "BaseAddress":  140725944647680,
+                                            "Bytes":  7962624
+                                        },
+                                        {
+                                            "Name":  "WS2_32.dll",
+                                            "Path":  "C:\\WINDOWS\\System32\\WS2_32.dll",
+                                            "BaseAddress":  140725954347008,
+                                            "Bytes":  524288
+                                        },
+                                        {
+                                            "Name":  "IMM32.dll",
+                                            "Path":  "C:\\WINDOWS\\System32\\IMM32.dll",
+                                            "BaseAddress":  140725935276032,
+                                            "Bytes":  200704
+                                        },
+                                        {
+                                            "Name":  "WINMM.dll",
+                                            "Path":  "C:\\WINDOWS\\SYSTEM32\\WINMM.dll",
+                                            "BaseAddress":  140724588904448,
+                                            "Bytes":  221184
+                                        },
+                                        {
+                                            "Name":  "VCOMP140.DLL",
+                                            "Path":  "C:\\WINDOWS\\SYSTEM32\\VCOMP140.DLL",
+                                            "BaseAddress":  140725820981248,
+                                            "Bytes":  217088
+                                        },
+                                        {
+                                            "Name":  "COMCTL32.dll",
+                                            "Path":  "C:\\WINDOWS\\WinSxS\\amd64_microsoft.windows.common-controls_6595b64144ccf1df_6.0.26100.9278_none_3e0d1ba8e3303201\\COMCTL32.dll",
+                                            "BaseAddress":  140725693841408,
+                                            "Bytes":  2686976
+                                        },
+                                        {
+                                            "Name":  "SHLWAPI.dll",
+                                            "Path":  "C:\\WINDOWS\\System32\\SHLWAPI.dll",
+                                            "BaseAddress":  140725932326912,
+                                            "Bytes":  417792
+                                        },
+                                        {
+                                            "Name":  "shcore.dll",
+                                            "Path":  "C:\\WINDOWS\\System32\\shcore.dll",
+                                            "BaseAddress":  140725939470336,
+                                            "Bytes":  1028096
+                                        },
+                                        {
+                                            "Name":  "sl.interposer.dll",
+                                            "Path":  "C:\\WitcherMod\\verification\\g0-isolated\\toolkit\\bin\\x64_RedKit\\sl.interposer.dll",
+                                            "BaseAddress":  140725322973184,
+                                            "Bytes":  663552
+                                        },
+                                        {
+                                            "Name":  "dbghelp.dll",
+                                            "Path":  "C:\\WINDOWS\\SYSTEM32\\dbghelp.dll",
+                                            "BaseAddress":  140725781069824,
+                                            "Bytes":  2408448
+                                        },
+                                        {
+                                            "Name":  "ole32.dll",
+                                            "Path":  "C:\\WINDOWS\\System32\\ole32.dll",
+                                            "BaseAddress":  140725930622976,
+                                            "Bytes":  1679360
+                                        },
+                                        {
+                                            "Name":  "combase.dll",
+                                            "Path":  "C:\\WINDOWS\\System32\\combase.dll",
+                                            "BaseAddress":  140725959720960,
+                                            "Bytes":  3690496
+                                        },
+                                        {
+                                            "Name":  "OLEAUT32.dll",
+                                            "Path":  "C:\\WINDOWS\\System32\\OLEAUT32.dll",
+                                            "BaseAddress":  140725938487296,
+                                            "Bytes":  888832
+                                        },
+                                        {
+                                            "Name":  "WININET.dll",
+                                            "Path":  "C:\\WINDOWS\\SYSTEM32\\WININET.dll",
+                                            "BaseAddress":  140725663432704,
+                                            "Bytes":  2699264
+                                        },
+                                        {
+                                            "Name":  "libfbxsdk.dll",
+                                            "Path":  "C:\\WitcherMod\\verification\\g0-isolated\\toolkit\\bin\\x64_RedKit\\libfbxsdk.dll",
+                                            "BaseAddress":  140725281095680,
+                                            "Bytes":  8085504
+                                        },
+                                        {
+                                            "Name":  "SETUPAPI.dll",
+                                            "Path":  "C:\\WINDOWS\\System32\\SETUPAPI.dll",
+                                            "BaseAddress":  140725954936832,
+                                            "Bytes":  4747264
+                                        },
+                                        {
+                                            "Name":  "POWRPROF.dll",
+                                            "Path":  "C:\\WINDOWS\\SYSTEM32\\POWRPROF.dll",
+                                            "BaseAddress":  140725913911296,
+                                            "Bytes":  385024
+                                        },
+                                        {
+                                            "Name":  "DSOUND.dll",
+                                            "Path":  "C:\\WINDOWS\\SYSTEM32\\DSOUND.dll",
+                                            "BaseAddress":  140725322317824,
+                                            "Bytes":  606208
+                                        },
+                                        {
+                                            "Name":  "libcurl.dll",
+                                            "Path":  "C:\\WitcherMod\\verification\\g0-isolated\\toolkit\\bin\\x64_RedKit\\libcurl.dll",
+                                            "BaseAddress":  140725321859072,
+                                            "Bytes":  438272
+                                        },
+                                        {
+                                            "Name":  "MarkersSystemDB_x64.dll",
+                                            "Path":  "C:\\WitcherMod\\verification\\g0-isolated\\toolkit\\bin\\x64_RedKit\\MarkersSystemDB_x64.dll",
+                                            "BaseAddress":  140725765799936,
+                                            "Bytes":  278528
+                                        },
+                                        {
+                                            "Name":  "WLDAP32.dll",
+                                            "Path":  "C:\\WINDOWS\\System32\\WLDAP32.dll",
+                                            "BaseAddress":  140725932785664,
+                                            "Bytes":  475136
+                                        },
+                                        {
+                                            "Name":  "USP10.dll",
+                                            "Path":  "C:\\WINDOWS\\SYSTEM32\\USP10.dll",
+                                            "BaseAddress":  140725376057344,
+                                            "Bytes":  102400
+                                        },
+                                        {
+                                            "Name":  "CRYPT32.dll",
+                                            "Path":  "C:\\WINDOWS\\System32\\CRYPT32.dll",
+                                            "BaseAddress":  140725916205056,
+                                            "Bytes":  1564672
+                                        },
+                                        {
+                                            "Name":  "Normaliz.dll",
+                                            "Path":  "C:\\WINDOWS\\System32\\Normaliz.dll",
+                                            "BaseAddress":  140725927149568,
+                                            "Bytes":  32768
+                                        },
+                                        {
+                                            "Name":  "d3d11.dll",
+                                            "Path":  "C:\\WINDOWS\\SYSTEM32\\d3d11.dll",
+                                            "BaseAddress":  140725843263488,
+                                            "Bytes":  2490368
+                                        },
+                                        {
+                                            "Name":  "D3DCOMPILER_47.dll",
+                                            "Path":  "C:\\WitcherMod\\verification\\g0-isolated\\toolkit\\bin\\x64_RedKit\\D3DCOMPILER_47.dll",
+                                            "BaseAddress":  140725317271552,
+                                            "Bytes":  4530176
+                                        },
+                                        {
+                                            "Name":  "GFSDK_SSAO_D3D12.win64.dll",
+                                            "Path":  "C:\\WitcherMod\\verification\\g0-isolated\\toolkit\\bin\\x64_RedKit\\GFSDK_SSAO_D3D12.win64.dll",
+                                            "BaseAddress":  140725279850496,
+                                            "Bytes":  1236992
+                                        },
+                                        {
+                                            "Name":  "libxell.dll",
+                                            "Path":  "C:\\WitcherMod\\verification\\g0-isolated\\toolkit\\bin\\x64_RedKit\\libxell.dll",
+                                            "BaseAddress":  140725279457280,
+                                            "Bytes":  376832
+                                        },
+                                        {
+                                            "Name":  "GFSDK_Aftermath_Lib.x64.dll",
+                                            "Path":  "C:\\WitcherMod\\verification\\g0-isolated\\toolkit\\bin\\x64_RedKit\\GFSDK_Aftermath_Lib.x64.dll",
+                                            "BaseAddress":  140724371062784,
+                                            "Bytes":  5849088
+                                        },
+                                        {
+                                            "Name":  "MSVCP140.dll",
+                                            "Path":  "C:\\WINDOWS\\SYSTEM32\\MSVCP140.dll",
+                                            "BaseAddress":  140725668216832,
+                                            "Bytes":  643072
+                                        },
+                                        {
+                                            "Name":  "VCRUNTIME140_1.dll",
+                                            "Path":  "C:\\WINDOWS\\SYSTEM32\\VCRUNTIME140_1.dll",
+                                            "BaseAddress":  140725742862336,
+                                            "Bytes":  49152
+                                        },
+                                        {
+                                            "Name":  "VCRUNTIME140.dll",
+                                            "Path":  "C:\\WINDOWS\\SYSTEM32\\VCRUNTIME140.dll",
+                                            "BaseAddress":  140725669855232,
+                                            "Bytes":  180224
+                                        },
+                                        {
+                                            "Name":  "dxcompiler.dll",
+                                            "Path":  "C:\\WitcherMod\\verification\\g0-isolated\\toolkit\\bin\\x64_RedKit\\dxcompiler.dll",
+                                            "BaseAddress":  140722970230784,
+                                            "Bytes":  17969152
+                                        },
+                                        {
+                                            "Name":  "libxess_fg.dll",
+                                            "Path":  "C:\\WitcherMod\\verification\\g0-isolated\\toolkit\\bin\\x64_RedKit\\libxess_fg.dll",
+                                            "BaseAddress":  140722753503232,
+                                            "Bytes":  47157248
+                                        },
+                                        {
+                                            "Name":  "amd_ags_x64.dll",
+                                            "Path":  "C:\\WitcherMod\\verification\\g0-isolated\\toolkit\\bin\\x64_RedKit\\amd_ags_x64.dll",
+                                            "BaseAddress":  140725820784640,
+                                            "Bytes":  188416
+                                        },
+                                        {
+                                            "Name":  "REDGalaxy64.dll",
+                                            "Path":  "C:\\WitcherMod\\verification\\g0-isolated\\toolkit\\bin\\x64_RedKit\\REDGalaxy64.dll",
+                                            "BaseAddress":  140722962169856,
+                                            "Bytes":  8024064
+                                        },
+                                        {
+                                            "Name":  "XAudio2_9Redist.dll",
+                                            "Path":  "C:\\WitcherMod\\verification\\g0-isolated\\toolkit\\bin\\x64_RedKit\\XAudio2_9Redist.dll",
+                                            "BaseAddress":  140725278408704,
+                                            "Bytes":  1019904
+                                        },
+                                        {
+                                            "Name":  "libxess.dll",
+                                            "Path":  "C:\\WitcherMod\\verification\\g0-isolated\\toolkit\\bin\\x64_RedKit\\libxess.dll",
+                                            "BaseAddress":  140722800689152,
+                                            "Bytes":  77836288
+                                        },
+                                        {
+                                            "Name":  "PhysX3Common_x64.dll",
+                                            "Path":  "C:\\WitcherMod\\verification\\g0-isolated\\toolkit\\bin\\x64_RedKit\\PhysX3Common_x64.dll",
+                                            "BaseAddress":  140725276442624,
+                                            "Bytes":  1961984
+                                        },
+                                        {
+                                            "Name":  "XINPUT9_1_0.dll",
+                                            "Path":  "C:\\WINDOWS\\SYSTEM32\\XINPUT9_1_0.dll",
+                                            "BaseAddress":  140725862662144,
+                                            "Bytes":  36864
+                                        },
+                                        {
+                                            "Name":  "WINHTTP.dll",
+                                            "Path":  "C:\\WINDOWS\\SYSTEM32\\WINHTTP.dll",
+                                            "BaseAddress":  140725776416768,
+                                            "Bytes":  1220608
+                                        },
+                                        {
+                                            "Name":  "DINPUT8.dll",
+                                            "Path":  "C:\\WINDOWS\\SYSTEM32\\DINPUT8.dll",
+                                            "BaseAddress":  140725294006272,
+                                            "Bytes":  307200
+                                        },
+                                        {
+                                            "Name":  "HID.DLL",
+                                            "Path":  "C:\\WINDOWS\\SYSTEM32\\HID.DLL",
+                                            "BaseAddress":  140725885075456,
+                                            "Bytes":  61440
+                                        },
+                                        {
+                                            "Name":  "ResampleDmo.DLL",
+                                            "Path":  "C:\\WINDOWS\\SYSTEM32\\ResampleDmo.DLL",
+                                            "BaseAddress":  140724439154688,
+                                            "Bytes":  749568
+                                        },
+                                        {
+                                            "Name":  "winmmbase.dll",
+                                            "Path":  "C:\\WINDOWS\\SYSTEM32\\winmmbase.dll",
+                                            "BaseAddress":  140725328084992,
+                                            "Bytes":  225280
+                                        },
+                                        {
+                                            "Name":  "dxgi.dll",
+                                            "Path":  "C:\\WINDOWS\\SYSTEM32\\dxgi.dll",
+                                            "BaseAddress":  140725867315200,
+                                            "Bytes":  1290240
+                                        },
+                                        {
+                                            "Name":  "CRYPTSP.dll",
+                                            "Path":  "C:\\WINDOWS\\SYSTEM32\\CRYPTSP.dll",
+                                            "BaseAddress":  140725905326080,
+                                            "Bytes":  110592
+                                        },
+                                        {
+                                            "Name":  "d3d12.dll",
+                                            "Path":  "C:\\WINDOWS\\SYSTEM32\\d3d12.dll",
+                                            "BaseAddress":  140725746925568,
+                                            "Bytes":  143360
+                                        },
+                                        {
+                                            "Name":  "CFGMGR32.dll",
+                                            "Path":  "C:\\WINDOWS\\SYSTEM32\\CFGMGR32.dll",
+                                            "BaseAddress":  140725910634496,
+                                            "Bytes":  335872
+                                        },
+                                        {
+                                            "Name":  "VERSION.dll",
+                                            "Path":  "C:\\WINDOWS\\SYSTEM32\\VERSION.dll",
+                                            "BaseAddress":  140725758984192,
+                                            "Bytes":  45056
+                                        },
+                                        {
+                                            "Name":  "bcrypt.dll",
+                                            "Path":  "C:\\WINDOWS\\SYSTEM32\\bcrypt.dll",
+                                            "BaseAddress":  140725914370048,
+                                            "Bytes":  172032
+                                        },
+                                        {
+                                            "Name":  "AVRT.dll",
+                                            "Path":  "C:\\WINDOWS\\SYSTEM32\\AVRT.dll",
+                                            "BaseAddress":  140725758132224,
+                                            "Bytes":  45056
+                                        },
+                                        {
+                                            "Name":  "msdmo.dll",
+                                            "Path":  "C:\\WINDOWS\\SYSTEM32\\msdmo.dll",
+                                            "BaseAddress":  140723531939840,
+                                            "Bytes":  57344
+                                        },
+                                        {
+                                            "Name":  "dbgcore.DLL",
+                                            "Path":  "C:\\WINDOWS\\SYSTEM32\\dbgcore.DLL",
+                                            "BaseAddress":  140725308686336,
+                                            "Bytes":  241664
+                                        },
+                                        {
+                                            "Name":  "UMPDC.dll",
+                                            "Path":  "C:\\WINDOWS\\SYSTEM32\\UMPDC.dll",
+                                            "BaseAddress":  140725913780224,
+                                            "Bytes":  86016
+                                        },
+                                        {
+                                            "Name":  "kernel.appcore.dll",
+                                            "Path":  "C:\\WINDOWS\\SYSTEM32\\kernel.appcore.dll",
+                                            "BaseAddress":  140725895102464,
+                                            "Bytes":  110592
+                                        },
+                                        {
+                                            "Name":  "bcryptPrimitives.dll",
+                                            "Path":  "C:\\WINDOWS\\System32\\bcryptPrimitives.dll",
+                                            "BaseAddress":  140725926363136,
+                                            "Bytes":  704512
+                                        },
+                                        {
+                                            "Name":  "inputhost.dll",
+                                            "Path":  "C:\\WINDOWS\\SYSTEM32\\inputhost.dll",
+                                            "BaseAddress":  140725372649472,
+                                            "Bytes":  1978368
+                                        },
+                                        {
+                                            "Name":  "CoreMessaging.dll",
+                                            "Path":  "C:\\WINDOWS\\SYSTEM32\\CoreMessaging.dll",
+                                            "BaseAddress":  140725854666752,
+                                            "Bytes":  1224704
+                                        },
+                                        {
+                                            "Name":  "windows.storage.dll",
+                                            "Path":  "C:\\WINDOWS\\SYSTEM32\\windows.storage.dll",
+                                            "BaseAddress":  140725875900416,
+                                            "Bytes":  9101312
+                                        },
+                                        {
+                                            "Name":  "mswsock.dll",
+                                            "Path":  "C:\\WINDOWS\\system32\\mswsock.dll",
+                                            "BaseAddress":  140725901000704,
+                                            "Bytes":  442368
+                                        },
+                                        {
+                                            "Name":  "clbcatq.dll",
+                                            "Path":  "C:\\WINDOWS\\System32\\clbcatq.dll",
+                                            "BaseAddress":  140725935538176,
+                                            "Bytes":  712704
+                                        },
+                                        {
+                                            "Name":  "MMDevApi.dll",
+                                            "Path":  "C:\\WINDOWS\\System32\\MMDevApi.dll",
+                                            "BaseAddress":  140725779628032,
+                                            "Bytes":  675840
+                                        },
+                                        {
+                                            "Name":  "DEVOBJ.dll",
+                                            "Path":  "C:\\WINDOWS\\System32\\DEVOBJ.dll",
+                                            "BaseAddress":  140725910372352,
+                                            "Bytes":  192512
+                                        },
+                                        {
+                                            "Name":  "WINTRUST.dll",
+                                            "Path":  "C:\\WINDOWS\\System32\\WINTRUST.dll",
+                                            "BaseAddress":  140725923545088,
+                                            "Bytes":  532480
+                                        },
+                                        {
+                                            "Name":  "MSASN1.dll",
+                                            "Path":  "C:\\WINDOWS\\SYSTEM32\\MSASN1.dll",
+                                            "BaseAddress":  140725905784832,
+                                            "Bytes":  77824
+                                        },
+                                        {
+                                            "Name":  "GameInput.dll",
+                                            "Path":  "C:\\WINDOWS\\system32\\GameInput.dll",
+                                            "BaseAddress":  140725685190656,
+                                            "Bytes":  417792
+                                        },
+                                        {
+                                            "Name":  "dxcore.dll",
+                                            "Path":  "C:\\WINDOWS\\SYSTEM32\\dxcore.dll",
+                                            "BaseAddress":  140725866987520,
+                                            "Bytes":  278528
+                                        },
+                                        {
+                                            "Name":  "directxdatabasehelper.dll",
+                                            "Path":  "C:\\WINDOWS\\SYSTEM32\\directxdatabasehelper.dll",
+                                            "BaseAddress":  140725768355840,
+                                            "Bytes":  385024
+                                        },
+                                        {
+                                            "Name":  "cryptnet.dll",
+                                            "Path":  "C:\\WINDOWS\\SYSTEM32\\cryptnet.dll",
+                                            "BaseAddress":  140725737095168,
+                                            "Bytes":  241664
+                                        },
+                                        {
+                                            "Name":  "cryptbase.dll",
+                                            "Path":  "C:\\WINDOWS\\SYSTEM32\\cryptbase.dll",
+                                            "BaseAddress":  140725903491072,
+                                            "Bytes":  49152
+                                        },
+                                        {
+                                            "Name":  "wldp.dll",
+                                            "Path":  "C:\\WINDOWS\\SYSTEM32\\wldp.dll",
+                                            "BaseAddress":  140725904277504,
+                                            "Bytes":  434176
+                                        },
+                                        {
+                                            "Name":  "drvstore.dll",
+                                            "Path":  "C:\\WINDOWS\\SYSTEM32\\drvstore.dll",
+                                            "BaseAddress":  140725741289472,
+                                            "Bytes":  1548288
+                                        },
+                                        {
+                                            "Name":  "D3D12Core.dll",
+                                            "Path":  "C:\\WitcherMod\\verification\\g0-isolated\\toolkit\\bin\\x64_RedKit\\D3D12_0\\D3D12Core.dll",
+                                            "BaseAddress":  140722957058048,
+                                            "Bytes":  5087232
+                                        },
+                                        {
+                                            "Name":  "igc64.dll",
+                                            "Path":  "C:\\WINDOWS\\System32\\DriverStore\\FileRepository\\iigd_dch.inf_amd64_289d02e75bd0bd43\\igc64.dll",
+                                            "BaseAddress":  140725421277184,
+                                            "Bytes":  59301888
+                                        },
+                                        {
+                                            "Name":  "d3d10warp.dll",
+                                            "Path":  "C:\\WINDOWS\\SYSTEM32\\d3d10warp.dll",
+                                            "BaseAddress":  140725723398144,
+                                            "Bytes":  5963776
+                                        },
+                                        {
+                                            "Name":  "D3DSCache.dll",
+                                            "Path":  "C:\\WINDOWS\\SYSTEM32\\D3DSCache.dll",
+                                            "BaseAddress":  140724370079744,
+                                            "Bytes":  913408
+                                        },
+                                        {
+                                            "Name":  "USERENV.dll",
+                                            "Path":  "C:\\WINDOWS\\SYSTEM32\\USERENV.dll",
+                                            "BaseAddress":  140725901721600,
+                                            "Bytes":  212992
+                                        }
+                                    ],
+                        "Contexts":  [
+                                         {
+                                             "ProcessId":  18028,
+                                             "ThreadId":  8716,
+                                             "SuspendPreviousCount":  0,
+                                             "ResumePreviousCount":  1,
+                                             "Suspended":  true,
+                                             "ResumeAttempted":  true,
+                                             "ResumeSucceeded":  true,
+                                             "StackReadSucceeded":  true,
+                                             "Rip":  "00007FF63FAF5A16",
+                                             "Rsp":  "0000005C947FF210",
+                                             "ContextBase64":  "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAQAQAAAAAAAzAAAAAAAAAAAAKwCHAgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAQ8n+UXAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAWWq8/9n8AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=",
+                                             "StackBase64":  "wPJ/lFwAAADA8n+UXAAAAM3BaUL2fwAAgPJ/lFwAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAQAAAAAAAAAOxwFD/2fwAAAACfoVUCAAAAAAAAAAAAAAkAAAAAAAAAAAAAAAAAAABQAC6gQQIAAODRLaBFAgAAAQAAAAAAAAAQYqVF9n8AAA==",
+                                             "Error":  null,
+                                             "ResumeError":  null,
+                                             "StackBytes":  256,
+                                             "StackReadError":  0
+                                         },
+                                         {
+                                             "ProcessId":  18028,
+                                             "ThreadId":  5124,
+                                             "SuspendPreviousCount":  0,
+                                             "ResumePreviousCount":  1,
+                                             "Suspended":  true,
+                                             "ResumeAttempted":  true,
+                                             "ResumeSucceeded":  true,
+                                             "StackReadSucceeded":  true,
+                                             "Rip":  "00007FF63FAF6280",
+                                             "Rsp":  "0000005C9FBFF6C8",
+                                             "ContextBase64":  "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAQAQAAAAAAAzAAAAAAAAAAAAKwCHAgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAADI9r+fXAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACAYq8/9n8AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=",
+                                             "StackBase64":  "IhepP/Z/AAAAAAAARQIAAAUAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAMBkjp9FAgAARE2vP/Z/AADgO6mfRQIAAOA7qZ9FAgAAAAAAAAAAAADAZI6fRQIAAAAAAAAAAAAAoPJyPfZ/AADAZI6fRQIAAAAAAAAAAAAAAAAAAAAAAADAZI6fRQIAAP7/////////AAAAAAAAAABgriafQQIAADDNWk79fwAAYK4mn0ECAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAIfNdE/9fwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+                                             "Error":  null,
+                                             "ResumeError":  null,
+                                             "StackBytes":  256,
+                                             "StackReadError":  0
+                                         },
+                                         {
+                                             "ProcessId":  18028,
+                                             "ThreadId":  13004,
+                                             "SuspendPreviousCount":  0,
+                                             "ResumePreviousCount":  1,
+                                             "Suspended":  true,
+                                             "ResumeAttempted":  true,
+                                             "ResumeSucceeded":  true,
+                                             "StackReadSucceeded":  true,
+                                             "Rip":  "00007FF63FAF6280",
+                                             "Rsp":  "0000005C9F5FFDB8",
+                                             "ContextBase64":  "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAQAQAAAAAAAzAAAAAAAAAAAAKwCHAgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAC4/V+fXAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACAYq8/9n8AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=",
+                                             "StackBase64":  "IhepP/Z/AAAAAAAARQIAAAUAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAECMjp9FAgAARE2vP/Z/AADgMqmfRQIAAOAyqZ9FAgAAAAAAAAAAAABAjI6fRQIAAAAAAAAAAAAAoPJyPfZ/AABAjI6fRQIAAAAAAAAAAAAAAAAAAAAAAABAjI6fRQIAAP7/////////AAAAAAAAAAAAsSafQQIAADDNWk79fwAAALEmn0ECAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAIfNdE/9fwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+                                             "Error":  null,
+                                             "ResumeError":  null,
+                                             "StackBytes":  256,
+                                             "StackReadError":  0
+                                         }
+                                     ],
+                        "Error":  null
+                    }
+                ],
+    "OutputCaptureComplete":  true,
+    "HelperPath":  "C:\\WitcherMod\\verification\\native-map-slice-v1\\manual-candidates\\import-traveler-combined66-context-worldmap-20261010-832b7b8f94c1460380a0db7e5cf46537\\run-owned-context-import.ps1",
+    "HelperSHA256":  "ca0ca90da6f0dd7cae9e4a2ee166c32a4cd527508ed936ba1531318419ea93b4"
+}

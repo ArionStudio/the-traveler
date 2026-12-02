@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "package": "/tmp/witcher-audit/footprint-cache-v7-payload-20261009-v1",
+  "durablePackage": "/mnt/data/user/agent-state/the-traveler/footprint-cache-v7-payload-20261009-v1/package",
+  "packageManifestSHA256": "8cfe78d313b5e69c0507206e083793c9d3d79a5db6599ecf568704a317a75d43",
+  "files": 18,
+  "localTests": {
+    "actualCSharp5Cases": 6,
+    "actualPowerShellHostAssertions": 17,
+    "powerShellHostNote": "PS7.6 host reports sticky caught-rejection HadErrors exit1; assertion output PASS17; PS5.1 still required",
+    "nativeAMD64OffsetCases": 4,
+    "nativeAMD64Note": "actual matched GetMipOffset valid-input instructions emulated; no Windows process"
+  },
+  "independentReview": {
+    "reviewer": "/root/ui_data_review",
+    "approvedSourceAndPackage": true,
+    "actualCSharp5Cases": 6,
+    "pins": 18
+  },
+  "sourceNativeMetadata": {
+    "path": "/mnt/data/user/agent-state/the-traveler/footprint-cache-v7-metadata-native-20261009-v1/stdout.json",
+    "sha256": "978913fcfd970bbd806e5c576c249e9213a6f35bdcafcb25b045ab32b912b3f5",
+    "nativeMetadataObservationPassed": true,
+    "nativeBytesRead": 10075311
+  },
+  "actualCachePayloadRead": false,
+  "originalResidentTailMatched": false,
+  "originalUpperMipAuthorshipVerified": false,
+  "nativeTextureParserVerified": false,
+  "nativeCookVerified": false,
+  "nativeRenderVerified": false,
+  "WindowsActionsPerformedByAgent": false
+}

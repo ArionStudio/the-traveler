@@ -1,0 +1,270 @@
+{
+  "format": "witcher-native-quest-waiting-source-review-v1",
+  "atUtc": "2026-10-06T17:33:27.155465+00:00",
+  "gameVersion": "5.00c",
+  "method": "Static read of previously copied installed scripts and current native-backed journal catalogue. No SSH, native tool execution or clock changes.",
+  "observations": [
+    "Engine script exposes game-time component/conversion functions. Journal script reads current game time. This establishes available declarations/usages, not working planner integration.",
+    "GetDayPart has generic engine intervals, but quest-specific windows must be verified separately. Never equate generic midnight/dusk enum to every quest activation window.",
+    "Native-backed journal samples include time-of-day, one-day and one-week waiting requirements. Their descriptions do not prove timer origin, exact hours, retry policy or availability after a time jump.",
+    "Console time setters appear in engine script. They are outside the planner design and were not executed. Meditation remains player-owned through normal game behaviour."
+  ],
+  "sourceFiles": {
+    "/tmp/witcher-feasibility-current/scripts/engine/gameTime.ws": {
+      "sha256": "f9f701226fbbac5de89d105b736251ec6d2b350e711c6fb70e1df0c1248c9450",
+      "references": [
+        {
+          "line": 27,
+          "symbols": [
+            "GameTimeHours"
+          ]
+        },
+        {
+          "line": 30,
+          "symbols": [
+            "GameTimeDays"
+          ]
+        },
+        {
+          "line": 51,
+          "symbols": [
+            "ConvertGameSecondsToRealTimeSeconds"
+          ]
+        },
+        {
+          "line": 65,
+          "symbols": [
+            "ConvertRealTimeSecondsToGameSeconds"
+          ]
+        },
+        {
+          "line": 70,
+          "symbols": [
+            "ConvertGameSecondsToRealTimeSeconds"
+          ]
+        },
+        {
+          "line": 91,
+          "symbols": [
+            "GetDayPart"
+          ]
+        },
+        {
+          "line": 95,
+          "symbols": [
+            "GameTimeHours"
+          ]
+        },
+        {
+          "line": 105,
+          "symbols": [
+            "GetHourForDayPart"
+          ]
+        },
+        {
+          "line": 186,
+          "symbols": [
+            "SetGameTime"
+          ]
+        },
+        {
+          "line": 193,
+          "symbols": [
+            "SetGameTime"
+          ]
+        }
+      ]
+    },
+    "/tmp/witcher-feasibility-current/scripts/game/journal.ws": {
+      "sha256": "db0c9586e6ec1d83a4b8bc2652fa66cd17cbb4bb859263a1b89cc11e1034ace1",
+      "references": [
+        {
+          "line": 287,
+          "symbols": [
+            "curGameTime = theGame.GetGameTime"
+          ]
+        }
+      ]
+    }
+  },
+  "sourceHashes": {
+    "app/src/world.json": "7365473d4865067400c24ca0d403f6a8ed64507af43397bd9d0a309d13cf6ed8"
+  },
+  "nativeBackedCatalogueSamples": [
+    {
+      "questKey": "quest-233",
+      "nativeFile": "gameplay\\journal\\quests\\mq2038_shieldmaiden.journal",
+      "sourceField": "game",
+      "requirementKindIndicatedByNativeJournal": "time-of-day",
+      "checkpointIds": [
+        {
+          "id": "quest-233:f2bec25b4b7abef6b5aac4999ecf7bf8",
+          "guid": "f2bec25b4b7abef6b5aac4999ecf7bf8"
+        }
+      ],
+      "nativeAvailabilityPredicateVerified": false
+    },
+    {
+      "questKey": "quest-1",
+      "nativeFile": "dlc\\bob\\journal\\quests\\mq7024home.journal",
+      "sourceField": "game",
+      "requirementKindIndicatedByNativeJournal": "elapsed-duration",
+      "checkpointIds": [
+        {
+          "id": "quest-1:fae2771b4f2fd2a6b43f67b1ed4c2fb6",
+          "guid": "fae2771b4f2fd2a6b43f67b1ed4c2fb6"
+        },
+        {
+          "id": "quest-1:e956de1e4f4364c74e75ff8c7dcdf63e",
+          "guid": "e956de1e4f4364c74e75ff8c7dcdf63e"
+        },
+        {
+          "id": "quest-1:3b66a8cc4ececead6d6582825bf8587c",
+          "guid": "3b66a8cc4ececead6d6582825bf8587c"
+        },
+        {
+          "id": "quest-1:e4274800499862a969aea7b555a0347d",
+          "guid": "e4274800499862a969aea7b555a0347d"
+        },
+        {
+          "id": "quest-1:ca07566d460a6ea632932b96e13f3c83",
+          "guid": "ca07566d460a6ea632932b96e13f3c83"
+        }
+      ],
+      "nativeAvailabilityPredicateVerified": false
+    },
+    {
+      "questKey": "quest-339",
+      "nativeFile": "dlc\\bob\\journal\\quests\\mq7011wheresmymoney.journal",
+      "sourceField": "game",
+      "requirementKindIndicatedByNativeJournal": "elapsed-duration",
+      "checkpointIds": [
+        {
+          "id": "quest-339:770bd7f14dcc8fdc3414b68b585d7057",
+          "guid": "770bd7f14dcc8fdc3414b68b585d7057"
+        }
+      ],
+      "nativeAvailabilityPredicateVerified": false
+    },
+    {
+      "questKey": "quest-395",
+      "nativeFile": "dlc\\bob\\journal\\quests\\mq7009painter.journal",
+      "sourceField": "game",
+      "requirementKindIndicatedByNativeJournal": "elapsed-duration",
+      "checkpointIds": [
+        {
+          "id": "quest-395:080e233c42da36cd2c7761b3370d5a5e",
+          "guid": "080e233c42da36cd2c7761b3370d5a5e"
+        }
+      ],
+      "nativeAvailabilityPredicateVerified": false
+    }
+  ],
+  "additionalWikiCheck": {
+    "url": "https://witcher.fandom.com/wiki/Forefathers%27_Eve",
+    "kind": "community-wiki",
+    "retrieval": "search-index-excerpt; direct access robot-blocked",
+    "claim": "Wiki describes the midnight meeting as available from approximately 22:00. This is an example of quest wording versus actual window needing native verification, not an accepted exact 5.00c predicate.",
+    "articleRevisionId": null,
+    "nativePredicateVerified": false
+  },
+  "excludedResults": "Search results about The Witcher 1 day/night restrictions were not used as Witcher 3 rules.",
+  "proposedContractsReference": "docs/plans/witcher-mod-working-decisions.json#proposalsNotYetAccepted.questWaitingPolicy",
+  "userDefaultAnswerPending": false,
+  "nativeRuntimeTested": false,
+  "applicationChanged": false,
+  "windowsFilesChanged": false,
+  "acceptedPolicy": {
+    "userAnswer": "Dopuszczaj medytację w planie (rekomendowane)",
+    "atUtc": "2026-10-06T17:35:15.877961+00:00",
+    "runSpecific": true,
+    "playerOwnedNativeMeditationOnly": true
+  },
+  "journalIndexReconciliation": {
+    "indexSha256": "ba6ab4463dcf4e671659c1c16147308dea665df19ddb1028cd97c36c719a5228",
+    "indexNodeCount": 11676,
+    "checkedReferences": [
+      {
+        "questKey": "quest-233",
+        "checkpointId": "quest-233:f2bec25b4b7abef6b5aac4999ecf7bf8",
+        "journalNodeFound": true,
+        "class": "CJournalQuestObjective",
+        "file": "gameplay\\journal\\quests\\mq2038_shieldmaiden.journal",
+        "index": 18,
+        "matchesNativeFile": true,
+        "temporalPredicateVerified": false
+      },
+      {
+        "questKey": "quest-1",
+        "checkpointId": "quest-1:fae2771b4f2fd2a6b43f67b1ed4c2fb6",
+        "journalNodeFound": true,
+        "class": "CJournalQuestObjective",
+        "file": "dlc\\bob\\journal\\quests\\mq7024home.journal",
+        "index": 17,
+        "matchesNativeFile": true,
+        "temporalPredicateVerified": false
+      },
+      {
+        "questKey": "quest-1",
+        "checkpointId": "quest-1:e956de1e4f4364c74e75ff8c7dcdf63e",
+        "journalNodeFound": true,
+        "class": "CJournalQuestObjective",
+        "file": "dlc\\bob\\journal\\quests\\mq7024home.journal",
+        "index": 18,
+        "matchesNativeFile": true,
+        "temporalPredicateVerified": false
+      },
+      {
+        "questKey": "quest-1",
+        "checkpointId": "quest-1:3b66a8cc4ececead6d6582825bf8587c",
+        "journalNodeFound": true,
+        "class": "CJournalQuestObjective",
+        "file": "dlc\\bob\\journal\\quests\\mq7024home.journal",
+        "index": 21,
+        "matchesNativeFile": true,
+        "temporalPredicateVerified": false
+      },
+      {
+        "questKey": "quest-1",
+        "checkpointId": "quest-1:e4274800499862a969aea7b555a0347d",
+        "journalNodeFound": true,
+        "class": "CJournalQuestObjective",
+        "file": "dlc\\bob\\journal\\quests\\mq7024home.journal",
+        "index": 22,
+        "matchesNativeFile": true,
+        "temporalPredicateVerified": false
+      },
+      {
+        "questKey": "quest-1",
+        "checkpointId": "quest-1:ca07566d460a6ea632932b96e13f3c83",
+        "journalNodeFound": true,
+        "class": "CJournalQuestObjective",
+        "file": "dlc\\bob\\journal\\quests\\mq7024home.journal",
+        "index": 23,
+        "matchesNativeFile": true,
+        "temporalPredicateVerified": false
+      },
+      {
+        "questKey": "quest-339",
+        "checkpointId": "quest-339:770bd7f14dcc8fdc3414b68b585d7057",
+        "journalNodeFound": true,
+        "class": "CJournalQuestObjective",
+        "file": "dlc\\bob\\journal\\quests\\mq7011wheresmymoney.journal",
+        "index": 47,
+        "matchesNativeFile": true,
+        "temporalPredicateVerified": false
+      },
+      {
+        "questKey": "quest-395",
+        "checkpointId": "quest-395:080e233c42da36cd2c7761b3370d5a5e",
+        "journalNodeFound": true,
+        "class": "CJournalQuestObjective",
+        "file": "dlc\\bob\\journal\\quests\\mq7009painter.journal",
+        "index": 16,
+        "matchesNativeFile": true,
+        "temporalPredicateVerified": false
+      }
+    ],
+    "conclusion": "Selected wait-related catalogue objectives resolve to actual extracted journal objective nodes. This validates identity only, not live activation, exact timing, native meditation availability or quest graph semantics."
+  }
+}

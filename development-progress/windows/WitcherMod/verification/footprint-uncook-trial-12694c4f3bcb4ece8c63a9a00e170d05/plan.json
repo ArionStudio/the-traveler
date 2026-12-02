@@ -1,0 +1,39 @@
+{
+  "schemaVersion": 1,
+  "operationId": "12694c4f3bcb4ece8c63a9a00e170d05",
+  "root": "C:/WitcherMod/verification/footprint-uncook-trial-12694c4f3bcb4ece8c63a9a00e170d05",
+  "action": "uncook-exact-two-resources",
+  "trialReady": true,
+  "WindowsOperationsPerformed": false,
+  "sourceToolHelper": "/tmp/witcher-audit/branch-plans57-listready-native-20261009-v1/run-tool.ps1",
+  "sourceToolHelperSHA256": "7b6aa6da4efffe7b760fe9a959bbcc2469993083b1d804da6a20fd833cbb4ac8",
+  "toolSHA256": "37ac28519adc8bc234653fcf973ba76935096aea50003b0f3a03af4007788f7d",
+  "inputRows": [
+    {
+      "path": "environment/textures_tileable/decals/human/human_footprint_shoe_left_mud.xbm",
+      "bytes": 1354,
+      "sha256": "076216c080207732f8cdfe3e1d62bc9f1e66eed01ab0b9665601684f08ad283f"
+    },
+    {
+      "path": "environment/textures_tileable/decals/human/human_footprint_shoe_right_mud.xbm",
+      "bytes": 1354,
+      "sha256": "0d9417893a6bd63e475a108aee599d127bae5abae43505078e490bca76200e29"
+    }
+  ],
+  "nativeUsageGrounded": true,
+  "command": "powershell.exe -NoProfile -ExecutionPolicy Bypass -File C:/WitcherMod/verification/footprint-uncook-trial-12694c4f3bcb4ece8c63a9a00e170d05/uncook-trial.ps1 -NotAfterUtc <fresh explicit UTC cutoff>",
+  "inputDirectoryMeaning": "Fresh empty bundled directory; no bundles available to scan.",
+  "outputDirectoryMeaning": "Fresh private unbundled directory seeded with exactly two pinned cooked XBM files.",
+  "extractionNotRequested": true,
+  "nativeFlagsExecutionVerified": false,
+  "validationCommand": "python3 validate-footprints.py <downloaded unbundled root> --require-full",
+  "validationMeaning": "Complete serialized mip arrays and 256x256 TGA availability only; does not authenticate external upper-mip texture cache content.",
+  "inheritedRunnerOutputMemoryBounded": false,
+  "inheritedRunnerLimitation": "ReadToEndAsync buffers stdout/stderr before post-exit8MiB rejection. Process wait is bounded; output memory and unpreemptible native writes are not capped during execution.",
+  "nativeUpperMipAuthenticityVerified": false,
+  "nativeTextureContentVerified": false,
+  "nativeResourceParserVerified": false,
+  "nativeCookVerified": false,
+  "nativeRenderVerified": false,
+  "replayAllowed": false
+}

@@ -1,0 +1,59 @@
+[
+  {
+    "contextAddress": "0x53a191e7c8",
+    "flags": "0xa191e9e0",
+    "registers": {
+      "RAX": "0x53a191e950",
+      "RCX": "0x7ffa009d5cef",
+      "RDX": "0x3000000",
+      "RBX": "0xa191e950",
+      "RSP": "0x268bea19770",
+      "RBP": "0x0",
+      "RSI": "0x0",
+      "RDI": "0x0",
+      "R8": "0x0",
+      "R9": "0x0",
+      "R10": "0x730fffffb30",
+      "R11": "0x4d0fffffb30",
+      "R12": "0x170000000f0",
+      "R13": "0x0",
+      "R14": "0xc0000005",
+      "R15": "0x0",
+      "RIP": "0x7ff6ee2831cd"
+    },
+    "ripModule": {
+      "name": "C:\\WitcherMod\\verification\\desktop-runner-v1\\runtime\\568ae3db125749a98cd6387147e5eaf9\\bin\\x64_RedKit\\editor.exe",
+      "rva": "0x41831cd",
+      "base": "0x7ff6ea100000"
+    },
+    "candidateStackPointers": []
+  },
+  {
+    "contextAddress": "0x53a191e858",
+    "flags": "0x0",
+    "registers": {
+      "RAX": "0x0",
+      "RCX": "0x0",
+      "RDX": "0x0",
+      "RBX": "0x0",
+      "RSP": "0x0",
+      "RBP": "0x0",
+      "RSI": "0x0",
+      "RDI": "0x0",
+      "R8": "0x0",
+      "R9": "0x0",
+      "R10": "0x0",
+      "R11": "0x0",
+      "R12": "0x0",
+      "R13": "0x0",
+      "R14": "0x0",
+      "R15": "0x2a",
+      "RIP": "0x7ff6ee2831cd"
+    },
+    "ripModule": {
+      "name": "C:\\WitcherMod\\verification\\desktop-runner-v1\\runtime\\568ae3db125749a98cd6387147e5eaf9\\bin\\x64_RedKit\\editor.exe",
+      "rva": "0x41831cd",
+      "base": "0x7ff6ea100000"
+    }
+  }
+]

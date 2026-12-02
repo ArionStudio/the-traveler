@@ -1,0 +1,67 @@
+{
+  "kind": "source-backed-conservative-popup-classifier",
+  "sourceSHA256": "372c9d860835493c0987cb3cf6b0b74e4589d3488d0354d9ef966bbfcc1e4a15",
+  "testsSHA256": "6bcb44203683d60e59ee3a374ff8f65b71d3e06bf694bbd2c470111093063eb5",
+  "tests": {
+    "actualSource": 41,
+    "mutations": 8,
+    "total": 49
+  },
+  "nativeApiEvidence": [
+    {
+      "path": "/tmp/witcher-feasibility-current/ground-route-full-imports/scripts/game/gui/r4guimanager.ws",
+      "sha256": "5d3b3c9259364c15a071a55f2fd7d90185cba1dbe0c065ae9b9e50d307748312",
+      "bytes": 51952,
+      "line": 209,
+      "support": "GetPopup and GetPopupList native declarations; no visibility/active contract given."
+    },
+    {
+      "path": "/tmp/witcher-feasibility-current/ground-route-full-imports/scripts/game/gui/r4guimanager.ws",
+      "sha256": "5d3b3c9259364c15a071a55f2fd7d90185cba1dbe0c065ae9b9e50d307748312",
+      "bytes": 51952,
+      "line": 1813,
+      "support": "Stock IsModalPopupShown returns MessagePopup/TutorialPopup handle presence, excludes OverlayPopup."
+    },
+    {
+      "path": "/tmp/witcher-feasibility-current/ground-route-full-imports/scripts/game/gui/flashScriptImports.ws",
+      "sha256": "22aa58104e73265ea9897c33815588ddb40b881ad085a292c535d4be766395e4",
+      "bytes": 9758,
+      "line": 33,
+      "support": "CPopup.GetPopupFlash/GetPopupName callable native declarations."
+    },
+    {
+      "path": "/tmp/witcher-feasibility-current/ground-route-full-imports/scripts/game/gui/flashScriptImports.ws",
+      "sha256": "22aa58104e73265ea9897c33815588ddb40b881ad085a292c535d4be766395e4",
+      "bytes": 9758,
+      "line": 69,
+      "support": "CScriptedFlashSprite.GetAlpha/GetVisible read APIs."
+    },
+    {
+      "path": "/tmp/witcher-feasibility-current/redkit/r4data/gameplay/gui_new/actionscript/red/game/witcher3/popups/OverlayPopupMenu.as",
+      "sha256": "f3f2b54349c7d923148da20169f51bd65aa447474fa8e080378e79762d7b253c",
+      "bytes": 8849,
+      "line": 27,
+      "support": "Native OverlayPopup notification/cursor/load-save-indicator class, typed exception only."
+    },
+    {
+      "path": "/tmp/witcher-feasibility-current/redkit/r4data/gameplay/gui_new/actionscript/red/core/CorePopup.as",
+      "sha256": "102302151e41d9a215b9b30f6c647e01fe33e9f014cfab4e0e988ac7bade6620",
+      "bytes": 1251,
+      "line": 54,
+      "support": "Native registerPopup registration seam; full native GetPopupList implementation unavailable."
+    }
+  ],
+  "policy": "Only exact OverlayPopup name +matching native GetPopupName +CR4OverlayPopup subtype +readable Flash state may be ignored. Stock modal flag blocks. All other names, including hidden/transparent, remain blocked; missing/unreadable/invalid states fail closed. GetVisible/GetAlpha are diagnostics, not proof of nonmodal input pass-through.",
+  "workBound": "At most32 names per scan and32 structural row receipts. Open and close retain early/final scans. Final modal read precedes fresh names recheck; pure owned-context fence follows. No popup is closed or modified.",
+  "nativeCauseVerified": true,
+  "nativeCompileLatestSourceVerified": true,
+  "nativeRuntimeVerified": false,
+  "nativeListSemantics": "Imported native implementation is unavailable. Persistent OverlayPopup is source-supported; actual rejected list contents remain a diagnostic runtime gate.",
+  "currentDeploymentBoundary": "Frozen372 compiled officially v4 and installed clone-only with UIv3; runtime remains pendingcycle14. Earlier e212-v3 passed cycle13 scoped fixture.",
+  "nativeCauseScope": "OnlyOverlayPopup typed visible alpha100 in cycle13 clone fixture; broader GetPopupList catalogue semantics unverified.",
+  "earlierV3RuntimeFixture": {
+    "sourceSHA256": "e2121af735667a82e9ada1d75197190607708f4b332e10b3a9df5d808c870d26",
+    "passed": true,
+    "evidence": "/mnt/data/user/agent-state/the-traveler/planner-journal-browser-ui-20261008-v4/native-trial-cycle13-partial.json"
+  }
+}

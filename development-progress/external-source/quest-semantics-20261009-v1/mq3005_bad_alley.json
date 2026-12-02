@@ -1,0 +1,230 @@
+{
+  "schemaVersion": 1,
+  "kind": "authored_quest_condition_slice",
+  "source": {
+    "relative": "quests/minor_quests/novigrad/mq3005_bad_alley.w2phase",
+    "sha256": "fd8a8098928edf5a0a8283a9f2159023306be9ecc708d1bb0af511ba0289d3ee",
+    "bytes": 112192,
+    "version": 163,
+    "exports": 984,
+    "CRCChecked": true,
+    "sourceMatchesCurrentGameRuntime": false
+  },
+  "guard": {
+    "index": 186,
+    "nativeClass": "CQuestPauseConditionBlock",
+    "mode": "wait",
+    "expression": {
+      "kind": "unknown",
+      "children": [
+        {
+          "index": 223,
+          "nativeClass": "CQuestActorCondition",
+          "semanticComplete": false,
+          "kind": "unknown",
+          "reason": "unsupported_condition_semantics",
+          "authoredProperties": {
+            "name": "mq3005_noble >= 45 meters",
+            "actorTag": "PLAYER",
+            "checkType": 224
+          }
+        },
+        {
+          "index": 225,
+          "nativeClass": "CQuestFactsDBCondition",
+          "semanticComplete": false,
+          "kind": "unknown",
+          "reason": "unsupported_condition_semantics",
+          "authoredProperties": {
+            "name": "actor_mq3005_noble_was_killed >= 1",
+            "factId": "actor_mq3005_noble_was_killed",
+            "value": 1,
+            "compareFunc": "CF_GreaterEqual"
+          }
+        }
+      ],
+      "semanticComplete": false,
+      "reason": "pause_array_aggregation_unverified"
+    },
+    "semanticComplete": false
+  },
+  "phaseScope": [
+    {
+      "graph": 126,
+      "owner": 22,
+      "ownerClass": "CQuestPhaseBlock",
+      "ownerGuid": "d071bc1047971fc234c19eaf5b47dcfd",
+      "ownerName": "Eskort"
+    },
+    {
+      "graph": 2,
+      "owner": 1,
+      "ownerClass": "CQuestPhase",
+      "ownerGuid": null,
+      "ownerName": null
+    }
+  ],
+  "activationPaths": [
+    {
+      "phaseInput": 160,
+      "edges": [
+        {
+          "source": 160,
+          "destination": 156,
+          "sourceSocket": 161,
+          "destinationSocket": 158,
+          "sourceName": " ",
+          "destinationName": "In",
+          "sourceSocketClass": "CQuestGraphSocket",
+          "destinationSocketClass": "CQuestGraphSocket",
+          "ordinaryFlowCandidate": true,
+          "outputDirectionExplicit": true,
+          "inputDirectionExplicit": false,
+          "serializedAliases": [
+            159,
+            162
+          ]
+        },
+        {
+          "source": 156,
+          "destination": 152,
+          "sourceSocket": 157,
+          "destinationSocket": 154,
+          "sourceName": "Out",
+          "destinationName": "In",
+          "sourceSocketClass": "CQuestGraphSocket",
+          "destinationSocketClass": "CQuestGraphSocket",
+          "ordinaryFlowCandidate": true,
+          "outputDirectionExplicit": true,
+          "inputDirectionExplicit": false,
+          "serializedAliases": [
+            155,
+            164
+          ]
+        },
+        {
+          "source": 152,
+          "destination": 148,
+          "sourceSocket": 153,
+          "destinationSocket": 150,
+          "sourceName": "Out",
+          "destinationName": "In",
+          "sourceSocketClass": "CQuestGraphSocket",
+          "destinationSocketClass": "CQuestGraphSocket",
+          "ordinaryFlowCandidate": true,
+          "outputDirectionExplicit": true,
+          "inputDirectionExplicit": false,
+          "serializedAliases": [
+            151,
+            166
+          ]
+        },
+        {
+          "source": 148,
+          "destination": 186,
+          "sourceSocket": 149,
+          "destinationSocket": 187,
+          "sourceName": "Out",
+          "destinationName": "In",
+          "sourceSocketClass": "CQuestGraphSocket",
+          "destinationSocketClass": "CQuestGraphSocket",
+          "ordinaryFlowCandidate": true,
+          "outputDirectionExplicit": true,
+          "inputDirectionExplicit": false,
+          "serializedAliases": [
+            185,
+            226
+          ]
+        }
+      ],
+      "barriers": [
+        {
+          "index": 156,
+          "reason": "opaque_activation_step"
+        },
+        {
+          "index": 152,
+          "reason": "opaque_activation_step"
+        },
+        {
+          "index": 148,
+          "reason": "opaque_activation_step"
+        }
+      ],
+      "staticPathVerified": true,
+      "currentPhaseActivationVerified": false
+    }
+  ],
+  "authoredFailurePaths": [
+    {
+      "setter": 200,
+      "journalPath": [
+        {
+          "index": 215,
+          "guid": "e3afe56748c1b5cec4e5cda9847a9ca9",
+          "resource": "gameplay\\journal\\quests\\minorquests.journal"
+        },
+        {
+          "index": 216,
+          "guid": "6ef66a4f4a74160d9d1b88bf4891a5c4",
+          "resource": "gameplay\\journal\\quests\\mq3005badalley.journal"
+        }
+      ],
+      "authoredInput": "Failure",
+      "branchClauses": [],
+      "opaqueSteps": [
+        {
+          "index": 195,
+          "reason": "opaque_execution_step"
+        }
+      ],
+      "edges": [
+        {
+          "source": 186,
+          "destination": 195,
+          "sourceSocket": 219,
+          "destinationSocket": 196,
+          "sourceName": "actor_mq3005_noble_was_killed >= 1",
+          "destinationName": "In",
+          "sourceSocketClass": "CQuestGraphSocket",
+          "destinationSocketClass": "CQuestGraphSocket",
+          "ordinaryFlowCandidate": true,
+          "outputDirectionExplicit": true,
+          "inputDirectionExplicit": false,
+          "serializedAliases": [
+            218,
+            220
+          ]
+        },
+        {
+          "source": 195,
+          "destination": 200,
+          "sourceSocket": 198,
+          "destinationSocket": 201,
+          "sourceName": "Out",
+          "destinationName": "Failure",
+          "sourceSocketClass": "CQuestGraphSocket",
+          "destinationSocketClass": "CQuestGraphSocket",
+          "ordinaryFlowCandidate": true,
+          "outputDirectionExplicit": true,
+          "inputDirectionExplicit": false,
+          "serializedAliases": [
+            199,
+            217
+          ]
+        }
+      ],
+      "currentOutcomeVerified": false,
+      "preActionWarningVerified": false
+    }
+  ],
+  "semanticsReference": "https://cdprojektred.atlassian.net/wiki/spaces/W3REDkit/pages/1189412865",
+  "activationCoverage": "partial_authored_paths",
+  "currentPhaseActivationVerified": false,
+  "nativeDefaultsInferred": false,
+  "mandatoryPrerequisites": [],
+  "certifiedCutoffRules": [],
+  "actualDecisionOutcomeRules": [],
+  "runtimeVerified": false,
+  "storyStateWritten": false
+}

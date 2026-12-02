@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "scope": "local-reviewed-installation-package",
+  "localTests": {
+    "wrapperActualInstallerMemorySFTP": 7,
+    "passed": true,
+    "peerExistingDeployTests": 15
+  },
+  "independentReview": {
+    "reviewer": "/root/ui_data_review",
+    "approved": true,
+    "scope": "local package and mocked transport only"
+  },
+  "existingNativeSourcesCompared": 21,
+  "candidateNativeSources": 26,
+  "newProductNativeSourcesInstalled": 3,
+  "omittedNativeDiagnosticSources": 2,
+  "omittedSourcesUnreferencedByCandidate": true,
+  "installed": false,
+  "WindowsActionsPerformed": false,
+  "nativeUIRuntimeVerified": false,
+  "savedCheckpointDurabilityVerified": false,
+  "files": {
+    "manifest.json": {
+      "sha256": "5aba727b69e01725e8276b3565cbea663d833f96045cdd52ddb5fc16e1c7743d",
+      "bytes": 2223
+    },
+    "source-dependencies.json": {
+      "sha256": "8bd360530e622f3542628c5b524ec20ad367f3511140ffeeecee7e386bde8fd6",
+      "bytes": 14217
+    },
+    "install-combined.py": {
+      "sha256": "9a2098dec566d054037d5d0d7b48e048c31d50903532e6b1aab512f739011f31",
+      "bytes": 3500
+    },
+    "test_install_combined.py": {
+      "sha256": "b07cc8c383aceda44ca83ee434074e3c33200c77dc04ec698a0e54e8bd76717b",
+      "bytes": 4712
+    },
+    "plan.json": {
+      "sha256": "e0f7e88b1ee42f87b4c20d6fd9eb7a3fcda13c3f7e792b8f93dee74fe8e839cf",
+      "bytes": 1564
+    },
+    "native-acceptance.txt": {
+      "sha256": "c38b9b8c0504b439cf0f056342caae0916c53716a3f08879aef86759e02a6ece",
+      "bytes": 3530
+    }
+  }
+}

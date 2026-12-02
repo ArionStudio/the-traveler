@@ -1,0 +1,182 @@
+{
+  "schemaVersion": 1,
+  "createdAtUtc": "2026-10-08T10:06:14.912413+00:00",
+  "purpose": "Standalone scoped native cycle23 evidence, independently reviewed locally; no whole accepted requirement completion.",
+  "observations": {
+    "nativeEndpoints": [
+      {
+        "request": 2313,
+        "kind": "no_pin",
+        "success": true,
+        "count": 0
+      },
+      {
+        "request": 2314,
+        "kind": "native_markers",
+        "success": true,
+        "count": 1,
+        "markerKind": "point_marker",
+        "originalXYZ": [
+          642.154541,
+          1841.893799,
+          10.107275
+        ],
+        "radii": [
+          0,
+          0,
+          0
+        ],
+        "visitedPins": 483
+      },
+      {
+        "request": 2315,
+        "kind": "unavailable",
+        "success": false,
+        "reason": "identity_mismatch",
+        "count": 0
+      }
+    ],
+    "deferredKnownPolicy": {
+      "request": 2312,
+      "checkpointLoad": 1,
+      "checkpointRevision": 0,
+      "orderedStages": [
+        "stage=queued",
+        "stage=dispatch",
+        "stage=projected"
+      ],
+      "projectedRows": 8,
+      "navigation": false,
+      "recursiveWarningAbsentInThisReceiptWindow": true
+    },
+    "manualDrag": {
+      "request": 11,
+      "complete": true,
+      "applied": true,
+      "count": 2,
+      "beforeOrder": [
+        "Velen",
+        "Novigrad"
+      ],
+      "afterOrder": [
+        "Novigrad",
+        "Velen"
+      ],
+      "requestedRelativeDelta": [
+        0,
+        48
+      ],
+      "completedIncrements": 12,
+      "osMeasuredDelta": [
+        0,
+        44
+      ],
+      "released": true
+    },
+    "checkpointAfterDrag": {
+      "request": 2317,
+      "result": "ok",
+      "schema": 1,
+      "loadSerial": 1,
+      "revision": 4,
+      "count": 2,
+      "selectionMatches": true,
+      "sharedKeysRead": 13,
+      "sharedDefaulted": 13,
+      "sharedStoredValid": 0,
+      "diskDurability": "unverified"
+    },
+    "details": {
+      "screenshot": "ebd746d615034c6ead502d13757526e9.png",
+      "independentVisualReview": true,
+      "strayRowEnterGlyphs": 0,
+      "nativeProseAndScrollableBodyVisible": true
+    },
+    "protectedClose": {
+      "request": 2390,
+      "error": 0,
+      "closePrepared": true,
+      "lockOwned": true,
+      "pauseOwned": true,
+      "pauseActive": true
+    },
+    "finish": {
+      "state": "closed",
+      "cleanCloseVerified": true,
+      "smokeVerified": false
+    },
+    "saveIntegrity": {
+      "baselineCount": 71,
+      "preservedSteamExtras": 9,
+      "actualCount": 80,
+      "independentlyComparedExactHashMaps": true,
+      "differences": [],
+      "unexpectedExtras": []
+    }
+  },
+  "nativeLogs": [
+    {
+      "path": "/mnt/data/user/agent-state/the-traveler/completion-20261008/cycle23/route-policy-all.log",
+      "sha256": "9a24eaea03a8cbcfb1322549afedd01e7d7eb2036544beef37091a5232c0d798"
+    },
+    {
+      "path": "/mnt/data/user/agent-state/the-traveler/completion-20261008/cycle23/endpoint-0-0.log",
+      "sha256": "0191b3ff8e1fe77d7f25abcbea8e6eb939e333eff50af797f281e1e3aaf4d8cf"
+    },
+    {
+      "path": "/mnt/data/user/agent-state/the-traveler/completion-20261008/cycle23/endpoint-1-0.log",
+      "sha256": "d91a12e37b97faede63fc7cd29febff4cbcc79ae70f9621c77ac7a8e7b516b99"
+    },
+    {
+      "path": "/mnt/data/user/agent-state/the-traveler/completion-20261008/cycle23/endpoint-2-0.log",
+      "sha256": "88e8d0e5070a3b5107366c6a44ee458ce508781c175559f6ae4b07fe6d78f281"
+    },
+    {
+      "path": "/mnt/data/user/agent-state/the-traveler/completion-20261008/cycle23/checkpoint-after-drag-valid.log",
+      "sha256": "65dd726421edc0a1cc1f08eb26ac36f2a5f7427b582b83a0972622984a21804d"
+    },
+    {
+      "path": "/mnt/data/user/agent-state/the-traveler/completion-20261008/cycle23/25f627a33e3d4c0d8674f123b424208e.log",
+      "sha256": "6de7b01242940e8f38a0ba2610c003b25ab913f92965516fb4c756c4995bd020"
+    },
+    {
+      "path": "/mnt/data/user/agent-state/the-traveler/completion-20261008/cycle23/console-receipts.log",
+      "sha256": "faacea6751474e40683201756fcb237d3c057091b7301263667666651d9ce784"
+    }
+  ],
+  "screenshots": [
+    {
+      "path": "/mnt/data/user/agent-state/the-traveler/completion-20261008/cycle23/68537ac6a43d444e849794155fd4885d.png",
+      "sha256": "7434ea5bf39b4a8ca4129cf56b8946e79d8e0797e7885912b3945d8f3307237f"
+    },
+    {
+      "path": "/mnt/data/user/agent-state/the-traveler/completion-20261008/cycle23/9030f08254f9462eab393ca6234ca687.png",
+      "sha256": "41b6424086f86aa8811cee987b1474cf1c8ee1e88c5193de23b9334893f18d70"
+    },
+    {
+      "path": "/mnt/data/user/agent-state/the-traveler/completion-20261008/cycle23/25f627a33e3d4c0d8674f123b424208e.png",
+      "sha256": "9337fe9a5ba32b1bc626eb9238c9999b316b6469f55ddfe3bd13258deec9c5c4"
+    },
+    {
+      "path": "/mnt/data/user/agent-state/the-traveler/completion-20261008/cycle23/ebd746d615034c6ead502d13757526e9.png",
+      "sha256": "ba57aef5d5a75e5f1aab887600d23bd848d6e869844e45ab5a849c2fe90f7482"
+    }
+  ],
+  "finishReceipt": {
+    "path": "/mnt/data/user/agent-state/the-traveler/completion-20261008/cycle23/finish-result.json",
+    "sha256": "f1e9b9e6357b086c9eb44022216cec51a1a111fd2570ee63ea6559cc81818961"
+  },
+  "saveIntegrityReceipt": {
+    "path": "/mnt/data/user/agent-state/the-traveler/windows-resume-20261008/after-completion-cycle23-save-integrity.json",
+    "sha256": "3631fddab619eda3ab55ba9895004c7170c93c6ce9dbc60af3dd682354e2baf5"
+  },
+  "limits": [
+    "One English Novigrad fixture and current portrait desktop geometry",
+    "Physical gamepad and all-locale acceptance remain pending",
+    "Original standalone endpoint reader verified; v6 publisher/receiver integration is not deployed by this evidence",
+    "Native checkpoint is in-memory only; disk save/load durability unverified",
+    "Native endpoint originalXYZ are not ground-path or reachable-destination proof",
+    "Defaulted shared preference reads do not prove native custom-group registration",
+    "No complete route optimizer, prerequisite certification or whole native UI release claim"
+  ]
+}

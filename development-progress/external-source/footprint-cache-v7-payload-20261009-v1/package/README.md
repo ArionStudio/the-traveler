@@ -1,0 +1,5 @@
+This private trial reads the exact two native-observed footprint cache entries. It uses the matched editor loader to distinguish the 16-bit mip-offset count from the zlib selector and to resolve relative chunk offsets. The metadata observer remains unchanged; source cache, rows, names, complete metadata SHA and footer are checked again. Both selected payloads are reread before publication.
+
+Run test-payload.py locally, prepare.py --output <new-directory>, then have the Windows owner run the plan's native fixture before its separate read command with a fresh cutoff. The output root is unique and uses CreateNew; partial/unknown operations cannot be replayed.
+
+After obtaining receipt.json and all eight payloads, run decode.py <downloaded-root> --output <new-output>. Inflation is bounded, requires exact zlib EOF and sizes, and must match each original cooked XBM's resident 696-byte tail. This proves association with the observed cache and resident data; original upper-mip authorship, footer checksum, native parser, cook and render remain unverified. No game hook, DLL, full cache copy or installed resource write is involved.

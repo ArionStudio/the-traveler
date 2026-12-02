@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "reviewedAtUtc": "2026-10-09T14:35:45.927432+00:00",
+  "reviewer": "preview_context",
+  "WindowsOperationsPerformed": false,
+  "scope": "Exact frozen observed-created-save descriptor and cold loader; original Arm208001 remains unknown",
+  "package": "/tmp/witcher-audit/created-save-cold-load-20261009-v3",
+  "manifestSHA256": "2d4693f997bc731a13fe3cacbf4b09522b3ac980fa4274b0bb53beea76dc1d50",
+  "decision": "approved_bounded_source_scope",
+  "focusedTestsPassed": 9,
+  "packagePinsChecked": 12,
+  "repositorySourceCopiesChecked": 3,
+  "checks": [
+    "Exact ordered raw Save submission/start/dump/uncertain completion/stock success provenance",
+    "Exact three-file created delta and unchanged original/personal inventory",
+    "Existing original baseline, normal-close, process/hash/profile/current cold scope retained",
+    "Fresh live profile and personal checks before selected-file load; exact filename native evidence",
+    "Durable no-replay loader reservation; marked sessions reject baseline fallback",
+    "Reconstruction restores exact context-bound selected-file loader"
+  ],
+  "nativeSelectedFileLoadVerified": false,
+  "fullRestorationVerified": false,
+  "diskDurabilityVerified": false,
+  "notes": [
+    "Archived test script uses repository-relative imports; independently ran the matching repo candidate suite.",
+    "Pinned native log is 7.8MB and within64MiB cap; general raw-log read presently checks byte bound after read. This is a boundedness improvement for a later candidate, not a blocker for this exact input."
+  ]
+}

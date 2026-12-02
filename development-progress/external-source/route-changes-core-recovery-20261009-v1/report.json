@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "kind": "recovered-route-changes-native-AS-core",
+  "recordedAtUtc": "2026-10-09T13:07:25.068125+00:00",
+  "nativeSource": {
+    "path": "/home/user/projects/private/the-traveler/mod-development/native-ui-probe/candidates/route-changes-v1/planner_route_changes.ws",
+    "SHA256": "b443bc002b0f432b29acbe527f4d49922270cdae43a078f37b5f1d4b3b7f2be5"
+  },
+  "ASSource": {
+    "path": "/home/user/projects/private/the-traveler/mod-development/native-ui-probe/candidates/route-changes-v1/TravelerRouteChanges.as",
+    "SHA256": "a4fabb5ea6c30ad20c73bf182dbaecf508d16ae5a816eb5a748a4fbecff357c7"
+  },
+  "testSHA256": "8648ccdc0c603d7de6bc70a60433c12af4bfcecfcffc13635313c4f90d427da8",
+  "tests": {
+    "actualNativeASPipelineCases": 16,
+    "mutationControlsRejected": 8,
+    "nativeEventWrapperAuditPassed": true,
+    "passed": true
+  },
+  "kindReasonConsistencyFixed": true,
+  "standaloneCompilation": {
+    "ASCompiled": true,
+    "classes": 1,
+    "methodBodies": 11,
+    "ABCSHA256": "eefdead485e448e510334fb9ff4ce987c5034153ba7ef685f863fcc06747c078",
+    "SWFSHA256": "0bcf02a8e6de6f1304fd8fbcf4dd1aab05c50bb3c0c90e831a92ed222ce513a4",
+    "structuralGate": {
+      "valid": true,
+      "methodsChecked": 11,
+      "instructionsChecked": 1035,
+      "failureCount": 0,
+      "typeVerification": false,
+      "nativeRuntimeVerified": false
+    }
+  },
+  "currentIntegratedPackage": {
+    "path": "/tmp/witcher-audit/route-changes-ui-20261009-v3",
+    "ownership": "Root and route UI peer; this recovery report does not alter that package",
+    "sameASSource": true,
+    "integratedNativeIsSeparateLaterCandidate": true,
+    "integratedNativeSHA256": "12addd7b3fe9c9c33038203ce50321d6b293622f36c180fd85989675ecd2fa60"
+  },
+  "nativeWSCompiled": false,
+  "nativeImported": false,
+  "nativeRuntimeVerified": false,
+  "remaining": [
+    "Persistent route history and verified story/cutoff/choice producers not demonstrated by this source slice",
+    "Integrated Map UI native rendering/input, import and runtime are separate root gates"
+  ],
+  "noWindowsOperations": true
+}

@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "scope": "Official native linkage/compilation only; exporter log transport and restoration comparison remain pending.",
+  "sourceCount": 58,
+  "exitCode": 0,
+  "compilerErrorLines": 0,
+  "errorTaggedLines": 525,
+  "assertionLines": 499,
+  "cleanLog": false,
+  "blobSHA256": "317cb323b3ea0972dbcd9c0bd87b8bcce80c291dd70ab6f5e93a27f8b7fb9288",
+  "blobBytes": 422584,
+  "sourceManifestSHA256": "40af97468380ed32c1c16e23eb9c4b4202e58de9f7ba48852f855c7bf00e6db9",
+  "nativeCompileVerified": true,
+  "nativeExporterRuntimeVerified": false,
+  "diskDurabilityVerified": false,
+  "reference": {
+    "path": "/mnt/data/user/agent-state/the-traveler/branch-plans58-snapshot-native-20261009-v1/report.json",
+    "sha256": "782f675c88a56e3633fd76f32fb40d430a198a09e2dfc02d4c691dbfbc5e769d"
+  },
+  "parentReportedInstalledBOMSHA256Prefix": "644caedb",
+  "installedSourceReadbackIndependentlyVerified": false
+}

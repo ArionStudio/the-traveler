@@ -1,0 +1,17 @@
+{
+  "operation": "status",
+  "command": "traveler_test_map_status(104220,104221)",
+  "identity": {
+    "pid": 5176,
+    "startedUtc": "2026-10-08T21:50:02.1249560Z",
+    "hwnd": 459568
+  },
+  "sourceToken": "native-map-lifecycle-v1",
+  "mapToken": 104220,
+  "requestToken": 104221,
+  "proofId": "095244ba01ac4513b3eaa7db07482544",
+  "inputIds": [
+    "97729be0774946ce99853924be97eb0c",
+    "29d2724c8ec5478c9cfadc63fa966aab"
+  ]
+}

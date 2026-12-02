@@ -1,0 +1,22 @@
+{
+  "command": "powershell.exe -NoProfile -NonInteractive -ExecutionPolicy Bypass -File C:/WitcherMod/verification/combined69-next-window20-0ef116743c55418cab2457a04dedf06f/compile.ps1",
+  "preparation": {
+    "schemaVersion": 1,
+    "operation": "combined69-next-window20-0ef116743c55418cab2457a04dedf06f",
+    "windowsRoot": "C:/WitcherMod/verification/combined69-next-window20-0ef116743c55418cab2457a04dedf06f",
+    "base": "/mnt/data/user/agent-state/the-traveler/completion-20261011/native68-minimap-v2",
+    "candidateVersion": 69,
+    "sourceCount": 67,
+    "sourceManifestSHA256": "b6b529ed22c6aa7c54bff4270e13f87560fac5f9a328fcdc1a231fa78db52e32",
+    "runnerSHA256": "95ca18a8f7966bfa7df87e098b7e69f06930e0062b3ca19e5d3a9aab7d99ffd8",
+    "compileScriptSHA256": "03d34d7af50bfd2640f23cb90659dae5796beaf7bdaf37de66457efe5e15c67f",
+    "wccPath": "C:/WitcherMod/verification/g0-isolated/toolkit/bin/x64_RedKit/wcc_lite.exe",
+    "wccSHA256": "37ac28519adc8bc234653fcf973ba76935096aea50003b0f3a03af4007788f7d",
+    "changedSource": [
+      "planner_journey_ground_window.ws"
+    ],
+    "preservedSourceFiles": 66,
+    "nativeExecuted": false
+  },
+  "desktopInput": false
+}

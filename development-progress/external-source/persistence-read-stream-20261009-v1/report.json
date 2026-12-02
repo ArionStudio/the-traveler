@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "beforeSHA256": "b881f190244f942926a680ecba3857b3c504669f4d2e59bfe3370f95208463cd",
+  "afterSHA256": "1ae87a8de44ebdff6c2c44405a6f848d3a373ec20a3e0a0a7170ca5667c91f11",
+  "changedFunctions": [
+    "read_json"
+  ],
+  "guardsRetained": true,
+  "newExecutionRetry": false,
+  "nativeVerified": false,
+  "transportTests": 13,
+  "coldTests": 23,
+  "retainedTests": 42,
+  "files": {
+    "isolated_persistence.py": "1ae87a8de44ebdff6c2c44405a6f848d3a373ec20a3e0a0a7170ca5667c91f11",
+    "test_isolated_read_transport.py": "5ddb0860f2bc13ea7dbd64b480fdf096ea9d6ea0523d39a71ea42dfd94343a7a",
+    "worker.ps1": "2be7da33ebeb022976215135017242adc2b0e70894b3113a2c83d1dbbd012a97"
+  },
+  "transportTestsExecutedAgainstPrivateReplacement": 13,
+  "retainedBrokerTests": 42,
+  "coldBrokerTests": 23,
+  "failureEvidence": "Active failures have no exitCode/native output; root timing diagnostic failed in SSH open_session before any native marker. Native hashing timeout cause unverified.",
+  "concreteDefects": [
+    "ChannelFile.close does not close the owned exec channel",
+    "Blocking ChannelFile.read loses partial output on timeout and serial stderr drainage can stall",
+    "Exit status can precede final output/EOF"
+  ],
+  "fixes": [
+    "Explicitly close returned exec channel on every completion/exception path",
+    "Ready-buffer stdout/stderr drainage with unchanged size and original absolute time bounds",
+    "Require EOF/closure and drained buffers as well as exit status"
+  ],
+  "nativeRecovery": "Root replaces stale authenticated transport once; no automatic script retry or mutation resubmission. Same armed broker identity/state retained.",
+  "independentReviewPending": false,
+  "WindowsOperations": false,
+  "independentReview": {
+    "agent": "preview_context",
+    "approved": true,
+    "scope": "source transport cleanup/drainage/EOF/time bounds",
+    "tests": 78,
+    "nativeVerified": false
+  }
+}

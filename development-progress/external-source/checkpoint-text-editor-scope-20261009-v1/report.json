@@ -1,0 +1,85 @@
+{
+  "createdAtUtc": "2026-10-09T06:12:54.365220+00:00",
+  "cause": "Stage-only input interception occurred after native InputDelegate routing and did not lock common-menu hotkeys. Raw text fields also need explicit native key translation.",
+  "previousNativeFailure": {
+    "session": "5e581e7e7b4345c6ba7a55c1565cfabc",
+    "opened": "78169cb041624ef898872b60419f7b6e.png",
+    "typedResult": "0ce6ad8fe25e456f90aca06a34afbb84.png",
+    "observed": "Run FNG test closed map; no text accepted",
+    "closedNormally": true
+  },
+  "nativeCompile": {
+    "localRoot": "/tmp/witcher-audit/checkpoint-text-scope-native-20261009-619e7ed2d28a43338fdf2fc1b1da3f2a",
+    "remoteRoot": "C:/WitcherMod/verification/checkpoint-text-scope-native-20261009-619e7ed2d28a43338fdf2fc1b1da3f2a"
+  },
+  "checks": {
+    "editorCases": 16,
+    "nativeScopeCases": 10,
+    "overviewUiCases": 15,
+    "libraryUiCases": 16,
+    "mapBytecode": {
+      "schemaVersion": 1,
+      "valid": true,
+      "methodsChecked": 398,
+      "instructionsChecked": 36743,
+      "reachableInstructions": 36731,
+      "exceptionMethods": 3,
+      "exceptionHandlersSupported": true,
+      "exceptionEdgesConservative": true,
+      "typeVerification": false,
+      "nativeRuntimeVerified": false,
+      "failureCount": 0,
+      "failures": []
+    },
+    "mapAssets": {
+      "nativeAssetTagsByteIdentical": 852,
+      "unchangedABCTagsByteIdentical": 5,
+      "unchangedNamedBodiesEquivalent": 5600,
+      "exactSerializedTypeNameAliasOperandChanges": 3,
+      "debugSourcePositionOperandChanges": 650,
+      "unchangedNamedBodiesByteIdentical": 5424,
+      "changedNamedBodies": [
+        "MapMenu/iinit",
+        "MapMenu/coClose",
+        "MapMenu/coQueue",
+        "MapMenu/handleInput"
+      ],
+      "addedNamedBodyCount": 15,
+      "nativeRuntimeVerified": false
+    },
+    "menuGate": {
+      "nativeAssetTagsByteIdentical": 1003,
+      "unownedNativeBodiesByteIdentical": 4525,
+      "unownedNativeBodiesMethodReferencesEquivalent": 4525,
+      "structuralGate": {
+        "schemaVersion": 1,
+        "valid": true,
+        "methodsChecked": 182,
+        "instructionsChecked": 14149,
+        "reachableInstructions": 14142,
+        "exceptionMethods": 2,
+        "exceptionHandlersSupported": true,
+        "exceptionEdgesConservative": true,
+        "typeVerification": false,
+        "nativeRuntimeVerified": false,
+        "failureCount": 0,
+        "failures": []
+      }
+    }
+  },
+  "nativeTypingVerified": false,
+  "saveLoadVerified": false,
+  "libraryColdDurabilityVerified": false,
+  "pending": [
+    "Actual keyboard, reserved-letter isolation and cancellation",
+    "Checkpoint metadata Apply and game Save/Load",
+    "Library grouping Apply and cold-process readback"
+  ],
+  "installationReceipt": "deployment/receipt.json",
+  "installedFilesVerified": 3,
+  "activeNativeTest": {
+    "session": "ad25069d88c3413aa594eaecedfb214d",
+    "pid": 28108,
+    "startedUtc": "2026-10-09T06:13:19.1666855Z"
+  }
+}

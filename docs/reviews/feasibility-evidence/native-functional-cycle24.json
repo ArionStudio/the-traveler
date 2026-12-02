@@ -1,0 +1,181 @@
+{
+  "schemaVersion": 1,
+  "createdAtUtc": "2026-10-08T11:32:46.611267+00:00",
+  "purpose": "Scoped cycle24 selected-objective endpoint publisher/AS receiver and policy acceptance; independent local log/hash review only, no whole accepted requirement completion.",
+  "observations": {
+    "selectedEndpointSnapshots": [
+      {
+        "request": 2413,
+        "success": true,
+        "kind": "no_pin",
+        "count": 0,
+        "orderedStages": [
+          "queued",
+          "dispatch",
+          "native_published",
+          "matching_received",
+          "accepted"
+        ],
+        "navigation": false
+      },
+      {
+        "request": 2414,
+        "success": true,
+        "kind": "native_markers",
+        "count": 1,
+        "orderedStages": [
+          "queued",
+          "dispatch",
+          "native_published",
+          "matching_received",
+          "accepted"
+        ],
+        "navigation": false,
+        "XYZLoggedInThisReceipt": false,
+        "originalCoordinateHandling": "Original native coordinates are copied by the reviewed publisher/receiver; this count-only receipt does not independently measure coordinate values or ground reachability."
+      }
+    ],
+    "deferredKnownPolicy": {
+      "request": 2412,
+      "checkpointLoad": 1,
+      "checkpointRevision": 0,
+      "projectedRows": 8,
+      "orderedStages": [
+        "queued",
+        "dispatch",
+        "native_published",
+        "projected"
+      ],
+      "navigation": false,
+      "recursiveWarningAbsentInThisReceiptWindow": true
+    },
+    "knownBeforeManualBeginHelp": {
+      "screenshot": "330e783f6a3f40efb3e29e77c80e748e.png",
+      "independentVisualReview": true,
+      "observed": "Known list shows Ciri objectives and highlighted Visit Triss/Pyres row; empty-list help below explains starting a list then adding Known objectives. Console overlays the upper portion.",
+      "limits": "One English portrait capture; no all-language or controller/layout certification."
+    },
+    "protectedClose": {
+      "request": 2490,
+      "sourceToken": "test-session-close-guard-v3",
+      "error": 0,
+      "closePrepared": true,
+      "lockOwned": true,
+      "pauseOwned": true,
+      "pauseActive": true,
+      "savesLocked": true
+    },
+    "finish": {
+      "state": "closed",
+      "cleanCloseVerified": true,
+      "smokeVerified": false
+    },
+    "saveIntegrity": {
+      "baselineCount": 71,
+      "preservedSteamExtras": 9,
+      "actualCount": 80,
+      "independentlyComparedExactHashMaps": true,
+      "comparisons": [
+        "cycle23 after-close",
+        "cycle18 recovered80-member baseline"
+      ],
+      "differences": [],
+      "unexpectedExtras": []
+    }
+  },
+  "nativeLogs": [
+    {
+      "path": "/mnt/data/user/agent-state/the-traveler/completion-20261008/cycle24/selected-endpoint-no-pin.log",
+      "sha256": "38bd5fa3f0e708b298896aa52c8e3eb68fb42a4f531d753466cda28db02f2b4f"
+    },
+    {
+      "path": "/mnt/data/user/agent-state/the-traveler/completion-20261008/cycle24/selected-endpoint-point.log",
+      "sha256": "c70a345efcde2e4c4261c90f51ec3afc1e3ab89db5895dd757aa62cf561fcb47"
+    },
+    {
+      "path": "/mnt/data/user/agent-state/the-traveler/completion-20261008/cycle24/route-policy-all.log",
+      "sha256": "a0b3b6b98188d5943d2e7437687b2b61903775b168ce21274cc111b061fe1ab3"
+    },
+    {
+      "path": "/mnt/data/user/agent-state/the-traveler/completion-20261008/cycle24/console-receipts.log",
+      "sha256": "a896867ae7bacdfd681b7d884d0088f7b4147b9a9c70c0a558c8d8033f3eece4"
+    }
+  ],
+  "screenshots": [
+    {
+      "path": "/mnt/data/user/agent-state/the-traveler/completion-20261008/cycle24/330e783f6a3f40efb3e29e77c80e748e.png",
+      "sha256": "fb54d5d12616853fb819c93503a024572ca4708db0f84bc9a5e1ea5cdb171f7d"
+    }
+  ],
+  "finishReceipt": {
+    "path": "/mnt/data/user/agent-state/the-traveler/completion-20261008/cycle24/finish-result.json",
+    "sha256": "f1e9b9e6357b086c9eb44022216cec51a1a111fd2570ee63ea6559cc81818961"
+  },
+  "protectedCloseReceipt": {
+    "path": "/mnt/data/user/agent-state/the-traveler/completion-20261008/cycle24/console-session-state.json",
+    "sha256": "ee59c4d8c5b99c30addf44b142e4180cb463c4518b8bdf50be15479259b091a5"
+  },
+  "saveIntegrityReceipt": {
+    "path": "/mnt/data/user/agent-state/the-traveler/windows-resume-20261008/after-completion-cycle24-save-integrity.json",
+    "sha256": "ff68e78a67705ad08ac972c07909ea46800fbf9d6f804b04e7cb68375902e6db"
+  },
+  "independentSaveComparisons": [
+    {
+      "path": "/mnt/data/user/agent-state/the-traveler/windows-resume-20261008/after-completion-cycle23-save-integrity.json",
+      "sha256": "3631fddab619eda3ab55ba9895004c7170c93c6ce9dbc60af3dd682354e2baf5"
+    },
+    {
+      "path": "/mnt/data/user/agent-state/the-traveler/windows-resume-20261008/restored-cycle18-save-integrity.json",
+      "sha256": "97b14c550377696b3c95a190e1be63a8513bb34ff29336c241aa351515f2d41e"
+    }
+  ],
+  "newCandidates": {
+    "nextFollow": {
+      "sourceSWFSHA256": "5a0f82f58e09f5a59b0aec6969b696c0e8b956a1d5a6015372e35fff7b603670",
+      "nativeUIRuntimeVerified": false,
+      "sourceReport": "/mnt/data/user/agent-state/the-traveler/destination-ui-20261008-v1/candidate-v2/report.json"
+    },
+    "runPreferences": {
+      "sourceSWFSHA256": "bcf34cbaa0df86e5903ed8354e8e2be96ca67b4bf66d30a8e6030971047f8bb3",
+      "officialImportExitCode": 0,
+      "redswfSHA256": "7a48e9c9f8bc57d679575f8c733bab3fd83613390390b3d9089a26ce832f83fa",
+      "gfxSHA256": "ee0598b1c20e638b4c3700ed0486bf93a7ea2d1cbc04cbc87855233b75b4dab7",
+      "nativeUIRuntimeVerified": false,
+      "cloneInstallationObservedInThisImportReceipt": false,
+      "importReceipt": {
+        "path": "/mnt/data/user/agent-state/the-traveler/completion-20261008/native-ui-v6/native-import-evidence.json",
+        "sha256": "af8df3b57232890b23e51be51068986b9bdc4e36a473816857cfcc44647bee6c"
+      },
+      "sourceReport": "/mnt/data/user/agent-state/the-traveler/run-preferences-ui-20261008-v1/report.json"
+    },
+    "nativePersistenceCompile": {
+      "operation": "v15-persistence",
+      "exitCode": 0,
+      "scriptErrors": 0,
+      "scriptCompiledCodeAssertCount": 192,
+      "assertCountScope": "[Assert] lines in this v15 stdout only; not the earlier endpoint139-assert build",
+      "blob": {
+        "path": "/mnt/data/user/agent-state/the-traveler/checkpoint-integration-20261008-v15-persistence/blob.rsblob",
+        "sha256": "8e02adfb03b894d7c834d7e902892b7a5a8a410bb3e510218e088c1d89149a86"
+      },
+      "receipt": {
+        "path": "/mnt/data/user/agent-state/the-traveler/checkpoint-integration-20261008-v15-persistence/compile-checkpoint-integration-v15-persistence-receipt.json",
+        "sha256": "5de1be6ddb9beda6ca47cdc22d3cd121c22484eff25fee40609bf59174d3ab29"
+      },
+      "stdout": {
+        "path": "/mnt/data/user/agent-state/the-traveler/checkpoint-integration-20261008-v15-persistence/compile-checkpoint-integration-v15-persistence-stdout.txt",
+        "sha256": "5dfc1a1504ea28197060dee6f45a1eacd7a1a34c5f901742a6a12459ecf8ef20"
+      },
+      "nativeSaveLoadDurabilityVerified": false
+    }
+  },
+  "limits": [
+    "One verification-clone English Novigrad fixture, current portrait desktop; no original-project release.",
+    "Native endpoint snapshot count/identity handling does not certify roads, floor, cross-world geometry or reachability.",
+    "No-pin is a successful empty marker snapshot, not completed/unavailable objective or omitted itinerary membership.",
+    "Cycle24 console log contains RedIO stale-handle and Wwise errors before endpoint trials; successful scoped probes are not an error-free engine assertion.",
+    "Next/Follow and run-preferences source/import success remains separate from pending native runtime acceptance.",
+    "All17 localization registration is not all-language native rendered acceptance.",
+    "Actual selected-list/prefs disk persistence and physical controller/full routing remain unverified."
+  ]
+}

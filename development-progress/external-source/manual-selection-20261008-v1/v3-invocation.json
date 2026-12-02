@@ -1,0 +1,8 @@
+{
+  "atUtc": "2026-10-08T02:12:00.742276+00:00",
+  "script": "if(Get-Process wcc_lite -ErrorAction SilentlyContinue){throw 'Another WCC is active'};[void][IO.Directory]::CreateDirectory('C:/WitcherMod/verification/manual-selection-20261008-v1/outputs/v3'); & 'C:/WitcherMod/verification/manual-selection-20261008-v1/run-tool.ps1' -Name 'compile-manual-selection-v3' -Arguments 'compilescripts C:/WitcherMod/verification/g0-isolated/depot/scripts -patch=C:/WitcherMod/verification/manual-selection-20261008-v1/source -out=C:/WitcherMod/verification/manual-selection-20261008-v1/outputs/v3/ -agreetoterms -noninteractivecrash -uncookDir C:/WitcherMod/verification/g0-isolated/depot/ -workspaceDir C:/WitcherMod/verification/manual-selection-20261008-v1/workspace/' -TimeoutMs 60000",
+  "sourceHashes": {
+    "mod-development/native-ui-probe/source/planner_manual_selection.ws": "bf9d6ec21f91fd2a895c5f02bc75f22468b8728a75a73a73762785a5cefaf9d9",
+    "mod-development/verification/probes/traveler_manual_selection_probe.ws": "ce91a184275595a231b55748e425b2906c33eacda4b76dadb4a6107567572ec5"
+  }
+}

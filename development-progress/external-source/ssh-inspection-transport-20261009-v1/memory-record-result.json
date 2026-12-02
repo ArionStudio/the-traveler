@@ -1,0 +1,39 @@
+{
+  "version": 1,
+  "result": {
+    "id": "76175eb8-944a-4602-bd14-cd426febaa52",
+    "record_id": "b65f69fb-b093-5208-bffa-f08e72c10482",
+    "device": "work",
+    "kind": "knowledge",
+    "subject": "external-windows-witcher:ssh-inspector-channel-lifetime",
+    "text": "Paramiko ChannelFile.close does not close its owning SSH exec Channel; the actual Paramiko regression reproduces that leak. The reviewed inspector now explicitly closes the exact exec channel on success/rejection/partial IO, drains bounded stdout and stderr together, and requires EOF plus exit status before validation. It retains original monotonic/UTC/lease deadlines, partial failure evidence and no retransmission. A repaired native read-only cold-profile diagnostic completed its internal process/hash/config/probe/profile checks in496ms with exit0/complete=true and no input.496ms is native inspector timing, not total SSH latency or proof that every prior timeout had this cause.",
+    "source": "Root native diagnostic-result.json observed2026-10-09 plus independently reviewed actual Paramiko Channel lifecycle/delayed-EOF regressions (13 transport cases;78 combined cases pass)",
+    "value": {
+      "nativeEvidence": "/mnt/data/user/agent-state/the-traveler/completion-20261008/cold-branch58-b97e4078aa73425e8bb6db834fb20d11/cold-inspection-timing-v2/diagnostic-result.json",
+      "nativeEvidenceSHA256": "9130ef642be3a7d40d6edfe8601b3249e4c2d72e746b693d7a4adf54f4909f6b",
+      "nativeFinalInspectorMilliseconds": 496,
+      "nativeExitCode": 0,
+      "completeProfileObserved": true,
+      "desktopInputDispatched": false,
+      "totalSSHLatencyMeasured": false,
+      "transportFunctionSHA256": "029d7b41855ead618ac7e0d225ed29c1510e9406a008f2293c0d35fb32028dbc",
+      "actualParamikoEOFAndCloseRegressionVerified": true,
+      "retryAdded": false,
+      "allTimeoutCausesProven": false
+    },
+    "project": "the-traveler",
+    "tool": "REDkit-desktop-runner",
+    "state": "verified",
+    "ttl": 2592000,
+    "created": "2026-10-09T16:31:45.500859+00:00",
+    "seen": "2026-10-09T16:31:45.500859+00:00",
+    "parents": [],
+    "author": "work",
+    "account": null,
+    "operation": null,
+    "scope": {
+      "externalTarget": "user@windows-pc",
+      "component": "isolated_persistence.read_json"
+    }
+  }
+}

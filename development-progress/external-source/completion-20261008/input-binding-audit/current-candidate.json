@@ -1,0 +1,24 @@
+{
+  "recordedAtUtc": "2026-10-08T12:02:56.946749+00:00",
+  "constraint": "Preserve all native current-view and global bindings; N remains Meditation.",
+  "candidate": {
+    "sourceSHA256": "eca0bca24de9feddd55540a76fc88a071e7be598e1ba85d4654208153489bbbb",
+    "redswfSHA256": "b51346f671885b1420d7cf0fe5487836c3e23915c723ab852b895e603f48bb31",
+    "importEvidence": "/mnt/data/user/agent-state/the-traveler/completion-20261008/native-ui-v8/native-import-evidence.json",
+    "assetEvidence": "/mnt/data/user/agent-state/the-traveler/completion-20261008/native-ui-v8/imported-assets-check.json",
+    "officialImportPassed": true,
+    "installed": false,
+    "nativeInputAndRenderingVerified": false,
+    "controllerEntryAndActionFocusComplete": false
+  },
+  "windowsControlPaused": true,
+  "pendingClarification": "Is manually reopened REDkit PID 25656 only a test run that can be closed normally, or does it contain unsaved edits?",
+  "nextActions": [
+    "Resolve ownership/unsaved state before closing that editor.",
+    "Deploy reviewed click-only candidate to verification clone after normal close.",
+    "Run frozen v6 native reuse fixture while editor absent.",
+    "Start new UUID full verified runtime copy reusing only hash-matching files from failed v4 operation.",
+    "Verify native input preservation and rendering in owned copied runtime."
+  ],
+  "unfinished": "Controller entry/focus and broader accepted feature completion remain unfinished."
+}

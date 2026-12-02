@@ -1,0 +1,61 @@
+{
+  "schemaVersion": 1,
+  "files": [
+    {
+      "path": "workspace/scripts/local/witcherplanner/planner_checkpoint_library.ws",
+      "source": "/tmp/witcher-audit/native-storage-scanner-insertion61-20261009-v1/source/planner_checkpoint_library.ws",
+      "sourceSHA256": "2b8bbd56fcfb9264bf28fef87b4e6eda9692f4b2ff2cb874163577f046100420",
+      "utf8BOM": true,
+      "expectNew": false,
+      "expectedBeforeSHA256": "73a01a03218a75f5c2cc37f8cd4c27544a4805849e44151cff117d23b90bb123"
+    },
+    {
+      "path": "workspace/scripts/local/witcherplanner/planner_manual_selection_bridge.ws",
+      "source": "/tmp/witcher-audit/native-storage-scanner-insertion61-20261009-v1/source/planner_manual_selection_bridge.ws",
+      "sourceSHA256": "0ba414b8c85902bb7d8f4256feb6f6707523ed89eb9cfd8fce19cb948e56f740",
+      "utf8BOM": true,
+      "expectNew": false,
+      "expectedBeforeSHA256": "0871ac2216ea5874ac8c2e7db0d4745906f93a9a7f6a71c84fa2573be9156e5b"
+    },
+    {
+      "path": "workspace/scripts/local/travelerprobes/traveler_registry_status.ws",
+      "source": "/tmp/witcher-audit/native-storage-scanner-insertion61-20261009-v1/source/traveler_registry_status.ws",
+      "sourceSHA256": "e6f05dbf65f8165acf5e8da5bf191f064d88f2e0153b27708c6b023ea085944d",
+      "utf8BOM": true,
+      "expectNew": false,
+      "expectedBeforeSHA256": "1181a50f6842573b7a90158f08426b3e84e2e3986a8217d1ade28f865e0e5919"
+    },
+    {
+      "path": "workspace/scripts/local/witcherplanner/planner_manual_insertion.ws",
+      "source": "/tmp/witcher-audit/native-storage-scanner-insertion61-20261009-v1/source/planner_manual_insertion.ws",
+      "sourceSHA256": "44795a97f146886ef50f55816cfa0e0808b07fa199adb0a068ee7f61ce6c798f",
+      "utf8BOM": true,
+      "expectNew": true,
+      "expectedBeforeSHA256": null
+    },
+    {
+      "path": "workspace/gameplay/gui_new/swf/worldmap/panel_worldmap.redswf",
+      "source": "/tmp/witcher-audit/insertion61-library-readability-official-import-v1/worldmap/panel_worldmap.redswf",
+      "sourceSHA256": "b1afc2e659dc935fff2dc9074ed9409eca03d7cd974b793a1087ba313fe10662",
+      "utf8BOM": false,
+      "expectNew": false,
+      "expectedBeforeSHA256": "9903b6c4de26affb0e86f0ca5156d40a20772c5113e565c672ebc879d3db894b"
+    },
+    {
+      "path": "workspace/gameplay/gui_new/swf/mainmenu/panel_ingamemenu.redswf",
+      "source": "/tmp/witcher-audit/insertion61-library-readability-official-import-v2/ingamemenu/panel_ingamemenu.redswf",
+      "sourceSHA256": "347a03f62622ffd3d4fbe242a24d527f44157f2797fe8b09eb161904bcc751ec",
+      "utf8BOM": false,
+      "expectNew": false,
+      "expectedBeforeSHA256": "445ed184c5e2e400a37ae78872917fbd22f5ecfefc0120793345085d5fea74df"
+    },
+    {
+      "path": "LocalEditorStringDataBaseW3_UTF8_mod.db",
+      "source": "/tmp/witcher-audit/manual-insertion61-library-readability-20261009-v3/LocalEditorStringDataBaseW3_UTF8_mod.db",
+      "sourceSHA256": "899cb0f3554fff077e6607ef3dae6f8e153dbdedfe22c49d0ef7edf92aef38f2",
+      "utf8BOM": false,
+      "expectNew": false,
+      "expectedBeforeSHA256": "189c53bf9997a5375d798a87a00397b014237441b2573289956881ac63c02cf2"
+    }
+  ]
+}

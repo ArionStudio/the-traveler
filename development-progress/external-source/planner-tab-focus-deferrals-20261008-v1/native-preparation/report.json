@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "kind": "local-native-import-and-source-bundle-preparation",
+  "importScript": "/tmp/witcher-audit/planner-tab-focus-deferrals-v2/import-candidate.py",
+  "importScriptSHA256": "a8331526ad065393e4a05015a4e6c12072ea933919994d79dd783bd6fe3aa6c8",
+  "importGuardTests": 5,
+  "testsUseMockedTransport": true,
+  "compileBundle": "/tmp/witcher-audit/checkpoint-integration-20261008-v25-tab-focus-deferrals-2912ab4cb6234f20822e25552bf99f57",
+  "sourceCount": 26,
+  "allSourcesByteIdenticalToNativeCompiledV24": true,
+  "nativeTabAlreadyIncluded": true,
+  "priorV24Accepted": true,
+  "priorCompilerAssertions": 225,
+  "priorErrorTaggedLines": 251,
+  "priorWarningTaggedLines": 362,
+  "rerunCompileRequiredForUnchangedSources": false,
+  "importExecuted": false,
+  "deploymentPerformed": false,
+  "WindowsCallsPerformed": false,
+  "rootReviewedFreshProtectedBaselineAndCutoffRequired": true
+}

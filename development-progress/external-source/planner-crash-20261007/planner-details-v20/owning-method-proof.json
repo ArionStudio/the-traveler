@@ -1,0 +1,24 @@
+{
+  "method": "red.game.witcher3.menus.worldmap:MapMenu/private/wpSetText",
+  "methodIndex": 5764,
+  "codeBytes": 755,
+  "codeSHA256": "58ca2be0736310cd657a9378106900e55bf762f2180ffd4d4ef2a41cf5d18f4d",
+  "nativeCodeStart": "0x15c0d96f0ba",
+  "graphNodeAddress": "0x14c52550130",
+  "graphContextPointerOffset": "0x50",
+  "nativeGraphContext": "0x2e209ec220",
+  "contextCodePointers": {
+    "0x38": "0x15c0d96f0ba",
+    "0x48": "0x15c0d96f0ba"
+  },
+  "contextCodeLength": {
+    "offset": "0x40",
+    "value": 755
+  },
+  "graphBlockStart": "0x20f",
+  "graphBlockEnd": "0x268",
+  "joinInstruction": "callproperty Math.min, 2",
+  "predecessorInstruction": "0x209 jump 0x20f",
+  "sourceExpression": "tf.height = Math.min(tf.textHeight+6,heightLimit>0 ? heightLimit : (body ? (wpDetails ? 320 : 132) : 90));",
+  "evidence": "Full method bytes match captured native memory; current graph context points to exact matching method and exact length. Graph block starts at expression join."
+}

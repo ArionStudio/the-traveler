@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "createdUtc": "2026-10-08T13:52:37.243558+00:00",
+  "baselineSourceCount": 21,
+  "candidateSourceCount": 25,
+  "baselineManifestSHA256": "4b6065f799bf4608977c385ac1facf3c75eb945298ca867e1f766d008b786898",
+  "all21BaselineSourceHashesPreserved": true,
+  "utf8BomStagingOnly": true,
+  "remoteRoot": "C:/WitcherMod/verification/checkpoint-integration-20261008-v22-deferred-checkpoint-249a20e6d34e4e2c9834c14aeeb9e7a0",
+  "operation": "compile-checkpoint-integration-v22-deferred-checkpoint",
+  "nativeCompilationVerified": false,
+  "remoteExecutionPerformed": false,
+  "receiptReservedBeforeToolStart": true,
+  "newSourceSHA256": {
+    "mod-development/native-ui-probe/source/planner_native_tab.ws": "46ebd6fe489bef10f6107dfaa7bb7f144bdd820d25dc3b9415dae2d1a5954904",
+    "mod-development/native-ui-probe/source/planner_quest_recommendation.ws": "c6779f7dbea6c9fe4ad54ccbc9fd4d91d8092ec81dacea1a947fae8b3ee961f2",
+    "mod-development/verification/probes/traveler_quest_recommendation_probe.ws": "70ffb7bcce190c0c86d6b7669bcaf4658d062cb128e47490ac6f02095f167656",
+    "mod-development/native-ui-probe/source/planner_deferred_checkpoint.ws": "cca3d7a0e315aec1107802b483d892879ca97db59d128a53d360dd05d63e063b"
+  },
+  "independentSourceReviewApproved": true,
+  "testEvidence": {
+    "nativeAndASCases": 28,
+    "checkpointMutations": 14,
+    "nativeReceiverNegativeRegressionPassed": true,
+    "existingASCases": 23,
+    "existingASMutations": 10,
+    "actualProgressPipelinePassed": true
+  },
+  "ASBytecode": {
+    "schemaVersion": 1,
+    "valid": true,
+    "methodsChecked": 29,
+    "instructionsChecked": 3409,
+    "reachableInstructions": 3409,
+    "exceptionMethods": 0,
+    "exceptionHandlersSupported": true,
+    "exceptionEdgesConservative": true,
+    "typeVerification": false,
+    "nativeRuntimeVerified": false,
+    "failureCount": 0,
+    "failures": [],
+    "artifact": "/tmp/witcher-audit/deferred-checkpoint-v1/deferred-stops-final-getter.swf",
+    "artifactSHA256": "e5afb9345bd6ba157821a1dfe4e8b742600cc741d40065ad6c498f8bf5090ede",
+    "validatorSourceSHA256": "5a6907979f5ad256c389ff8e57acfa02a49b7d4fa6a6bfc87992f9cd7ec91915",
+    "ffdecJarSHA256": "2e368522ea8ae2b5644851a5dad3ead4053d978b247af3d4a3b1ae152817592d",
+    "ownedClasses": [
+      "TravelerNextDestination",
+      "TravelerDeferredStops"
+    ],
+    "ownedMapPrefixes": []
+  },
+  "limitations": [
+    "Native WCC saved annotation/wrapper linkage pending",
+    "No native disk save/load/NG+ durability proof",
+    "No UI/transport integration in this bundle",
+    "Native region visit producer absent; new next-region rules reject",
+    "Source fixtures do not prove native latency"
+  ],
+  "compilerAnalyzerIncludesErrorWCCAndCoreScriptTags": true,
+  "localFileSHA256": {
+    "compile.ps1": "f343cce775ebde74e62a9ac3d0e1ca720cd840b14a744bd574c23b470ac6da36",
+    "run-tool.ps1": "7d7142ddef1ddd64ec6d3be1e01d51758b1723e9786229335a162bbd72996f19",
+    "analyze-compile.py": "a57c05bc17d859bf323a9ef9d05e95141a012d22a1ac6a1e5e084d9b589ae319",
+    "compile-source-hashes.json": "a266b37f42d871aa3e8de5d32f2f00df1ba541ff32fb08dde6d7bcb039701f43",
+    "native-staged-source-hashes.json": "50c0474bfbde70a9ee5e48bbf4fe8698123f060ade4c97272c2e445820c7d1ab",
+    "native-api-audit.json": "85f41f751fdc8cd2fcb0406673ec0e6b12fed8196e6c4ba2a81e1091adcbd9e4"
+  },
+  "typeRepairReviewPending": false,
+  "v21FailurePreserved": {
+    "archive": "/mnt/data/user/agent-state/the-traveler/checkpoint-integration-20261008-v21-deferred-checkpoint-32655628a33140bcb5689234ba47ad7d",
+    "errors": "GetLevel unavailable on captured CGameplayEntity at lines192/209/227",
+    "repair": "Captured CR4Player, stock r4Player.ws466; menuBase188 assignment verified; captured-player nonnull guard",
+    "behaviorMocksFailedToDetectNativeTypeMismatch": true
+  },
+  "nativeAPIAudit": "native-api-audit.json",
+  "independentReviewer": "/root/preview_context"
+}

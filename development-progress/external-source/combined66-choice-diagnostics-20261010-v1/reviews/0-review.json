@@ -1,0 +1,38 @@
+{
+  "verdict": "No supported unresolved blocker in final package review",
+  "manifestSHA256": "a6c2f652aecc2c5a326cdc14c4191ec5cd08301b6056d7adcf7d9090d1cc1be8",
+  "manifestEntriesVerified": 1216,
+  "mapSHA256": "befd4cd3f95e0be0f61215c211e1234032f0a0ff2052f26a378a3cff6ef63d64",
+  "databaseSHA256": "cbe51bf942838a2534c0d67061b39e4fcf0ca5e3b59c278dd6aadc64d5c2b1b8",
+  "sourcePins": {
+    "prepare-localization.py": "b379af91a57d1ce08690af7cfeb8094e099555927c89efc372f5c85625c72d26",
+    "compose-native.py": "535bf660eec1874b3ce0cd13431139b5f47e536b8b63b85aa88fecb42cdaec6c",
+    "compose.py": "e50c073fa3c5406102e5d631a077982f3c6faf013a8ecab0bbac8b45a5becc46",
+    "test-regressions.py": "899b0b56c796a28e6ecdffbe0757b934f6a8dae0015c66f3ad8a022d4cd3c7bc",
+    "prepare-artifact.py": "49edb1ce0d56671df854aaa6ce72d8b77535c058a6f58a374f52914faf64008b",
+    "planner_choice_intents.ws": "48dd871426f6d0574167911c041f27dd95680bd851cb8caf047034dbb89ddda6",
+    "PlannerChoicePlans.as.inc": "33aafff82f2782500f564e05d0568eb3bf6acc8b48b0ded14d17ec58e0b3d942",
+    "test-ui.py": "923dbbbcc616b6bf4087f9fae62d44ed518cd6407f4c00a9eaeb141bcd72b402",
+    "locales.json": "a9638f420603d7b1c08bddc5561f1fa979d80d21523cdcb7ffaf51f058133658",
+    "test-policy.py": "0438084db758fc125481833085e3bb0206de466a519cf8711dfd0fe0a5e1b6d5",
+    "test-native.py": "aa4cec52ddb866b8a4f049b376988b98e3fbd515bee59056edda41760685780e",
+    "test-controls.py": "4a21728b79a12bf0e09d423a2481a510bbf7c9afe15465c31e2c4c33a8e80d0b"
+  },
+  "exactSourceComposition": true,
+  "allSourcePinsMatchReviewed": true,
+  "previousDatabaseRowsAndMultiplicitiesPreserved": true,
+  "latestNativeLocaleLookupsVerified": 340,
+  "emittedUiCases": 19,
+  "emittedControllerCases": 4,
+  "emittedPolicyCases": 3,
+  "nativeBodyCasesPreviouslyReviewed": 16,
+  "sourceReview": "/tmp/witcher-audit/planned-choice-independent-review-20261010-v1/review.json",
+  "narrowChangesReviewed": [
+    "Transport payload getter moved before projection/current checks",
+    "Read-only planned/actual status labels and actual-choice precedence indication",
+    "Four new UI keys translated in all17 locales"
+  ],
+  "nativeRuntimeVerified": false,
+  "nativeSaveReloadVerified": false,
+  "productionDecisionMappingVerified": false
+}

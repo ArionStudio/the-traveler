@@ -1,0 +1,95 @@
+{
+  "scope": "Linux local evidence only; no Windows calls or process/file mutations",
+  "runs": {
+    "current60": {
+      "directory": "/mnt/data/user/agent-state/the-traveler/windows-resume-20261010/import66/worldmap",
+      "receiptSHA256": "275222e2f0b2b71d40d4481344e3a61bc69c4cfbf9bf05efbc377a341078af47",
+      "stdoutSHA256": "fd21484f0e26e850e50f0ce1e71121aa40ebdbc52205230175e8876fc30f521c",
+      "status": "timeout-owned-process-stopped",
+      "exitCode": -1,
+      "elapsedSeconds": 60.269863,
+      "importedLogAfterSeconds": 10.514,
+      "postImportedSeconds": 49.756,
+      "images": {
+        "inputImages": "180",
+        "outputImages": "5"
+      },
+      "assertionCount": 4,
+      "sourceSHA256": "befd4cd3f95e0be0f61215c211e1234032f0a0ff2052f26a378a3cff6ef63d64",
+      "sourceBytes": 5247728
+    },
+    "current180": {
+      "directory": "/mnt/data/user/agent-state/the-traveler/windows-resume-20261010/import66-v2/worldmap",
+      "receiptSHA256": "fdf1bfde7c3d3652514c01c35a90d831498f62c87d68ce5691e570ae77e0f97b",
+      "stdoutSHA256": "3a6065a32b2e203e0c66b6b1bb592c61efb29ac912f02c9df0fecf1561815bc1",
+      "status": "timeout-owned-process-stopped",
+      "exitCode": -1,
+      "elapsedSeconds": 180.295801,
+      "importedLogAfterSeconds": 10.982,
+      "postImportedSeconds": 169.314,
+      "images": {
+        "inputImages": "180",
+        "outputImages": "5"
+      },
+      "assertionCount": 4,
+      "sourceSHA256": "befd4cd3f95e0be0f61215c211e1234032f0a0ff2052f26a378a3cff6ef63d64",
+      "sourceBytes": 5247728
+    },
+    "priorMapSuccess": {
+      "directory": "/tmp/witcher-audit/insertion61-library-readability-official-import-v1/worldmap",
+      "receiptSHA256": "0b8efe8b8d59e0ea6cad0795f20b1675b88dc1c13dbbd4356eda87bd9656dc00",
+      "stdoutSHA256": "895524206dcefd0b2b0697cea616ad16c225233db1cdb5684c1fcb59d233ecc0",
+      "status": "exited",
+      "exitCode": 0,
+      "elapsedSeconds": 13.012591,
+      "importedLogAfterSeconds": 11.991,
+      "postImportedSeconds": 1.022,
+      "images": {
+        "inputImages": "180",
+        "outputImages": "5"
+      },
+      "assertionCount": 4,
+      "sourceSHA256": "3f6d90cbe25316ea9c666027e74bf2f178bedf24d53d0dbbef2d6a42283ba5e7",
+      "sourceBytes": 5232495
+    },
+    "priorMenuSuccess": {
+      "directory": "/tmp/witcher-audit/insertion61-library-readability-official-import-v2/ingamemenu",
+      "receiptSHA256": "2b1c908323acf0ed759f1e20711b9484e50bea7813a5cc494c8689c50a042baf",
+      "stdoutSHA256": "953e7cd3179f17532a62c8599cd2af375a76d6c2f04b3df34ed45dd7e6c2759e",
+      "status": "exited",
+      "exitCode": 0,
+      "elapsedSeconds": 17.931016,
+      "importedLogAfterSeconds": 17.186,
+      "postImportedSeconds": 0.745,
+      "images": {
+        "inputImages": "237",
+        "outputImages": "24"
+      },
+      "assertionCount": 4,
+      "sourceSHA256": "3e12eca3df166c4adc25863592734ef4f673afef71bf9cd8ca0cb26c2199887f",
+      "sourceBytes": 4046442
+    }
+  },
+  "conclusion": "Both current runs stall after the imported-resource completion log. Actual root cause is unproven. Increasing timeout60\u2192180 did not change the completed conversion phase or produce successful process exit.",
+  "supportedFindings": [
+    "The commandlet and GFx conversion reach completion markers at comparable timing to prior successful imports",
+    "All four logs contain the same four initial assertions; those assertions do not distinguish failure",
+    "Owned helper starts ReadToEndAsync for both output streams before WaitForExit, so pipe-fill blocking is unsupported",
+    "Importer flags/tool path and isolated workspace pattern match prior success; actual executable/config byte identity was not established by this local comparison",
+    "Current helper correctly preserves timeout failure and refuses successful-import evidence generation"
+  ],
+  "nextEvidence": [
+    "Keep both timeout receipts immutable",
+    "Retrieve already generated CR2W/GFX/list/textures as forensic-only evidence and validate bounds/CRC, exact intended bytecode and texture dependency completeness",
+    "Treat output integrity and successful importer process exit as separate conditions; do not weaken receipt rules",
+    "If necessary, one bounded prior-known-good input control under the current tool/environment can test input-dependent versus environment-dependent shutdown failure",
+    "Capture owned-process thread stacks or sampling during a reproduced post-import stall rather than increasing timeout blindly"
+  ],
+  "notEstablished": [
+    "Native teardown deadlock versus other post-import processing",
+    "Exact current versus prior tool/config equality",
+    "Integrity of current Windows output bytes, which were not downloaded by failed helper",
+    "Successful official import or native UI runtime"
+  ],
+  "WindowsOperationsPerformed": false
+}

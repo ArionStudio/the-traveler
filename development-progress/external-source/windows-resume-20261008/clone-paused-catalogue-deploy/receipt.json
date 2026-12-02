@@ -1,0 +1,24 @@
+{
+  "scope": "verification-clone-only",
+  "files": [
+    {
+      "source": "mod-development/verification/desktop-runner/traveler_test_session.ws",
+      "destination": "C:/WitcherMod/verification/desktop-runner-v1/project/traveler_automation/workspace/scripts/local/travelerprobes/traveler_test_session.ws",
+      "beforeSHA256": "c69e220f81ceb617430ae20f95fa4f41e0de07bf67e65d32774a3b035db9a595",
+      "sha256": "751ef910e25f7548d71d2db3aec4fc43ccc5bfae5bd98a7b1bf093dbe4fc258c"
+    },
+    {
+      "source": "mod-development/native-ui-probe/source/planner_journal_catalogue.ws",
+      "destination": "C:/WitcherMod/verification/desktop-runner-v1/project/traveler_automation/workspace/scripts/local/witcherplanner/planner_journal_catalogue.ws",
+      "beforeSHA256": null,
+      "sha256": "5bcae8dd17998538307597240ec393248b6618ca12c89042bf1b51f34628ca89"
+    },
+    {
+      "source": "mod-development/verification/probes/traveler_journal_catalogue_probe.ws",
+      "destination": "C:/WitcherMod/verification/desktop-runner-v1/project/traveler_automation/workspace/scripts/local/travelerprobes/traveler_journal_catalogue_probe.ws",
+      "beforeSHA256": null,
+      "sha256": "45af722a5e5c635034b83ad017d05a3a0f2f4a0792a61780284de6118a4a483c"
+    }
+  ],
+  "editorAbsentVerified": true
+}

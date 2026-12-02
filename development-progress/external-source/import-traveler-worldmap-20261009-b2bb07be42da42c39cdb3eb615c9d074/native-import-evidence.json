@@ -1,0 +1,44 @@
+{
+  "operation": "import-traveler-worldmap-20261009-b2bb07be42da42c39cdb3eb615c9d074",
+  "target": "user@windows-pc",
+  "source": "C:/WitcherMod/verification/native-map-slice-v1/manual-candidates/import-traveler-worldmap-20261009-b2bb07be42da42c39cdb3eb615c9d074/source/panel_worldmap.swf",
+  "output": "C:/WitcherMod/verification/native-map-slice-v1/manual-candidates/import-traveler-worldmap-20261009-b2bb07be42da42c39cdb3eb615c9d074/outputs/panel_worldmap.redswf",
+  "workspace": "C:/WitcherMod/verification/native-map-slice-v1/manual-candidates/import-traveler-worldmap-20261009-b2bb07be42da42c39cdb3eb615c9d074/workspace/",
+  "helper": "C:/WitcherMod/verification/native-map-slice-v1/source/planner-bridge-v23/run-owned-tool.ps1",
+  "arguments": "import -depot=local -file=C:/WitcherMod/verification/native-map-slice-v1/manual-candidates/import-traveler-worldmap-20261009-b2bb07be42da42c39cdb3eb615c9d074/source/panel_worldmap.swf -out=C:/WitcherMod/verification/native-map-slice-v1/manual-candidates/import-traveler-worldmap-20261009-b2bb07be42da42c39cdb3eb615c9d074/outputs/panel_worldmap.redswf -agreetoterms -noninteractivecrash -uncookDir C:/WitcherMod/verification/g0-isolated/depot/ -workspaceDir C:/WitcherMod/verification/native-map-slice-v1/manual-candidates/import-traveler-worldmap-20261009-b2bb07be42da42c39cdb3eb615c9d074/workspace/",
+  "sourceSHA256": "714f270dc5dcdda7a0868f6114f8d2531af9e1b25f9555a2bf6e17608e698c87",
+  "originalProjectFiles": [
+    "C:/WitcherMod/project/the_traveler/the_traveler.w3edit",
+    "C:/WitcherMod/project/the_traveler/LocalEditorStringDataBaseW3_UTF8_mod.db",
+    "C:/WitcherMod/project/the_traveler/workspace/gameplay/gui_new/swf/worldmap/panel_worldmap.redswf"
+  ],
+  "protectedCloneResource": "C:/WitcherMod/verification/desktop-runner-v1/project/traveler_automation/workspace/gameplay/gui_new/swf/worldmap/panel_worldmap.redswf",
+  "expectedProtectedBefore": {
+    "C:/WitcherMod/project/the_traveler/the_traveler.w3edit": "292da4a24c339d2c16fbb2aaae72206e5518a9a6ae451abc712e7b2c2107fcc1",
+    "C:/WitcherMod/project/the_traveler/LocalEditorStringDataBaseW3_UTF8_mod.db": "a65a60009f8b0a1daba326e0e9ad5f3c5a795e8c255da102a539cc6c964dc7c9",
+    "C:/WitcherMod/project/the_traveler/workspace/gameplay/gui_new/swf/worldmap/panel_worldmap.redswf": "001231609222a6451ace6a381f25a4adc29b6fb27416de902cea83686c44b1fd",
+    "C:/WitcherMod/verification/desktop-runner-v1/project/traveler_automation/workspace/gameplay/gui_new/swf/worldmap/panel_worldmap.redswf": "e36c0e7df15f5557f88e370925ff1ac8927521e0ba4148c3392985fc1dce62b0"
+  },
+  "nativeRuntimeVerified": false,
+  "GUIInputRequested": false,
+  "liveFilesChanged": false,
+  "deadlineUtc": "2026-10-09T02:30:00+00:00",
+  "receipt": "/mnt/data/user/agent-state/the-traveler/import-traveler-worldmap-20261009-b2bb07be42da42c39cdb3eb615c9d074/import-traveler-worldmap-20261009-b2bb07be42da42c39cdb3eb615c9d074-receipt.json",
+  "exitCode": 0,
+  "protectedOriginalHashes": {
+    "C:/WitcherMod/project/the_traveler/the_traveler.w3edit": "292da4a24c339d2c16fbb2aaae72206e5518a9a6ae451abc712e7b2c2107fcc1",
+    "C:/WitcherMod/verification/desktop-runner-v1/project/traveler_automation/workspace/gameplay/gui_new/swf/worldmap/panel_worldmap.redswf": "e36c0e7df15f5557f88e370925ff1ac8927521e0ba4148c3392985fc1dce62b0",
+    "C:/WitcherMod/project/the_traveler/workspace/gameplay/gui_new/swf/worldmap/panel_worldmap.redswf": "001231609222a6451ace6a381f25a4adc29b6fb27416de902cea83686c44b1fd",
+    "C:/WitcherMod/project/the_traveler/LocalEditorStringDataBaseW3_UTF8_mod.db": "a65a60009f8b0a1daba326e0e9ad5f3c5a795e8c255da102a539cc6c964dc7c9"
+  },
+  "protectedOriginalFilesUnchanged": true,
+  "protectedCloneResourceUnchanged": true,
+  "redswfSHA256": "45d9338a369ebc8b783abe5a0efef06d94bf69b480fd55c3f0ef78ad280f1107",
+  "redswfBytes": 9088648,
+  "gfxRemote": "C:\\WitcherMod\\verification\\g0-isolated\\tool-temp\\gfximport{55FCBF63-40034A70-372DA586-03002EF1}\\panel_worldmap\\panel_worldmap.gfx",
+  "gfxSHA256": "cd159e2ebda40c0778b4525a446227f908868b39e2b4af81c3b2441f6f88b032",
+  "gfxBytes": 667763,
+  "cloneInstalled": false,
+  "localizationInstalled": false,
+  "nativeUIRuntimeVerified": false
+}

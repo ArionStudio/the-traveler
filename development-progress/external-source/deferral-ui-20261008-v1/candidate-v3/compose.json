@@ -1,0 +1,23 @@
+{
+  "kind": "private-planner-deferrals",
+  "baseline": "/tmp/traveler-click-only-ui-v9/source/ui/MapMenu.as",
+  "baselineSHA256": "8130c8f0877ad2e9028a1a0a391feafd9615d76254a036492c620a6769afaf6e",
+  "output": "/tmp/witcher-audit/planner-deferrals-v3/source/ui/MapMenu.as",
+  "outputSHA256": "1a27d42da3e90cd128f863c3eb549212966bb76a39bc43cf8791dc5304576702",
+  "changedMethods": [
+    "closeMenu",
+    "ndCancel",
+    "ndDrawDetails",
+    "ndFrame",
+    "ndInit",
+    "ndReset",
+    "wmDraw",
+    "wmInfo",
+    "wmSetListRow"
+  ],
+  "allWpMethodsUnchanged": true,
+  "routeDrawingUnchanged": true,
+  "nativeRuntimeVerified": false,
+  "diskDurabilityVerified": false,
+  "liveFilesChanged": false
+}

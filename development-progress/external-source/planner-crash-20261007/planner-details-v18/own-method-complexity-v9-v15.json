@@ -1,0 +1,82 @@
+{
+  "wpDraw": {
+    "v9": {
+      "instructions": 253,
+      "conditionBranches": 16,
+      "jumps": 5,
+      "locals": 11,
+      "maxStack": 5
+    },
+    "v15": {
+      "instructions": 490,
+      "conditionBranches": 31,
+      "jumps": 11,
+      "locals": 18,
+      "maxStack": 9
+    }
+  },
+  "wpSetText": {
+    "v9": {
+      "instructions": 170,
+      "conditionBranches": 7,
+      "jumps": 6,
+      "locals": 10,
+      "maxStack": 9
+    },
+    "v15": {
+      "instructions": 190,
+      "conditionBranches": 11,
+      "jumps": 10,
+      "locals": 13,
+      "maxStack": 9
+    }
+  },
+  "wpLayoutHints": {
+    "v9": {
+      "instructions": 224,
+      "conditionBranches": 11,
+      "jumps": 5,
+      "locals": 12,
+      "maxStack": 4
+    },
+    "v15": {
+      "instructions": 326,
+      "conditionBranches": 18,
+      "jumps": 5,
+      "locals": 16,
+      "maxStack": 4
+    }
+  },
+  "wpShow": {
+    "v9": {
+      "instructions": 61,
+      "conditionBranches": 5,
+      "jumps": 0,
+      "locals": 1,
+      "maxStack": 3
+    },
+    "v15": {
+      "instructions": 65,
+      "conditionBranches": 5,
+      "jumps": 0,
+      "locals": 1,
+      "maxStack": 3
+    }
+  },
+  "wpHandleInput": {
+    "v9": {
+      "instructions": 351,
+      "conditionBranches": 41,
+      "jumps": 7,
+      "locals": 9,
+      "maxStack": 3
+    },
+    "v15": {
+      "instructions": 351,
+      "conditionBranches": 41,
+      "jumps": 7,
+      "locals": 9,
+      "maxStack": 3
+    }
+  }
+}

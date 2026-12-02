@@ -1,0 +1,8 @@
+{
+  "exitCode": 1,
+  "stdout": "",
+  "stderr": "Uncook help cutoff expired\r\nAt C:\\WitcherMod\\verification\\footprint-uncook-discovery-15925bab273e482eb93926636e7ec2e2\\discover-help.ps1:6 char:57\r\n+ ... DateTime]::UtcNow -ge $deadline){throw 'Uncook help cutoff expired'}}\r\n+                                      ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~\r\n    + CategoryInfo          : OperationStopped: (Uncook help cutoff expired:String) [], RuntimeException\r\n    + FullyQualifiedErrorId : Uncook help cutoff expired\r\n \r\n",
+  "cutoffUsed": "2026-10-08T23:00:00Z",
+  "noLogsDirectory": true,
+  "toolLaunchNotReached": true
+}

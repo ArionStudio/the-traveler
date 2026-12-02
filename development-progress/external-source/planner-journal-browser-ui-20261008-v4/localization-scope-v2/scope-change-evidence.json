@@ -1,0 +1,22 @@
+{
+  "kind": "private-browser-informational-scope-localization-v2",
+  "createdAtUtc": "2026-10-08T01:32:01.060321+00:00",
+  "catalogueSHA256": "59868570c1fc2685b9be311f26c3fd441117a7dabc9647813dde4e0026ee39f0",
+  "changedKey": "the_traveler_planner_incompleteMission",
+  "unchangedNativeID": 10000017,
+  "newVersions": 17,
+  "preservedTextRows": 323,
+  "preservedNativeIDs": 19,
+  "allGameLanguages": 17,
+  "English": "Only revealed quest information is shown.",
+  "Polish": "Pokazywane s\u0105 tylko ujawnione informacje o zadaniu.",
+  "offlineNativeSQLiteCases": 6,
+  "ASLayoutChanged": false,
+  "nativeDBPrepared": true,
+  "nativeRenderingVerified": false,
+  "installed": false,
+  "deploymentManifest": "/mnt/data/user/agent-state/the-traveler/planner-journal-browser-ui-20261008-v4/localization-scope-v2/deployment-manifest.json",
+  "beforeSHA256": "93493d29faf7249f77f642dac28258a667e6f294bd5acc90a8f9b652cf6712b3",
+  "candidateSHA256": "18afd873fee48427cb911f102205e9474fb624e5523e5f8a76042dc9a9b1922a",
+  "requiresColdCloneStart": true
+}

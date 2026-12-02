@@ -1,0 +1,204 @@
+{
+  "kind": "native-cycle15-manual-ui-partial",
+  "recordedAtUtc": "2026-10-08T05:07:36.300379+00:00",
+  "fullyAccepted": false,
+  "nativeScenarioFinished": false,
+  "editorIdentity": {
+    "pid": 3244,
+    "startedUtc": "2026-10-08T04:57:36.6079244Z",
+    "project": "C:/WitcherMod/verification/desktop-runner-v1/project/traveler_automation/traveler_automation.w3edit",
+    "fixture": "C:/WitcherMod/verification/desktop-runner-v1/baseline/gamesaves/AutoSave_11eed1_7ea49800_4ee2eca.sav",
+    "state": "fixture_loaded",
+    "notAfterUtc": "2026-10-08T08:00:00Z",
+    "startupFocusAttempted": true,
+    "projectFocusAttempted": true,
+    "viewportActivationAttempted": true
+  },
+  "workerPid": 3304,
+  "workerSourceSHA256": "20f410b3cfd41b38299093c8a6a339d5b91058597bf50f41d363e625f5d2a8ea",
+  "repairInstalledREDswfSHA256": "df77be22a109478a94ebf1d6bbd72e51b2f4b64dfaeaba058c3c271154af852e",
+  "repairCloneReceipt": {
+    "path": "/mnt/data/user/agent-state/the-traveler/windows-resume-20261008/clone-manual-ui-repair-deploy/receipt.json",
+    "sha256": "75f67eeaa62bb3998e81f58ce93c3ef880d7a9a4fde47e45397d169d8c30dc4c",
+    "bytes": 1714
+  },
+  "sourceOfOperations": "Root exclusively operated native Windows; child reviewed local captures/logs only.",
+  "nativeManualUI": {
+    "knownListVisible": true,
+    "knownListCapture": {
+      "path": "/mnt/data/user/agent-state/the-traveler/windows-resume-20261008/cycle15/646f93d5e3b44d5480b9f59a82f50f56.png",
+      "sha256": "c4deebea774164cfa844fdd3106c5a7adc49d6245170d4cf62839201a282100f",
+      "bytes": 4632538
+    },
+    "selectedTabVisibleAfterRight": true,
+    "selectedTabCapture": {
+      "path": "/mnt/data/user/agent-state/the-traveler/windows-resume-20261008/cycle15/7b8bdda5f9a843eb8b9dc068c0b534df.png",
+      "sha256": "65699e806f5cb0e7ec348789ee09df4b450ef97f5bb5fad244ae7c30354120b7",
+      "bytes": 4663841
+    },
+    "selectedTabReceipt": {
+      "path": "/mnt/data/user/agent-state/the-traveler/planner-journal-browser-ui-20261008-v4/cycle15-partial-snapshots/7b8bdda5f9a843eb8b9dc068c0b534df.log",
+      "sha256": "5c1c7c384b33f1665696502f32e27d8597225fc9142654edd82c13d26cd5c663",
+      "bytes": 12953
+    },
+    "explicitEmptyBegin": {
+      "key": "Y",
+      "request": 4,
+      "owner": "journal-browser:1",
+      "bindingGeneration": 1,
+      "epoch": 1,
+      "revision": 2,
+      "count": 0,
+      "complete": true,
+      "mutationApplied": true,
+      "uiAcceptedReceipt": true,
+      "capture": {
+        "path": "/mnt/data/user/agent-state/the-traveler/windows-resume-20261008/cycle15/5d790a81e0c54901aec95ba71d2c89ed.png",
+        "sha256": "ab23cfd464ad94c294368d029f977a5ec4b17f8fd8c753d2ec0b1e7f1d6b4e7e",
+        "bytes": 4791618
+      },
+      "nativeAndUIReceipt": {
+        "path": "/mnt/data/user/agent-state/the-traveler/planner-journal-browser-ui-20261008-v4/cycle15-partial-snapshots/5d790a81e0c54901aec95ba71d2c89ed.log",
+        "sha256": "d9068a7098450c590e99b0949e86047378d8e9a3b79d1eaabd1213cee6856522",
+        "bytes": 2363
+      }
+    },
+    "rootVisualReview": true,
+    "childVisualReview": true,
+    "knownToSelectedMembershipAddVerified": false,
+    "moveRemoveVerified": false,
+    "fullMapRetainedSelectionVerified": false,
+    "dependenciesVerified": false,
+    "navigationVerified": false,
+    "scope": "Only first repaired-constructor native launch, Known browse, Selected empty state and explicit new-empty store initialization. No itinerary/route-safety/persistence claim."
+  },
+  "interruption": {
+    "rootPausedForUserClarification": false,
+    "userMessage": "I messed up sth btw",
+    "leftAttempt": "Root reports rejected before input by foreground guard; no completed LEFT effect claim.",
+    "rootReportedEarlierForeground": 264136,
+    "rootReportedEarlierOwnedHWND": 855854,
+    "rootReportedEarlierChangedRect": [
+      -10,
+      -10,
+      3210,
+      1750
+    ],
+    "reportedInterruptionEvidenceActor": "Root message; exact earlier rejection receipt not yet found in local cycle archive.",
+    "latestLocalReadOnlyObservation": {
+      "proof": {
+        "path": "/mnt/data/user/agent-state/the-traveler/windows-resume-20261008/cycle15/1791435808933770862-0004-status.json",
+        "sha256": "483262f7bb5fcc2330b4c49d22717cfe20b1ac1cabcb980bf87501838c141b7e",
+        "bytes": 960
+      },
+      "foreground": 855854,
+      "ownedRect": [
+        -2710,
+        -2309,
+        -530,
+        1491
+      ],
+      "sameEditorIdentity": true
+    },
+    "inputReplayAuthorizedByObservation": false,
+    "nextRuntimeRequirement": "Root will close the verified clone normally and start fresh owned cycle16. Desktop released by user; existing original08:00UTC cutoff persists.",
+    "userConfirmedMonitorMove": true,
+    "userConfirmedEditorCrash": true,
+    "userConfirmedManualRestart": true,
+    "underlyingCrashCauseConfirmed": false,
+    "causeBoundary": "User reports moving REDkit between screens, crash and manual restart. Monitor movement is temporal context, not a proven crash cause.",
+    "userReleasedDesktopAgain": true,
+    "userRestartedEditor": {
+      "pid": 3564,
+      "startedUtc": "2026-10-08T05:07:25.1036987Z",
+      "mainHWND": 1513580,
+      "rootReportedRect": [
+        -10,
+        -10,
+        3210,
+        1750
+      ],
+      "capture": {
+        "path": "/mnt/data/user/agent-state/the-traveler/windows-resume-20261008/cycle15/user-restarted-editor.png",
+        "sha256": "de7a258d9894f28bcb19365ae7c60113f5fa2a231e46e09c54d3f5e8dfb673a2",
+        "bytes": 4401829
+      },
+      "nativeLog": {
+        "path": "/mnt/data/user/agent-state/the-traveler/windows-resume-20261008/cycle15/user-restarted-editor.log",
+        "sha256": "6286149732543142056643413f828ec7ddb6f252666593b0aeae81b0febe6ac6",
+        "bytes": 7832550
+      },
+      "readOnlyInspection": {
+        "path": "/mnt/data/user/agent-state/the-traveler/windows-resume-20261008/cycle15/user-restarted-editor-controls.json",
+        "sha256": "d81e2d9ff5c33239caa573fc4483de99972a59d3ef79d902c71e3cb67367b073",
+        "bytes": 6075
+      },
+      "plannerNativeCiriDetailsVisibleRootAndChildReviewed": true,
+      "actor": "User launched and operated restarted editor; root inspected read-only.",
+      "automatedAcceptance": false,
+      "oldCycle15SessionAdopted": false
+    }
+  },
+  "workerCompile": {
+    "proof": {
+      "path": "/mnt/data/user/agent-state/the-traveler/windows-resume-20261008/worker-status-keys-native-compile.json",
+      "sha256": "a9a27199e88aeefbafd39133a68d88fbefe009f0594e1839e8ad2e8c494f2747",
+      "bytes": 340
+    },
+    "powerShellParsed": true,
+    "nativeCSharpCompiled": true,
+    "mockRelativeExecutorVerified": true,
+    "inputInjectedByCompile": false,
+    "rootReportsInstalledNormally": true,
+    "keyYNativeApplicationObserved": true,
+    "keyXPageUpPageDownNativeApplicationVerified": false
+  },
+  "aggregateSnapshot": {
+    "proof": {
+      "path": "/mnt/data/user/agent-state/the-traveler/planner-journal-browser-ui-20261008-v4/cycle15-partial-snapshots/aggregate-before-bytecode-negative-fix.json",
+      "sha256": "3a388024bc6449cb65463abb3a63080365096ebf8bc6642342875fbc37a1e033",
+      "bytes": 24310
+    },
+    "passed": true,
+    "suites": 23,
+    "isFinal": false,
+    "reason": "Missing-body bytecode guard correction now passes19checks; fresh aggregate over latest corrected source remains separate from this earlier23-suite snapshot."
+  },
+  "cleanup": {
+    "normalEditorClosed": false,
+    "ownedStateReleased": false,
+    "saveReconciliationAvailable": false,
+    "scope": "Original cycle15 editor crashed; user restart is a different process. Root normal close/new owned cycle16 preparation in progress; no old-session adoption or completed cleanup inferred."
+  },
+  "caveats": [
+    "Native inherited localization/assertion warnings remain; no error-free run claim.",
+    "Empty-list Begin proof does not establish Add/Move/Remove/full-map retention or save/load persistence.",
+    "Relative drag/final helper372 runtime remain separate unresolved gates.",
+    "Snapshot covers interruption point only; later status geometry differs from the earlier root-reported landscape rectangle."
+  ],
+  "manualAcceptanceSourceGate": {
+    "report": {
+      "path": "/mnt/data/user/agent-state/the-traveler/manual-ui-acceptance-20261008-v1/report.json",
+      "sha256": "3bc83d62534f3623791631437f84160d39db08967883ef33ce2771b46e90a496",
+      "bytes": 1340
+    },
+    "focusedCases": 23,
+    "fullDesktopRunnerCases": 310,
+    "independentSourceReviewApproved": true,
+    "nativeNewRunnerVerified": false
+  },
+  "correctedBytecodeSourceGate": {
+    "report": {
+      "path": "/mnt/data/user/agent-state/the-traveler/manual-ui-bytecode-gate-20261008-v2/report.json",
+      "sha256": "e6c294811c07f97c2b681b032a0e2a74411209a24e51dfddd171f9cdd2e3d6fa",
+      "bytes": 1020
+    },
+    "emittedCases": 19,
+    "capturedCases": 2,
+    "missingBodyRegressionArtifactRejected": true,
+    "repairedMethods": 146,
+    "independentSourceReviewApproved": true,
+    "typeVerification": false,
+    "nativeRuntimeProof": false
+  }
+}

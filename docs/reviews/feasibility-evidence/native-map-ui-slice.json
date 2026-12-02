@@ -1,0 +1,1429 @@
+{
+  "kind": "native-map-ui-slice-verification-v1",
+  "atUtc": "2026-10-07T13:39:08.874920+00:00",
+  "status": "v22 native-confirmed baseline preserved. v23 numbered journal bridge and description parity candidate now deployed and hash-verified with four-file backup; native acceptance pending user restart. No formatter/draw change.",
+  "userAuthorization": {
+    "threadId": "4af00864-6b0f-4767-8189-e1dfddbfaef0",
+    "proposalPosition": 6812,
+    "approvalPosition": 6814,
+    "scope": "Small native map trial and iteration in Witcher environment, following the existing UI specification. Native Steam runtime is the proposed target; no installation or game launch has occurred."
+  },
+  "windowsRoot": "C:\\WitcherMod\\verification\\native-map-slice-v1",
+  "depot": {
+    "path": "C:\\WitcherMod\\depot",
+    "userReportsGenerationFinished": true,
+    "temporaryGenerationDirectoryAbsent": true,
+    "gameMapResourceAtExpectedDepotPath": false,
+    "explanation": "Original UI source is available from the shipped REDkit r4data. This file absence alone does not invalidate the generated depot."
+  },
+  "project": {
+    "name": "the_traveler",
+    "path": "C:\\WitcherMod\\project\\the_traveler",
+    "createdByUser": true,
+    "configSHA256": "FE2D31AAF14470F6B11BD5524676E336FF2E0D57A576051BD8B6C5660EE65B18",
+    "stagedFiles": [
+      {
+        "ProjectPath": "workspace\\gameplay\\gui_new\\swf\\worldmap\\panel_worldmap.redswf",
+        "Bytes": 8943044,
+        "SHA256": "975F9736E6C29DE18AB3F42743E3BEF7C28199AD2E39FFF4047833E72DB3235D"
+      },
+      {
+        "ProjectPath": "workspace\\scripts\\local\\witcherplanner\\planner_map_focus.ws",
+        "Bytes": 975,
+        "SHA256": "8E88E3A790E81850651C9604B5B80F44EBFD006F3BD7D1C3893E54D06866BE14"
+      },
+      {
+        "ProjectPath": "source\\ui\\panel_worldmap.swf",
+        "Bytes": 5144074,
+        "SHA256": "084C18FF43A9B544B8310A48986F5898161C29DB6CBBA59176BB57D99006844C"
+      },
+      {
+        "ProjectPath": "source\\ui\\MapMenu.as",
+        "Bytes": 70502,
+        "SHA256": "89990019F6D8C0EF3504646D37330ACA97F7AEA7FA3AB1DCB9464000437A3C7F"
+      }
+    ],
+    "configurationUnchanged": true,
+    "renderedUiVerified": false
+  },
+  "nativeSlice": {
+    "host": "Original world-map screen and quest-tracker area",
+    "entry": "Small optional planner entry",
+    "rows": "Active objectives from native journal plus 2 explicitly labelled UI fixtures",
+    "preview": "Highlight changes compact help only; Confirm opens details and requests native objective focus",
+    "tracking": "No quest tracking/follow/completion/save write calls",
+    "inputs": "P / temporary R1; arrows / D-pad; Confirm A / Enter; Back B / Esc. Runtime bindings and conflicts are unverified."
+  },
+  "assetEvidence": {
+    "frameHeaderUnchanged": true,
+    "tagCount": 854,
+    "changedTags": [
+      {
+        "index": 850,
+        "tag": 82
+      }
+    ],
+    "nonCodeAssetsUnchanged": true,
+    "cookedDoABCMatchesModifiedSource": true,
+    "sha256": {
+      "original": "6cc55900503afa12c09b06f3c99f3146929f32ba9f229d3c2379b5617948c6c4",
+      "modified": "084c18ff43a9b544b8310a48986f5898161c29db6cbba59176bb57d99006844c",
+      "cookedGfx": "f4b3ae4ab2bc7b6c56adf0273b881407b4670b004650dd202ddb1ec706c9244b"
+    },
+    "nativeRenderingVerified": false,
+    "claimLimit": "Binary asset and bytecode preservation only. Runtime layout/input remain untested."
+  },
+  "scriptEvidence": {
+    "baseCodeNodes": 1366489,
+    "withOurEventCodeNodes": 1366601,
+    "addedCodeNodes": 112,
+    "sourceMetadataAssertions": 0,
+    "extraErrorsComparedWithBase": 0,
+    "inheritedStartupErrors": 26,
+    "startupErrorCategories": "Isolated profile/config, strings and soundbank bootstrap files. Same messages in base control; not a claim of an error-free environment.",
+    "earlierFailures": "Early return statements rejected by the patch event compiler. Patch source and full scripts outside the registered uncook depot triggered missing source metadata assertions. Full compilation with scripts in the matching isolated depot resolved the latter."
+  },
+  "receipts": {
+    "compile-combined-matching-depot-v11": {
+      "Name": "compile-combined-matching-depot-v11",
+      "ProcessId": 20956,
+      "StartedUtc": "2026-10-06T20:55:39.4769234Z",
+      "Status": "exited",
+      "ExitCode": 0,
+      "Arguments": "compilescripts C:\\WitcherMod\\verification\\native-map-slice-v1\\outputs\\combined-script-depot/scripts -out=C:\\WitcherMod\\verification\\native-map-slice-v1/outputs/combined-script-compile-v11/ -agreetoterms -noninteractivecrash -uncookDir C:\\WitcherMod\\verification\\native-map-slice-v1\\outputs\\combined-script-depot/ -workspaceDir C:\\WitcherMod\\verification\\native-map-slice-v1/workspace/"
+    },
+    "compile-unmodified-base-control-v10": {
+      "Name": "compile-unmodified-base-control-v10",
+      "ProcessId": 24084,
+      "StartedUtc": "2026-10-06T20:55:00.4779133Z",
+      "Status": "exited",
+      "ExitCode": 0,
+      "Arguments": "compilescripts C:\\WitcherMod\\verification\\g0-isolated\\depot/scripts -out=C:\\WitcherMod\\verification\\native-map-slice-v1/outputs/base-script-control/ -agreetoterms -noninteractivecrash -uncookDir C:\\WitcherMod\\verification\\g0-isolated\\depot/ -workspaceDir C:\\WitcherMod\\verification\\native-map-slice-v1/workspace/"
+    },
+    "import-native-map": {
+      "Name": "import-native-map",
+      "ProcessId": 29336,
+      "StartedUtc": "2026-10-06T20:51:44.4837391Z",
+      "Status": "exited",
+      "ExitCode": 0,
+      "Arguments": "import -depot=local -file=C:\\WitcherMod\\verification\\native-map-slice-v1/source/panel_worldmap.swf -out=C:\\WitcherMod\\verification\\native-map-slice-v1/outputs/panel_worldmap.redswf -agreetoterms -noninteractivecrash -uncookDir C:\\WitcherMod\\verification\\g0-isolated\\depot/ -workspaceDir C:\\WitcherMod\\verification\\native-map-slice-v1/workspace/"
+    },
+    "cook-native-map": {
+      "Name": "cook-native-map",
+      "ProcessId": 30692,
+      "StartedUtc": "2026-10-06T20:52:00.2668602Z",
+      "Status": "exited",
+      "ExitCode": 0,
+      "Arguments": "cook -platform=pc -file=verification/native_map_slice/panel_worldmap.redswf -outdir=C:\\WitcherMod\\verification\\native-map-slice-v1/outputs/cooked/ -agreetoterms -noninteractivecrash -uncookDir C:\\WitcherMod\\verification\\g0-isolated\\depot/ -workspaceDir C:\\WitcherMod\\verification\\native-map-slice-v1/workspace/"
+    },
+    "pack-native-map": {
+      "Name": "pack-native-map",
+      "ProcessId": 28504,
+      "StartedUtc": "2026-10-06T20:52:13.2077920Z",
+      "Status": "exited",
+      "ExitCode": 0,
+      "Arguments": "pack -dir=C:\\WitcherMod\\verification\\native-map-slice-v1\\outputs\\stage/ -outdir=C:\\WitcherMod\\verification\\native-map-slice-v1\\package\\modWitcherPlannerMapSlice\\content\\bundles/ -agreetoterms -noninteractivecrash -uncookDir C:\\WitcherMod\\verification\\g0-isolated\\depot/ -workspaceDir C:\\WitcherMod\\verification\\native-map-slice-v1/workspace/"
+    },
+    "unbundle-native-map": {
+      "Name": "unbundle-native-map",
+      "ProcessId": 6736,
+      "StartedUtc": "2026-10-06T20:52:23.7919564Z",
+      "Status": "exited",
+      "ExitCode": 0,
+      "Arguments": "unbundle -dir=C:\\WitcherMod\\verification\\native-map-slice-v1\\package\\modWitcherPlannerMapSlice\\content\\bundles/ -outdir=C:\\WitcherMod\\verification\\native-map-slice-v1/outputs/roundtrip/ -agreetoterms -noninteractivecrash -uncookDir C:\\WitcherMod\\verification\\g0-isolated\\depot/ -workspaceDir C:\\WitcherMod\\verification\\native-map-slice-v1/workspace/"
+    }
+  },
+  "packageManifest": [
+    {
+      "Path": "modWitcherPlannerMapSlice\\content\\bundles\\blob0.bundle",
+      "Bytes": 1880540,
+      "SHA256": "042673FF4DCE7C5BC88BD8ECFAFEF23B587383A11A221EAE7AD26457EB2B8C96"
+    },
+    {
+      "Path": "modWitcherPlannerMapSlice\\content\\scripts\\local\\witcherplanner\\planner_map_focus.ws",
+      "Bytes": 975,
+      "SHA256": "8E88E3A790E81850651C9604B5B80F44EBFD006F3BD7D1C3893E54D06866BE14"
+    }
+  ],
+  "bundleRoundtripVerified": true,
+  "notVerified": [
+    "Native map rendering",
+    "Physical controller and mouse/keyboard input",
+    "Focus callback in game",
+    "Original controls after closing panel",
+    "Editor map with original game context",
+    "Mod installation/loading through Steam"
+  ],
+  "notImplemented": [
+    "Route optimizer",
+    "Real decisions/deadlines recognition",
+    "Save/run management",
+    "Onboarding",
+    "Minimap/world path"
+  ],
+  "nextNativeChecks": [
+    "Capture unmodified map at current WQHD/UI scale",
+    "Open original game context using clean editor project; establish whether world-map menus render there",
+    "Preview native slice and inspect text/bounds, compact entry, list/details and Back",
+    "Highlight must keep camera steady; Confirm native objective must focus without tracking change",
+    "Fixtures must never focus/complete a real quest; hidden pane must release input",
+    "If editor cannot reproduce map context, use this exact private package for the agreed Steam runtime trial"
+  ],
+  "publicGameResourcesPublished": false,
+  "gameOrSaveFilesChanged": false,
+  "officialReferences": [
+    {
+      "title": "REDkit starting the editor",
+      "url": "https://cdprojektred.atlassian.net/wiki/spaces/W3REDkit/pages/6324341"
+    },
+    {
+      "title": "REDkit 5.0 script extensions",
+      "url": "https://cdprojektred.atlassian.net/wiki/spaces/W3REDkit/pages/12058625/Changelog"
+    },
+    {
+      "title": "Start the game from the editor",
+      "url": "https://cdprojektred.atlassian.net/wiki/spaces/W3REDkit/pages/6324858/Start+the+game+from+the+editor"
+    }
+  ],
+  "editorRuntimeCapability": {
+    "source": "Official CDPR guide retrieved from public Confluence content API, page 6324858",
+    "documented": [
+      "Play streaming world",
+      "Play current loaded layers from camera position",
+      "Play from selected game definition",
+      "Load saved game context"
+    ],
+    "nativeMapOurBuildVerified": true,
+    "nextAction": "Manual Play of selected after-nightmare definition, then map/P visual check of v4 layout; verify navigation/details/Back."
+  },
+  "runtimeRepair": {
+    "atUtc": "2026-10-06T22:14:23.952232+00:00",
+    "threadId": "f376a793-9ace-4eef-a4f9-d3bda59fff28",
+    "symptom": "P hid the native tracker and no planner panel appeared.",
+    "evidence": "Editor log on 2026-10-07 at00:08:26 local shows wpMakeRow failing during wpInit. Original compiled bytecode used getlex flash followed by utils property instead of the flash.utils.getDefinitionByName function.",
+    "repair": "Explicit import and direct function call. Input is gated on completed initialization; panel is drawn before native tracker is hidden.",
+    "compiledBytecodeVerified": true,
+    "nonCodeAssetsUnchanged": true,
+    "changedSourceTags": [
+      {
+        "index": 850,
+        "tag": 82
+      }
+    ],
+    "importToolExitCode": 0,
+    "projectResourceSHA256": "c9a372cd9a8b34ac4b8e7134a1309ae908fedd3ef57b903c30088c7455d20aec",
+    "windowsStaging": {
+      "Backup": "C:/WitcherMod/verification/native-map-slice-v1/backups/planner-init-fix-20261006T221357Z/",
+      "Files": 3,
+      "Verified": true,
+      "protectedFilesUnchanged": 4,
+      "runtimeVerified": false
+    },
+    "nativeRenderingVerified": true,
+    "scope": "Updated only the REDkit project map resource and corresponding private UI sources. Existing packaged bundle is historical v1 and was not reinstalled or published.",
+    "runtimeVerificationEvidence": "User screenshot showing P-expanded planner; subsequent native desktop screenshot click-4edd190a showing layout v3. These prove initialization/rendering, not complete controller QA."
+  },
+  "runtimeLayoutRepair": {
+    "atUtc": "2026-10-06T22:33:28.344656+00:00",
+    "version": 4,
+    "changes": [
+      "Native left-aligned text, readable row/body sizes, wrapped titles and content-sized rows",
+      "Backgrounds aligned using the native shape centered vertical origin",
+      "Short help preview and separate readable controls",
+      "Objective icons removed from planner entry and fixture rows"
+    ],
+    "assetChecks": {
+      "frameHeaderUnchanged": true,
+      "tagCount": 854,
+      "changedTags": [
+        {
+          "index": 850,
+          "tag": 82
+        }
+      ],
+      "nonCodeAssetsUnchanged": true,
+      "cookedDoABCMatchesModifiedSource": true,
+      "sha256": {
+        "original": "6cc55900503afa12c09b06f3c99f3146929f32ba9f229d3c2379b5617948c6c4",
+        "modified": "09f6b456c6f33f6e20e041c2807cd76efcdbf3db62454d8e39fdc7c112a192d0",
+        "cookedGfx": "70ccf96ceba35cd6aeed2a7c6c1ef87207dfb8493251cc76b1673de198c4091f"
+      },
+      "nativeRenderingVerified": false,
+      "claimLimit": "Binary asset and bytecode preservation only. Runtime layout/input remain untested."
+    },
+    "importToolExitCode": 0,
+    "windowsStaging": {
+      "Backup": "C:/WitcherMod/verification/native-map-slice-v1/backups/planner-layout-align-20261006T223023Z/",
+      "Files": 3,
+      "Verified": true,
+      "protectedFilesUnchanged": 4,
+      "runtimeVerified": false
+    },
+    "resourceSHA256": "5ecea22b276692af5a69409db174060f8c9ef1ce453dd78215f77910b3f64805",
+    "nativeRenderingVerified": true,
+    "claimLimit": "v3 actual native screenshot exposed centered-origin background alignment bug; corrected in v4 source/import. v4 native visual/input verification remains pending user manual test. Physical controller and objective-focus callback have not been verified.",
+    "editorState": "Project open; q001_after_nightmare.redgame selected using native Asset Browser and toolbar. User prefers manual Play/map/P actions after remote UI delay.",
+    "temporaryDesktopAutomation": "Stopped and removed at user steering; editor left running.",
+    "runtimeVerificationEvidence": "User screenshot f376a793-9ace-4eef-a4f9-d3bda59fff28-8e7a7a9d-402b-4e94-9f3d-2164268ced65: bounded list, selected blocked fixture, preview and original mixed text control footer. User accepts base appearance, requests compact native icons and current-device detection."
+  },
+  "nativeInputHintRepair": {
+    "atUtc": "2026-10-06T22:40:39.230645+00:00",
+    "version": 5,
+    "status": "Deployed into Windows REDkit project with editor left running after user-confirmed game Stop; awaits manual resource Reload and Play validation.",
+    "requestedByUser": "Native icons with short text, compact layout, show active device rather than keyboard/controller simultaneously. Manual native verification preferred.",
+    "component": "Shipped InputFeedbackButtonRef/InputFeedbackButton; setDataFromStage handles live ControllerChangeEvent and native pad-family selection.",
+    "navigation": "Keyboard native Up/Down keycaps; gamepad native vertical D-pad. Confirm/back show native currently selected pad family or Enter/Esc keycap. Entry uses native P or right-shoulder icon.",
+    "layout": "Smaller row padding and gaps, shorter explicit test fixture copy; footer lays out measured native button widths and wraps if needed.",
+    "assetChecks": {
+      "frameHeaderUnchanged": true,
+      "tagCount": 854,
+      "changedTags": [
+        {
+          "index": 850,
+          "tag": 82
+        }
+      ],
+      "nonCodeAssetsUnchanged": true,
+      "cookedDoABCMatchesModifiedSource": true,
+      "sha256": {
+        "original": "6cc55900503afa12c09b06f3c99f3146929f32ba9f229d3c2379b5617948c6c4",
+        "modified": "93c13c1a563e37f0887e72cf3d50bfddab6340da2504256663023a4c5d70424b",
+        "cookedGfx": "2e2e8be8809ff510d40bdb0113dde5166dfe496c3eda0826243c75c1d0bd65d6"
+      },
+      "nativeRenderingVerified": false,
+      "claimLimit": "Binary asset and bytecode preservation only. Runtime layout/input remain untested."
+    },
+    "sourceChecks": {
+      "nativeFeedbackSymbol": "InputFeedbackButtonRef",
+      "nativeDeviceManager": "InputManager.isGamepad / gamepadType",
+      "liveNativeButtonListener": "ControllerChangeEvent.CONTROLLER_CHANGE",
+      "layoutRefresh": "device/type/details state changes; native button widths with wrapping fallback",
+      "mixedTextRemoved": true,
+      "qualifiedSymbolLookup": true,
+      "physicalDeviceSwitchVerified": false
+    },
+    "resourceSHA256": "6b1e87cf55d10da4bebc6ef01412c64796853dcca030f714c8ac649a459aebbc",
+    "importToolExitCode": 0,
+    "runtimeVerified": false,
+    "protectedScope": "Editor project UI only; preserves world/project work and game settings/saves; no remote desktop input automation.",
+    "windowsStaging": {
+      "Backup": "C:/WitcherMod/verification/native-map-slice-v1/backups/planner-native-hints-20261006T224243Z/",
+      "Files": 3,
+      "Verified": true,
+      "protectedFilesUnchanged": 4,
+      "runtimeVerified": false,
+      "editorRestartRequired": false,
+      "resourceReloadVerified": false,
+      "method": "Atomic file replacement after user-confirmed game Stop, with rollback and private backups"
+    },
+    "restartPolicy": "Full editor restart was a conservative unverified guard, not a proven requirement. Atomic file replacement succeeded while editor remained open. Native Asset Browser Reload + Play still requires manual confirmation that v5 appears.",
+    "deploymentCorrection": "First File.Replace attempt rejected the null backup path during PowerShell overload conversion; pre-existing files remained intact. Explicit private backup path succeeded.",
+    "userScreenshotShowsNativeEntry": true
+  },
+  "sharedActionBarRepair": {
+    "atUtc": "2026-10-06T22:50:04.572729+00:00",
+    "version": 6,
+    "changes": [
+      "Planner is a third native InputFeedbackButton inside mcQTButtons, following Change Tracked Quest and Change Tracked Objective.",
+      "Native bar background expands for all three buttons; the planner list is anchored beneath it.",
+      "Original quest/objective actions restore their tracker and retain their original input handlers."
+    ],
+    "assetEvidence": {
+      "frameHeaderUnchanged": true,
+      "tagCount": 854,
+      "changedTags": [
+        {
+          "index": 850,
+          "tag": 82
+        }
+      ],
+      "nonCodeAssetsUnchanged": true,
+      "cookedDoABCMatchesModifiedSource": true,
+      "sha256": {
+        "original": "6cc55900503afa12c09b06f3c99f3146929f32ba9f229d3c2379b5617948c6c4",
+        "modified": "c5011138900e4e86c4ccdc3ac125f03bf94b51d6cd9c2907df48c4c07741cdd0",
+        "cookedGfx": "a9ae8fb110d4da8fac106c960d5ae1c523ae7941bd3ab335da953896e2bf4b19"
+      },
+      "nativeRenderingVerified": false,
+      "claimLimit": "Binary asset and bytecode preservation only. Runtime layout/input remain untested."
+    },
+    "importOperation": "import-native-map-shared-bar-v6",
+    "importExitCode": 0,
+    "projectResourceReplaced": true,
+    "awaiting": "Native objective-focus callback and no-tracking-change behavior remain to verify; larger real-data planner work is a separate next stage.",
+    "runtimeVerified": false,
+    "builtHashes": {
+      "panel_worldmap.swf": "c5011138900e4e86c4ccdc3ac125f03bf94b51d6cd9c2907df48c4c07741cdd0",
+      "panel_worldmap.redswf": "a1a668eaa6d73931ededd2a002b500cd26733f03a2a64e47ef8d42f8fb2cf244"
+    },
+    "deployedAtUtc": "2026-10-06T22:51:14.647774+00:00",
+    "windowsStaging": {
+      "Backup": "C:/WitcherMod/verification/native-map-slice-v1/backups/planner-shared-bar-20261006T225059Z/",
+      "Files": 3,
+      "Verified": true,
+      "protectedFilesUnchanged": 4,
+      "runtimeVerified": false,
+      "editorRestartRequired": false,
+      "resourceReloadVerified": false,
+      "method": "Atomic file replacement after user-confirmed game Stop, with rollback and private backups"
+    },
+    "userConfirmedGameSessionStopped": true,
+    "userReportedWorking": true,
+    "userReport": "dziala to dziala to co teraz ?",
+    "userReportAtUtc": "2026-10-06T22:52:56.630847+00:00",
+    "verificationLimit": "User reports v6 working after instructed Reload/Play; no new screenshot or controller/native-action test supplied.",
+    "userReportedWorkingAfterReloadPlayInstructions": true,
+    "inputChecksUserReportedPassed": {
+      "atUtc": "2026-10-06T22:54:40.892737+00:00",
+      "response": "jest git co dalej",
+      "precedingRequestedChecks": [
+        "Current-device native controller glyphs",
+        "R1 opens, D-pad browses, A details, B returns",
+        "Original tracked quest and objective controls"
+      ],
+      "independentObservation": false
+    }
+  },
+  "realJournalDataIntegration": {
+    "version": 7,
+    "atUtc": "2026-10-06T23:03:28.495787+00:00",
+    "preview": {
+      "url": "https://workstation.example:19452/velen-trasa.html",
+      "existingTailscaleHandler": true,
+      "windowsHTTPStatus": 200,
+      "browserTitleVerified": true,
+      "role": "Existing functional web reference; current native UI v6 remains the accepted visual baseline.",
+      "server": "the-traveler-web-bf0c3810",
+      "port": 4109,
+      "keptForUser": true,
+      "oldPlanTabClosed": true
+    },
+    "userAuthorizedScope": "Preview plus execute real journal data list for currently tracked quest; no saves/tracking modifications, no full route optimizer.",
+    "AS3CompilePassed": true,
+    "qualifiedNativeSymbolLookupVerified": true,
+    "projectionChecksPassed": 10,
+    "projectionEvidence": "/tmp/witcher-audit/planner-real-data/test-projection-result.txt",
+    "gameSessionStoppedUserConfirmed": true,
+    "nativeScriptCompile": {
+      "operation": "compile-planner-real-data-v9",
+      "exitCode": 0,
+      "sourceSha256": "6d8a68f6f44f02470a67b6d1faf28c32e4ac75c9fbf860ce774869e80756ca72",
+      "isolatedSourceMatches": true,
+      "scriptCompilationSuccess": true,
+      "baselineBootstrapErrorLines": 26,
+      "finalErrorLines": 28,
+      "newEnvironmentErrorLines": [
+        "[Error][Net] Failed to bind on port 37000 (Error code: 10048)",
+        "[Error][Core] Failed to initialize service handler at port 37010"
+      ],
+      "plannerSourceDiagnostics": [],
+      "runtimeVerified": false,
+      "protectedProjectModified": false
+    },
+    "nativeRuntimeVerified": false,
+    "assetChecks": {
+      "frameHeaderUnchanged": true,
+      "tagCount": 854,
+      "changedTags": [
+        {
+          "index": 850,
+          "tag": 82
+        }
+      ],
+      "nonCodeAssetsUnchanged": true,
+      "cookedDoABCMatchesModifiedSource": true,
+      "sha256": {
+        "original": "6cc55900503afa12c09b06f3c99f3146929f32ba9f229d3c2379b5617948c6c4",
+        "modified": "5abaa4c1bdf0e47f084c0be49e16ea99666d062cdf01aa452d592fcad929efb6",
+        "cookedGfx": "0ea365b03583ee06002ca4dab44dd8c08225172ec43325d143db7acba15e1c74"
+      },
+      "nativeRenderingVerified": false,
+      "claimLimit": "Binary asset and bytecode preservation only. Runtime layout/input remain untested."
+    },
+    "importExitCode": 0,
+    "windowsStaging": {
+      "Backup": "C:/WitcherMod/verification/native-map-slice-v1/backups/planner-real-data-20261006T230455Z/",
+      "Files": 4,
+      "Verified": true,
+      "protectedFilesUnchanged": 3,
+      "runtimeVerified": false,
+      "editorRestartRequired": false,
+      "resourceReloadVerified": false,
+      "method": "Atomic file replacement after user-confirmed game Stop, with rollback and private backups"
+    },
+    "deployedAtUtc": "2026-10-06T23:05:24.659030+00:00",
+    "deployedHashes": {
+      "source/ui/MapMenu.as": "4e0df5faf881155f740cf0fe3a055735297e1c9312f5704aa64fbf3c2d8b9cfd",
+      "source/ui/panel_worldmap.swf": "5abaa4c1bdf0e47f084c0be49e16ea99666d062cdf01aa452d592fcad929efb6",
+      "workspace/gameplay/gui_new/swf/worldmap/panel_worldmap.redswf": "ee71b9e4b33c12e9616d7e16713a105bf124b61a047dd5b732e728778edf9994",
+      "workspace/scripts/local/witcherplanner/planner_map_focus.ws": "6d8a68f6f44f02470a67b6d1faf28c32e4ac75c9fbf860ce774869e80756ca72"
+    },
+    "preflightCorrection": "Original remote script differed only by UTF-8 BOM; semantic content verified identical and exact remote original backed up. Initial preflight rejected before any project writes.",
+    "features": [
+      "Only revealed native tracked-quest objectives, active/completed/failed; no demonstration fixtures.",
+      "Native localized current journal description, bounded and scrollable.",
+      "Read-only focus revalidates quest/objective/status and uses native pin IDs; reports missing pin in current region.",
+      "Snapshot refresh at open and every second while expanded, preserving selected identity and detail scroll."
+    ],
+    "notYetRuntimeVerified": [
+      "Objective completion refresh during actual gameplay"
+    ],
+    "journalSnapshotDeliveryUserConfirmed": true,
+    "nativeRuntimeResult": {
+      "atUtc": "2026-10-06T23:41:39.931603+00:00",
+      "source": "User-confirmed REDkit gameplay test",
+      "userReported": "Tak wszystko jest",
+      "actualQuestObjectivesConfirmed": true,
+      "journalDescriptionConfirmed": true,
+      "activeMarkedObjectiveFocusConfirmed": true,
+      "trackedQuestPreservationConfirmed": true,
+      "journalHighlightPreservationIndependentlyVerified": false,
+      "completionRefreshGameTransitionVerified": false,
+      "completionRefreshProjectionTestsPassed": true
+    }
+  },
+  "journalLoadingRepair": {
+    "version": 8,
+    "preparedAtUtc": "2026-10-06T23:11:36.854807+00:00",
+    "deployed": true,
+    "AS3CompilePassed": true,
+    "importExitCode": 0,
+    "projectionChecksPassed": 16,
+    "assetEvidence": {
+      "frameHeaderUnchanged": true,
+      "tagCount": 854,
+      "changedTags": [
+        {
+          "index": 850,
+          "tag": 82
+        }
+      ],
+      "nonCodeAssetsUnchanged": true,
+      "cookedDoABCMatchesModifiedSource": true,
+      "sha256": {
+        "original": "6cc55900503afa12c09b06f3c99f3146929f32ba9f229d3c2379b5617948c6c4",
+        "modified": "9174d03bd6013e541632f1f49ff69aa06a5eddee7eb343a866026deb610f4979",
+        "cookedGfx": "b1db6e51b317d5f875c34485cb7c4dcd182714cdd1698d326af8e507c57a9607"
+      },
+      "nativeRenderingVerified": false,
+      "claimLimit": "Binary asset and bytecode preservation only. Runtime layout/input remain untested."
+    },
+    "runtimeFailure": {
+      "symptom": "Odczytywanie dziennika remains forever",
+      "confirmedLogError": "Flash::CallEvent - event 'OnPlannerRequestData' not found.",
+      "scriptStudioF7": {
+        "userReportedSuccess": true,
+        "parsedScriptFiles": 1527,
+        "compiledAndLoadedAtLocal": "2026-10-07 01:10:05",
+        "projectAdapterLoaded": false
+      },
+      "nextCheck": "Active marked objective: details include journaldescription, A/Enter focuses nativepin while trackedquest remains unchanged. Completion refresh still pending.",
+      "nativeEditorReload": {
+        "parsedScriptFiles": 1527,
+        "compiledAndLoadedAtLocal": "2026-10-07 01:12:57",
+        "projectAdapterLoaded": false
+      },
+      "scriptStudioModeEvidence": "Native compileModDialog shippedhelp: Use Existing Scripts compiles installed scripts; Use Workspace Scripts forces workspace scripts.",
+      "latestUserReport": "Skrypt Planera nie odpowiedział after all requested steps",
+      "hypothesisCorrection": "1527 is base pass only, not proof adapter was never mounted. Fullstartup log shows separate1script extension pass; laterbase hotreloads omittedpatchpass.",
+      "confirmedStartupPatchPass": {
+        "atLocal": "2026-10-07 00:40:54",
+        "files": 1,
+        "addedFunctions": true,
+        "types": 0,
+        "classes": 0,
+        "generatedCodeNodes": 112,
+        "successfullyLoaded": true,
+        "exactExcerptPrivate": "/tmp/witcher-audit/planner-real-data/editor-startup-project-patch-pass.txt"
+      },
+      "hypothesis": "Hotreload recompiled base VM without reapplying project script extension. Restart startup previously applied separate patch pass; new adapter runtime still pending."
+    },
+    "changes": [
+      "Defer snapshot requests from native data bindings until next frame",
+      "Bound requests to one per second; after 3 unanswered requests show accurate unavailable script message and retry every10seconds",
+      "Preserve journal selection/detail scroll and recover on identical snapshot response"
+    ],
+    "nativeRuntimeVerified": false,
+    "deployedAtUtc": "2026-10-06T23:12:24.003241+00:00",
+    "windowsStaging": {
+      "Backup": "C:/WitcherMod/verification/native-map-slice-v1/backups/planner-request-fix-20261006T231153Z/",
+      "Files": 4,
+      "Verified": true,
+      "protectedFilesUnchanged": 3,
+      "runtimeVerified": false,
+      "editorRestartRequired": false,
+      "resourceReloadVerified": false,
+      "method": "Atomic file replacement after user-confirmed game Stop, with rollback and private backups"
+    },
+    "deployedHashes": {
+      "source/ui/MapMenu.as": "1a3d9a67fae798ca3d87ad9c56d6e10370e8d36c2442ff49063899e03fc7656f",
+      "source/ui/panel_worldmap.swf": "9174d03bd6013e541632f1f49ff69aa06a5eddee7eb343a866026deb610f4979",
+      "workspace/gameplay/gui_new/swf/worldmap/panel_worldmap.redswf": "533153ac37161c33db8469a08483ce978e9d8a7c1ac234ae9b7eced680d02274",
+      "workspace/scripts/local/witcherplanner/planner_map_focus.ws": "6d8a68f6f44f02470a67b6d1faf28c32e4ac75c9fbf860ce774869e80756ca72"
+    },
+    "projectConfigChanged": false,
+    "precompiledBlobDeployed": false,
+    "runtimeResult": {
+      "atUtc": "2026-10-06T23:25:18.794024+00:00",
+      "userReported": "Widzę cele misji afternormal REDkitrestart andPlay withoutF7",
+      "journalSnapshotDeliveryUserConfirmed": true,
+      "focusAndTrackingPreservationVerified": false,
+      "descriptionUserConfirmed": false,
+      "completionRefreshVerified": false
+    }
+  },
+  "journalPatchCompile": {
+    "operation": "compile-planner-runtime-patch-v7-base-control",
+    "exitCode": 0,
+    "blobBytes": 3587,
+    "blobSha256": "64ad9a6741a0bbc4fab4386f501c31228f414bdc709ce3ef82c693dd8da425d1",
+    "plannerSourceDiagnostics": [],
+    "runtimeVerified": false,
+    "projectDeployed": false,
+    "sourceSha256": "6d8a68f6f44f02470a67b6d1faf28c32e4ac75c9fbf860ce774869e80756ca72",
+    "eventSymbolsInBlob": {
+      "OnPlannerRequestData": true,
+      "OnPlannerFocusObjective": true
+    },
+    "snapshotChannelInBlob": true,
+    "focusChannelInBlob": true,
+    "receiptPath": "/tmp/witcher-audit/planner-real-data/compile-planner-runtime-patch-v7-base-control-receipt.json",
+    "operationStdoutPath": "/tmp/witcher-audit/planner-real-data/compile-planner-runtime-patch-v7-base-control-stdout.txt",
+    "artifactPath": "/tmp/witcher-audit/planner-real-data/planner-v7.rsblob",
+    "deploymentStatus": "Private verification artifact only; not deployed or installed."
+  },
+  "nativeLocalizationIntegration": {
+    "version": 9,
+    "preparedAtUtc": "2026-10-06T23:33:58.790797+00:00",
+    "deployed": true,
+    "nativeAPI": "CommonUtils.getLocalization(key) through native TextField [[key]] token resolver",
+    "gameLanguageSource": "Native CoreMenu.setGameLanguage from GetGameLanguageName second TEXT-language parameter",
+    "localizationDatabase": "LocalEditorStringDataBaseW3_UTF8_mod.db",
+    "namespace": "the_traveler_planner_",
+    "keyCount": 16,
+    "languageCount": 17,
+    "textCount": 272,
+    "nativeSchemaViewsAndIndicesPreserved": true,
+    "nativeLatestVersionQueryMatches": 272,
+    "resourceConvention": "CUSTOM",
+    "category": "The Traveler UI",
+    "reservedIds": [
+      10000000,
+      10000015
+    ],
+    "idSpaceReference": "https://cdprojektred.atlassian.net/wiki/spaces/W3REDkit/pages/6328202/HOW-TO+Use+ID+spaces+for+localization+modding",
+    "localizedEditorReference": "https://cdprojektred.atlassian.net/wiki/spaces/W3REDkit/pages/6329166/TOOL+Localized+Strings+Editor",
+    "nativeSQLProofPrivate": "/tmp/witcher-audit/planner-real-data/native-editor-localization-sql.txt",
+    "AS3CompilePassed": true,
+    "importExitCode": 0,
+    "projectionChecksPassed": 21,
+    "databasePreservationAndVersionTestsPassed": true,
+    "nativeNamespaceBytecodeVerified": true,
+    "assetEvidence": {
+      "frameHeaderUnchanged": true,
+      "tagCount": 854,
+      "changedTags": [
+        {
+          "index": 850,
+          "tag": 82
+        }
+      ],
+      "nonCodeAssetsUnchanged": true,
+      "cookedDoABCMatchesModifiedSource": true,
+      "sha256": {
+        "original": "6cc55900503afa12c09b06f3c99f3146929f32ba9f229d3c2379b5617948c6c4",
+        "modified": "947deef063d3abda6801fcc0633b096458a4bf77c95dfe105ef02c59d23fd42c",
+        "cookedGfx": "57d8ed2b6338e75491a55af8c3e886e6f4404b8e81641003c4ea71d56db45fde"
+      },
+      "nativeRenderingVerified": false,
+      "claimLimit": "Binary asset and bytecode preservation only. Runtime layout/input remain untested."
+    },
+    "nativeRuntimeVerified": false,
+    "scriptAdapterChanged": false,
+    "runtimeStatus": "User confirms native English localization after normal REDkitstartup; otherlanguages not runtimeverified.",
+    "databaseSha256": "a65a60009f8b0a1daba326e0e9ad5f3c5a795e8c255da102a539cc6c964dc7c9",
+    "deployedAtUtc": "2026-10-06T23:35:03.634279+00:00",
+    "windowsStaging": {
+      "Backup": "C:/WitcherMod/verification/native-map-slice-v1/backups/planner-localization-20261006T233431Z/",
+      "Files": 4,
+      "Verified": true,
+      "protectedFilesUnchanged": 4,
+      "runtimeVerified": false,
+      "editorRestartRequired": true,
+      "resourceReloadVerified": false,
+      "method": "Atomic project-only replacement after normal REDkit close; native SQLite connection reopened on next startup; rollback/private backups"
+    },
+    "deployedHashes": {
+      "source/ui/MapMenu.as": "7c01b5c7618fd8eef0fac5268e7df35d34e6c0f2d934eb40258075c58fd65b1c",
+      "source/ui/panel_worldmap.swf": "947deef063d3abda6801fcc0633b096458a4bf77c95dfe105ef02c59d23fd42c",
+      "workspace/gameplay/gui_new/swf/worldmap/panel_worldmap.redswf": "deadd9f2bef97f1a58722633ce368440eb44eb2ac1bb0f74d7ffc850eafcad17",
+      "LocalEditorStringDataBaseW3_UTF8_mod.db": "a65a60009f8b0a1daba326e0e9ad5f3c5a795e8c255da102a539cc6c964dc7c9"
+    },
+    "runtimeLanguageResult": {
+      "atUtc": "2026-10-06T23:39:02.666099+00:00",
+      "userReported": "Tak, teksty są po angielsku",
+      "verifiedLanguage": "EN",
+      "nativeLocalizationEnglishUserConfirmed": true,
+      "otherLanguageRenderingVerified": false,
+      "corePlannerBehaviorUserConfirmed": true
+    }
+  },
+  "detailReadabilityReview": {
+    "atUtc": "2026-10-06T23:44:47.473194+00:00",
+    "userObserved": "Currentq002/AskNilfgaardians withNoentry isnotrepresentative; detailsstyling difficulttoread",
+    "inputScreenshotPrivate": "/home/user/.t3/userdata/attachments/f376a793-9ace-4eef-a4f9-d3bda59fff28-bedb1805-b6a7-42a8-9907-4161524eff5b.png",
+    "validationCorrection": "Earlieruserconfirmed descriptionarea waspresent, notthatjournal descriptionswerecorrectorreprensentativelongtext. Sourceactualquestjournal auditrequired.",
+    "status": "Implementdetailhierarchy andconditionalScrollhint; compareadapterreaderagainstactualquestjournal; no newnativefixtures orsavewrites.",
+    "nativeJournalComparison": {
+      "userConfirmedEmptyNativeEntry": true,
+      "cabaretMatchesNativeJournal": true,
+      "screenshots": [
+        "/home/user/.t3/userdata/attachments/f376a793-9ace-4eef-a4f9-d3bda59fff28-be265c4a-8930-413c-bbc6-4737d09df9ca.png",
+        "/home/user/.t3/userdata/attachments/f376a793-9ace-4eef-a4f9-d3bda59fff28-3a699ad9-a7d2-4af7-8a56-a9d0f44d2f70.png"
+      ],
+      "claimLimit": "One current objective and its mission-wide description match the native Journal. Does not prove goal-specific help, progression transitions, quest dependencies or future stages."
+    }
+  },
+  "nativeDetailReadabilityV10": {
+    "atUtc": "2026-10-06T23:57:55.613325+00:00",
+    "status": "Reinstalled requested new UI while editor closed; cold native startup test in progress",
+    "planSource": "docs/plans/witcher-mod-working-decisions.json acceptedRequirements.selectedStepDetails/controllerStepPreview/browseCameraBehaviour",
+    "hierarchy": [
+      "Selected revealed objective",
+      "Actual objective status and focus result",
+      "Mission context",
+      "Other revealed objectives of the same mission"
+    ],
+    "claimLimit": "Current real-journal slice. Native quest prose is mission context, not objective-specific help. No authored inactive objectives, dependency graph or choices invented. Native rendering and controller behavior await game verification.",
+    "deploymentScope": "Three UI files only after stopped Play; localization DB and live journal adapter preserved",
+    "readerCorrection": {
+      "source": "mod-development/native-ui-probe/source/planner_map_focus.ws",
+      "isolatedCompileEvidence": "/tmp/witcher-audit/planner-real-data/journal-description-native-check.json",
+      "projectDeployed": false,
+      "reason": "Separate native-reader parity correction needs normal editor restart; deferred to keep this UI update reloadable."
+    },
+    "projectionChecks": 32,
+    "as3CompilerExitCode": 0,
+    "as3CompileLogPrivate": "/tmp/witcher-audit/planner-details-v10/compile.log",
+    "sourceSHA256": "0e2e971a8607720334eb45723ce1e6286512083f4af7bf8732fcd4f7ed89e0ff",
+    "composedSourceSHA256": "db188c34be229565374d7592907fe1914aad1da26a02d5be11594239bea66cdc",
+    "swfSHA256": "d44ee3c0eb17af74693054f120d2a616d6e2fd8142ca8c6e6568673d7dd00bff",
+    "assetEvidence": {
+      "frameHeaderUnchanged": true,
+      "tagCount": 854,
+      "changedTags": [
+        {
+          "index": 850,
+          "tag": 82
+        }
+      ],
+      "nonCodeAssetsUnchanged": true,
+      "cookedDoABCMatchesModifiedSource": true,
+      "sha256": {
+        "original": "947deef063d3abda6801fcc0633b096458a4bf77c95dfe105ef02c59d23fd42c",
+        "modified": "d44ee3c0eb17af74693054f120d2a616d6e2fd8142ca8c6e6568673d7dd00bff",
+        "cookedGfx": "f544619c89459a6fb9d585e32df7a78a2455471734a45b34f81f27f6bdead6d5"
+      },
+      "nativeRenderingVerified": false,
+      "claimLimit": "Binary asset and bytecode preservation only. Runtime layout/input remain untested."
+    },
+    "importToolExitCode": 0,
+    "resourceSHA256": "8267e6dc4007e89900a975455eed282eebf1c5a2792f35b955f1cb8decb8a6e1",
+    "nativeRenderingVerified": false,
+    "deploymentPrepared": true,
+    "liveAdapterSHA256": "7dcf36d193a09271832ddba8b652d2538a8d7536abb1cc1a0daa2620b24e40b5",
+    "liveAdapterEncoding": "UTF-8 BOM; decoded text matches original v9 backup",
+    "deployment": {
+      "Backup": "C:/WitcherMod/verification/native-map-slice-v1/backups/planner-details-v10-20261006T235945Z/",
+      "Files": 3,
+      "Verified": true,
+      "protectedFilesUnchanged": true,
+      "protectedFilesCount": 5,
+      "runtimeVerified": false,
+      "editorRestartRequired": false,
+      "resourceReloadVerified": false,
+      "method": "Atomic UI-only file replacement after confirmed Play stop with backups and rollback; journal adapter and localization DB untouched"
+    },
+    "projectDeployed": true,
+    "rollback": {
+      "RestoredFiles": 3,
+      "Version": "v9",
+      "Verified": true,
+      "RejectedVersionBackup": "C:/WitcherMod/verification/native-map-slice-v1/backups/planner-details-v10-crash-20261007T000404Z/",
+      "protectedFilesUnchanged": true,
+      "runtimeVerified": false
+    },
+    "crash": {
+      "atUtc": "2026-10-07T00:04:56.179562+00:00",
+      "exception": "EXCEPTION_ACCESS_VIOLATION reading 0xffffffff",
+      "userTiming": "After Play, before manually opening map",
+      "lastWorld": "prolog_village.w2w",
+      "privateLog": "/tmp/witcher-audit/planner-details-v10/editor-crash-tail.txt",
+      "lastUiLog": "registerMenu MapMenu, then CFX resource magic; no GFX CONFIG UI MapMenu marker",
+      "causeEstablished": false,
+      "hypotheses": [
+        "Resource/ABC loading or shared native UI class linkage before configUI",
+        "Native CommonMenu renderer corruption or localization cache errors already present before map initialization"
+      ],
+      "limits": "32 state tests and asset audit did not verify engine rendering, loading or native cache lifetimes. Symbol names in unsymbolized stack do not establish APEX fault."
+    },
+    "coldStartRetryDeployment": {
+      "Backup": "C:/WitcherMod/verification/native-map-slice-v1/backups/planner-details-v10-20261007T000638Z/",
+      "Files": 3,
+      "Verified": true,
+      "protectedFilesUnchanged": true,
+      "protectedFilesCount": 5,
+      "runtimeVerified": false,
+      "editorRestartRequired": true,
+      "resourceReloadVerified": false,
+      "coldStartRequired": true,
+      "method": "Atomic UI-only replacement with backup; cold startup required for shared native UI loading test; journal adapter and localization DB untouched"
+    },
+    "loadingEvidence": {
+      "RuntimeAssetsManager": "Shipped loadAssets uses LoaderContext.applicationDomain=ApplicationDomain.currentDomain; unloadLibrary uses unloadAndStop(true).",
+      "CoreMenu": "GFX CONFIG UI trace is first configUI statement, before MapMenu wpInit.",
+      "inference": "Shared native library loading/cached domain failure after live resource Reload is plausible; requires cold-start reproduction to establish cause."
+    }
+  },
+  "testCheckpointSearch": {
+    "savedFiles": 23,
+    "existingManualCandidate": "ManualSave_10034b_7ea49400_15683dd.sav",
+    "candidateLocalDate": "2026-10-06 05:22:33",
+    "candidateEvidence": "Native screenshot shows Geralt standing in a sunny field, 5.0 watermark. Quiet scene only; journal progress cannot be established from thumbnail.",
+    "nativeLoadPath": "Esc -> Load Game -> manual slot matching date/thumbnail",
+    "saveLoadedByAgent": false,
+    "saveFilesModified": false,
+    "privateInventory": "/tmp/witcher-audit/save-inspection/save-index.json",
+    "stockPresetLimit": "Stock REDgame definitions start quest graphs; verified journal history and a quiet later checkpoint are not established by them."
+  },
+  "nativeDetailReadabilityV11": {
+    "sourceTestsPassed": 32,
+    "fontWeight": "original native weight",
+    "background": "original primitive alpha, no ColorTransform write",
+    "preserved": "new hierarchy, live preview, related revealed goals, scrolling and native input/localization",
+    "assetEvidence": {
+      "frameHeaderUnchanged": true,
+      "tagCount": 854,
+      "changedTags": [
+        {
+          "index": 850,
+          "tag": 82
+        }
+      ],
+      "nonCodeAssetsUnchanged": true,
+      "cookedDoABCMatchesModifiedSource": true,
+      "sha256": {
+        "original": "947deef063d3abda6801fcc0633b096458a4bf77c95dfe105ef02c59d23fd42c",
+        "modified": "6970231f193fd8d0a48760c848b45f32da8078c8f7a5e1c5604c320b5bddcd1c",
+        "cookedGfx": "b26e494308bb8cd6de584bfdbe8c13214f7d52540b91c27e684ee636a2788c0a"
+      },
+      "nativeRenderingVerified": false,
+      "claimLimit": "Binary asset and bytecode preservation only. Runtime layout/input remain untested."
+    },
+    "deployment": {
+      "Backup": "C:/WitcherMod/verification/native-map-slice-v1/backups/planner-details-v11-20261007T002205Z/",
+      "Files": 3,
+      "Verified": true,
+      "protectedFilesUnchanged": true,
+      "protectedFilesCount": 5,
+      "runtimeVerified": false,
+      "editorRestartRequired": true,
+      "resourceReloadVerified": false,
+      "coldStartRequired": true,
+      "method": "Atomic UI-only replacement with backup; cold startup required for shared native UI loading test; journal adapter and localization DB untouched"
+    },
+    "nativeRenderingVerified": false,
+    "causeClaim": "Styling isolation is a testable hypothesis, not an established root cause.",
+    "runtimeOutcome": "EXCEPTION_ACCESS_VIOLATION read0xffffffff; native MapMenu config reached and MapTimer MIDDLE2 but no END; full private crash log preserved."
+  },
+  "startingPointV11": {
+    "previous": "game/game_parts_definitions/part3_review.redgame",
+    "current": "game/hub_definitions/novigrad_part1.redgame",
+    "changedBytesOnly": "one GameResource line",
+    "runtimeVerified": true
+  },
+  "coldV10Crash": {
+    "world": "skellige.w2w",
+    "mapConfigReached": true,
+    "scriptCallstack": "EMPTY",
+    "exception": "EXCEPTION_ACCESS_VIOLATION reading 0xffffffff",
+    "localLog": "/tmp/witcher-audit/planner-details-v10/editor-cold-crash-tail.txt",
+    "conclusion": "Normal restart alone did not resolve crash; unsymbolized function names do not establish an Apex or PCRE cause."
+  },
+  "nativeDetailReadabilityV12": {
+    "sourceTestsPassed": 33,
+    "change": "Replace map-init maxScrollV getter with textHeight/height overflow check; new UI preserved",
+    "assetEvidence": {
+      "frameHeaderUnchanged": true,
+      "tagCount": 854,
+      "changedTags": [
+        {
+          "index": 850,
+          "tag": 82
+        }
+      ],
+      "nonCodeAssetsUnchanged": true,
+      "cookedDoABCMatchesModifiedSource": true,
+      "sha256": {
+        "original": "947deef063d3abda6801fcc0633b096458a4bf77c95dfe105ef02c59d23fd42c",
+        "modified": "0d490944d7881c443e34055a08fab3de5a3a48bd097fbc1c5923a412371e7008",
+        "cookedGfx": "ca80153cc5113e3d1097778d80f80b128ca817471a871ea732dc9b2884e6fb11"
+      },
+      "nativeRenderingVerified": false,
+      "claimLimit": "Binary asset and bytecode preservation only. Runtime layout/input remain untested."
+    },
+    "deployment": {
+      "Backup": "C:/WitcherMod/verification/native-map-slice-v1/backups/planner-details-v12-20261007T003042Z/",
+      "Files": 3,
+      "Verified": true,
+      "protectedFilesUnchanged": true,
+      "protectedFilesCount": 5,
+      "runtimeVerified": false,
+      "editorRestartRequired": true,
+      "resourceReloadVerified": false,
+      "coldStartRequired": true,
+      "method": "Atomic UI-only replacement with backup; cold startup required for shared native UI loading test; journal adapter and localization DB untouched"
+    },
+    "nativeRenderingVerified": false,
+    "causeClaim": "Getter isolation remains a testable hypothesis.",
+    "runtimeOutcome": "Same AV upon map opening after world ready; user confirmed. No fix verified."
+  },
+  "nativeCompilerIsolation": {
+    "comparison": "v9 known working SWF versus v11",
+    "scriptsCompared": 531,
+    "identicalScriptsExceptMapMenu": 530,
+    "nativeMapMenuConstructorUnchanged": true,
+    "nativeMapMethodsUnchanged": true,
+    "anonymousNativeComparatorTargetUnchanged": true,
+    "privateEvidence": "/tmp/witcher-audit/planner-details-v11/abc-comparison-v9-v11.json"
+  },
+  "nativeV9Control": {
+    "deployment": {
+      "Backup": "C:/WitcherMod/verification/native-map-slice-v1/backups/planner-details-baseline-v9-20261007T004111Z/",
+      "Files": 3,
+      "Verified": true,
+      "protectedFilesUnchanged": true,
+      "protectedFilesCount": 5,
+      "runtimeVerified": false,
+      "editorRestartRequired": true,
+      "resourceReloadVerified": false,
+      "coldStartRequired": true,
+      "method": "Atomic UI-only replacement with backup; cold startup required for shared native UI loading test; journal adapter and localization DB untouched"
+    },
+    "role": "Temporary diagnostic control, not the requested final UI",
+    "runtimeVerified": true,
+    "runtimeOutcome": "Exact v9 map opens successfully in same Novigrad preset; MapTimer reaches END. Temporary control establishes UI-resource regression.",
+    "screenshot": "/tmp/witcher-audit/desktop-map-test/snapshot-126d05cc.png"
+  },
+  "nativeDetailReadabilityV13": {
+    "sourceTestsPassed": 36,
+    "change": "Defer mouse binding until Planner opening",
+    "assetEvidence": {
+      "frameHeaderUnchanged": true,
+      "tagCount": 854,
+      "changedTags": [
+        {
+          "index": 850,
+          "tag": 82
+        }
+      ],
+      "nonCodeAssetsUnchanged": true,
+      "cookedDoABCMatchesModifiedSource": true,
+      "sha256": {
+        "original": "947deef063d3abda6801fcc0633b096458a4bf77c95dfe105ef02c59d23fd42c",
+        "modified": "593028a5f3f7722a5f0235a61ff3e3c4fe156e9e28027604d16f1bfc041bff4c",
+        "cookedGfx": "09d4f8bf0f304a6f83eda025925af4b97c16edb079624cd246f66a6eb5a81eb0"
+      },
+      "nativeRenderingVerified": false,
+      "claimLimit": "Binary asset and bytecode preservation only. Runtime layout/input remain untested."
+    },
+    "deployment": {
+      "Backup": "C:/WitcherMod/verification/native-map-slice-v1/backups/planner-details-v13-20261007T005259Z/",
+      "Files": 3,
+      "Verified": true,
+      "protectedFilesUnchanged": true,
+      "protectedFilesCount": 5,
+      "runtimeVerified": false,
+      "editorRestartRequired": true,
+      "resourceReloadVerified": false,
+      "coldStartRequired": true,
+      "method": "Atomic UI-only replacement with backup; cold startup required for shared native UI loading test; journal adapter and localization DB untouched"
+    },
+    "nativeRenderingVerified": false,
+    "runtimeOutcome": "Same AV opening map before Planner; report Witcher3_20261007_005629638"
+  },
+  "nativeDetailReadabilityV14": {
+    "sourceTestsPassed": 38,
+    "change": "Also gate overflow measurement to open details",
+    "assetEvidence": {
+      "frameHeaderUnchanged": true,
+      "tagCount": 854,
+      "changedTags": [
+        {
+          "index": 850,
+          "tag": 82
+        }
+      ],
+      "nonCodeAssetsUnchanged": true,
+      "cookedDoABCMatchesModifiedSource": true,
+      "sha256": {
+        "original": "947deef063d3abda6801fcc0633b096458a4bf77c95dfe105ef02c59d23fd42c",
+        "modified": "3250d34ec4688c9201a8862657d04e111236efac01eadd00caea4eb5a111fcb9",
+        "cookedGfx": "413336b2b24340868a509165928e49691ead5fc7757f9e7d727b821ddf8bd526"
+      },
+      "nativeRenderingVerified": false,
+      "claimLimit": "Binary asset and bytecode preservation only. Runtime layout/input remain untested."
+    },
+    "deployment": {
+      "Backup": "C:/WitcherMod/verification/native-map-slice-v1/backups/planner-details-v14-20261007T005739Z/",
+      "Files": 3,
+      "Verified": true,
+      "protectedFilesUnchanged": true,
+      "protectedFilesCount": 5,
+      "runtimeVerified": false,
+      "editorRestartRequired": true,
+      "resourceReloadVerified": false,
+      "coldStartRequired": true,
+      "method": "Atomic UI-only replacement with backup; cold startup required for shared native UI loading test; journal adapter and localization DB untouched"
+    },
+    "nativeRenderingVerified": false,
+    "runtimeOutcome": "Native map-init crash reproduced 20261007T120007Z, Report Witcher3_20261007_120007441, editor absent; MapTimer MIDDLE2 without END."
+  },
+  "shutdownResume": {
+    "remoteActionsStoppedAtUserRequest": true,
+    "windowsUiVersion": 14,
+    "localProjectSourceVersion": 12,
+    "windowsEditorLastObserved": {
+      "pid": 30664,
+      "state": "Welcome; project not opened by helper"
+    },
+    "startingPoint": "game/hub_definitions/novigrad_part1.redgame",
+    "nextPrivateCandidate": {
+      "version": 15,
+      "sourceTestsPassed": 41,
+      "ffdecExitCode": 0,
+      "change": "Lazy-create expanded panel only after permitted Planner opening; native map init retains only entry",
+      "remoteImportJob": "import-planner-details-v15",
+      "remoteImportOutcome": "Recovered import-planner-details-v15 receipt: exited0, started20261007T005917Z, process25844; no retry",
+      "deployed": false
+    },
+    "persistentPrivateBackup": "/home/user/.local/state/the-traveler/planner-crash-20261007",
+    "resumeOrder": [
+      "Read existing control runbook and reusable helper sources",
+      "Inspect device online state and pending import-planner-details-v15 receipt without retrying mutation",
+      "Verify live v14 file hashes, editor state and active preset before further changes",
+      "Run native v14 map opening test; if failed, import/deploy/test private v15 with backups and unloaded resource",
+      "Promote only runtime-verified candidate into repo ASinc/tests/full native artifacts; preserve newest requested layout"
+    ],
+    "knownControlResult": "v9 map opens in same Novigrad; native MapTimer reaches END; localization cache assertions present even in successful control",
+    "taskCleanup": "Own Interactive scheduled task TravelerDesktopMapTest-20261007 remains registered with no triggers; inspect and remove when no longer needed",
+    "guide": "mod-development/native-ui-probe/PRZECZYTAJ.txt",
+    "reusableHelper": "mod-development/verification/remote-redkit/",
+    "deviceMemory": "787d5b05-4ce8-5dd3-8f0a-08631adef1fa"
+  },
+  "desktopControlPolicy": {
+    "mode": "user-operated",
+    "source": "Explicit user instruction in this thread on 2026-10-07: user handles Windows controls",
+    "agentInputAllowed": false,
+    "agentScope": "Code, compilation, read-only logs and authorized file operations; no automated clicks, keys, launch, focus, stop or exit of Windows GUI",
+    "latestObservation": "Existing read-only windows job completed: editorPID23052, visible splash window; no new desktop actions after user takeover",
+    "liveUiVersion": 15,
+    "runtimeVerified": false
+  },
+  "nativeDetailReadabilityV15": {
+    "change": "Create expanded panel only after permitted Planner opening; native map startup does not create rows/footer/body",
+    "sourceTestsPassed": 43,
+    "assetEvidence": {
+      "frameHeaderUnchanged": true,
+      "tagCount": 854,
+      "changedTags": [
+        {
+          "index": 850,
+          "tag": 82
+        }
+      ],
+      "nonCodeAssetsUnchanged": true,
+      "cookedDoABCMatchesModifiedSource": true,
+      "sha256": {
+        "original": "947deef063d3abda6801fcc0633b096458a4bf77c95dfe105ef02c59d23fd42c",
+        "modified": "4f08fc38926c83eba6381264884ff71c1e19c5a75855c04e03c1ee4f1280e943",
+        "cookedGfx": "0a3ec118c3e882596d82ba82c09afd2bf0ad74427527e47d6e588258fd7d67e1"
+      },
+      "nativeRenderingVerified": false,
+      "claimLimit": "Binary asset and bytecode preservation only. Runtime layout/input remain untested."
+    },
+    "deployment": {
+      "Backup": "C:/WitcherMod/verification/native-map-slice-v1/backups/planner-details-v15-20261007T120526Z/",
+      "Files": 3,
+      "Verified": true,
+      "protectedFilesUnchanged": true,
+      "protectedFilesCount": 5,
+      "runtimeVerified": false,
+      "editorRestartRequired": true,
+      "resourceReloadVerified": false,
+      "coldStartRequired": true,
+      "method": "Atomic UI-only replacement with backup; cold startup required for shared native UI loading test; journal adapter and localization DB untouched"
+    },
+    "nativeRenderingVerified": false,
+    "runtimeOutcome": "User explicitly clarified: M opens map; P triggers native AV. MapTimer END14:18:46, report12185133814:18:51. Earlier no-P interpretation was incorrect.",
+    "compiledNativeAudit": {
+      "scriptsCompared": 531,
+      "unchangedOtherScripts": 530,
+      "nativeMethodsAndTraitsUnchanged": true,
+      "anonymousComparatorActualTargetUnchanged": true,
+      "privateEvidence": "/home/user/.local/state/the-traveler/planner-crash-20261007/planner-details-v15/abc-comparison-v9-v15.json",
+      "claimLimit": "Bytecode preservation; not native engine runtime proof"
+    },
+    "mapOpeningVerified": true,
+    "plannerOpeningVerified": false
+  },
+  "plannerDetailsReadabilityV18": {
+    "purpose": "Diagnostic-only v15 plus bounded WP18 native-call traces; no frame-listener deferral or functionality change.",
+    "behaviorChecksPassed": 43,
+    "compileExitCode": 0,
+    "sourceSha256": "348a3d95c6d735d9bb87d6e6129b62161aab10ebcfe7e3e25f73adc1d285a659",
+    "swfSha256": "1b159e8dc87b387c340ed8f03c04fcb42d5c3353b10dc965a62bc3a5e624a405",
+    "redswfSha256": "65a2487e99cb303a966534cc1d47484a731c4475eaaed4c7dd688c0c63be38a4",
+    "assetEvidence": {
+      "frameHeaderUnchanged": true,
+      "tagCount": 854,
+      "changedTags": [
+        {
+          "index": 850,
+          "tag": 82
+        }
+      ],
+      "nonCodeAssetsUnchanged": true,
+      "cookedDoABCMatchesModifiedSource": true,
+      "sha256": {
+        "original": "947deef063d3abda6801fcc0633b096458a4bf77c95dfe105ef02c59d23fd42c",
+        "modified": "1b159e8dc87b387c340ed8f03c04fcb42d5c3353b10dc965a62bc3a5e624a405",
+        "cookedGfx": "77a9e690f5a7bd884fec8108429226af4d61bda3fe9fddb54b57983b9d1ab8a3"
+      },
+      "nativeRenderingVerified": false,
+      "claimLimit": "Binary asset and bytecode preservation only. Runtime layout/input remain untested."
+    },
+    "deployment": {
+      "Backup": "C:/WitcherMod/verification/native-map-slice-v1/backups/planner-details-v18-20261007T123128Z/",
+      "Files": 3,
+      "Verified": true,
+      "protectedFilesUnchanged": true,
+      "protectedFilesCount": 5,
+      "runtimeVerified": false,
+      "editorRestartRequired": true,
+      "resourceReloadVerified": false,
+      "coldStartRequired": true,
+      "method": "Atomic UI-only replacement with backup; cold startup required for shared native UI loading test; journal adapter and localization DB untouched"
+    },
+    "privateEvidence": "/home/user/.local/state/the-traveler/planner-crash-20261007/planner-details-v18",
+    "defaultArgumentAudit": "v9 and v15 valid HAS_OPTIONAL/default kinds; no encoding anomaly found.",
+    "nativeRenderingVerified": false,
+    "runtimeOutcome": "User confirms crash after P. Report Witcher3_20261007_123701228. MapTimer END14:36:52; WP18 init/callback/first2frame stages complete; no matched input/show/panel/formatter marker before AV14:37:01.",
+    "mapOpeningVerified": true,
+    "plannerOpeningVerified": false,
+    "nextExperiment": "Earliest input traces and P/R1 consumed without wpShow/wpClose; distinguishes input path from panel creation. No styling change or pending frame opening in this control.",
+    "minidumpFinding": {
+      "faultInstruction": "mov rdx,[rax]",
+      "exceptionAddressRva": "0x49b6d9b",
+      "RAX": "0xffffffffffffffff",
+      "source": "value loaded from [RBX+8]; RBX0x2e68f402180 has both node links -1",
+      "inference": "Lazy native AVM2 verification/optimization before first handler trace is supported, exact native function and triggering AS3 method remain unproven; missing traces alone do not exclude buffering.",
+      "privateEvidence": "planner-details-v18/native-fault-findings.json; minidump-analysis.json; opcode metadata table and strings; native fault code excerpts",
+      "ownershipEvidence": "Native node factory reads opcode metadata strings: nop, throw, getsuper, setsuper, iftrue, iffalse, jump, lookupswitch, pushnull, callproperty, returnvalue. Confirms AVM2 bytecode-node processing."
+    }
+  },
+  "plannerDetailsReadabilityV19": {
+    "purpose": "P/R1 consumption control; earliest native handleInput/fixup/planner input traces. No wpShow/wpClose in matching P/R1 branch. Mouse opening remains unchanged but excluded from this experiment.",
+    "compileExitCode": 0,
+    "behaviorChecksPassed": 45,
+    "sourceSha256": "cce6fc4e4b35ed6802dd91277d6594ef3a7cf7c43c28543e23a70cfa238d977b",
+    "swfSha256": "cdc531ee921ac06bd55f085ad6df44a6583e8b3a393bb2a9c78dd3b9f85a55b7",
+    "redswfSha256": "146707b8d5ec7392c476b26c96dbf4ed022182f30af46f47834a3f17a90765eb",
+    "assetEvidence": {
+      "frameHeaderUnchanged": true,
+      "tagCount": 854,
+      "changedTags": [
+        {
+          "index": 850,
+          "tag": 82
+        }
+      ],
+      "nonCodeAssetsUnchanged": true,
+      "cookedDoABCMatchesModifiedSource": true,
+      "sha256": {
+        "original": "947deef063d3abda6801fcc0633b096458a4bf77c95dfe105ef02c59d23fd42c",
+        "modified": "cdc531ee921ac06bd55f085ad6df44a6583e8b3a393bb2a9c78dd3b9f85a55b7",
+        "cookedGfx": "10fa1d368e57677b18a2c764758a54701c427c757417213a12a1614a60072d28"
+      },
+      "nativeRenderingVerified": false,
+      "claimLimit": "Binary asset and bytecode preservation only. Runtime layout/input remain untested."
+    },
+    "deployment": {
+      "Backup": "C:/WitcherMod/verification/native-map-slice-v1/backups/planner-details-v19-20261007T124228Z/",
+      "Files": 3,
+      "Verified": true,
+      "protectedFilesUnchanged": true,
+      "protectedFilesCount": 5,
+      "runtimeVerified": false,
+      "editorRestartRequired": true,
+      "resourceReloadVerified": false,
+      "coldStartRequired": true,
+      "method": "Atomic UI-only replacement with backup; cold startup required for shared native UI loading test; journal adapter and localization DB untouched"
+    },
+    "privateEvidence": "/home/user/.local/state/the-traveler/planner-crash-20261007/planner-details-v19",
+    "nativeRenderingVerified": false,
+    "runtimeOutcome": "PASS for diagnostic control: user confirms P does not open panel and REDkit survives. Log14:45:28-32 matched Planner input consumed code80 repeated; native handleInput/fixup/planner entry stages pass; editorPID25060 remained live.",
+    "pConsumptionVerified": true,
+    "mapOpeningVerified": true,
+    "plannerOpeningVerified": false,
+    "claimLimit": "Only P interception without opening verified; full UI remains unverified."
+  },
+  "plannerDetailsReadabilityV20": {
+    "purpose": "AVM2 graph-shape isolation: split wpDraw details headers/context into separate helpers, preserving full new UI and restoring P opening.",
+    "compileExitCode": 0,
+    "behaviorChecksPassed": 45,
+    "sourceSha256": "6b5ece18b535ed79f641dca9e27a8928aa09bf6eec4f564c9221fd8991ad62e3",
+    "swfSha256": "e2418cf78ccf61e22192d824be3bc1e80ab7c4ed94372e238db2baa2c99bda98",
+    "redswfSha256": "5ea68ec192cc0dad92574d662e98c0fd27d107d22f60ace7d204fd36342ae589",
+    "assetEvidence": {
+      "frameHeaderUnchanged": true,
+      "tagCount": 854,
+      "changedTags": [
+        {
+          "index": 850,
+          "tag": 82
+        }
+      ],
+      "nonCodeAssetsUnchanged": true,
+      "cookedDoABCMatchesModifiedSource": true,
+      "sha256": {
+        "original": "947deef063d3abda6801fcc0633b096458a4bf77c95dfe105ef02c59d23fd42c",
+        "modified": "e2418cf78ccf61e22192d824be3bc1e80ab7c4ed94372e238db2baa2c99bda98",
+        "cookedGfx": "cb90b00f4e4fa761bcb532616af27ba29ec62359fe3001c06b7bef6acba3684f"
+      },
+      "nativeRenderingVerified": false,
+      "claimLimit": "Binary asset and bytecode preservation only. Runtime layout/input remain untested."
+    },
+    "compiledGraphMetrics": {
+      "v15.wpDraw": {
+        "instructions": 490,
+        "conditionBranches": 31,
+        "jumps": 11,
+        "locals": 18,
+        "maxStack": 9
+      },
+      "v20.wpDraw": {
+        "instructions": 264,
+        "conditionBranches": 19,
+        "jumps": 5,
+        "locals": 11,
+        "maxStack": 5
+      },
+      "v20.wpDrawDetailHeaders": {
+        "instructions": 162,
+        "conditionBranches": 4,
+        "jumps": 1,
+        "locals": 7,
+        "maxStack": 9
+      },
+      "v20.wpDrawDetailContext": {
+        "instructions": 95,
+        "conditionBranches": 8,
+        "jumps": 5,
+        "locals": 6,
+        "maxStack": 4
+      }
+    },
+    "privateEvidence": "/home/user/.local/state/the-traveler/planner-crash-20261007/planner-details-v20",
+    "nativeRenderingVerified": false,
+    "deployment": {
+      "Backup": "C:/WitcherMod/verification/native-map-slice-v1/backups/planner-details-v20-20261007T124839Z/",
+      "Files": 3,
+      "Verified": true,
+      "protectedFilesUnchanged": true,
+      "protectedFilesCount": 5,
+      "runtimeVerified": false,
+      "editorRestartRequired": true,
+      "resourceReloadVerified": false,
+      "coldStartRequired": true,
+      "method": "Atomic UI-only replacement with backup; cold startup required for shared native UI loading test; journal adapter and localization DB untouched"
+    },
+    "runtimeOutcome": "FAIL: user confirms immediate P crash without list. Report125054771. MapTimer END14:50:52, WP20 init/firstframes complete, no P/show markers; AV14:50:54.",
+    "mapOpeningVerified": true,
+    "plannerOpeningVerified": false,
+    "owningMethodNativeProof": {
+      "method": "MapMenu/private/wpSetText",
+      "methodIndex": 5764,
+      "bytecodeLength": 755,
+      "verifiedExactBodyPointerAndBounds": true,
+      "faultGraphBlockOffset": "0x20f",
+      "instruction": "callproperty Math.min",
+      "sourceExpression": "tf.height = Math.min(tf.textHeight+6,heightLimit>0 ? heightLimit : (body ? (wpDetails ? 320 : 132) : 90));",
+      "pendingStackMerge": "heightLimit:Number with int caps while Math.min first argument and receiver remain on stack",
+      "privateEvidence": "/home/user/.local/state/the-traveler/planner-crash-20261007/planner-details-v20/owning-method-proof.json",
+      "claimLimit": "Owning formatter method and failing graph join identified; repair requires native retest."
+    }
+  },
+  "plannerDetailsReadabilityV21": {
+    "purpose": "Repair identified formatter compiler join with typed Number/uint defaults and overrides before native calls; preserve full UI, signatures/defaults/call order and exact appearance.",
+    "compileExitCode": 0,
+    "behaviorChecksPassed": 48,
+    "artifactSha256": {
+      "MapMenu.as": "a4b84b99270a8626902b140c7453c319e8d7055a32c7f96aa7f61c127bfab167",
+      "panel_worldmap.swf": "0baaf4a18d4b3d84ebf50473368137e18bd8ac9ca1c590fba95708d47db55a62",
+      "panel_worldmap.redswf": "5b965e0acb1e9c9b1aac19a325f6c4c38b2685cdde77ec5f26e973ffc02450c4"
+    },
+    "compiledRegression": {
+      "mathMinArgumentSequence": [
+        "getlex QName(PackageNamespace(\"\"),\"Math\")",
+        "getlocal 9",
+        "getproperty QName(PackageNamespace(\"\"),\"textHeight\")",
+        "pushbyte 6",
+        "add",
+        "getlocal 13",
+        "callproperty QName(PackageNamespace(\"\"),\"min\"), 2"
+      ],
+      "branchesInsideArgumentSequence": 0,
+      "branchesTargetingMathMin": 0,
+      "defaultsPreserved": true
+    },
+    "assetEvidence": {
+      "frameHeaderUnchanged": true,
+      "tagCount": 854,
+      "changedTags": [
+        {
+          "index": 850,
+          "tag": 82
+        }
+      ],
+      "nonCodeAssetsUnchanged": true,
+      "cookedDoABCMatchesModifiedSource": true,
+      "sha256": {
+        "original": "947deef063d3abda6801fcc0633b096458a4bf77c95dfe105ef02c59d23fd42c",
+        "modified": "0baaf4a18d4b3d84ebf50473368137e18bd8ac9ca1c590fba95708d47db55a62",
+        "cookedGfx": "c50adeaf11d8e7dbf8a5791f6d2e76ee94cb28053f9f1cc486f5f0e7d4a2bd83"
+      },
+      "nativeRenderingVerified": false,
+      "claimLimit": "Binary asset and bytecode preservation only. Runtime layout/input remain untested."
+    },
+    "deployment": {
+      "Backup": "C:/WitcherMod/verification/native-map-slice-v1/backups/planner-details-v21-20261007T125934Z/",
+      "Files": 3,
+      "Verified": true,
+      "protectedFilesUnchanged": true,
+      "protectedFilesCount": 5,
+      "runtimeVerified": true,
+      "editorRestartRequired": true,
+      "resourceReloadVerified": false,
+      "coldStartRequired": true,
+      "method": "Atomic UI-only replacement with backup; cold startup required for shared native UI loading test; journal adapter and localization DB untouched"
+    },
+    "privateEvidence": "/home/user/.local/state/the-traveler/planner-crash-20261007/planner-details-v21",
+    "nativeRenderingVerified": true,
+    "runtimeOutcome": "PASS: user confirms list and details work. Native log PID4864 contains5 panel shows,91 completed formatter calls,2 completed detail headers/context calls. No crash in observed cold native trial.",
+    "mapOpeningVerified": true,
+    "plannerOpeningVerified": true,
+    "detailsOpeningVerified": true,
+    "nativeEvidence": "/home/user/.local/state/the-traveler/planner-crash-20261007/planner-details-v21/native-success-result.json",
+    "claimLimit": "Confirmed original Play/M/P/Enter scenario; broad controller/mouse/layout/i18n acceptance remains bounded by prior tests and future separate checks."
+  },
+  "offlineVerificationBoundary": {
+    "withoutPlay": [
+      "JPEXS stock sprite/button/text/font preview",
+      "AS3 compilation and method integrity",
+      "Native asset preservation/import/cook",
+      "Planner state/data/input projection"
+    ],
+    "needsNativeRuntime": [
+      "Assembled Planner and native font metrics",
+      "Exact REDkit AVM2 compiler acceptance/crash verification",
+      "Controller glyph behavior",
+      "Real journal and map focus"
+    ],
+    "installedPlayer": "No standalone GFxPlayer found in inspected REDkit bin subtree; found gfxexport_mult4fix.exe. No viewer installed/launched.",
+    "sources": [
+      "https://github.com/jindrapetrik/jpexs-decompiler/wiki/Features",
+      "https://help.autodesk.com/cloudhelp/ENU/Scaleform-Help/scaleform_help/getting_started/installation_usage/using_scaleform_launcher.html"
+    ],
+    "limits": "Static/projection/other Flash runtimes do not prove exact native runtime; withdrawn HTML design remains withdrawn."
+  },
+  "plannerDetailsReadabilityV22Prepared": {
+    "purpose": "Clean v21 repair with diagnostics only removed; no functional changes.",
+    "privateEvidence": "/home/user/.local/state/the-traveler/planner-crash-20261007/planner-details-v22",
+    "compileExitCode": 0,
+    "behaviorChecksPassed": 48,
+    "compiledHeightJoinRegressionPassed": true,
+    "promotionRecompositionByteIdentical": true,
+    "swfSha256": "bcdd1ac641e1801f4f11138fd216afc0efd342b32ae8a0c38ed38d4cb622c44d",
+    "sourceSha256": "f423a300b1a22292c8c5b3437e3985a57d817e264ddb98b918f36ac1674bc2b4",
+    "deployed": true,
+    "repositoryNativeArtifactsPromoted": true,
+    "nextAction": "Crash repair complete for original scenario. Use clean v22 as baseline; further feature work follows accepted plan with offline checks before native integration tests.",
+    "assetEvidence": {
+      "frameHeaderUnchanged": true,
+      "tagCount": 854,
+      "changedTags": [
+        {
+          "index": 850,
+          "tag": 82
+        }
+      ],
+      "nonCodeAssetsUnchanged": true,
+      "cookedDoABCMatchesModifiedSource": true,
+      "sha256": {
+        "original": "947deef063d3abda6801fcc0633b096458a4bf77c95dfe105ef02c59d23fd42c",
+        "modified": "bcdd1ac641e1801f4f11138fd216afc0efd342b32ae8a0c38ed38d4cb622c44d",
+        "cookedGfx": "875fa3001ca013349939ea0d05938df5217159be742a241ac942da05f383720f"
+      },
+      "nativeRenderingVerified": false,
+      "claimLimit": "Binary asset and bytecode preservation only. Runtime layout/input remain untested."
+    },
+    "cleanNativeRuntimeVerified": true,
+    "deployedAtUtc": "2026-10-07T13:12:58.404174+00:00",
+    "deployment": {
+      "Backup": "C:/WitcherMod/verification/native-map-slice-v1/backups/planner-details-v22-20261007T131239Z/",
+      "Files": 3,
+      "Verified": true,
+      "protectedFilesUnchanged": true,
+      "protectedFilesCount": 5,
+      "runtimeVerified": true,
+      "editorRestartRequired": true,
+      "resourceReloadVerified": false,
+      "coldStartRequired": true,
+      "method": "Atomic UI-only replacement with backup; cold startup required for shared native UI loading test; journal adapter and localization DB untouched"
+    },
+    "nativeRenderingVerified": true,
+    "mapOpeningVerified": true,
+    "plannerOpeningVerified": true,
+    "detailsOpeningVerified": true,
+    "runtimeOutcome": "PASS: after reopening REDkit on deployed clean v22, user confirms everything works in requested Play/M/P/Enter list and details scenario.",
+    "nativeConfirmation": {
+      "atUtc": "2026-10-07T13:17:11.135369+00:00",
+      "source": "User confirmation in this thread",
+      "quote": "Dziala wszystko",
+      "scope": "Requested Play/M/P/Enter map, Planner list and details after normal editor restart; no separate broad controller/mouse/i18n acceptance claimed."
+    }
+  },
+  "plannerFoundationV23": {
+    "report": "docs/reviews/feasibility-evidence/native-planner-implementation-v23.json",
+    "deployed": true,
+    "runtimeVerified": false,
+    "deployment": {
+      "Backup": "C:/WitcherMod/verification/native-map-slice-v1/backups/planner-details-v23-20261007T133820Z/",
+      "Files": 4,
+      "Verified": true,
+      "protectedFilesUnchanged": true,
+      "protectedFilesCount": 4,
+      "runtimeVerified": false,
+      "editorRestartRequired": true,
+      "resourceReloadVerified": false,
+      "coldStartRequired": true,
+      "method": "Atomic replacement of matching UI and journal bridge with backup; cold startup required; localization DB and native settings unchanged"
+    },
+    "checksPassed": {
+      "panel": 58,
+      "journalAdapter": 20
+    },
+    "formatterUnchanged": true
+  }
+}

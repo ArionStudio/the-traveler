@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "kind": "two_footprint_uncook_trial_preparation",
+  "package": "/tmp/witcher-audit/footprint-uncook-trial-20261009-v1",
+  "operationId": "12694c4f3bcb4ece8c63a9a00e170d05",
+  "root": "C:/WitcherMod/verification/footprint-uncook-trial-12694c4f3bcb4ece8c63a9a00e170d05",
+  "nativeUsageGrounded": true,
+  "runtimeManifestSHA256": "4f50084fcedc2829b112ae1ee893b687fe6d4d47d05df7f4c3e342b9b0662527",
+  "sourceSHA256": "f2f8684e81d361119e3343d25f02b072992bbf16a6f70073925882d96e8f9230",
+  "scriptSHA256": "f253c4f34cfd2b0cca06c1236e2a6b752e5d11bdef7826da58ae34d118359769",
+  "independentReview": {
+    "agent": "ui_data_review",
+    "approvedScope": "usage-grounded script, lazy bounded inventory, ancestry and deadline guards",
+    "pythonTests": 4,
+    "actualLinuxPowerShellHelperChecks": 10
+  },
+  "retainedTextureValidatorTests": 8,
+  "command": "powershell.exe -NoProfile -ExecutionPolicy Bypass -File C:/WitcherMod/verification/footprint-uncook-trial-12694c4f3bcb4ece8c63a9a00e170d05/uncook-trial.ps1 -NotAfterUtc <fresh explicit UTC cutoff>",
+  "validationCommand": "python3 validate-footprints.py <downloaded unbundled root> --require-full",
+  "nativeWindowsExecutionPerformed": false,
+  "nativeFlagsExecutionVerified": false,
+  "nativeUpperMipAuthenticityVerified": false,
+  "nativeTextureContentVerified": false,
+  "nativeResourceParserVerified": false,
+  "nativeCookVerified": false,
+  "nativeRenderVerified": false,
+  "inheritedRunnerOutputMemoryBounded": false,
+  "scope": "Two exact copied XBM resources; empty bundled input; no stock resource/profile/project write or whole-bundle extraction."
+}

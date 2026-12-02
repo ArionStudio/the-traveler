@@ -1,0 +1,24 @@
+{
+  "atUtc": "2026-10-08T05:11:11.710156+00:00",
+  "testsExitCode": 0,
+  "emittedCodeCases": 19,
+  "capturedCases": 2,
+  "metadataRegressionArtifactRejected": true,
+  "repairedMethods": 146,
+  "repairedInstructions": 11872,
+  "sources": {
+    "VerifyOwnedBytecode.java": "5a6907979f5ad256c389ff8e57acfa02a49b7d4fa6a6bfc87992f9cd7ec91915",
+    "verify-owned-bytecode.py": "e3d53e6d3b97c07a569414e47db97fda600567d56a5ee605b5ca84e494f4ff6c",
+    "test-bytecode-structure.py": "1b5a15a91660a2ea41d21e8db3ac202a2a91cfcc411f98688194b6ebad27047b",
+    "BYTECODE-GATE.md": "6b3d31777f7842f3eb958e4febf5d9dd3b3c109a3892b4c2b95a18e5c3476411"
+  },
+  "change": "Require initializers, declared trait methods/functions and script initializers even if their MethodBody was deleted.",
+  "typeVerification": false,
+  "nativeRuntimeVerified": false,
+  "independentReview": {
+    "reviewer": "ui_data_review",
+    "unchangedMissingIinitArtifactRejected": true,
+    "noRemainingConcreteMetadataGapFound": true,
+    "sourceOnly": true
+  }
+}

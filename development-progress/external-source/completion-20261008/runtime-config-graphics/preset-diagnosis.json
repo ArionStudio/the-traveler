@@ -1,0 +1,2987 @@
+{
+  "schemaVersion": 1,
+  "scope": "Local exact retrieved copied-runtime XML/INI versus observed post-project profile. No runtime operations.",
+  "sourceFiles": [
+    {
+      "path": "/mnt/data/user/agent-state/the-traveler/completion-20261008/runtime-config-graphics/base__rendering.ini",
+      "bytes": 2290,
+      "sha256": "47c3424a432c06c4e1326ed5d807d9367e10df34de5b0d7e4b82cc36d6182a00"
+    },
+    {
+      "path": "/mnt/data/user/agent-state/the-traveler/completion-20261008/runtime-config-graphics/platform__pc__rendering.ini",
+      "bytes": 758,
+      "sha256": "28ccbaae9cba0639f0ba334de1015b26d9efa388b2e6256bb28ae694aba191dc"
+    },
+    {
+      "path": "/mnt/data/user/agent-state/the-traveler/completion-20261008/runtime-config-graphics/r4game__user_config_matrix__pc__graphics.xml",
+      "bytes": 54063,
+      "sha256": "bed2d938803828f82aa47c262053f7401016a74206a4e3c08ff077fd2bd7c522"
+    }
+  ],
+  "verifiedPresetValues": [
+    {
+      "id": "Virtual_WaterOptionVar",
+      "option": 4,
+      "displayName": "ultra+",
+      "entries": [
+        {
+          "group": "Rendering",
+          "key": "GlobalOceanTesselationFactor",
+          "optionValue": "52",
+          "observed": "52",
+          "matches": true
+        },
+        {
+          "group": "Rendering",
+          "key": "UseDynamicWaterSimulation",
+          "optionValue": "true",
+          "observed": null,
+          "matches": false
+        }
+      ]
+    },
+    {
+      "id": "Virtual_FoliageVisibility",
+      "option": 4,
+      "displayName": "ultra+",
+      "entries": [
+        {
+          "group": "Foliage",
+          "key": "MaxVisibilityDepth",
+          "optionValue": "24",
+          "observed": "24",
+          "matches": true
+        },
+        {
+          "group": "Rendering/SpeedTree",
+          "key": "FoliageDistanceScale",
+          "optionValue": "1.8",
+          "observed": "1.8",
+          "matches": true
+        },
+        {
+          "group": "Rendering/SpeedTree",
+          "key": "GrassDistanceScale",
+          "optionValue": "2.5",
+          "observed": "2.5",
+          "matches": true
+        },
+        {
+          "group": "Rendering/SpeedTree",
+          "key": "GrassRingSize",
+          "optionValue": "8388608",
+          "observed": "8388608",
+          "matches": true
+        },
+        {
+          "group": "Rendering/SpeedTree",
+          "key": "FoliageShadowDistanceScale",
+          "optionValue": "54.0",
+          "observed": "54",
+          "matches": true
+        }
+      ]
+    },
+    {
+      "id": "Virtual_GrassOptionVar",
+      "option": 4,
+      "displayName": "ultra+",
+      "entries": [
+        {
+          "group": "Rendering",
+          "key": "GrassDensity",
+          "optionValue": "6000.0",
+          "observed": "6000",
+          "matches": true
+        }
+      ]
+    },
+    {
+      "id": "Virtual_LevelOfDetailOptionVar",
+      "option": 4,
+      "displayName": "ultra+",
+      "entries": [
+        {
+          "group": "LevelOfDetail",
+          "key": "DecalsHideDistance",
+          "optionValue": "90",
+          "observed": "90",
+          "matches": true
+        },
+        {
+          "group": "Rendering",
+          "key": "MeshLODDistanceScale",
+          "optionValue": "1.5",
+          "observed": "1.5",
+          "matches": true
+        },
+        {
+          "group": "Rendering",
+          "key": "MeshRenderingDistanceScale",
+          "optionValue": "1.5",
+          "observed": "1.5",
+          "matches": true
+        }
+      ]
+    }
+  ],
+  "topLevelPresetComparisons": [
+    {
+      "id": "0",
+      "displayName": "low",
+      "expandedEntries": 57,
+      "persistedEntriesObserved": 39,
+      "persistedMatches": 5,
+      "entries": [
+        {
+          "group": "TextureStreaming",
+          "key": "MaxResidentMipMap",
+          "presetValue": "6",
+          "observed": null,
+          "persistedValueMatches": false
+        },
+        {
+          "group": "Rendering",
+          "key": "MaxTextureSize",
+          "presetValue": "1024",
+          "observed": null,
+          "persistedValueMatches": false
+        },
+        {
+          "group": "Rendering",
+          "key": "MaxAtlasTextureSize",
+          "presetValue": "2048",
+          "observed": "4096",
+          "persistedValueMatches": false
+        },
+        {
+          "group": "Rendering",
+          "key": "TextureDownscale",
+          "presetValue": "2",
+          "observed": null,
+          "persistedValueMatches": false
+        },
+        {
+          "group": "Rendering",
+          "key": "DetailTextureDownscale",
+          "presetValue": "2",
+          "observed": null,
+          "persistedValueMatches": false
+        },
+        {
+          "group": "Rendering",
+          "key": "AtlasTextureDownscale",
+          "presetValue": "2",
+          "observed": null,
+          "persistedValueMatches": false
+        },
+        {
+          "group": "Rendering",
+          "key": "TextureMemoryBudget",
+          "presetValue": "400",
+          "observed": null,
+          "persistedValueMatches": false
+        },
+        {
+          "group": "Rendering",
+          "key": "TextureMemoryGUIBudget",
+          "presetValue": "80",
+          "observed": null,
+          "persistedValueMatches": false
+        },
+        {
+          "group": "Rendering",
+          "key": "TextureTimeBudget",
+          "presetValue": "10",
+          "observed": null,
+          "persistedValueMatches": false
+        },
+        {
+          "group": "Rendering",
+          "key": "TextureInFlightBudget",
+          "presetValue": "500",
+          "observed": null,
+          "persistedValueMatches": false
+        },
+        {
+          "group": "Rendering",
+          "key": "MaxTextureAnizotropy",
+          "presetValue": "1",
+          "observed": "16",
+          "persistedValueMatches": false
+        },
+        {
+          "group": "Rendering",
+          "key": "TextureMipBias",
+          "presetValue": "0",
+          "observed": "-2",
+          "persistedValueMatches": false
+        },
+        {
+          "group": "Streaming/Textures",
+          "key": "CinematicModeMipBias",
+          "presetValue": "1",
+          "observed": null,
+          "persistedValueMatches": false
+        },
+        {
+          "group": "LevelOfDetail",
+          "key": "DecalsHideDistance",
+          "presetValue": "15",
+          "observed": "90",
+          "persistedValueMatches": false
+        },
+        {
+          "group": "Rendering",
+          "key": "MeshLODDistanceScale",
+          "presetValue": "1",
+          "observed": "1.5",
+          "persistedValueMatches": false
+        },
+        {
+          "group": "Rendering",
+          "key": "MeshRenderingDistanceScale",
+          "presetValue": "1.5",
+          "observed": "1.5",
+          "persistedValueMatches": true
+        },
+        {
+          "group": "Rendering",
+          "key": "GlobalOceanTesselationFactor",
+          "presetValue": "8",
+          "observed": "52",
+          "persistedValueMatches": false
+        },
+        {
+          "group": "Rendering",
+          "key": "UseDynamicWaterSimulation",
+          "presetValue": "false",
+          "observed": null,
+          "persistedValueMatches": false
+        },
+        {
+          "group": "Rendering",
+          "key": "TerrainErrorMetricMultiplier",
+          "presetValue": "30",
+          "observed": null,
+          "persistedValueMatches": false
+        },
+        {
+          "group": "Rendering",
+          "key": "TerrainScreenSpaceErrorThreshold",
+          "presetValue": "4.0",
+          "observed": "1.6",
+          "persistedValueMatches": false
+        },
+        {
+          "group": "Rendering",
+          "key": "TerrainScreenSpaceErrorThresholdFar",
+          "presetValue": "8.0",
+          "observed": "3.5",
+          "persistedValueMatches": false
+        },
+        {
+          "group": "Rendering",
+          "key": "CascadeShadowFadeTreshold",
+          "presetValue": "2.0",
+          "observed": "1",
+          "persistedValueMatches": false
+        },
+        {
+          "group": "Rendering",
+          "key": "CascadeShadowDistanceScale0",
+          "presetValue": "1.0",
+          "observed": "1.8",
+          "persistedValueMatches": false
+        },
+        {
+          "group": "Rendering",
+          "key": "CascadeShadowDistanceScale1",
+          "presetValue": "1.0",
+          "observed": "1.5",
+          "persistedValueMatches": false
+        },
+        {
+          "group": "Rendering",
+          "key": "CascadeShadowDistanceScale2",
+          "presetValue": "1.0",
+          "observed": "1.5",
+          "persistedValueMatches": false
+        },
+        {
+          "group": "Rendering",
+          "key": "CascadeShadowDistanceScale3",
+          "presetValue": "1.0",
+          "observed": "1.5",
+          "persistedValueMatches": false
+        },
+        {
+          "group": "Rendering",
+          "key": "CascadeShadowQuality",
+          "presetValue": "0",
+          "observed": "1",
+          "persistedValueMatches": false
+        },
+        {
+          "group": "Rendering",
+          "key": "CascadeShadowmapSize",
+          "presetValue": "1024",
+          "observed": "4096",
+          "persistedValueMatches": false
+        },
+        {
+          "group": "Rendering",
+          "key": "MaxCascadeCount",
+          "presetValue": "3",
+          "observed": null,
+          "persistedValueMatches": false
+        },
+        {
+          "group": "Rendering",
+          "key": "MaxTerrainShadowAtlasCount",
+          "presetValue": "2",
+          "observed": "4",
+          "persistedValueMatches": false
+        },
+        {
+          "group": "Rendering",
+          "key": "MaxCubeShadowSize",
+          "presetValue": "256",
+          "observed": null,
+          "persistedValueMatches": false
+        },
+        {
+          "group": "Rendering",
+          "key": "MaxSpotShadowSize",
+          "presetValue": "256",
+          "observed": null,
+          "persistedValueMatches": false
+        },
+        {
+          "group": "Rendering",
+          "key": "HairWorksLevel",
+          "presetValue": "0",
+          "observed": "0",
+          "persistedValueMatches": true
+        },
+        {
+          "group": "Rendering",
+          "key": "HairWorksAALevel",
+          "presetValue": "0",
+          "observed": "8",
+          "persistedValueMatches": false
+        },
+        {
+          "group": "Rendering",
+          "key": "HairWorksGlobalStrandSmoothness",
+          "presetValue": "2",
+          "observed": null,
+          "persistedValueMatches": false
+        },
+        {
+          "group": "Rendering",
+          "key": "HairWorkstGlobalDensityLimit",
+          "presetValue": "0.35",
+          "observed": "2",
+          "persistedValueMatches": false
+        },
+        {
+          "group": "Rendering",
+          "key": "HairWorksGlobalDensityQuality",
+          "presetValue": "0.75",
+          "observed": "1",
+          "persistedValueMatches": false
+        },
+        {
+          "group": "Rendering",
+          "key": "HairWorksGlobalDetailLODFactor",
+          "presetValue": "0.65",
+          "observed": "1",
+          "persistedValueMatches": false
+        },
+        {
+          "group": "Rendering",
+          "key": "HairWorksGlobalWidthLimit",
+          "presetValue": "2.25",
+          "observed": "5",
+          "persistedValueMatches": false
+        },
+        {
+          "group": "Rendering",
+          "key": "GrassDensity",
+          "presetValue": "1400.0",
+          "observed": "6000",
+          "persistedValueMatches": false
+        },
+        {
+          "group": "Foliage",
+          "key": "MaxVisibilityDepth",
+          "presetValue": "4",
+          "observed": "24",
+          "persistedValueMatches": false
+        },
+        {
+          "group": "Rendering/SpeedTree",
+          "key": "FoliageDistanceScale",
+          "presetValue": "1",
+          "observed": "1.8",
+          "persistedValueMatches": false
+        },
+        {
+          "group": "Rendering/SpeedTree",
+          "key": "GrassDistanceScale",
+          "presetValue": "1",
+          "observed": "2.5",
+          "persistedValueMatches": false
+        },
+        {
+          "group": "Rendering/SpeedTree",
+          "key": "GrassRingSize",
+          "presetValue": "2097152",
+          "observed": "8388608",
+          "persistedValueMatches": false
+        },
+        {
+          "group": "Rendering/SpeedTree",
+          "key": "FoliageShadowDistanceScale",
+          "presetValue": "8.0",
+          "observed": "54",
+          "persistedValueMatches": false
+        },
+        {
+          "group": "Gameplay/EntityPool",
+          "key": "SpawnedLimit",
+          "presetValue": "75",
+          "observed": "160",
+          "persistedValueMatches": false
+        },
+        {
+          "group": "Rendering/RT",
+          "key": "EnableRT",
+          "presetValue": "false",
+          "observed": "true",
+          "persistedValueMatches": false
+        },
+        {
+          "group": "Rendering/RT",
+          "key": "RTGIPreset",
+          "presetValue": "false",
+          "observed": "true",
+          "persistedValueMatches": false
+        },
+        {
+          "group": "Rendering/RT",
+          "key": "EnableRtRadiance",
+          "presetValue": "false",
+          "observed": "true",
+          "persistedValueMatches": false
+        },
+        {
+          "group": "Rendering/RT",
+          "key": "Shadows",
+          "presetValue": "0",
+          "observed": "2",
+          "persistedValueMatches": false
+        },
+        {
+          "group": "Rendering/RT",
+          "key": "RTAOEnabled",
+          "presetValue": "false",
+          "observed": "true",
+          "persistedValueMatches": false
+        },
+        {
+          "group": "Rendering/RT/PathTracer",
+          "key": "PTHairQualityMode",
+          "presetValue": "0",
+          "observed": "0",
+          "persistedValueMatches": true
+        },
+        {
+          "group": "Rendering",
+          "key": "Virtual_SSREnabled",
+          "presetValue": "false",
+          "observed": null,
+          "persistedValueMatches": false
+        },
+        {
+          "group": "PostProcess",
+          "key": "SSAOEnabled",
+          "presetValue": "3",
+          "observed": "0",
+          "persistedValueMatches": false
+        },
+        {
+          "group": "PostProcess",
+          "key": "GTAOQuality",
+          "presetValue": "0",
+          "observed": null,
+          "persistedValueMatches": false
+        },
+        {
+          "group": "Rendering/Shadows",
+          "key": "ScreenShadows",
+          "presetValue": "true",
+          "observed": "true",
+          "persistedValueMatches": true
+        },
+        {
+          "group": "PostProcess",
+          "key": "SharpenAmount",
+          "presetValue": "0",
+          "observed": "0",
+          "persistedValueMatches": true
+        }
+      ]
+    },
+    {
+      "id": "1",
+      "displayName": "medium",
+      "expandedEntries": 57,
+      "persistedEntriesObserved": 39,
+      "persistedMatches": 5,
+      "entries": [
+        {
+          "group": "TextureStreaming",
+          "key": "MaxResidentMipMap",
+          "presetValue": "6",
+          "observed": null,
+          "persistedValueMatches": false
+        },
+        {
+          "group": "Rendering",
+          "key": "MaxTextureSize",
+          "presetValue": "2048",
+          "observed": null,
+          "persistedValueMatches": false
+        },
+        {
+          "group": "Rendering",
+          "key": "MaxAtlasTextureSize",
+          "presetValue": "2048",
+          "observed": "4096",
+          "persistedValueMatches": false
+        },
+        {
+          "group": "Rendering",
+          "key": "TextureDownscale",
+          "presetValue": "1",
+          "observed": null,
+          "persistedValueMatches": false
+        },
+        {
+          "group": "Rendering",
+          "key": "DetailTextureDownscale",
+          "presetValue": "1",
+          "observed": null,
+          "persistedValueMatches": false
+        },
+        {
+          "group": "Rendering",
+          "key": "AtlasTextureDownscale",
+          "presetValue": "1",
+          "observed": null,
+          "persistedValueMatches": false
+        },
+        {
+          "group": "Rendering",
+          "key": "TextureMemoryBudget",
+          "presetValue": "600",
+          "observed": null,
+          "persistedValueMatches": false
+        },
+        {
+          "group": "Rendering",
+          "key": "TextureMemoryGUIBudget",
+          "presetValue": "80",
+          "observed": null,
+          "persistedValueMatches": false
+        },
+        {
+          "group": "Rendering",
+          "key": "TextureTimeBudget",
+          "presetValue": "10",
+          "observed": null,
+          "persistedValueMatches": false
+        },
+        {
+          "group": "Rendering",
+          "key": "TextureInFlightBudget",
+          "presetValue": "500",
+          "observed": null,
+          "persistedValueMatches": false
+        },
+        {
+          "group": "Rendering",
+          "key": "MaxTextureAnizotropy",
+          "presetValue": "4",
+          "observed": "16",
+          "persistedValueMatches": false
+        },
+        {
+          "group": "Rendering",
+          "key": "TextureMipBias",
+          "presetValue": "0",
+          "observed": "-2",
+          "persistedValueMatches": false
+        },
+        {
+          "group": "Streaming/Textures",
+          "key": "CinematicModeMipBias",
+          "presetValue": "1",
+          "observed": null,
+          "persistedValueMatches": false
+        },
+        {
+          "group": "LevelOfDetail",
+          "key": "DecalsHideDistance",
+          "presetValue": "30",
+          "observed": "90",
+          "persistedValueMatches": false
+        },
+        {
+          "group": "Rendering",
+          "key": "MeshLODDistanceScale",
+          "presetValue": "1",
+          "observed": "1.5",
+          "persistedValueMatches": false
+        },
+        {
+          "group": "Rendering",
+          "key": "MeshRenderingDistanceScale",
+          "presetValue": "1.5",
+          "observed": "1.5",
+          "persistedValueMatches": true
+        },
+        {
+          "group": "Rendering",
+          "key": "GlobalOceanTesselationFactor",
+          "presetValue": "16",
+          "observed": "52",
+          "persistedValueMatches": false
+        },
+        {
+          "group": "Rendering",
+          "key": "UseDynamicWaterSimulation",
+          "presetValue": "false",
+          "observed": null,
+          "persistedValueMatches": false
+        },
+        {
+          "group": "Rendering",
+          "key": "TerrainErrorMetricMultiplier",
+          "presetValue": "20",
+          "observed": null,
+          "persistedValueMatches": false
+        },
+        {
+          "group": "Rendering",
+          "key": "TerrainScreenSpaceErrorThreshold",
+          "presetValue": "3.0",
+          "observed": "1.6",
+          "persistedValueMatches": false
+        },
+        {
+          "group": "Rendering",
+          "key": "TerrainScreenSpaceErrorThresholdFar",
+          "presetValue": "7.0",
+          "observed": "3.5",
+          "persistedValueMatches": false
+        },
+        {
+          "group": "Rendering",
+          "key": "CascadeShadowFadeTreshold",
+          "presetValue": "1.5",
+          "observed": "1",
+          "persistedValueMatches": false
+        },
+        {
+          "group": "Rendering",
+          "key": "CascadeShadowDistanceScale0",
+          "presetValue": "1.0",
+          "observed": "1.8",
+          "persistedValueMatches": false
+        },
+        {
+          "group": "Rendering",
+          "key": "CascadeShadowDistanceScale1",
+          "presetValue": "1.0",
+          "observed": "1.5",
+          "persistedValueMatches": false
+        },
+        {
+          "group": "Rendering",
+          "key": "CascadeShadowDistanceScale2",
+          "presetValue": "1.0",
+          "observed": "1.5",
+          "persistedValueMatches": false
+        },
+        {
+          "group": "Rendering",
+          "key": "CascadeShadowDistanceScale3",
+          "presetValue": "1.0",
+          "observed": "1.5",
+          "persistedValueMatches": false
+        },
+        {
+          "group": "Rendering",
+          "key": "CascadeShadowQuality",
+          "presetValue": "0",
+          "observed": "1",
+          "persistedValueMatches": false
+        },
+        {
+          "group": "Rendering",
+          "key": "CascadeShadowmapSize",
+          "presetValue": "1024",
+          "observed": "4096",
+          "persistedValueMatches": false
+        },
+        {
+          "group": "Rendering",
+          "key": "MaxCascadeCount",
+          "presetValue": "4",
+          "observed": null,
+          "persistedValueMatches": false
+        },
+        {
+          "group": "Rendering",
+          "key": "MaxTerrainShadowAtlasCount",
+          "presetValue": "3",
+          "observed": "4",
+          "persistedValueMatches": false
+        },
+        {
+          "group": "Rendering",
+          "key": "MaxCubeShadowSize",
+          "presetValue": "512",
+          "observed": null,
+          "persistedValueMatches": false
+        },
+        {
+          "group": "Rendering",
+          "key": "MaxSpotShadowSize",
+          "presetValue": "512",
+          "observed": null,
+          "persistedValueMatches": false
+        },
+        {
+          "group": "Rendering",
+          "key": "HairWorksLevel",
+          "presetValue": "0",
+          "observed": "0",
+          "persistedValueMatches": true
+        },
+        {
+          "group": "Rendering",
+          "key": "HairWorksAALevel",
+          "presetValue": "0",
+          "observed": "8",
+          "persistedValueMatches": false
+        },
+        {
+          "group": "Rendering",
+          "key": "HairWorksGlobalStrandSmoothness",
+          "presetValue": "2",
+          "observed": null,
+          "persistedValueMatches": false
+        },
+        {
+          "group": "Rendering",
+          "key": "HairWorkstGlobalDensityLimit",
+          "presetValue": "0.35",
+          "observed": "2",
+          "persistedValueMatches": false
+        },
+        {
+          "group": "Rendering",
+          "key": "HairWorksGlobalDensityQuality",
+          "presetValue": "0.75",
+          "observed": "1",
+          "persistedValueMatches": false
+        },
+        {
+          "group": "Rendering",
+          "key": "HairWorksGlobalDetailLODFactor",
+          "presetValue": "0.65",
+          "observed": "1",
+          "persistedValueMatches": false
+        },
+        {
+          "group": "Rendering",
+          "key": "HairWorksGlobalWidthLimit",
+          "presetValue": "2.25",
+          "observed": "5",
+          "persistedValueMatches": false
+        },
+        {
+          "group": "Rendering",
+          "key": "GrassDensity",
+          "presetValue": "2400.0",
+          "observed": "6000",
+          "persistedValueMatches": false
+        },
+        {
+          "group": "Foliage",
+          "key": "MaxVisibilityDepth",
+          "presetValue": "8",
+          "observed": "24",
+          "persistedValueMatches": false
+        },
+        {
+          "group": "Rendering/SpeedTree",
+          "key": "FoliageDistanceScale",
+          "presetValue": "1.2",
+          "observed": "1.8",
+          "persistedValueMatches": false
+        },
+        {
+          "group": "Rendering/SpeedTree",
+          "key": "GrassDistanceScale",
+          "presetValue": "1.5",
+          "observed": "2.5",
+          "persistedValueMatches": false
+        },
+        {
+          "group": "Rendering/SpeedTree",
+          "key": "GrassRingSize",
+          "presetValue": "3145728",
+          "observed": "8388608",
+          "persistedValueMatches": false
+        },
+        {
+          "group": "Rendering/SpeedTree",
+          "key": "FoliageShadowDistanceScale",
+          "presetValue": "12.0",
+          "observed": "54",
+          "persistedValueMatches": false
+        },
+        {
+          "group": "Gameplay/EntityPool",
+          "key": "SpawnedLimit",
+          "presetValue": "100",
+          "observed": "160",
+          "persistedValueMatches": false
+        },
+        {
+          "group": "Rendering/RT",
+          "key": "EnableRT",
+          "presetValue": "false",
+          "observed": "true",
+          "persistedValueMatches": false
+        },
+        {
+          "group": "Rendering/RT",
+          "key": "RTGIPreset",
+          "presetValue": "false",
+          "observed": "true",
+          "persistedValueMatches": false
+        },
+        {
+          "group": "Rendering/RT",
+          "key": "EnableRtRadiance",
+          "presetValue": "false",
+          "observed": "true",
+          "persistedValueMatches": false
+        },
+        {
+          "group": "Rendering/RT",
+          "key": "Shadows",
+          "presetValue": "0",
+          "observed": "2",
+          "persistedValueMatches": false
+        },
+        {
+          "group": "Rendering/RT",
+          "key": "RTAOEnabled",
+          "presetValue": "false",
+          "observed": "true",
+          "persistedValueMatches": false
+        },
+        {
+          "group": "Rendering/RT/PathTracer",
+          "key": "PTHairQualityMode",
+          "presetValue": "0",
+          "observed": "0",
+          "persistedValueMatches": true
+        },
+        {
+          "group": "Rendering",
+          "key": "Virtual_SSREnabled",
+          "presetValue": "false",
+          "observed": null,
+          "persistedValueMatches": false
+        },
+        {
+          "group": "PostProcess",
+          "key": "SSAOEnabled",
+          "presetValue": "3",
+          "observed": "0",
+          "persistedValueMatches": false
+        },
+        {
+          "group": "PostProcess",
+          "key": "GTAOQuality",
+          "presetValue": "1",
+          "observed": null,
+          "persistedValueMatches": false
+        },
+        {
+          "group": "Rendering/Shadows",
+          "key": "ScreenShadows",
+          "presetValue": "true",
+          "observed": "true",
+          "persistedValueMatches": true
+        },
+        {
+          "group": "PostProcess",
+          "key": "SharpenAmount",
+          "presetValue": "0",
+          "observed": "0",
+          "persistedValueMatches": true
+        }
+      ]
+    },
+    {
+      "id": "2",
+      "displayName": "high",
+      "expandedEntries": 57,
+      "persistedEntriesObserved": 39,
+      "persistedMatches": 12,
+      "entries": [
+        {
+          "group": "TextureStreaming",
+          "key": "MaxResidentMipMap",
+          "presetValue": "6",
+          "observed": null,
+          "persistedValueMatches": false
+        },
+        {
+          "group": "Rendering",
+          "key": "MaxTextureSize",
+          "presetValue": "2048",
+          "observed": null,
+          "persistedValueMatches": false
+        },
+        {
+          "group": "Rendering",
+          "key": "MaxAtlasTextureSize",
+          "presetValue": "2048",
+          "observed": "4096",
+          "persistedValueMatches": false
+        },
+        {
+          "group": "Rendering",
+          "key": "TextureDownscale",
+          "presetValue": "0",
+          "observed": null,
+          "persistedValueMatches": false
+        },
+        {
+          "group": "Rendering",
+          "key": "DetailTextureDownscale",
+          "presetValue": "0",
+          "observed": null,
+          "persistedValueMatches": false
+        },
+        {
+          "group": "Rendering",
+          "key": "AtlasTextureDownscale",
+          "presetValue": "0",
+          "observed": null,
+          "persistedValueMatches": false
+        },
+        {
+          "group": "Rendering",
+          "key": "TextureMemoryBudget",
+          "presetValue": "800",
+          "observed": null,
+          "persistedValueMatches": false
+        },
+        {
+          "group": "Rendering",
+          "key": "TextureMemoryGUIBudget",
+          "presetValue": "80",
+          "observed": null,
+          "persistedValueMatches": false
+        },
+        {
+          "group": "Rendering",
+          "key": "TextureTimeBudget",
+          "presetValue": "10",
+          "observed": null,
+          "persistedValueMatches": false
+        },
+        {
+          "group": "Rendering",
+          "key": "TextureInFlightBudget",
+          "presetValue": "500",
+          "observed": null,
+          "persistedValueMatches": false
+        },
+        {
+          "group": "Rendering",
+          "key": "MaxTextureAnizotropy",
+          "presetValue": "8",
+          "observed": "16",
+          "persistedValueMatches": false
+        },
+        {
+          "group": "Rendering",
+          "key": "TextureMipBias",
+          "presetValue": "-0.4",
+          "observed": "-2",
+          "persistedValueMatches": false
+        },
+        {
+          "group": "Streaming/Textures",
+          "key": "CinematicModeMipBias",
+          "presetValue": "1",
+          "observed": null,
+          "persistedValueMatches": false
+        },
+        {
+          "group": "LevelOfDetail",
+          "key": "DecalsHideDistance",
+          "presetValue": "40",
+          "observed": "90",
+          "persistedValueMatches": false
+        },
+        {
+          "group": "Rendering",
+          "key": "MeshLODDistanceScale",
+          "presetValue": "1.2",
+          "observed": "1.5",
+          "persistedValueMatches": false
+        },
+        {
+          "group": "Rendering",
+          "key": "MeshRenderingDistanceScale",
+          "presetValue": "1.5",
+          "observed": "1.5",
+          "persistedValueMatches": true
+        },
+        {
+          "group": "Rendering",
+          "key": "GlobalOceanTesselationFactor",
+          "presetValue": "32",
+          "observed": "52",
+          "persistedValueMatches": false
+        },
+        {
+          "group": "Rendering",
+          "key": "UseDynamicWaterSimulation",
+          "presetValue": "true",
+          "observed": null,
+          "persistedValueMatches": false
+        },
+        {
+          "group": "Rendering",
+          "key": "TerrainErrorMetricMultiplier",
+          "presetValue": "10",
+          "observed": null,
+          "persistedValueMatches": false
+        },
+        {
+          "group": "Rendering",
+          "key": "TerrainScreenSpaceErrorThreshold",
+          "presetValue": "2.0",
+          "observed": "1.6",
+          "persistedValueMatches": false
+        },
+        {
+          "group": "Rendering",
+          "key": "TerrainScreenSpaceErrorThresholdFar",
+          "presetValue": "5.0",
+          "observed": "3.5",
+          "persistedValueMatches": false
+        },
+        {
+          "group": "Rendering",
+          "key": "CascadeShadowFadeTreshold",
+          "presetValue": "1.0",
+          "observed": "1",
+          "persistedValueMatches": true
+        },
+        {
+          "group": "Rendering",
+          "key": "CascadeShadowDistanceScale0",
+          "presetValue": "1.0",
+          "observed": "1.8",
+          "persistedValueMatches": false
+        },
+        {
+          "group": "Rendering",
+          "key": "CascadeShadowDistanceScale1",
+          "presetValue": "1.0",
+          "observed": "1.5",
+          "persistedValueMatches": false
+        },
+        {
+          "group": "Rendering",
+          "key": "CascadeShadowDistanceScale2",
+          "presetValue": "1.2",
+          "observed": "1.5",
+          "persistedValueMatches": false
+        },
+        {
+          "group": "Rendering",
+          "key": "CascadeShadowDistanceScale3",
+          "presetValue": "1.2",
+          "observed": "1.5",
+          "persistedValueMatches": false
+        },
+        {
+          "group": "Rendering",
+          "key": "CascadeShadowQuality",
+          "presetValue": "1",
+          "observed": "1",
+          "persistedValueMatches": true
+        },
+        {
+          "group": "Rendering",
+          "key": "CascadeShadowmapSize",
+          "presetValue": "2048",
+          "observed": "4096",
+          "persistedValueMatches": false
+        },
+        {
+          "group": "Rendering",
+          "key": "MaxCascadeCount",
+          "presetValue": "4",
+          "observed": null,
+          "persistedValueMatches": false
+        },
+        {
+          "group": "Rendering",
+          "key": "MaxTerrainShadowAtlasCount",
+          "presetValue": "4",
+          "observed": "4",
+          "persistedValueMatches": true
+        },
+        {
+          "group": "Rendering",
+          "key": "MaxCubeShadowSize",
+          "presetValue": "512",
+          "observed": null,
+          "persistedValueMatches": false
+        },
+        {
+          "group": "Rendering",
+          "key": "MaxSpotShadowSize",
+          "presetValue": "512",
+          "observed": null,
+          "persistedValueMatches": false
+        },
+        {
+          "group": "Rendering",
+          "key": "HairWorksLevel",
+          "presetValue": "0",
+          "observed": "0",
+          "persistedValueMatches": true
+        },
+        {
+          "group": "Rendering",
+          "key": "HairWorksAALevel",
+          "presetValue": "4",
+          "observed": "8",
+          "persistedValueMatches": false
+        },
+        {
+          "group": "Rendering",
+          "key": "HairWorksGlobalStrandSmoothness",
+          "presetValue": "3",
+          "observed": null,
+          "persistedValueMatches": false
+        },
+        {
+          "group": "Rendering",
+          "key": "HairWorkstGlobalDensityLimit",
+          "presetValue": "2.0",
+          "observed": "2",
+          "persistedValueMatches": true
+        },
+        {
+          "group": "Rendering",
+          "key": "HairWorksGlobalDensityQuality",
+          "presetValue": "1.0",
+          "observed": "1",
+          "persistedValueMatches": true
+        },
+        {
+          "group": "Rendering",
+          "key": "HairWorksGlobalDetailLODFactor",
+          "presetValue": "1.0",
+          "observed": "1",
+          "persistedValueMatches": true
+        },
+        {
+          "group": "Rendering",
+          "key": "HairWorksGlobalWidthLimit",
+          "presetValue": "5.0",
+          "observed": "5",
+          "persistedValueMatches": true
+        },
+        {
+          "group": "Rendering",
+          "key": "GrassDensity",
+          "presetValue": "3500.0",
+          "observed": "6000",
+          "persistedValueMatches": false
+        },
+        {
+          "group": "Foliage",
+          "key": "MaxVisibilityDepth",
+          "presetValue": "12",
+          "observed": "24",
+          "persistedValueMatches": false
+        },
+        {
+          "group": "Rendering/SpeedTree",
+          "key": "FoliageDistanceScale",
+          "presetValue": "1.5",
+          "observed": "1.8",
+          "persistedValueMatches": false
+        },
+        {
+          "group": "Rendering/SpeedTree",
+          "key": "GrassDistanceScale",
+          "presetValue": "2",
+          "observed": "2.5",
+          "persistedValueMatches": false
+        },
+        {
+          "group": "Rendering/SpeedTree",
+          "key": "GrassRingSize",
+          "presetValue": "6291456",
+          "observed": "8388608",
+          "persistedValueMatches": false
+        },
+        {
+          "group": "Rendering/SpeedTree",
+          "key": "FoliageShadowDistanceScale",
+          "presetValue": "16.0",
+          "observed": "54",
+          "persistedValueMatches": false
+        },
+        {
+          "group": "Gameplay/EntityPool",
+          "key": "SpawnedLimit",
+          "presetValue": "130",
+          "observed": "160",
+          "persistedValueMatches": false
+        },
+        {
+          "group": "Rendering/RT",
+          "key": "EnableRT",
+          "presetValue": "false",
+          "observed": "true",
+          "persistedValueMatches": false
+        },
+        {
+          "group": "Rendering/RT",
+          "key": "RTGIPreset",
+          "presetValue": "false",
+          "observed": "true",
+          "persistedValueMatches": false
+        },
+        {
+          "group": "Rendering/RT",
+          "key": "EnableRtRadiance",
+          "presetValue": "false",
+          "observed": "true",
+          "persistedValueMatches": false
+        },
+        {
+          "group": "Rendering/RT",
+          "key": "Shadows",
+          "presetValue": "0",
+          "observed": "2",
+          "persistedValueMatches": false
+        },
+        {
+          "group": "Rendering/RT",
+          "key": "RTAOEnabled",
+          "presetValue": "false",
+          "observed": "true",
+          "persistedValueMatches": false
+        },
+        {
+          "group": "Rendering/RT/PathTracer",
+          "key": "PTHairQualityMode",
+          "presetValue": "0",
+          "observed": "0",
+          "persistedValueMatches": true
+        },
+        {
+          "group": "Rendering",
+          "key": "Virtual_SSREnabled",
+          "presetValue": "true",
+          "observed": null,
+          "persistedValueMatches": false
+        },
+        {
+          "group": "PostProcess",
+          "key": "SSAOEnabled",
+          "presetValue": "3",
+          "observed": "0",
+          "persistedValueMatches": false
+        },
+        {
+          "group": "PostProcess",
+          "key": "GTAOQuality",
+          "presetValue": "2",
+          "observed": null,
+          "persistedValueMatches": false
+        },
+        {
+          "group": "Rendering/Shadows",
+          "key": "ScreenShadows",
+          "presetValue": "true",
+          "observed": "true",
+          "persistedValueMatches": true
+        },
+        {
+          "group": "PostProcess",
+          "key": "SharpenAmount",
+          "presetValue": "0",
+          "observed": "0",
+          "persistedValueMatches": true
+        }
+      ]
+    },
+    {
+      "id": "3",
+      "displayName": "uber",
+      "expandedEntries": 58,
+      "persistedEntriesObserved": 39,
+      "persistedMatches": 22,
+      "entries": [
+        {
+          "group": "TextureStreaming",
+          "key": "MaxResidentMipMap",
+          "presetValue": "6",
+          "observed": null,
+          "persistedValueMatches": false
+        },
+        {
+          "group": "Rendering",
+          "key": "MaxTextureSize",
+          "presetValue": "4096",
+          "observed": null,
+          "persistedValueMatches": false
+        },
+        {
+          "group": "Rendering",
+          "key": "MaxAtlasTextureSize",
+          "presetValue": "4096",
+          "observed": "4096",
+          "persistedValueMatches": true
+        },
+        {
+          "group": "Rendering",
+          "key": "TextureDownscale",
+          "presetValue": "0",
+          "observed": null,
+          "persistedValueMatches": false
+        },
+        {
+          "group": "Rendering",
+          "key": "DetailTextureDownscale",
+          "presetValue": "0",
+          "observed": null,
+          "persistedValueMatches": false
+        },
+        {
+          "group": "Rendering",
+          "key": "AtlasTextureDownscale",
+          "presetValue": "0",
+          "observed": null,
+          "persistedValueMatches": false
+        },
+        {
+          "group": "Rendering",
+          "key": "TextureMemoryBudget",
+          "presetValue": "1200",
+          "observed": null,
+          "persistedValueMatches": false
+        },
+        {
+          "group": "Rendering",
+          "key": "TextureMemoryGUIBudget",
+          "presetValue": "80",
+          "observed": null,
+          "persistedValueMatches": false
+        },
+        {
+          "group": "Rendering",
+          "key": "TextureTimeBudget",
+          "presetValue": "10",
+          "observed": null,
+          "persistedValueMatches": false
+        },
+        {
+          "group": "Rendering",
+          "key": "TextureInFlightBudget",
+          "presetValue": "500",
+          "observed": null,
+          "persistedValueMatches": false
+        },
+        {
+          "group": "Rendering",
+          "key": "MaxTextureAnizotropy",
+          "presetValue": "16",
+          "observed": "16",
+          "persistedValueMatches": true
+        },
+        {
+          "group": "Rendering",
+          "key": "TextureMipBias",
+          "presetValue": "-1.0",
+          "observed": "-2",
+          "persistedValueMatches": false
+        },
+        {
+          "group": "Streaming/Textures",
+          "key": "CinematicModeMipBias",
+          "presetValue": "1",
+          "observed": null,
+          "persistedValueMatches": false
+        },
+        {
+          "group": "LevelOfDetail",
+          "key": "DecalsHideDistance",
+          "presetValue": "80",
+          "observed": "90",
+          "persistedValueMatches": false
+        },
+        {
+          "group": "Rendering",
+          "key": "MeshLODDistanceScale",
+          "presetValue": "1.3",
+          "observed": "1.5",
+          "persistedValueMatches": false
+        },
+        {
+          "group": "Rendering",
+          "key": "MeshRenderingDistanceScale",
+          "presetValue": "1.5",
+          "observed": "1.5",
+          "persistedValueMatches": true
+        },
+        {
+          "group": "Rendering",
+          "key": "GlobalOceanTesselationFactor",
+          "presetValue": "48",
+          "observed": "52",
+          "persistedValueMatches": false
+        },
+        {
+          "group": "Rendering",
+          "key": "UseDynamicWaterSimulation",
+          "presetValue": "true",
+          "observed": null,
+          "persistedValueMatches": false
+        },
+        {
+          "group": "Rendering",
+          "key": "TerrainErrorMetricMultiplier",
+          "presetValue": "6",
+          "observed": null,
+          "persistedValueMatches": false
+        },
+        {
+          "group": "Rendering",
+          "key": "TerrainScreenSpaceErrorThreshold",
+          "presetValue": "1.6",
+          "observed": "1.6",
+          "persistedValueMatches": true
+        },
+        {
+          "group": "Rendering",
+          "key": "TerrainScreenSpaceErrorThresholdFar",
+          "presetValue": "3.5",
+          "observed": "3.5",
+          "persistedValueMatches": true
+        },
+        {
+          "group": "Rendering",
+          "key": "CascadeShadowFadeTreshold",
+          "presetValue": "1.0",
+          "observed": "1",
+          "persistedValueMatches": true
+        },
+        {
+          "group": "Rendering",
+          "key": "CascadeShadowDistanceScale0",
+          "presetValue": "1.0",
+          "observed": "1.8",
+          "persistedValueMatches": false
+        },
+        {
+          "group": "Rendering",
+          "key": "CascadeShadowDistanceScale1",
+          "presetValue": "1.0",
+          "observed": "1.5",
+          "persistedValueMatches": false
+        },
+        {
+          "group": "Rendering",
+          "key": "CascadeShadowDistanceScale2",
+          "presetValue": "1.5",
+          "observed": "1.5",
+          "persistedValueMatches": true
+        },
+        {
+          "group": "Rendering",
+          "key": "CascadeShadowDistanceScale3",
+          "presetValue": "1.5",
+          "observed": "1.5",
+          "persistedValueMatches": true
+        },
+        {
+          "group": "Rendering",
+          "key": "CascadeShadowQuality",
+          "presetValue": "1",
+          "observed": "1",
+          "persistedValueMatches": true
+        },
+        {
+          "group": "Rendering",
+          "key": "CascadeShadowmapSize",
+          "presetValue": "3072",
+          "observed": "4096",
+          "persistedValueMatches": false
+        },
+        {
+          "group": "Rendering",
+          "key": "MaxCascadeCount",
+          "presetValue": "4",
+          "observed": null,
+          "persistedValueMatches": false
+        },
+        {
+          "group": "Rendering",
+          "key": "MaxTerrainShadowAtlasCount",
+          "presetValue": "4",
+          "observed": "4",
+          "persistedValueMatches": true
+        },
+        {
+          "group": "Rendering",
+          "key": "MaxCubeShadowSize",
+          "presetValue": "512",
+          "observed": null,
+          "persistedValueMatches": false
+        },
+        {
+          "group": "Rendering",
+          "key": "MaxSpotShadowSize",
+          "presetValue": "512",
+          "observed": null,
+          "persistedValueMatches": false
+        },
+        {
+          "group": "Rendering",
+          "key": "HairWorksLevel",
+          "presetValue": "0",
+          "observed": "0",
+          "persistedValueMatches": true
+        },
+        {
+          "group": "Rendering",
+          "key": "HairWorksAALevel",
+          "presetValue": "4",
+          "observed": "8",
+          "persistedValueMatches": false
+        },
+        {
+          "group": "Rendering",
+          "key": "HairWorksGlobalStrandSmoothness",
+          "presetValue": "3",
+          "observed": null,
+          "persistedValueMatches": false
+        },
+        {
+          "group": "Rendering",
+          "key": "HairWorkstGlobalDensityLimit",
+          "presetValue": "2.0",
+          "observed": "2",
+          "persistedValueMatches": true
+        },
+        {
+          "group": "Rendering",
+          "key": "HairWorksGlobalDensityQuality",
+          "presetValue": "1.0",
+          "observed": "1",
+          "persistedValueMatches": true
+        },
+        {
+          "group": "Rendering",
+          "key": "HairWorksGlobalDetailLODFactor",
+          "presetValue": "1.0",
+          "observed": "1",
+          "persistedValueMatches": true
+        },
+        {
+          "group": "Rendering",
+          "key": "HairWorksGlobalWidthLimit",
+          "presetValue": "5.0",
+          "observed": "5",
+          "persistedValueMatches": true
+        },
+        {
+          "group": "Rendering",
+          "key": "GrassDensity",
+          "presetValue": "4750.0",
+          "observed": "6000",
+          "persistedValueMatches": false
+        },
+        {
+          "group": "Foliage",
+          "key": "MaxVisibilityDepth",
+          "presetValue": "24",
+          "observed": "24",
+          "persistedValueMatches": true
+        },
+        {
+          "group": "Rendering/SpeedTree",
+          "key": "FoliageDistanceScale",
+          "presetValue": "1.8",
+          "observed": "1.8",
+          "persistedValueMatches": true
+        },
+        {
+          "group": "Rendering/SpeedTree",
+          "key": "GrassDistanceScale",
+          "presetValue": "2.5",
+          "observed": "2.5",
+          "persistedValueMatches": true
+        },
+        {
+          "group": "Rendering/SpeedTree",
+          "key": "GrassRingSize",
+          "presetValue": "8388608",
+          "observed": "8388608",
+          "persistedValueMatches": true
+        },
+        {
+          "group": "Rendering/SpeedTree",
+          "key": "FoliageShadowDistanceScale",
+          "presetValue": "48.0",
+          "observed": "54",
+          "persistedValueMatches": false
+        },
+        {
+          "group": "Gameplay/EntityPool",
+          "key": "SpawnedLimit",
+          "presetValue": "150",
+          "observed": "160",
+          "persistedValueMatches": false
+        },
+        {
+          "group": "Rendering/RT",
+          "key": "EnableRT",
+          "presetValue": "false",
+          "observed": "true",
+          "persistedValueMatches": false
+        },
+        {
+          "group": "Rendering/RT",
+          "key": "RTGIPreset",
+          "presetValue": "false",
+          "observed": "true",
+          "persistedValueMatches": false
+        },
+        {
+          "group": "Rendering/RT",
+          "key": "EnableRtRadiance",
+          "presetValue": "false",
+          "observed": "true",
+          "persistedValueMatches": false
+        },
+        {
+          "group": "Rendering/RT",
+          "key": "Shadows",
+          "presetValue": "0",
+          "observed": "2",
+          "persistedValueMatches": false
+        },
+        {
+          "group": "Rendering/RT",
+          "key": "LocalShadowsAllLightsCastShadows",
+          "presetValue": "false",
+          "observed": null,
+          "persistedValueMatches": false
+        },
+        {
+          "group": "Rendering/RT",
+          "key": "RTAOEnabled",
+          "presetValue": "false",
+          "observed": "true",
+          "persistedValueMatches": false
+        },
+        {
+          "group": "Rendering/RT/PathTracer",
+          "key": "PTHairQualityMode",
+          "presetValue": "0",
+          "observed": "0",
+          "persistedValueMatches": true
+        },
+        {
+          "group": "Rendering",
+          "key": "Virtual_SSREnabled",
+          "presetValue": "true",
+          "observed": null,
+          "persistedValueMatches": false
+        },
+        {
+          "group": "PostProcess",
+          "key": "SSAOEnabled",
+          "presetValue": "3",
+          "observed": "0",
+          "persistedValueMatches": false
+        },
+        {
+          "group": "PostProcess",
+          "key": "GTAOQuality",
+          "presetValue": "3",
+          "observed": null,
+          "persistedValueMatches": false
+        },
+        {
+          "group": "Rendering/Shadows",
+          "key": "ScreenShadows",
+          "presetValue": "true",
+          "observed": "true",
+          "persistedValueMatches": true
+        },
+        {
+          "group": "PostProcess",
+          "key": "SharpenAmount",
+          "presetValue": "0",
+          "observed": "0",
+          "persistedValueMatches": true
+        }
+      ]
+    },
+    {
+      "id": "4",
+      "displayName": "btn_rt",
+      "expandedEntries": 56,
+      "persistedEntriesObserved": 39,
+      "persistedMatches": 35,
+      "entries": [
+        {
+          "group": "TextureStreaming",
+          "key": "MaxResidentMipMap",
+          "presetValue": "6",
+          "observed": null,
+          "persistedValueMatches": false
+        },
+        {
+          "group": "Rendering",
+          "key": "MaxTextureSize",
+          "presetValue": "4096",
+          "observed": null,
+          "persistedValueMatches": false
+        },
+        {
+          "group": "Rendering",
+          "key": "MaxAtlasTextureSize",
+          "presetValue": "4096",
+          "observed": "4096",
+          "persistedValueMatches": true
+        },
+        {
+          "group": "Rendering",
+          "key": "TextureDownscale",
+          "presetValue": "0",
+          "observed": null,
+          "persistedValueMatches": false
+        },
+        {
+          "group": "Rendering",
+          "key": "DetailTextureDownscale",
+          "presetValue": "0",
+          "observed": null,
+          "persistedValueMatches": false
+        },
+        {
+          "group": "Rendering",
+          "key": "AtlasTextureDownscale",
+          "presetValue": "0",
+          "observed": null,
+          "persistedValueMatches": false
+        },
+        {
+          "group": "Rendering",
+          "key": "TextureMemoryBudget",
+          "presetValue": "1200",
+          "observed": null,
+          "persistedValueMatches": false
+        },
+        {
+          "group": "Rendering",
+          "key": "TextureMemoryGUIBudget",
+          "presetValue": "80",
+          "observed": null,
+          "persistedValueMatches": false
+        },
+        {
+          "group": "Rendering",
+          "key": "TextureTimeBudget",
+          "presetValue": "10",
+          "observed": null,
+          "persistedValueMatches": false
+        },
+        {
+          "group": "Rendering",
+          "key": "TextureInFlightBudget",
+          "presetValue": "500",
+          "observed": null,
+          "persistedValueMatches": false
+        },
+        {
+          "group": "Rendering",
+          "key": "MaxTextureAnizotropy",
+          "presetValue": "16",
+          "observed": "16",
+          "persistedValueMatches": true
+        },
+        {
+          "group": "Rendering",
+          "key": "TextureMipBias",
+          "presetValue": "-2.0",
+          "observed": "-2",
+          "persistedValueMatches": true
+        },
+        {
+          "group": "Streaming/Textures",
+          "key": "CinematicModeMipBias",
+          "presetValue": "0",
+          "observed": null,
+          "persistedValueMatches": false
+        },
+        {
+          "group": "LevelOfDetail",
+          "key": "DecalsHideDistance",
+          "presetValue": "90",
+          "observed": "90",
+          "persistedValueMatches": true
+        },
+        {
+          "group": "Rendering",
+          "key": "MeshLODDistanceScale",
+          "presetValue": "1.5",
+          "observed": "1.5",
+          "persistedValueMatches": true
+        },
+        {
+          "group": "Rendering",
+          "key": "MeshRenderingDistanceScale",
+          "presetValue": "1.5",
+          "observed": "1.5",
+          "persistedValueMatches": true
+        },
+        {
+          "group": "Rendering",
+          "key": "GlobalOceanTesselationFactor",
+          "presetValue": "52",
+          "observed": "52",
+          "persistedValueMatches": true
+        },
+        {
+          "group": "Rendering",
+          "key": "UseDynamicWaterSimulation",
+          "presetValue": "true",
+          "observed": null,
+          "persistedValueMatches": false
+        },
+        {
+          "group": "Rendering",
+          "key": "TerrainErrorMetricMultiplier",
+          "presetValue": "10",
+          "observed": null,
+          "persistedValueMatches": false
+        },
+        {
+          "group": "Rendering",
+          "key": "TerrainScreenSpaceErrorThreshold",
+          "presetValue": "1.6",
+          "observed": "1.6",
+          "persistedValueMatches": true
+        },
+        {
+          "group": "Rendering",
+          "key": "TerrainScreenSpaceErrorThresholdFar",
+          "presetValue": "3.5",
+          "observed": "3.5",
+          "persistedValueMatches": true
+        },
+        {
+          "group": "Rendering",
+          "key": "CascadeShadowFadeTreshold",
+          "presetValue": "1.0",
+          "observed": "1",
+          "persistedValueMatches": true
+        },
+        {
+          "group": "Rendering",
+          "key": "CascadeShadowDistanceScale0",
+          "presetValue": "1.8",
+          "observed": "1.8",
+          "persistedValueMatches": true
+        },
+        {
+          "group": "Rendering",
+          "key": "CascadeShadowDistanceScale1",
+          "presetValue": "1.5",
+          "observed": "1.5",
+          "persistedValueMatches": true
+        },
+        {
+          "group": "Rendering",
+          "key": "CascadeShadowDistanceScale2",
+          "presetValue": "1.5",
+          "observed": "1.5",
+          "persistedValueMatches": true
+        },
+        {
+          "group": "Rendering",
+          "key": "CascadeShadowDistanceScale3",
+          "presetValue": "1.5",
+          "observed": "1.5",
+          "persistedValueMatches": true
+        },
+        {
+          "group": "Rendering",
+          "key": "CascadeShadowQuality",
+          "presetValue": "1",
+          "observed": "1",
+          "persistedValueMatches": true
+        },
+        {
+          "group": "Rendering",
+          "key": "CascadeShadowmapSize",
+          "presetValue": "4096",
+          "observed": "4096",
+          "persistedValueMatches": true
+        },
+        {
+          "group": "Rendering",
+          "key": "MaxCascadeCount",
+          "presetValue": "4",
+          "observed": null,
+          "persistedValueMatches": false
+        },
+        {
+          "group": "Rendering",
+          "key": "MaxTerrainShadowAtlasCount",
+          "presetValue": "4",
+          "observed": "4",
+          "persistedValueMatches": true
+        },
+        {
+          "group": "Rendering",
+          "key": "MaxCubeShadowSize",
+          "presetValue": "512",
+          "observed": null,
+          "persistedValueMatches": false
+        },
+        {
+          "group": "Rendering",
+          "key": "MaxSpotShadowSize",
+          "presetValue": "512",
+          "observed": null,
+          "persistedValueMatches": false
+        },
+        {
+          "group": "Rendering",
+          "key": "HairWorksLevel",
+          "presetValue": "0",
+          "observed": "0",
+          "persistedValueMatches": true
+        },
+        {
+          "group": "Rendering",
+          "key": "HairWorksAALevel",
+          "presetValue": "8",
+          "observed": "8",
+          "persistedValueMatches": true
+        },
+        {
+          "group": "Rendering",
+          "key": "HairWorksGlobalStrandSmoothness",
+          "presetValue": "3",
+          "observed": null,
+          "persistedValueMatches": false
+        },
+        {
+          "group": "Rendering",
+          "key": "HairWorkstGlobalDensityLimit",
+          "presetValue": "2.0",
+          "observed": "2",
+          "persistedValueMatches": true
+        },
+        {
+          "group": "Rendering",
+          "key": "HairWorksGlobalDensityQuality",
+          "presetValue": "1.0",
+          "observed": "1",
+          "persistedValueMatches": true
+        },
+        {
+          "group": "Rendering",
+          "key": "HairWorksGlobalDetailLODFactor",
+          "presetValue": "1.0",
+          "observed": "1",
+          "persistedValueMatches": true
+        },
+        {
+          "group": "Rendering",
+          "key": "HairWorksGlobalWidthLimit",
+          "presetValue": "5.0",
+          "observed": "5",
+          "persistedValueMatches": true
+        },
+        {
+          "group": "Rendering",
+          "key": "GrassDensity",
+          "presetValue": "6000.0",
+          "observed": "6000",
+          "persistedValueMatches": true
+        },
+        {
+          "group": "Foliage",
+          "key": "MaxVisibilityDepth",
+          "presetValue": "24",
+          "observed": "24",
+          "persistedValueMatches": true
+        },
+        {
+          "group": "Rendering/SpeedTree",
+          "key": "FoliageDistanceScale",
+          "presetValue": "1.8",
+          "observed": "1.8",
+          "persistedValueMatches": true
+        },
+        {
+          "group": "Rendering/SpeedTree",
+          "key": "GrassDistanceScale",
+          "presetValue": "2.5",
+          "observed": "2.5",
+          "persistedValueMatches": true
+        },
+        {
+          "group": "Rendering/SpeedTree",
+          "key": "GrassRingSize",
+          "presetValue": "8388608",
+          "observed": "8388608",
+          "persistedValueMatches": true
+        },
+        {
+          "group": "Rendering/SpeedTree",
+          "key": "FoliageShadowDistanceScale",
+          "presetValue": "54.0",
+          "observed": "54",
+          "persistedValueMatches": true
+        },
+        {
+          "group": "Gameplay/EntityPool",
+          "key": "SpawnedLimit",
+          "presetValue": "160",
+          "observed": "160",
+          "persistedValueMatches": true
+        },
+        {
+          "group": "Rendering/RT",
+          "key": "EnableRT",
+          "presetValue": "true",
+          "observed": "true",
+          "persistedValueMatches": true
+        },
+        {
+          "group": "Rendering/RT",
+          "key": "RTGIPreset",
+          "presetValue": "false",
+          "observed": "true",
+          "persistedValueMatches": false
+        },
+        {
+          "group": "Rendering/RT",
+          "key": "EnableRtRadiance",
+          "presetValue": "true",
+          "observed": "true",
+          "persistedValueMatches": true
+        },
+        {
+          "group": "Rendering/RT",
+          "key": "Shadows",
+          "presetValue": "1",
+          "observed": "2",
+          "persistedValueMatches": false
+        },
+        {
+          "group": "Rendering/RT",
+          "key": "RTAOEnabled",
+          "presetValue": "false",
+          "observed": "true",
+          "persistedValueMatches": false
+        },
+        {
+          "group": "Rendering/RT/PathTracer",
+          "key": "PTHairQualityMode",
+          "presetValue": "0",
+          "observed": "0",
+          "persistedValueMatches": true
+        },
+        {
+          "group": "Rendering",
+          "key": "Virtual_SSREnabled",
+          "presetValue": "true",
+          "observed": null,
+          "persistedValueMatches": false
+        },
+        {
+          "group": "PostProcess",
+          "key": "SSAOEnabled",
+          "presetValue": "3",
+          "observed": "0",
+          "persistedValueMatches": false
+        },
+        {
+          "group": "Rendering/Shadows",
+          "key": "ScreenShadows",
+          "presetValue": "true",
+          "observed": "true",
+          "persistedValueMatches": true
+        },
+        {
+          "group": "PostProcess",
+          "key": "SharpenAmount",
+          "presetValue": "0",
+          "observed": "0",
+          "persistedValueMatches": true
+        }
+      ]
+    },
+    {
+      "id": "5",
+      "displayName": "btn_rt_ultra",
+      "expandedEntries": 56,
+      "persistedEntriesObserved": 39,
+      "persistedMatches": 37,
+      "entries": [
+        {
+          "group": "TextureStreaming",
+          "key": "MaxResidentMipMap",
+          "presetValue": "6",
+          "observed": null,
+          "persistedValueMatches": false
+        },
+        {
+          "group": "Rendering",
+          "key": "MaxTextureSize",
+          "presetValue": "4096",
+          "observed": null,
+          "persistedValueMatches": false
+        },
+        {
+          "group": "Rendering",
+          "key": "MaxAtlasTextureSize",
+          "presetValue": "4096",
+          "observed": "4096",
+          "persistedValueMatches": true
+        },
+        {
+          "group": "Rendering",
+          "key": "TextureDownscale",
+          "presetValue": "0",
+          "observed": null,
+          "persistedValueMatches": false
+        },
+        {
+          "group": "Rendering",
+          "key": "DetailTextureDownscale",
+          "presetValue": "0",
+          "observed": null,
+          "persistedValueMatches": false
+        },
+        {
+          "group": "Rendering",
+          "key": "AtlasTextureDownscale",
+          "presetValue": "0",
+          "observed": null,
+          "persistedValueMatches": false
+        },
+        {
+          "group": "Rendering",
+          "key": "TextureMemoryBudget",
+          "presetValue": "1200",
+          "observed": null,
+          "persistedValueMatches": false
+        },
+        {
+          "group": "Rendering",
+          "key": "TextureMemoryGUIBudget",
+          "presetValue": "80",
+          "observed": null,
+          "persistedValueMatches": false
+        },
+        {
+          "group": "Rendering",
+          "key": "TextureTimeBudget",
+          "presetValue": "10",
+          "observed": null,
+          "persistedValueMatches": false
+        },
+        {
+          "group": "Rendering",
+          "key": "TextureInFlightBudget",
+          "presetValue": "500",
+          "observed": null,
+          "persistedValueMatches": false
+        },
+        {
+          "group": "Rendering",
+          "key": "MaxTextureAnizotropy",
+          "presetValue": "16",
+          "observed": "16",
+          "persistedValueMatches": true
+        },
+        {
+          "group": "Rendering",
+          "key": "TextureMipBias",
+          "presetValue": "-2.0",
+          "observed": "-2",
+          "persistedValueMatches": true
+        },
+        {
+          "group": "Streaming/Textures",
+          "key": "CinematicModeMipBias",
+          "presetValue": "0",
+          "observed": null,
+          "persistedValueMatches": false
+        },
+        {
+          "group": "LevelOfDetail",
+          "key": "DecalsHideDistance",
+          "presetValue": "90",
+          "observed": "90",
+          "persistedValueMatches": true
+        },
+        {
+          "group": "Rendering",
+          "key": "MeshLODDistanceScale",
+          "presetValue": "1.5",
+          "observed": "1.5",
+          "persistedValueMatches": true
+        },
+        {
+          "group": "Rendering",
+          "key": "MeshRenderingDistanceScale",
+          "presetValue": "1.5",
+          "observed": "1.5",
+          "persistedValueMatches": true
+        },
+        {
+          "group": "Rendering",
+          "key": "GlobalOceanTesselationFactor",
+          "presetValue": "52",
+          "observed": "52",
+          "persistedValueMatches": true
+        },
+        {
+          "group": "Rendering",
+          "key": "UseDynamicWaterSimulation",
+          "presetValue": "true",
+          "observed": null,
+          "persistedValueMatches": false
+        },
+        {
+          "group": "Rendering",
+          "key": "TerrainErrorMetricMultiplier",
+          "presetValue": "10",
+          "observed": null,
+          "persistedValueMatches": false
+        },
+        {
+          "group": "Rendering",
+          "key": "TerrainScreenSpaceErrorThreshold",
+          "presetValue": "1.6",
+          "observed": "1.6",
+          "persistedValueMatches": true
+        },
+        {
+          "group": "Rendering",
+          "key": "TerrainScreenSpaceErrorThresholdFar",
+          "presetValue": "3.5",
+          "observed": "3.5",
+          "persistedValueMatches": true
+        },
+        {
+          "group": "Rendering",
+          "key": "CascadeShadowFadeTreshold",
+          "presetValue": "1.0",
+          "observed": "1",
+          "persistedValueMatches": true
+        },
+        {
+          "group": "Rendering",
+          "key": "CascadeShadowDistanceScale0",
+          "presetValue": "1.8",
+          "observed": "1.8",
+          "persistedValueMatches": true
+        },
+        {
+          "group": "Rendering",
+          "key": "CascadeShadowDistanceScale1",
+          "presetValue": "1.5",
+          "observed": "1.5",
+          "persistedValueMatches": true
+        },
+        {
+          "group": "Rendering",
+          "key": "CascadeShadowDistanceScale2",
+          "presetValue": "1.5",
+          "observed": "1.5",
+          "persistedValueMatches": true
+        },
+        {
+          "group": "Rendering",
+          "key": "CascadeShadowDistanceScale3",
+          "presetValue": "1.5",
+          "observed": "1.5",
+          "persistedValueMatches": true
+        },
+        {
+          "group": "Rendering",
+          "key": "CascadeShadowQuality",
+          "presetValue": "1",
+          "observed": "1",
+          "persistedValueMatches": true
+        },
+        {
+          "group": "Rendering",
+          "key": "CascadeShadowmapSize",
+          "presetValue": "4096",
+          "observed": "4096",
+          "persistedValueMatches": true
+        },
+        {
+          "group": "Rendering",
+          "key": "MaxCascadeCount",
+          "presetValue": "4",
+          "observed": null,
+          "persistedValueMatches": false
+        },
+        {
+          "group": "Rendering",
+          "key": "MaxTerrainShadowAtlasCount",
+          "presetValue": "4",
+          "observed": "4",
+          "persistedValueMatches": true
+        },
+        {
+          "group": "Rendering",
+          "key": "MaxCubeShadowSize",
+          "presetValue": "512",
+          "observed": null,
+          "persistedValueMatches": false
+        },
+        {
+          "group": "Rendering",
+          "key": "MaxSpotShadowSize",
+          "presetValue": "512",
+          "observed": null,
+          "persistedValueMatches": false
+        },
+        {
+          "group": "Rendering",
+          "key": "HairWorksLevel",
+          "presetValue": "0",
+          "observed": "0",
+          "persistedValueMatches": true
+        },
+        {
+          "group": "Rendering",
+          "key": "HairWorksAALevel",
+          "presetValue": "8",
+          "observed": "8",
+          "persistedValueMatches": true
+        },
+        {
+          "group": "Rendering",
+          "key": "HairWorksGlobalStrandSmoothness",
+          "presetValue": "3",
+          "observed": null,
+          "persistedValueMatches": false
+        },
+        {
+          "group": "Rendering",
+          "key": "HairWorkstGlobalDensityLimit",
+          "presetValue": "2.0",
+          "observed": "2",
+          "persistedValueMatches": true
+        },
+        {
+          "group": "Rendering",
+          "key": "HairWorksGlobalDensityQuality",
+          "presetValue": "1.0",
+          "observed": "1",
+          "persistedValueMatches": true
+        },
+        {
+          "group": "Rendering",
+          "key": "HairWorksGlobalDetailLODFactor",
+          "presetValue": "1.0",
+          "observed": "1",
+          "persistedValueMatches": true
+        },
+        {
+          "group": "Rendering",
+          "key": "HairWorksGlobalWidthLimit",
+          "presetValue": "5.0",
+          "observed": "5",
+          "persistedValueMatches": true
+        },
+        {
+          "group": "Rendering",
+          "key": "GrassDensity",
+          "presetValue": "6000.0",
+          "observed": "6000",
+          "persistedValueMatches": true
+        },
+        {
+          "group": "Foliage",
+          "key": "MaxVisibilityDepth",
+          "presetValue": "24",
+          "observed": "24",
+          "persistedValueMatches": true
+        },
+        {
+          "group": "Rendering/SpeedTree",
+          "key": "FoliageDistanceScale",
+          "presetValue": "1.8",
+          "observed": "1.8",
+          "persistedValueMatches": true
+        },
+        {
+          "group": "Rendering/SpeedTree",
+          "key": "GrassDistanceScale",
+          "presetValue": "2.5",
+          "observed": "2.5",
+          "persistedValueMatches": true
+        },
+        {
+          "group": "Rendering/SpeedTree",
+          "key": "GrassRingSize",
+          "presetValue": "8388608",
+          "observed": "8388608",
+          "persistedValueMatches": true
+        },
+        {
+          "group": "Rendering/SpeedTree",
+          "key": "FoliageShadowDistanceScale",
+          "presetValue": "54.0",
+          "observed": "54",
+          "persistedValueMatches": true
+        },
+        {
+          "group": "Gameplay/EntityPool",
+          "key": "SpawnedLimit",
+          "presetValue": "160",
+          "observed": "160",
+          "persistedValueMatches": true
+        },
+        {
+          "group": "Rendering/RT",
+          "key": "EnableRT",
+          "presetValue": "true",
+          "observed": "true",
+          "persistedValueMatches": true
+        },
+        {
+          "group": "Rendering/RT",
+          "key": "RTGIPreset",
+          "presetValue": "true",
+          "observed": "true",
+          "persistedValueMatches": true
+        },
+        {
+          "group": "Rendering/RT",
+          "key": "EnableRtRadiance",
+          "presetValue": "true",
+          "observed": "true",
+          "persistedValueMatches": true
+        },
+        {
+          "group": "Rendering/RT",
+          "key": "Shadows",
+          "presetValue": "2",
+          "observed": "2",
+          "persistedValueMatches": true
+        },
+        {
+          "group": "Rendering/RT",
+          "key": "RTAOEnabled",
+          "presetValue": "true",
+          "observed": "true",
+          "persistedValueMatches": true
+        },
+        {
+          "group": "Rendering/RT/PathTracer",
+          "key": "PTHairQualityMode",
+          "presetValue": "3",
+          "observed": "0",
+          "persistedValueMatches": false
+        },
+        {
+          "group": "Rendering",
+          "key": "Virtual_SSREnabled",
+          "presetValue": "true",
+          "observed": null,
+          "persistedValueMatches": false
+        },
+        {
+          "group": "PostProcess",
+          "key": "SSAOEnabled",
+          "presetValue": "3",
+          "observed": "0",
+          "persistedValueMatches": false
+        },
+        {
+          "group": "Rendering/Shadows",
+          "key": "ScreenShadows",
+          "presetValue": "true",
+          "observed": "true",
+          "persistedValueMatches": true
+        },
+        {
+          "group": "PostProcess",
+          "key": "SharpenAmount",
+          "presetValue": "0",
+          "observed": "0",
+          "persistedValueMatches": true
+        }
+      ]
+    },
+    {
+      "id": "6",
+      "displayName": "steamdeck",
+      "expandedEntries": 57,
+      "persistedEntriesObserved": 38,
+      "persistedMatches": 5,
+      "entries": [
+        {
+          "group": "TextureStreaming",
+          "key": "MaxResidentMipMap",
+          "presetValue": "6",
+          "observed": null,
+          "persistedValueMatches": false
+        },
+        {
+          "group": "Rendering",
+          "key": "MaxTextureSize",
+          "presetValue": "1024",
+          "observed": null,
+          "persistedValueMatches": false
+        },
+        {
+          "group": "Rendering",
+          "key": "MaxAtlasTextureSize",
+          "presetValue": "2048",
+          "observed": "4096",
+          "persistedValueMatches": false
+        },
+        {
+          "group": "Rendering",
+          "key": "TextureDownscale",
+          "presetValue": "2",
+          "observed": null,
+          "persistedValueMatches": false
+        },
+        {
+          "group": "Rendering",
+          "key": "DetailTextureDownscale",
+          "presetValue": "2",
+          "observed": null,
+          "persistedValueMatches": false
+        },
+        {
+          "group": "Rendering",
+          "key": "AtlasTextureDownscale",
+          "presetValue": "2",
+          "observed": null,
+          "persistedValueMatches": false
+        },
+        {
+          "group": "Rendering",
+          "key": "TextureMemoryBudget",
+          "presetValue": "400",
+          "observed": null,
+          "persistedValueMatches": false
+        },
+        {
+          "group": "Rendering",
+          "key": "TextureMemoryGUIBudget",
+          "presetValue": "80",
+          "observed": null,
+          "persistedValueMatches": false
+        },
+        {
+          "group": "Rendering",
+          "key": "TextureTimeBudget",
+          "presetValue": "10",
+          "observed": null,
+          "persistedValueMatches": false
+        },
+        {
+          "group": "Rendering",
+          "key": "TextureInFlightBudget",
+          "presetValue": "500",
+          "observed": null,
+          "persistedValueMatches": false
+        },
+        {
+          "group": "Rendering",
+          "key": "MaxTextureAnizotropy",
+          "presetValue": "1",
+          "observed": "16",
+          "persistedValueMatches": false
+        },
+        {
+          "group": "Rendering",
+          "key": "TextureMipBias",
+          "presetValue": "0",
+          "observed": "-2",
+          "persistedValueMatches": false
+        },
+        {
+          "group": "Streaming/Textures",
+          "key": "CinematicModeMipBias",
+          "presetValue": "1",
+          "observed": null,
+          "persistedValueMatches": false
+        },
+        {
+          "group": "LevelOfDetail",
+          "key": "DecalsHideDistance",
+          "presetValue": "15",
+          "observed": "90",
+          "persistedValueMatches": false
+        },
+        {
+          "group": "Rendering",
+          "key": "MeshLODDistanceScale",
+          "presetValue": "1",
+          "observed": "1.5",
+          "persistedValueMatches": false
+        },
+        {
+          "group": "Rendering",
+          "key": "MeshRenderingDistanceScale",
+          "presetValue": "1.5",
+          "observed": "1.5",
+          "persistedValueMatches": true
+        },
+        {
+          "group": "Rendering",
+          "key": "GlobalOceanTesselationFactor",
+          "presetValue": "8",
+          "observed": "52",
+          "persistedValueMatches": false
+        },
+        {
+          "group": "Rendering",
+          "key": "UseDynamicWaterSimulation",
+          "presetValue": "false",
+          "observed": null,
+          "persistedValueMatches": false
+        },
+        {
+          "group": "Rendering",
+          "key": "TerrainErrorMetricMultiplier",
+          "presetValue": "30",
+          "observed": null,
+          "persistedValueMatches": false
+        },
+        {
+          "group": "Rendering",
+          "key": "TerrainScreenSpaceErrorThreshold",
+          "presetValue": "4.0",
+          "observed": "1.6",
+          "persistedValueMatches": false
+        },
+        {
+          "group": "Rendering",
+          "key": "TerrainScreenSpaceErrorThresholdFar",
+          "presetValue": "8.0",
+          "observed": "3.5",
+          "persistedValueMatches": false
+        },
+        {
+          "group": "Rendering",
+          "key": "CascadeShadowFadeTreshold",
+          "presetValue": "2.0",
+          "observed": "1",
+          "persistedValueMatches": false
+        },
+        {
+          "group": "Rendering",
+          "key": "CascadeShadowDistanceScale0",
+          "presetValue": "1.0",
+          "observed": "1.8",
+          "persistedValueMatches": false
+        },
+        {
+          "group": "Rendering",
+          "key": "CascadeShadowDistanceScale1",
+          "presetValue": "1.0",
+          "observed": "1.5",
+          "persistedValueMatches": false
+        },
+        {
+          "group": "Rendering",
+          "key": "CascadeShadowDistanceScale2",
+          "presetValue": "1.0",
+          "observed": "1.5",
+          "persistedValueMatches": false
+        },
+        {
+          "group": "Rendering",
+          "key": "CascadeShadowDistanceScale3",
+          "presetValue": "1.0",
+          "observed": "1.5",
+          "persistedValueMatches": false
+        },
+        {
+          "group": "Rendering",
+          "key": "CascadeShadowQuality",
+          "presetValue": "0",
+          "observed": "1",
+          "persistedValueMatches": false
+        },
+        {
+          "group": "Rendering",
+          "key": "CascadeShadowmapSize",
+          "presetValue": "1024",
+          "observed": "4096",
+          "persistedValueMatches": false
+        },
+        {
+          "group": "Rendering",
+          "key": "MaxCascadeCount",
+          "presetValue": "3",
+          "observed": null,
+          "persistedValueMatches": false
+        },
+        {
+          "group": "Rendering",
+          "key": "MaxTerrainShadowAtlasCount",
+          "presetValue": "2",
+          "observed": "4",
+          "persistedValueMatches": false
+        },
+        {
+          "group": "Rendering",
+          "key": "MaxCubeShadowSize",
+          "presetValue": "256",
+          "observed": null,
+          "persistedValueMatches": false
+        },
+        {
+          "group": "Rendering",
+          "key": "MaxSpotShadowSize",
+          "presetValue": "256",
+          "observed": null,
+          "persistedValueMatches": false
+        },
+        {
+          "group": "Rendering",
+          "key": "HairWorksLevel",
+          "presetValue": "0",
+          "observed": "0",
+          "persistedValueMatches": true
+        },
+        {
+          "group": "Rendering",
+          "key": "HairWorksAALevel",
+          "presetValue": "0",
+          "observed": "8",
+          "persistedValueMatches": false
+        },
+        {
+          "group": "Rendering",
+          "key": "HairWorksGlobalStrandSmoothness",
+          "presetValue": "2",
+          "observed": null,
+          "persistedValueMatches": false
+        },
+        {
+          "group": "Rendering",
+          "key": "HairWorkstGlobalDensityLimit",
+          "presetValue": "0.35",
+          "observed": "2",
+          "persistedValueMatches": false
+        },
+        {
+          "group": "Rendering",
+          "key": "HairWorksGlobalDensityQuality",
+          "presetValue": "0.75",
+          "observed": "1",
+          "persistedValueMatches": false
+        },
+        {
+          "group": "Rendering",
+          "key": "HairWorksGlobalDetailLODFactor",
+          "presetValue": "0.65",
+          "observed": "1",
+          "persistedValueMatches": false
+        },
+        {
+          "group": "Rendering",
+          "key": "HairWorksGlobalWidthLimit",
+          "presetValue": "2.25",
+          "observed": "5",
+          "persistedValueMatches": false
+        },
+        {
+          "group": "Rendering",
+          "key": "GrassDensity",
+          "presetValue": "1400.0",
+          "observed": "6000",
+          "persistedValueMatches": false
+        },
+        {
+          "group": "Foliage",
+          "key": "MaxVisibilityDepth",
+          "presetValue": "4",
+          "observed": "24",
+          "persistedValueMatches": false
+        },
+        {
+          "group": "Rendering/SpeedTree",
+          "key": "FoliageDistanceScale",
+          "presetValue": "1",
+          "observed": "1.8",
+          "persistedValueMatches": false
+        },
+        {
+          "group": "Rendering/SpeedTree",
+          "key": "GrassDistanceScale",
+          "presetValue": "1",
+          "observed": "2.5",
+          "persistedValueMatches": false
+        },
+        {
+          "group": "Rendering/SpeedTree",
+          "key": "GrassRingSize",
+          "presetValue": "2097152",
+          "observed": "8388608",
+          "persistedValueMatches": false
+        },
+        {
+          "group": "Rendering/SpeedTree",
+          "key": "FoliageShadowDistanceScale",
+          "presetValue": "8.0",
+          "observed": "54",
+          "persistedValueMatches": false
+        },
+        {
+          "group": "Gameplay/EntityPool",
+          "key": "SpawnedLimit",
+          "presetValue": "75",
+          "observed": "160",
+          "persistedValueMatches": false
+        },
+        {
+          "group": "Rendering/RT",
+          "key": "EnableRT",
+          "presetValue": "false",
+          "observed": "true",
+          "persistedValueMatches": false
+        },
+        {
+          "group": "Rendering/RT",
+          "key": "EnableRtRadiance",
+          "presetValue": "false",
+          "observed": "true",
+          "persistedValueMatches": false
+        },
+        {
+          "group": "Rendering/RT",
+          "key": "Shadows",
+          "presetValue": "0",
+          "observed": "2",
+          "persistedValueMatches": false
+        },
+        {
+          "group": "Rendering/RT",
+          "key": "LocalShadowsAllLightsCastShadows",
+          "presetValue": "false",
+          "observed": null,
+          "persistedValueMatches": false
+        },
+        {
+          "group": "Rendering/RT",
+          "key": "RTAOEnabled",
+          "presetValue": "false",
+          "observed": "true",
+          "persistedValueMatches": false
+        },
+        {
+          "group": "Rendering/RT/PathTracer",
+          "key": "PTHairQualityMode",
+          "presetValue": "0",
+          "observed": "0",
+          "persistedValueMatches": true
+        },
+        {
+          "group": "Rendering",
+          "key": "Virtual_SSREnabled",
+          "presetValue": "false",
+          "observed": null,
+          "persistedValueMatches": false
+        },
+        {
+          "group": "PostProcess",
+          "key": "SSAOEnabled",
+          "presetValue": "3",
+          "observed": "0",
+          "persistedValueMatches": false
+        },
+        {
+          "group": "PostProcess",
+          "key": "GTAOQuality",
+          "presetValue": "0",
+          "observed": null,
+          "persistedValueMatches": false
+        },
+        {
+          "group": "Rendering/Shadows",
+          "key": "ScreenShadows",
+          "presetValue": "true",
+          "observed": "true",
+          "persistedValueMatches": true
+        },
+        {
+          "group": "PostProcess",
+          "key": "SharpenAmount",
+          "presetValue": "0",
+          "observed": "0",
+          "persistedValueMatches": true
+        }
+      ]
+    }
+  ],
+  "conclusion": "Persisted heavy graphics values map to option4 ultra+ and RT selectors of top-level preset5 btn_rt_ultra. Base/platform INIs do not contain those heavy option values. A native preset-expansion or equivalent per-option assignment fits this result; the specific invoking function remains unknown. Observed state is not proven to be the exact full preset because some entries differ or are absent.",
+  "smallestExistingSetter": "Native Game Settings Graphics Low preset0 uses the native ApplyGroupPreset API; verify applied/readback values after PROJECT initialization before fixture load. Low is a bounded diagnostic rendering change, not an exact match of every known-working custom setting.",
+  "uncertainty": [
+    "Absent persisted keys do not establish their active runtime values.",
+    "The file rewrite is not a complete trace of the in-memory configuration.",
+    "PTHairQualityMode0 differs from RT Ultra preset5 value3.",
+    "AAMode5 is separately selected in XML rather than assigned by these top-level presets."
+  ]
+}

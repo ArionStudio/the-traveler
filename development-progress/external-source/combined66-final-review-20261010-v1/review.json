@@ -1,0 +1,38 @@
+{
+  "verdict": "No supported unresolved blocker in Linux assembly and frozen archive",
+  "archive": "/mnt/data/user/agent-state/the-traveler/combined66-choice-diagnostics-20261010-v1",
+  "manifestSHA256": "965f219a3eab5c05515607c9154d9da8ef4928999ded64e969022edfa063ad6d",
+  "manifestEntriesVerified": 1459,
+  "nativeSourceCount": 66,
+  "sourceManifestSHA256": "641900457c6a89bdc7eed1bd6ac7b4193f87c163d9399870075e5f267a9e91d6",
+  "payloadSHA256": {
+    "panel_ingamemenu.candidate.swf": "84dced395b28fa30efbc279b1f780396dad8e592b6e4b40bd4d9428ec010b83e",
+    "LocalEditorStringDataBaseW3_UTF8_mod.db": "cbe51bf942838a2534c0d67061b39e4fcf0ca5e3b59c278dd6aadc64d5c2b1b8",
+    "panel_worldmap.candidate.swf": "befd4cd3f95e0be0f61215c211e1234032f0a0ff2052f26a378a3cff6ef63d64",
+    "native-staged-source-hashes.json": "641900457c6a89bdc7eed1bd6ac7b4193f87c163d9399870075e5f267a9e91d6"
+  },
+  "verifiedComposition": [
+    "Map/Menu/DB bytes match reviewed planned-choice v3",
+    "All65 source inputs preserved except exactly composed schema2 checkpoint exporter",
+    "Only added script is reviewed opt-in decision diagnostic; UTF8 BOM is the sole byte difference from reviewed repo diagnostic",
+    "All66 payload sources match compile bundle source bytes and manifest",
+    "Compile scripts pin exact66-source manifest and new private operation path; runner/script/preparation hashes match",
+    "Snapshot runner export_checkpoint AST is identical to prior v3 runner; only parser path and module docstring changed",
+    "Archive assembly executes only local Python checks; prepared PowerShell scripts were not run"
+  ],
+  "sourceChecks": {
+    "assemblerSHA256": "e5a8e5e74c73f30bfffdf8690332910f37abf4bada303bbc19be4d522b839b89",
+    "snapshotRunnerSHA256": "8aa7b105b3c34daad7639f589744391002c1fb8213705dee4b5f856c8acf8047",
+    "snapshotParserLog": "............\n----------------------------------------------------------------------\nRan 12 tests in 0.019s\n\nOK\n",
+    "snapshotExporterLog": "10 actual exporter-body fixture cases and 4 mutants passed; native runtime unverified\n"
+  },
+  "nativeCompiled": false,
+  "nativeRuntimeVerified": false,
+  "productionDecisionMappings": 0,
+  "WindowsOperationsPerformed": false,
+  "limitations": [
+    "Native compile, engine/UI behavior, actual saved-field serialization and cold reload remain unverified",
+    "Decision diagnostic has no validated production option/history mapping",
+    "Full accepted requirements remain incomplete"
+  ]
+}

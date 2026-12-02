@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "createdAtUtc": "2026-10-10T00:25:43.758706+00:00",
+  "kind": "combined63_reviewable_candidate",
+  "nativeSourceCount": 63,
+  "payloads": {
+    "map": "map/panel_worldmap.candidate.swf",
+    "menu": "menu/panel_ingamemenu.candidate.swf",
+    "database": "map/LocalEditorStringDataBaseW3_UTF8_mod.db",
+    "nativeSources": "native/source"
+  },
+  "sourceAndArtifactGatesVerified": true,
+  "nativeCompiled": false,
+  "nativeImported": false,
+  "nativeRuntimeVerified": false,
+  "installed": false,
+  "windowsAttempt": "SSH connection timed out before remote writes or compiler submission",
+  "manifestSHA256": "4ed0f097d9f59b0b3725561fc6c935b06a6ff796f0c26680f2bd14c845bb4cc9",
+  "previousInstalledVersion": "scanner+insertion61",
+  "requirementScope": "First-run setup and newly revealed objective review added; full68 accepted requirements remain incomplete."
+}

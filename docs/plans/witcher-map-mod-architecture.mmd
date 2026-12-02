@@ -1,0 +1,11 @@
+flowchart TB
+accTitle: Mod najpierw, samodzielny web później
+accDescr: Mod odczytuje aktywną grę i rozszerza natywne mapy. Sprawdzone reguły zasilą później samodzielny web, którego czytnik działa bez instalacji moda.
+C["Wspólny katalog<br/>ID, etapy, wybory<br/>i reguły terminów"] --> M["Mod 5.00c<br/>odczyt, planer<br/>własne dane przejścia"]
+G["Aktywna gra<br/>dziennik, fakty i piny"] --> M
+M --> U["Mapa i minimapa<br/>natywne znaczniki<br/>panel oraz trasa"]
+U --> T["Sprawdzone reguły<br/>testy i raport pokrycia"]
+T --> W["Samodzielny web<br/>późniejszy etap"]
+C --> W
+S["Niemodowany zapis"] --> R["Czytnik bez moda<br/>mechanizm do<br/>zweryfikowania"]
+R --> W

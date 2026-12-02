@@ -1,0 +1,118 @@
+{
+  "schemaVersion": 1,
+  "recordedUtc": "2026-10-08T02:46:42.649528+00:00",
+  "files": {
+    "mod-development/verification/probes/traveler_manual_selection_probe.ws": "7e29317ca65f3a8bd7bd34a46730143b6b4872c0287ee2c05beba4ba3e1efc7a",
+    "mod-development/native-ui-probe/test-manual-selection.py": "5266c307b602d999d2cda2a1214e54fe6b8c0015e1ebd321fc1d6bc2dc795e38",
+    "mod-development/verification/verify-offline.py": "a3a7d5ee37bbcf62e94e35656b6e0aff28cd68e368d2dc39dd64e76fe818ce32"
+  },
+  "unchangedStoreSha256": "dff3dae3fa5e69215f675d3a126740feb13f7e01e5b6138e200a12c8dd3c7426",
+  "tests": {
+    "cases": 46,
+    "mutations": 13,
+    "exitCode": 0,
+    "log": "/mnt/data/user/agent-state/the-traveler/manual-selection-phase-20261008-v1/tests.txt"
+  },
+  "previousNativeSinglePhaseEvidence": {
+    "path": "/mnt/data/user/agent-state/the-traveler/windows-resume-20261008/cycle-10/manual-selection-native-receipt.log",
+    "sha256": "8fa08ffb704e3049c50071b40c1680012287453e01fc4b543ce01880969f3fac",
+    "request": 1002,
+    "epoch": 1,
+    "read": {
+      "resolved": 2,
+      "completed": 0,
+      "available": 2,
+      "visited": 96,
+      "localMs": 1
+    },
+    "final": {
+      "tested": true,
+      "cleanup": true,
+      "count": 0,
+      "revision": 7
+    },
+    "scope": "Original single-phase probe only; does not prove new hold/resume phases."
+  },
+  "newPhaseContract": {
+    "hold": "Requires bound current map and empty owned store; retains exactly2 selected/reordered rows plus ephemeral exact pairs/token/epoch/revision/owner.",
+    "resume": "Same held token, exact epoch/revision and changed native owner; fresh read exact order then remove only own pairs.",
+    "cleanup": "Explicit abort on current bound map, exact held token+epoch+revision; stops on context or revision change.",
+    "lifecycle": "Existing store OnGameEnd wrapper invalidate receipt after held rows; no extra wrapper/GUI/state-change command.",
+    "dependencies": "unknown",
+    "navigation": false
+  },
+  "newNativeCompileVerified": true,
+  "newPhaseRuntimeVerified": true,
+  "remoteOperationsPerformed": true,
+  "newFilesSavedOrPersistedInGame": false,
+  "independentReview": {
+    "reviewer": "/root/preview_context",
+    "recordedUtc": "2026-10-08T02:50:10.153936+00:00",
+    "tests": 46,
+    "mutants": 13,
+    "blockers": [],
+    "limits": "After lifecycle/revision invalidation, pending held metadata is intentionally not auto-reset; use fresh GUI/process for another clean phase trial. game_end receipt proves invalidation, not persistence."
+  },
+  "nativeCompilation": {
+    "recordedUtc": "2026-10-08T02:56:53.196025+00:00",
+    "officialCompilerExitCode": 0,
+    "sourceCount": 5,
+    "sourceHashes": {
+      "mod-development/native-ui-probe/source/planner_journal_catalogue.ws": "23efaa3237430a9e49809d234cdd6ef306085e3185921866eb249a2d34706dcd",
+      "mod-development/native-ui-probe/source/planner_journal_browser_owner.ws": "5b4511dbf87db507121fca8a2ecadd59249f48907f48f4e6ac3e6fd8f6bbf9e8",
+      "mod-development/native-ui-probe/source/planner_objective_details.ws": "859e1601a0dae1662bcba626c5934c5a1522aca438fb8b8f20c3df771417b566",
+      "mod-development/native-ui-probe/source/planner_manual_selection.ws": "dff3dae3fa5e69215f675d3a126740feb13f7e01e5b6138e200a12c8dd3c7426",
+      "mod-development/verification/probes/traveler_manual_selection_probe.ws": "7e29317ca65f3a8bd7bd34a46730143b6b4872c0287ee2c05beba4ba3e1efc7a"
+    },
+    "blob": {
+      "path": "/mnt/data/user/agent-state/the-traveler/manual-selection-phase-20261008-v1/blob.rsblob",
+      "sha256": "163ad3cc1a3743eca842de2fb142ea394796fb15d78099d71f6d2b85f51e7479",
+      "bytes": 44686
+    },
+    "patchCodeNodes": 11735,
+    "baseCodeNodes": 1366489,
+    "patchCompileErrorCount": 0,
+    "errorLineCount": 80,
+    "errorChannels": {
+      "Core": 15,
+      "Engine": 2,
+      "Assertion": 4,
+      "RedIO": 1,
+      "Wwise_Global": 3,
+      "SoundFileLoader": 1,
+      "Assert": 54
+    },
+    "missingScriptSourceAssertCount": 54,
+    "otherBootstrapErrorCount": 26,
+    "nonemptyStderr": false,
+    "officialSuccessBlobReceiptPresent": true,
+    "gameLaunchRequested": false,
+    "nativePhaseRuntimeVerified": false,
+    "caveat": "Compiler exited0 and emitted the patch blob. Its log also contains bootstrap configuration/language/database failures and missing-script-source assertions; compilation success does not mean an error-free native run.",
+    "proof": [
+      {
+        "path": "/mnt/data/user/agent-state/the-traveler/manual-selection-phase-20261008-v1/compile-manual-selection-phase-v1-receipt.json",
+        "sha256": "1a4cd4f55ee0f43218c5f70403b77bbdfe86b9c2bf39534b300011a46ed2c865",
+        "bytes": 744
+      },
+      {
+        "path": "/mnt/data/user/agent-state/the-traveler/manual-selection-phase-20261008-v1/compile-manual-selection-phase-v1-stdout.txt",
+        "sha256": "e23fcbe5ce85f4ac682694f5fd57a4f89e29e96f8bae1bdaea5e867451b803a2",
+        "bytes": 71490
+      },
+      {
+        "path": "/mnt/data/user/agent-state/the-traveler/manual-selection-phase-20261008-v1/compile-manual-selection-phase-v1-stderr.txt",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "bytes": 0
+      },
+      {
+        "path": "/mnt/data/user/agent-state/the-traveler/manual-selection-phase-20261008-v1/compile-source-hashes.json",
+        "sha256": "f0cb644452c3dfc00d20ad813cc943894c8b847d97df5a09c6862e6a7cfdccb9",
+        "bytes": 713
+      }
+    ]
+  },
+  "remoteOperationScope": "Parent-owned isolated official WCC compile only; no editor/game launch, source promotion or phase runtime proof.",
+  "nativeRuntimeScope": "Cycle11 request1102 retained two exact ordered pairs across new native MapMenu owner1→2, fresh read at revision5 and explicit cleanup to revision7/count0. Request1103 held two pairs then native world_end/game_end invalidated activefalse, count2 retained. Same GUI/session fixture only; no dependencies, persistence or fully automated acceptance.",
+  "nativeRuntimeEvidence": "/mnt/data/user/agent-state/the-traveler/planner-journal-browser-ui-20261008-v4/native-trial-cycle11-partial.json"
+}

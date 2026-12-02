@@ -1,0 +1,37 @@
+{
+  "schemaVersion": 1,
+  "scope": "Exact deferred rules/history after isolated native Save/Load; source candidate only",
+  "sources": [
+    {
+      "path": "/home/user/projects/private/the-traveler/mod-development/verification/desktop-runner/traveler_isolated_persistence.ws",
+      "sha256": "c0b4d649d1de4c6334659b2a0c36750f7a31aff1adffb68f6f90cddd7a27741e"
+    },
+    {
+      "path": "/home/user/projects/private/the-traveler/mod-development/verification/desktop-runner/test_isolated_persistence_ws.py",
+      "sha256": "9b47b0d0083c9a65e5b2d587ed412360dd36fa69cc5b02ec79b3e542c1b91a12"
+    }
+  ],
+  "cases": 30,
+  "behavioralMutants": 9,
+  "independentReview": {
+    "reviewer": "/root/ui_data_review",
+    "approved": true
+  },
+  "verifiedFields": [
+    "schemaVersion",
+    "deferralRevision",
+    "runKey",
+    "branchKey",
+    "ordered records questId/objectiveId/condition/level/regionId/visitSerial",
+    "ordered visitHistory regionId/visitSerial"
+  ],
+  "bounds": {
+    "records": 64,
+    "history": 256
+  },
+  "unchangedEffects": "Save/Load/lock/pause/callback order preserved",
+  "nativeCompilePassed": false,
+  "deployed": false,
+  "nativeDeferredSerializationVerified": false,
+  "notes": "Future checkpoint title/note metadata is not compared by this candidate."
+}

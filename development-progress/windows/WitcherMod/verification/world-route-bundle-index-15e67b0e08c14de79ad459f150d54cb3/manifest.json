@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "kind": "world_route_readonly_archive_index_trial",
+  "operationId": "15e67b0e08c14de79ad459f150d54cb3",
+  "remoteRoot": "C:/WitcherMod/verification/world-route-bundle-index-15e67b0e08c14de79ad459f150d54cb3",
+  "hashes": {
+    "inspect-bundles.ps1": "b564dff675b4e9c0bac27aad34b31a5126b8d5dfec191a63528251a3436dd73a",
+    "test-native.ps1": "7a55c3760d2e1c7b07e6336f4df62a9ea3885ce227e150f6f4e2bc2b1f0bd868",
+    "WorldRouteBundleIndex.cs": "a2f6dfea440d294f265300d485ae706983243fb968c3f10cdd5a5090b9f49618"
+  },
+  "legacyPrimarySource": "https://github.com/WolvenKit/WolvenKit-7/blob/c3c1c2028177de37c97a2706412b499a5c04cbf4/WolvenKit.Bundles/Bundle.cs",
+  "layoutGrounding": "captured installed version5 header prefixes; 304-byte rows; not legacy320",
+  "largeMatchedOffsetsVerified": false,
+  "nativeFormatVerified": false,
+  "extractorImplemented": false,
+  "archiveWholeHashVerified": false,
+  "stockWritten": false
+}

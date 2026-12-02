@@ -1,0 +1,46 @@
+{
+  "foreground": 1382438,
+  "windows": [
+    {
+      "hwnd": 1382438,
+      "pid": 30620,
+      "startedUtc": "2026-10-09T18:13:25.0918731Z",
+      "title": "Select a file",
+      "enabled": true,
+      "minimized": false,
+      "rect": [
+        653,
+        1429,
+        2153,
+        2329
+      ]
+    },
+    {
+      "hwnd": 4856126,
+      "pid": 30620,
+      "startedUtc": "2026-10-09T18:13:25.0918731Z",
+      "title": "Welcome",
+      "enabled": false,
+      "minimized": false,
+      "rect": [
+        643,
+        1390,
+        1518,
+        2390
+      ]
+    }
+  ],
+  "id": "3604b5ebfe6d433c8c25a35e982cf090",
+  "ok": true,
+  "elapsedMs": 150.0954,
+  "workerPid": 16492,
+  "editorProcesses": [
+    {
+      "pid": 30620,
+      "startedUtc": "2026-10-09T18:13:25.0918731Z",
+      "session": 1
+    }
+  ],
+  "session": 1,
+  "clientElapsedMs": 494.92200289387256
+}

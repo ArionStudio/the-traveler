@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "reviewedAtUtc": "2026-10-09T13:58:10.642494+00:00",
+  "scope": "New native loaded branch identity and explicit current-source metadata archive/target Apply; UI reviewed separately",
+  "decision": "approved_bounded_source_scope",
+  "pins": [
+    {
+      "path": "/home/user/projects/private/the-traveler/mod-development/native-ui-probe/candidates/branch-working-plans-v1/planner_loaded_branch.ws",
+      "sha256": "12ae40d92ed6fa1f816afbf111ee650481b3a5d04eeb1b80b4552c9333b4530f"
+    },
+    {
+      "path": "/home/user/projects/private/the-traveler/mod-development/native-ui-probe/candidates/branch-working-plans-v1/planner_branch_plans.ws",
+      "sha256": "6dca6e92cac680775151cf8899428c65b6a4ab47ecdc53d8b8a9af3ba5e9669f"
+    },
+    {
+      "path": "/home/user/projects/private/the-traveler/mod-development/native-ui-probe/candidates/branch-working-plans-v1/generate-integration.py",
+      "sha256": "e1448f2e40aef9588fdc5ad5708959dcfcc7aa3206ab47a62e63cff44744bde8"
+    },
+    {
+      "path": "/home/user/projects/private/the-traveler/mod-development/native-ui-probe/test-branch-working-plans.py",
+      "sha256": "d488a19e552e254c5a51d8f9d1b8f6e13f04017d9fca4983ad3a658a4c7cf453"
+    }
+  ],
+  "independentChecks": {
+    "actualSourceCases": 26,
+    "mutationControls": 9,
+    "originalIndependentReproductionsNowPass": 3
+  },
+  "findingsFixed": [
+    "final plan-head getter could invalidate previously observed Library head before Copy commit",
+    "final plan-head getter could remove native menu ownership before publishing Read",
+    "last loaded-context Journal getter could remove root after prior root check"
+  ],
+  "preservedScope": [
+    "explicit registry attachment; no automatic name join",
+    "loaded current metadata only; unread save state not inspected",
+    "same-run other target capture; matching loaded target required to Apply",
+    "target progress/notes/visit history unchanged",
+    "goals/planned-choice coverage explicitly false"
+  ],
+  "limitations": [
+    "separate native config keys do not provide an atomic filesystem transaction under arbitrary external raw-key writes",
+    "saved identity is explicit planner registry identity; no save-byte or causal ancestry proof"
+  ],
+  "nativeWCCVerified": false,
+  "nativeConfigDurabilityVerified": false,
+  "diskSaveLoadVerified": false,
+  "UIArtifactReviewIncluded": false,
+  "WindowsActionsPerformed": false
+}

@@ -1,0 +1,11 @@
+{
+    "Name":  "import-traveler-manual-ui-repair-v1-20261008-5cf009e3",
+    "ProcessId":  18852,
+    "Executable":  "C:\\WitcherMod\\verification\\g0-isolated\\toolkit\\bin\\x64_RedKit\\wcc_lite.exe",
+    "Arguments":  "import -depot=local -file=C:/WitcherMod/verification/native-map-slice-v1/manual-candidates/import-traveler-manual-ui-repair-v1-20261008-5cf009e3/source/panel_worldmap.swf -out=C:/WitcherMod/verification/native-map-slice-v1/manual-candidates/import-traveler-manual-ui-repair-v1-20261008-5cf009e3/outputs/panel_worldmap.redswf -agreetoterms -noninteractivecrash -uncookDir C:/WitcherMod/verification/g0-isolated/depot/ -workspaceDir C:/WitcherMod/verification/native-map-slice-v1/manual-candidates/import-traveler-manual-ui-repair-v1-20261008-5cf009e3/workspace/",
+    "StartedUtc":  "2026-10-08T04:48:48.2829559Z",
+    "EndedUtc":  "2026-10-08T04:49:00.2095599Z",
+    "Status":  "exited",
+    "ExitCode":  0,
+    "GameLaunchRequested":  false
+}

@@ -1,0 +1,43 @@
+{
+  "source": "/mnt/data/user/agent-state/the-traveler/completion-20261011/localization70-region-v1/LocalEditorStringDataBaseW3_UTF8_mod.db",
+  "sourceSHA256": "e59cfcf143c6c7ed55b273fad2dd0df50c1503d0aef01066bdb30614c8f683b3",
+  "sourceUnchanged": true,
+  "candidate": "/tmp/witcher-audit/authored71-localization-v1/LocalEditorStringDataBaseW3_UTF8_mod.db",
+  "candidateSHA256": "12e2a46f570bc5307d8707196c920fed9af5f69e56cd1f5d43c55d5c3e21b86e",
+  "keys": {
+    "the_traveler_planner_authoredCatalogue": 10000175,
+    "the_traveler_planner_authoredNextPage": 10000176,
+    "the_traveler_planner_authoredOpenQuest": 10000177,
+    "the_traveler_planner_authoredPreviousPage": 10000178,
+    "the_traveler_planner_authoredReadOnly": 10000179,
+    "the_traveler_planner_authoredRetry": 10000180,
+    "the_traveler_planner_authoredUnknownTitle": 10000181
+  },
+  "languages": [
+    "AR",
+    "BR",
+    "CN",
+    "CZ",
+    "DE",
+    "EN",
+    "ES",
+    "ESMX",
+    "FR",
+    "HU",
+    "IT",
+    "JP",
+    "KR",
+    "PL",
+    "RU",
+    "TR",
+    "ZH"
+  ],
+  "newTextVersions": 119,
+  "existingRowsPreserved": {
+    "LANGUAGES": 18,
+    "STRING_INFO": 307,
+    "STRINGS": 6052
+  },
+  "integrityCheck": "ok",
+  "nativeRenderingVerified": false
+}

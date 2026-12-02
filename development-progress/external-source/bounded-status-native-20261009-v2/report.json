@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "status": "installed-and-native-status-checked",
+  "candidateSHA256": "4d3271a759d08b9a3da904be8242d4a3c953827b3241851b35e59e22c14ff68b",
+  "baselineSHA256": "12264f5a7a41be24c3fe7c37e35dde1c6cba38e73e144ecefc3ca3818ead9132",
+  "nativeFixtureObservations": "native-fixture-observations.json",
+  "statusReceipts": "installed-status-receipts.json",
+  "task": "TravelerPersistentDesktopV1",
+  "worker": {
+    "pid": 17788,
+    "processStartedUtc": "2026-10-09T14:00:55.3331572Z",
+    "healthStartedUtc": "2026-10-09T14:01:06.0524995Z",
+    "session": 1
+  },
+  "installation": {
+    "editorAbsent": true,
+    "normalPriorEditorClosure": true,
+    "priority": 4,
+    "priorityVerified": true,
+    "preflightActiveJSONRequests": 0
+  },
+  "runtimeObserved": {
+    "statusCalls": 3,
+    "elapsedMilliseconds": [
+      264.6172,
+      129.9794,
+      129.0229
+    ],
+    "editorProcesses": []
+  },
+  "limitations": [
+    "Native editor-present query timing remains untested on this worker.",
+    "2000ms bound applies to collection wait, not runspace setup, cleanup, worker IO, all other actions or OS scheduling.",
+    "Mock fixtures do not reproduce a real OS hang.",
+    "Underlying earlier GPU crash cause remains unproved."
+  ],
+  "evidenceSHA256": {
+    "native-fixture-observations.json": "b2cc47f999af483277ec43214354fc7347813b71b91ec0de67d3b832bb63bc61",
+    "installed-status-receipts.json": "a7e99487bd5ceb64b8e21d237971bbd7c5245b6b4453baf56cd784f759b73a56",
+    "worker-before.ps1": "12264f5a7a41be24c3fe7c37e35dde1c6cba38e73e144ecefc3ca3818ead9132"
+  }
+}

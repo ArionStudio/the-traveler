@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "id": "04b87cb8975d41a9aaba8f1fd098a9ee",
+  "scope": "verification-clone-only",
+  "cloneRoot": "C:/WitcherMod/verification/desktop-runner-v1/project/traveler_automation",
+  "notAfterUtc": "2026-10-08T08:00:00+00:00",
+  "startedUtc": "2026-10-08T03:32:49.142209+00:00",
+  "phase": "complete",
+  "complete": true,
+  "outcomeUncertain": false,
+  "editorAbsentVerified": true,
+  "files": [
+    {
+      "source": "/home/user/projects/private/the-traveler/mod-development/verification/desktop-runner/traveler_test_map_lifecycle.ws",
+      "path": "workspace/scripts/local/travelerprobes/traveler_test_map_lifecycle.ws",
+      "sourceSHA256": "5c781c37e7d4e44e76e67a25a54466109f7f17fddb1b30f1e857d926b3bd68d8",
+      "expectedBeforeSHA256": null,
+      "expectNew": true,
+      "utf8BOM": true,
+      "installedSHA256": "3ce0bbf30517b38a1182e24a0c046fc5c3d7d53f545d0ab7767bf9f753d97eeb",
+      "destination": "C:/WitcherMod/verification/desktop-runner-v1/project/traveler_automation/workspace/scripts/local/travelerprobes/traveler_test_map_lifecycle.ws",
+      "beforeSHA256": null,
+      "temporary": "C:/WitcherMod/verification/desktop-runner-v1/project/traveler_automation/workspace/scripts/local/travelerprobes/traveler_test_map_lifecycle.ws.traveler-deploy-04b87cb8975d41a9aaba8f1fd098a9ee.tmp",
+      "backup": null,
+      "state": "verified",
+      "payloadBytes": 13668,
+      "beforeBytes": null
+    }
+  ],
+  "finishedUtc": "2026-10-08T03:32:54.870976+00:00"
+}

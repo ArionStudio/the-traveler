@@ -1,0 +1,76 @@
+{
+  "schemaVersion": 1,
+  "scope": "local actual-source checks only",
+  "desktopAccess": false,
+  "nativeExecution": false,
+  "results": [
+    {
+      "name": "native-storage-codec",
+      "chunk_id": "c7ee04",
+      "wall_time_seconds": 0.000006125,
+      "session_id": 85681,
+      "original_token_count": 324,
+      "output": "PASS native clamped StrChar is reproduced independently of codec implementation\nPASS v2 spaces delimiters percent tokens Unicode and literal CR LF tab roundtrip without INI lines\nPASS all other ASCII controls reject instead of silent space conversion\nPASS exact legacy v1 reads spaces raw CR LF tabs and literal percent control tokens\nPASS unknown versions noncanonical escapes overlong text and raw v2 newline reject\nPASS legacy registry read is read-only and explicit next write creates v2 bank\nPASS unsupported library note control rejects before any inactive-bank write\nPASS unsupported branch payload control rejects before settings writes\nPASS Library publishes bounded structural failure reason without user prose\n9 actual native storage-codec cases passed\n \nPASS actual native v2 whole-field exporter→canonical parser pipeline\nPASS preset unsupported control rejects before inactive bank writes\nPASS preset TAB remains a single-line v2 config value and read restores it\n2 actual preset-codec cases passed\n \nPASS mutant CR unescaped\nPASS mutant legacy space lost\nPASS mutant percent unescaped\nPASS mutant unsupported control accepted\nPASS mutant library control write allowed\nPASS mutant reason omitted\nPASS mutant branch control write allowed\nPASS mutant preset control write allowed\n",
+      "exit_code": 0
+    },
+    {
+      "name": "registry-status",
+      "chunk_id": "82777c",
+      "wall_time_seconds": 0.713993276,
+      "exit_code": 0,
+      "original_token_count": 271,
+      "output": "PASS four closed registry reads include missing future group and preserve all state\nPASS malformed or missing head is observed without reset or config writes\nPASS selected readybank and ready0 independently reported\nPASS control and receipt delimiters cannot escape bounded raw header field\nPASS overlong headers are withheld with explicit structural failure\nPASS wrong session unowned protection close and replay perform no header reads\nPASS newer same-stack request is consumed without overwriting active inspector\nPASS late safety GUI or protected world replacement vetoes receipt groups\nPASS last GUI getter world replacement is rejected by subsequent world/pure fence\nPASS loss during publication prevents successful terminal packet\nPASS protected codec boundary probe verifies actual v2 and legacy algorithms without writes\nPASS codec probe foreign or armed-close scope never succeeds\n12 actual registry-status/codec cases passed\n \nPASS mutant remove safety\nPASS mutant remove replay\nPASS mutant remove busy\nPASS mutant remove world getter\nPASS mutant remove publication fence\n"
+    },
+    {
+      "name": "run-preferences-copy",
+      "chunk_id": "15d0de",
+      "wall_time_seconds": 0.000009361,
+      "session_id": 93576,
+      "original_token_count": 426,
+      "output": "PASS explicit historical capture writes profile only and does not alter loaded checkpoint\nPASS current run capture replaces one value snapshot, preserving other registered captures\nPASS preview and read never change live preferences or any profile key\nPASS confirmed cross-run Apply copies only preferences and independently retains target history\nPASS confirmation absent and same-run source cannot apply\nPASS old source witnesses become unavailable instead of reading hidden saves\nPASS old loaded revision, changed archive and consumed nonce cannot write\nPASS newer read during native getter vetoes old Apply before commit\nPASS menu loss in final native root fence vetoes preference write\nPASS failed inactive-bank write never publishes head and no automatic replay\nPASS malformed persisted payload fails closed without partial live migration\nPASS unregistered group and unknown run assignment do not fabricate source preferences\nPASS archive bounds, duplicate run identities and malformed provenance reject atomically\nPASS new game and NG+ do not inherit archive identity as loaded routing state\nPASS final native owner getter archive replacement vetoes direct Apply\nPASS final native owner getter archive replacement rejects ReadNative\nPASS final native owner getter changed archive cannot publish fresh authority\n17 actual cross-run preference cases passed\nPASS mutant different run\nPASS mutant confirmation\nPASS mutant preference-only\nPASS mutant source witness\nPASS mutant source independence\nPASS mutant archive cap\nPASS mutant partial preference copy\nPASS mutant Apply old native-getter-after-heads\nPASS mutant Read old native-getter-after-head\nPASS mutant Publish old native-getter-after-heads\n",
+      "exit_code": 0
+    },
+    {
+      "name": "run-preferences-copy-ui",
+      "chunk_id": "bff229",
+      "wall_time_seconds": 0.000006601,
+      "session_id": 11875,
+      "original_token_count": 94,
+      "output": "13 actual cross-run preference UI cases passed\n1 actual captured checkpoint→native profile→UI preview/confirmation→different loaded run Apply pipeline passed\nPASS mutant reservation getter fence\nPASS mutant confirmed step\nPASS mutant distinct run\nPASS mutant strict copy scope\nPASS mutant response getter fence\nPASS mutant action getter fence\nPASS mutant source parser\n",
+      "exit_code": 0
+    },
+    {
+      "name": "run-copy-codec-pipeline",
+      "chunk_id": "f294b4",
+      "wall_time_seconds": 0.088496002,
+      "exit_code": 0,
+      "original_token_count": 393,
+      "output": "PASS explicit historical capture writes profile only and does not alter loaded checkpoint\nPASS current run capture replaces one value snapshot, preserving other registered captures\nPASS preview and read never change live preferences or any profile key\nPASS confirmed cross-run Apply copies only preferences and independently retains target history\nPASS confirmation absent and same-run source cannot apply\nPASS old source witnesses become unavailable instead of reading hidden saves\nPASS old loaded revision, changed archive and consumed nonce cannot write\nPASS newer read during native getter vetoes old Apply before commit\nPASS menu loss in final native root fence vetoes preference write\nPASS failed inactive-bank write never publishes head and no automatic replay\nPASS malformed persisted payload fails closed without partial live migration\nPASS unregistered group and unknown run assignment do not fabricate source preferences\nPASS archive bounds, duplicate run identities and malformed provenance reject atomically\nPASS new game and NG+ do not inherit archive identity as loaded routing state\nPASS final native owner getter archive replacement vetoes direct Apply\nPASS final native owner getter archive replacement rejects ReadNative\nPASS final native owner getter changed archive cannot publish fresh authority\n17 actual cross-run preference cases passed\nPASS new run history uses single-line v2 and old v1 archive read remains read-only\nPASS unsupported captured identity control rejects before run-copy bank writes\n2 actual v2 run-copy integration cases passed\n"
+    },
+    {
+      "name": "run-copy-registration",
+      "chunk_id": "a22c70",
+      "wall_time_seconds": 0.03455957,
+      "exit_code": 0,
+      "original_token_count": 26,
+      "output": ".....\n----------------------------------------------------------------------\nRan 5 tests in 0.072s\n\nOK\n"
+    },
+    {
+      "name": "run-copy-localization",
+      "chunk_id": "cce2ac",
+      "wall_time_seconds": 0.216538201,
+      "exit_code": 0,
+      "original_token_count": 26,
+      "output": "....\n----------------------------------------------------------------------\nRan 4 tests in 0.235s\n\nOK\n"
+    },
+    {
+      "name": "run-copy-overlays",
+      "chunk_id": "3169c1",
+      "wall_time_seconds": 0.000004331,
+      "session_id": 45344,
+      "original_token_count": 27,
+      "output": ".........\n----------------------------------------------------------------------\nRan 9 tests in 1.066s\n\nOK\n",
+      "exit_code": 0
+    }
+  ]
+}

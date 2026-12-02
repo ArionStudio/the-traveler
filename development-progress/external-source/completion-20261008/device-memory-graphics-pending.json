@@ -1,0 +1,17 @@
+{
+  "device": "work",
+  "project": "the-traveler",
+  "kind": "knowledge",
+  "subject": "the-traveler:redkit-copied-graphics-pregame-settings",
+  "text": "Copied REDkit project startup overwrote seeded editoruser graphics; View > Game Settings > video.general exposes native preset and RT controls. Clicking actual radio circle selected Medium then Low and visibly turned RT off. UIA preset rectangle centers can hit blank space. Save was not sent because foreground moved outside REDkit; readback remains heavy, so gameplay was withheld. Do not claim Low persisted or crash resolved.",
+  "value": {
+    "externalTarget": "user@windows-pc",
+    "evidence": "/mnt/data/user/agent-state/the-traveler/completion-20261008/windows-focus-handoff-current.json",
+    "menuObserved": 34212,
+    "nativePresetSelectionVerified": true,
+    "savedPresetVerified": false
+  },
+  "source": "Owned PID12400 native menu/UIA/captures plus read-only file comparison on 2026-10-08",
+  "tool": "native-redkit-verification",
+  "ttl": 86400
+}

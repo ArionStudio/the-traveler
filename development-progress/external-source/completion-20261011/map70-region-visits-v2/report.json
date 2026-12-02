@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "source": "/mnt/data/user/agent-state/the-traveler/completion-20261011/native70-region-visits-v2",
+  "base": "/mnt/data/user/agent-state/the-traveler/completion-20261011/map-next-window20-v1",
+  "sourceSHA256": "ae850aaf9aa3a397b35af2e0b2f2508584785fd6478f21858d5c9f19d29f97b6",
+  "inputSWFSHA256": "efdcbcf405a2dee529cd6799da587c1eaff64491c4f1f2ddd84cade9101c3011",
+  "candidateSHA256": "0410487a56dde37e04752e4bfaca73f0949c4ab2368159ff0938e467d73fe42b",
+  "changedMethods": [
+    "cfActions",
+    "cfActivate",
+    "cpDraw",
+    "dfApply",
+    "dfDrawControls",
+    "dfEnsureControls",
+    "dfGuide",
+    "dfInfo",
+    "dfReceive",
+    "dfRecord",
+    "dfReset",
+    "ndDrawDetails",
+    "piDraw",
+    "qaDraw",
+    "scDraw",
+    "wmDraw"
+  ],
+  "addedMethods": [
+    "dfRegionClick"
+  ],
+  "preservation": {
+    "assetsByteIdentical": 852,
+    "unchangedABCsByteIdentical": 7,
+    "unchangedBodiesEquivalent": 5737,
+    "unchangedBodiesByteIdentical": 5639,
+    "debugSourcePositionOperandChanges": 384,
+    "serializedTypeAliases": 3,
+    "addedMethods": 1,
+    "nativeRuntimeVerified": false
+  },
+  "structure": {
+    "schemaVersion": 1,
+    "valid": true,
+    "methodsChecked": 503,
+    "instructionsChecked": 49549,
+    "reachableInstructions": 49537,
+    "exceptionMethods": 3,
+    "exceptionHandlersSupported": true,
+    "exceptionEdgesConservative": true,
+    "typeVerification": false,
+    "nativeRuntimeVerified": false,
+    "failureCount": 0,
+    "failures": []
+  },
+  "compilerSHA256": "2e368522ea8ae2b5644851a5dad3ead4053d978b247af3d4a3b1ae152817592d",
+  "nativeRuntimeVerified": false
+}

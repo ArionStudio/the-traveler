@@ -1,0 +1,88 @@
+{
+  "atUtc": "2026-10-06T16:11:16.352635+00:00",
+  "method": "SSH read-only file inventory and ReadAllBytes of installed game scripts, then local static analysis. Private original copies in /tmp only, not bundled. No game/native/REDkit tool invocation.",
+  "sources": [
+    {
+      "file": "content/content0/scripts/game/actor.ws",
+      "bytes": 202662,
+      "sha256": "96e7434ba8cf6ddf7426ff2cb83186be4739a1bf49dc34169d82b337faa26d3d"
+    },
+    {
+      "file": "content/content0/scripts/game/npc/npc.ws",
+      "bytes": 157108,
+      "sha256": "2fb2d0efc8b64e572ef463c64c37510dacd48bba0f54fe533efa88811aab7616"
+    },
+    {
+      "file": "content/content0/scripts/game/player/playerWitcher.ws",
+      "bytes": 367990,
+      "sha256": "12d089b69c5abe3a6f930acf3f5e963c5d4aa0c60b397dce0ce3d68705f3b0aa"
+    },
+    {
+      "file": "content/content0/scripts/game/player/player.ws",
+      "bytes": 61696,
+      "sha256": "eb5b88edea7edd5c90aef2dc75b7b4123df46126a82f65f386f6e924eddfca36"
+    },
+    {
+      "file": "content/content0/scripts/game/gameParams.ws",
+      "bytes": 40270,
+      "sha256": "5ef21dd74e93e89e976a72b4ae8a671e469b6382d43ad0404c5ba8d6940e9004"
+    }
+  ],
+  "observations": [
+    {
+      "file": "game/actor.ws",
+      "lines": "6939-6942",
+      "finding": "Base CActor.GetLevel returns -1. Calling generic actor getter cannot certify level."
+    },
+    {
+      "file": "game/npc/npc.ws",
+      "lines": "2085-2092",
+      "finding": "NPC.GetLevel reads calculated level attribute, while GetLevelFromLocalVar returns currentLevel; distinct meanings."
+    },
+    {
+      "file": "game/npc/npc.ws",
+      "lines": "2095-2149",
+      "finding": "Displayed comparison adds levelFakeAddon, conditionally NG+ extra and cap, checks hostility/Ciri; native deadlyLevel returns empty level text. Empty displayed number is not low or unknown-risk proof."
+    },
+    {
+      "file": "game/npc/npc.ws",
+      "lines": "613-632,1216-1286",
+      "finding": "NG+ and enemy-upscaling logic contains actor-specific exceptions, bonuses and update-state checks. No universal static max(base,player) formula established."
+    },
+    {
+      "file": "game/player/playerWitcher.ws",
+      "lines": "9335-9340",
+      "finding": "Witcher player GetLevel delegates to levelManager; replacer/abstract actor handling separate."
+    },
+    {
+      "file": "game/player/player.ws",
+      "lines": "254,2119-2120",
+      "finding": "Native GetEnemyUpscaling getter declaration; configuration setter exists but no native calls performed."
+    },
+    {
+      "file": "game/gameParams.ws",
+      "lines": "429,456-457,1024-1044",
+      "finding": "Native danger-classification source defaults and saved NG+ level context present. Source defaults are not runtime override proof or player-configured planner +5 margin."
+    }
+  ],
+  "designConsequences": [
+    "Typed actor/class/context observations; -1/invalid is unknown, never zero/at-below-margin.",
+    "Separate calculated attribute, local base value, displayed level/tier, recommended quest level and user margin.",
+    "Native deadly icon/empty text distinct from missing evidence; never derive level by parsing rendered HTML or skull absence.",
+    "Resolve native display rules and classification with current effective context, not hardcoded default thresholds.",
+    "Current loaded entity observations not complete world danger catalogue; preserve source/streaming/context coverage and age.",
+    "No spawning/force-streaming actors or changing scaling/difficulty to query risk.",
+    "Caches invalidated by actor/session/scaling/NG+ changes; only relevant owned observations and bounded updates.",
+    "Verify NPC exceptions, nonhostile/Ciri states and game parameter overrides before claiming complete level coverage."
+  ],
+  "unverified": [
+    "Native runtime getter/class/actor-context integration",
+    "Full-world spawn/future encounter data and effective modifiers",
+    "Per-actor level inference in offline saved-game reader",
+    "Engine active parameter overrides and native UI asset reuse",
+    "Complete geometry and mandatory-vs-incidental encounter classification"
+  ],
+  "nativeRuntimeTested": false,
+  "windowsFilesChanged": false,
+  "rawGameSourceBundled": false
+}

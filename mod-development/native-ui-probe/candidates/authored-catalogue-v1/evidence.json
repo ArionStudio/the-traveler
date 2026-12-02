@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "recordedAtUtc": "2026-10-11T03:29:50.558031+00:00",
+  "status": "Recovered corpus and validated authored identity index; runtime integration and semantic rule validation pending",
+  "index": "mod-development/native-catalogue-identity-v1.json",
+  "indexSHA256": "6df0a4849cae9c5b952812c5bbe3faa04d93de490d973a6bfc0198d3936f7958",
+  "sourceCatalogueSHA256": "b0a2cc9b1cc4567d607d39a1ce4c7d9fd43bf185a013cd92ab8d9d5272be9be0",
+  "sourceJournalSHA256": "ba6ab4463dcf4e671659c1c16147308dea665df19ddb1028cd97c36c719a5228",
+  "counts": {
+    "quests": 452,
+    "checkpoints": 2946,
+    "statuses": {
+      "native_quest": 401,
+      "native_objective": 2022,
+      "native_identity_unavailable": 971,
+      "native_objective_alias": 4
+    },
+    "uniqueNativePairs": 2011,
+    "sharedCataloguePairs": 11
+  },
+  "identityTestsPassed": 7,
+  "coordinatesIncluded": false,
+  "saveProgressIncluded": false,
+  "nativeAvailabilityVerified": false,
+  "nativeRuleSemanticsVerified": false
+}

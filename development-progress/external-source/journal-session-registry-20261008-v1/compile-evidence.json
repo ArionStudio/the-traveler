@@ -1,0 +1,27 @@
+{
+  "candidate_only": true,
+  "no_deployment_gui_or_native_writes": true,
+  "source_sha256": "17e95f70efafe21ceaf4ce009fb3754071b9afbd29d94cdccf4ab38c5d51f7ed",
+  "receipt": {
+    "Name": "compile-session-journal-registry-v1",
+    "Executable": "C:\\WitcherMod\\verification\\g0-isolated\\toolkit\\bin\\x64_RedKit\\wcc_lite.exe",
+    "GameLaunchRequested": false,
+    "ProcessId": 2768,
+    "StartedUtc": "2026-10-08T00:51:08.1143744Z",
+    "Status": "exited",
+    "ExitCode": 0,
+    "Arguments": "compilescripts C:\\WitcherMod\\verification\\g0-isolated\\depot\\scripts -patch=C:\\WitcherMod\\verification\\journal-session-registry-20261008-v1\\source -out=C:\\WitcherMod\\verification\\journal-session-registry-20261008-v1\\outputs\\v1\\ -agreetoterms -noninteractivecrash -uncookDir C:\\WitcherMod\\verification\\g0-isolated\\depot\\ -workspaceDir C:\\WitcherMod\\verification\\journal-session-registry-20261008-v1\\workspace\\"
+  },
+  "script_errors": [],
+  "bootstrap_error_lines_before_parse": 28,
+  "metadata_assert_lines": 19,
+  "generated_nodes": [],
+  "artifacts": [
+    {
+      "FullName": "C:\\WitcherMod\\verification\\journal-session-registry-20261008-v1\\outputs\\v1\\blob.rsblob",
+      "Length": 21000
+    }
+  ],
+  "blob_bytes": 21000,
+  "blob_sha256": "52d4d02aecf6fabbeb4ae80bdef57aa5c13b801a2705585e28e22990b17365c7"
+}

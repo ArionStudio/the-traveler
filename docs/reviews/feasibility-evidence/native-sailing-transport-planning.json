@@ -1,0 +1,54 @@
+{
+  "atUtc": "2026-10-06T16:03:00.564442+00:00",
+  "method": "Read-only static inspection of copied installed game MapMenu source. No game calls, controls, settings or native tools executed.",
+  "source": {
+    "file": "content/content0/scripts/game/gui/menus/mapMenu.ws",
+    "sha256": "5da801b6ddeee1b2f5825098fac5ca2ee6801d0da005e042da8bc6c57f48a678"
+  },
+  "observations": [
+    {
+      "lines": "1035-1047",
+      "finding": "Map pin projection suppresses RoadSign while IsSailing and Harbor otherwise; harbor/signpost mode not interchangeable."
+    },
+    {
+      "lines": "1100-1110",
+      "finding": "Pin payload identifies fast travel for RoadSign, Harbor and Transport."
+    },
+    {
+      "lines": "1878-1926",
+      "finding": "Pin action checks world availability, native local/global fast-travel action permissions and disabled destination."
+    },
+    {
+      "lines": "1929-1962",
+      "finding": "Sailing and ordinary entry-source handling differ; DBG allowance is not a planner transport capability to enable."
+    },
+    {
+      "lines": "1973-1996",
+      "finding": "Separate local/global native teleport paths and game-time advancement. Planner elapsed-time cost must not be confused with native world clock."
+    }
+  ],
+  "designConsequences": [
+    "Mode-aware directed transport graph, full access/transition/arrival costs.",
+    "Never treat every harbor as an ordinary land signpost or boat landing without verified evidence.",
+    "Native IsSailing state and destination unlock/action status remain authoritative; route settings cannot unlock/teleport/spawn/control.",
+    "Unknown boat condition, availability or sea geometry cannot be represented as zero cost or verified direct path.",
+    "Ground-footstep renderer not assumed to render sea travel; preserve valid native marker/goal guidance and independently verified map paths.",
+    "Verified game-time deadlines require distinct constraints from optimization of elapsed player travel time."
+  ],
+  "notProven": [
+    "Complete per-region reachable sea geometry and usable shore transitions",
+    "Native boat availability/condition enumeration and transport cost measurement",
+    "Native harbor destination eligibility and dynamic state across all regions",
+    "Actual content deadline mapping and in-game-time implications"
+  ],
+  "nativeRuntimeTested": false,
+  "windowsFilesChanged": false,
+  "acceptedProductPolicy": {
+    "default": "allow optional boat shortcuts when supported whole-journey estimate is faster",
+    "alternative": "boats only for necessary crossings",
+    "scope": "Separate per-run transport preference, independently copyable and included in own settings presets. Foot/horse preference governs land legs.",
+    "cost": "Approach usable available boat, boarding, sailing, disembarking and onward travel, including switching/access restrictions and separate fast-travel policy.",
+    "behaviour": "Routing/guidance only, no autonomous sailing/spawn/teleport/native discovery change. Native transport eligibility and data coverage required; no globally fastest guarantee."
+  },
+  "updatedAtUtc": "2026-10-06T16:05:35.047064+00:00"
+}

@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "createdUtc": "2026-10-09T00:27:34.453537+00:00",
+  "scope": "Native visual-only local-corridor footprint entity service and protected asset trial",
+  "sources": {
+    "mod-development/native-ui-probe/source/planner_world_route_trail.ws": "2f1f13797acd69fa0b8bd759b9f9cf2ca36958e85ba75e0d80aef7488382cb76",
+    "mod-development/verification/probes/traveler_world_trail_trial.ws": "94dc730c8462756cd6135f126e4038b2e285417430bc709915b38b7743b30f85",
+    "mod-development/native-ui-probe/source/planner-world-route-assets.json": "8659ec191215da047fa07bb8ede883459d8804b38cac795c59f3f3195d69d285",
+    "mod-development/native-ui-probe/WORLD-ROUTE-TRAIL.md": "ac08b8fb5d5a37f106244b69274c708b3a1df4432c76504901173d96349644d6",
+    "mod-development/native-ui-probe/test-world-route-trail.py": "0598d005f5e9a7986e8e25623f4195576bc27f71b796be3e010dba4195f3f97c",
+    "mod-development/native-ui-probe/test-world-route-trial.py": "0543a7d5979798234174cfbe647b16f8a6308b65c4c5c0a6b12a38f5f50b0337",
+    "mod-development/native-ui-probe/test-world-route-ground-pipeline.py": "6e5379911f7de896f234c95080c1e1507180ff790e5dfea6ba7df0997d69c44a"
+  },
+  "sourceChecks": {
+    "entityService": 19,
+    "entityServiceMutations": 9,
+    "protectedTrial": 8,
+    "protectedTrialMutations": 4,
+    "actualGroundProducerPipeline": 6,
+    "pipelineMutations": 2,
+    "actualStreamed128mProducer": true,
+    "rawNativeAPIAndEnumUsageChecked": true
+  },
+  "nativeCompilationVerified": false,
+  "assetsAuthored": false,
+  "nativeDependenciesResolved": false,
+  "nativeRenderingVerified": false,
+  "nativeSaveSerializationVerified": false,
+  "automaticProductActivation": false,
+  "nextContentVisitCertified": false,
+  "globalRouteAvailable": false,
+  "stockGameWrites": false,
+  "ownVisualEntityCreation": true,
+  "limits": {
+    "liveEntities": 8,
+    "newEntitiesPerUpdate": 4,
+    "contactQueriesPerUpdate": 8,
+    "intervalMs": 250,
+    "serviceCheckedBudgetMs": 25,
+    "nativeCallsPreemptible": false,
+    "traceHalfHeightMetres": 0.35,
+    "contactDistanceMetres": 0.2,
+    "minimumNormalZ": 0.8,
+    "stepSpacingMetres": 1.2,
+    "explicitTrialMaximumSeconds": 30
+  },
+  "remainingGates": [
+    "Author/cook exact owned CEntity-derived templates and separate particle resource",
+    "Resolve native left/right decal texture dependencies",
+    "Official native type compilation of new source/probe",
+    "Flat/slope/stairs/stacked-floor/day/night/senses/depth native render fit",
+    "Native creation/cleanup/serialization/performance",
+    "Authoritative next eligible Selected content-visit handoff before product activation"
+  ],
+  "independentReviewPending": true
+}

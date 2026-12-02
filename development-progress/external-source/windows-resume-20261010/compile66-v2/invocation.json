@@ -1,0 +1,18 @@
+{
+  "command": "powershell.exe -NoProfile -NonInteractive -ExecutionPolicy Bypass -File C:/WitcherMod/verification/combined66-v2-ee4b5faea78f4e878e7498c76ea49c8a/compile.ps1",
+  "preparation": {
+    "schemaVersion": 1,
+    "operation": "combined66-v2-ee4b5faea78f4e878e7498c76ea49c8a",
+    "windowsRoot": "C:/WitcherMod/verification/combined66-v2-ee4b5faea78f4e878e7498c76ea49c8a",
+    "sourceCount": 66,
+    "sourceManifestSHA256": "c4cd0a69133a116cfdbdf438d4d30a823b2b541ae8924a524baab0e59b502c22",
+    "runnerSHA256": "c9eb3a7322ec86eb1b17a731cb886008569a835f367ea494c5aa998bd378cdb7",
+    "compileScriptSHA256": "74e9cbde24500d938c87f6f333f1f0940c57fc70b43df87cc2eb6e96f89b4a86",
+    "nativeExecuted": false,
+    "remoteFilesCreated": false,
+    "WindowsOperationsPerformed": false,
+    "authorization": "User authorized Windows continuation",
+    "priorFailedCompile": "compile66-v1"
+  },
+  "desktopInput": false
+}

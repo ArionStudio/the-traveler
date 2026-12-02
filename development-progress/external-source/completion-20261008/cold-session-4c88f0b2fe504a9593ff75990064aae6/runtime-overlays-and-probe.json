@@ -1,0 +1,39 @@
+{
+  "editorAbsent": true,
+  "overlays": [
+    {
+      "bytes": 561,
+      "path": "bin/config/base/the_traveler_shared.ini",
+      "regular": true,
+      "reparsePoint": false,
+      "sha256": "475db674af610f019ef66e660181f6ba0cf8b65aed6f53e3b83673cc5672d278"
+    },
+    {
+      "bytes": 365,
+      "path": "bin/config/r4game/user_config_matrix/pc/the_traveler_shared.xml",
+      "regular": true,
+      "reparsePoint": false,
+      "sha256": "aae737c502b4b56ad27ed648f850219e7004a141b3b25058e68492a1c39cd112"
+    },
+    {
+      "bytes": 2169,
+      "path": "bin/config/base/the_traveler_library.ini",
+      "regular": true,
+      "reparsePoint": false,
+      "sha256": "9e2d8ac58554f661c83206cd71eb6d66191c4eaba88cd29b9029ec69e3c9d65a"
+    },
+    {
+      "bytes": 269,
+      "path": "bin/config/r4game/user_config_matrix/pc/the_traveler_library.xml",
+      "regular": true,
+      "reparsePoint": false,
+      "sha256": "86d64419aeabca047d079d970680c83660045a3ab53b1feab7854a1d8c9c106f"
+    }
+  ],
+  "projectProbe": {
+    "bytes": 22869,
+    "path": "C:/WitcherMod/verification/desktop-runner-v1/project/traveler_automation/workspace/scripts/local/travelerprobes/traveler_isolated_persistence.ws",
+    "present": true,
+    "sha256": "d495fe3f8f967e8cbcfcddc45740f470d00fb05ee5335b0b35a7ed9ae2caa016"
+  }
+}

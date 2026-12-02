@@ -1,0 +1,158 @@
+{
+  "format": "witcher-native-source-link-interface-v1",
+  "atUtc": "2026-10-06T17:38:05.587871+00:00",
+  "gameVersion": "5.00c",
+  "method": "Read-only inspection of copied current installed native menu scripts and REDkit ActionScript. No external browser opening or native calls.",
+  "sources": [
+    {
+      "file": "scripts/game/gui/menus/popupMenu.ws",
+      "sha256": "55428f7ff8ec8f1106631aee249892d5b4ca6414c40186f16fa02d4761536608",
+      "references": [
+        {
+          "line": 427,
+          "symbols": [
+            "OnSignalOpenUrl"
+          ]
+        },
+        {
+          "line": 435,
+          "symbols": [
+            "RequestLinkLoad"
+          ]
+        }
+      ]
+    },
+    {
+      "file": "scripts/game/systems/modHandlerSystem.ws",
+      "sha256": "b46cac1ce5ddf60a2a62d4a696e971ab82d9987f410a450b338835f41c5e2ccc",
+      "references": [
+        {
+          "line": 140,
+          "symbols": [
+            "OpenLinkInBrowserLatent"
+          ]
+        }
+      ]
+    },
+    {
+      "file": "scripts/game/gui/menus/modmenu_states/modMenuStates.ws",
+      "sha256": "698cffd2b031f25c539a135986d637d96ed62cc809c2b2ee172a67ea0199f882",
+      "references": [
+        {
+          "line": 195,
+          "symbols": [
+            "OpenLinkInBrowserLatent"
+          ]
+        }
+      ]
+    },
+    {
+      "file": "scripts/game/gui/main_menu/ingameMenu.ws",
+      "sha256": "7ff28bec9cea34b55364160df7f2929dcee0aa2e7a5c7530cc77449405e50516",
+      "references": [
+        {
+          "line": 155,
+          "symbols": [
+            "ShowTelemetryDataRequestPopup"
+          ]
+        },
+        {
+          "line": 289,
+          "symbols": [
+            "ShowTelemetryDataRequestPopup"
+          ]
+        },
+        {
+          "line": 3275,
+          "symbols": [
+            "ShowTelemetryDataRequestPopup"
+          ]
+        },
+        {
+          "line": 5247,
+          "symbols": [
+            "ShowTelemetryDataRequestPopup"
+          ]
+        },
+        {
+          "line": 5253,
+          "symbols": [
+            "telemetrydatarequest.qrcode"
+          ]
+        },
+        {
+          "line": 5257,
+          "symbols": [
+            "ShowTelemetryDataRequestPopup"
+          ]
+        },
+        {
+          "line": 5262,
+          "symbols": [
+            "GalaxyOpenTelemetryTakeoutLink"
+          ]
+        }
+      ]
+    },
+    {
+      "file": "redkit/r4data/gameplay/gui_new/actionscript/red/game/witcher3/menus/common/URLButton.as",
+      "sha256": "a0fad1b46d74c24ea8bbfb64dfde482d3bf17cb27a1ceb774b812f6a50a4008e",
+      "references": [
+        {
+          "line": 289,
+          "symbols": [
+            "signalOpenUrl"
+          ]
+        },
+        {
+          "line": 291,
+          "symbols": [
+            "OnSignalOpenUrl"
+          ]
+        },
+        {
+          "line": 296,
+          "symbols": [
+            "signalOpenUrl"
+          ]
+        }
+      ]
+    }
+  ],
+  "findings": [
+    "Native URLButton emits an indexed URL event. Popup routes it to RequestLinkLoad with ETermsLinkType. Naming a control URLButton does not prove arbitrary article URL support.",
+    "ModHandlerSystem.OpenLinkInBrowserLatent accepts ETermsLinkType, not an arbitrary URL string in the inspected signature. The native mod-menu path is for predefined terms/privacy links.",
+    "A native telemetry popup displays QR buffer ID and localized text; its click calls a dedicated Galaxy telemetry link opener. This establishes QR presentation precedent, not a generic QR-generation/article-open API.",
+    "No general arbitrary-URL/clipboard API established by this bounded scan. This is not proof none exists in all native APIs."
+  ],
+  "proposal": {
+    "status": "Accepted in-game-first source view; native QR image display and optional arbitrary URL opening remain technical gates.",
+    "entry": "Source action in selected step/choice/help details, not extra persistent map pane.",
+    "sourceView": "Article title, exact canonical HTTPS URL, source kind, verification date/coverage and optional QR. Controller focus/Back restores detail/route position.",
+    "qr": "Possible own pre-generated image per cited URL, cooked as normal mod asset and presented with existing QR/image control if supported. Do not mislabel current fixed QR buffer as general generation API.",
+    "offline": "Bundled concise help and source metadata remain readable without fetching articles. QR opens on another device; no mandatory network/account/helper for help.",
+    "openArticle": "Explicit supported native open only after arbitrary target and platform behaviour verified; otherwise source/address view. No DLL, shell commands or silently launched companion.",
+    "spoilers": "Sources follow currently visible help/knowledge projection. Never send a protected future-branch title/URL/QR to Flash just because a source exists in the raw catalogue. Explicit external full article can contain spoilers; it never persists new planner knowledge.",
+    "identity": "Named source uses verified canonical URL/article identity, not translated quest name as path. Locale-specific sources only where reviewed; no links invented from auto-translated titles.",
+    "question": null,
+    "evidenceReport": "docs/reviews/feasibility-evidence/native-source-link-interface.json",
+    "acceptedBehaviourReference": "acceptedRequirements.sourceCitationInterface",
+    "userAnswer": "Najpierw pokaż źródło i QR w grze (rekomendowane)"
+  },
+  "nativeRuntimeTested": false,
+  "applicationChanged": false,
+  "windowsFilesChanged": false,
+  "acceptedPolicy": {
+    "userAnswer": "Najpierw pokaż źródło i QR w grze (rekomendowane)",
+    "acceptedAtUtc": "2026-10-06T17:41:42.828920+00:00",
+    "default": "Source action first opens an in-game citation view, never directly opens an external article.",
+    "content": "Article title, canonical HTTPS address, source kind and verification status, with QR for phone access when native image display is verified.",
+    "context": "Action belongs to selected step/choice/help details. Controller Back restores the originating detail and focus; no extra permanent map panel.",
+    "offline": "Bundled help and citation metadata remain usable offline. Internet is required only to read the external article on the chosen device.",
+    "externalOpen": "Separate explicit action only if official API supports arbitrary cited URLs. Otherwise exact address remains readable. No custom DLL or assumed external helper.",
+    "spoilers": "Citations obey selected-save/archive knowledge before presentation. External articles may include further spoilers; visiting/revealing never persists planner knowledge.",
+    "verification": "Accepted product behaviour; own QR asset display and arbitrary external URL opening remain unverified. Fixed native QR/link widgets are precedent only.",
+    "implementationAuthorized": false
+  },
+  "updatedAtUtc": "2026-10-06T17:41:42.828920+00:00"
+}

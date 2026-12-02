@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "files": [
+    {
+      "source": "/mnt/data/user/agent-state/the-traveler/completion-20261011/native68-minimap-v2/source/planner_minimap_guidance.ws",
+      "path": "workspace/scripts/local/witcherplanner/planner_minimap_guidance.ws",
+      "sourceSHA256": "816f1e1784b73d6c07851c4e7c8a46904096999d1580182518aac3cfeb9644eb",
+      "expectedBeforeSHA256": "0a9a60cb4f421c06ad0ae5a366d8b4fd88eb74bc52a707556fa6ed6335b48528",
+      "expectNew": false,
+      "utf8BOM": true
+    },
+    {
+      "source": "/mnt/data/user/agent-state/the-traveler/completion-20261011/native68-minimap-v2/source/planner_ground_lookahead.ws",
+      "path": "workspace/scripts/local/witcherplanner/planner_ground_lookahead.ws",
+      "sourceSHA256": "c6771575ebca488fa275e0cd390f98d025a279c81c4433fbe9c604182e187eda",
+      "expectedBeforeSHA256": "602061609cd0787a2e5d507d5865e5474ee10876407ac546d229cc16d430bbd6",
+      "expectNew": false,
+      "utf8BOM": true
+    },
+    {
+      "source": "/mnt/data/user/agent-state/the-traveler/completion-20261011/native68-minimap-v2/source/planner_minimap_lookahead.ws",
+      "path": "workspace/scripts/local/witcherplanner/planner_minimap_lookahead.ws",
+      "sourceSHA256": "e441fb738e950728425f1ee4813085c366962f96a475f2c880068a2c9f1bd658",
+      "expectedBeforeSHA256": null,
+      "expectNew": true,
+      "utf8BOM": true
+    }
+  ]
+}

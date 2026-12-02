@@ -1,0 +1,17 @@
+{
+  "profiled": false,
+  "label": "after-wall",
+  "package": "/tmp/witcher-audit/created-save-operation-cache-20261009-v1",
+  "seconds": [
+    19.604208083008416,
+    0.5080089650582522,
+    0.5066628210479394
+  ],
+  "target": [
+    "C:/Users/user/Documents/TheTraveler-Verification-568ae3db125749a98cd6387147e5eaf9/gamesaves/ManualSave_11eed1_7ea4a000_3f37cba.sav",
+    "ManualSave_11eed1_7ea4a000_3f37cba.sav"
+  ],
+  "contextBytes": 115873943,
+  "nativeCalls": 0,
+  "scope": "pure guarded local load_target refresh=False over exact copied actual cold58 context/session/attachment"
+}

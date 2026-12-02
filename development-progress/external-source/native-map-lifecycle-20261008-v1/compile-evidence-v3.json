@@ -1,0 +1,48 @@
+{
+  "kind": "native-map-popup-classifier-v3-compile",
+  "officialCompilerExitCode": 0,
+  "sourceHashes": {
+    "mod-development/verification/desktop-runner/traveler_test_session.ws": "751ef910e25f7548d71d2db3aec4fc43ccc5bfae5bd98a7b1bf093dbe4fc258c",
+    "mod-development/verification/desktop-runner/traveler_test_map_lifecycle.ws": "e2121af735667a82e9ada1d75197190607708f4b332e10b3a9df5d808c870d26"
+  },
+  "blob": {
+    "path": "/mnt/data/user/agent-state/the-traveler/native-map-lifecycle-20261008-v1/blob-v3.rsblob",
+    "sha256": "c60e8ef0e63c958da71ffca2902ae5d3a7b5d05a7862e2855322fda05637bcb3",
+    "bytes": 16202
+  },
+  "baseCodeNodes": 1366489,
+  "patchCodeNodes": 3665,
+  "patchCompileErrorCount": 0,
+  "missingScriptSourceAssertCount": 18,
+  "otherBootstrapErrorCount": 26,
+  "gameLaunchRequested": false,
+  "nativeRuntimeVerified": false,
+  "sourceChecksAtSnapshot": 48,
+  "sourceOnlyCorrectionSupersedesV3": {
+    "sourceSHA256": "372c9d860835493c0987cb3cf6b0b74e4589d3488d0354d9ef966bbfcc1e4a15",
+    "testsSHA256": "6bcb44203683d60e59ee3a374ff8f65b71d3e06bf694bbd2c470111093063eb5",
+    "checks": 49,
+    "change": "Second stock modal read occurs before final fresh names read; final list remains last native popup predicate read.",
+    "nativeCompileVerified": false,
+    "nativeRuntimeVerified": false,
+    "evidenceLimit": "Mock getter reentry is source robustness evidence, not observed native callback behavior."
+  },
+  "proof": [
+    {
+      "path": "/mnt/data/user/agent-state/the-traveler/native-map-lifecycle-20261008-v1/compile-native-map-lifecycle-v3-receipt.json",
+      "sha256": "d9e1e14d110c93a322ce829f3d5f9bafd9b472bd83951f0bc61df2b32e134b14",
+      "bytes": 736
+    },
+    {
+      "path": "/mnt/data/user/agent-state/the-traveler/native-map-lifecycle-20261008-v1/compile-native-map-lifecycle-v3-stdout.txt",
+      "sha256": "aa091b6b5383230464111ff8d9c6e3cf205b1a5aab777d7ec2b4d732dce1f880",
+      "bytes": 66808
+    },
+    {
+      "path": "/mnt/data/user/agent-state/the-traveler/native-map-lifecycle-20261008-v1/compile-native-map-lifecycle-v3-stderr.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    }
+  ],
+  "caveat": "Native successful blob compilation retains bootstrap assertions/settings errors. No clean native run, actual popup-list semantics or runtime fix established."
+}

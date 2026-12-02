@@ -1,0 +1,11 @@
+{
+    "Name":  "import-traveler-control61-worldmap-20261010-2eee66084dae4754b3a5c605a1c2f930",
+    "ProcessId":  9924,
+    "Executable":  "C:\\WitcherMod\\verification\\g0-isolated\\toolkit\\bin\\x64_RedKit\\wcc_lite.exe",
+    "Arguments":  "import -depot=local -file=C:/WitcherMod/verification/native-map-slice-v1/manual-candidates/import-traveler-control61-worldmap-20261010-2eee66084dae4754b3a5c605a1c2f930/source/panel_worldmap.swf -out=C:/WitcherMod/verification/native-map-slice-v1/manual-candidates/import-traveler-control61-worldmap-20261010-2eee66084dae4754b3a5c605a1c2f930/outputs/panel_worldmap.redswf -agreetoterms -noninteractivecrash -uncookDir C:/WitcherMod/verification/g0-isolated/depot/ -workspaceDir C:/WitcherMod/verification/native-map-slice-v1/manual-candidates/import-traveler-control61-worldmap-20261010-2eee66084dae4754b3a5c605a1c2f930/workspace/",
+    "StartedUtc":  "2026-10-10T11:43:01.8569706Z",
+    "EndedUtc":  "2026-10-10T11:46:02.1924798Z",
+    "Status":  "timeout-owned-process-stopped",
+    "ExitCode":  -1,
+    "GameLaunchRequested":  false
+}

@@ -1,0 +1,41 @@
+{
+  "schemaVersion": 1,
+  "observedAtUtc": "2026-10-09T15:48:50.748478+00:00",
+  "actualNativePacket": {
+    "path": "/mnt/data/user/agent-state/the-traveler/completion-20261008/cold-branch58-b97e4078aa73425e8bb6db834fb20d11/lifecycle/checkpoint-snapshot-310001.log",
+    "sha256": "8304ac39e883618d95331f1f9ee9e275ab9938412969dcd3970016c6616de093",
+    "session": 110001,
+    "request": 310001,
+    "fields": 31,
+    "utf16Units": 533,
+    "nativeEndResult": "ok"
+  },
+  "matchedBinary": {
+    "path": "/mnt/data/user/agent-state/the-traveler/completion-20261008/startup-hang-minidump-5176/editor.exe",
+    "sha256": "422cebbcefde36375908cdd78d097a4672ef26f28494b2f1dc09b66b7a72aa46",
+    "imageBase": "0x140000000",
+    "timestamp": "0x6abe1bcb",
+    "function": "funcStrChar",
+    "mapPath": "/mnt/data/user/agent-state/the-traveler/completion-20261008/startup-hang-minidump-5176/editor.map.gz",
+    "functionRVA": "0x3bff370",
+    "functionBytesSHA256": "d935ea85815114a7ff8b21e78e462d408e95ba05b64eb298dd1487cc57f73abe",
+    "clampRVA": "0x3bff3a8",
+    "clampBytes": "83fa207d09ba2000000089542448",
+    "observedOperation": "cmp edx,32; jge; mov edx,32; store argument",
+    "scope": "Signed inputs below32 become SPACE before string construction. This matches native packet %C00 for spaces and raw CR."
+  },
+  "parserCodec": "native_strchar_clamped_legacy_v1",
+  "recoveredSnapshot": {
+    "path": "/tmp/witcher-audit/snapshot-native-310001-recovered.json",
+    "sha256": "ddd65d640ba0e83b3d0feb4343e27d1cfb6f2eb7909ba1db6fd6b625e90fe7ae",
+    "revision": 6,
+    "orderedStops": 2,
+    "deferrals": 1,
+    "noteHasExactRawCR": true
+  },
+  "nativeReadOnlyTransportObserved": true,
+  "nativeDiskDurabilityVerified": false,
+  "configByteRepairPerformed": false,
+  "legacyNativeCodecDoesNotEscapeCRLF": true,
+  "historicalIntendedCodecAndMockMismatchPreserved": true
+}

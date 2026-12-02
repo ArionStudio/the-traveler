@@ -1,0 +1,157 @@
+{
+  "kind": "authored-path-probe-source-and-control-flow-audit-v1",
+  "probe": "/home/user/projects/private/the-traveler/mod-development/verification/probes/traveler_authored_path.ws",
+  "probeSHA256": "a80e2c933702359848ae37ce06b03952c5abf0c2cb0fdf056551f99168fab2f6",
+  "nativeDeclarations": [
+    {
+      "file": "scripts/engine/game.ws",
+      "symbol": "GetWorld",
+      "line": 155,
+      "sha256": "bd08072a0d58b33cde9ee67d32193491989a4a4becaaa3988868e69262137af4"
+    },
+    {
+      "file": "scripts/engine/game.ws",
+      "symbol": "GetEntitiesByTag",
+      "line": 140,
+      "sha256": "bd08072a0d58b33cde9ee67d32193491989a4a4becaaa3988868e69262137af4"
+    },
+    {
+      "file": "scripts/engine/world.ws",
+      "symbol": "GetDepotPath",
+      "line": 80,
+      "sha256": "543a33b221ede62447c90d2db2a6e818dc56f7b83d3b3c77fd1d2340f9fc133c"
+    },
+    {
+      "file": "scripts/engine/node.ws",
+      "symbol": "GetWorldPosition",
+      "line": 24,
+      "sha256": "ff72fe14c92add35d54442caa71fd5ffe5823f92156e048b3b20c63fa153b659"
+    },
+    {
+      "file": "scripts/engine/entity.ws",
+      "symbol": "GetComponentByClassName",
+      "line": 249,
+      "sha256": "a94b54d5c704df86dccf08539836f83ec8de90f395b74abb036b1c2668210bf7"
+    },
+    {
+      "file": "scripts/engine/pathComponent.ws",
+      "symbol": "GetPointsCount",
+      "line": 26,
+      "sha256": "ac73ba2bedff6ad3e47e1c2eea2de4dd625a8bc2a548342a63c82f38eea67189"
+    },
+    {
+      "file": "scripts/engine/pathComponent.ws",
+      "symbol": "GetWorldPoint",
+      "line": 27,
+      "sha256": "ac73ba2bedff6ad3e47e1c2eea2de4dd625a8bc2a548342a63c82f38eea67189"
+    },
+    {
+      "file": "scripts/core/string.ws",
+      "symbol": "NameToString",
+      "line": 66,
+      "sha256": "8175102ffa4930e2454c1d108a1cd81cfee1d2dbc585cea1befb7f9ed8c27d52"
+    },
+    {
+      "file": "scripts/core/string.ws",
+      "symbol": "StrLen",
+      "line": 6,
+      "sha256": "8175102ffa4930e2454c1d108a1cd81cfee1d2dbc585cea1befb7f9ed8c27d52"
+    },
+    {
+      "file": "scripts/core/string.ws",
+      "symbol": "StrMid",
+      "line": 30,
+      "sha256": "8175102ffa4930e2454c1d108a1cd81cfee1d2dbc585cea1befb7f9ed8c27d52"
+    },
+    {
+      "file": "scripts/core/string.ws",
+      "symbol": "StrFindFirst",
+      "line": 12,
+      "sha256": "8175102ffa4930e2454c1d108a1cd81cfee1d2dbc585cea1befb7f9ed8c27d52"
+    },
+    {
+      "file": "scripts/core/math.ws",
+      "symbol": "AbsF",
+      "line": 97,
+      "sha256": "e4c280fb193cc1e8c3f25f332b611d55c33bbec39535661cdc607accaf63920b"
+    },
+    {
+      "file": "scripts/core/math.ws",
+      "symbol": "VecDistance",
+      "line": 362,
+      "sha256": "e4c280fb193cc1e8c3f25f332b611d55c33bbec39535661cdc607accaf63920b"
+    },
+    {
+      "file": "scripts/core/misc.ws",
+      "symbol": "LogChannel",
+      "line": 9,
+      "sha256": "60273aebc25f572f26318102e146cdd80cc086504d2e16a9c66d5d04b71d82f3"
+    }
+  ],
+  "sourceControlFlowExecutedWithMocks": true,
+  "behaviorChecksPassed": 39,
+  "behaviorChecks": [
+    "missing game",
+    "missing player",
+    "missing world",
+    "different world",
+    "invalid tag ''",
+    "invalid tag 'xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx'",
+    "invalid tag 'path\\nspoof'",
+    "invalid tag 'path|spoof'",
+    "invalid tag 'path name'",
+    "invalid player coordinates",
+    "empty tag result",
+    "nine entities",
+    "null entity after valid path",
+    "duplicate entity",
+    "duplicate path handles",
+    "missing path after valid path",
+    "component cannot cast to path",
+    "rejected point count -1",
+    "rejected point count 0",
+    "rejected point count 1",
+    "rejected point count 65",
+    "rejected point count 1000000",
+    "invalid native X nan",
+    "invalid native X inf",
+    "invalid native X -inf",
+    "invalid native X 1000001.0",
+    "invalid native Y nan",
+    "invalid native Y inf",
+    "invalid native Y -inf",
+    "invalid native Y 1000001.0",
+    "invalid native Z nan",
+    "invalid native Z inf",
+    "invalid native Z -inf",
+    "invalid native Z 1000001.0",
+    "path outside player-local extent",
+    "path beyond first-point extent",
+    "bounded extent but excessive accumulated length",
+    "maximum eight paths and 512 original points read once then logged in native order",
+    "inclusive 128m path extent and 256m player distance"
+  ],
+  "limits": {
+    "maxEntities": 8,
+    "pointsPerPath": [
+      2,
+      64
+    ],
+    "maxCachedNativePoints": 512,
+    "maxPlayerDistanceMeters": 256,
+    "maxFirstPointExtentMeters": 128,
+    "maxPathLengthMeters": 512,
+    "nativeTagQueries": 1
+  },
+  "sourceAuditPassed": true,
+  "compileVerified": false,
+  "runtimeVerified": false,
+  "groundRouteVerified": false,
+  "limitations": [
+    "Mock execution checks owned source branches and native-call ordering; it does not implement REDkit's VM.",
+    "GetEntitiesByTag's native internal lookup/allocation time is not bounded by the exposed signature.",
+    "A verified exact loaded path tag/world is required; no fabricated default tag is provided.",
+    "Indexed authored geometry does not prove walkability, connected road graph, floor/door access or horse suitability.",
+    "Real log-channel visibility and console name/string argument syntax need manual native acceptance."
+  ]
+}

@@ -1,0 +1,168 @@
+{
+  "schemaVersion": 1,
+  "createdUtc": "2026-10-09T01:24:14.805452+00:00",
+  "scope": "Automatic next saved Selected activity after native completion or accepted return-level condition; same-target drift refresh. Bounded current-world FOOT corridor.",
+  "sources": [
+    {
+      "path": "/home/user/projects/private/the-traveler/mod-development/native-ui-probe/candidates/ground-successor-v1/planner_ground_successor.ws",
+      "sha256": "4a20c74a44f1c377d70b34c143d4d6c232af21e546740a8ba25346c42a84a963",
+      "bytes": 17819
+    },
+    {
+      "path": "/home/user/projects/private/the-traveler/mod-development/native-ui-probe/candidates/ground-successor-v1/planner_ground_successor_search.ws",
+      "sha256": "17964110d6aa83b45d63ed8da578c04d1ae3c573d0a23e50b2dea0dca1138846",
+      "bytes": 13626
+    },
+    {
+      "path": "/home/user/projects/private/the-traveler/mod-development/native-ui-probe/generate-ground-successor.py",
+      "sha256": "6d94b2700fb27f8fd701f7dd708507bcf679f2da45a6a9ae3c4815be38c8ab19",
+      "bytes": 1728
+    },
+    {
+      "path": "/home/user/projects/private/the-traveler/mod-development/native-ui-probe/test-ground-successor.py",
+      "sha256": "2af6c0b2fe42b0bb132e8a6614414a9d2eefc720e21a09a06bcf8dc8286a5a8b",
+      "bytes": 22269
+    }
+  ],
+  "invocation": [
+    "Existing HUD poll invokes CR4Game.TravelerGroundGuidanceRead; new wrapper seeds only from actually accepted native Selected-origin role. No new UI input is required after this initial handoff.",
+    "Native progress or current guidance invalidity reserves successor work. Fresh saved first remaining pair is selected on a later poll; original manual membership and order are unchanged.",
+    "Exactly one original active current-world native point marker is resolved, then the actual generated streamed search/reanchor runs. Fresh accepted geometry is consumed by the existing HUD/world-trail publishers using NextContentIntent."
+  ],
+  "ownership": {
+    "selectedOriginPrerequisite": {
+      "path": "/home/user/projects/private/the-traveler/mod-development/native-ui-probe/candidates/ground-selected-origin-v1/planner_ground_selected_origin.ws",
+      "sha256": "1f6b44f0fbe327d2ae34eefe2fb79e051133312f174ce0f90dcb6820d4ea0e66",
+      "bytes": 16678
+    },
+    "guideVariant": {
+      "path": "/tmp/witcher-audit/ground-selected-origin-v3/planner_ground_guidance.ws",
+      "sha256": "ceda04dde809c092e7f5cfcec8887361e113d6b880f0a7b0d2ffbb0e815d1485",
+      "bytes": 9225
+    },
+    "current47BundleModified": false,
+    "knownObjectiveCanSeed": false,
+    "checkpointDeferralVersionsPinned": true,
+    "requiresFreshAcceptedHandoffAfterPlanChange": true,
+    "ordinaryMapCloseRetainsGameplayAuthority": true,
+    "clearsOnlyOwnGeometrySerial": true
+  },
+  "bounds": {
+    "selectedStops": 64,
+    "objectivePinChildren": 128,
+    "journalPinTags": 32,
+    "nativePins": 8192,
+    "navReadsPerReaderPoll": 4,
+    "searchStepIntervalMs": 16,
+    "wholeSuccessorJobMs": 120000,
+    "pendingSelectionChanges": 3,
+    "originRestarts": 3,
+    "forwardMetres": 2048,
+    "lateralMetres": 6,
+    "searchNodes": 3591,
+    "searchSteps": 8192,
+    "searchNavReads": 24000,
+    "publishedPoints": 64,
+    "pollBudgetMs": 25,
+    "nativeQueriesUnpreemptible": true
+  },
+  "sourceChecks": {
+    "actualSourceCases": 26,
+    "allReaderWrapperOrders": 6,
+    "mutationControls": 10,
+    "actualCatalogueCheckpointDeferredSearchGameplayPipeline": true,
+    "ownershipOnlyGeneratedAlgorithmReverseParity": true,
+    "nativeAPIReceiverAudit": [
+      {
+        "path": "/tmp/witcher-feasibility-current/ground-route-full-imports/scripts/game/commonMapManager.ws",
+        "sha256": "e64cabf2a1dc155fa81d7ae0207865cdb3f27d8a2fe4f4bd33e3c9243a90bb50",
+        "bytes": 41479,
+        "symbol": "GetMapPinInstances",
+        "line": 123,
+        "declaration": "import final function GetMapPinInstances( worldPath : string ) : array< SCommonMapPinInstance >;"
+      },
+      {
+        "path": "/tmp/witcher-feasibility-current/ground-route-full-imports/scripts/game/commonMapManager.ws",
+        "sha256": "e64cabf2a1dc155fa81d7ae0207865cdb3f27d8a2fe4f4bd33e3c9243a90bb50",
+        "bytes": 41479,
+        "symbol": "IsQuestPinType",
+        "line": 111,
+        "declaration": "import final function IsQuestPinType( type : name ) : bool;"
+      },
+      {
+        "path": "/tmp/witcher-feasibility-current/ground-route-full-imports/scripts/game/commonMapManager.ws",
+        "sha256": "e64cabf2a1dc155fa81d7ae0207865cdb3f27d8a2fe4f4bd33e3c9243a90bb50",
+        "bytes": 41479,
+        "symbol": "function GetWorldPathFromAreaType",
+        "line": 833,
+        "declaration": "function GetWorldPathFromAreaType( areaType : name ) : string"
+      },
+      {
+        "path": "/tmp/witcher-feasibility-current/ground-route-full-imports/scripts/game/journal.ws",
+        "sha256": "db0c9586e6ec1d83a4b8bc2652fa66cd17cbb4bb859263a1b89cc11e1034ace1",
+        "bytes": 22526,
+        "symbol": "GetMapPinID",
+        "line": 51,
+        "declaration": "import final function GetMapPinID() : name;"
+      },
+      {
+        "path": "/tmp/witcher-feasibility-current/ground-route-full-imports/scripts/game/journal.ws",
+        "sha256": "db0c9586e6ec1d83a4b8bc2652fa66cd17cbb4bb859263a1b89cc11e1034ace1",
+        "bytes": 22526,
+        "symbol": "GetRadius",
+        "line": 52,
+        "declaration": "import final function GetRadius() : float;"
+      },
+      {
+        "path": "/tmp/witcher-feasibility-current/ground-route-full-imports/scripts/game/journal.ws",
+        "sha256": "db0c9586e6ec1d83a4b8bc2652fa66cd17cbb4bb859263a1b89cc11e1034ace1",
+        "bytes": 22526,
+        "symbol": "IsMutuallyExclusive",
+        "line": 41,
+        "declaration": "import final function IsMutuallyExclusive() : bool;"
+      },
+      {
+        "path": "/tmp/witcher-feasibility-current/ground-route-full-imports/scripts/engine/node.ws",
+        "sha256": "ff72fe14c92add35d54442caa71fd5ffe5823f92156e048b3b20c63fa153b659",
+        "bytes": 1611,
+        "symbol": "GetWorldPosition",
+        "line": 24,
+        "declaration": "import final function GetWorldPosition() : Vector;"
+      },
+      {
+        "path": "/tmp/witcher-feasibility-current/ground-route-full-imports/scripts/game/player/r4Player.ws",
+        "sha256": "1c5b4a33875d68f03a07e6b35a031345f68c334794ac798ab4284a99ca40c15a",
+        "bytes": 449860,
+        "symbol": "function GetLevel",
+        "line": 466,
+        "declaration": "public function GetLevel() : int"
+      },
+      {
+        "path": "/tmp/witcher-feasibility-current/ground-route-full-imports/scripts/game/actor.ws",
+        "sha256": "96e7434ba8cf6ddf7426ff2cb83186be4739a1bf49dc34169d82b337faa26d3d",
+        "bytes": 202662,
+        "symbol": "function IsAlive",
+        "line": 929,
+        "declaration": "public final function IsAlive() : bool"
+      }
+    ],
+    "nativeWrapperOneReferenceAudit": true,
+    "testLog": "/mnt/data/user/agent-state/the-traveler/ground-successor-20261009-v1/offline-test.log"
+  },
+  "independentReview": {
+    "agent": "/root/preview_context",
+    "approved": true,
+    "scope": "Frozen4a20c74a/17964110 independently rerun26 cases, six wrapper orders and10 mutants; endpoint, adoption, reentry, CAS and per-poll query bounds reviewed."
+  },
+  "nativeCompileVerified": false,
+  "nativeRuntimeVerified": false,
+  "deployed": false,
+  "limitations": [
+    "Initial accepted Selected-origin geometry is required. It does not infer a queue from an unsorted catalogue or arm from Known details.",
+    "Unknown prerequisites remain unknown. Choice barriers stop; no verified automatic prerequisite-safe or global optimal route is claimed.",
+    "Only exact unique current-world point endpoints are supported. Missing, multiple, search-area, foreign-world or invalid markers stop rather than skip the first remaining activity.",
+    "Current plan/deferral version changes retire authority and require a new authenticated handoff. Region return remains unavailable without a grounded producer.",
+    "Directed bounded foot navigation excludes horse/boat/global transport and whole-journey geometry. Native call latency cannot be preempted; an over-budget returned call fails without partial success.",
+    "Generated WS wrappers and types still require official combined WCC; native HUD/world-trail, player progress and long-distance latency require runtime acceptance."
+  ]
+}

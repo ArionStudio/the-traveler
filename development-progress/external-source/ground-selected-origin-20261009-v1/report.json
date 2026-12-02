@@ -1,0 +1,164 @@
+{
+  "schemaVersion": 1,
+  "createdUtc": "2026-10-09T00:53:36.803519+00:00",
+  "scope": "Private Selected-origin production handoff over actual saved-order checkpoint, deferral and native journal state. This does not certify prerequisites, global routes or content-visit mapping.",
+  "sources": [
+    {
+      "path": "/home/user/projects/private/the-traveler/mod-development/native-ui-probe/candidates/ground-selected-origin-v1/planner_ground_selected_origin.ws",
+      "bytes": 16678,
+      "sha256": "1f6b44f0fbe327d2ae34eefe2fb79e051133312f174ce0f90dcb6820d4ea0e66"
+    },
+    {
+      "path": "/home/user/projects/private/the-traveler/mod-development/native-ui-probe/candidates/ground-selected-origin-v1/PlannerGroundSelectedOrigin.as.inc",
+      "bytes": 2008,
+      "sha256": "d5c67fbba8bb8e684408c252d03d22ad63ff81dcefd37f1c50f3da5f4d185395"
+    },
+    {
+      "path": "/home/user/projects/private/the-traveler/mod-development/native-ui-probe/compose-ground-selected-origin.py",
+      "bytes": 2925,
+      "sha256": "b50d92d38019742d70f833e02326dc4c3cd09458459286bb5f8cb33b15347b43"
+    },
+    {
+      "path": "/home/user/projects/private/the-traveler/mod-development/native-ui-probe/test-ground-selected-origin.py",
+      "bytes": 20959,
+      "sha256": "fec0598a63ea3094c96fe8ec99b59b5b550bcfa80f5c7bee7ac99665355c7153"
+    },
+    {
+      "path": "/home/user/projects/private/the-traveler/mod-development/native-ui-probe/test-ground-selected-origin-ui.py",
+      "bytes": 6560,
+      "sha256": "93a4adb931894d54731fc8c082ddfff8a3572ae886e4cab579c03e9fca43bf52"
+    },
+    {
+      "path": "/tmp/witcher-audit/ground-selected-origin-v3/MapMenu.as",
+      "bytes": 306745,
+      "sha256": "2fef7452a26481519950c78d961bb212e3157be3ee65b2edc8d255649bedc959"
+    },
+    {
+      "path": "/tmp/witcher-audit/ground-selected-origin-v3/planner_ground_guidance.ws",
+      "bytes": 9225,
+      "sha256": "ceda04dde809c092e7f5cfcec8887361e113d6b880f0a7b0d2ffbb0e815d1485"
+    }
+  ],
+  "checks": [
+    {
+      "test": "test-ground-selected-origin.py",
+      "exitCode": 0,
+      "log": "/mnt/data/user/agent-state/the-traveler/ground-selected-origin-20261009-v1/test-ground-selected-origin.py.log",
+      "sha256": "0b593d613a53515bea848fae6eecc77f9f230dedb569f1955096e1dd096239fd"
+    },
+    {
+      "test": "test-ground-selected-origin-ui.py",
+      "exitCode": 0,
+      "log": "/mnt/data/user/agent-state/the-traveler/ground-selected-origin-20261009-v1/test-ground-selected-origin-ui.py.log",
+      "sha256": "cd172b7e4754dd259edf6ed234d4aaaeaad48259016059e86329fc419e816040"
+    }
+  ],
+  "asCompilation": {
+    "exitCode": 0,
+    "artifact": "/mnt/data/user/agent-state/the-traveler/ground-selected-origin-20261009-v1/panel_worldmap.candidate.swf",
+    "sha256": "01ae9e7a8ace8cb4b1c5a911e6951459603d781f26724609f6fa3d3eb580813a",
+    "bytes": 5216825,
+    "sourceByteIdenticalAcrossNativeRoleVariants": true,
+    "structuralGate": {
+      "schemaVersion": 1,
+      "valid": true,
+      "methodsChecked": 413,
+      "instructionsChecked": 44496,
+      "reachableInstructions": 44491,
+      "exceptionMethods": 1,
+      "exceptionHandlersSupported": true,
+      "exceptionEdgesConservative": true,
+      "typeVerification": false,
+      "nativeRuntimeVerified": false,
+      "failureCount": 0,
+      "failures": [],
+      "artifact": "/tmp/witcher-audit/ground-selected-origin-v2/panel_worldmap.candidate.swf",
+      "artifactSHA256": "01ae9e7a8ace8cb4b1c5a911e6951459603d781f26724609f6fa3d3eb580813a",
+      "validatorSourceSHA256": "5a6907979f5ad256c389ff8e57acfa02a49b7d4fa6a6bfc87992f9cd7ec91915",
+      "ffdecJarSHA256": "2e368522ea8ae2b5644851a5dad3ead4053d978b247af3d4a3b1ae152817592d",
+      "ownedClasses": [
+        "TravelerJournalBrowser",
+        "TravelerManualSelection",
+        "TravelerRouteCandidateAdapter",
+        "TravelerRouteEligibility",
+        "TravelerNextDestination",
+        "TravelerDeferredStops",
+        "TravelerItinerary",
+        "TravelerJourneyPlanner"
+      ],
+      "ownedMapPrefixes": [
+        "wp",
+        "wm",
+        "wj",
+        "nd",
+        "rp",
+        "ep",
+        "rs",
+        "df",
+        "cf",
+        "pt",
+        "co",
+        "Configure",
+        "Request",
+        "Get",
+        "Open",
+        "ApplyTraveler",
+        "jp",
+        "gr",
+        "gs"
+      ]
+    },
+    "preservation": {
+      "nativeAssetTagsByteIdentical": 852,
+      "unchangedABCTagsByteIdentical": 5,
+      "unchangedNamedBodiesEquivalent": 5602,
+      "exactSerializedTypeNameAliasOperandChanges": 3,
+      "debugSourcePositionOperandChanges": 348,
+      "unchangedNamedBodiesByteIdentical": 5513,
+      "changedNamedBodies": [
+        "MapMenu/ndFrame"
+      ],
+      "addedNamedBodies": [
+        "MapMenu/gsAuthorizeNext"
+      ],
+      "nativeRuntimeVerified": false
+    }
+  },
+  "nativeIntegration": {
+    "compiled": false,
+    "deployed": false,
+    "runtimeVerified": false,
+    "requiresGuideStructSubstitution": true,
+    "guideOriginalSHA256": "8a33fd09",
+    "addSources": 1,
+    "baseline40Changed": false,
+    "peerReviewPending": false
+  },
+  "contract": {
+    "scope": "verified_local_corridor",
+    "flag": "nextContentVerified",
+    "finalPureIntent": "CR4Game.TravelerGroundGuidanceNextContentIntent(serial)",
+    "knownDetailsNeverAuthorize": true,
+    "manualOrderPreserved": true,
+    "unknownDependenciesRemainUnknown": true,
+    "regionProducerAvailable": false,
+    "selectedRoleIndependentOfClosedMap": true
+  },
+  "limits": [
+    "Actual native setters, wrappers, saved-field lifecycle and renderer runtime remain unverified for this variant.",
+    "Getters/native queries are synchronously mocked in actual-source tests; no native latency guarantee.",
+    "The flag identifies the current first remaining Selected activity; it does not certify its unknown prerequisites or a whole-journey route.",
+    "The private preservation gate explicitly permits debug source position changes and serialized-identical TypeName aliases, not arbitrary bytecode changes."
+  ],
+  "independentReview": {
+    "reviewer": "preview_context",
+    "sourceSHA256": "1f6b44f0fbe327d2ae34eefe2fb79e051133312f174ce0f90dcb6820d4ea0e66",
+    "nativeActualCases": 22,
+    "nativeMutationControls": 10,
+    "asActualCases": 9,
+    "asMutationControls": 3,
+    "approved": true,
+    "scope": "Bounded native source/AS production seam; no native compiler/runtime/full-itinerary certification."
+  },
+  "guideOriginalSHA256": "8a33fd09da7f94aa249e5c3764570692d16dbc1d4d65b76d3d8ca21b3bf7cb83"
+}

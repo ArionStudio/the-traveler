@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "kind": "independent_native_english_layout_review",
+  "reviewedAtUtc": "2026-10-08T06:16:01.920751+00:00",
+  "reviewer": "ui_data_review",
+  "artifact": "/mnt/data/user/agent-state/the-traveler/manual-selection-clarity-ui-20261008-v5/panel_worldmap.redswf",
+  "artifactSHA256": "bb2215f769ec4b13255d76ba1cb845d92ab42453e5050ba3cc8cf67af39c73f2",
+  "cycle": "cycle18",
+  "scope": "Only the three supplied native English captures; no Windows actions and no code edits.",
+  "result": "pass_for_observed_english_states",
+  "captures": [
+    {
+      "capture": "/mnt/data/user/agent-state/the-traveler/windows-resume-20261008/cycle18/d37ba34f04f9459a9441b1dfc5aa5f52.png",
+      "sha256": "5237b9d60e0bb859a788746fdd1e11ca428fff42113989c63361e49c19173468",
+      "pixels": [
+        2170,
+        3800
+      ],
+      "state": "empty_before_begin",
+      "observations": [
+        "Your list count0/64 is visible.",
+        "The empty-list sentence and explicit start/add guidance are visible.",
+        "Manual order is unverified, quest prerequisites are unknown, and route guidance unavailable are all visible above the footer.",
+        "New empty list action remains visible below the footer."
+      ],
+      "materialLayoutDefectObserved": false
+    },
+    {
+      "capture": "/mnt/data/user/agent-state/the-traveler/windows-resume-20261008/cycle18/e3f7c232df1e48dca8bda48b681c55a9.png",
+      "sha256": "909d95123deebde409bc4cde4416654c2dd1d5a60a72ffebeded4a8d9f82863f",
+      "pixels": [
+        2170,
+        3800
+      ],
+      "state": "initialized_empty",
+      "observations": [
+        "The empty-list sentence and instruction to open Known objectives and add goals are visible.",
+        "All three warning lines are visible above the footer.",
+        "No empty action strip or New empty list action remains below the footer."
+      ],
+      "materialLayoutDefectObserved": false
+    },
+    {
+      "capture": "/mnt/data/user/agent-state/the-traveler/windows-resume-20261008/cycle18/cc47a6038d094735b47fb8954b249076.png",
+      "sha256": "a218affc3a2539a72ccb8b118f81b98084ad0c0a6df786dc260b0356d77a93c2",
+      "pixels": [
+        2170,
+        3800
+      ],
+      "state": "two_selected_compact_preview",
+      "observations": [
+        "Count2/64 and range1\u20132of2 are visible.",
+        "Two objective rows have native quest context below each title.",
+        "Selected objective and active status/quest context begin the compact preview.",
+        "A native journal prose excerpt is visible beneath status; the redundant manual-list help prefix is absent.",
+        "Remove stop and comma/period move-down native hint are visible; the action strip is populated."
+      ],
+      "materialLayoutDefectObserved": false
+    }
+  ],
+  "limits": [
+    "This is visual review of the existing captures, not a new native test execution.",
+    "Cycle18 steps0through7 provide focused v5 layout evidence; this report does not claim the full18step functional sequence ran on v5.",
+    "Other languages, long localized titles, alternate display sizes, and gamepad glyph layouts are not covered.",
+    "The nonempty pane displays a compact journal excerpt; this review does not claim full prose or all appended warning text is simultaneously visible.",
+    "No source or native resources were changed during review."
+  ],
+  "additionalUIEditsRecommended": false
+}

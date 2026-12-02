@@ -1,0 +1,48 @@
+{
+  "kind": "private-native-deferral-localization-v1",
+  "source": "/mnt/data/user/agent-state/the-traveler/combined66-choice-diagnostics-20261010-v1/payload/LocalEditorStringDataBaseW3_UTF8_mod.db",
+  "sourceSHA256": "cbe51bf942838a2534c0d67061b39e4fcf0ca5e3b59c278dd6aadc64d5c2b1b8",
+  "sourceUnchanged": true,
+  "candidate": "/tmp/witcher-audit/region70-localization-v1/LocalEditorStringDataBaseW3_UTF8_mod.db",
+  "candidateSHA256": "e59cfcf143c6c7ed55b273fad2dd0df50c1503d0aef01066bdb30614c8f683b3",
+  "idSpace": 10000000,
+  "keys": {
+    "the_traveler_planner_deferralRegion": 10000172,
+    "the_traveler_planner_deferralRegionInfo": 10000173,
+    "the_traveler_planner_deferralRegionUnavailable": 10000174
+  },
+  "languages": [
+    "AR",
+    "BR",
+    "CN",
+    "CZ",
+    "DE",
+    "EN",
+    "ES",
+    "ESMX",
+    "FR",
+    "HU",
+    "IT",
+    "JP",
+    "KR",
+    "PL",
+    "RU",
+    "TR",
+    "ZH"
+  ],
+  "newTextVersions": 51,
+  "existingRowsPreserved": {
+    "LANGUAGES": 18,
+    "STRING_INFO": 304,
+    "STRINGS": 6001
+  },
+  "integrityCheck": "ok",
+  "foreignKeyErrors": [],
+  "nativeLocalizationDatabaseFormat": true,
+  "nativeRenderingVerified": false,
+  "remoteCloneInstalled": false,
+  "originalProjectDatabaseChanged": false,
+  "liveFilesChanged": false,
+  "requiresColdCloneStart": true,
+  "durableCandidate": "/mnt/data/user/agent-state/the-traveler/completion-20261011/localization70-region-v1/LocalEditorStringDataBaseW3_UTF8_mod.db"
+}

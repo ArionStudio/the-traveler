@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "id": "9e7961057bc8485d8e11eaae3c0b6213",
+  "scope": "verification-clone-only",
+  "cloneRoot": "C:/WitcherMod/verification/desktop-runner-v1/project/traveler_automation",
+  "notAfterUtc": "2026-10-09T08:00:00+00:00",
+  "startedUtc": "2026-10-09T07:37:59.112377+00:00",
+  "phase": "complete",
+  "complete": true,
+  "outcomeUncertain": false,
+  "editorAbsentVerified": true,
+  "files": [
+    {
+      "source": "/mnt/data/user/agent-state/the-traveler/checkpoint-text-tab-order-20261009-v1/native-compile/source/planner_native_tab.ws",
+      "path": "workspace/scripts/local/witcherplanner/planner_native_tab.ws",
+      "sourceSHA256": "b7fbbb555183f00e40d824fe9de87f3f0bcebdb1d2aa1f68207f5b4f2beff953",
+      "expectedBeforeSHA256": "25db38252696194863fe61312f0b66191af157b9b1498a1f8640dfb7422b262d",
+      "expectNew": false,
+      "utf8BOM": true,
+      "installedSHA256": "b7fbbb555183f00e40d824fe9de87f3f0bcebdb1d2aa1f68207f5b4f2beff953",
+      "destination": "C:/WitcherMod/verification/desktop-runner-v1/project/traveler_automation/workspace/scripts/local/witcherplanner/planner_native_tab.ws",
+      "beforeSHA256": "25db38252696194863fe61312f0b66191af157b9b1498a1f8640dfb7422b262d",
+      "temporary": "C:/WitcherMod/verification/desktop-runner-v1/project/traveler_automation/workspace/scripts/local/witcherplanner/planner_native_tab.ws.traveler-deploy-9e7961057bc8485d8e11eaae3c0b6213.tmp",
+      "backup": "/mnt/data/user/agent-state/the-traveler/checkpoint-text-tab-order-20261009-v1/deployment/00-3313c5859a0005cd.before",
+      "state": "verified",
+      "payloadBytes": 6736,
+      "beforeBytes": 6530
+    }
+  ],
+  "finishedUtc": "2026-10-09T07:38:05.468853+00:00"
+}

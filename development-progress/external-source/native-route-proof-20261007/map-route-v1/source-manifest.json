@@ -1,0 +1,38 @@
+[
+  {
+    "source": "/home/user/projects/private/the-traveler/mod-development/verification/probes/traveler_map_route_bridge.ws",
+    "sha256": "defc8ab22689497c2cafed49d19e5ff681f3a49dc30b20ca80c5bf243934b424",
+    "stagedSHA256": "62ceded2dd7ae0bb98649d860ab674f9121ab0f44167fd59c33776e960e4fcb6",
+    "remoteSource": "C:/WitcherMod/verification/native-map-slice-v1/source/traveler-map-route-v1/traveler_map_route_bridge.ws"
+  },
+  {
+    "source": "/home/user/projects/private/the-traveler/mod-development/verification/probes/traveler_map_route_library.ws",
+    "sha256": "0f2f784b3a1cdc96fcc8dff72d9190c879e19b5164685437b85e01b66929eea0",
+    "stagedSHA256": "b9ff7117156b13e634f0304a7b76e8744bb55d95840978a8abe5891661acf12c",
+    "remoteSource": "C:/WitcherMod/verification/native-map-slice-v1/source/traveler-map-route-v1/traveler_map_route_library.ws"
+  },
+  {
+    "source": "/home/user/projects/private/the-traveler/workspace/scripts/local/travelerprobes/traveler_authored_path.ws",
+    "sha256": "71e5c4820d22d70462ccb305af86b6da46fab6ea0da22878bd67c3b5b8529bab",
+    "stagedSHA256": "71e5c4820d22d70462ccb305af86b6da46fab6ea0da22878bd67c3b5b8529bab",
+    "remoteSource": "C:/WitcherMod/verification/native-map-slice-v1/source/traveler-map-route-v1/traveler_authored_path.ws"
+  },
+  {
+    "source": "/home/user/projects/private/the-traveler/workspace/scripts/local/travelerprobes/traveler_ground_surface.ws",
+    "sha256": "461ae8bc85be44543b0ee7e22e8e13c23487b46336c1ef1bb0a9c8dcdadf74ce",
+    "stagedSHA256": "461ae8bc85be44543b0ee7e22e8e13c23487b46336c1ef1bb0a9c8dcdadf74ce",
+    "remoteSource": "C:/WitcherMod/verification/native-map-slice-v1/source/traveler-map-route-v1/traveler_ground_surface.ws"
+  },
+  {
+    "source": "/home/user/projects/private/the-traveler/workspace/scripts/local/travelerprobes/traveler_local_route.ws",
+    "sha256": "eed6a02f90f4007981dc85043e663ddf607059040cfafb1e8ff3761142c4f2f6",
+    "stagedSHA256": "eed6a02f90f4007981dc85043e663ddf607059040cfafb1e8ff3761142c4f2f6",
+    "remoteSource": "C:/WitcherMod/verification/native-map-slice-v1/source/traveler-map-route-v1/traveler_local_route.ws"
+  },
+  {
+    "source": "/home/user/projects/private/the-traveler/workspace/scripts/local/witcherplanner/planner_map_focus.ws",
+    "sha256": "6c7760dbbec1647e45574fb066ce8ee4884a7420f603fd119ce528f4c00914ab",
+    "stagedSHA256": "6c7760dbbec1647e45574fb066ce8ee4884a7420f603fd119ce528f4c00914ab",
+    "remoteSource": "C:/WitcherMod/verification/native-map-slice-v1/source/traveler-map-route-v1/planner_map_focus.ws"
+  }
+]

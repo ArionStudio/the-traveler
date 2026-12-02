@@ -1,0 +1,763 @@
+{
+  "format": "witcher-native-feasibility-review-v1",
+  "atUtc": "2026-10-06T11:48:55.577501+00:00",
+  "phase": "Read-only verification completed; native compile/cook/runtime verification pending",
+  "target": "user@windows-pc",
+  "gameFileVersion": "5.0.0.1044392(Build Machine)",
+  "uniqueCopiedScripts": 72,
+  "copiedSaves": 4,
+  "remoteSaveIntegrity": {
+    "atUtc": "2026-10-06T11:47:21.191761+00:00",
+    "operation": "remote SHA256 reread only",
+    "files": [
+      {
+        "filename": "ManualSave_10034b_7ea49400_15683dd.sav",
+        "sha256": "ca4224a3be7703f13fc735e8dbacafc348cdc442f477cc1fa1fe8eccc932ffb9",
+        "modifiedUtc": "2026-10-06T03:22:33.0218498Z",
+        "unchangedSinceCopy": true
+      },
+      {
+        "filename": "QuickSave_10034b_7ea49400_1564ee1.sav",
+        "sha256": "18e88a1cb5566f4559d367b8ed88b3e7691f077da8133d5931f65b8b9f4fa61c",
+        "modifiedUtc": "2026-10-06T03:22:19.7700613Z",
+        "unchangedSinceCopy": true
+      },
+      {
+        "filename": "AutoSave_10034b_7ea49400_1551c4b.sav",
+        "sha256": "2be6c2c388aa212ab54edf0b257b16e6def94a8e37b9c0f159a0f8aa847b248f",
+        "modifiedUtc": "2026-10-06T03:21:07.1065004Z",
+        "unchangedSinceCopy": true
+      },
+      {
+        "filename": "AutoSave_108d8d_7ea49400_1501846.sav",
+        "sha256": "05c3b454e59ebdef471842b39bd778bdb3ff3a49d5915920ff3f14ea3c383012",
+        "modifiedUtc": "2026-10-06T03:16:06.1009112Z",
+        "unchangedSinceCopy": true
+      }
+    ],
+    "gameSaveWritten": false
+  },
+  "redkit": {
+    "detectedSteamLibraries": [
+      "C:\\Program Files (x86)\\Steam"
+    ],
+    "manifest2684660Found": false,
+    "matchingCommonFolderFound": false,
+    "claimScope": "Detected Steam installation and game bin only; not an entire-disk absence claim",
+    "freeBytesC": 585903308800,
+    "officialApp": "https://store.steampowered.com/app/2684660/The_Witcher_3_REDkit/",
+    "nextStep": "Install official Steam REDkit only after explicit authorization; depot/project outside game installation, inspect actual wizard/compiler before any native test.",
+    "installationOwner": "User will install official REDkit through Steam",
+    "modInstallationAuthorized": false
+  },
+  "latestSaveByModification": {
+    "filename": "ManualSave_10034b_7ea49400_15683dd.sav",
+    "sha256": "ca4224a3be7703f13fc735e8dbacafc348cdc442f477cc1fa1fe8eccc932ffb9",
+    "modifiedUtc": "2026-10-06T03:22:33.0218498Z",
+    "currentlyLoadedSaveProven": false
+  },
+  "findings": [
+    {
+      "id": "minimap-path",
+      "status": "source-confirmed",
+      "observed": "SMapPathInstance carries splinePoints. Native minimap serializes arbitrary supplied XY points to hud.minimap.paths.add and accepts path-ID deletions.",
+      "implementationProposal": "Use original minimap bridge and private owned path IDs; draw the adjustable upcoming-visits window.",
+      "stillRequires": "Compile, world/local coordinate transforms, rotation/interiors, clipping, quickload cleanup, performance. This API does not compute a walkable route.",
+      "sourceEvidence": [
+        {
+          "file": "scripts/game/commonMapManager.ws",
+          "sha256": "e64cabf2a1dc155fa81d7ae0207865cdb3f27d8a2fe4f4bd33e3c9243a90bb50",
+          "lines": [
+            55
+          ],
+          "symbol": "struct SMapPathInstance"
+        },
+        {
+          "file": "scripts/game/commonMapManager.ws",
+          "sha256": "e64cabf2a1dc155fa81d7ae0207865cdb3f27d8a2fe4f4bd33e3c9243a90bb50",
+          "lines": [
+            367
+          ],
+          "symbol": "AddMapPathToMinimap("
+        },
+        {
+          "file": "scripts/game/gui/hud/modules/hudModuleMinimap2.ws",
+          "sha256": "d8b49731fd10b1004252d7276d02bd57db967da9b8b11cf4f6e7ece3344690ec",
+          "lines": [
+            278
+          ],
+          "symbol": "public function AddMapPath("
+        },
+        {
+          "file": "scripts/game/gui/hud/modules/hudModuleMinimap2.ws",
+          "sha256": "d8b49731fd10b1004252d7276d02bd57db967da9b8b11cf4f6e7ece3344690ec",
+          "lines": [
+            305
+          ],
+          "symbol": "hud.minimap.paths.add"
+        },
+        {
+          "file": "scripts/game/gui/hud/modules/hudModuleMinimap2.ws",
+          "sha256": "d8b49731fd10b1004252d7276d02bd57db967da9b8b11cf4f6e7ece3344690ec",
+          "lines": [
+            308
+          ],
+          "symbol": "public function DeleteMapPaths("
+        }
+      ]
+    },
+    {
+      "id": "world-map",
+      "status": "source-confirmed-ui-pending",
+      "observed": "mapMenu.ws serializes native pins, filters unknown/undiscovered pins, and focuses quest objective pins.",
+      "implementationProposal": "Extend original map serialization and native ActionScript map/pane; preserve normal native pins and their filters. Supplement only verified catalogue locations.",
+      "stillRequires": "ActionScript/depot inspection, world-map polyline drawing and input focus on both controls. Entity-pin enumeration is not proof of all hidden locations.",
+      "sourceEvidence": [
+        {
+          "file": "scripts/game/gui/menus/mapMenu.ws",
+          "sha256": "5da801b6ddeee1b2f5825098fac5ca2ee6801d0da005e042da8bc6c57f48a678",
+          "lines": [
+            351,
+            355
+          ],
+          "symbol": "worldmap.global.pins.static"
+        },
+        {
+          "file": "scripts/game/gui/menus/mapMenu.ws",
+          "sha256": "5da801b6ddeee1b2f5825098fac5ca2ee6801d0da005e042da8bc6c57f48a678",
+          "lines": [
+            979
+          ],
+          "symbol": "function UpdateEntityPins("
+        },
+        {
+          "file": "scripts/game/gui/menus/mapMenu.ws",
+          "sha256": "5da801b6ddeee1b2f5825098fac5ca2ee6801d0da005e042da8bc6c57f48a678",
+          "lines": [
+            1012
+          ],
+          "symbol": "!pin.isDiscovered && !pin.isKnown"
+        },
+        {
+          "file": "scripts/game/gui/menus/mapMenu.ws",
+          "sha256": "5da801b6ddeee1b2f5825098fac5ca2ee6801d0da005e042da8bc6c57f48a678",
+          "lines": [
+            597,
+            644
+          ],
+          "symbol": "map.show.pin.from.list"
+        }
+      ]
+    },
+    {
+      "id": "ground-navigation",
+      "status": "unverified",
+      "observed": "CVolumePathManager.GetPath is declared, but inspected usage is volumetric NPC movement with flying behavior. Moving-agent path queries do not prove arbitrary Geralt ground routing.",
+      "implementationProposal": "Test native ground navigation first. If unavailable, evaluate a verified road/transport graph as a separate implementation proposal.",
+      "stillRequires": "Ground reachability, bridges/water/height/interiors and long-distance routing. No straight line may be presented as a verified traversable path.",
+      "sourceEvidence": [
+        {
+          "file": "scripts/game/ai/volumePathManager.ws",
+          "sha256": "c2d5fa7645a73305d87cd688878ca8e7c04ccadd884ee43a02f595b50dc8bd98",
+          "lines": [
+            8
+          ],
+          "symbol": "import function GetPath("
+        },
+        {
+          "file": "scripts/game/behavior_tree/tasks/movement/VolumetricMove.ws",
+          "sha256": "e9fcaf676d0db9fee7161fe15c146b9dd090465ccee615fbd8d6db7be0b1a8f4",
+          "lines": [
+            34
+          ],
+          "symbol": "GetVolumePathManager().GetPath("
+        },
+        {
+          "file": "scripts/game/behavior_tree/tasks/movement/VolumetricMove.ws",
+          "sha256": "e9fcaf676d0db9fee7161fe15c146b9dd090465ccee615fbd8d6db7be0b1a8f4",
+          "lines": [
+            47,
+            72,
+            76,
+            146
+          ],
+          "symbol": "flySpeed"
+        }
+      ]
+    },
+    {
+      "id": "fast-travel",
+      "status": "source-confirmed",
+      "observed": "Native GetFastTravelPoints exposes discovery/enabled filters and land/water candidates.",
+      "implementationProposal": "Route through eligible native signposts/harbors with approach, transition and arrival costs, subject to quest/session travel constraints.",
+      "stillRequires": "Real travel time and loading costs, Geralt eligibility, cross-region links and X-metres policy.",
+      "sourceEvidence": [
+        {
+          "file": "scripts/game/commonMapManager.ws",
+          "sha256": "e64cabf2a1dc155fa81d7ae0207865cdb3f27d8a2fe4f4bd33e3c9243a90bb50",
+          "lines": [
+            908
+          ],
+          "symbol": "function GetFastTravelPoints("
+        },
+        {
+          "file": "scripts/game/gui/menus/mapMenu.ws",
+          "sha256": "5da801b6ddeee1b2f5825098fac5ca2ee6801d0da005e042da8bc6c57f48a678",
+          "lines": [
+            954
+          ],
+          "symbol": "GetFastTravelPoints(true, true)"
+        }
+      ]
+    },
+    {
+      "id": "notice-boards",
+      "status": "source-confirmed",
+      "observed": "Notice boards have saved visited/added-note data, required and forbidden facts, and live activeErrands. AcceptNewQuest adds the quest fact. activeErrands is not a saved field.",
+      "implementationProposal": "Acquisition visits can unlock multiple tasks. Reevaluate board contents when relevant facts change; a visited board is not permanently complete.",
+      "stillRequires": "Catalogue quest-to-board matching and native timing tests for late notices.",
+      "sourceEvidence": [
+        {
+          "file": "scripts/game/gameplay/board.ws",
+          "sha256": "c73daf9e39fc15e30cd7219752cc4c8044642825d7afc071f016c151c3bdc443",
+          "lines": [
+            29
+          ],
+          "symbol": "saved var visited"
+        },
+        {
+          "file": "scripts/game/gameplay/board.ws",
+          "sha256": "c73daf9e39fc15e30cd7219752cc4c8044642825d7afc071f016c151c3bdc443",
+          "lines": [
+            10,
+            364,
+            458
+          ],
+          "symbol": "requiredFact"
+        },
+        {
+          "file": "scripts/game/gameplay/board.ws",
+          "sha256": "c73daf9e39fc15e30cd7219752cc4c8044642825d7afc071f016c151c3bdc443",
+          "lines": [
+            40,
+            349,
+            350,
+            387,
+            388,
+            431,
+            452,
+            454,
+            483,
+            485,
+            487,
+            632,
+            634,
+            646,
+            648,
+            673,
+            675,
+            677,
+            680,
+            738,
+            740,
+            742,
+            745
+          ],
+          "symbol": "activeErrands"
+        },
+        {
+          "file": "scripts/game/gameplay/board.ws",
+          "sha256": "c73daf9e39fc15e30cd7219752cc4c8044642825d7afc071f016c151c3bdc443",
+          "lines": [
+            711
+          ],
+          "symbol": "function AcceptNewQuest("
+        }
+      ]
+    },
+    {
+      "id": "save-before-decision",
+      "status": "source-confirmed-identity-pending",
+      "observed": "Native save/list/slot APIs and completion callbacks exist. SSavegameInfo exposes filename/type/index/cloud status, not a snapshot digest or choice history. Completion callback includes type/success, not slot identity.",
+      "implementationProposal": "Keep native locks and UI flow. Commit a checkpoint label only after confirmed save identity using a tested token/request/list correlation.",
+      "stillRequires": "Same-slot overwrite, failed save, concurrent autosave, quickload, exact snapshot identity and persistence token.",
+      "sourceEvidence": [
+        {
+          "file": "scripts/game/commonGame.ws",
+          "sha256": "38e17aa1dcba7a7c86cba504e19bbcac3014fcff425db1f2be78242c5350cffa",
+          "lines": [
+            119
+          ],
+          "symbol": "function SaveGame("
+        },
+        {
+          "file": "scripts/game/commonGame.ws",
+          "sha256": "38e17aa1dcba7a7c86cba504e19bbcac3014fcff425db1f2be78242c5350cffa",
+          "lines": [
+            132
+          ],
+          "symbol": "function GetSaveInSlot("
+        },
+        {
+          "file": "scripts/game/commonGame.ws",
+          "sha256": "38e17aa1dcba7a7c86cba504e19bbcac3014fcff425db1f2be78242c5350cffa",
+          "lines": [
+            207
+          ],
+          "symbol": "function AreSavesLocked("
+        },
+        {
+          "file": "scripts/game/r4Game.ws",
+          "sha256": "d800caaf40fff71901f7c056b2fa1397b573710563a27ef766e466d5a2469431",
+          "lines": [
+            6
+          ],
+          "symbol": "struct SSavegameInfo"
+        },
+        {
+          "file": "scripts/game/r4Game.ws",
+          "sha256": "d800caaf40fff71901f7c056b2fa1397b573710563a27ef766e466d5a2469431",
+          "lines": [
+            898
+          ],
+          "symbol": "event  OnSaveCompleted("
+        }
+      ]
+    },
+    {
+      "id": "load-menu",
+      "status": "source-confirmed-history-pending",
+      "observed": "IngameMenu_PopulateSaveDataForSlotType sends filename, label, type, cloud status and compatibility metadata to native Flash. Display name is used as a label, not parsed decision JSON.",
+      "implementationProposal": "Add our metadata to original native save rows and preserve original selection/loading/compatibility checks.",
+      "stillRequires": "Main-menu availability, immutable registry-to-save identity, existing unloaded save recovery. No general raw-save read API was found in the bounded script search.",
+      "sourceEvidence": [
+        {
+          "file": "scripts/game/gui/main_menu/ingamemenu/igmUtilities.ws",
+          "sha256": "1e61ddcf0d7c55828b104294afc15e976dbfabe9b738c6f159a552c47097b059",
+          "lines": [
+            13
+          ],
+          "symbol": "function IngameMenu_PopulateSaveDataForSlotType("
+        },
+        {
+          "file": "scripts/game/gui/main_menu/ingamemenu/igmUtilities.ws",
+          "sha256": "1e61ddcf0d7c55828b104294afc15e976dbfabe9b738c6f159a552c47097b059",
+          "lines": [
+            41,
+            73,
+            111
+          ],
+          "symbol": "GetDisplayNameForSavedGame"
+        },
+        {
+          "file": "scripts/game/gui/main_menu/ingamemenu/igmUtilities.ws",
+          "sha256": "1e61ddcf0d7c55828b104294afc15e976dbfabe9b738c6f159a552c47097b059",
+          "lines": [
+            54,
+            81,
+            117
+          ],
+          "symbol": "SetMemberFlashString(\"filename\""
+        },
+        {
+          "file": "scripts/game/gui/main_menu/ingameMenu.ws",
+          "sha256": "7ff28bec9cea34b55364160df7f2929dcee0aa2e7a5c7530cc77449405e50516",
+          "lines": [
+            3716
+          ],
+          "symbol": "function LoadSaveRequested("
+        }
+      ]
+    },
+    {
+      "id": "history-registry",
+      "status": "candidate",
+      "observed": "Native config string read/write APIs exist, and vanilla photo-mode presets encode their data in config strings.",
+      "implementationProposal": "Try a dedicated namespaced config registry outside story rollback; do not overwrite vanilla preset keys. Separate registry, working plan and checkpoint snapshot.",
+      "stillRequires": "Arbitrary group/key support, size limits, Unicode, save flush, restart, old-save rollback, atomic recovery, export, main-menu availability. External helper is undecided.",
+      "sourceEvidence": [
+        {
+          "file": "scripts/game/inGameConfigWrapper.ws",
+          "sha256": "7393bd3965a311789f3d57d954e7c64f1bdd7c87d3fe0d1539223438a9515202",
+          "lines": [
+            52
+          ],
+          "symbol": "GetRawConfigValueByStr"
+        },
+        {
+          "file": "scripts/game/inGameConfigWrapper.ws",
+          "sha256": "7393bd3965a311789f3d57d954e7c64f1bdd7c87d3fe0d1539223438a9515202",
+          "lines": [
+            53
+          ],
+          "symbol": "SetRawConfigValueByStr"
+        },
+        {
+          "file": "scripts/game/gui/menus/photomodeMenu.ws",
+          "sha256": "21f586891a43c40cdd2ac34a1abe7e0ab63589c862e13ca6bb30d6924f610910",
+          "lines": [
+            3749,
+            3883,
+            3943
+          ],
+          "symbol": "SetRawConfigValueByStr( \"PhotomodePresets\""
+        },
+        {
+          "file": "scripts/game/gui/menus/photomodeMenu.ws",
+          "sha256": "21f586891a43c40cdd2ac34a1abe7e0ab63589c862e13ca6bb30d6924f610910",
+          "lines": [
+            3762,
+            3986
+          ],
+          "symbol": "GetRawConfigValueByStr( \"PhotomodePresets\""
+        }
+      ]
+    },
+    {
+      "id": "services",
+      "status": "source-confirmed-semantic-gap",
+      "observed": "Map tags distinguish known/discovered/disabled. Latest copied saves include discovered signposts and whetstones, but the White Orchard stash is not in discovery tags. The stash script has no individual saved visit flag; stashMode is a global interaction/UI fact.",
+      "implementationProposal": "Separate visibility, discovery, use and completion. Do not infer a stash visit or board completion from a missing/positive unrelated flag.",
+      "stillRequires": "Service-specific history recoverability and live interaction hooks; compare display against native map.",
+      "sourceEvidence": [
+        {
+          "file": "scripts/game/commonMapManager.ws",
+          "sha256": "e64cabf2a1dc155fa81d7ae0207865cdb3f27d8a2fe4f4bd33e3c9243a90bb50",
+          "lines": [
+            34
+          ],
+          "symbol": "struct SCommonMapPinInstance"
+        },
+        {
+          "file": "scripts/game/gameplay/containers/playerStash.ws",
+          "sha256": "b86c386c38e40f2bbde5d66a6e89f61c4ed2bbf434996add592619a4c0cf6c0e",
+          "lines": [
+            15
+          ],
+          "symbol": "stashMode"
+        }
+      ]
+    }
+  ],
+  "copiedSaveFindings": {
+    "journalEntries": 833,
+    "factNames": 2915,
+    "nonPermanentFactEvents": 714,
+    "levelCandidate": {
+      "status": "unique structurally parsed player-level-manager candidate",
+      "level": 4,
+      "offset": 3261720,
+      "ownerType": "handle:W3PlayerWitcher",
+      "nativeJournalOrScreenshotCompared": false
+    },
+    "gwentUniqueIndices": 48,
+    "gwentMapping": "Index-based save fields require version-aware mapping to native 5.0 name-based definitions; identities/acquisition not audited.",
+    "schematics": 84,
+    "alchemyRecipes": 47,
+    "viper": {
+      "bothSchematicsPresent": true,
+      "completionFact": "th1003_fdb_viper_complete",
+      "permanentSum": 1,
+      "productionImporterPatched": false
+    },
+    "existingChoiceCandidates": {
+      "arsonist": "escort",
+      "cargo-truth": "accuse",
+      "cargo-captive": "free",
+      "rhosyn": "help"
+    },
+    "oppositeChoicesValidated": false
+  },
+  "decisionRecovery": {
+    "format": "witcher-decision-recovery-audit-v1",
+    "atUtc": "2026-10-06T11:48:55.577501+00:00",
+    "scope": "All options in the current website catalogue, not proof of all consequential choices in the entire game",
+    "decisionCount": 60,
+    "optionCount": 132,
+    "existingRuleCount": 83,
+    "optionsWithCandidateRules": 83,
+    "validatedOptions": 0,
+    "remainingRequirement": "Inspect game quest graphs/facts and paired opposite-choice saves per option; audit missing catalogue choices as well. Unknown remains unknown."
+  },
+  "freeUiExperiment": {
+    "atUtc": "2026-10-06T11:40:08.998873+00:00",
+    "tool": "Cached FFDec 26.3.0, Java headless CLI",
+    "source": "/tmp/witcher-audit/witcher-fonts.gfx",
+    "sourceSha256": "4af62f00ea80fd96284a9250004ec95d90f36c588d84b9e97bd3ce9d13f11001",
+    "outputSha256": "f012ae5b993882213c20cc94d24da204b9a08a07f324ca606ed3160dfdbff749",
+    "inputUnchanged": true,
+    "commandsSucceeded": true,
+    "xmlRoundtripIdentical": false,
+    "binaryRoundtripIdentical": false,
+    "originalXmlNodes": 38969,
+    "roundtripXmlNodes": 38969,
+    "xmlDifferences": 1154,
+    "differenceExamples": [
+      {
+        "index": 18,
+        "tag": "item",
+        "originalAttributes": {
+          "type": "SHAPE",
+          "numFillBits": "1",
+          "numLineBits": "0"
+        },
+        "roundtripAttributes": {
+          "type": "SHAPE",
+          "numFillBits": "0",
+          "numLineBits": "0"
+        },
+        "originalText": "\n          ",
+        "roundtripText": "\n          "
+      },
+      {
+        "index": 2232,
+        "tag": "item",
+        "originalAttributes": {
+          "type": "SHAPE",
+          "numFillBits": "1",
+          "numLineBits": "0"
+        },
+        "roundtripAttributes": {
+          "type": "SHAPE",
+          "numFillBits": "0",
+          "numLineBits": "0"
+        },
+        "originalText": "\n          ",
+        "roundtripText": "\n          "
+      },
+      {
+        "index": 12335,
+        "tag": "item",
+        "originalAttributes": {
+          "type": "RECT",
+          "Xmax": "0",
+          "Xmin": "0",
+          "Ymax": "0",
+          "Ymin": "0",
+          "nbits": "1"
+        },
+        "roundtripAttributes": {
+          "type": "RECT",
+          "Xmax": "0",
+          "Xmin": "0",
+          "Ymax": "0",
+          "Ymin": "0",
+          "nbits": "0"
+        },
+        "originalText": "",
+        "roundtripText": ""
+      },
+      {
+        "index": 12336,
+        "tag": "item",
+        "originalAttributes": {
+          "type": "RECT",
+          "Xmax": "0",
+          "Xmin": "0",
+          "Ymax": "0",
+          "Ymin": "0",
+          "nbits": "1"
+        },
+        "roundtripAttributes": {
+          "type": "RECT",
+          "Xmax": "0",
+          "Xmin": "0",
+          "Ymax": "0",
+          "Ymin": "0",
+          "nbits": "0"
+        },
+        "originalText": "",
+        "roundtripText": ""
+      },
+      {
+        "index": 12337,
+        "tag": "item",
+        "originalAttributes": {
+          "type": "RECT",
+          "Xmax": "0",
+          "Xmin": "0",
+          "Ymax": "0",
+          "Ymin": "0",
+          "nbits": "1"
+        },
+        "roundtripAttributes": {
+          "type": "RECT",
+          "Xmax": "0",
+          "Xmin": "0",
+          "Ymax": "0",
+          "Ymin": "0",
+          "nbits": "0"
+        },
+        "originalText": "",
+        "roundtripText": ""
+      },
+      {
+        "index": 12338,
+        "tag": "item",
+        "originalAttributes": {
+          "type": "RECT",
+          "Xmax": "0",
+          "Xmin": "0",
+          "Ymax": "0",
+          "Ymin": "0",
+          "nbits": "1"
+        },
+        "roundtripAttributes": {
+          "type": "RECT",
+          "Xmax": "0",
+          "Xmin": "0",
+          "Ymax": "0",
+          "Ymin": "0",
+          "nbits": "0"
+        },
+        "originalText": "",
+        "roundtripText": ""
+      },
+      {
+        "index": 12339,
+        "tag": "item",
+        "originalAttributes": {
+          "type": "RECT",
+          "Xmax": "0",
+          "Xmin": "0",
+          "Ymax": "0",
+          "Ymin": "0",
+          "nbits": "1"
+        },
+        "roundtripAttributes": {
+          "type": "RECT",
+          "Xmax": "0",
+          "Xmin": "0",
+          "Ymax": "0",
+          "Ymin": "0",
+          "nbits": "0"
+        },
+        "originalText": "",
+        "roundtripText": ""
+      },
+      {
+        "index": 12340,
+        "tag": "item",
+        "originalAttributes": {
+          "type": "RECT",
+          "Xmax": "0",
+          "Xmin": "0",
+          "Ymax": "0",
+          "Ymin": "0",
+          "nbits": "1"
+        },
+        "roundtripAttributes": {
+          "type": "RECT",
+          "Xmax": "0",
+          "Xmin": "0",
+          "Ymax": "0",
+          "Ymin": "0",
+          "nbits": "0"
+        },
+        "originalText": "",
+        "roundtripText": ""
+      },
+      {
+        "index": 12341,
+        "tag": "item",
+        "originalAttributes": {
+          "type": "RECT",
+          "Xmax": "0",
+          "Xmin": "0",
+          "Ymax": "0",
+          "Ymin": "0",
+          "nbits": "1"
+        },
+        "roundtripAttributes": {
+          "type": "RECT",
+          "Xmax": "0",
+          "Xmin": "0",
+          "Ymax": "0",
+          "Ymin": "0",
+          "nbits": "0"
+        },
+        "originalText": "",
+        "roundtripText": ""
+      }
+    ],
+    "coverage": "Commands and roundtrip parse succeeded. Strict XML/binary differ only in recorded packing-width attributes in this font fixture; remaining XML is identical. Native visual fidelity and full ActionScript/FLA authoring remain unverified.",
+    "nextCheck": "Test actual map/menu ActionScript and native rendering, then REDSWF cook. Do not select full free UI authoring pipeline from a font-only test.",
+    "gameInstalledOrModified": false,
+    "logicalXmlEqualAfterIgnoringPackingWidths": true,
+    "changedAttributes": {
+      "numFillBits": 5,
+      "nbits": 1149
+    }
+  },
+  "gates": [
+    {
+      "id": "G0",
+      "status": "partial-source-and-local-tool-evidence",
+      "next": "Official editor minimal blob, import/cook native UI and private native runtime after authorization."
+    },
+    {
+      "id": "G1",
+      "status": "partial-copied-save-evidence",
+      "next": "Native comparison and opposite choices/cutoff fixtures, quickload rollback, full per-option audit."
+    },
+    {
+      "id": "G2",
+      "status": "partial-script-bridge-evidence",
+      "next": "AS depot, ground routing, world-map polyline, native inputs and performance."
+    },
+    {
+      "id": "G3",
+      "status": "candidate-mechanisms-only",
+      "next": "Own config registry and checkpoint identity tests across restart/older load/overwrite/failure."
+    }
+  ],
+  "safety": {
+    "gameInstallationChanged": false,
+    "gameSavesChanged": false,
+    "settingsChanged": false,
+    "steamOrLauncherChanged": false,
+    "gameLaunched": false,
+    "modInstalled": false,
+    "downloadsUpdated": false,
+    "productionAppOrImporterChanged": false
+  },
+  "notEstablished": [
+    "Full decision recoverability",
+    "Full catalogue completeness",
+    "Native route feasibility/performance",
+    "Free end-to-end UI build",
+    "Immutable unloaded-save identity",
+    "Independent history registry persistence"
+  ],
+  "portableExperiment": {
+    "path": "mod-development/verification/verify-copied-save.py",
+    "sha256": "f86d9230952053ce1d531a0d4e14ff36e164abde38e0dc054f269fdcde7144ce",
+    "fixtures": 4,
+    "resultsIdenticalToOriginalExperiment": true,
+    "nativeSemanticsValidated": false
+  },
+  "offlineStructuralAudit": {
+    "report": "docs/reviews/feasibility-evidence/planner-structural-audit.json",
+    "counts": {
+      "quests": 452,
+      "decisions": 60,
+      "options": 132,
+      "rules": 83,
+      "uniqueRuleGuids": 93,
+      "nativeReferenceClasses": {
+        "CJournalQuestDescriptionEntry": 86,
+        "CJournalQuestObjective": 8,
+        "CJournalQuest": 3
+      },
+      "rulesNeedingQuestActivationTest": 11,
+      "sharedGuids": 4,
+      "questsWithDeadlines": 55,
+      "deadlineRules": 58,
+      "effects": 79,
+      "optionsWithEffects": 51
+    },
+    "referenceErrors": [],
+    "nativeSemanticsVerified": false,
+    "nativeProbePlan": "mod-development/verification/native-probes.json"
+  }
+}

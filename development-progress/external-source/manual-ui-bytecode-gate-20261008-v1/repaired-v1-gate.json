@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "valid": true,
+  "methodsChecked": 146,
+  "instructionsChecked": 11872,
+  "reachableInstructions": 11871,
+  "exceptionMethods": 0,
+  "exceptionHandlersSupported": true,
+  "exceptionEdgesConservative": true,
+  "typeVerification": false,
+  "nativeRuntimeVerified": false,
+  "failureCount": 0,
+  "failures": [],
+  "artifact": "/tmp/witcher-audit/planner-manual-selection-support-repair-v1/panel_worldmap.candidate.swf",
+  "artifactSHA256": "b1a8ddebe15a70a09349c36cb47190718feed295a9776ef16402f31e3014f6b5",
+  "validatorSourceSHA256": "28056614ac887ff7649553fdd5e7b9723d6f4faa840540c923dd9667078bf7c4",
+  "ffdecJarSHA256": "2e368522ea8ae2b5644851a5dad3ead4053d978b247af3d4a3b1ae152817592d",
+  "ownedClasses": [
+    "TravelerJournalBrowser",
+    "TravelerManualSelection"
+  ],
+  "ownedMapPrefixes": [
+    "wm",
+    "wj",
+    "wp",
+    "ConfigureTravelerJournalBrowser",
+    "RefreshTravelerJournalBrowser"
+  ]
+}

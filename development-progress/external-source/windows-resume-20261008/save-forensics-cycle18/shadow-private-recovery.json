@@ -1,0 +1,21 @@
+{
+  "windowsMutations": false,
+  "mountsCreated": false,
+  "restoredToLiveGamesaves": false,
+  "copies": [
+    {
+      "source": "\\\\?\\GLOBALROOT\\Device\\HarddiskVolumeShadowCopy7\\Users\\user\\Documents\\The Witcher 3\\gamesaves\\AutoSave_108d8d_7ea49400_14aee0b.sav",
+      "privateCopy": "/mnt/data/user/agent-state/the-traveler/windows-resume-20261008/save-forensics-cycle18/recoverable-exact-AutoSave_108d8d_7ea49400_14aee0b.sav",
+      "bytes": 1146429,
+      "sha256": "3dde55e0f28c952058041b8059c9684efb1ee47a2a35204b0f16cbf337b79a42",
+      "exactExpected": true
+    },
+    {
+      "source": "\\\\?\\GLOBALROOT\\Device\\HarddiskVolumeShadowCopy7\\Users\\user\\Documents\\The Witcher 3\\gamesaves\\AutoSave_108d8d_7ea49400_14aee0b.png",
+      "privateCopy": "/mnt/data/user/agent-state/the-traveler/windows-resume-20261008/save-forensics-cycle18/recoverable-exact-AutoSave_108d8d_7ea49400_14aee0b.png",
+      "bytes": 41819,
+      "sha256": "956b7385b711e3e9221bbe4f6cb93a95eeb1492d59ab9e288359dbcc98593107",
+      "exactExpected": true
+    }
+  ]
+}

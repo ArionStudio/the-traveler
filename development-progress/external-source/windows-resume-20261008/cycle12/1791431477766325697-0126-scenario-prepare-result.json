@@ -1,0 +1,35 @@
+{
+  "state": "visual_pending",
+  "session": {
+    "pid": 23084,
+    "startedUtc": "2026-10-08T03:49:29.5911105Z",
+    "project": "C:/WitcherMod/verification/desktop-runner-v1/project/traveler_automation/traveler_automation.w3edit",
+    "fixture": "C:/WitcherMod/verification/desktop-runner-v1/baseline/gamesaves/AutoSave_11eed1_7ea49800_4ee2eca.sav",
+    "state": "fixture_loaded",
+    "notAfterUtc": "2026-10-08T08:00:00Z",
+    "startupFocusAttempted": true,
+    "projectFocusAttempted": true,
+    "viewportActivationAttempted": true
+  },
+  "capture": {
+    "file": "/mnt/data/user/agent-state/the-traveler/windows-resume-20261008/cycle12/27b62e4898824f4ca19c847c413000fd.png",
+    "captureMode": "visible-screen-region",
+    "targetPixelsVerified": false,
+    "visualStateVerified": false,
+    "visualPending": true
+  },
+  "consoleProofTemplate": {
+    "id": "e952bd3c382c40ec9e3fbcf59ad20368",
+    "pid": 23084,
+    "startedUtc": "2026-10-08T03:49:29.5911105Z",
+    "hwnd": 661212,
+    "observedAtUtc": "2026-10-08T03:51:17.766108Z",
+    "evidencePath": "/mnt/data/user/agent-state/the-traveler/windows-resume-20261008/cycle12/27b62e4898824f4ca19c847c413000fd.png",
+    "consoleOpenVerified": false,
+    "consoleInputEmptyVerified": false
+  },
+  "nativeMapInitialized": true,
+  "visualPending": true,
+  "readyVerified": false,
+  "smokeVerified": false
+}

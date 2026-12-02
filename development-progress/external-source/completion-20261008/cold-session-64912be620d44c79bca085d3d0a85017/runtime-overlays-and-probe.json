@@ -1,0 +1,25 @@
+{
+  "editorAbsent": true,
+  "overlays": [
+    {
+      "bytes": 2169,
+      "path": "bin/config/base/the_traveler_library.ini",
+      "regular": true,
+      "reparsePoint": false,
+      "sha256": "9e2d8ac58554f661c83206cd71eb6d66191c4eaba88cd29b9029ec69e3c9d65a"
+    },
+    {
+      "bytes": 269,
+      "path": "bin/config/r4game/user_config_matrix/pc/the_traveler_library.xml",
+      "regular": true,
+      "reparsePoint": false,
+      "sha256": "86d64419aeabca047d079d970680c83660045a3ab53b1feab7854a1d8c9c106f"
+    }
+  ],
+  "projectProbe": {
+    "bytes": 22869,
+    "path": "C:/WitcherMod/verification/desktop-runner-v1/project/traveler_automation/workspace/scripts/local/travelerprobes/traveler_isolated_persistence.ws",
+    "present": true,
+    "sha256": "d495fe3f8f967e8cbcfcddc45740f470d00fb05ee5335b0b35a7ed9ae2caa016"
+  }
+}

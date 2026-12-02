@@ -1,0 +1,48 @@
+{
+  "format": "witcher-native-checkpoint-source-evidence-v1",
+  "atUtc": "2026-10-06T13:25:13.164726+00:00",
+  "scope": "Static inspection of previously read-only copied actual-game sources. No save creation, game launch or tool execution.",
+  "sources": [
+    {
+      "file": "scripts/game/commonGame.ws",
+      "sha256": "38e17aa1dcba7a7c86cba504e19bbcac3014fcff425db1f2be78242c5350cffa"
+    },
+    {
+      "file": "scripts/game/r4Game.ws",
+      "sha256": "d800caaf40fff71901f7c056b2fa1397b573710563a27ef766e466d5a2469431"
+    },
+    {
+      "file": "scripts/game/gui/main_menu/ingameMenu.ws",
+      "sha256": "7ff28bec9cea34b55364160df7f2929dcee0aa2e7a5c7530cc77449405e50516"
+    },
+    {
+      "file": "scripts/game/gui/main_menu/ingamemenu/igmUtilities.ws",
+      "sha256": "1e61ddcf0d7c55828b104294afc15e976dbfabe9b738c6f159a552c47097b059"
+    }
+  ],
+  "observations": [
+    "CommonGame imports SaveGame(type,slot), GetNumSaveSlots, ListSavedGames, GetRecentListSG, GetSaveInSlot and AreSavesLocked.",
+    "Native IngameMenu.OnSaveGameCalled checks AreSavesLocked and displays the locked-save popup, without releasing locks.",
+    "For an empty selection native OnSaveGameCalled calls executeSave(type,-1); executeSave calls theGame.SaveGame(type,slot). Native SendSaveData populates SGT_Manual.",
+    "Native slot population exposes an empty slot only if GetNumSaveSlots returns -1 or the used count is below the limit. New-save availability is conditional, not assumed unlimited.",
+    "Existing-slot selection uses currentSave.slotType/slotIndex and native W3SaveGameConfirmation before overwrite.",
+    "CR4Game.OnSaveStarted gives type; OnSaveCompleted gives type and succeeded. Neither observed event signature includes requested slot, resulting filename, immutable snapshot identity or planner request ID.",
+    "Observed SSavegameInfo fields are filename,slotType,slotIndex,comboStatus. No content hash or immutable version appears in this imported declaration.",
+    "List position and filename support native UI actions, but file identity can change through overwrite/cloud refresh; a successful callback alone cannot establish exact checkpoint correlation."
+  ],
+  "proposedContract": [
+    "Explicit player action is the only save trigger. Preserve native guards, slot limits, overwrite confirmation and normal error feedback. Never release a native save lock.",
+    "Keep a pending planner checkpoint request with decision ID, loaded generation and branch basis. Choose new-slot versus native slot selection only after the product answer.",
+    "Use separate stages: request, native save success/failure, exact snapshot identity resolution, metadata attachment. Distinguish success without confirmed label from a fully labelled checkpoint.",
+    "Late callbacks after a load must not label a checkpoint in another loaded branch. Restrict correlation to a proven request context, type and immutable snapshot; prevent duplicate requests while unresolved.",
+    "Before/after native list comparison is a candidate for locating a new manual slot, not immutable identity proof. Do not use newest timestamp, list index or callback type alone.",
+    "If correlation is ambiguous, retain label-pending state and show selectable candidates only with evidence; do not falsely label an unrelated save. Retrying metadata attachment cannot create another game save.",
+    "If no new slot can be created, keep native save management available and never automatically delete/overwrite an old checkpoint."
+  ],
+  "notProven": [
+    "Actual SaveGame new-slot semantics and guards in planner map context on game 5.00c.",
+    "Exact save identity/correlation during autosaves, same-type requests, cloud refresh and reused slots.",
+    "Successful planner metadata persistence and read-only loaded/unloaded checkpoint preview."
+  ],
+  "nativeRuntimeTested": false
+}

@@ -1,0 +1,129 @@
+{
+  "schemaVersion": 1,
+  "kind": "private-native-action-label-width-repair",
+  "createdUtc": "2026-10-09T01:15:20.724587+00:00",
+  "observedDefect": {
+    "screenshot": "/mnt/data/user/agent-state/the-traveler/completion-20261008/cold-session-5110891dd6714fa69814553eb7959c09/lifecycle/a2f54260f651417b875736d67b6fcbea.png",
+    "SHA256": "b95c80cd06e7f87a7d38d889a2cee02ed216d7d36db1aa26e8d94888f562ad97",
+    "independentlyViewed": true,
+    "finding": "Checkpoint label wraps after Checkpoin at native1600-wide editor capture"
+  },
+  "baseline": {
+    "source": "/tmp/witcher-audit/ground-selected-origin-v3/MapMenu.as",
+    "sourceSHA256": "2fef7452a26481519950c78d961bb212e3157be3ee65b2edc8d255649bedc959",
+    "SWF": "/mnt/data/user/agent-state/the-traveler/ground-selected-origin-20261009-v1/panel_worldmap.candidate.swf",
+    "SWFSHA256": "01ae9e7a8ace8cb4b1c5a911e6951459603d781f26724609f6fa3d3eb580813a"
+  },
+  "candidate": {
+    "source": "/mnt/data/user/agent-state/the-traveler/planner-action-label-width-20261009-v1/MapMenu.as",
+    "sourceSHA256": "6d3f043d94131ad71be67dcdc1a00f83ba220d98404ef8ac15a3895df31a522e",
+    "SWF": "/mnt/data/user/agent-state/the-traveler/planner-action-label-width-20261009-v1/panel_worldmap.candidate.swf",
+    "SHA256": "714f270dc5dcdda7a0868f6114f8d2531af9e1b25f9555a2bf6e17608e698c87",
+    "compilerExitCode": 0,
+    "changedExistingMethods": [
+      "ndSetAction"
+    ],
+    "formatterAndInputMethodsByteSourceIdentical": true
+  },
+  "gate": {
+    "schemaVersion": 1,
+    "valid": true,
+    "methodsChecked": 413,
+    "instructionsChecked": 44498,
+    "reachableInstructions": 44493,
+    "exceptionMethods": 1,
+    "exceptionHandlersSupported": true,
+    "exceptionEdgesConservative": true,
+    "typeVerification": false,
+    "nativeRuntimeVerified": false,
+    "failureCount": 0,
+    "failures": [],
+    "artifact": "/tmp/witcher-audit/planner-action-label-width-v1/panel_worldmap.candidate.swf",
+    "artifactSHA256": "714f270dc5dcdda7a0868f6114f8d2531af9e1b25f9555a2bf6e17608e698c87",
+    "validatorSourceSHA256": "5a6907979f5ad256c389ff8e57acfa02a49b7d4fa6a6bfc87992f9cd7ec91915",
+    "ffdecJarSHA256": "2e368522ea8ae2b5644851a5dad3ead4053d978b247af3d4a3b1ae152817592d",
+    "ownedClasses": [
+      "TravelerJournalBrowser",
+      "TravelerManualSelection",
+      "TravelerRouteCandidateAdapter",
+      "TravelerRouteEligibility",
+      "TravelerNextDestination",
+      "TravelerDeferredStops",
+      "TravelerItinerary",
+      "TravelerJourneyPlanner"
+    ],
+    "ownedMapPrefixes": [
+      "wp",
+      "wm",
+      "wj",
+      "nd",
+      "rp",
+      "ep",
+      "rs",
+      "df",
+      "cf",
+      "pt",
+      "co",
+      "Configure",
+      "Request",
+      "Get",
+      "Open",
+      "ApplyTraveler",
+      "jp",
+      "gr",
+      "gs"
+    ]
+  },
+  "preservation": {
+    "nativeAssetTagsByteIdentical": 852,
+    "unchangedABCTagsByteIdentical": 5,
+    "unchangedNamedBodiesEquivalent": 5603,
+    "exactSerializedTypeNameAliasOperandChanges": 3,
+    "debugSourcePositionOperandChanges": 0,
+    "unchangedNamedBodiesByteIdentical": 5601,
+    "changedNamedBodies": [
+      "MapMenu/ndSetAction"
+    ],
+    "addedNamedBodies": [],
+    "nativeRuntimeVerified": false
+  },
+  "checks": {
+    "actualComposedCases": 6,
+    "actualEmittedCases": 6,
+    "originalFailureReproduced": true,
+    "missingFittingAllowanceMutantRejected": true,
+    "existingMetadataComposedCases": 5,
+    "existingMetadataMutants": 2,
+    "metricBoundary": "modeled fractional text-width and four-unit field inset; no native font measurement claim"
+  },
+  "independentReviewPending": false,
+  "nativeImportVerified": true,
+  "installed": true,
+  "nativeRenderFixVerified": false,
+  "nativeControllerVerified": false,
+  "newInputBindings": false,
+  "pairedSelectedOriginSourceSHA256": "1f6b44f0fbe327d2ae34eefe2fb79e051133312f174ce0f90dcb6820d4ea0e66",
+  "nativeCompleteBundle": "/tmp/witcher-audit/checkpoint-library-world-selected-native-20261009-705dd0ea855a47dfb012396f9e2b2a18",
+  "independentReview": {
+    "approvedBy": "ui_data_review",
+    "scope": "actual composed/emitted6 + original failure + omission mutant; structural413/44498/0; 852 native tags/5 other ABC exact; 5603 equivalent/5601 byte exact; 3 serialized-identical TypeName aliases; sole ndSetAction changed",
+    "nativeRuntimeApproval": false
+  },
+  "nativeImport": {
+    "kind": "map",
+    "evidence": "/mnt/data/user/agent-state/the-traveler/import-traveler-worldmap-20261009-b2bb07be42da42c39cdb3eb615c9d074/native-import-evidence.json",
+    "evidenceSHA256": "f7b16028a1bc2f8a92bab93267a728ad7ecec47a8ccaad62653a774850a8a813",
+    "candidateSHA256": "714f270dc5dcdda7a0868f6114f8d2531af9e1b25f9555a2bf6e17608e698c87",
+    "redswfSHA256": "45d9338a369ebc8b783abe5a0efef06d94bf69b480fd55c3f0ef78ad280f1107",
+    "gfxSHA256": "cd159e2ebda40c0778b4525a446227f908868b39e2b4af81c3b2441f6f88b032",
+    "importExitCode": 0,
+    "serializedABCsIndependentlyRechecked": 6,
+    "nativeRuntimeVerified": false,
+    "protectedOriginalAndCloneUnchangedDuringImport": true
+  },
+  "nativeInstall": {
+    "receipt": "/mnt/data/user/agent-state/the-traveler/completion-20261008/combined-install-20261009-v2/deployment/receipt.json",
+    "receiptSHA256": "2af827c31a56665837a45095bea46f3bf59ed29b2e3a12b41a9c069d3f5e3421",
+    "widthFixRenderedVerified": false
+  }
+}

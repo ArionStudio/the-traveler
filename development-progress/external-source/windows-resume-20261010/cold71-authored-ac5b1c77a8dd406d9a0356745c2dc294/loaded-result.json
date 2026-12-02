@@ -1,0 +1,39 @@
+{
+  "state": "fixture_loaded",
+  "session": {
+    "pid": 25824,
+    "startedUtc": "2026-10-11T12:04:00.8232482Z",
+    "project": "C:/WitcherMod/verification/desktop-runner-v1/project/traveler_automation/traveler_automation.w3edit",
+    "fixture": "C:/WitcherMod/verification/desktop-runner-v1/baseline/gamesaves/AutoSave_11eed1_7ea49800_4ee2eca.sav",
+    "state": "fixture_loaded",
+    "isolatedOperationId": "568ae3db125749a98cd6387147e5eaf9",
+    "isolatedExecutable": "C:/WitcherMod/verification/desktop-runner-v1/runtime/568ae3db125749a98cd6387147e5eaf9/bin/x64_RedKit/editor.exe",
+    "isolatedExecutableSHA256": "422cebbcefde36375908cdd78d097a4672ef26f28494b2f1dc09b66b7a72aa46",
+    "isolatedManifestSHA256": "0ecca3619fb591aaf1fdb333529c2ec0ded33bff46aa61fa52694508a9b05829",
+    "isolatedProofSHA256": "f7685bd8c66ce3af5ca2a412defb4e19dba8ed0dcdb13f58cd4a8a14f852186c",
+    "isolatedSaveRoot": "C:/Users/user/Documents/TheTraveler-Verification-568ae3db125749a98cd6387147e5eaf9/gamesaves",
+    "isolatedSaveTrialAuthorized": false,
+    "isolatedRequireProtectionHeld": true,
+    "isolatedRelaunchAttemptId": "ac5b1c77a8dd406d9a0356745c2dc294",
+    "isolatedRelaunchSpecSHA256": "559e2bf2eaabcfde59439abd625af716e8d24142bfe3ea75eabaa79c39e880e6",
+    "notAfterUtc": "2026-10-11T14:00:00Z",
+    "createdSaveLoadSHA256": "9f052332545721230d0ab2b3048cb0fce9789c99169e597fd7f1f7d379d09dc0",
+    "startupFocusAttempted": true,
+    "resumeFocusAttempted": true,
+    "beforeFixtureLoadRequired": true
+  },
+  "nativeLoadVerified": true,
+  "readyVerified": false,
+  "smokeVerified": false,
+  "capture": {
+    "file": "/mnt/data/user/agent-state/the-traveler/windows-resume-20261010/cold71-authored-ac5b1c77a8dd406d9a0356745c2dc294/lifecycle/2e3c099a481148158549996d821c2779.png",
+    "captureMode": "visible-screen-region",
+    "targetPixelsVerified": false,
+    "visualStateVerified": false,
+    "visualPending": true
+  },
+  "loadedSavePath": "C:/Users/user/Documents/TheTraveler-Verification-568ae3db125749a98cd6387147e5eaf9/gamesaves/ManualSave_11eed1_7ea4a400_40c371a.sav",
+  "createdSaveSelectionSHA256": "9f052332545721230d0ab2b3048cb0fce9789c99169e597fd7f1f7d379d09dc0",
+  "checkpointRestorationVerified": false,
+  "diskDurabilityVerified": false
+}

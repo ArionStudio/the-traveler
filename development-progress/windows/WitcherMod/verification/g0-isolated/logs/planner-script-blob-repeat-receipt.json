@@ -1,0 +1,11 @@
+{
+    "Name":  "planner-script-blob-repeat",
+    "ProcessId":  9240,
+    "Executable":  "C:\\Users\\user\\Documents\\WitcherPlanner-Verification\\20261006-g0-isolated\\toolkit\\bin\\x64_RedKit\\wcc_lite.exe",
+    "Arguments":  "compilescripts C:\\Users\\user\\Documents\\WitcherPlanner-Verification\\20261006-g0-isolated/depot/scripts -patch=C:\\Users\\user\\Documents\\WitcherPlanner-Verification\\20261006-g0-isolated/patch -out=C:\\Users\\user\\Documents\\WitcherPlanner-Verification\\20261006-g0-isolated/outputs/planner-verification-repeat.rsblob -agreetoterms -noasserts -noerrors -noninteractivecrash -uncookDir C:\\Users\\user\\Documents\\WitcherPlanner-Verification\\20261006-g0-isolated/depot/ -workspaceDir C:\\Users\\user\\Documents\\WitcherPlanner-Verification\\20261006-g0-isolated/workspace/",
+    "StartedUtc":  "2026-10-06T19:25:36.5852635Z",
+    "EndedUtc":  "2026-10-06T19:25:55.5191998Z",
+    "Status":  "exited",
+    "ExitCode":  0,
+    "GameLaunchRequested":  false
+}

@@ -1,0 +1,87 @@
+{
+  "format": "witcher-installed-native-ui-source-evidence-v1",
+  "atUtc": "2026-10-06T12:46:35.983665+00:00",
+  "sourceBuild": "REDkit Steam 2684660 build 25651183",
+  "remoteOperation": "Read-only SSH; no remote file created or executable launched",
+  "sources": [
+    {
+      "file": "r4data/gameplay/gui_new/actionscript/red/game/witcher3/menus/worldmap/HubMap.as",
+      "sha256": "4c1b664fab16525be2b9fcc4dc220631b8ede52c5069085b77c8fa21b18e21a3"
+    },
+    {
+      "file": "r4data/gameplay/gui_new/actionscript/red/game/witcher3/menus/modmenu/W3TextInput.as",
+      "sha256": "fffb313cdd1479a3dfb922515376a4425352f66a93384e38a6473d010ac1724f"
+    },
+    {
+      "file": "r4data/gameplay/gui_new/actionscript/red/game/witcher3/menus/modmenu/TextInputManager.as",
+      "sha256": "7d09e52138c73ed92cf3c4d31a3e6d0b4261167641307ccf18bd7fc89a3f66da"
+    },
+    {
+      "file": "r4data/scripts/game/gui/menus/modMenu.ws",
+      "sha256": "dcc5d77a289173dcaa133e85d5afef6e22466fd905af41ae275673d61aba2c5f"
+    },
+    {
+      "file": "r4data/scripts/game/gui/menus/modmenu_states/modMenuStates.ws",
+      "sha256": "698cffd2b031f25c539a135986d637d96ed62cc809c2b2ee172a67ea0199f882"
+    },
+    {
+      "file": "r4data/gameplay/gui_new/actionscript/red/game/witcher3/menus/mainmenu/SaveSlotListModule.as",
+      "sha256": "82f33bc7ffee13b1c18ef7a73dff5b2ec130d8a43148544a969484bf94b5491e"
+    },
+    {
+      "file": "r4data/gameplay/gui_new/actionscript/red/game/witcher3/menus/mainmenu/SaveSlotItemRenderer.as",
+      "sha256": "f3368f302e2eba617560cbd8079c082cf8fb3bfbcd97c6d7f9b854b7cf320122"
+    }
+  ],
+  "observations": {
+    "worldMapZoom": [
+      "HubMap.GetScale reads actualScaleX of the native zoom container; native zoom updates visibility, pin positions and LOD.",
+      "Active scalar WorldXToMapX/WorldYToMapY conversions use texture/map size and invert Y. The combined Point conversion helper functions are commented out; do not call them as active APIs.",
+      "These helpers are private AS implementation points, not a proven public WitcherScript interface."
+    ],
+    "textInput": [
+      "W3TextInput calls OnUseTextInput with title, default/current text and input scope.",
+      "TextInputManager registers textinput.text.received and updates the referenced field.",
+      "Installed REDkit modMenu/popupMenu handle OnUseTextInput via CR4VirtualTextInputStates.",
+      "State machine calls theInput.OpenVirtualKeyboard and IsVirtualKeyboardActive and contains explicit PC/PC_GDK cursor handling.",
+      "1527 installed REDkit WitcherScript files scanned for the bounded callback/keyboard patterns. Source chain is present; controller on PC and cancellation semantics are not runtime proven."
+    ],
+    "loadMenu": [
+      "SaveSlotListModule receives filename, tag, saveType and emits native load action with saveType/tag. Filename is also used for screenshot preview.",
+      "Rows already preserve native modded/trophiesDisabled/cloud flags and localized slot-type text; planner additions must not overwrite those indicators.",
+      "Filename/tag are evidence for display and native loading, not sufficient proof of immutable snapshot identity under overwrite/cloud replacement."
+    ]
+  },
+  "proposedIntegration": {
+    "zoom": "Observe the existing AS zoom/LOD update and use hysteresis for shared Auto/Overview/Detailed display state; use active scalar conversions in an owned overlay. No per-frame whole-world recomputation.",
+    "textInput": "Reuse native field/state lifecycle before creating custom input. Verify map/load-menu context, controller on Windows, Unicode/IME, confirm/cancel and focus restoration.",
+    "saves": "Extend native row/detail presentation using independently resolved planner SaveRef metadata; preserve native loading and status flags."
+  },
+  "notProven": [
+    "Full world-map/minimap/Load Game modified UI import and native runtime.",
+    "Windows controller virtual keyboard, long notes, IME and cancellation return semantics.",
+    "Stable save identity/history decoding and external registry persistence.",
+    "General traversable path generation for arbitrary Geralt destinations."
+  ],
+  "nativeRuntimeTested": false,
+  "actualGameScriptComparison": [
+    {
+      "file": "scripts/game/gui/menus/modMenu.ws",
+      "gameSha256": "dcc5d77a289173dcaa133e85d5afef6e22466fd905af41ae275673d61aba2c5f",
+      "redkitSha256": "dcc5d77a289173dcaa133e85d5afef6e22466fd905af41ae275673d61aba2c5f",
+      "byteIdentical": true
+    },
+    {
+      "file": "scripts/game/gui/menus/popupMenu.ws",
+      "gameSha256": "55428f7ff8ec8f1106631aee249892d5b4ca6414c40186f16fa02d4761536608",
+      "redkitSha256": "55428f7ff8ec8f1106631aee249892d5b4ca6414c40186f16fa02d4761536608",
+      "byteIdentical": true
+    },
+    {
+      "file": "scripts/game/gui/menus/modmenu_states/modMenuStates.ws",
+      "gameSha256": "698cffd2b031f25c539a135986d637d96ed62cc809c2b2ee172a67ea0199f882",
+      "redkitSha256": "698cffd2b031f25c539a135986d637d96ed62cc809c2b2ee172a67ea0199f882",
+      "byteIdentical": true
+    }
+  ]
+}

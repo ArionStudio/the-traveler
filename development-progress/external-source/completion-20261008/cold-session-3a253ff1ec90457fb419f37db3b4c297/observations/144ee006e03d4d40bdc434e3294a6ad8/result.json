@@ -1,0 +1,53 @@
+{
+  "automaticSessionBeginPerformed": false,
+  "diskDurabilityVerified": false,
+  "freshNativeSettingsReadVerified": false,
+  "lifecycleDirectory": "/mnt/data/user/agent-state/the-traveler/completion-20261008/cold-session-3a253ff1ec90457fb419f37db3b4c297/lifecycle",
+  "observationDirectory": "/mnt/data/user/agent-state/the-traveler/completion-20261008/cold-session-3a253ff1ec90457fb419f37db3b4c297/observations/144ee006e03d4d40bdc434e3294a6ad8",
+  "phase": "fixture_loaded_visual_pending",
+  "process": {
+    "executable": "C:/WitcherMod/verification/desktop-runner-v1/runtime/568ae3db125749a98cd6387147e5eaf9/bin/x64_RedKit/editor.exe",
+    "executableSHA256": "422cebbcefde36375908cdd78d097a4672ef26f28494b2f1dc09b66b7a72aa46",
+    "pid": 24264,
+    "startedUtc": "2026-10-09T12:58:35.4480218Z"
+  },
+  "requireProtectionHeld": true,
+  "result": {
+    "capture": {
+      "captureMode": "visible-screen-region",
+      "file": "/mnt/data/user/agent-state/the-traveler/completion-20261008/cold-session-3a253ff1ec90457fb419f37db3b4c297/lifecycle/871d9ed0ea7d4bd2a6cb5399195f3b5a.png",
+      "targetPixelsVerified": false,
+      "visualPending": true,
+      "visualStateVerified": false
+    },
+    "nativeLoadVerified": true,
+    "readyVerified": false,
+    "session": {
+      "beforeFixtureLoadRequired": true,
+      "fixture": "C:/WitcherMod/verification/desktop-runner-v1/baseline/gamesaves/AutoSave_11eed1_7ea49800_4ee2eca.sav",
+      "isolatedExecutable": "C:/WitcherMod/verification/desktop-runner-v1/runtime/568ae3db125749a98cd6387147e5eaf9/bin/x64_RedKit/editor.exe",
+      "isolatedExecutableSHA256": "422cebbcefde36375908cdd78d097a4672ef26f28494b2f1dc09b66b7a72aa46",
+      "isolatedManifestSHA256": "0ecca3619fb591aaf1fdb333529c2ec0ded33bff46aa61fa52694508a9b05829",
+      "isolatedOperationId": "568ae3db125749a98cd6387147e5eaf9",
+      "isolatedProofSHA256": "49c7e898e0484df805928cd08f7a56ca3605fe50a1f3a0897423bd612d9e92c2",
+      "isolatedRelaunchAttemptId": "3a253ff1ec90457fb419f37db3b4c297",
+      "isolatedRelaunchSpecSHA256": "ef563766308fe90c500ee0dff1e2c4819200d5d5afb14dee0b314ad973a70c05",
+      "isolatedRequireProtectionHeld": true,
+      "isolatedSaveRoot": "C:/Users/user/Documents/TheTraveler-Verification-568ae3db125749a98cd6387147e5eaf9/gamesaves",
+      "isolatedSaveTrialAuthorized": false,
+      "notAfterUtc": "2026-10-09T22:00:00Z",
+      "pid": 24264,
+      "project": "C:/WitcherMod/verification/desktop-runner-v1/project/traveler_automation/traveler_automation.w3edit",
+      "projectFocusAttempted": true,
+      "startedUtc": "2026-10-09T12:58:35.4480218Z",
+      "startupFocusAttempted": true,
+      "state": "fixture_loaded"
+    },
+    "smokeVerified": false,
+    "state": "fixture_loaded"
+  },
+  "saveTrialAuthorized": false,
+  "schemaVersion": 1,
+  "settingsEvidencePolicy": "initial_native_paths_plus_exact_current_title_and_profile_ancestry",
+  "visualReviewed": false
+}

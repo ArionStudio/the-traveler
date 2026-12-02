@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "kind": "official-import-pair-post-import-reconciliation",
+  "preparedPlan": "/mnt/data/user/agent-state/the-traveler/combined-v3-import-pair-20261009-5e8a9821e59c4368bc6c534f47dea420/import-pair-plan.json",
+  "gateResult": "/mnt/data/user/agent-state/the-traveler/combined-v3-import-pair-20261009-5e8a9821e59c4368bc6c534f47dea420/imported-gates-result.json",
+  "gateResultSHA256": "5716bd7c856e16c9c73b0443bc545200d3593ffc8f84215819780a3eedaf7c1a",
+  "nativeOfficialImportObserved": true,
+  "localImportedGatesVerified": true,
+  "checks": [
+    {
+      "kind": "worldmap",
+      "serializedABCsByteIdentical": 7,
+      "structuralGates": [
+        {
+          "methods": 409,
+          "instructions": 38068,
+          "failureCount": 0
+        },
+        {
+          "methods": 15,
+          "instructions": 1743,
+          "failureCount": 0
+        },
+        {
+          "methods": 2,
+          "instructions": 69,
+          "failureCount": 0
+        }
+      ]
+    },
+    {
+      "kind": "ingamemenu",
+      "serializedABCsByteIdentical": 1,
+      "structuralGates": [
+        {
+          "methods": 204,
+          "instructions": 16740,
+          "failureCount": 0
+        }
+      ]
+    }
+  ],
+  "scope": "Actual archived official tool outputs and downloaded GFX; serialized ABC comparison plus AVM2 structural analysis.",
+  "uiRuntimeVerified": false,
+  "nativeCacheRepairVerified": false,
+  "installedByImport": false,
+  "windowsOperationsByReviewer": false
+}

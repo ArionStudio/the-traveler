@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "id": "24cfc9c8a8724b7bb6d9dd213a863db2",
+  "scope": "verification-clone-only",
+  "cloneRoot": "C:/WitcherMod/verification/desktop-runner-v1/project/traveler_automation",
+  "notAfterUtc": "2026-10-08T08:00:00+00:00",
+  "startedUtc": "2026-10-08T05:39:49.417872+00:00",
+  "phase": "complete",
+  "complete": true,
+  "outcomeUncertain": false,
+  "editorAbsentVerified": true,
+  "files": [
+    {
+      "source": "/mnt/data/user/agent-state/the-traveler/manual-selection-clarity-ui-20261008-v3/panel_worldmap.redswf",
+      "path": "workspace/gameplay/gui_new/swf/worldmap/panel_worldmap.redswf",
+      "sourceSHA256": "c56a7f5b0aa1df49d23eb403a09bab34d3b43e513aa1c9fa94dafbbc78915e1a",
+      "expectedBeforeSHA256": "df77be22a109478a94ebf1d6bbd72e51b2f4b64dfaeaba058c3c271154af852e",
+      "expectNew": false,
+      "utf8BOM": false,
+      "installedSHA256": "c56a7f5b0aa1df49d23eb403a09bab34d3b43e513aa1c9fa94dafbbc78915e1a",
+      "destination": "C:/WitcherMod/verification/desktop-runner-v1/project/traveler_automation/workspace/gameplay/gui_new/swf/worldmap/panel_worldmap.redswf",
+      "beforeSHA256": "df77be22a109478a94ebf1d6bbd72e51b2f4b64dfaeaba058c3c271154af852e",
+      "temporary": "C:/WitcherMod/verification/desktop-runner-v1/project/traveler_automation/workspace/gameplay/gui_new/swf/worldmap/panel_worldmap.redswf.traveler-deploy-24cfc9c8a8724b7bb6d9dd213a863db2.tmp",
+      "backup": "/mnt/data/user/agent-state/the-traveler/windows-resume-20261008/clone-clarity-period-v3-deploy/00-4e9f24fe081a0482.before",
+      "state": "verified",
+      "payloadBytes": 8994635,
+      "beforeBytes": 8993052
+    },
+    {
+      "source": "/mnt/data/user/agent-state/the-traveler/manual-selection-clarity-localization-20261008-v2/LocalEditorStringDataBaseW3_UTF8_mod.db",
+      "path": "LocalEditorStringDataBaseW3_UTF8_mod.db",
+      "sourceSHA256": "c4f8ab6f7642faba584da007a94c320126135c97bd4418950e8f180d5e6a7ffa",
+      "expectedBeforeSHA256": "9f92a090b55fa08a3838f32509e6fe1f19d05f0035f208e9d53307742af41fdc",
+      "expectNew": false,
+      "utf8BOM": false,
+      "installedSHA256": "c4f8ab6f7642faba584da007a94c320126135c97bd4418950e8f180d5e6a7ffa",
+      "destination": "C:/WitcherMod/verification/desktop-runner-v1/project/traveler_automation/LocalEditorStringDataBaseW3_UTF8_mod.db",
+      "beforeSHA256": "9f92a090b55fa08a3838f32509e6fe1f19d05f0035f208e9d53307742af41fdc",
+      "temporary": "C:/WitcherMod/verification/desktop-runner-v1/project/traveler_automation/LocalEditorStringDataBaseW3_UTF8_mod.db.traveler-deploy-24cfc9c8a8724b7bb6d9dd213a863db2.tmp",
+      "backup": "/mnt/data/user/agent-state/the-traveler/windows-resume-20261008/clone-clarity-period-v3-deploy/01-773fac12c3179901.before",
+      "state": "verified",
+      "payloadBytes": 110592,
+      "beforeBytes": 77824
+    }
+  ],
+  "finishedUtc": "2026-10-08T05:40:17.849209+00:00"
+}

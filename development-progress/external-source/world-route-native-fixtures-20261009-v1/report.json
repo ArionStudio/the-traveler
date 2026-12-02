@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 1,
+  "kind": "native_archive_index_and_observed_footprint_payloads",
+  "powershell": "5.1.26100.9444",
+  "nativeSyntheticChecks": {
+    "headers": 7,
+    "index": 17
+  },
+  "installedArchives": {
+    "enumerated": 31,
+    "allHeadersObserved": true,
+    "allTablesParsed": true,
+    "tableBytes": 111224176,
+    "unsupported": []
+  },
+  "resources": {
+    "matches": 16,
+    "totalPayloadBytes": 21664,
+    "allCRC32Match": true,
+    "duplicateBytesEqualPerDepotPath": true
+  },
+  "nativeResourceParserVerified": false,
+  "nativeRenderVerified": false,
+  "archiveSnapshotAtomic": false,
+  "stockWritten": false,
+  "evidence": {
+    "world-route-bundle-index-v5-observed-per-archive.stdout": "8a9bc298e2c22c3032b0d3143cb85b68d981f034140a3f7b90340fdca5e026a2",
+    "world-route-bundle-headers-v3-long.inspection.stdout": "c48be28c75c2a3ac35c057ffd358695796759d509870395d2aca1039d84e3d9b",
+    "world-route-bundle-index-v5-observed-per-archive.inspection.stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "world-route-bundle-headers-v3-long.stderr": "86887559fbae31ca27bd2085440ff68989b6578a9474297bf8540b3cdf872c34",
+    "world-route-bundle-headers-v3-long.inspection.stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "world-route-bundle-index-v5-observed-per-archive.inspection.stdout": "19371979b4a2a7d12faec3ba4cb02a61c4fead7b7e1ca1f1bfea7f5b0233e3c6",
+    "world-route-bundle-headers-v3-long.stdout": "4985759e1b61bc78cbea1cff6a1e15fcc525fc90e70c8a9ed54973941747e738",
+    "world-route-bundle-index-v5-observed-per-archive.stderr": "86887559fbae31ca27bd2085440ff68989b6578a9474297bf8540b3cdf872c34"
+  }
+}

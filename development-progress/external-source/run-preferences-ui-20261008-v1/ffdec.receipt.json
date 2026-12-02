@@ -1,0 +1,14 @@
+{
+  "command": [
+    "java",
+    "-jar",
+    "/tmp/witcher-audit/ffdec/ffdec-cli.jar",
+    "-onerror",
+    "abort",
+    "-importScript",
+    "/tmp/traveler-destination-map-v7-intent-final/panel_worldmap.candidate.swf",
+    "/tmp/traveler-run-preferences-map-v1/panel_worldmap.candidate.swf",
+    "/tmp/traveler-run-preferences-map-v1/scripts"
+  ],
+  "exitCode": 0
+}

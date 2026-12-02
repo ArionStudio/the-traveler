@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "atUtc": "2026-10-08T23:47:20.575089Z",
+  "sourceSHA256": "41dbf361f958e2bab76e2ca1df2c3a204112ca3294ca5ccb522da247a1c87158",
+  "coldSession": "eba860a4205e4386a2d9c1cdf26d892e",
+  "pid": 11968,
+  "nativeReadOnlyPreflightPassed": true,
+  "saveOrInputPerformed": false,
+  "inspectionKeys": [
+    "observedAtUtc",
+    "process",
+    "nativeLog",
+    "nativeLogPath",
+    "nativeLogSHA256",
+    "nativeLogModifiedSeconds",
+    "nativeLogSnapshot",
+    "personal",
+    "owned",
+    "coldProfile"
+  ],
+  "personalFileCount": 89,
+  "ownedFileCount": 1,
+  "profileFileCount": 11
+}

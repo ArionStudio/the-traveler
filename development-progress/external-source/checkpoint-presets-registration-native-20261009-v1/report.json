@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "status": "peer-approved-local-prepared",
+  "privateRoot": "/tmp/witcher-audit/checkpoint-presets-registration-native-20261009-1659808c637d48cc9af83f43cdbf718a",
+  "scriptSHA256": "a41c131e8aa78115a5eb003b24c52044b4a2139572c2148c5576ebbd16390f95",
+  "planSHA256": "91c717404937fd8fb9fd4d9e10ed99d3fb151f8099a091353a8a41ef068b8e45",
+  "manifestSHA256": "b1320dbe748878d4b5b83fb4425dbe62ab824fbcad165dd809ee88e5afbe95f2",
+  "review": {
+    "reviewer": "remaining_scope_audit",
+    "sixPinsVerified": true,
+    "exactTemplateNormalization": true,
+    "payloadsHashSizeVerified": 2
+  },
+  "nativePSFixtureExecuted": false,
+  "nativeExecuted": false,
+  "nativeGroupRegistered": false,
+  "durabilityVerified": false,
+  "windowsOperations": false
+}

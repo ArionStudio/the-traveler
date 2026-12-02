@@ -1,0 +1,39 @@
+{
+  "schemaVersion": 1,
+  "valid": true,
+  "methodsChecked": 258,
+  "instructionsChecked": 25030,
+  "reachableInstructions": 25025,
+  "exceptionMethods": 1,
+  "exceptionHandlersSupported": true,
+  "exceptionEdgesConservative": true,
+  "typeVerification": false,
+  "nativeRuntimeVerified": false,
+  "failureCount": 0,
+  "failures": [],
+  "artifact": "/tmp/traveler-run-preferences-map-v1/panel_worldmap.candidate.swf",
+  "artifactSHA256": "bcf34cbaa0df86e5903ed8354e8e2be96ca67b4bf66d30a8e6030971047f8bb3",
+  "validatorSourceSHA256": "5a6907979f5ad256c389ff8e57acfa02a49b7d4fa6a6bfc87992f9cd7ec91915",
+  "ffdecJarSHA256": "2e368522ea8ae2b5644851a5dad3ead4053d978b247af3d4a3b1ae152817592d",
+  "ownedClasses": [
+    "TravelerJournalBrowser",
+    "TravelerManualSelection",
+    "TravelerRouteEligibility",
+    "TravelerRouteCandidateAdapter",
+    "TravelerNextDestination"
+  ],
+  "ownedMapPrefixes": [
+    "wm",
+    "wj",
+    "wp",
+    "rp",
+    "ep",
+    "nd",
+    "rs",
+    "ConfigureTraveler",
+    "RequestTraveler",
+    "GetTraveler",
+    "OpenTraveler",
+    "ApplyTraveler"
+  ]
+}

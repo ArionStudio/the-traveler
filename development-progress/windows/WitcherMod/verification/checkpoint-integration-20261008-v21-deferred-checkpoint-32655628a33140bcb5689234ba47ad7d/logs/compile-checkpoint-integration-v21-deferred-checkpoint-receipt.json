@@ -1,0 +1,10 @@
+{
+    "Name":  "compile-checkpoint-integration-v21-deferred-checkpoint",
+    "Executable":  "C:\\WitcherMod\\verification\\g0-isolated\\toolkit\\bin\\x64_RedKit\\wcc_lite.exe",
+    "GameLaunchRequested":  false,
+    "ProcessId":  9112,
+    "StartedUtc":  "2026-10-08T13:47:25.4723707Z",
+    "Status":  "exited",
+    "ExitCode":  1,
+    "Arguments":  "compilescripts C:/WitcherMod/verification/g0-isolated/depot/scripts -patch=C:/WitcherMod/verification/checkpoint-integration-20261008-v21-deferred-checkpoint-32655628a33140bcb5689234ba47ad7d/source -out=C:/WitcherMod/verification/checkpoint-integration-20261008-v21-deferred-checkpoint-32655628a33140bcb5689234ba47ad7d/outputs/v21/ -agreetoterms -noninteractivecrash -uncookDir C:/WitcherMod/verification/g0-isolated/depot/ -workspaceDir C:/WitcherMod/verification/checkpoint-integration-20261008-v21-deferred-checkpoint-32655628a33140bcb5689234ba47ad7d/workspace/"
+}

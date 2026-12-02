@@ -1,0 +1,168 @@
+{
+  "schemaVersion": 1,
+  "kind": "scoped_native_checkpoint_save_cold_load_restoration",
+  "evidenceSource": "independently reconciled archived native logs, exact save bytes, validated selection history and recorded cold attachment",
+  "testedSavedContentRestored": true,
+  "fieldCount": 31,
+  "wireFieldsEqual": true,
+  "savedContentEqual": true,
+  "orderedStopsEqual": true,
+  "changedFields": [],
+  "saveRequest": 210001,
+  "saveProcessPID": 28620,
+  "originalSavePhase": 9,
+  "originalSaveReason": "created_save_delta",
+  "originalSaveBrokerVerified": false,
+  "originalRecordsModified": false,
+  "saveBytes": 852100,
+  "saveSHA256": "c1cfcaf0e43afced70a80cc576422d11c628d301345eb3f5a0ab37175dbf7b58",
+  "saveFilename": "ManualSave_11eed1_7ea4a000_4883023.sav",
+  "loadProcessPID": 5240,
+  "loadProcessStartedUtc": "2026-10-09T17:33:37.5557350Z",
+  "loadPath": "C:/Users/user/Documents/TheTraveler-Verification-568ae3db125749a98cd6387147e5eaf9/gamesaves/ManualSave_11eed1_7ea4a000_4883023.sav",
+  "nativeExactFilenameLoadVerified": true,
+  "historicalSelectionAndCurrentRecordedAttachmentValidated": true,
+  "beforeSnapshotRequest": 310001,
+  "afterSnapshotRequest": 313001,
+  "beforeCodec": "native_strchar_clamped_legacy_v1",
+  "afterCodec": "literal_space_cr_lf_tab_v2",
+  "parserDiskDurabilityFlag": false,
+  "parserFlagReason": "The parser reads memory snapshots only; this composite separately links native Save and exact disk-file cold load.",
+  "testedCoverage": {
+    "orderedStops": 2,
+    "preferenceFields": 11,
+    "runAndBranchLabels": true,
+    "checkpointTitle": true,
+    "checkpointNote": "existing two-line CR sample only",
+    "manualDeferrals": 1,
+    "checkpointRevision": 6,
+    "deferralRevision": 1,
+    "emptyVisitHistoryRestored": true,
+    "unassignedLoadedIdentityRestored": true
+  },
+  "unverifiedCoverage": [
+    "general text codec including whitespace, LF, tab and Unicode",
+    "nonempty visit history",
+    "next-level and region deferral return lifecycle",
+    "assigned immutable run/branch identity",
+    "independent main/pause library or preset/config disk persistence",
+    "NG+ isolation and all required management features"
+  ],
+  "scope": "One owned native Save and exact-file cold-process load restored the tested checkpoint contents. Original phase9 uncertainty and memory-parser flags remain unchanged.",
+  "nativeControlsOrStorageAcceptanceClaimed": false,
+  "fullProductPersistenceVerified": false,
+  "evidencePins": {
+    "/home/user/projects/private/the-traveler/mod-development/native-ui-probe/candidates/checkpoint-snapshot-export-v1/compare-snapshots.py": {
+      "bytes": 13170,
+      "sha256": "6fdef15932c5ca622d153d04c4c9d3026d0064ddcd3a6addc834e6c6dc64d6e3"
+    },
+    "/mnt/data/user/agent-state/the-traveler/completion-20261008/cold-branch58-b97e4078aa73425e8bb6db834fb20d11/lifecycle/checkpoint-snapshot-310001.log": {
+      "bytes": 6575,
+      "sha256": "8304ac39e883618d95331f1f9ee9e275ab9938412969dcd3970016c6616de093"
+    },
+    "/mnt/data/user/agent-state/the-traveler/completion-20261008/cold-controls60-b3cafbe0bb044287876fcdfff6f4075a/lifecycle/checkpoint-snapshot-313001.log": {
+      "bytes": 6915,
+      "sha256": "31ea5482fb97a4109676e5749a79403d6e7e1b981a36e9cd36a0a67fe5d9fcea"
+    },
+    "/mnt/data/user/agent-state/the-traveler/completion-20261008/cold-branch58-b97e4078aa73425e8bb6db834fb20d11/lifecycle/checkpoint-snapshot-310001.recovered.json": {
+      "bytes": 2775,
+      "sha256": "ddd65d640ba0e83b3d0feb4343e27d1cfb6f2eb7909ba1db6fd6b625e90fe7ae"
+    },
+    "/mnt/data/user/agent-state/the-traveler/completion-20261008/cold-controls60-b3cafbe0bb044287876fcdfff6f4075a/lifecycle/checkpoint-snapshot-313001.snapshot.json": {
+      "bytes": 2768,
+      "sha256": "09b8c820958d318c9184da63e35badc57d805e80747e102a2162f657e4baf313"
+    },
+    "/mnt/data/user/agent-state/the-traveler/completion-20261008/cold-controls60-b3cafbe0bb044287876fcdfff6f4075a/checkpoint-comparison-310001-313001.json": {
+      "bytes": 464,
+      "sha256": "efcfae4fa32ed4a776090c822bbfef41b8689cec32e4f6977f1b654980aa7bbc"
+    },
+    "/mnt/data/user/agent-state/the-traveler/completion-20261008/cold-controls60-b3cafbe0bb044287876fcdfff6f4075a/lifecycle/created-save-load-context.json": {
+      "bytes": 115909834,
+      "sha256": "9efb523ae769447f3bb065fe307e358ef6e97a66e0fed53d5bc7f69cb963e5c9"
+    },
+    "/mnt/data/user/agent-state/the-traveler/completion-20261008/cold-branch58-b97e4078aa73425e8bb6db834fb20d11/save210001-files/ManualSave_11eed1_7ea4a000_4883023.json": {
+      "bytes": 423,
+      "sha256": "b1b5e050a80ebfb10159a7e9817b79ca2a0fed38fc9a7b8fb35e800ab07954ba"
+    },
+    "/mnt/data/user/agent-state/the-traveler/completion-20261008/cold-branch58-b97e4078aa73425e8bb6db834fb20d11/save210001-files/ManualSave_11eed1_7ea4a000_4883023.png": {
+      "bytes": 61099,
+      "sha256": "e779ed0fe70cb8ec1e0442cb934789cd1d54ddd9ef1d2f69b260881ffc253b13"
+    },
+    "/mnt/data/user/agent-state/the-traveler/completion-20261008/cold-branch58-b97e4078aa73425e8bb6db834fb20d11/save210001-files/ManualSave_11eed1_7ea4a000_4883023.sav": {
+      "bytes": 852100,
+      "sha256": "c1cfcaf0e43afced70a80cc576422d11c628d301345eb3f5a0ab37175dbf7b58"
+    },
+    "/mnt/data/user/agent-state/the-traveler/completion-20261008/cold-branch58-b97e4078aa73425e8bb6db834fb20d11/save210001-native.log": {
+      "bytes": 7620985,
+      "sha256": "fc6a49d18a7e422693504ebe37938b2cfc1fb780da82fd98f4868db1291c16b4"
+    },
+    "/mnt/data/user/agent-state/the-traveler/completion-20261008/cold-controls60-b3cafbe0bb044287876fcdfff6f4075a/loaded-controls60-result.json": {
+      "bytes": 3411,
+      "sha256": "2f5ad93791d101854f4a28ccd6260cd3d73872ebff405c798337de5fdbc853f8"
+    },
+    "/mnt/data/user/agent-state/the-traveler/completion-20261008/cold-controls60-b3cafbe0bb044287876fcdfff6f4075a/lifecycle/isolated-relaunch-attachment.json": {
+      "bytes": 1449,
+      "sha256": "260baf42d849daa693c35ae6f461d9f242e56c0576922a9f6b1436dded69d368"
+    },
+    "/mnt/data/user/agent-state/the-traveler/completion-20261008/cold-controls60-b3cafbe0bb044287876fcdfff6f4075a/lifecycle/1791567364350409067-0063-nativeFilename.json": {
+      "bytes": 467,
+      "sha256": "75c1ff157b30d3b7b09d8ec4d9f91c242397b7f1051ee278705e491611874c13"
+    },
+    "/mnt/data/user/agent-state/the-traveler/completion-20261008/cold-controls60-b3cafbe0bb044287876fcdfff6f4075a/lifecycle/1791567358056776848-0057-created-save-before-load.json": {
+      "bytes": 424,
+      "sha256": "125d13b77370592f4d12327fae4caf5a82e807375e0786b73e579e6062c7f9df"
+    },
+    "/mnt/data/user/agent-state/the-traveler/completion-20261008/cold-complete60-6dd2b08ec0d7411fa3be22bb9a88ad59/lifecycle/isolated-relaunch-attachment.json": {
+      "bytes": 1450,
+      "sha256": "0603de7bee18041ac191ac87afe918e95440670a548db283b66291db7513bc61"
+    },
+    "/mnt/data/user/agent-state/the-traveler/completion-20261008/cold-complete60-6dd2b08ec0d7411fa3be22bb9a88ad59/lifecycle/created-save-load-context.json": {
+      "bytes": 115880615,
+      "sha256": "afd8592fb7e233713943c063853d489f3e640fba06002093f6f8f2fe722204d9"
+    },
+    "/mnt/data/user/agent-state/the-traveler/completion-20261008/cold-complete60-6dd2b08ec0d7411fa3be22bb9a88ad59/lifecycle/1791565615921924693-0112-isolated-start-complete.json": {
+      "bytes": 2254,
+      "sha256": "6d247279497f70297a80068a61d3b545ead2623bd1a2c99971ffbaf26072b126"
+    },
+    "/mnt/data/user/agent-state/the-traveler/completion-20261008/cold-complete60-6dd2b08ec0d7411fa3be22bb9a88ad59/cold-restart-inputs.json": {
+      "bytes": 2965,
+      "sha256": "68a9e9ef58ecec16d1b707f1ef7bb504e171c4969db9dd72ffd4150648f6db9f"
+    },
+    "/mnt/data/user/agent-state/the-traveler/completion-20261008/cold-storage59-a69f7b2b1df04394b1692de9aafde8f0/lifecycle/isolated-relaunch-attachment.json": {
+      "bytes": 1450,
+      "sha256": "e80007f4814099dcb0790b65860e3c8d1888c43fba81f045386b76aac865082f"
+    },
+    "/mnt/data/user/agent-state/the-traveler/completion-20261008/cold-storage59-a69f7b2b1df04394b1692de9aafde8f0/loaded59-result.json": {
+      "bytes": 2971,
+      "sha256": "0ea2b2450151d6913fca5c731dc31d9e02e5036c85673c3e50ae76a74492c960"
+    },
+    "/mnt/data/user/agent-state/the-traveler/completion-20261008/cold-branch58-b97e4078aa73425e8bb6db834fb20d11/cold-restart-inputs.json": {
+      "bytes": 2965,
+      "sha256": "e1e21017aec2cf7b96378f8b3c98f9a1f2a62e995889d642bf98edf37be98130"
+    },
+    "/mnt/data/user/agent-state/the-traveler/completion-20261008/cold-storage59-a69f7b2b1df04394b1692de9aafde8f0/launched.json": {
+      "bytes": 722,
+      "sha256": "8f7366a50fa41dcc682124fff62ee04a1a115dd50a28725a0908462ed8f2bdfe"
+    },
+    "/mnt/data/user/agent-state/the-traveler/completion-20261008/cold-storage59-a69f7b2b1df04394b1692de9aafde8f0/observations/d42d06018e9043509a76f31d31147711/owned-profile-current.json": {
+      "bytes": 4974,
+      "sha256": "a3ff257f8c041e3e3f84fff6c55da60d0c48de73cb306a23441018524236fa1c"
+    },
+    "/mnt/data/user/agent-state/the-traveler/completion-20261008/cold-storage59-a69f7b2b1df04394b1692de9aafde8f0/observations/d42d06018e9043509a76f31d31147711/proof.json": {
+      "bytes": 1628,
+      "sha256": "6cd81bfceb746472da19475ac3a707a605fe40395b1116b9c1fb5cb2ad1a1f4d"
+    },
+    "/mnt/data/user/agent-state/the-traveler/completion-20261008/cold-storage59-a69f7b2b1df04394b1692de9aafde8f0/cold-restart-inputs.json": {
+      "bytes": 2868,
+      "sha256": "20ccf55791177c011677d3e095f0546305fa82762a31a7fecc9a7448801a094b"
+    },
+    "/tmp/witcher-audit/created-save-list-ready-v5/save210001-selection.json": {
+      "bytes": 23527,
+      "sha256": "ea037a97b66f2e33aab437e0fe787f81ddfd7b5f480f974a2326da60f48c8046"
+    },
+    "/mnt/data/user/agent-state/the-traveler/completion-20261008/cold-storage59-a69f7b2b1df04394b1692de9aafde8f0/spec.json": {
+      "bytes": 18814,
+      "sha256": "c9784f52ab78bd76b4c5f35182b239a454369901bc2843c4ce60fb93d6ac3a78"
+    }
+  }
+}

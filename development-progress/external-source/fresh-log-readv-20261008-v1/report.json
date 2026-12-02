@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 1,
+  "operation": "fresh-log-bounded-readv",
+  "sourceFile": "mod-development/verification/desktop-runner/lifecycle.py",
+  "sourceSHA256": "cff4068c9edf3c33c3145a98b83c162cfb125b52702dbe2d5e2529fb2d5ca51a",
+  "freshLogClassSHA256": "62f717d4df81714347e506a3225d8cecc90b388df29735398c4aa56dccb79bc4",
+  "testFile": "mod-development/verification/desktop-runner/test_fresh_log.py",
+  "testSHA256": "f27067b9b0f70f40c62dae0b1fa8490763c618c1da6ba8eb2b768b5c18c4b99a",
+  "payloadBudgetBytes": 262144,
+  "prefetchRequestBound": 8,
+  "prefetchBlockBytes": 32768,
+  "paramikoVersion": "2.12.0",
+  "focusedChecksPassed": 182,
+  "freshLogChecks": 13,
+  "cursorSchemaUnchanged": true,
+  "nativeLatencyMeasured": true,
+  "limitations": [
+    "Latency depends on transport/cache/log size; this two-comparison256KiB sample does not establish p95 or whole-log/runtime guarantees.",
+    "Header identity retains the existing limitation: equal size/prefix replacement cannot be distinguished without a full log digest or native file identity.",
+    "One bounded read adds a fresh-path size/header confirmation for payload reads; empty polling remains one handle.",
+    "Child performed local source/tests only; root performed the archived read-only Windows log benchmark. No GUI, remote writes or native acceptance criteria changed."
+  ],
+  "desktopRunnerChecksPassed": 467,
+  "nativeBenchmark": {
+    "source": "/mnt/data/user/agent-state/the-traveler/completion-20261008/fresh-log-native-benchmark.json",
+    "sha256": "88dbb89a28171ef17be1b6a308f4501b2b359471da4aa456dfaaad24d81c3655",
+    "operationPerformedBy": "root",
+    "scope": "Two payload-only256KiB comparisons and one full guarded256KiB read on one closed editor log; no general latency guarantee.",
+    "comparisons": [
+      {
+        "method": "read",
+        "bytes": 262144,
+        "sha256": "0304bbf0719efecf7b4645f0cd863de016e05f9f3232d15b9a89c153af178ea1",
+        "elapsedSeconds": 0.6481
+      },
+      {
+        "method": "readv",
+        "bytes": 262144,
+        "sha256": "0304bbf0719efecf7b4645f0cd863de016e05f9f3232d15b9a89c153af178ea1",
+        "elapsedSeconds": 0.2632
+      },
+      {
+        "method": "read",
+        "bytes": 262144,
+        "sha256": "0304bbf0719efecf7b4645f0cd863de016e05f9f3232d15b9a89c153af178ea1",
+        "elapsedSeconds": 0.5981
+      },
+      {
+        "method": "readv",
+        "bytes": 262144,
+        "sha256": "0304bbf0719efecf7b4645f0cd863de016e05f9f3232d15b9a89c153af178ea1",
+        "elapsedSeconds": 0.2726
+      }
+    ],
+    "fullGuardedRead": {
+      "elapsedSeconds": 0.5509327129693702,
+      "acceptedOffset": 262144,
+      "lineCount": 2081,
+      "generation": 1
+    },
+    "samePayloadBytes": true,
+    "editorRunning": false,
+    "readOnly": true
+  }
+}

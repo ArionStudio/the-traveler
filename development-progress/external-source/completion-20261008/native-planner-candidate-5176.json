@@ -1,0 +1,62 @@
+{
+  "observedAtUtc": "2026-10-08T23:02:26.092453+00:00",
+  "pid": 5176,
+  "startedUtc": "2026-10-08T21:50:02.1249560Z",
+  "candidateMapSHA256": "2e7e0c265e5541d80fea66d833ac8898a817165123cc7d828b80173c76a55e96",
+  "nativeVerified": [
+    "world rendered",
+    "map rendered",
+    "native PageUp selects stock tabs and custom Planner tab",
+    "visible stock tutorial Space dismissal",
+    "Planner lists 8 objectives across 6 quests",
+    "Enter details displays quest narrative",
+    "Escape returns to list",
+    "Right enters action focus",
+    "Down changes action to Your list",
+    "Enter switches to Your list empty state"
+  ],
+  "knownDefects": [
+    "action-focus native selection art is shifted left of correct button"
+  ],
+  "notVerified": [
+    "focus art repair in runtime",
+    "new run/add/defer/restore in this session",
+    "new cold launch with inherited normal priorities",
+    "all earlier crashes resolved",
+    "all accepted requirements complete"
+  ],
+  "screenshots": {
+    "world": {
+      "path": "/mnt/data/user/agent-state/the-traveler/completion-20261008/cold-session-912dc4bc59bd4935923dd42ecfd9f6dc/lifecycle/b9dc4fc14f144456a7f7b9bdfe970e38.png",
+      "sha256": "22fcd70d42a8318bfd8fe428c653e459daa57686eb576656441a362b476ed5b3"
+    },
+    "map": {
+      "path": "/mnt/data/user/agent-state/the-traveler/completion-20261008/cold-session-912dc4bc59bd4935923dd42ecfd9f6dc/lifecycle/4a096b0d4c9749c5a3ff18ad4566b92f.png",
+      "sha256": "c7e5a2a435840072e7e00d91bd38a2948935f9298262c2813c48a74d2576ffe9"
+    },
+    "planner": {
+      "path": "/mnt/data/user/agent-state/the-traveler/completion-20261008/cold-session-912dc4bc59bd4935923dd42ecfd9f6dc/lifecycle/f2a69ace5aae45ad9fc5ddba27312a90.png",
+      "sha256": "d3182abedffac106c4b4b8712d20e5c947f64d476f38cc642e2366c5d39cfdf1"
+    },
+    "details": {
+      "path": "/mnt/data/user/agent-state/the-traveler/completion-20261008/cold-session-912dc4bc59bd4935923dd42ecfd9f6dc/lifecycle/d32b530255554756b7113168d55f667d.png",
+      "sha256": "ad159a15d0eeffefe0471e52ec9635565b0135fcfb012ff7b414949741af1411"
+    },
+    "backToList": {
+      "path": "/mnt/data/user/agent-state/the-traveler/completion-20261008/cold-session-912dc4bc59bd4935923dd42ecfd9f6dc/lifecycle/a9a9756e4e9340c1a6551e04f1d72a67.png",
+      "sha256": "b14f95b19fc9672a49138ffeb97d5710c2a5fc050661801244c2d9453f908741"
+    },
+    "actionFocusMisaligned": {
+      "path": "/mnt/data/user/agent-state/the-traveler/completion-20261008/cold-session-912dc4bc59bd4935923dd42ecfd9f6dc/lifecycle/33e18ed0287d45459ff8caa722e95d60.png",
+      "sha256": "1145050b03afa87c5e13ee00c6d04d9e01091895a1b8f51477bcfee79a516530"
+    },
+    "nextAction": {
+      "path": "/mnt/data/user/agent-state/the-traveler/completion-20261008/cold-session-912dc4bc59bd4935923dd42ecfd9f6dc/lifecycle/d1175fa791fc4dfdaaba16ec3c52191f.png",
+      "sha256": "585ab11673dfeda1d579bd5e09d1c4d5e85f9824e91d3b150698fa725453c844"
+    },
+    "yourList": {
+      "path": "/mnt/data/user/agent-state/the-traveler/completion-20261008/cold-session-912dc4bc59bd4935923dd42ecfd9f6dc/lifecycle/1e521c72979d4db1bfbcafac9f34ff9b.png",
+      "sha256": "fe0c35a4563fdb79c529a85e754209180232cf6f0d9ba615ff066a9a49a03327"
+    }
+  }
+}

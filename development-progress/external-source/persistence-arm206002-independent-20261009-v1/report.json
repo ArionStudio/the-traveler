@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "status": "native-source-approved-broker-contradictory-receipt-blocker",
+  "package": "/tmp/witcher-audit/journey-ground-window-deferral-persistence-20261009-v1",
+  "sourceSHA256": "3d3fd12cbd06d1335e5ccbf9f0eafb682286e2a242ca6bdf28910856719ccdb3",
+  "reviewedBrokerSHA256": "7a56f6bc3b7cde25dce09a6f9f6de7cbc6d85f59c1a0c3a97e6f13568978b139",
+  "nativeCases": 38,
+  "nativeMutantsRejected": 14,
+  "retainedBrokerCases": 39,
+  "packagePinsVerified": 109,
+  "nativeSources": 54,
+  "unchangedNativeSources": 53,
+  "scopeDeltaVerified": true,
+  "finding": {
+    "function": "_persistence_matches",
+    "repro": "A valid same-authority arm_rejected phase0 receipt plus save_submitted phase2/save_submitted=true is accepted as noSaveSubmitted=true.",
+    "required": "Reject contradictory phase/effect/stage evidence over the complete drained interval, including after final read-only inspection.",
+    "fixed": false
+  },
+  "nativeWCCVerifiedByReviewer": false,
+  "nativeRuntimeVerified": false,
+  "diskDurabilityVerified": false,
+  "windowsOperations": false
+}

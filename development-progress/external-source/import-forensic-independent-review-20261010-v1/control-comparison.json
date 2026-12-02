@@ -1,0 +1,11 @@
+{
+  "controlSourceExactPriorSuccessfulInput": true,
+  "sourceSHA256": "3f6d90cbe25316ea9c666027e74bf2f178bedf24d53d0dbbef2d6a42283ba5e7",
+  "receiptStatus": "timeout-owned-process-stopped",
+  "exitCode": -1,
+  "elapsedSeconds": 180.335509,
+  "importedAfterSeconds": 10.14303,
+  "postImportedSeconds": 170.192479,
+  "conclusion": "The new UI changes are not necessary to reproduce the post-import stall. Exact underlying tool/environment cause remains unproven.",
+  "WindowsOperationsPerformed": false
+}

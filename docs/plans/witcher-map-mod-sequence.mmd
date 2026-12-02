@@ -1,0 +1,17 @@
+sequenceDiagram
+accTitle: Wczytanie i aktualizacja faktycznego postępu
+accDescr: Każde wczytanie tworzy nową generację odczytu. Stare wyniki są odrzucane, a wykonanie zadania odświeża trasę.
+participant G as Gra
+participant A as Adapter
+participant R as Reguły i trasa
+participant U as Mapa moda
+G->>A: Wczytanie / quickload
+A->>A: Nowa generacja, usuń poprzedni snapshot
+A->>G: Odczyt po gotowości systemów
+G-->>A: Dziennik, fakty, piny, inne dostępne dane
+A->>R: Zastąp faktyczny stan, zachowaj plan osobno
+R->>U: Statusy i dostępne cele
+G->>A: Zmiana zadania / wyboru / odkrycia
+A->>R: Zaktualizuj zmienione ID i zależności
+R->>U: Odśwież postęp i kolejne cele
+Note over A,U: Dane z poprzedniej generacji są odrzucane

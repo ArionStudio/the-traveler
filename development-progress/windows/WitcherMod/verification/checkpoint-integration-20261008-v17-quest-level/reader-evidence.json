@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 1,
+  "createdUtc": "2026-10-08T13:01:21.100304+00:00",
+  "ownedSources": {
+    "mod-development/native-ui-probe/source/planner_quest_recommendation.ws": "c6779f7dbea6c9fe4ad54ccbc9fd4d91d8092ec81dacea1a947fae8b3ee961f2",
+    "mod-development/verification/probes/traveler_quest_recommendation_probe.ws": "70ffb7bcce190c0c86d6b7669bcaf4658d062cb128e47490ac6f02095f167656",
+    "mod-development/native-ui-probe/test-quest-recommendation.py": "955008705c5b403eadadf822716d5ac58e41341fb2869e4b1ef145aba40255f2"
+  },
+  "tests": {
+    "actualSourceCasesPassed": 19,
+    "behavioralMutantsRejected": 6,
+    "nativeBoundariesMocked": true,
+    "nativeImportedTypeRegressionDetected": true,
+    "nativeNameValuesDistinctFromStrings": true
+  },
+  "nativeEvidence": [
+    {
+      "source": "/tmp/witcher-audit/planner-real-data/journalQuestMenu.ws",
+      "sha256": "bd048763f2f901abc0cf988fa544b62067f4eeeb77a22ca925d4f6b324ba206b",
+      "lineStart": 548,
+      "lineEnd": 587
+    },
+    {
+      "source": "/tmp/witcher-audit/planner-real-data/journal.ws",
+      "sha256": "db0c9586e6ec1d83a4b8bc2652fa66cd17cbb4bb859263a1b89cc11e1034ace1",
+      "lineStart": 35,
+      "lineEnd": 68,
+      "claim": "Imported objective/quest methods expose no suggested-level accessor."
+    },
+    {
+      "source": "/tmp/witcher-feasibility-current/scripts/game/r4Game.ws",
+      "sha256": "d800caaf40fff71901f7c056b2fa1397b573710563a27ef766e466d5a2469431",
+      "lineStart": 337,
+      "lineEnd": 358
+    },
+    {
+      "source": "/tmp/witcher-feasibility-current/ground-route-full-imports/scripts/core/2DArray.ws",
+      "sha256": "182fb9b6960fea191ed36a6a6e5768dcdf1fd8a08e7aba24fa07f3232cdad12b",
+      "lineStart": 7,
+      "lineEnd": 33
+    }
+  ],
+  "contract": {
+    "method": "CR4MapMenu.TravelerReadQuestRecommendation(questId,objectiveId,owner,generation,loadSerial,revision)",
+    "probe": "traveler_probe_quest_recommendation(token,qualifiedQuestId,qualifiedObjectiveId)",
+    "levelScope": "parent_quest",
+    "activityLevelVerified": false,
+    "stockJoin": "questLevelsContainer table column0 == exact parentQuest.baseName; column1 native level",
+    "NGplus": "stock NewGamePlus fact plus params offset, cap player.GetMaxLevel; base0/1 not exposed as known recommendation",
+    "bounds": {
+      "tables": 32,
+      "totalRows": 4096,
+      "localMilliseconds": 25
+    },
+    "unknownPolicy": "missing/stock-hidden recommendation remains unknown; objective activity policy MUST remain unknown without separately verified applicability",
+    "integration": "explicit details read first; no automatic per-objective bulk table scans or changes to candidate policy"
+  },
+  "independentReviewApproved": true,
+  "nativeCompilationVerified": false,
+  "nativeRuntimeVerified": false,
+  "windowsOperationsPerformed": false,
+  "remainingGates": [
+    "Independent source review",
+    "Combined23-file isolated WCC compile",
+    "Protected read-only probe in native clone",
+    "No objective-specific level accessor found; a quest recommendation is not objective activity applicability",
+    "Full same-count in-place mutation of nonmatching table rows is not an atomic snapshot guarantee"
+  ],
+  "previousNativeCompileFailure": "v16: baseName import is string; local name invalid. v17 uses explicit NameToString(C2dArray names), no StringToName guesses.",
+  "independentReviewScope": "v17 exact String baseName/name table conversion independently checked; actual19source+6mutants+type negative regression rerun. Native compilation remains separate."
+}

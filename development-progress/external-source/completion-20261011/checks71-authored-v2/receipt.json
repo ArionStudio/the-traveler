@@ -1,0 +1,65 @@
+{
+  "recordedAtUtc": "2026-10-11T12:04:35.606013+00:00",
+  "checks": {
+    "identity": {
+      "exitCode": 0,
+      "command": [
+        "python3",
+        "mod-development/native-ui-probe/test-authored-catalogue.py"
+      ]
+    },
+    "pages": {
+      "exitCode": 0,
+      "command": [
+        "python3",
+        "mod-development/native-ui-probe/test-authored-catalogue-pages.py"
+      ]
+    },
+    "ui": {
+      "exitCode": 0,
+      "command": [
+        "python3",
+        "mod-development/native-ui-probe/test-authored-catalogue-ui.py"
+      ]
+    },
+    "focus": {
+      "exitCode": 0,
+      "command": [
+        "python3",
+        "mod-development/native-ui-probe/test-tab-focus-deferrals.py",
+        "--candidate",
+        "/mnt/data/user/agent-state/the-traveler/completion-20261011/native71-authored-v1/MapMenu.as",
+        "--mutations"
+      ]
+    },
+    "layout": {
+      "exitCode": 0,
+      "command": [
+        "python3",
+        "mod-development/native-ui-probe/test-deferral-layout.py",
+        "--candidate",
+        "/mnt/data/user/agent-state/the-traveler/completion-20261011/native71-authored-v1/MapMenu.as",
+        "--mutations"
+      ]
+    },
+    "cache": {
+      "exitCode": 0,
+      "command": [
+        "python3",
+        "mod-development/native-ui-probe/test-deferral-cache.py",
+        "--candidate",
+        "/mnt/data/user/agent-state/the-traveler/completion-20261011/native71-authored-v1/MapMenu.as"
+      ]
+    },
+    "diagnostics": {
+      "exitCode": 0,
+      "command": [
+        "python3",
+        "mod-development/native-ui-probe/test-native-compile-diagnostics.py"
+      ]
+    }
+  },
+  "allPassed": true,
+  "correctsPriorDirectoryArgument": "/mnt/data/user/agent-state/the-traveler/completion-20261011/checks71-authored-v1/receipt.json",
+  "nativeRuntimeClaimed": false
+}

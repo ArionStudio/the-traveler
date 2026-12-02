@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "id": "62330b4e26f945a4accead922230ffa4",
+  "scope": "verification-clone-only",
+  "cloneRoot": "C:/WitcherMod/verification/desktop-runner-v1/project/traveler_automation",
+  "notAfterUtc": "2026-10-09T22:00:00+00:00",
+  "startedUtc": "2026-10-09T09:40:09.627013+00:00",
+  "phase": "preflight",
+  "complete": false,
+  "outcomeUncertain": false,
+  "editorAbsentVerified": false,
+  "files": [
+    {
+      "source": "/mnt/data/user/agent-state/the-traveler/import-traveler-editor-focus-worldmap-20261009-f10e24033da4462c9aae7aaed82a1b38/panel_worldmap.redswf",
+      "path": "workspace/gameplay/gui_new/swf/worldmap/panel_worldmap.redswf",
+      "sourceSHA256": "30f23fb2953fe2dadb8ccdf352c07ac24f279ce4e0bfd93b6257005e2ec5d4a1",
+      "expectedBeforeSHA256": "199f69224b876e6b9361f821249b00b23883918ab3b605952205107f3460ed07",
+      "expectNew": false,
+      "utf8BOM": false,
+      "installedSHA256": "30f23fb2953fe2dadb8ccdf352c07ac24f279ce4e0bfd93b6257005e2ec5d4a1",
+      "destination": "C:/WitcherMod/verification/desktop-runner-v1/project/traveler_automation/workspace/gameplay/gui_new/swf/worldmap/panel_worldmap.redswf",
+      "beforeSHA256": "199f69224b876e6b9361f821249b00b23883918ab3b605952205107f3460ed07",
+      "temporary": "C:/WitcherMod/verification/desktop-runner-v1/project/traveler_automation/workspace/gameplay/gui_new/swf/worldmap/panel_worldmap.redswf.traveler-deploy-62330b4e26f945a4accead922230ffa4.tmp",
+      "backup": null,
+      "state": "pending",
+      "payloadBytes": 9096423
+    },
+    {
+      "source": "/mnt/data/user/agent-state/the-traveler/import-traveler-editor-focus-ingamemenu-20261009-d6ab42e9c9264278b61274cbed936219/panel_ingamemenu.redswf",
+      "path": "workspace/gameplay/gui_new/swf/mainmenu/panel_ingamemenu.redswf",
+      "sourceSHA256": "ddbd47c1613c7909c72e8bcad140c02f0a7028ea22abc2884572815f69dbfafa",
+      "expectedBeforeSHA256": "c9b8b34e881a9e47ea5f2cdea18808e81653b280424fbed138c31ec358029448",
+      "expectNew": false,
+      "utf8BOM": false,
+      "installedSHA256": "ddbd47c1613c7909c72e8bcad140c02f0a7028ea22abc2884572815f69dbfafa",
+      "destination": "C:/WitcherMod/verification/desktop-runner-v1/project/traveler_automation/workspace/gameplay/gui_new/swf/mainmenu/panel_ingamemenu.redswf",
+      "beforeSHA256": "c9b8b34e881a9e47ea5f2cdea18808e81653b280424fbed138c31ec358029448",
+      "temporary": "C:/WitcherMod/verification/desktop-runner-v1/project/traveler_automation/workspace/gameplay/gui_new/swf/mainmenu/panel_ingamemenu.redswf.traveler-deploy-62330b4e26f945a4accead922230ffa4.tmp",
+      "backup": null,
+      "state": "pending",
+      "payloadBytes": 34388569
+    }
+  ],
+  "errorType": "RequestTimeout",
+  "error": "Request 16d846940d2349c39287611731e28006 has no result yet; recover this ID, do not resend input",
+  "failedUtc": "2026-10-09T09:40:24.698403+00:00"
+}

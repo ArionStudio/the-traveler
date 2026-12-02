@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "kind": "independent-bounded-local-package-review",
+  "createdUtc": "2026-10-09T11:05:31.364308+00:00",
+  "reviewer": "/root/preview_context",
+  "package": "/tmp/witcher-audit/journey-ground-window-20261009-86e578ae49cd449491ab1a1163d755e2",
+  "packageHashManifestSHA256": "bd68f3bb9894e552fd53c884a9fd2a9f6a7669f04f72e70aec8afc072ccd1116",
+  "candidateSWFSHA256": "4c6a3b46ef490add50d134cc42d8b166e06d7a2b5d3e12cfe1ab9b4b356cf6fb",
+  "sourceRepair": "Cached getter and final response validation preserve newer intent; native elapsed clock uses captured non-null Game member",
+  "checks": {
+    "packageMembershipAndHashes": 122,
+    "baselineNativeSourcesByteIdentical": 51,
+    "newNativeSources": 3,
+    "exactStagedPipelineCasesPassed": 22,
+    "mutationControlsRejected": 13,
+    "mapMethods": 408,
+    "mapInstructions": 37824,
+    "modelMethods": 15,
+    "modelInstructions": 1743,
+    "editorClosureMethods": 2,
+    "editorClosureInstructions": 69,
+    "structuralFailures": 0,
+    "nativeAssetTagsByteIdentical": 852,
+    "existingSupportABCsByteIdentical": 5,
+    "priorNamedBodiesEquivalent": 5616,
+    "priorNamedBodiesByteIdentical": 5552,
+    "debugPositionOperandChanges": 242,
+    "serializedTypeNameAliases": 3
+  },
+  "changedExistingMethods": [
+    "MapMenu/iinit",
+    "dfInit",
+    "dfDispose",
+    "jpReset"
+  ],
+  "result": "no concrete remaining blocker in bounded source/artifact scope",
+  "limits": {
+    "emittedASBehaviorExecutedByReviewer": false,
+    "nativeCompile": false,
+    "nativeImport": false,
+    "installed": false,
+    "runtime": false,
+    "liveBaselineCASObserved": false,
+    "windowsOperations": false,
+    "travelTimeVerified": false,
+    "globalRouteVerified": false,
+    "prerequisiteCertification": false
+  },
+  "integrationContract": "Root-requested archived assembled Map baseline; require fresh live hash CAS reconciliation before installation. Read-only Selected distance window subtotal, exact activity/version/corridor identity; unavailable durations and prerequisites remain unknown."
+}

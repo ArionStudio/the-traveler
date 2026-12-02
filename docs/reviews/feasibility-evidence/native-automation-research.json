@@ -1,0 +1,317 @@
+{
+  "kind": "native-automation-research-v1",
+  "atUtc": "2026-10-07T17:28:54.951137+00:00",
+  "status": "Research and read-only audit complete; autonomous runner not implemented or benchmarked",
+  "userObjective": "Agent handles build, launch, game/editor controls, test evidence and normal restarts. User reviews final result only. No minutes of orchestration for simple input.",
+  "featureWorkPaused": true,
+  "recommendation": "Keep native Windows REDkit and GPU runtime. Replace one-shot per-action desktop helper with a persistent interactive worker executing complete local test procedures, controlled from Linux.",
+  "recommendationIsEngineeringJudgment": true,
+  "sources": [
+    {
+      "id": "redkit-platform",
+      "url": "https://www.thewitcher.com/gb/en/redkit/modding",
+      "supports": "Official requirements list Windows; installed native runtime already works."
+    },
+    {
+      "id": "proton",
+      "url": "https://partner.steamgames.com/doc/steamhardware/proton?language=english",
+      "supports": "Windows game compatibility layer; does not establish REDkit support."
+    },
+    {
+      "id": "interactive-session",
+      "url": "https://learn.microsoft.com/en-us/windows/win32/services/interactive-services",
+      "supports": "Separate process in interactive user session with IPC; service session cannot directly drive desktop."
+    },
+    {
+      "id": "task-logon",
+      "url": "https://learn.microsoft.com/en-us/windows/win32/api/taskschd/ne-taskschd-task_logon_type",
+      "supports": "Interactive-token scheduled task requires existing logged-on session."
+    },
+    {
+      "id": "input",
+      "url": "https://learn.microsoft.com/en-us/windows/win32/api/winuser/nf-winuser-sendinput",
+      "supports": "Native keyboard/mouse input, integrity-level restrictions and returned input count."
+    },
+    {
+      "id": "winapp-release",
+      "url": "https://github.com/microsoft/WinAppCli/releases/tag/v0.7.1",
+      "supports": "Release inspected; pin a tested version, not repository main."
+    },
+    {
+      "id": "winapp-ui",
+      "url": "https://raw.githubusercontent.com/microsoft/WinAppCli/v0.7.1/docs/ui-automation.md",
+      "supports": "UIA, input, GPU capture, selectors, waits, library integration and desktop constraints; verify exact packaged APIs before adopting."
+    },
+    {
+      "id": "winapp-status",
+      "url": "https://github.com/microsoft/winappCli",
+      "supports": "Public Preview, active development; main may differ from released version."
+    },
+    {
+      "id": "flaui",
+      "url": "https://github.com/FlaUI/FlaUI/blob/main/README.md",
+      "supports": "UIA2/UIA3 .NET library alternative."
+    },
+    {
+      "id": "appium",
+      "url": "https://raw.githubusercontent.com/appium/appium-windows-driver/master/README.md",
+      "supports": "Proxy to WinAppDriver; own README warns underlying server unmaintained for years."
+    },
+    {
+      "id": "remote-desktop",
+      "url": "https://pywinauto.readthedocs.io/en/latest/remote_execution.html",
+      "supports": "Locked/minimized/disconnected session caveats for physical input; normal interactive worker required."
+    },
+    {
+      "id": "redkit-play",
+      "url": "https://cdprojektred.atlassian.net/wiki/spaces/W3REDkit/pages/6324858",
+      "supports": "Play, Fast Play, game definitions and existing saves; loading save discards unsaved world edits."
+    },
+    {
+      "id": "redkit-script-studio",
+      "url": "https://cdprojektred.atlassian.net/wiki/spaces/W3REDkit/pages/36864027",
+      "supports": "Script debugging/hot reload documented; current project annotation reload still needs separate proof."
+    },
+    {
+      "id": "redkit-console",
+      "url": "https://cdprojektred.atlassian.net/wiki/spaces/W3REDkit/pages/36307090",
+      "supports": "Owned exec functions can be called through console; not evidence of network command API."
+    },
+    {
+      "id": "redkit-changelog",
+      "url": "https://cdprojektred.atlassian.net/wiki/spaces/W3REDkit/pages/12058625",
+      "supports": "Compile scripts commandlet and startup blob behavior."
+    },
+    {
+      "id": "sandbox",
+      "url": "https://learn.microsoft.com/en-us/windows/security/application-security/application-isolation/windows-sandbox/",
+      "supports": "Isolated desktop with vGPU, disposable on close; host programs not preinstalled."
+    },
+    {
+      "id": "vm-gpu",
+      "url": "https://www.libvirt.org/formatdomain.html#usb-pci-scsi-devices",
+      "supports": "PCI passthrough possibility, not verified on this hardware."
+    },
+    {
+      "id": "scaleform",
+      "url": "https://help.autodesk.com/cloudhelp/ENU/Scaleform-Help/scaleform_help/as3_reference.html",
+      "supports": "Scaleform-specific extensions mean alternate Flash/browser preview is not native runtime certification."
+    }
+  ],
+  "observations": {
+    "windows": {
+      "OS": "Microsoft Windows 11 Pro",
+      "Version": "10.0.26300",
+      "GPU": [
+        {
+          "Name": "Intel(R) UHD Graphics",
+          "DriverVersion": "31.0.101.3302"
+        },
+        {
+          "Name": "AMD Radeon RX 7900 XTX",
+          "DriverVersion": "32.0.32015.2008"
+        }
+      ],
+      "SSHSession": 0,
+      "DesktopProcesses": [
+        {
+          "ProcessName": "editor",
+          "Id": 23724,
+          "SessionId": 1
+        },
+        {
+          "ProcessName": "explorer",
+          "Id": 10604,
+          "SessionId": 1
+        }
+      ],
+      "Tasks": [
+        {
+          "Name": "TravelerDesktopMapTest-20261007",
+          "State": "Ready",
+          "LogonType": "Interactive",
+          "RunLevel": "Limited",
+          "TriggerCount": 1
+        }
+      ],
+      "Commands": {
+        "winget": "C:\\Users\\user\\AppData\\Local\\Microsoft\\WindowsApps\\winget.exe",
+        "py": null,
+        "winapp": null,
+        "dotnet": null,
+        "python": "C:\\Users\\user\\AppData\\Local\\Microsoft\\WindowsApps\\python.exe"
+      },
+      "Sessions": " USERNAME              SESSIONNAME        ID  STATE   IDLE TIME  LOGON TIME\n user                 console             1  Active      none   10/7/2026 1:41 PM"
+    },
+    "freshRequestLatency": {
+      "operation": "Fresh SSH + Windows PowerShell -NoProfile invocation; read-only constant output",
+      "milliseconds": [
+        878.44,
+        918.42,
+        1387.99,
+        1459.6,
+        799.86
+      ],
+      "minimum": 799.86,
+      "maximum": 1459.6,
+      "median": 918.42,
+      "note": "Not input latency or full GUI action measurement."
+    },
+    "persistentStdioExperiment": {
+      "status": "timeout",
+      "method": "PowerShell Console.ReadLine echo through persistent SSH stdio",
+      "guiTouched": false,
+      "result": "No valid latency sample obtained; persistent channel implementation remains to be validated.",
+      "ownedLocalSSHProcessTerminated": true
+    },
+    "existingHelper": [
+      "mod-development/verification/remote-redkit/control.py",
+      "mod-development/verification/remote-redkit/worker.ps1"
+    ],
+    "verifiedDesignCosts": [
+      "One scheduled task and PowerShell process per action; Add-Type reload per job.",
+      "Most inputs add 500ms focus delay plus unconditional 3s wait.",
+      "Every normal action captures PNG, even when metadata would suffice.",
+      "Status/result polling opens fresh SSH/PowerShell processes, with separate result existence, read and image transfer.",
+      "No reusable application-state scenarios; input success does not itself prove expected REDkit outcome.",
+      "Shared job.json plus host-only lock; replacement should use immutable operation IDs and worker-side serialization."
+    ],
+    "causalLimit": "These are verified overhead sources; no claim they alone explain every historical five-minute delay."
+  },
+  "alternatives": [
+    {
+      "option": "Existing native Windows machine",
+      "decision": "Preferred first implementation",
+      "reason": "Already verified REDkit, GPU and project; no runtime migration."
+    },
+    {
+      "option": "Linux Wine/Proton",
+      "decision": "Do not migrate for this problem",
+      "reason": "Adds unverified editor/graphics compatibility while still needing GUI automation."
+    },
+    {
+      "option": "Dedicated Windows machine or GPU-enabled persistent VM",
+      "decision": "Isolation option if personal desktop must remain usable",
+      "reason": "Independent interactive input/capture. VM GPU and REDkit must pass same acceptance suite."
+    },
+    {
+      "option": "Windows Sandbox",
+      "decision": "Not default persistent development runner",
+      "reason": "Disposable installation/state and unverified large REDkit/Steam/GPU workload. Candidate for small isolated automation-tool probes only."
+    }
+  ],
+  "architecture": {
+    "controller": "Linux owns source, test definitions and build manifests; dispatch one whole scenario and retrieve receipts. No model step between routine clicks.",
+    "transport": "Existing authenticated SSH/Tailscale route, reused channel to a per-user IPC worker. Persistent stdio attempt timed out; choose and measure working IPC transport rather than claiming it proven.",
+    "worker": "Start once in interactive Windows test session; load automation/capture once; serialized operation queue, cancellation and heartbeat. No fresh scheduled task for every click.",
+    "backend": "First compatibility spike with pinned Microsoft winapp 0.7.1 UI tooling; use released library in worker if proven. FlaUI plus documented Win32 input/capture is fallback. Avoid old WinAppDriver foundation.",
+    "controls": "UIA selectors/invoke/value for exposed editor controls. HWND-scoped native input and visual/log postconditions for rendered game UI. Revalidate foreground/PID/window before input.",
+    "verification": "Current run ID, build hash, fresh process/log offset, explicit test receipts and actual native screenshots. Input API success or script compilation alone cannot mark runtime test passed.",
+    "timeouts": "Wait for expected state at short intervals with step deadlines. No fixed 3s sleeps. Save crash/screenshot/log on failure; do not blindly repeat non-idempotent actions after uncertain completion.",
+    "isolation": "Use dedicated verification project and test save copies so unattended save/close cycles never depend on unsaved personal editor work. Preserve accepted live project until candidate is validated.",
+    "desktop": "Powered-on logged-in usable interactive desktop with matching privilege level. Same desktop has one focus/cursor; dedicated machine/VM needed for concurrent personal use. No assumption of input on lock screen or after poweroff.",
+    "scope": "External development tool only, not a mandatory companion or DLL injection shipped with the mod."
+  },
+  "testProcedures": [
+    {
+      "name": "build",
+      "steps": [
+        "Run owned-source behavior checks on Linux",
+        "Compile scripts and import SWF through verified official commandlets",
+        "Verify hashes and package readiness"
+      ]
+    },
+    {
+      "name": "native smoke",
+      "steps": [
+        "Start editor and open fixed verification project",
+        "Choose fixed redgame/save context and wait for ready",
+        "Play, open Map, Planner and Details",
+        "Exercise Back, scrolling and close/reopen",
+        "Invoke route scan, verify complete receipt and visible line",
+        "Pan/zoom and compare native captures",
+        "Stop embedded game and verify return to editor"
+      ]
+    },
+    {
+      "name": "cold update",
+      "steps": [
+        "Save only owned test project and exit editor normally",
+        "Wait for process exit and actual resource availability",
+        "Stage coherent package with backup and hash checks",
+        "Launch and rerun native smoke",
+        "Collect timings, screenshots, log and crash state"
+      ]
+    },
+    {
+      "name": "reuse session",
+      "steps": [
+        "Run parameterized runtime cases against unchanged binary",
+        "UI-only reload path only after verified Stop/resource-release/Reload sequence",
+        "Structural script annotations, new exec functions or translation database use automatic cold restart until hot reload is proven"
+      ]
+    },
+    {
+      "name": "failure recovery",
+      "steps": [
+        "Test wrong/stale window and unexpected modal detection",
+        "Cancel delayed command and reconcile operation ID without duplicate input",
+        "Recover owned disposable test process after captured crash/hang; never silently kill personal editor work"
+      ]
+    }
+  ],
+  "restartPolicy": [
+    {
+      "change": "Tests/data arguments only",
+      "action": "Reuse running session"
+    },
+    {
+      "change": "UI resource only",
+      "action": "Automated Stop → verify resource released → stage → Reload → Play if that path remains proven; otherwise normal automatic restart"
+    },
+    {
+      "change": "New exec/class/annotation or project localization database",
+      "action": "Normal automatic cold restart; earlier F7 did not reload our project extension reliably"
+    },
+    {
+      "change": "Offline logic or layout preview",
+      "action": "No game needed for fast checks; native acceptance still required"
+    }
+  ],
+  "acceptanceBeforeFeatureResume": {
+    "unattendedColdCycles": 5,
+    "unattendedWarmUICycles": 20,
+    "routineManualActions": 0,
+    "proposedTargetsNotMeasurements": {
+      "warmControlDispatchP95Ms": 500,
+      "simpleActionConfirmedP95Ms": 2000,
+      "captureP95Ms": 1000
+    },
+    "requirements": [
+      "Measure command dispatch separately from UI transition, compilation and world loading.",
+      "Record p50/p95 and slowest steps with exact build/context.",
+      "Detect injected wrong window, missing readiness, failed route and process crash without false pass.",
+      "Provide native screenshots/short recording and logs with one result summary.",
+      "Prove normal shutdown and safe coherent update/relaunch without user interaction."
+    ],
+    "currentStatus": "Not run"
+  },
+  "remainingUnproven": [
+    "REDkit control coverage in chosen new backend",
+    "Actual warm input and capture latency",
+    "Persistent IPC transport",
+    "Unattended reliable project selection and world readiness",
+    "Controller input automation and device-profile switching",
+    "Complex quest progression and floor/horse route fixtures",
+    "Hardware GPU-VM compatibility if isolation becomes necessary"
+  ],
+  "researchActions": {
+    "remoteGUIInput": false,
+    "editorLaunchOrClosure": false,
+    "liveProjectChanges": false,
+    "installedNewTools": false,
+    "readOnlyWindowsInventory": true,
+    "sourceAndDocsAudit": true
+  },
+  "nextDeliverable": "Automation bootstrap proof: persistent worker with status/capture/input, bounded local scenario runner and measured repeated native launch/test/close cycles. Resume mod features only after autonomy acceptance."
+}

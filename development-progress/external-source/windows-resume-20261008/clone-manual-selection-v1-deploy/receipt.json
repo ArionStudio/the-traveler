@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "id": "a2280d7f25f84e4a9d08ca3053326b6c",
+  "scope": "verification-clone-only",
+  "cloneRoot": "C:/WitcherMod/verification/desktop-runner-v1/project/traveler_automation",
+  "notAfterUtc": "2026-10-08T08:00:00+00:00",
+  "startedUtc": "2026-10-08T02:26:51.309959+00:00",
+  "phase": "complete",
+  "complete": true,
+  "outcomeUncertain": false,
+  "editorAbsentVerified": true,
+  "files": [
+    {
+      "source": "/home/user/projects/private/the-traveler/mod-development/native-ui-probe/source/planner_manual_selection.ws",
+      "path": "workspace/scripts/local/witcherplanner/planner_manual_selection.ws",
+      "sourceSHA256": "dff3dae3fa5e69215f675d3a126740feb13f7e01e5b6138e200a12c8dd3c7426",
+      "expectedBeforeSHA256": null,
+      "expectNew": true,
+      "utf8BOM": true,
+      "installedSHA256": "b74b2c06b7eaa1b3394f0905166ace38e1162db506b8d3e809ed501d6ff2e394",
+      "destination": "C:/WitcherMod/verification/desktop-runner-v1/project/traveler_automation/workspace/scripts/local/witcherplanner/planner_manual_selection.ws",
+      "beforeSHA256": null,
+      "temporary": "C:/WitcherMod/verification/desktop-runner-v1/project/traveler_automation/workspace/scripts/local/witcherplanner/planner_manual_selection.ws.traveler-deploy-a2280d7f25f84e4a9d08ca3053326b6c.tmp",
+      "backup": null,
+      "state": "verified",
+      "payloadBytes": 21774,
+      "beforeBytes": null
+    },
+    {
+      "source": "/home/user/projects/private/the-traveler/mod-development/verification/probes/traveler_manual_selection_probe.ws",
+      "path": "workspace/scripts/local/travelerprobes/traveler_manual_selection_probe.ws",
+      "sourceSHA256": "ce91a184275595a231b55748e425b2906c33eacda4b76dadb4a6107567572ec5",
+      "expectedBeforeSHA256": null,
+      "expectNew": true,
+      "utf8BOM": true,
+      "installedSHA256": "640de1edd9180ef975f266e7d8a5547e0d8deccca7501f99cc6a447bbba65eda",
+      "destination": "C:/WitcherMod/verification/desktop-runner-v1/project/traveler_automation/workspace/scripts/local/travelerprobes/traveler_manual_selection_probe.ws",
+      "beforeSHA256": null,
+      "temporary": "C:/WitcherMod/verification/desktop-runner-v1/project/traveler_automation/workspace/scripts/local/travelerprobes/traveler_manual_selection_probe.ws.traveler-deploy-a2280d7f25f84e4a9d08ca3053326b6c.tmp",
+      "backup": null,
+      "state": "verified",
+      "payloadBytes": 7551,
+      "beforeBytes": null
+    }
+  ],
+  "finishedUtc": "2026-10-08T02:26:57.704448+00:00"
+}

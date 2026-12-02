@@ -1,0 +1,1659 @@
+{
+  "dumpMD5": "6551b20781b273ff656da6c25f651d81",
+  "streams": {
+    "3": {
+      "size": 3220,
+      "rva": 1800
+    },
+    "17": {
+      "size": 4300,
+      "rva": 5020
+    },
+    "4": {
+      "size": 15880,
+      "rva": 9320
+    },
+    "13": {
+      "size": 19952,
+      "rva": 25200
+    },
+    "5": {
+      "size": 76852,
+      "rva": 181707
+    },
+    "6": {
+      "size": 168,
+      "rva": 1632
+    },
+    "7": {
+      "size": 56,
+      "rva": 212
+    },
+    "15": {
+      "size": 1364,
+      "rva": 268
+    },
+    "21": {
+      "size": 524,
+      "rva": 45152
+    },
+    "22": {
+      "size": 152,
+      "rva": 45676
+    },
+    "24": {
+      "size": 448,
+      "rva": 45828
+    },
+    "0": {
+      "size": 0,
+      "rva": 0
+    }
+  },
+  "exception": {
+    "threadId": 25080,
+    "code": "0xc0000005",
+    "flags": "0x0",
+    "address": "0x7ff773d36d9b",
+    "parameters": [
+      "0x0",
+      "0xffffffffffffffff"
+    ],
+    "contextFlags": "0x10005f",
+    "module": {
+      "name": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3 REDkit\\bin\\x64_redkit\\editor.exe",
+      "rva": "0x49b6d9b",
+      "base": "0x7ff76f380000"
+    },
+    "registers": {
+      "RAX": "0xffffffffffffffff",
+      "RCX": "0x14c52512c50",
+      "RDX": "0x14c52512c50",
+      "RBX": "0x14c52552180",
+      "RSP": "0x2e209eb3f0",
+      "RBP": "0x2e209ec368",
+      "RSI": "0x2e209ec410",
+      "RDI": "0x14c525524e0",
+      "R8": "0x14c52512c88",
+      "R9": "0x4338",
+      "R10": "0x43b8",
+      "R11": "0x2e209eb3c0",
+      "R12": "0x2e209ec420",
+      "R13": "0x14c52550130",
+      "R14": "0x2e209eb4e0",
+      "R15": "0x14c52550130",
+      "RIP": "0x7ff773d36d9b"
+    }
+  },
+  "candidateStackPointers": [
+    {
+      "stackOffset": "0x60",
+      "address": "0x7ff773d3a740",
+      "module": {
+        "name": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3 REDkit\\bin\\x64_redkit\\editor.exe",
+        "rva": "0x49ba740",
+        "base": "0x7ff76f380000"
+      }
+    },
+    {
+      "stackOffset": "0x78",
+      "address": "0x7ff773d3674d",
+      "module": {
+        "name": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3 REDkit\\bin\\x64_redkit\\editor.exe",
+        "rva": "0x49b674d",
+        "base": "0x7ff76f380000"
+      }
+    },
+    {
+      "stackOffset": "0xe8",
+      "address": "0x7ff773d36fa9",
+      "module": {
+        "name": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3 REDkit\\bin\\x64_redkit\\editor.exe",
+        "rva": "0x49b6fa9",
+        "base": "0x7ff76f380000"
+      }
+    },
+    {
+      "stackOffset": "0x118",
+      "address": "0x7ff773d4097e",
+      "module": {
+        "name": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3 REDkit\\bin\\x64_redkit\\editor.exe",
+        "rva": "0x49c097e",
+        "base": "0x7ff76f380000"
+      }
+    },
+    {
+      "stackOffset": "0x178",
+      "address": "0x7ff773d04be8",
+      "module": {
+        "name": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3 REDkit\\bin\\x64_redkit\\editor.exe",
+        "rva": "0x4984be8",
+        "base": "0x7ff76f380000"
+      }
+    },
+    {
+      "stackOffset": "0x238",
+      "address": "0x7ff773c6a54f",
+      "module": {
+        "name": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3 REDkit\\bin\\x64_redkit\\editor.exe",
+        "rva": "0x48ea54f",
+        "base": "0x7ff76f380000"
+      }
+    },
+    {
+      "stackOffset": "0x248",
+      "address": "0x7ff77949ca10",
+      "module": {
+        "name": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3 REDkit\\bin\\x64_redkit\\editor.exe",
+        "rva": "0xa11ca10",
+        "base": "0x7ff76f380000"
+      }
+    },
+    {
+      "stackOffset": "0x278",
+      "address": "0x7ff773c5c3e4",
+      "module": {
+        "name": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3 REDkit\\bin\\x64_redkit\\editor.exe",
+        "rva": "0x48dc3e4",
+        "base": "0x7ff76f380000"
+      }
+    },
+    {
+      "stackOffset": "0x308",
+      "address": "0x7ff773c68835",
+      "module": {
+        "name": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3 REDkit\\bin\\x64_redkit\\editor.exe",
+        "rva": "0x48e8835",
+        "base": "0x7ff76f380000"
+      }
+    },
+    {
+      "stackOffset": "0x4c8",
+      "address": "0x7ff773c58678",
+      "module": {
+        "name": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3 REDkit\\bin\\x64_redkit\\editor.exe",
+        "rva": "0x48d8678",
+        "base": "0x7ff76f380000"
+      }
+    },
+    {
+      "stackOffset": "0x518",
+      "address": "0x7ff773c58678",
+      "module": {
+        "name": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3 REDkit\\bin\\x64_redkit\\editor.exe",
+        "rva": "0x48d8678",
+        "base": "0x7ff76f380000"
+      }
+    },
+    {
+      "stackOffset": "0x548",
+      "address": "0x7ff7703a5cc8",
+      "module": {
+        "name": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3 REDkit\\bin\\x64_redkit\\editor.exe",
+        "rva": "0x1025cc8",
+        "base": "0x7ff76f380000"
+      }
+    },
+    {
+      "stackOffset": "0x578",
+      "address": "0x7ff773c5bfc4",
+      "module": {
+        "name": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3 REDkit\\bin\\x64_redkit\\editor.exe",
+        "rva": "0x48dbfc4",
+        "base": "0x7ff76f380000"
+      }
+    },
+    {
+      "stackOffset": "0x5a8",
+      "address": "0x7ff77034c079",
+      "module": {
+        "name": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3 REDkit\\bin\\x64_redkit\\editor.exe",
+        "rva": "0xfcc079",
+        "base": "0x7ff76f380000"
+      }
+    },
+    {
+      "stackOffset": "0x5b8",
+      "address": "0x7ff773c5a81e",
+      "module": {
+        "name": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3 REDkit\\bin\\x64_redkit\\editor.exe",
+        "rva": "0x48da81e",
+        "base": "0x7ff76f380000"
+      }
+    },
+    {
+      "stackOffset": "0x5d8",
+      "address": "0x7ff773c58678",
+      "module": {
+        "name": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3 REDkit\\bin\\x64_redkit\\editor.exe",
+        "rva": "0x48d8678",
+        "base": "0x7ff76f380000"
+      }
+    },
+    {
+      "stackOffset": "0x5f8",
+      "address": "0x7ff77030463b",
+      "module": {
+        "name": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3 REDkit\\bin\\x64_redkit\\editor.exe",
+        "rva": "0xf8463b",
+        "base": "0x7ff76f380000"
+      }
+    },
+    {
+      "stackOffset": "0x628",
+      "address": "0x7ff7702e846c",
+      "module": {
+        "name": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3 REDkit\\bin\\x64_redkit\\editor.exe",
+        "rva": "0xf6846c",
+        "base": "0x7ff76f380000"
+      }
+    },
+    {
+      "stackOffset": "0x638",
+      "address": "0x7ff773c8526c",
+      "module": {
+        "name": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3 REDkit\\bin\\x64_redkit\\editor.exe",
+        "rva": "0x490526c",
+        "base": "0x7ff76f380000"
+      }
+    },
+    {
+      "stackOffset": "0x658",
+      "address": "0x7ff773c5ac1c",
+      "module": {
+        "name": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3 REDkit\\bin\\x64_redkit\\editor.exe",
+        "rva": "0x48dac1c",
+        "base": "0x7ff76f380000"
+      }
+    },
+    {
+      "stackOffset": "0x678",
+      "address": "0x7ff773c58678",
+      "module": {
+        "name": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3 REDkit\\bin\\x64_redkit\\editor.exe",
+        "rva": "0x48d8678",
+        "base": "0x7ff76f380000"
+      }
+    },
+    {
+      "stackOffset": "0x6b8",
+      "address": "0x7ff773c5a1c9",
+      "module": {
+        "name": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3 REDkit\\bin\\x64_redkit\\editor.exe",
+        "rva": "0x48da1c9",
+        "base": "0x7ff76f380000"
+      }
+    },
+    {
+      "stackOffset": "0x6e8",
+      "address": "0x7ff773c91ce4",
+      "module": {
+        "name": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3 REDkit\\bin\\x64_redkit\\editor.exe",
+        "rva": "0x4911ce4",
+        "base": "0x7ff76f380000"
+      }
+    },
+    {
+      "stackOffset": "0x708",
+      "address": "0x7ff773c57a78",
+      "module": {
+        "name": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3 REDkit\\bin\\x64_redkit\\editor.exe",
+        "rva": "0x48d7a78",
+        "base": "0x7ff76f380000"
+      }
+    },
+    {
+      "stackOffset": "0x718",
+      "address": "0x7ff773c842ab",
+      "module": {
+        "name": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3 REDkit\\bin\\x64_redkit\\editor.exe",
+        "rva": "0x49042ab",
+        "base": "0x7ff76f380000"
+      }
+    },
+    {
+      "stackOffset": "0x728",
+      "address": "0x7ff773c5bfc4",
+      "module": {
+        "name": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3 REDkit\\bin\\x64_redkit\\editor.exe",
+        "rva": "0x48dbfc4",
+        "base": "0x7ff76f380000"
+      }
+    },
+    {
+      "stackOffset": "0x738",
+      "address": "0x7ff773c84dd5",
+      "module": {
+        "name": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3 REDkit\\bin\\x64_redkit\\editor.exe",
+        "rva": "0x4904dd5",
+        "base": "0x7ff76f380000"
+      }
+    },
+    {
+      "stackOffset": "0x748",
+      "address": "0x7ff773c57a98",
+      "module": {
+        "name": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3 REDkit\\bin\\x64_redkit\\editor.exe",
+        "rva": "0x48d7a98",
+        "base": "0x7ff76f380000"
+      }
+    },
+    {
+      "stackOffset": "0x758",
+      "address": "0x7ff7703025b6",
+      "module": {
+        "name": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3 REDkit\\bin\\x64_redkit\\editor.exe",
+        "rva": "0xf825b6",
+        "base": "0x7ff76f380000"
+      }
+    },
+    {
+      "stackOffset": "0x768",
+      "address": "0x7ff7703025b6",
+      "module": {
+        "name": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3 REDkit\\bin\\x64_redkit\\editor.exe",
+        "rva": "0xf825b6",
+        "base": "0x7ff76f380000"
+      }
+    },
+    {
+      "stackOffset": "0x778",
+      "address": "0x7ff773cddc88",
+      "module": {
+        "name": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3 REDkit\\bin\\x64_redkit\\editor.exe",
+        "rva": "0x495dc88",
+        "base": "0x7ff76f380000"
+      }
+    },
+    {
+      "stackOffset": "0x788",
+      "address": "0x7ff770302397",
+      "module": {
+        "name": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3 REDkit\\bin\\x64_redkit\\editor.exe",
+        "rva": "0xf82397",
+        "base": "0x7ff76f380000"
+      }
+    },
+    {
+      "stackOffset": "0x7c8",
+      "address": "0x7ff77034bf0d",
+      "module": {
+        "name": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3 REDkit\\bin\\x64_redkit\\editor.exe",
+        "rva": "0xfcbf0d",
+        "base": "0x7ff76f380000"
+      }
+    },
+    {
+      "stackOffset": "0x818",
+      "address": "0x7ff770304501",
+      "module": {
+        "name": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3 REDkit\\bin\\x64_redkit\\editor.exe",
+        "rva": "0xf84501",
+        "base": "0x7ff76f380000"
+      }
+    },
+    {
+      "stackOffset": "0x848",
+      "address": "0x7ff77034c06d",
+      "module": {
+        "name": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3 REDkit\\bin\\x64_redkit\\editor.exe",
+        "rva": "0xfcc06d",
+        "base": "0x7ff76f380000"
+      }
+    },
+    {
+      "stackOffset": "0x868",
+      "address": "0x7ff7702e7f57",
+      "module": {
+        "name": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3 REDkit\\bin\\x64_redkit\\editor.exe",
+        "rva": "0xf67f57",
+        "base": "0x7ff76f380000"
+      }
+    },
+    {
+      "stackOffset": "0x898",
+      "address": "0x7ff77030463b",
+      "module": {
+        "name": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3 REDkit\\bin\\x64_redkit\\editor.exe",
+        "rva": "0xf8463b",
+        "base": "0x7ff76f380000"
+      }
+    },
+    {
+      "stackOffset": "0x8c8",
+      "address": "0x7ff7702e8453",
+      "module": {
+        "name": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3 REDkit\\bin\\x64_redkit\\editor.exe",
+        "rva": "0xf68453",
+        "base": "0x7ff76f380000"
+      }
+    },
+    {
+      "stackOffset": "0x8f8",
+      "address": "0x7ff773d0dc38",
+      "module": {
+        "name": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3 REDkit\\bin\\x64_redkit\\editor.exe",
+        "rva": "0x498dc38",
+        "base": "0x7ff76f380000"
+      }
+    },
+    {
+      "stackOffset": "0x9c8",
+      "address": "0x7ff773cf582e",
+      "module": {
+        "name": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3 REDkit\\bin\\x64_redkit\\editor.exe",
+        "rva": "0x497582e",
+        "base": "0x7ff76f380000"
+      }
+    },
+    {
+      "stackOffset": "0x9f8",
+      "address": "0x7ff773c6a978",
+      "module": {
+        "name": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3 REDkit\\bin\\x64_redkit\\editor.exe",
+        "rva": "0x48ea978",
+        "base": "0x7ff76f380000"
+      }
+    },
+    {
+      "stackOffset": "0xa28",
+      "address": "0x7ff773c6bebd",
+      "module": {
+        "name": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3 REDkit\\bin\\x64_redkit\\editor.exe",
+        "rva": "0x48ebebd",
+        "base": "0x7ff76f380000"
+      }
+    },
+    {
+      "stackOffset": "0xad8",
+      "address": "0x7ff7703025b6",
+      "module": {
+        "name": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3 REDkit\\bin\\x64_redkit\\editor.exe",
+        "rva": "0xf825b6",
+        "base": "0x7ff76f380000"
+      }
+    },
+    {
+      "stackOffset": "0xb00",
+      "address": "0x7ff77aa92cf0",
+      "module": {
+        "name": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3 REDkit\\bin\\x64_redkit\\editor.exe",
+        "rva": "0xb712cf0",
+        "base": "0x7ff76f380000"
+      }
+    },
+    {
+      "stackOffset": "0xb08",
+      "address": "0x7ff770302397",
+      "module": {
+        "name": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3 REDkit\\bin\\x64_redkit\\editor.exe",
+        "rva": "0xf82397",
+        "base": "0x7ff76f380000"
+      }
+    },
+    {
+      "stackOffset": "0xb18",
+      "address": "0x7ff7702ea2dd",
+      "module": {
+        "name": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3 REDkit\\bin\\x64_redkit\\editor.exe",
+        "rva": "0xf6a2dd",
+        "base": "0x7ff76f380000"
+      }
+    },
+    {
+      "stackOffset": "0xb78",
+      "address": "0x7ff77aa933d8",
+      "module": {
+        "name": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3 REDkit\\bin\\x64_redkit\\editor.exe",
+        "rva": "0xb7133d8",
+        "base": "0x7ff76f380000"
+      }
+    },
+    {
+      "stackOffset": "0xb98",
+      "address": "0x7ff770301c7a",
+      "module": {
+        "name": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3 REDkit\\bin\\x64_redkit\\editor.exe",
+        "rva": "0xf81c7a",
+        "base": "0x7ff76f380000"
+      }
+    },
+    {
+      "stackOffset": "0xbf8",
+      "address": "0x7ff77034bf0d",
+      "module": {
+        "name": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3 REDkit\\bin\\x64_redkit\\editor.exe",
+        "rva": "0xfcbf0d",
+        "base": "0x7ff76f380000"
+      }
+    },
+    {
+      "stackOffset": "0xc48",
+      "address": "0x7ff770304501",
+      "module": {
+        "name": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3 REDkit\\bin\\x64_redkit\\editor.exe",
+        "rva": "0xf84501",
+        "base": "0x7ff76f380000"
+      }
+    },
+    {
+      "stackOffset": "0xc98",
+      "address": "0x7ff773cf0727",
+      "module": {
+        "name": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3 REDkit\\bin\\x64_redkit\\editor.exe",
+        "rva": "0x4970727",
+        "base": "0x7ff76f380000"
+      }
+    },
+    {
+      "stackOffset": "0xcb8",
+      "address": "0x7ff773d3130c",
+      "module": {
+        "name": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3 REDkit\\bin\\x64_redkit\\editor.exe",
+        "rva": "0x49b130c",
+        "base": "0x7ff76f380000"
+      }
+    },
+    {
+      "stackOffset": "0xcc8",
+      "address": "0x7ff773cf05f6",
+      "module": {
+        "name": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3 REDkit\\bin\\x64_redkit\\editor.exe",
+        "rva": "0x49705f6",
+        "base": "0x7ff76f380000"
+      }
+    },
+    {
+      "stackOffset": "0xce8",
+      "address": "0x7ff773d33921",
+      "module": {
+        "name": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3 REDkit\\bin\\x64_redkit\\editor.exe",
+        "rva": "0x49b3921",
+        "base": "0x7ff76f380000"
+      }
+    },
+    {
+      "stackOffset": "0xcf8",
+      "address": "0x7ff773d2c807",
+      "module": {
+        "name": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3 REDkit\\bin\\x64_redkit\\editor.exe",
+        "rva": "0x49ac807",
+        "base": "0x7ff76f380000"
+      }
+    },
+    {
+      "stackOffset": "0xd18",
+      "address": "0x7ff773cb9b00",
+      "module": {
+        "name": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3 REDkit\\bin\\x64_redkit\\editor.exe",
+        "rva": "0x4939b00",
+        "base": "0x7ff76f380000"
+      }
+    },
+    {
+      "stackOffset": "0xd48",
+      "address": "0x7ff773d03545",
+      "module": {
+        "name": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3 REDkit\\bin\\x64_redkit\\editor.exe",
+        "rva": "0x4983545",
+        "base": "0x7ff76f380000"
+      }
+    },
+    {
+      "stackOffset": "0xd78",
+      "address": "0x7ff773bb5a7b",
+      "module": {
+        "name": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3 REDkit\\bin\\x64_redkit\\editor.exe",
+        "rva": "0x4835a7b",
+        "base": "0x7ff76f380000"
+      }
+    },
+    {
+      "stackOffset": "0xdc8",
+      "address": "0x7ff773c686d0",
+      "module": {
+        "name": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3 REDkit\\bin\\x64_redkit\\editor.exe",
+        "rva": "0x48e86d0",
+        "base": "0x7ff76f380000"
+      }
+    },
+    {
+      "stackOffset": "0xe30",
+      "address": "0x7ff7794dce58",
+      "module": {
+        "name": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3 REDkit\\bin\\x64_redkit\\editor.exe",
+        "rva": "0xa15ce58",
+        "base": "0x7ff76f380000"
+      }
+    }
+  ],
+  "modules": [
+    {
+      "base": 140700699590656,
+      "size": 238960640,
+      "name": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3 REDkit\\bin\\x64_redkit\\editor.exe",
+      "timeDateStamp": 1790843851,
+      "codeviewHex": "52534453bb385a138fc2794b80064b137ba3561f47040000453a5c4d61696e2e4c6176615c62696e5c7836345f5265644b69745c656469746f722e70646200"
+    },
+    {
+      "base": 140711756824576,
+      "size": 2519040,
+      "name": "C:\\Windows\\System32\\ntdll.dll",
+      "timeDateStamp": 1809777610,
+      "codeviewHex": "52534453203709c37d1785a61519dcffe8df53fe010000006e74646c6c2e70646200"
+    },
+    {
+      "base": 140711740637184,
+      "size": 831488,
+      "name": "C:\\Windows\\System32\\kernel32.dll",
+      "timeDateStamp": 1053609746,
+      "codeviewHex": "525344538f9d9eaec17a7a46645320fdc23235d0010000006b65726e656c33322e70646200"
+    },
+    {
+      "base": 140711715995648,
+      "size": 4202496,
+      "name": "C:\\Windows\\System32\\KERNELBASE.dll",
+      "timeDateStamp": 677407521,
+      "codeviewHex": "5253445306e5cc724d9426e07c172ad64287f9bd010000006b65726e656c626173652e70646200"
+    },
+    {
+      "base": 140711754006528,
+      "size": 1896448,
+      "name": "C:\\Windows\\System32\\user32.dll",
+      "timeDateStamp": 1277537702,
+      "codeviewHex": "52534453d147b9cd6bb997877915de04cf54279c010000007573657233322e70646200"
+    },
+    {
+      "base": 140711715799040,
+      "size": 159744,
+      "name": "C:\\Windows\\System32\\win32u.dll",
+      "timeDateStamp": 2922534025,
+      "codeviewHex": "525344537d7895627e0b7e5398f77f31f4426d1c0100000077696e3332752e70646200"
+    },
+    {
+      "base": 140711740047360,
+      "size": 176128,
+      "name": "C:\\Windows\\System32\\gdi32.dll",
+      "timeDateStamp": 1557283195,
+      "codeviewHex": "525344532aecc69247be3688c99bc83c2f3ae3550100000067646933322e70646200"
+    },
+    {
+      "base": 140711708590080,
+      "size": 1216512,
+      "name": "C:\\Windows\\System32\\gdi32full.dll",
+      "timeDateStamp": 890656319,
+      "codeviewHex": "525344534f5e24a6785c06eb438ea4820f1f6eb401000000676469333266756c6c2e70646200"
+    },
+    {
+      "base": 140711713505280,
+      "size": 667648,
+      "name": "C:\\Windows\\System32\\msvcp_win.dll",
+      "timeDateStamp": 801462590,
+      "codeviewHex": "52534453934ed5f7800cb0bf8820802872942811010000006d737663705f77696e2e70646200"
+    },
+    {
+      "base": 140711709835264,
+      "size": 1359872,
+      "name": "C:\\Windows\\System32\\ucrtbase.dll",
+      "timeDateStamp": 733937011,
+      "codeviewHex": "52534453389f8f1549cc2821fe8c9354a209cfb50100000075637274626173652e70646200"
+    },
+    {
+      "base": 140711730348032,
+      "size": 1679360,
+      "name": "C:\\Windows\\System32\\ole32.dll",
+      "timeDateStamp": 2028696108,
+      "codeviewHex": "52534453cc42ca8d39714d6336cdbda769bfa179010000006f6c6533322e70646200"
+    },
+    {
+      "base": 140711725694976,
+      "size": 3690496,
+      "name": "C:\\Windows\\System32\\combase.dll",
+      "timeDateStamp": 2349147981,
+      "codeviewHex": "52534453c4c01dda5cf358eef672cbb20460d11d01000000636f6d626173652e70646200"
+    },
+    {
+      "base": 140711721959424,
+      "size": 1146880,
+      "name": "C:\\Windows\\System32\\rpcrt4.dll",
+      "timeDateStamp": 3146881180,
+      "codeviewHex": "52534453a1a80402c4377d2bf1f0811a3a8277b2010000007270637274342e70646200"
+    },
+    {
+      "base": 140711736967168,
+      "size": 770048,
+      "name": "C:\\Windows\\System32\\advapi32.dll",
+      "timeDateStamp": 736674132,
+      "codeviewHex": "52534453cd8dec439c3f92b6fe88343843c328200100000061647661706933322e70646200"
+    },
+    {
+      "base": 140711723925504,
+      "size": 692224,
+      "name": "C:\\Windows\\System32\\msvcrt.dll",
+      "timeDateStamp": 2222928953,
+      "codeviewHex": "52534453e033663d7a2a0613a00d36101110a822010000006d73766372742e70646200"
+    },
+    {
+      "base": 140711723139072,
+      "size": 692224,
+      "name": "C:\\Windows\\System32\\sechost.dll",
+      "timeDateStamp": 2925099912,
+      "codeviewHex": "5253445343ac8b0e9766794488fb72c706d1f16301000000736563686f73742e70646200"
+    },
+    {
+      "base": 140711746011136,
+      "size": 7962624,
+      "name": "C:\\Windows\\System32\\shell32.dll",
+      "timeDateStamp": 138090267,
+      "codeviewHex": "5253445359e01d013dcf810b74fa9b5324ea7654010000007368656c6c33322e70646200"
+    },
+    {
+      "base": 140711720255488,
+      "size": 1003520,
+      "name": "C:\\Windows\\System32\\comdlg32.dll",
+      "timeDateStamp": 4147518601,
+      "codeviewHex": "525344538ba03a06d4b45ea832b886924c4912c601000000636f6d646c6733322e70646200"
+    },
+    {
+      "base": 140711724646400,
+      "size": 1028096,
+      "name": "C:\\Windows\\System32\\SHCore.dll",
+      "timeDateStamp": 3129514382,
+      "codeviewHex": "52534453be9844c0b5c5e9ba744b1db825bc9c04010000007368636f72652e70646200"
+    },
+    {
+      "base": 140711721500672,
+      "size": 417792,
+      "name": "C:\\Windows\\System32\\shlwapi.dll",
+      "timeDateStamp": 3184337242,
+      "codeviewHex": "525344533d18ad6c253c09e63bb4b2f3a01d81640100000073686c776170692e70646200"
+    },
+    {
+      "base": 140711755972608,
+      "size": 524288,
+      "name": "C:\\Windows\\System32\\ws2_32.dll",
+      "timeDateStamp": 536873802,
+      "codeviewHex": "5253445397337238d46bd12239f79cc741880825010000007773325f33322e70646200"
+    },
+    {
+      "base": 140711427833856,
+      "size": 2686976,
+      "name": "C:\\Windows\\WinSxS\\amd64_microsoft.windows.common-controls_6595b64144ccf1df_6.0.26100.9278_none_3e0d1ba8e3303201\\comctl32.dll",
+      "timeDateStamp": 4255066635,
+      "codeviewHex": "52534453f5c3928553229d04ab5e6274ca4e384d01000000636f6d63746c33322e70646200"
+    },
+    {
+      "base": 140711505756160,
+      "size": 802816,
+      "name": "C:\\Windows\\System32\\odbc32.dll",
+      "timeDateStamp": 4122256252,
+      "codeviewHex": "52534453375ab660a76fb98baafa90fc74d2b590010000004f44424333322e70646200"
+    },
+    {
+      "base": 140711743455232,
+      "size": 200704,
+      "name": "C:\\Windows\\System32\\imm32.dll",
+      "timeDateStamp": 2376539079,
+      "codeviewHex": "52534453a9e7e5fc50b4b04e8bf6492a4ad1e07b01000000696d6d33322e70646200"
+    },
+    {
+      "base": 140711711866880,
+      "size": 1564672,
+      "name": "C:\\Windows\\System32\\crypt32.dll",
+      "timeDateStamp": 861530059,
+      "codeviewHex": "5253445321dcb4aad032ed67d58ea7ac1c4e6db701000000637279707433322e70646200"
+    },
+    {
+      "base": 140711506608128,
+      "size": 221184,
+      "name": "C:\\Windows\\System32\\winmm.dll",
+      "timeDateStamp": 2251690161,
+      "codeviewHex": "52534453801e4b00be61e5fda0e1f421b384246e0100000077696e6d6d2e70646200"
+    },
+    {
+      "base": 140711729430528,
+      "size": 888832,
+      "name": "C:\\Windows\\System32\\oleaut32.dll",
+      "timeDateStamp": 62109679,
+      "codeviewHex": "52534453f3defb2b4da619b8445a236ea5943e20010000006f6c6561757433322e70646200"
+    },
+    {
+      "base": 140711653867520,
+      "size": 110592,
+      "name": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3 REDkit\\bin\\x64_redkit\\loopback-capture.dll",
+      "timeDateStamp": 1450104363,
+      "codeviewHex": "52534453664741cafa93af4cb20167fa015061c50a0000005a3a5c506572666f7263655c6465765c65787465726e616c5c6c6f6f706261636b4150495c7836345c4465627567444c4c5c6c6f6f706261636b2d636170747572652e70646200"
+    },
+    {
+      "base": 140711732183040,
+      "size": 4747264,
+      "name": "C:\\Windows\\System32\\setupapi.dll",
+      "timeDateStamp": 3676286105,
+      "codeviewHex": "52534453ec6b40ad1097deecc3cc156f0cc215770100000073657475706170692e70646200"
+    },
+    {
+      "base": 140711624048640,
+      "size": 331776,
+      "name": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3 REDkit\\bin\\x64_redkit\\steam_api64.dll",
+      "timeDateStamp": 1785535552,
+      "codeviewHex": "52534453d57c3482e30cf44393a3be34980741d001000000433a5c6275696c64776f726b65725c737465616d5f72656c5f636c69656e745f686f746669785f77696e36345c6275696c645c7372635c737465616d5f6170695c77696e36345c52656c656173655c737465616d5f61706936342e70646200"
+    },
+    {
+      "base": 140711625162752,
+      "size": 36864,
+      "name": "C:\\Windows\\System32\\XINPUT9_1_0.dll",
+      "timeDateStamp": 4088083794,
+      "codeviewHex": "525344535f87a190e354b3d1baec50303f68096d0100000058496e707574395f315f302e70646200"
+    },
+    {
+      "base": 140711000670208,
+      "size": 479232,
+      "name": "C:\\Windows\\System32\\oleacc.dll",
+      "timeDateStamp": 1885857243,
+      "codeviewHex": "525344538ab8f40aabab1e41d77d7e611b1e340d010000006f6c656163632e70646200"
+    },
+    {
+      "base": 140711652884480,
+      "size": 688128,
+      "name": "C:\\Windows\\System32\\uxtheme.dll",
+      "timeDateStamp": 734920565,
+      "codeviewHex": "52534453a0bdbbe2fb30ca0ff20fa485d62a7a560100000075787468656d652e70646200"
+    },
+    {
+      "base": 140711623786496,
+      "size": 217088,
+      "name": "C:\\Windows\\System32\\vcomp140.dll",
+      "timeDateStamp": 1769043552,
+      "codeviewHex": "52534453c761a147dd81749124c3c1cebc7d632e01000000443a5c615c5f776f726b5c315c735c62696e61726965735c616d6436347265745c62696e5c616d6436345c5c76636f6d703134302e616d6436342e70646200"
+    },
+    {
+      "base": 140708434345984,
+      "size": 307200,
+      "name": "C:\\Windows\\System32\\dinput8.dll",
+      "timeDateStamp": 2135300203,
+      "codeviewHex": "5253445350cf0fbce3f4805799f1b60e570b35140100000064696e707574382e70646200"
+    },
+    {
+      "base": 140711395590144,
+      "size": 663552,
+      "name": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3 REDkit\\bin\\x64_redkit\\sl.interposer.dll",
+      "timeDateStamp": 1788542242,
+      "codeviewHex": "52534453103334b8106c8543973bf6e05bc7ca5b01000000433a5c38695a5a66613173325c305c73747265616d6c696e655c73646b5c5f6172746966616374735c736c2e696e746572706f7365725c50726f64756374696f6e5f7836345c736c2e696e746572706f7365722e70646200"
+    },
+    {
+      "base": 140711568998400,
+      "size": 438272,
+      "name": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3 REDkit\\bin\\x64_redkit\\libcurl.dll",
+      "timeDateStamp": 1560347440
+    },
+    {
+      "base": 140711744503808,
+      "size": 475136,
+      "name": "C:\\Windows\\System32\\Wldap32.dll",
+      "timeDateStamp": 3640371465,
+      "codeviewHex": "5253445318dd25c0e1609f495e1f644eb13da90b01000000776c64617033322e70646200"
+    },
+    {
+      "base": 140711487012864,
+      "size": 45056,
+      "name": "C:\\Windows\\System32\\version.dll",
+      "timeDateStamp": 2275202464,
+      "codeviewHex": "525344533bd60d44b0e2f8210fd0c78ef0aecef20100000076657273696f6e2e70646200"
+    },
+    {
+      "base": 140711745945600,
+      "size": 32768,
+      "name": "C:\\Windows\\System32\\normaliz.dll",
+      "timeDateStamp": 3139002400,
+      "codeviewHex": "52534453334c5921fd69eda6de5209a38b4c4e9f010000006e6f726d616c697a2e70646200"
+    },
+    {
+      "base": 140711657013248,
+      "size": 32768,
+      "name": "C:\\Windows\\System32\\msimg32.dll",
+      "timeDateStamp": 2001287679,
+      "codeviewHex": "525344534c0331057a198892bde020830d3baa6a010000006d73696d6733322e70646200"
+    },
+    {
+      "base": 140711398277120,
+      "size": 2699264,
+      "name": "C:\\Windows\\System32\\wininet.dll",
+      "timeDateStamp": 406726087,
+      "codeviewHex": "52534453f3269b401e32cdc0492adbae0edf24f30100000077696e696e65742e70646200"
+    },
+    {
+      "base": 140709509791744,
+      "size": 8085504,
+      "name": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3 REDkit\\bin\\x64_redkit\\libfbxsdk.dll",
+      "timeDateStamp": 1441936137
+    },
+    {
+      "base": 140711491469312,
+      "size": 2408448,
+      "name": "C:\\Windows\\System32\\dbghelp.dll",
+      "timeDateStamp": 2384527248,
+      "codeviewHex": "52534453db21c10a4fe620bedcc0054d5dc141650100000064626768656c702e70646200"
+    },
+    {
+      "base": 140711706886144,
+      "size": 385024,
+      "name": "C:\\Windows\\System32\\powrprof.dll",
+      "timeDateStamp": 2858637235,
+      "codeviewHex": "5253445376a23c4c951b4faf1653318f5e71799901000000706f777270726f662e70646200"
+    },
+    {
+      "base": 140711395262464,
+      "size": 278528,
+      "name": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3 REDkit\\bin\\x64_redkit\\MarkersSystemDB_x64.dll",
+      "timeDateStamp": 1412848444,
+      "codeviewHex": "52534453921cf4811c49c44b878c942a02864a03010000005a3a5c6465765c696e7465726e616c5c4d61726b65727353797374656d44425c7836345c52656c656173655c4d61726b65727353797374656d44425f7836342e70646200"
+    },
+    {
+      "base": 140709476761600,
+      "size": 4530176,
+      "name": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3 REDkit\\bin\\x64_redkit\\D3DCOMPILER_47.dll",
+      "timeDateStamp": 552367017,
+      "codeviewHex": "525344534765145dc5ba817b8670f16653cf5d7301000000443344436f6d70696c65725f34372e70646200"
+    },
+    {
+      "base": 140711131807744,
+      "size": 376832,
+      "name": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3 REDkit\\bin\\x64_redkit\\libxell.dll",
+      "timeDateStamp": 1760355270,
+      "codeviewHex": "525344533a7d68777a471940b49c77848fd134fb01000000443a5c71625c776f726b73706163655c33323234395c736f757263655c6c69627261726965732e6770752e72656e646572696e672e78656c722e78656c722d73646b5c6275696c645c62696e5c52656c57697468446562496e666f5c6c696278656c6c2e70646200"
+    },
+    {
+      "base": 140708423204864,
+      "size": 606208,
+      "name": "C:\\Windows\\System32\\dsound.dll",
+      "timeDateStamp": 3752099622,
+      "codeviewHex": "52534453cbda8f4317c58bfc7f562abe196bdc670100000064736f756e642e70646200"
+    },
+    {
+      "base": 140711642267648,
+      "size": 2490368,
+      "name": "C:\\Windows\\System32\\d3d11.dll",
+      "timeDateStamp": 2497598362,
+      "codeviewHex": "525344537447dd6942b4fcadc7ed384d7c231d800100000064336431312e70646200"
+    },
+    {
+      "base": 140709872992256,
+      "size": 1236992,
+      "name": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3 REDkit\\bin\\x64_redkit\\GFSDK_SSAO_D3D12.win64.dll",
+      "timeDateStamp": 1675164645,
+      "codeviewHex": "52534453faddf1e00b93894c931a091bb40616e801000000443a5c4842414f506c75732d6d61737465725c6c69625c474653444b5f5353414f5f44334431322e77696e36342e70646200"
+    },
+    {
+      "base": 140708095524864,
+      "size": 47157248,
+      "name": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3 REDkit\\bin\\x64_redkit\\libxess_fg.dll",
+      "timeDateStamp": 1761084662,
+      "codeviewHex": "52534453f2334f3576612b4991f3243bea0fd21901000000443a5c71625c776f726b73706163655c33313536305c736f757263655c6c69627261726965732e6770752e72656e646572696e672e786566672e786566672d73646b5c6275696c645c62696e5c52656c57697468446562496e666f5c6c6962786573735f66672e70646200"
+    },
+    {
+      "base": 140711625097216,
+      "size": 32768,
+      "name": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3 REDkit\\bin\\x64_redkit\\amd_fidelityfx_loader_dx12.dll",
+      "timeDateStamp": 1781183562,
+      "codeviewHex": "52534453e2dc6287e8ffd344a52eab20a6a273ba01000000583a5c616d64696e7465726e616c5c6170695c647831325c7836345c52656c656173655c616d645f666964656c69747966785f6c6f616465725f647831322e70646200"
+    },
+    {
+      "base": 140708999004160,
+      "size": 5849088,
+      "name": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3 REDkit\\bin\\x64_redkit\\GFSDK_Aftermath_Lib.x64.dll",
+      "timeDateStamp": 1763094966,
+      "codeviewHex": "525344533a7e3ff6d258e444928ca50135398da801000000453a5c74656d705c4275696c745c496e745c72656c2d7075625c77696e646f77732d6465736b746f702d77696e372d7836345c5368617265645c4743445c4d6f64756c65735c4e736967687441667465726d6174685c474653444b5f41667465726d6174685f4c69622e7836342e70646200"
+    },
+    {
+      "base": 140711171457024,
+      "size": 720896,
+      "name": "C:\\Windows\\System32\\winspool.drv",
+      "timeDateStamp": 3298837300,
+      "codeviewHex": "52534453d9dfd20eb9e65be07bfa9178b16fac480100000077696e73706f6f6c2e70646200"
+    },
+    {
+      "base": 140709507825664,
+      "size": 1961984,
+      "name": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3 REDkit\\bin\\x64_redkit\\PhysX3Common_x64.dll",
+      "timeDateStamp": 1790067644,
+      "codeviewHex": "525344539fabf4188128bc418f9ea3f62885f60202000000453a5c4d61696e2e4c6176615c6465765c65787465726e616c5c5068797358335c62696e5c77696e36345c506879735833436f6d6d6f6e5f7836342e70646200"
+    },
+    {
+      "base": 140711395065856,
+      "size": 188416,
+      "name": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3 REDkit\\bin\\x64_redkit\\amd_ags_x64.dll",
+      "timeDateStamp": 1694012502
+    },
+    {
+      "base": 140708278173696,
+      "size": 8024064,
+      "name": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3 REDkit\\bin\\x64_redkit\\REDGalaxy64.dll",
+      "timeDateStamp": 1789333645,
+      "codeviewHex": "5253445381691455f095994a90f5d8230a97f9a102000000443a5c4769744c61622d52756e6e65725c6275696c64735c77616d316b2d5931715c305c6764652d6e5c67616c6178792d636f72655c4f75747075745c52454447616c61787936342e70646200"
+    },
+    {
+      "base": 140711580073984,
+      "size": 1220608,
+      "name": "C:\\Windows\\System32\\winhttp.dll",
+      "timeDateStamp": 3456803258,
+      "codeviewHex": "52534453558b990b53bdb75779887c5dc5badaaf0100000077696e687474702e70646200"
+    },
+    {
+      "base": 140707448160256,
+      "size": 17969152,
+      "name": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3 REDkit\\bin\\x64_redkit\\dxcompiler.dll",
+      "timeDateStamp": 1771625249,
+      "codeviewHex": "52534453dedd9c5c70b3db4480f9dfb23fc08c1201000000433a5c5f5f775c315c625c6275696c645c7836345c4458435c52656c656173655c62696e5c6478636f6d70696c65725f66756c6c2e70646200"
+    },
+    {
+      "base": 140709971558400,
+      "size": 1019904,
+      "name": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3 REDkit\\bin\\x64_redkit\\XAudio2_9Redist.dll",
+      "timeDateStamp": 1744304875,
+      "codeviewHex": "525344536e90ba7f32ba9b4eb9e1b60b21fc013c01000000443a5c615c315c625c72656c656173655c5836345c58417564696f325f395265646973742e70646200"
+    },
+    {
+      "base": 140711678181376,
+      "size": 61440,
+      "name": "C:\\Windows\\System32\\hid.dll",
+      "timeDateStamp": 1120154832,
+      "codeviewHex": "52534453f70e0d1b5b4f37b0151898bec7e67fab010000006869642e70646200"
+    },
+    {
+      "base": 140711581319168,
+      "size": 45056,
+      "name": "C:\\Windows\\System32\\avrt.dll",
+      "timeDateStamp": 2310781783,
+      "codeviewHex": "525344534826fb58f27f1c66c5a0d5b568216e8701000000617672742e70646200"
+    },
+    {
+      "base": 140708996972544,
+      "size": 1998848,
+      "name": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3 REDkit\\bin\\x64_redkit\\MSVCR110D.dll",
+      "timeDateStamp": 1352172152,
+      "codeviewHex": "52534453a167757ce3c32c4498877d836e160e22010000006d73766372313130642e616d6436342e70646200"
+    },
+    {
+      "base": 140711397228544,
+      "size": 643072,
+      "name": "C:\\Windows\\System32\\msvcp140.dll",
+      "timeDateStamp": 954962031,
+      "codeviewHex": "52534453a726a8815360d136a2da7a2100aa48aa01000000443a5c615c5f776f726b5c315c735c62696e61726965735c616d6436347265745c62696e5c616d6436345c5c6d737663703134302e616d6436342e70646200"
+    },
+    {
+      "base": 140711416233984,
+      "size": 49152,
+      "name": "C:\\Windows\\System32\\VCRUNTIME140_1.dll",
+      "timeDateStamp": 3691554600,
+      "codeviewHex": "52534453d008ea9ac43b55d5680bb28b6896ed9201000000443a5c615c5f776f726b5c315c735c62696e61726965735c616d6436347265745c62696e5c616d6436345c5c766372756e74696d653134305f312e616d6436342e70646200"
+    },
+    {
+      "base": 140711397883904,
+      "size": 180224,
+      "name": "C:\\Windows\\System32\\VCRUNTIME140.dll",
+      "timeDateStamp": 3277708404,
+      "codeviewHex": "52534453f2712a375103e0d83fddea56aab7f23801000000443a5c615c5f776f726b5c315c735c62696e61726965735c616d6436347265745c62696e5c616d6436345c5c766372756e74696d653134302e616d6436342e70646200"
+    },
+    {
+      "base": 140711698432000,
+      "size": 110592,
+      "name": "C:\\Windows\\System32\\cryptsp.dll",
+      "timeDateStamp": 421397379,
+      "codeviewHex": "525344536a2bb445a5d949cac5f18ca4042f966601000000637279707473702e70646200"
+    },
+    {
+      "base": 140708468555776,
+      "size": 749568,
+      "name": "C:\\Windows\\System32\\ResampleDmo.DLL",
+      "timeDateStamp": 3942067748,
+      "codeviewHex": "525344532d434f4c740117177a0a846e861e4af201000000524553414d504c45444d4f2e70646200"
+    },
+    {
+      "base": 140711660421120,
+      "size": 1290240,
+      "name": "C:\\Windows\\System32\\dxgi.dll",
+      "timeDateStamp": 2734512402,
+      "codeviewHex": "52534453cc09c07a36e2456ad1510090c3276d8901000000647867692e70646200"
+    },
+    {
+      "base": 140710775160832,
+      "size": 225280,
+      "name": "C:\\Windows\\System32\\winmmbase.dll",
+      "timeDateStamp": 4159462350,
+      "codeviewHex": "5253445378ec7d505a77ea4597cffdd64bccd5bc0100000057494e4d4d424153452e70646200"
+    },
+    {
+      "base": 140711703478272,
+      "size": 335872,
+      "name": "C:\\Windows\\System32\\cfgmgr32.dll",
+      "timeDateStamp": 712946775,
+      "codeviewHex": "5253445365bdd2c1da5ae7b346b89d6ebd417a4b010000006366676d677233322e70646200"
+    },
+    {
+      "base": 140710807076864,
+      "size": 143360,
+      "name": "C:\\Windows\\System32\\D3D12.dll",
+      "timeDateStamp": 115991057,
+      "codeviewHex": "52534453dcd61d395dbc7f4c782684f5ecb3985b0100000064336431322e70646200"
+    },
+    {
+      "base": 140711704264704,
+      "size": 40960,
+      "name": "C:\\Windows\\System32\\dpapi.dll",
+      "timeDateStamp": 3936603759,
+      "codeviewHex": "52534453e9816f961e3641f4cbc66d53d64d02c90100000064706170692e70646200"
+    },
+    {
+      "base": 140711707475968,
+      "size": 172032,
+      "name": "C:\\Windows\\System32\\bcrypt.dll",
+      "timeDateStamp": 1159279676,
+      "codeviewHex": "52534453ed77105f3a8d83bcad7d378f94ea4190010000006263727970742e70646200"
+    },
+    {
+      "base": 140711170736128,
+      "size": 57344,
+      "name": "C:\\Windows\\System32\\msdmo.dll",
+      "timeDateStamp": 1845182731,
+      "codeviewHex": "525344537230077fe131fa51925e5fb18cb6a4f0010000006d73646d6f2e70646200"
+    },
+    {
+      "base": 140711489634304,
+      "size": 241664,
+      "name": "C:\\Windows\\System32\\dbgcore.dll",
+      "timeDateStamp": 811737392,
+      "codeviewHex": "5253445307913cf0f601941f6ffb4606ffd8958e01000000646267636f72652e70646200"
+    },
+    {
+      "base": 140707466182656,
+      "size": 77836288,
+      "name": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3 REDkit\\bin\\x64_redkit\\libxess.dll",
+      "timeDateStamp": 1760710652,
+      "codeviewHex": "52534453c9c05f32b691824285e91346c760da4f01000000443a5c71625c776f726b73706163655c32393535355c736f757263655c6c69627261726965732e6770752e72656e646572696e672e786573732e786573732d73646b5c6275696c645c62696e5c52656c57697468446562496e666f5c6c6962786573732e70646200"
+    },
+    {
+      "base": 140711688208384,
+      "size": 110592,
+      "name": "C:\\Windows\\System32\\kernel.appcore.dll",
+      "timeDateStamp": 246514534,
+      "codeviewHex": "52534453dda68e6ee1536629620c37875551e6f6010000004b65726e656c2e417070636f72652e70646200"
+    },
+    {
+      "base": 140711714226176,
+      "size": 704512,
+      "name": "C:\\Windows\\System32\\bcryptPrimitives.dll",
+      "timeDateStamp": 3672939517,
+      "codeviewHex": "52534453f36336e63a6cbfbf74eacd102dc13dbb010000006263727970747072696d6974697665732e70646200"
+    },
+    {
+      "base": 140711706755072,
+      "size": 86016,
+      "name": "C:\\Windows\\System32\\umpdc.dll",
+      "timeDateStamp": 3847741064,
+      "codeviewHex": "52534453222f0f554b936c18699cf195cfe5e5ad01000000554d5044432e70646200"
+    },
+    {
+      "base": 140710963249152,
+      "size": 1978368,
+      "name": "C:\\Windows\\System32\\inputhost.dll",
+      "timeDateStamp": 41609020,
+      "codeviewHex": "5253445388d0cdabc862bf3d2ee2f171207bbb2f01000000496e707574486f73742e70646200"
+    },
+    {
+      "base": 140711647117312,
+      "size": 1224704,
+      "name": "C:\\Windows\\System32\\CoreMessaging.dll",
+      "timeDateStamp": 974823412,
+      "codeviewHex": "525344538b8a2346583fb4b1dfe8cf4cb68533c001000000436f72654d6573736167696e672e70646200"
+    },
+    {
+      "base": 140711696596992,
+      "size": 49152,
+      "name": "C:\\Windows\\System32\\CRYPTBASE.DLL",
+      "timeDateStamp": 3727022991,
+      "codeviewHex": "5253445345d196d76c0e0a39e346f535748b7f60010000006372797074626173652e70646200"
+    },
+    {
+      "base": 140711669006336,
+      "size": 9101312,
+      "name": "C:\\Windows\\System32\\windows.storage.dll",
+      "timeDateStamp": 890365058,
+      "codeviewHex": "525344532be542ef15bafdcea22cb070b2fb69880100000057696e646f77732e53746f726167652e70646200"
+    },
+    {
+      "base": 140711737819136,
+      "size": 1421312,
+      "name": "C:\\Windows\\System32\\msctf.dll",
+      "timeDateStamp": 848042006,
+      "codeviewHex": "52534453be993cc5dfca30b81612a532743a5988010000006d736374662e70646200"
+    },
+    {
+      "base": 140710844104704,
+      "size": 1318912,
+      "name": "C:\\Windows\\System32\\textinputframework.dll",
+      "timeDateStamp": 360785011,
+      "codeviewHex": "52534453a7c0a23423da2e2170024181adfb5b3c0100000054657874496e7075744672616d65776f726b2e70646200"
+    },
+    {
+      "base": 140711557660672,
+      "size": 3031040,
+      "name": "C:\\Windows\\System32\\CoreUIComponents.dll",
+      "timeDateStamp": 222445461,
+      "codeviewHex": "525344531de105b4f2b9c5d46129f644c02687c701000000436f72655549436f6d706f6e656e74732e70646200"
+    },
+    {
+      "base": 140711605174272,
+      "size": 1482752,
+      "name": "C:\\Windows\\System32\\WinTypes.dll",
+      "timeDateStamp": 3666530298,
+      "codeviewHex": "52534453f181a212a67345dbe2a1c389f1072c3a0100000057696e54797065732e70646200"
+    },
+    {
+      "base": 140710875430912,
+      "size": 1028096,
+      "name": "C:\\Windows\\System32\\TextShaping.dll",
+      "timeDateStamp": 3432000358,
+      "codeviewHex": "52534453de976ff44517bd2b52342a7f49a45b34010000005465787453686170696e672e70646200"
+    },
+    {
+      "base": 140711707672576,
+      "size": 167936,
+      "name": "C:\\Windows\\System32\\profapi.dll",
+      "timeDateStamp": 3813789498,
+      "codeviewHex": "52534453cdc0074b20d4b2c21ab58f272cce3b6d0100000070726f666170692e70646200"
+    },
+    {
+      "base": 140711698890752,
+      "size": 77824,
+      "name": "C:\\Windows\\System32\\msasn1.dll",
+      "timeDateStamp": 180739746,
+      "codeviewHex": "5253445304e521bfe93b5a35c195fc29148e9cb9010000006d7361736e312e70646200"
+    },
+    {
+      "base": 140711436484608,
+      "size": 241664,
+      "name": "C:\\Windows\\System32\\cryptnet.dll",
+      "timeDateStamp": 887507683,
+      "codeviewHex": "52534453b383b31499f75dac390068cac49435720100000063727970746e65742e70646200"
+    },
+    {
+      "base": 140711697383424,
+      "size": 434176,
+      "name": "C:\\Windows\\System32\\wldp.dll",
+      "timeDateStamp": 1777933762,
+      "codeviewHex": "525344535fef204abdb6d11706dbf1e769fd77ec01000000776c64702e70646200"
+    },
+    {
+      "base": 140711456931840,
+      "size": 1548288,
+      "name": "C:\\Windows\\System32\\drvstore.dll",
+      "timeDateStamp": 756374459,
+      "codeviewHex": "52534453ddee286f2ecba0e6372820952d9e1d2c0100000064727673746f72652e70646200"
+    },
+    {
+      "base": 140711703871488,
+      "size": 192512,
+      "name": "C:\\Windows\\System32\\devobj.dll",
+      "timeDateStamp": 1316201479,
+      "codeviewHex": "525344531161957d63a4e79d537e122c350d3bf7010000006465766f626a2e70646200"
+    },
+    {
+      "base": 140711711277056,
+      "size": 532480,
+      "name": "C:\\Windows\\System32\\wintrust.dll",
+      "timeDateStamp": 1553879383,
+      "codeviewHex": "52534453a70c42798dba0b14549434332a96709a0100000077696e74727573742e70646200"
+    },
+    {
+      "base": 140711687553024,
+      "size": 233472,
+      "name": "C:\\Windows\\System32\\rsaenh.dll",
+      "timeDateStamp": 1744229608,
+      "codeviewHex": "52534453ffdccbc1393da00d721fdd1fe5f444de01000000727361656e682e70646200"
+    },
+    {
+      "base": 140711743717376,
+      "size": 131072,
+      "name": "C:\\Windows\\System32\\imagehlp.dll",
+      "timeDateStamp": 2156568970,
+      "codeviewHex": "52534453e306e1865a75c5ab008bf69644e7efcf01000000696d616765686c702e70646200"
+    },
+    {
+      "base": 140711694630912,
+      "size": 151552,
+      "name": "C:\\Windows\\System32\\gpapi.dll",
+      "timeDateStamp": 220278649,
+      "codeviewHex": "52534453e4f937b4814b446056e980a6a2909e380100000067706170692e70646200"
+    },
+    {
+      "base": 140711681589248,
+      "size": 208896,
+      "name": "C:\\Windows\\System32\\IPHLPAPI.DLL",
+      "timeDateStamp": 2286535387,
+      "codeviewHex": "52534453da8d6423964cccdce139dc2340f3030b010000006970686c706170692e70646200"
+    },
+    {
+      "base": 140711659307008,
+      "size": 57344,
+      "name": "C:\\Windows\\System32\\winnsi.dll",
+      "timeDateStamp": 3288765383,
+      "codeviewHex": "525344532fe47c9071fa08f55d1468ad2d40d62c0100000077696e6e73692e70646200"
+    },
+    {
+      "base": 140711723859968,
+      "size": 40960,
+      "name": "C:\\Windows\\System32\\nsi.dll",
+      "timeDateStamp": 206955086,
+      "codeviewHex": "525344538f022a66a75702c7b11f583ce15a8e63010000006e73692e70646200"
+    },
+    {
+      "base": 140711004078080,
+      "size": 925696,
+      "name": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3 REDkit\\bin\\x64_redkit\\sl.common.dll",
+      "timeDateStamp": 1788542277,
+      "codeviewHex": "5253445334d39ec8e6f69b44bb7e894aabd7758a01000000433a5c38695a5a66613173325c305c73747265616d6c696e655c73646b5c5f6172746966616374735c736c2e636f6d6d6f6e5c50726f64756374696f6e5f7836345c736c2e636f6d6d6f6e2e70646200"
+    },
+    {
+      "base": 140711660093440,
+      "size": 278528,
+      "name": "C:\\Windows\\System32\\DXCore.dll",
+      "timeDateStamp": 1771679452,
+      "codeviewHex": "52534453bb63f5bdefbdcc88c1479c0552714a2c010000004458436f72652e70646200"
+    },
+    {
+      "base": 140711570571264,
+      "size": 385024,
+      "name": "C:\\Windows\\System32\\directxdatabasehelper.dll",
+      "timeDateStamp": 2273281722,
+      "codeviewHex": "52534453f5aa4797dc675c61a025165f35b52ff10100000064697265637478646174616261736568656c7065722e70646200"
+    },
+    {
+      "base": 140710806290432,
+      "size": 360448,
+      "name": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3 REDkit\\bin\\x64_redkit\\sl.pcl.dll",
+      "timeDateStamp": 1788542238,
+      "codeviewHex": "52534453bf9d613cd0012b4bb2433863683cc0fd01000000433a5c38695a5a66613173325c305c73747265616d6c696e655c73646b5c5f6172746966616374735c736c2e70636c5c50726f64756374696f6e5f7836345c736c2e70636c2e70646200"
+    },
+    {
+      "base": 140709973590016,
+      "size": 389120,
+      "name": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3 REDkit\\bin\\x64_redkit\\sl.reflex.dll",
+      "timeDateStamp": 1788542238,
+      "codeviewHex": "52534453b79fccea27d53e4e8ef924c5e4ed099801000000433a5c38695a5a66613173325c305c73747265616d6c696e655c73646b5c5f6172746966616374735c736c2e7265666c65785c50726f64756374696f6e5f7836345c736c2e7265666c65782e70646200"
+    },
+    {
+      "base": 140711739260928,
+      "size": 712704,
+      "name": "C:\\Windows\\System32\\clbcatq.dll",
+      "timeDateStamp": 2564454094,
+      "codeviewHex": "5253445330c84dd7909d91ec79ac107c6a32b0aa01000000434c42436174512e70646200"
+    },
+    {
+      "base": 140710530711552,
+      "size": 663552,
+      "name": "C:\\Program Files\\Common Files\\microsoft shared\\ink\\tiptsf.dll",
+      "timeDateStamp": 2184486764,
+      "codeviewHex": "525344534cfb56c65a56168aaba04f1f73d803d3010000007469707473662e70646200"
+    },
+    {
+      "base": 140710968360960,
+      "size": 4325376,
+      "name": "C:\\Windows\\System32\\UIAutomationCore.DLL",
+      "timeDateStamp": 366299408,
+      "codeviewHex": "5253445374cf41fde11422cc62fe0fd16db222ae0100000055494175746f6d6174696f6e436f72652e70646200"
+    },
+    {
+      "base": 140711694106624,
+      "size": 442368,
+      "name": "C:\\Windows\\System32\\mswsock.dll",
+      "timeDateStamp": 2853914095,
+      "codeviewHex": "52534453bac0e5a310283bb52646fe9284927d82010000006d7377736f636b2e70646200"
+    },
+    {
+      "base": 140711579353088,
+      "size": 675840,
+      "name": "C:\\Windows\\System32\\MMDevAPI.dll",
+      "timeDateStamp": 247280673,
+      "codeviewHex": "525344530bb2c69fe0b267d78028c01bf707ed54010000004d4d4465764150492e70646200"
+    },
+    {
+      "base": 140711480262656,
+      "size": 417792,
+      "name": "C:\\Windows\\System32\\GameInput.dll",
+      "timeDateStamp": 219810221,
+      "codeviewHex": "52534453be21f2b267f57ac8783089f3fe8b3c510100000047616d65496e7075742e70646200"
+    },
+    {
+      "base": 140711454048256,
+      "size": 1798144,
+      "name": "C:\\Windows\\System32\\AudioSes.dll",
+      "timeDateStamp": 2646899618,
+      "codeviewHex": "525344538bca88f183c38aa2e82934a3f525fb4601000000617564696f7365732e70646200"
+    },
+    {
+      "base": 140711414792192,
+      "size": 1421312,
+      "name": "C:\\Windows\\System32\\Windows.UI.dll",
+      "timeDateStamp": 1565331723,
+      "codeviewHex": "52534453b6df7c1767d1fca787ff756a911f588d0100000057696e646f77732e55492e70646200"
+    },
+    {
+      "base": 140711664549888,
+      "size": 81920,
+      "name": "C:\\Windows\\System32\\resourcepolicyclient.dll",
+      "timeDateStamp": 306439316,
+      "codeviewHex": "52534453a539431882bd18d78563a99a73a663cf010000005265736f75726365506f6c696379436c69656e742e70646200"
+    },
+    {
+      "base": 140711689453568,
+      "size": 221184,
+      "name": "C:\\Windows\\System32\\ntmarta.dll",
+      "timeDateStamp": 3598506564,
+      "codeviewHex": "52534453a153e0a12c5846233f30df9cec4fb869010000006e746d617274612e70646200"
+    },
+    {
+      "base": 140711129710592,
+      "size": 1945600,
+      "name": "C:\\Windows\\WinSxS\\amd64_microsoft.windows.gdiplus_6595b64144ccf1df_1.1.26100.9444_none_6ef568883dc4f9e8\\GdiPlus.dll",
+      "timeDateStamp": 1500628971,
+      "codeviewHex": "52534453a09af1dd289f6056c86065c38ef751a401000000676469706c75732e70646200"
+    },
+    {
+      "base": 140710996606976,
+      "size": 376832,
+      "name": "C:\\Windows\\System32\\dataexchange.dll",
+      "timeDateStamp": 2122078328,
+      "codeviewHex": "525344539e9fd69763e6aeb1c5cfbb39810797e0010000004461746145786368616e67652e70646200"
+    },
+    {
+      "base": 140711467548672,
+      "size": 2424832,
+      "name": "C:\\Windows\\System32\\twinapi.appcore.dll",
+      "timeDateStamp": 3054839937,
+      "codeviewHex": "52534453ec49dc2dfef9ba9ddd8c2c64c31e7cb0010000007477696e6170692e617070636f72652e70646200"
+    },
+    {
+      "base": 140711625228288,
+      "size": 2326528,
+      "name": "C:\\Windows\\System32\\WindowsCodecs.dll",
+      "timeDateStamp": 4001375285,
+      "codeviewHex": "52534453f48fbf1d72d9608783f705eb465954410100000057696e646f7773436f646563732e70646200"
+    },
+    {
+      "base": 140708991860736,
+      "size": 5087232,
+      "name": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3 REDkit\\bin\\x64_redkit\\D3D12_0\\D3D12Core.dll",
+      "timeDateStamp": 1783035438,
+      "codeviewHex": "52534453c7f9a5756ced904fa55b6128968c72e201000000433a5c5f5f775c315c735c6275696c645c77696e646f77735c7836345c443344436f72655c4c696e6b444c4c5c4d6f62696c65436f72655c52656c57697468446562496e666f5c4433443132436f72652e70646200"
+    },
+    {
+      "base": 140711053492224,
+      "size": 59301888,
+      "name": "C:\\Windows\\System32\\DriverStore\\FileRepository\\iigd_dch.inf_amd64_289d02e75bd0bd43\\igc64.dll",
+      "timeDateStamp": 1659113981,
+      "codeviewHex": "52534453a4809c5b4c87294faa712d8131de28fe01000000443a5c71625c776f726b73706163655c32313436315c736f757263655c6f75747075745c64756d7036345c6967635c52656c656173655c69676336342e70646200"
+    },
+    {
+      "base": 140707306078208,
+      "size": 142082048,
+      "name": "C:\\Windows\\System32\\DriverStore\\FileRepository\\u0204590.inf_amd64_0754b25bda73969e\\B026564\\amdxc64.dll",
+      "timeDateStamp": 3654709541,
+      "codeviewHex": "52534453c3f3d54cafd5949beb867b5e97239ad801000000433a5c636f6e73747275637469636f6e5c6275696c64735c6766785c74656e5c32362e32305c647269766572735c6433645c647863705c6275696c645c6272696467655c774e6f773634615c616d64786336342e70646200"
+    },
+    {
+      "base": 140711467220992,
+      "size": 274432,
+      "name": "C:\\Windows\\System32\\DriverStore\\FileRepository\\u0204590.inf_amd64_0754b25bda73969e\\B026564\\amdihk64.dll",
+      "timeDateStamp": 1790039038,
+      "codeviewHex": "525344530195fed6803ff143ba6867838b722f9b01000000433a5c636f6e73747275637469636f6e5c6275696c64735c6766785c74687265655c32362e32305c647269766572735c61646c5c636d616b655f6275696c645c3634615c616d64686b5c52656c656173655c616d6469686b36342e70646200"
+    },
+    {
+      "base": 140708980719616,
+      "size": 913408,
+      "name": "C:\\Windows\\System32\\D3DSCache.dll",
+      "timeDateStamp": 38721473,
+      "codeviewHex": "52534453503a6e7c18d8966a991d43f1458eee10010000004433445343616368652e70646200"
+    },
+    {
+      "base": 140711694827520,
+      "size": 212992,
+      "name": "C:\\Windows\\System32\\userenv.dll",
+      "timeDateStamp": 1246422943,
+      "codeviewHex": "52534453d1c8b168227b9efe7d6e5a28ff7635270100000075736572656e762e70646200"
+    },
+    {
+      "base": 140707277307904,
+      "size": 28766208,
+      "name": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3 REDkit\\bin\\x64_redkit\\amd_fidelityfx_upscaler_dx12.dll",
+      "timeDateStamp": 1781183923,
+      "codeviewHex": "525344539bbb69455a52994ebacfc347513280f001000000583a5c616d64696e7465726e616c5c75707363616c6572735c647831325c7836345c52656c656173655c616d645f666964656c69747966785f75707363616c65725f647831322e70646200"
+    },
+    {
+      "base": 140708310614016,
+      "size": 4362240,
+      "name": "C:\\Windows\\System32\\DriverStore\\FileRepository\\u0204590.inf_amd64_0754b25bda73969e\\B026564\\amdcc.dll",
+      "timeDateStamp": 1790039472
+    },
+    {
+      "base": 140711644823552,
+      "size": 2248704,
+      "name": "C:\\Windows\\System32\\dcomp.dll",
+      "timeDateStamp": 398972969,
+      "codeviewHex": "52534453807cba406683d6c1852c19509b2155d30100000064636f6d702e70646200"
+    },
+    {
+      "base": 140711654129664,
+      "size": 106496,
+      "name": "C:\\Windows\\System32\\Microsoft.Internal.WarpPal.dll",
+      "timeDateStamp": 1689278011,
+      "codeviewHex": "52534453f068afe20e61e5e40d7cdf8163c8a9cf010000004d6963726f736f66742e496e7465726e616c2e5761727050616c2e70646200"
+    },
+    {
+      "base": 140711661862912,
+      "size": 192512,
+      "name": "C:\\Windows\\System32\\dwmapi.dll",
+      "timeDateStamp": 1534219485,
+      "codeviewHex": "52534453dcc8660ead2b10e5db2339870eedd5df0100000064776d6170692e70646200"
+    },
+    {
+      "base": 140711632371712,
+      "size": 2531328,
+      "name": "C:\\Windows\\System32\\DWrite.dll",
+      "timeDateStamp": 2200540565,
+      "codeviewHex": "525344536060327b551517ce62a57c903030ed87010000004457726974652e70646200"
+    },
+    {
+      "base": 140710786957312,
+      "size": 7487488,
+      "name": "C:\\Windows\\System32\\ieframe.dll",
+      "timeDateStamp": 2083454413,
+      "codeviewHex": "525344537bd39e5e938b0714604056bfc5d857e40100000069656672616d652e70646200"
+    },
+    {
+      "base": 140711376781312,
+      "size": 2899968,
+      "name": "C:\\Windows\\System32\\iertutil.dll",
+      "timeDateStamp": 2767082943,
+      "codeviewHex": "52534453a7be7890e2b0b23151d9d3e29d29e1d601000000696572747574696c2e70646200"
+    },
+    {
+      "base": 140711374553088,
+      "size": 167936,
+      "name": "C:\\Windows\\System32\\srvcli.dll",
+      "timeDateStamp": 239922031,
+      "codeviewHex": "52534453909e6262c1cb974a6b1080cb2472df0301000000737276636c692e70646200"
+    },
+    {
+      "base": 140711681458176,
+      "size": 53248,
+      "name": "C:\\Windows\\System32\\netutils.dll",
+      "timeDateStamp": 865845000,
+      "codeviewHex": "52534453e75b2ba66c9fe0452eea8270bb52c5d7010000006e65747574696c732e70646200"
+    },
+    {
+      "base": 140711706034176,
+      "size": 663552,
+      "name": "C:\\Windows\\System32\\sxs.dll",
+      "timeDateStamp": 2747795673,
+      "codeviewHex": "52534453974e6776f922b0ef85a6be05b23e9b37010000007378732e70646200"
+    },
+    {
+      "base": 140710786629632,
+      "size": 290816,
+      "name": "C:\\Windows\\System32\\msIso.dll",
+      "timeDateStamp": 1122006326,
+      "codeviewHex": "525344536708b85b5d091a19b9eabc4916f71aa0010000006d7349736f2e70646200"
+    },
+    {
+      "base": 140711379861504,
+      "size": 1949696,
+      "name": "C:\\Windows\\System32\\urlmon.dll",
+      "timeDateStamp": 1952906374,
+      "codeviewHex": "52534453dbf784ea8f9c5abf1936e0b85873a4820100000075726c6d6f6e2e70646200"
+    },
+    {
+      "base": 140707253125120,
+      "size": 24109056,
+      "name": "C:\\Windows\\System32\\mshtml.dll",
+      "timeDateStamp": 1132899599,
+      "codeviewHex": "52534453ea8e3f680206579e34fcbc6dfc6a2d56010000006d7368746d6c2e70646200"
+    },
+    {
+      "base": 140711691091968,
+      "size": 299008,
+      "name": "C:\\Windows\\System32\\sspicli.dll",
+      "timeDateStamp": 1263343596,
+      "codeviewHex": "52534453ff48dd3ed3bf1faedde522ab7c3f659d0100000073737069636c692e70646200"
+    },
+    {
+      "base": 140711575552000,
+      "size": 110592,
+      "name": "C:\\Windows\\System32\\wkscli.dll",
+      "timeDateStamp": 1225555544,
+      "codeviewHex": "52534453dc57b285b9401d9490a129f126e89f0301000000776b73636c692e70646200"
+    },
+    {
+      "base": 140711656751104,
+      "size": 233472,
+      "name": "C:\\Windows\\System32\\srpapi.dll",
+      "timeDateStamp": 2480999626,
+      "codeviewHex": "52534453f6775d8bb45840b14ff9335e2cdf45a1010000007372706170692e70646200"
+    },
+    {
+      "base": 140711656357888,
+      "size": 110592,
+      "name": "C:\\Windows\\System32\\XInput1_4.dll",
+      "timeDateStamp": 3406959078,
+      "codeviewHex": "5253445323a493640e36070417e5e5fcf0a11a170100000058496e707574315f342e70646200"
+    },
+    {
+      "base": 140711721435136,
+      "size": 32768,
+      "name": "C:\\Windows\\System32\\psapi.dll",
+      "timeDateStamp": 578728425,
+      "codeviewHex": "525344533788c067be3b9046fb5cb45ad71b29060100000070736170692e70646200"
+    }
+  ],
+  "memoryRangesCount": 4804,
+  "faultCodeCaptured": true
+}

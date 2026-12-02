@@ -1,0 +1,69 @@
+{
+  "index": 0,
+  "name": "planner_list",
+  "state": "visual_pending",
+  "identity": {
+    "pid": 14788,
+    "startedUtc": "2026-10-08T01:48:43.0091502Z",
+    "hwnd": 727522
+  },
+  "proofId": "51c5f80bfe004bcc81d4286ba3ad06ae",
+  "inputIds": [
+    "bd0ff5d1e6584982b2c8efeca2fc4906"
+  ],
+  "native": {
+    "owner": "journal-browser:1",
+    "generation": 2,
+    "seed": "open:2",
+    "request": 7,
+    "rowCount": 8,
+    "nativeDrawCommandsIssued": true
+  },
+  "capture": {
+    "file": "/mnt/data/user/agent-state/the-traveler/windows-resume-20261008/cycle-09/23c6ab7804ba40659e2d0571567c99ae.png",
+    "captureMode": "visible-screen-region",
+    "targetPixelsVerified": false,
+    "visualStateVerified": false,
+    "visualPending": true
+  },
+  "captureSHA256": "6cb2f488d362048b9577a4be1c50bc847b51b81de5381e1ba933f2e8680aaf95",
+  "expectedVisualState": "planner_list",
+  "finishedUtc": "2026-10-08T02:01:31.220934Z",
+  "smokeVerified": false,
+  "captureHistory": [
+    {
+      "capture": {
+        "file": "/mnt/data/user/agent-state/the-traveler/windows-resume-20261008/cycle-09/75f79741178141b19f9568d0cf5ce6cc.png",
+        "captureMode": "visible-screen-region",
+        "targetPixelsVerified": false,
+        "visualStateVerified": false,
+        "visualPending": true
+      },
+      "captureSHA256": "003b4248a7f38b1fb3c34f97bb706d7c1a9d641e0fdb46d98f989927fa41894d",
+      "capturedAtUtc": "2026-10-08T02:01:31.220934Z"
+    },
+    {
+      "capture": {
+        "file": "/mnt/data/user/agent-state/the-traveler/windows-resume-20261008/cycle-09/4c0e061fbe124b0cb3658ba791189370.png",
+        "captureMode": "visible-screen-region",
+        "targetPixelsVerified": false,
+        "visualStateVerified": false,
+        "visualPending": true
+      },
+      "captureSHA256": "a5d30f92f52a13ca3f65fe4bff5661060b42917a2320bfaabd8e008138c4a4d9",
+      "capturedAtUtc": "2026-10-08T02:03:04.794855Z"
+    },
+    {
+      "capture": {
+        "file": "/mnt/data/user/agent-state/the-traveler/windows-resume-20261008/cycle-09/f3c52380a2f84415b1845fbb21b3cf69.png",
+        "captureMode": "visible-screen-region",
+        "targetPixelsVerified": false,
+        "visualStateVerified": false,
+        "visualPending": true
+      },
+      "captureSHA256": "bdf4c71df190e922a0b52b92e96ecea54f982a556fc9946812b53ed3ab6703be",
+      "capturedAtUtc": "2026-10-08T02:05:13.174906Z"
+    }
+  ],
+  "recapturedAtUtc": "2026-10-08T02:08:44.866468Z"
+}

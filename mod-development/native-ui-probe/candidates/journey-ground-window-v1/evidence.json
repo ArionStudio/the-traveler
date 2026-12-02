@@ -1,0 +1,93 @@
+{
+  "schemaVersion": 1,
+  "candidate": "journey-ground-window-v1",
+  "date": "2026-10-09",
+  "boundedImplementationComplete": true,
+  "acceptedFullJourneyRequirementsComplete": false,
+  "sourceSha256": {
+    "planner_journey_ground_window.ws": "8c52716121f975be9d1676401606964b9057d35c343306164cae4568b0598f72",
+    "TravelerJourneyGroundWindow.as": "11f737bf33fbe27801373de491d13b4a43f72000e03178965b6678d0135d0f0e",
+    "PlannerJourneyGroundWindow.as.inc": "52282c9144a281cf98c83e3020348b64888f7c760018c56a372e21d3ec5f1ed7",
+    "compose.py": "73f079f4421918cf16784c05c8235edf6fba52649e8b45c3646480ad51dfc23e",
+    "test-window.py": "531bfa7442edea18bb19dfda56bbe7dac112fbee14480ef7eacab09d9efdcb35",
+    "README.md": "b240dfa2dfb3d45636112b3e0b934a1de055f050f7fcc04bc39b1ebb87f0b538"
+  },
+  "checks": {
+    "pipeline": {
+      "command": "python3 mod-development/native-ui-probe/candidates/journey-ground-window-v1/test-window.py --mutations",
+      "casesPassed": 22,
+      "mutantsKilled": 13,
+      "output": "/tmp/witcher-audit/journey-ground-window-20261009-86e578ae49cd449491ab1a1163d755e2/checks/window-tests.log",
+      "nativeEngineIO": "mocked",
+      "ASAndWSExecution": "syntax-lowered source; not AVM2 or native WS runtime"
+    },
+    "asCompilation": {
+      "command": "java -cp /tmp/witcher-audit/ffdec/ffdec.jar:/tmp/witcher-audit/itinerary-core CompileItinerary mod-development/native-ui-probe/candidates/journey-ground-window-v1/TravelerJourneyGroundWindow.as /tmp/TravelerJourneyGroundWindow-v1-final.abc",
+      "classes": 1,
+      "methodBodies": 15,
+      "bytes": 5761,
+      "output": "/tmp/TravelerJourneyGroundWindow-v1-final.abc",
+      "sha256": "132df75f3dda851f8124f97a2a144048fa4cb304cde3078d85ebaa5b79a1b232"
+    },
+    "composition": {
+      "manifest": "/tmp/traveler-journey-ground-window-review-v4/manifest.json",
+      "base": "/tmp/witcher-audit/ground-selected-origin-v3/MapMenu.as",
+      "baseIsCurrentInstalledSource": false,
+      "changedExistingMethods": [
+        "dfInit",
+        "dfDispose",
+        "jpReset"
+      ],
+      "otherExistingMethodsPreserved": true
+    },
+    "nativeApiInspection": {
+      "source": "/mnt/data/user/agent-state/the-traveler/native-route-proof-20261007/route-display-bridge-v1/sources/nativeFlashImports-flashScriptImports.ws",
+      "symbol": "SetMemberFlashNumber(memberName : string, value : float)"
+    },
+    "reviewRepair": {
+      "finding": "An older getter or receive callback could unconditionally reset a newer request created reentrantly by projection validation.",
+      "preFixRegressionFailures": 2,
+      "postFixRegressionsPassed": 2,
+      "newGuardRemovalMutantsKilled": 2,
+      "sourceFrozen": true,
+      "independentRerun": "approved by preview_context:22 cases and12 mutations at exact glue52282c9144a281cf98c83e3020348b64888f7c760018c56a372e21d3ec5f1ed7"
+    },
+    "nativeClockReceiver": {
+      "importedAPI": "/tmp/witcher-feasibility-current/ground-route-full-imports/scripts/engine/game.ws:79",
+      "fix": "Map event uses game.GetLocalTimeAsMilliseconds() after null check",
+      "rawUnqualifiedReceiverMutantRejected": true
+    },
+    "linuxIntegrationPreparation": {
+      "report": "/tmp/witcher-audit/journey-ground-window-20261009-86e578ae49cd449491ab1a1163d755e2/report.json",
+      "package": "/tmp/witcher-audit/journey-ground-window-20261009-86e578ae49cd449491ab1a1163d755e2",
+      "requestedMapSourceSHA256": "eaa880a486ab42720ea590f809928bb4a447cb7509a71224a8dcf1a71f4a75ef",
+      "fullMapAVM2Compiled": true,
+      "nativeSourceCount": 54,
+      "preservedInputSourceCount": 51,
+      "nativeAssetTagsPreserved": 852,
+      "existingSupportABCTagsPreserved": 5,
+      "existingNamedBodiesEquivalent": 5616,
+      "mapMethodsStructurallyChecked": 408,
+      "supportMethodsStructurallyChecked": 15,
+      "editorClosuresChecked": 2,
+      "freshWindowsObservationPerformed": false,
+      "liveBaselineNeedsReconciliation": true
+    }
+  },
+  "verification": {
+    "nativeWSCompiled": false,
+    "composedMapAVM2Compiled": true,
+    "nativeImported": false,
+    "installed": false,
+    "runtimeVerified": false,
+    "windowsAccessPerformed": false
+  },
+  "limits": [
+    "Requires accepted Selected-origin native corridor and active lookahead producer",
+    "At most five adjacent saved stops; subtotal only",
+    "Unknown duration and prerequisites; no optimized or global route",
+    "No automatic Known-objective routing",
+    "No new rendered journey controls",
+    "Not a standalone install bundle"
+  ]
+}

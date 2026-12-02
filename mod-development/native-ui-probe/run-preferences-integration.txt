@@ -1,0 +1,53 @@
+Per-playthrough settings candidate — native trial pending
+
+Entry: open native map, open Planner list, then click its native Run settings
+label button. It has no keyboard or controller shortcut. It is unavailable in Details/move/discard mode.
+Groups: Goals, Travel, Waiting. Choose a group with Enter/A or a mouse click.
+Four rows at a time; Up/Down or wheel selects, Left/Right changes, Enter/A or
+a row click cycles. Click the Apply label button to submit once.
+ESC/B returns to the group list, then closes/discards the draft. Successful
+Apply requires an explicit Edit/fresh Read before another mutation.
+
+Eleven values are stored in the existing owned checkpoint preferences; this
+UI does not call SaveGame or claim disk durability. Native policy can already
+read respectLevels, levelMargin, informationScope and includeRevealedLocations.
+Travel, meditation, automatic ordering and destination preservation remain
+preferences for unsupported later routing. Actual selected manual membership
+and order are unchanged by the settings draft and Apply.
+
+Protocol: an explicit read/apply is dispatched on a later owned ENTER_FRAME.
+Read/Apply receive callbacks never call native events. Apply has seven primitive
+arguments, exact fresh read nonce/owner/generation/load/revision and eleven
+canonical unsigned integers separated by '|'. Changed checkpoint/context,
+timeout, unknown write, invalid types or stale reply discard the local authority
+and show a failure. No automatic write replay or retry.
+
+Cold native acceptance after candidate import and native DB registration:
+1. Click Run settings once; structural receipts open -> read dispatch -> accepted must
+   match native request, owner/generation/load/revision. Confirm three groups.
+2. Inspect all eleven current values across all three modules and Goals page2.
+   Confirm unglyphed entry/Apply controls and native Escape/B back feedback.
+3. Stage margin/revealed changes, navigate modules, then Cancel. Reopen and
+   confirm values, checkpoint revision and Selected pair order are unchanged.
+4. Stage margin5->6, Apply once. Confirm native applied true/revision+1, UI says
+   applied to this playthrough, and Selected exact pair order stays unchanged.
+5. Close/reopen Settings to freshly read applied values. Run explicit policy
+   again and check values reflected; neither operation tracks another quest.
+6. Change checkpoint while an old draft is open; old Apply must fail stale CAS.
+7. Repeatedly click Apply/rapidly close/newopen during read: no repeated native write,
+   recursive Flash event warning, stale overwrite or foreign-owned settings.
+8. In Travel, select threshold mode at0: Apply hidden/rejected until positive.
+   Check Waiting/Travel/automatic-order help explicitly says navigation is not
+   available; no teleport/meditation/movement occurs from editing/applying.
+9. Native visual fit for Polish/English long text, footer, 420px row width,
+   device switch and mouse/focused keyboard inputs remain unverified here.
+   Controller entry/Apply reachability requires a native focus model; it is not
+   claimed by the current source-only click controls. Global C/F/N/X and map
+   triggers must retain stock behavior; W/S/E aliases are not intercepted.
+10. Ordinary Save/Load durability is not part of this UI-only acceptance;
+    save trials require the copied-runtime isolation/persistence acceptance.
+
+Source-only checks: test-run-preferences-ui.py --mutations executes actual AS
+control flow and actual checkpoint/backend WitcherScript -> AS pipelines.
+Local FFDec compilation, owned emitted bytecode structural gate and unchanged
+native assets are separate receipts. None certifies native rendering by itself.

@@ -1,0 +1,16 @@
+{
+  "device": "work",
+  "kind": "preference",
+  "subject": "the-traveler:isolated-windows-graphics-minimum",
+  "text": "User requests minimum available graphics settings in isolated Traveler Windows verification after about3FPS. User is currently using PC; local work only, no automated input until released.",
+  "value": {
+    "platform": "Windows",
+    "target": "windows-pc",
+    "scope": "isolated Traveler verification",
+    "graphics": "minimum available",
+    "desktopAvailability": "in use"
+  },
+  "source": "Explicit user instructions, T3 f376a793-9ace-4eef-a4f9-d3bda59fff28,2026-10-11",
+  "tool": "redkit-desktop-runner",
+  "author": "Codex the-traveler verification"
+}

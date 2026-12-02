@@ -1,0 +1,170 @@
+{
+  "recordedAtUtc": "2026-10-08T00:01:24Z",
+  "status": "Corrected collector executed successfully in verification clone: six activated quests, eight revealed objectives, three milliseconds; broader fixtures and AS browser delivery remain unverified",
+  "receipt": "/mnt/data/user/agent-state/the-traveler/native-journal-catalogue-probe-20261008-v1/compile-evidence.json",
+  "compiler": {
+    "Name": "compile-journal-catalogue-probe-v1",
+    "Executable": "C:\\WitcherMod\\verification\\g0-isolated\\toolkit\\bin\\x64_RedKit\\wcc_lite.exe",
+    "GameLaunchRequested": false,
+    "ProcessId": 18472,
+    "StartedUtc": "2026-10-07T23:38:16.6599957Z",
+    "Status": "exited",
+    "ExitCode": 0,
+    "Arguments": "compilescripts C:\\WitcherMod\\verification\\g0-isolated\\depot\\scripts -patch=C:\\WitcherMod\\verification\\journal-catalogue-probe-20261008-v1\\source -out=C:\\WitcherMod\\verification\\journal-catalogue-probe-20261008-v1\\outputs\\v1\\ -agreetoterms -noninteractivecrash -uncookDir C:\\WitcherMod\\verification\\g0-isolated\\depot\\ -workspaceDir C:\\WitcherMod\\verification\\journal-catalogue-probe-20261008-v1\\workspace\\"
+  },
+  "sourceHashes": {
+    "mod-development/native-ui-probe/source/planner_journal_catalogue.ws": "5bcae8dd17998538307597240ec393248b6618ca12c89042bf1b51f34628ca89",
+    "mod-development/verification/probes/traveler_journal_catalogue_probe.ws": "45af722a5e5c635034b83ad017d05a3a0f2f4a0792a61780284de6118a4a483c",
+    "mod-development/native-ui-probe/test-journal-catalogue.py": "75a0be396a2fd16c9ef0716f4d9c2e02f2e30cc18fc0376dbbc6c136106f0f01"
+  },
+  "artifact": {
+    "blobBytes": 8872,
+    "blobSHA256": "f0d274cafa40a28aa5771f8606f28c3bc71beb994106dc3b88e965c7a77dc1e9",
+    "symbols": {
+      "traveler_probe_journal_catalogue": true,
+      "traveler_journal_catalogue_find_map": true,
+      "OnPlannerRequestJournalCatalogue": true,
+      "TravelerCatalogueReceiptContext": true,
+      "TRAVELER_JOURNAL|request=": true
+    }
+  },
+  "diagnostics": {
+    "scriptErrors": 0,
+    "bootstrapErrors": 26,
+    "metadataAsserts": 5,
+    "note": "The receipt retains these diagnostics. Exit code 0, produced blob and required symbols establish isolated compilation; they do not certify runtime behavior or classify every diagnostic as benign."
+  },
+  "checks": {
+    "collector": 45,
+    "probe": 4,
+    "mutations": 5
+  },
+  "directEventInvocationAcceptedByOfficialCompiler": true,
+  "runtimeLoaded": true,
+  "deployed": false,
+  "runtimeVerified": true,
+  "lifecycleAccepted": false,
+  "firstReadOnlyTrial": {
+    "command": "traveler_probe_journal_catalogue(101)",
+    "requirements": [
+      "Candidate scripts loaded through the existing isolated verification workflow",
+      "Current game/player session and an already-open native map",
+      "Fresh positive request number; preserve a bounded native receipt"
+    ],
+    "expected": "TRAVELER_JOURNAL receipt reports correlated request/context, complete or rejected source scope and native quest/objective counts. Probe does not open the map, change tracking or write saves.",
+    "transportLimit": "Direct WS event invocation proves collector execution only. It does not prove AS3 subscription, receive/lifetime guards or runtime itinerary reconciliation."
+  },
+  "remainingGates": [
+    "Validate larger/different native fixtures, untracked/status/old-load changes and latency; cycle07 proves only its six-quest/eight-objective read",
+    "Validate complete or failed publication and absent-objective handling against earlier loaded saves without creating gameplay progress",
+    "Wire owned native request/load/menu generation to TravelerJournalSession and reject delayed responses across close/reopen/load",
+    "Prove native AS3 execution and preserve accepted map appearance/input behavior",
+    "Derive durable playthrough identity and verify persistence separately; diagnostic context is not a save/run identifier",
+    "Complete repeated automation lifecycle acceptance with baseline save/project hashes and personal editor configuration restoration"
+  ],
+  "continuationOrder": [
+    {
+      "order": 1,
+      "work": "Finish guarded clone fixture loading, native readiness and normal close/resume; compare protected saves/project/configuration.",
+      "gate": "Owned lifecycle receipts, observed ready state, clean process exit and protected-file comparisons. Local tests or screenshots alone do not accept the full lifecycle.",
+      "owner": "Root and lifecycle agent"
+    },
+    {
+      "order": 2,
+      "work": "Expand the successful isolated collector trial, then exercise AS browser ownership/delivery in the verification clone",
+      "gate": "Actual execution, counts/status/identity coherence and latency; no tracking/progress/save writes.",
+      "owner": "Root"
+    },
+    {
+      "order": 3,
+      "work": "Exercise complete collector-to-selected-catalogue reconciliation on Linux and prepare native ownership/load/menu-generation wiring privately.",
+      "gate": "Retained manual membership, explicit extra/unrevealed/failed states and stale/partial response rejection; selected catalogue remains bounded to 64.",
+      "owner": "Offline implementation"
+    },
+    {
+      "order": 4,
+      "work": "Prepare and compile a private native UI candidate preserving accepted compact entry and formatter methods.",
+      "gate": "Existing assets/methods unchanged outside intended wiring; separate native VM/input/completion/older-load acceptance before promoting.",
+      "owner": "Native UI implementation"
+    },
+    {
+      "order": 5,
+      "work": "Continue run identity/storage capability evidence and verified authored dependency mapping.",
+      "gate": "Durable identity, older-save isolation and confirmed dependency semantics. Unknown content remains explicit; no inferred child-order graph.",
+      "owner": "Isolated capability work"
+    }
+  ],
+  "excludedAcceptanceClaims": [
+    "Full-world or ground-floor-safe routing",
+    "Full authored mission/dependency/choice/cutoff catalogue",
+    "Save creation/archive/restore correctness",
+    "Complete autonomous cold/warm lifecycle acceptance",
+    "Promotion to original project/normal game or native AS browser, focus and itinerary integration"
+  ],
+  "planScope": "Full accepted native feature plan remains in scope. This sequence orders evidence and implementation; it does not promise the entire feature set overnight.",
+  "workWindow": {
+    "requestedUntilLocal": "2026-10-08T10:00:00+02:00",
+    "requestedUntilUtc": "2026-10-08T08:00:00Z",
+    "timezone": "Europe/Warsaw",
+    "source": "Current user authorization relayed by root; root owns unattended scheduling"
+  },
+  "updatedAtUtc": "2026-10-08T01:07:43Z",
+  "runtimeVerificationScope": "Read-only collector event and bounded native receipt in cycle07 fixture only; no AS3 subscriber/rendering, focus, persistence, itinerary or full-game-scale acceptance",
+  "verificationCloneDeployed": true,
+  "deployedMeaning": "No promotion to original project or normal game; verification-clone scripts were loaded for this trial",
+  "nativeTrial": {
+    "cycle": "07",
+    "observedAtUtc": "2026-10-08T01:05:46Z",
+    "receipt": "/mnt/data/user/agent-state/the-traveler/windows-resume-20261008/cycle-07/catalogue-native-receipt.log",
+    "receiptSHA256": "e73ff36a85d53ebad0451872e5c6a8f33fa0ceafc5faa190080bab61cacacf06",
+    "command": "traveler_probe_journal_catalogue(702)",
+    "requestId": 702,
+    "context": "native-probe:702",
+    "result": "ok",
+    "quests": 6,
+    "objectives": 8,
+    "visited": 104,
+    "localMilliseconds": 3,
+    "canonicalCollectorSourceSHA256": "23efaa3237430a9e49809d234cdd6ef306085e3185921866eb249a2d34706dcd",
+    "scope": "activated_quests_revealed_objectives",
+    "dependencyCoverage": "unknown",
+    "limitations": [
+      "Single native fixture and invocation; not a full-game-scale performance result",
+      "Receipt proves collector execution/publication; AS3 reception/rendering and focus remain separate",
+      "No detected durable save/playthrough identity, itinerary integration or persistence acceptance"
+    ],
+    "nativeAssertionCaveat": {
+      "report": "/mnt/data/user/agent-state/the-traveler/localization-cache-cycle07-20261008/evidence.json",
+      "cacheAssertion": "localizationCache.cpp:168 m_usedCacheSize <= MAX_CACHE_SIZE",
+      "beforeProbe": 1932,
+      "immediatelyBeforeReceipt": 3,
+      "afterReceiptCaptured": 1,
+      "status": "Preexisting in fixture-loading logs; additional probe-correlated occurrences need isolation. Receipt ok is not error-free native acceptance."
+    }
+  },
+  "correctedFailure": {
+    "cycle": "06",
+    "requestId": 602,
+    "receipt": "/mnt/data/user/agent-state/the-traveler/windows-resume-20261008/cycle-06/catalogue-native-receipt.log",
+    "cause": "Our ASCII identifier grammar rejected a valid native script tag containing spaces and an apostrophe",
+    "observedTagLength": 72,
+    "observedTagPrefix": "STORY - Chapter 1 - Ciri's footsteps",
+    "nativeGuidRoundtrip": true,
+    "notEvidenceOfMissingTag": true,
+    "fix": "Keep opaque full native strings; bounds of 1024 units per tag and 262144 total emitted qualified ID units; retain exact native GetEntryByTag GUID roundtrip and duplicate checks",
+    "sessionOnlyRegistry": "Separate private fallback; not promoted or deployed because the observed native tag exists"
+  },
+  "latestCompilation": {
+    "receipt": "/mnt/data/user/agent-state/the-traveler/journal-upfront-diagnostics-20261008-v1/compile-evidence.json",
+    "officialCompilerExitCode": 0,
+    "scriptErrors": 0,
+    "patchNodes": 6179,
+    "blobBytes": 24474,
+    "collectorCases": 53,
+    "probeCases": 4,
+    "collectorMutations": 7,
+    "detailOwnerCases": 44,
+    "detailOwnerMutations": 11,
+    "diagnostics": "Bounded correlated native owner/detail structural receipts, without raw tags/titles/prose; compiled and independently reviewed, not yet native-browser acceptance"
+  }
+}

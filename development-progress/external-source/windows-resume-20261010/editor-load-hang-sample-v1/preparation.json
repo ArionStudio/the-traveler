@@ -1,0 +1,16 @@
+{
+  "preparedOnly": true,
+  "remoteExecuted": false,
+  "pid": 2448,
+  "expectedStartUtc": "2026-10-10T12:47:28.2947636Z",
+  "samples": 2,
+  "threadsPerSample": 3,
+  "separation": "3000ms after completion of preceding sample",
+  "budget": "15s cooperative checkpoints, native API calls not forcibly interrupted",
+  "contextSourceUnchanged": true,
+  "files": {
+    "OwnedThreadContext.cs": "51b5bd713345384a49883d48fee90d1db3208cbc2da12984cadc3982f70a7872",
+    "sample.ps1": "40726d636073d208e6f26da48b48158c3be3ff22766e39743b613031858b8980"
+  },
+  "selection": "earliest-created thread plus two other highest cumulative CPU threads; earliest is a main-thread candidate, not proven main"
+}

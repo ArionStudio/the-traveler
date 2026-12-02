@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "status": "approved-bounded-local-source-artifact",
+  "package": "/tmp/witcher-audit/route-library-identities-20261009-v2",
+  "packageManifestSHA256": "8266cd11d050b38eb0424479f0de9bd01572b0fba5a2f14dfedd080ccc9e70e3",
+  "pinsVerified": 134,
+  "nativeSources": 55,
+  "reviewedNativeSubstitution": "planner_checkpoint_library.ws",
+  "other54NativeSourcesByteExact": true,
+  "routeMapAndSWFByteExact": true,
+  "presetRegistrationAndWSByteExact": true,
+  "nativeSourceSHA256": "0287e5504469d1ad4619d306127ace951385ca2a2d86746c8b7bae0368711e6f",
+  "menuSourceSHA256": "0f2191a18c278f7c335dc86ced7c0a71fa880509e6a3455d1e66b03236f798fd",
+  "menuSWFSHA256": "3c63d05cabb5d2b8ce07b9e827a46ea30f3b23b53c072997d7dc9a12fdc44459",
+  "sourceChecks": {
+    "nativeCases": 19,
+    "nativeMutants": 7,
+    "UICases": 10,
+    "actualNativeTextEditApplyFilterPipeline": 1,
+    "UIMutants": 7
+  },
+  "artifactChecks": {
+    "exactDebugNormalizationReproduced": true,
+    "restoredDebugAnnotations": 202,
+    "nonDebugChangesAllowed": false,
+    "negativeEmittedFixturesRejected": 2,
+    "methods": 211,
+    "instructions": 17987,
+    "structuralFailures": 0,
+    "sameMenuMethodsRecursivelyEquivalent": 187,
+    "otherNativeBodiesEquivalent": 4525,
+    "nativeAssetsByteExact": 1003
+  },
+  "localization": {
+    "baselineSHA256": "47bae857a4ba950e15f3aa23e5e3d7a7247fe7fbf7127c25102a70bfd142267c",
+    "candidateSHA256": "d88a3ec94675d9b1a0ab81d3420f2f6a9479acdce4047b286412fdda146f75dd",
+    "allPriorRowsAnd18LanguageRowsPreserved": true,
+    "newKeys": 7,
+    "all17LanguageLookupsVerified": 119,
+    "integrityClean": true
+  },
+  "encoding": "Replacement library is raw UTF-8. Existing baseline overview is also raw UTF-8; other staged inputs are BOM-prefixed. Any official-stage normalization must pin its actual resulting bytes separately.",
+  "nativeCompileVerified": false,
+  "nativeImportVerified": false,
+  "nativeRuntimeVerified": false,
+  "diskDurabilityVerified": false,
+  "windowsOperations": false,
+  "remaining": [
+    "Official exact55 compile and actual imported menu ABC comparison.",
+    "Native run/branch filter/list controls, Unicode keyboard completion, config group discovery/cold durability.",
+    "Causal ancestry detection and branch plan cloning remain outside the explicit metadata grouping slice."
+  ]
+}

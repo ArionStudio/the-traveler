@@ -1,0 +1,91 @@
+{
+  "schemaVersion": 1,
+  "scope": "local REDkit scan-control research, no Windows actions",
+  "priorSuccessfulCopiedRuntimeLogs": [
+    {
+      "path": "/mnt/data/user/agent-state/the-traveler/completion-20261008/cold-session-123fc8a09e40434491888b82f0be572a/exit-evidence/editor.raw.log",
+      "sha256": "76ab437bbf3894fe1f92b28410d93679a71ee4c02d62814a94da449d2070d3e6",
+      "excerpts": [
+        "[2026.10.08 18:02:25][Info][Core] Reindexed 3162 classes in 2.859ms",
+        "[2026.10.08 18:02:41][Info][Core] Dependency cache loaded in 0.05s, 442210 entries, 1584450 deps",
+        "[2026.10.08 18:02:41][Info][Core] Depot will use dependency cache",
+        "[2026.10.08 18:02:48][Info][Core] Initializing depot took 6.2 sec"
+      ]
+    },
+    {
+      "path": "/mnt/data/user/agent-state/the-traveler/completion-20261008/cold-session-1415e1323ca8439db16531406cef2683/exit-evidence/editor.raw.log",
+      "sha256": "2bcb86949da020cf85cea0367308308f6ee4bbd459d1030b58ccc58a64a5d99e",
+      "excerpts": [
+        "[2026.10.08 22:04:18][Info][Core] Reindexed 3162 classes in 2.840ms",
+        "[2026.10.08 22:04:37][Info][Core] Dependency cache loaded in 0.05s, 442210 entries, 1584450 deps",
+        "[2026.10.08 22:04:37][Info][Core] Depot will use dependency cache",
+        "[2026.10.08 22:05:05][Info][Core] Initializing depot took 28.0 sec"
+      ]
+    }
+  ],
+  "currentStalledLogs": [
+    {
+      "path": "/mnt/data/user/agent-state/the-traveler/completion-20261008/cold-session-48d7ad5626e84b5da850db53f4a83df3/startup-hang/editor.log",
+      "sha256": "5539e07e6edbfdef9815535c2da0d0e7bbf8c102f961890355501ec2b551931b",
+      "lines": 374,
+      "classReindexLogged": false,
+      "dependencyCacheLoadLogged": false,
+      "depotInitCompleteLogged": false
+    },
+    {
+      "path": "/mnt/data/user/agent-state/the-traveler/completion-20261008/cold-session-912dc4bc59bd4935923dd42ecfd9f6dc/startup-hang/editor.log",
+      "sha256": "94618b3dcc933fffd9c867105026dc79c9dab3065083213396b5bd072e8d843a",
+      "lines": 374,
+      "classReindexLogged": false,
+      "dependencyCacheLoadLogged": false,
+      "depotInitCompleteLogged": false
+    }
+  ],
+  "nativeSymbolEvidence": {
+    "path": "/mnt/data/user/agent-state/the-traveler/completion-20261008/startup-hang-minidump-5176/editor.map.gz",
+    "symbol": "Config::cvUseDependencyCache",
+    "rva": "0xbf33c88",
+    "initializerRva": "0x5f1bbb8",
+    "object": "core:resourceLoading.obj",
+    "configKeyOrGroupConfirmed": false
+  },
+  "supportedScanBypassFound": false,
+  "officialReferences": [
+    {
+      "url": "https://cdprojektred.atlassian.net/wiki/spaces/W3REDkit/pages/39190599/Virtual+depot+and+source+control",
+      "finding": "Virtual depot merges workspace, uncooked data and supplied r4data; no documented bypass in this page."
+    },
+    {
+      "url": "https://cdprojektred.atlassian.net/wiki/spaces/W3REDkit/pages/12058625/Changelog",
+      "finding": "r4data cannot be selected as uncook depot; rescanning updates asset membership; no startup bypass in examined changelog."
+    }
+  ],
+  "conclusions": [
+    "Same copied-runtime path previously initialized logged depot in6.2 and28.0 seconds, so depth alone is insufficient to explain current observed scan slowdown.",
+    "Symbol existence does not establish an INI name, supported launch switch or changed default.",
+    "No script/config/API-backed skip-scan control was found in cached files or examined official pages.",
+    "Absence of later log markers does not establish execution order; native logging may buffer during asset enumeration. The earlier before-cache stage inference is withdrawn."
+  ],
+  "nextBoundedEvidence": [
+    "Inspect current exact native scan caller/config reads or extract full editor configuration/command strings, without altering live settings.",
+    "If root chooses an isolation run, compare current exact source/metadata and profile settings against the successful copied-runtime baseline; preserve current editor observation and avoid unsupported flags."
+  ],
+  "runtimeCauseEstablished": false,
+  "codeChanged": false,
+  "windowsContacted": false,
+  "matchedBinaryControls": {
+    "UseDependencyCache": {
+      "group": "ResourceLoading",
+      "default": true,
+      "initializerRva": "0x37f5c0"
+    },
+    "MaxDependencyCacheFiles": {
+      "group": "Depot",
+      "default": 550000,
+      "initializerRva": "0x3968f0"
+    },
+    "dependencyCachePath": "depot root + dep.cache + .editor when native editor flag enabled",
+    "scanBypassVerified": false,
+    "noskipscanString": "SQLite sqlite_stat1 optimizer syntax, not an editor argument"
+  }
+}

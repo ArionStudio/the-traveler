@@ -1,0 +1,32 @@
+{
+  "schemaVersion": 1,
+  "kind": "two_file_owned_copied_runtime_library_registration",
+  "operationId": "b7a23ec477b74c1a8029f46f566db396",
+  "remoteRoot": "C:/WitcherMod/verification/checkpoint-library-registration-native-b7a23ec477b74c1a8029f46f566db396",
+  "runtimeRoot": "C:/WitcherMod/verification/desktop-runner-v1/runtime/568ae3db125749a98cd6387147e5eaf9",
+  "files": [
+    {
+      "source": "C:/WitcherMod/verification/checkpoint-library-registration-native-b7a23ec477b74c1a8029f46f566db396/the_traveler_library.ini",
+      "destination": "C:/WitcherMod/verification/desktop-runner-v1/runtime/568ae3db125749a98cd6387147e5eaf9/bin/config/base/the_traveler_library.ini",
+      "sha256": "9e2d8ac58554f661c83206cd71eb6d66191c4eaba88cd29b9029ec69e3c9d65a",
+      "bytes": 2169
+    },
+    {
+      "source": "C:/WitcherMod/verification/checkpoint-library-registration-native-b7a23ec477b74c1a8029f46f566db396/the_traveler_library.xml",
+      "destination": "C:/WitcherMod/verification/desktop-runner-v1/runtime/568ae3db125749a98cd6387147e5eaf9/bin/config/r4game/user_config_matrix/pc/the_traveler_library.xml",
+      "sha256": "86d64419aeabca047d079d970680c83660045a3ab53b1feab7854a1d8c9c106f",
+      "bytes": 269
+    }
+  ],
+  "hashes": {
+    "the_traveler_library.ini": "9e2d8ac58554f661c83206cd71eb6d66191c4eaba88cd29b9029ec69e3c9d65a",
+    "the_traveler_library.xml": "86d64419aeabca047d079d970680c83660045a3ab53b1feab7854a1d8c9c106f",
+    "install-registration.ps1": "c1ff739b163895ea4b8845a7250a552d7caf38170bdf09ff75c519ba3f22d0e4"
+  },
+  "nativeExecuted": false,
+  "personalIntegrityCollectorIncluded": false,
+  "requiresParentPersonalIntegrityBeforeAfter": true,
+  "nativeGroupRegistered": false,
+  "registryDiskDurabilityVerified": false,
+  "noReplay": true
+}

@@ -1,0 +1,39 @@
+{
+  "logPath": "C:/Program Files (x86)/Steam/steamapps/common/The Witcher 3 REDkit/bin/editor.log",
+  "logBytes": 14445466,
+  "samePayloadBytes": true,
+  "comparisons": [
+    {
+      "method": "read",
+      "bytes": 262144,
+      "sha256": "0304bbf0719efecf7b4645f0cd863de016e05f9f3232d15b9a89c153af178ea1",
+      "elapsedSeconds": 0.6481
+    },
+    {
+      "method": "readv",
+      "bytes": 262144,
+      "sha256": "0304bbf0719efecf7b4645f0cd863de016e05f9f3232d15b9a89c153af178ea1",
+      "elapsedSeconds": 0.2632
+    },
+    {
+      "method": "read",
+      "bytes": 262144,
+      "sha256": "0304bbf0719efecf7b4645f0cd863de016e05f9f3232d15b9a89c153af178ea1",
+      "elapsedSeconds": 0.5981
+    },
+    {
+      "method": "readv",
+      "bytes": 262144,
+      "sha256": "0304bbf0719efecf7b4645f0cd863de016e05f9f3232d15b9a89c153af178ea1",
+      "elapsedSeconds": 0.2726
+    }
+  ],
+  "fullGuardedRead": {
+    "elapsedSeconds": 0.5509327129693702,
+    "acceptedOffset": 262144,
+    "lineCount": 2081,
+    "generation": 1
+  },
+  "editorRunning": false,
+  "readOnly": true
+}

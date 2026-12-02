@@ -1,0 +1,120 @@
+{
+  "schemaVersion": 1,
+  "kind": "quest_focus_native_saves_combined_menu_and_database",
+  "baselineMenuSHA256": "8921cda4b2a9df44251c528cf3ca117a04b8080bfe16dace520a639e96c1d3e5",
+  "candidateMenuSHA256": "84dced395b28fa30efbc279b1f780396dad8e592b6e4b40bd4d9428ec010b83e",
+  "sourceSHA256": "e11c35af8dfb06cd9a548b9114240e7cd8b3d66bf68a1546c4270e86785f626a",
+  "changedExistingMethods": [
+    "mgInit",
+    "mgCancel",
+    "lbReceive",
+    "handleRecievedLoadSlots",
+    "onSaveSlotSelected",
+    "onSaveScreenshotLoaded",
+    "onSetModioBorderVisibility",
+    "handleNavigateBack",
+    "handleInputNavigate"
+  ],
+  "sourceCases": 24,
+  "sourceMutants": 5,
+  "contractChecks": 4,
+  "emittedCases": 24,
+  "localization": {
+    "sourceSHA256": "7e41e6facb9296f14804a9f3569f55691c3bfeb2c901eb942c0e6be628a3b994",
+    "databaseSHA256": "44667335576d6f719566cc2e5a7b46580465e4e0950abe83defb6b082290a1ae",
+    "languages": {
+      "PL": 1,
+      "EN": 2,
+      "DE": 3,
+      "IT": 4,
+      "FR": 5,
+      "CZ": 6,
+      "ES": 7,
+      "ZH": 8,
+      "RU": 9,
+      "HU": 10,
+      "JP": 11,
+      "TR": 12,
+      "KR": 13,
+      "BR": 14,
+      "ESMX": 15,
+      "CN": 16,
+      "AR": 17
+    },
+    "keys": [
+      "all_types",
+      "any_note",
+      "controls",
+      "forced_checkpoint",
+      "has_note",
+      "no_note",
+      "unavailable_record"
+    ],
+    "newRows": 119,
+    "allOldRowsAndMultiplicityPreserved": true,
+    "latestNativeTextVerified": true
+  },
+  "debugNormalization": {
+    "restoredDebugAnnotations": 451,
+    "nonDebugOperandChangesAllowed": false
+  },
+  "sameMenuPreservation": {
+    "unmodifiedMenuMethodsRecursiveReferencesEquivalent": 237,
+    "addedOwnedNativeSaveMethods": 21,
+    "nativeRuntimeVerified": false
+  },
+  "structure": {
+    "schemaVersion": 1,
+    "valid": true,
+    "methodsChecked": 274,
+    "instructionsChecked": 28562,
+    "reachableInstructions": 28554,
+    "exceptionMethods": 2,
+    "exceptionHandlersSupported": true,
+    "exceptionEdgesConservative": true,
+    "typeVerification": false,
+    "nativeRuntimeVerified": false,
+    "failureCount": 0,
+    "failures": []
+  },
+  "assetsAndOtherNativeBodies": {
+    "nativeAssetTagsByteIdentical": 1003,
+    "unownedNativeBodiesByteIdentical": 4525,
+    "unownedNativeBodiesMethodReferencesEquivalent": 4525,
+    "structuralGate": {
+      "schemaVersion": 1,
+      "valid": true,
+      "methodsChecked": 269,
+      "instructionsChecked": 28422,
+      "reachableInstructions": 28414,
+      "exceptionMethods": 2,
+      "exceptionHandlersSupported": true,
+      "exceptionEdgesConservative": true,
+      "typeVerification": false,
+      "nativeRuntimeVerified": false,
+      "failureCount": 0,
+      "failures": []
+    }
+  },
+  "negativeArtifactsRejected": [
+    "opcode",
+    "max_stack"
+  ],
+  "preservedCurrent64Files": {},
+  "stockSaveModuleUnchanged": true,
+  "stockNativeLoadChecksUnchanged": true,
+  "nativeRuntimeVerified": false,
+  "nativeLayoutVerified": false,
+  "saveByteIdentityVerified": false,
+  "sortOrder": "native_list_order_preserved_no_timestamp_proof",
+  "beforeDecisionSupported": false,
+  "choicePreviewSupported": false,
+  "WindowsOperationsPerformed": false,
+  "deployedFilesChanged": false,
+  "focusBaseline": "/tmp/witcher-audit/quest-focus64-linux-20261010-v4",
+  "focusBaselineManifestSHA256": "45b7da7a7398717cd918fa59247fd60e44a481528857c1dbdd5beae7ce0e2649",
+  "onboardingSourceAndEmittedCases": 23,
+  "settingsSourceAndEmittedCases": 25,
+  "presetParserSourceAndEmittedCases": 1,
+  "nativeAndMapIncluded": false
+}

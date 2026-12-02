@@ -1,0 +1,11 @@
+{
+  "device": "work",
+  "kind": "knowledge",
+  "subject": "redkit:verification-window-layout",
+  "text": "testWindowLayout restores the foreground verification editor to bounded1600x1000 on the current monitor. Reactivate EditorViewport through gamefocus after resize. Finish input sequences before worker updates. Native screenshot/readback verified2026-10-09.",
+  "source": "Owned PID28176 native window readback and screenshots in cold-session5110891dd6714fa69814553eb7959c09",
+  "tool": "redkit",
+  "ttl": 2592000,
+  "persistenceFailure": "devicectl memory record: NoneType object is not subscriptable",
+  "retryPending": true
+}

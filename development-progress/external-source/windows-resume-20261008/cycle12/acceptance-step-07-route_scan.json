@@ -1,0 +1,35 @@
+{
+  "index": 7,
+  "name": "route_scan",
+  "state": "visual_pending",
+  "identity": {
+    "pid": 23084,
+    "startedUtc": "2026-10-08T03:49:29.5911105Z",
+    "hwnd": 661212
+  },
+  "proofId": "de407d39c0904412aa8b154d0d1b2288",
+  "inputIds": [
+    "ae6cdf11ed3c4b6ea09c5e447a13e0e9",
+    "a7c41dd63d2e4a4fbcdd50e98b133209"
+  ],
+  "native": {
+    "token": 1,
+    "generation": 2,
+    "status": "ok",
+    "pointCount": 8,
+    "nativeDrawCommandsIssued": true,
+    "routeVisibleVerified": false,
+    "groundVerified": false
+  },
+  "capture": {
+    "file": "/mnt/data/user/agent-state/the-traveler/windows-resume-20261008/cycle12/39d631af3c9642d3a125dcd8d38da076.png",
+    "captureMode": "visible-screen-region",
+    "targetPixelsVerified": false,
+    "visualStateVerified": false,
+    "visualPending": true
+  },
+  "captureSHA256": "970eba002d185260daf36c43903d22de223355e71328e04b682a3b096268eec7",
+  "expectedVisualState": "console",
+  "finishedUtc": "2026-10-08T03:55:55.267438Z",
+  "smokeVerified": false
+}

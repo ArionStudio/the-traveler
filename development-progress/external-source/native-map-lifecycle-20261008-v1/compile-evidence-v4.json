@@ -1,0 +1,39 @@
+{
+  "kind": "native-map-popup-classifier-v4-compile",
+  "officialCompilerExitCode": 0,
+  "sourceHashes": {
+    "mod-development/verification/desktop-runner/traveler_test_session.ws": "751ef910e25f7548d71d2db3aec4fc43ccc5bfae5bd98a7b1bf093dbe4fc258c",
+    "mod-development/verification/desktop-runner/traveler_test_map_lifecycle.ws": "372c9d860835493c0987cb3cf6b0b74e4589d3488d0354d9ef966bbfcc1e4a15"
+  },
+  "blob": {
+    "path": "/mnt/data/user/agent-state/the-traveler/native-map-lifecycle-20261008-v1/blob-v4.rsblob",
+    "sha256": "a9b9d5e827290c52602b8d03e8d563b5ec12a65f44ee8be4b246692114f137f9",
+    "bytes": 16202
+  },
+  "baseCodeNodes": 1366489,
+  "patchCodeNodes": 3665,
+  "patchCompileErrorCount": 0,
+  "missingScriptSourceAssertCount": 18,
+  "otherBootstrapErrorCount": 26,
+  "gameLaunchRequested": false,
+  "nativeRuntimeVerified": false,
+  "sourceChecksAtSnapshot": 49,
+  "proof": [
+    {
+      "path": "/mnt/data/user/agent-state/the-traveler/native-map-lifecycle-20261008-v1/compile-native-map-lifecycle-v4-receipt.json",
+      "sha256": "eaa190a7c42810d8455da2ec5f8df0a5b951c47ee831be8b61b7917bff0b9151",
+      "bytes": 735
+    },
+    {
+      "path": "/mnt/data/user/agent-state/the-traveler/native-map-lifecycle-20261008-v1/compile-native-map-lifecycle-v4-stdout.txt",
+      "sha256": "c91a6c163f72a13f0ab21d6c975a4c996fb4e93119934bc67a60e1c7b8155b46",
+      "bytes": 66808
+    },
+    {
+      "path": "/mnt/data/user/agent-state/the-traveler/native-map-lifecycle-20261008-v1/compile-native-map-lifecycle-v4-stderr.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    }
+  ],
+  "caveat": "Compilation accepted frozen372;18 missing-source assertions and bootstrap errors retained. Cycle13 native fixture tested earlier e212-v3; this version is not yet runtime-accepted."
+}

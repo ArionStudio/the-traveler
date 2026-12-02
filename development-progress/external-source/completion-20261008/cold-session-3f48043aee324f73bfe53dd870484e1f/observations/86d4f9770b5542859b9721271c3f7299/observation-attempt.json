@@ -1,0 +1,35 @@
+{
+  "exclusiveDesktop": true,
+  "launchReplayPermitted": false,
+  "notAfterUtc": "2026-10-09T08:00:00Z",
+  "owner": {
+    "executable": "C:/WitcherMod/verification/desktop-runner-v1/runtime/568ae3db125749a98cd6387147e5eaf9/bin/x64_RedKit/editor.exe",
+    "executableSHA256": "422cebbcefde36375908cdd78d097a4672ef26f28494b2f1dc09b66b7a72aa46",
+    "gameplayAuthorized": false,
+    "manifestSHA256": "0ecca3619fb591aaf1fdb333529c2ec0ded33bff46aa61fa52694508a9b05829",
+    "nativePathsVerified": false,
+    "operationId": "568ae3db125749a98cd6387147e5eaf9",
+    "phase": "launched_welcome_pending",
+    "pid": 28996,
+    "relaunchAttemptId": "3f48043aee324f73bfe53dd870484e1f",
+    "requestId": "a94f9181d306473491fa343b7e84e104",
+    "saveTrialAuthorized": false,
+    "schemaVersion": 1,
+    "startedUtc": "2026-10-09T07:39:01.7268083Z",
+    "welcomeObserved": false
+  },
+  "personalSnapshot": {
+    "actualCachedBytesVerified": true,
+    "fileCount": 89,
+    "historicalSnapshot": true,
+    "liveComparisonRequired": true,
+    "path": "/mnt/data/user/agent-state/the-traveler/completion-20261008/personal-save-snapshot-after-cloud/save-snapshot-before-launch.json",
+    "schemaVersion": 1,
+    "sha256": "08f24d0940919777624bb112b93df5c313290582bb91c10b1a09af5e30db3f55",
+    "totalBytes": 36953646,
+    "windowsWritesPerformed": false
+  },
+  "phase": "reserved",
+  "schemaVersion": 1,
+  "specSHA256": "7bad85ab3c48a812747ae0ec92af9efad3f12dc45851baf96f202f5f96602f8f"
+}

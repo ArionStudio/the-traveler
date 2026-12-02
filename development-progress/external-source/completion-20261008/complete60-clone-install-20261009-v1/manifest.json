@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "files": [
+    {
+      "path": "workspace/scripts/local/witcherplanner/planner_run_preferences_copy.ws",
+      "source": "/tmp/witcher-audit/run-preferences-copy60-20261009-v6/source/planner_run_preferences_copy.ws",
+      "sourceSHA256": "b9f1c6e3fdaffa33d5339e15eb5d48dd918127b8fbea5310e03c183d4efcd253",
+      "utf8BOM": true,
+      "expectNew": true,
+      "expectedBeforeSHA256": null
+    },
+    {
+      "path": "workspace/scripts/local/travelerprobes/traveler_isolated_persistence.ws",
+      "source": "/tmp/witcher-audit/run-preferences-copy60-20261009-v6/source/traveler_isolated_persistence.ws",
+      "sourceSHA256": "eacf4f7155df5d6ebc89b221b49a072234585d09a43de75c9c17ce7d4fbed41d",
+      "utf8BOM": true,
+      "expectNew": false,
+      "expectedBeforeSHA256": "d6d8ad93f0a42164147819f01567899d62b1224cc39ae0ae07a09751069cec44"
+    },
+    {
+      "path": "workspace/scripts/local/travelerprobes/traveler_registry_status.ws",
+      "source": "/tmp/witcher-audit/run-preferences-copy60-20261009-v6/source/traveler_registry_status.ws",
+      "sourceSHA256": "28f2d308b4d3b99348ba2333503b6f4152fe0a4029808881bcfc9d16346143de",
+      "utf8BOM": true,
+      "expectNew": false,
+      "expectedBeforeSHA256": "0ede69c21c0ee1e3dd4c3ac5ccb531a739cbcdeb6bf1f5fd61f1ae0e6ae82c55"
+    },
+    {
+      "path": "workspace/gameplay/gui_new/swf/worldmap/panel_worldmap.redswf",
+      "source": "/tmp/witcher-audit/run-preferences-copy60-20261009-v5/official-import/worldmap/panel_worldmap.redswf",
+      "sourceSHA256": "9903b6c4de26affb0e86f0ca5156d40a20772c5113e565c672ebc879d3db894b",
+      "utf8BOM": false,
+      "expectNew": false,
+      "expectedBeforeSHA256": "57fb7b57f76cdc8ccf6900803401e6034eec17385786b1f8d189df6af8a91896"
+    },
+    {
+      "path": "workspace/gameplay/gui_new/swf/mainmenu/panel_ingamemenu.redswf",
+      "source": "/tmp/witcher-audit/run-preferences-copy60-20261009-v5/official-import/ingamemenu/panel_ingamemenu.redswf",
+      "sourceSHA256": "445ed184c5e2e400a37ae78872917fbd22f5ecfefc0120793345085d5fea74df",
+      "utf8BOM": false,
+      "expectNew": false,
+      "expectedBeforeSHA256": "bb23cc8b97507e19f74d9cf5100174ad22e7b6b7ac81307fbbb23898f9999ea9"
+    },
+    {
+      "path": "LocalEditorStringDataBaseW3_UTF8_mod.db",
+      "source": "/tmp/witcher-audit/run-preferences-copy60-20261009-v6/LocalEditorStringDataBaseW3_UTF8_mod.db",
+      "sourceSHA256": "189c53bf9997a5375d798a87a00397b014237441b2573289956881ac63c02cf2",
+      "utf8BOM": false,
+      "expectNew": false,
+      "expectedBeforeSHA256": "9dc3e2cf38eef3e0aebe7f2feb72201ad3e903a9a2461a4888ce5de32cb22047"
+    }
+  ]
+}

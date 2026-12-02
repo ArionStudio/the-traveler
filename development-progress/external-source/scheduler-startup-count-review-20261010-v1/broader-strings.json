@@ -1,0 +1,2362 @@
+[
+  {
+    "rva": "0x4c8f900",
+    "text": "Unable to determine resource class from extension '%s'. Avaiable extensions:"
+  },
+  {
+    "rva": "0x4ca5200",
+    "text": "Unable to determine resource class from extension '%s'. Avaiable extensions:"
+  },
+  {
+    "rva": "0x4ce2d88",
+    "text": "   logicalProcessorIndex: %d"
+  },
+  {
+    "rva": "0x4ce30f0",
+    "text": "Thread config index out of range"
+  },
+  {
+    "rva": "0x4ce3180",
+    "text": " Trying to set reserved dispatcher thread id that is already reserved"
+  },
+  {
+    "rva": "0x4ce32b8",
+    "text": "Thread name cannot be NULL."
+  },
+  {
+    "rva": "0x4ce32d8",
+    "text": "threadName"
+  },
+  {
+    "rva": "0x4ce3328",
+    "text": "Thread name is larger than common OS supported size"
+  },
+  {
+    "rva": "0x4ce3598",
+    "text": "Thread affinity mask index out of range"
+  },
+  {
+    "rva": "0x4ce8f58",
+    "text": "SetThreadDescription"
+  },
+  {
+    "rva": "0x4ce8f80",
+    "text": "MainThread"
+  },
+  {
+    "rva": "0x4ce9018",
+    "text": "Suspending current thread is not allowed!"
+  },
+  {
+    "rva": "0x4ce9048",
+    "text": "dwThreadId != GetCurrentThreadId()"
+  },
+  {
+    "rva": "0x4ce90f8",
+    "text": "Missing thread context"
+  },
+  {
+    "rva": "0x4ce9168",
+    "text": "Thread already created!"
+  },
+  {
+    "rva": "0x4ce91d8",
+    "text": "No thread context specified"
+  },
+  {
+    "rva": "0x4ce9248",
+    "text": "Failed to create thread"
+  },
+  {
+    "rva": "0x4ce9260",
+    "text": "m_thread"
+  },
+  {
+    "rva": "0x4ce94b8",
+    "text": "Failed to wait for thread"
+  },
+  {
+    "rva": "0x4ce9b88",
+    "text": "SetThreadDescription"
+  },
+  {
+    "rva": "0x4ce9bc0",
+    "text": "GetLogicalProcessorInformation"
+  },
+  {
+    "rva": "0x4cedcf0",
+    "text": "LocklessSlabAllocator need access to ThreadMonitor."
+  },
+  {
+    "rva": "0x4cedd30",
+    "text": "LocklessSlabAllocator need access to ThreadMonitor."
+  },
+  {
+    "rva": "0x4cee018",
+    "text": "No more space for Thread in LocklessSlabAllocator."
+  },
+  {
+    "rva": "0x4cee050",
+    "text": "Unknown Thread"
+  },
+  {
+    "rva": "0x4cee060",
+    "text": "Given thread name is invalid"
+  },
+  {
+    "rva": "0x4cee088",
+    "text": "Unknown Thread"
+  },
+  {
+    "rva": "0x4cee8d0",
+    "text": "RegisterPool can only be called on the main thread"
+  },
+  {
+    "rva": "0x4ceeef8",
+    "text": "Memory: Thread Cache Informations"
+  },
+  {
+    "rva": "0x4ceef30",
+    "text": "Memory: Thread Cache Informations"
+  },
+  {
+    "rva": "0x4cef118",
+    "text": "Thread Name"
+  },
+  {
+    "rva": "0x4cef128",
+    "text": "Thread ID"
+  },
+  {
+    "rva": "0x4cf3a78",
+    "text": "ThreadMonitor do not have any slot available for new Observer."
+  },
+  {
+    "rva": "0x4cf4330",
+    "text": "ThreadID"
+  },
+  {
+    "rva": "0x4cfa390",
+    "text": "Failed to register allocator metrics processor. Not enough space"
+  },
+  {
+    "rva": "0x4d12e90",
+    "text": "CallEvent can only be called from Main Thread."
+  },
+  {
+    "rva": "0x4dbf0f0",
+    "text": "SIsMainThread()"
+  },
+  {
+    "rva": "0x4ddad60",
+    "text": "Distance at which the road is sampled to determine road heading"
+  },
+  {
+    "rva": "0x4e0e388",
+    "text": "Ticket system removal outside of main thread!"
+  },
+  {
+    "rva": "0x4e0e4b8",
+    "text": "Ticket system removal outside of main thread!"
+  },
+  {
+    "rva": "0x4e354c0",
+    "text": "Thread Started"
+  },
+  {
+    "rva": "0x4e355b8",
+    "text": "m_threadWaker.IsBound()"
+  },
+  {
+    "rva": "0x4e4a750",
+    "text": "parallelizeFetchResults"
+  },
+  {
+    "rva": "0x4e4caa0",
+    "text": "Usage error: Calling Release() from a different thread than Acquired()"
+  },
+  {
+    "rva": "0x4ea0560",
+    "text": "DLC Manager can only be called from main thread"
+  },
+  {
+    "rva": "0x4ea0770",
+    "text": "DLC Manager can only be called from main thread"
+  },
+  {
+    "rva": "0x4ea07e8",
+    "text": "DLC Manager can only be called from main thread"
+  },
+  {
+    "rva": "0x4ea0860",
+    "text": "DLC Manager can only be called from main thread"
+  },
+  {
+    "rva": "0x4ea0908",
+    "text": "DLC Manager can only be called from main thread"
+  },
+  {
+    "rva": "0x4ea0980",
+    "text": "DLC Manager can only be called from main thread"
+  },
+  {
+    "rva": "0x4ea09f8",
+    "text": "DLC Manager can only be called from main thread"
+  },
+  {
+    "rva": "0x4ea0a70",
+    "text": "DLC Manager can only be called from main thread"
+  },
+  {
+    "rva": "0x4ea0ae8",
+    "text": "DLC Manager can only be called from main thread"
+  },
+  {
+    "rva": "0x4ea0b60",
+    "text": "DLC Manager can only be called from main thread"
+  },
+  {
+    "rva": "0x4ea0cd0",
+    "text": "DLC Manager can only be called from main thread"
+  },
+  {
+    "rva": "0x4ea0e48",
+    "text": "DLC Manager can only be called from main thread"
+  },
+  {
+    "rva": "0x4ea10d0",
+    "text": "DLC Manager can only be called from main thread"
+  },
+  {
+    "rva": "0x4ea12c0",
+    "text": "DLC Manager can only be called from main thread"
+  },
+  {
+    "rva": "0x4ea1448",
+    "text": "DLC Manager can only be called from main thread"
+  },
+  {
+    "rva": "0x4ea1508",
+    "text": "DLC Manager can only be called from main thread"
+  },
+  {
+    "rva": "0x4ea1580",
+    "text": "DLC Manager can only be called from main thread"
+  },
+  {
+    "rva": "0x4ea26a0",
+    "text": "DLC Manager can only be called from main thread"
+  },
+  {
+    "rva": "0x4ea2aa8",
+    "text": "DLC Manager can only be called from main thread"
+  },
+  {
+    "rva": "0x4ea2b20",
+    "text": "DLC Manager can only be called from main thread"
+  },
+  {
+    "rva": "0x4ea2b98",
+    "text": "DLC Manager can only be called from main thread"
+  },
+  {
+    "rva": "0x4ea2ca8",
+    "text": "DLC Manager can only be called from main thread"
+  },
+  {
+    "rva": "0x4ed1a38",
+    "text": "CBehTreeNodeParallelDefinition"
+  },
+  {
+    "rva": "0x4ed1a58",
+    "text": "CBehTreeNodeParallelDefinition"
+  },
+  {
+    "rva": "0x4ed1ab0",
+    "text": "CBehTreeNodeParallelDefinition"
+  },
+  {
+    "rva": "0x4ed8590",
+    "text": "SQuestThreadSuspensionData"
+  },
+  {
+    "rva": "0x4ed85e0",
+    "text": "SQuestThreadSuspensionData"
+  },
+  {
+    "rva": "0x4ed8630",
+    "text": "SQuestThreadSuspensionData"
+  },
+  {
+    "rva": "0x4edac90",
+    "text": "CQuestThread"
+  },
+  {
+    "rva": "0x4edacb0",
+    "text": "CQuestThread"
+  },
+  {
+    "rva": "0x4edacd0",
+    "text": "CQuestThread"
+  },
+  {
+    "rva": "0x4edb9f8",
+    "text": "CSpawnTreeParallelNode"
+  },
+  {
+    "rva": "0x4edba28",
+    "text": "CSpawnTreeParallelNode"
+  },
+  {
+    "rva": "0x4edba58",
+    "text": "CSpawnTreeParallelNode"
+  },
+  {
+    "rva": "0x4ee2208",
+    "text": "Lazy swarm initialization can be done only on main thread"
+  },
+  {
+    "rva": "0x4eefae0",
+    "text": "SIsMainThread()"
+  },
+  {
+    "rva": "0x4eefcb0",
+    "text": "SIsMainThread()"
+  },
+  {
+    "rva": "0x4f16e28",
+    "text": "stack.m_thread"
+  },
+  {
+    "rva": "0x4f16eb8",
+    "text": "stack.m_thread"
+  },
+  {
+    "rva": "0x4f16f90",
+    "text": "stack.m_thread"
+  },
+  {
+    "rva": "0x4f17050",
+    "text": "stack.m_thread"
+  },
+  {
+    "rva": "0x4f17110",
+    "text": "stack.m_thread"
+  },
+  {
+    "rva": "0x4f177d0",
+    "text": "stack.m_thread"
+  },
+  {
+    "rva": "0x4f17e90",
+    "text": "stack.m_thread"
+  },
+  {
+    "rva": "0x4f18158",
+    "text": "stack.m_thread"
+  },
+  {
+    "rva": "0x4f185c0",
+    "text": "stack.m_thread"
+  },
+  {
+    "rva": "0x4f18730",
+    "text": "stack.m_thread"
+  },
+  {
+    "rva": "0x4f188b0",
+    "text": "stack.m_thread"
+  },
+  {
+    "rva": "0x4f18c80",
+    "text": "stack.m_thread"
+  },
+  {
+    "rva": "0x4f19038",
+    "text": "stack.m_thread"
+  },
+  {
+    "rva": "0x4f192d8",
+    "text": "stack.m_thread"
+  },
+  {
+    "rva": "0x4f19478",
+    "text": "stack.m_thread"
+  },
+  {
+    "rva": "0x4f195f0",
+    "text": "stack.m_thread"
+  },
+  {
+    "rva": "0x4f292c0",
+    "text": "ActivateAndSyncBehaviorWithItemsParallel"
+  },
+  {
+    "rva": "0x4f315b0",
+    "text": "m_scriptBlockThread == thread"
+  },
+  {
+    "rva": "0x4f31658",
+    "text": "Thread killed with 'true' for script block '%s' in '%s'"
+  },
+  {
+    "rva": "0x4f316a0",
+    "text": "Thread killed with 'false' for script block '%s' in '%s'"
+  },
+  {
+    "rva": "0x4f31758",
+    "text": "Thread killed for script block '%s' in '%s'"
+  },
+  {
+    "rva": "0x4f31e78",
+    "text": "Thread stopped for script block '%s' in '%s'"
+  },
+  {
+    "rva": "0x4f33170",
+    "text": "!m_scriptBlockThread"
+  },
+  {
+    "rva": "0x4f33200",
+    "text": "Thread started for script block '%s' in '%s'"
+  },
+  {
+    "rva": "0x4f344b8",
+    "text": "stack.m_thread"
+  },
+  {
+    "rva": "0x4f38bf0",
+    "text": "thread"
+  },
+  {
+    "rva": "0x4f3b310",
+    "text": "SQuestThreadSuspensionData"
+  },
+  {
+    "rva": "0x4f3b410",
+    "text": "m_threads.Empty()"
+  },
+  {
+    "rva": "0x4f3b550",
+    "text": "m_threads.Empty()"
+  },
+  {
+    "rva": "0x4f3b688",
+    "text": "m_threads.Empty()"
+  },
+  {
+    "rva": "0x4f3b6d8",
+    "text": "m_threadsToAdd.Empty()"
+  },
+  {
+    "rva": "0x4f3b728",
+    "text": "m_threadsToRemove.Empty()"
+  },
+  {
+    "rva": "0x4f3b8d8",
+    "text": "m_threads.Empty()"
+  },
+  {
+    "rva": "0x4f3ba40",
+    "text": "Embedded thread can't be restored - layers it operates on are not yet loaded"
+  },
+  {
+    "rva": "0x4f3cad8",
+    "text": "CQuestThread"
+  },
+  {
+    "rva": "0x4f45160",
+    "text": "OnModioNetworkError"
+  },
+  {
+    "rva": "0x4f45188",
+    "text": "OnModioNetworkError"
+  },
+  {
+    "rva": "0x4f451b0",
+    "text": "OnModioNetworkError"
+  },
+  {
+    "rva": "0x4f48610",
+    "text": "Parallel"
+  },
+  {
+    "rva": "0x4f48620",
+    "text": "Parallel"
+  },
+  {
+    "rva": "0x4f48630",
+    "text": "Parallel"
+  },
+  {
+    "rva": "0x4f52740",
+    "text": "PhysxThreadDamperTime"
+  },
+  {
+    "rva": "0x4f53c08",
+    "text": "SIsMainThread()"
+  },
+  {
+    "rva": "0x4f53cc0",
+    "text": "SIsMainThread()"
+  },
+  {
+    "rva": "0x4f53d08",
+    "text": "SIsMainThread()"
+  },
+  {
+    "rva": "0x4f53e40",
+    "text": "SIsMainThread()"
+  },
+  {
+    "rva": "0x4f542b0",
+    "text": "SIsMainThread()"
+  },
+  {
+    "rva": "0x4f543f0",
+    "text": "SIsMainThread()"
+  },
+  {
+    "rva": "0x4f54480",
+    "text": "SIsMainThread()"
+  },
+  {
+    "rva": "0x4f54518",
+    "text": "SIsMainThread()"
+  },
+  {
+    "rva": "0x4f545c8",
+    "text": "SIsMainThread()"
+  },
+  {
+    "rva": "0x4f546f8",
+    "text": "SIsMainThread()"
+  },
+  {
+    "rva": "0x4f6c4b0",
+    "text": "This is not thread safe code"
+  },
+  {
+    "rva": "0x4f6c528",
+    "text": "This is not thread safe code"
+  },
+  {
+    "rva": "0x4f6c5e0",
+    "text": "This is not thread safe code"
+  },
+  {
+    "rva": "0x4f6c698",
+    "text": "This is not thread safe code"
+  },
+  {
+    "rva": "0x4f6c750",
+    "text": "This is not thread safe code"
+  },
+  {
+    "rva": "0x4f6c808",
+    "text": "This is not thread safe code"
+  },
+  {
+    "rva": "0x4f6c8c0",
+    "text": "This is not thread safe code"
+  },
+  {
+    "rva": "0x4f6ca50",
+    "text": "This is not thread safe code"
+  },
+  {
+    "rva": "0x4fc7858",
+    "text": "!m_thread"
+  },
+  {
+    "rva": "0x4fc78a0",
+    "text": "!m_thread"
+  },
+  {
+    "rva": "0x4fd9d38",
+    "text": "m_threads.Empty()"
+  },
+  {
+    "rva": "0x4fd9d88",
+    "text": "m_threadsToAdd.Empty()"
+  },
+  {
+    "rva": "0x4fd9dd8",
+    "text": "m_threadsToRemove.Empty()"
+  },
+  {
+    "rva": "0x4fd9e30",
+    "text": "m_threadsToStabilize.Empty()"
+  },
+  {
+    "rva": "0x4fda7a0",
+    "text": "%.*sThread: %s | %s"
+  },
+  {
+    "rva": "0x4fda898",
+    "text": "(Thread)"
+  },
+  {
+    "rva": "0x4fda8a4",
+    "text": "Thread"
+  },
+  {
+    "rva": "0x4fe6550",
+    "text": "Determined"
+  },
+  {
+    "rva": "0x4fe6560",
+    "text": "Determined"
+  },
+  {
+    "rva": "0x4fe6570",
+    "text": "Determined"
+  },
+  {
+    "rva": "0x4fe9998",
+    "text": "IScriptedFlash must be on the main thread!"
+  },
+  {
+    "rva": "0x4fe9a20",
+    "text": "IScriptedFlash must be on the main thread!"
+  },
+  {
+    "rva": "0x5012448",
+    "text": "OnThreadPaused"
+  },
+  {
+    "rva": "0x5012478",
+    "text": "OnAddThread"
+  },
+  {
+    "rva": "0x50124a8",
+    "text": "OnRemoveThread"
+  },
+  {
+    "rva": "0x5013048",
+    "text": " thread paused "
+  },
+  {
+    "rva": "0x5013058",
+    "text": " thread unpaused "
+  },
+  {
+    "rva": "0x5013070",
+    "text": " thread started"
+  },
+  {
+    "rva": "0x5013080",
+    "text": " thread killed"
+  },
+  {
+    "rva": "0x5013090",
+    "text": " started in thread "
+  },
+  {
+    "rva": "0x5013b10",
+    "text": "Update function can only be called form Main thread."
+  },
+  {
+    "rva": "0x5013c80",
+    "text": "Shutdown function can only be called form Main thread."
+  },
+  {
+    "rva": "0x5015fa8",
+    "text": "Physx thread synchronization damper time"
+  },
+  {
+    "rva": "0x501d6e0",
+    "text": "qThread != 0"
+  },
+  {
+    "rva": "0x501e0d0",
+    "text": "dpThread"
+  },
+  {
+    "rva": "0x501eab0",
+    "text": " thread resumed"
+  },
+  {
+    "rva": "0x503b508",
+    "text": "m_scriptThread == thread"
+  },
+  {
+    "rva": "0x503b668",
+    "text": "Thread started for script block '%s' in '%s'"
+  },
+  {
+    "rva": "0x5056910",
+    "text": "CBehTreeNodeParallelDefinition"
+  },
+  {
+    "rva": "0x50626c0",
+    "text": "Parallel"
+  },
+  {
+    "rva": "0x5064b70",
+    "text": "CSpawnTreeParallelNode"
+  },
+  {
+    "rva": "0x5090698",
+    "text": "stack.m_thread"
+  },
+  {
+    "rva": "0x50906e0",
+    "text": "stack.m_thread"
+  },
+  {
+    "rva": "0x5090728",
+    "text": "stack.m_thread"
+  },
+  {
+    "rva": "0x50907b8",
+    "text": "data.stack.m_thread"
+  },
+  {
+    "rva": "0x50917a8",
+    "text": "data.stack.m_thread"
+  },
+  {
+    "rva": "0x510ff90",
+    "text": "Invalid runtime data for a script thread"
+  },
+  {
+    "rva": "0x510ffc0",
+    "text": "OnScriptThreadKilled ERROR - LatentScriptData (Quests). Thread has %s listener"
+  },
+  {
+    "rva": "0x5180c00",
+    "text": "CExtAnimFootstepEvent can only be called from Main Thread."
+  },
+  {
+    "rva": "0x518d918",
+    "text": "stack.m_thread"
+  },
+  {
+    "rva": "0x518dfa0",
+    "text": "stack.m_thread"
+  },
+  {
+    "rva": "0x518dfe8",
+    "text": "stack.m_thread"
+  },
+  {
+    "rva": "0x518e030",
+    "text": "stack.m_thread"
+  },
+  {
+    "rva": "0x518e078",
+    "text": "stack.m_thread"
+  },
+  {
+    "rva": "0x518e0c0",
+    "text": "stack.m_thread"
+  },
+  {
+    "rva": "0x518e108",
+    "text": "stack.m_thread"
+  },
+  {
+    "rva": "0x518e368",
+    "text": "stack.m_thread"
+  },
+  {
+    "rva": "0x518e3b8",
+    "text": "stack.m_thread"
+  },
+  {
+    "rva": "0x518e9f8",
+    "text": "stack.m_thread"
+  },
+  {
+    "rva": "0x518ea48",
+    "text": "stack.m_thread"
+  },
+  {
+    "rva": "0x518f490",
+    "text": "stack.m_thread"
+  },
+  {
+    "rva": "0x518f820",
+    "text": "stack.m_thread"
+  },
+  {
+    "rva": "0x518fa30",
+    "text": "stack.m_thread"
+  },
+  {
+    "rva": "0x518fa80",
+    "text": "stack.m_thread"
+  },
+  {
+    "rva": "0x5190298",
+    "text": "stack.m_thread"
+  },
+  {
+    "rva": "0x51914e0",
+    "text": "stack.m_thread"
+  },
+  {
+    "rva": "0x5191528",
+    "text": "stack.m_thread"
+  },
+  {
+    "rva": "0x5191570",
+    "text": "stack.m_thread"
+  },
+  {
+    "rva": "0x51915b8",
+    "text": "stack.m_thread"
+  },
+  {
+    "rva": "0x51916b0",
+    "text": "stack.m_thread"
+  },
+  {
+    "rva": "0x5191750",
+    "text": "stack.m_thread"
+  },
+  {
+    "rva": "0x5191920",
+    "text": "CActor:ActivateAndSyncBehaviorWithItemsParallel - Finished - '%s'"
+  },
+  {
+    "rva": "0x5191980",
+    "text": "CActor:ActivateAndSyncBehaviorWithItemsParallel - Timeout '%f' - '%s'"
+  },
+  {
+    "rva": "0x51919e8",
+    "text": "CActor:ActivateAndSyncBehaviorWithItemsParallel - Fail - '%s'"
+  },
+  {
+    "rva": "0x5191a38",
+    "text": "stack.m_thread"
+  },
+  {
+    "rva": "0x51a0a08",
+    "text": "Physx thread synchronization damper time"
+  },
+  {
+    "rva": "0x51e1560",
+    "text": "CFootStepAction can only be called from Main Thread."
+  },
+  {
+    "rva": "0x51ece88",
+    "text": "SIsMainThread()"
+  },
+  {
+    "rva": "0x51ede28",
+    "text": "SIsMainThread()"
+  },
+  {
+    "rva": "0x51f87d8",
+    "text": "SIsMainThread()"
+  },
+  {
+    "rva": "0x51f8818",
+    "text": "SIsMainThread()"
+  },
+  {
+    "rva": "0x51f8988",
+    "text": "SIsMainThread()"
+  },
+  {
+    "rva": "0x5203ab8",
+    "text": "Main thread only!"
+  },
+  {
+    "rva": "0x52075b0",
+    "text": "Main thread only!"
+  },
+  {
+    "rva": "0x5208748",
+    "text": "stack.m_thread"
+  },
+  {
+    "rva": "0x5208d00",
+    "text": "stack.m_thread"
+  },
+  {
+    "rva": "0x5208e28",
+    "text": "stack.m_thread"
+  },
+  {
+    "rva": "0x520cae0",
+    "text": "Engine refresh should be called from main thread."
+  },
+  {
+    "rva": "0x520cc10",
+    "text": "User events can be handled only on main thread."
+  },
+  {
+    "rva": "0x52137d0",
+    "text": "SIsMainThread()"
+  },
+  {
+    "rva": "0x5213980",
+    "text": "SIsMainThread()"
+  },
+  {
+    "rva": "0x5216b00",
+    "text": "Can only call Destroy from main thread."
+  },
+  {
+    "rva": "0x5216b70",
+    "text": "Can only call ProcessPendingDestroyRequest from main thread."
+  },
+  {
+    "rva": "0x5216cc8",
+    "text": "Can only call ExecuteDestroy from main thread."
+  },
+  {
+    "rva": "0x521a9b0",
+    "text": "stack.m_thread"
+  },
+  {
+    "rva": "0x521aac0",
+    "text": "stack.m_thread"
+  },
+  {
+    "rva": "0x521ab98",
+    "text": "stack.m_thread"
+  },
+  {
+    "rva": "0x521ac78",
+    "text": "stack.m_thread"
+  },
+  {
+    "rva": "0x521ad68",
+    "text": "stack.m_thread"
+  },
+  {
+    "rva": "0x521afa0",
+    "text": "stack.m_thread"
+  },
+  {
+    "rva": "0x521c8d0",
+    "text": "The flag SWN_DoNotNotifyWorld can only be used from the main thread!"
+  },
+  {
+    "rva": "0x521c918",
+    "text": "SIsMainThread()"
+  },
+  {
+    "rva": "0x521c960",
+    "text": "RegisterInStreamingGrid should be called only from the main thread"
+  },
+  {
+    "rva": "0x521c9a8",
+    "text": "SIsMainThread()"
+  },
+  {
+    "rva": "0x521ca90",
+    "text": "RegisterInStreamingGrid should be called only from the main thread"
+  },
+  {
+    "rva": "0x521cad8",
+    "text": "SIsMainThread()"
+  },
+  {
+    "rva": "0x521cf20",
+    "text": "SIsMainThread()"
+  },
+  {
+    "rva": "0x5222730",
+    "text": "Config loading has to be done on main thread only."
+  },
+  {
+    "rva": "0x5239550",
+    "text": "UseMultiThreadRender"
+  },
+  {
+    "rva": "0x5239580",
+    "text": "UseMultiThreadRenderDebug"
+  },
+  {
+    "rva": "0x5254370",
+    "text": "Mounting off the main thread"
+  },
+  {
+    "rva": "0x5255bb8",
+    "text": "Mounting supported on main thread only"
+  },
+  {
+    "rva": "0x5258070",
+    "text": "-forcedeterminism"
+  },
+  {
+    "rva": "0x52589d0",
+    "text": "Path Lib Thread"
+  },
+  {
+    "rva": "0x52589e0",
+    "text": "Path Lib Thread"
+  },
+  {
+    "rva": "0x5260078",
+    "text": "Main thread only!"
+  },
+  {
+    "rva": "0x52600e8",
+    "text": "Main thread only!"
+  },
+  {
+    "rva": "0x5260158",
+    "text": "Main thread only!"
+  },
+  {
+    "rva": "0x52601c8",
+    "text": "Main thread only!"
+  },
+  {
+    "rva": "0x5260328",
+    "text": "Main thread only!"
+  },
+  {
+    "rva": "0x5260398",
+    "text": "Main thread only!"
+  },
+  {
+    "rva": "0x52604b8",
+    "text": "Not on main thread"
+  },
+  {
+    "rva": "0x5265fc8",
+    "text": "This should only be called from the main thread"
+  },
+  {
+    "rva": "0x52792c0",
+    "text": "CParallelForTask"
+  },
+  {
+    "rva": "0x5279800",
+    "text": "stack.m_thread"
+  },
+  {
+    "rva": "0x5282308",
+    "text": "DebugServer - Cannot process game thread command.. skipping"
+  },
+  {
+    "rva": "0x5285870",
+    "text": "ReleaseRenderObjectOnRenderThread"
+  },
+  {
+    "rva": "0x52b16d8",
+    "text": "FlushParallelCommands"
+  },
+  {
+    "rva": "0x52b2308",
+    "text": "FlushParallelCommands"
+  },
+  {
+    "rva": "0x52b4678",
+    "text": "-forcedeterminism"
+  },
+  {
+    "rva": "0x52bbfe8",
+    "text": "SIsMainThread()"
+  },
+  {
+    "rva": "0x52d6a88",
+    "text": "stack.m_thread"
+  },
+  {
+    "rva": "0x52ddaa0",
+    "text": "Scripts threads"
+  },
+  {
+    "rva": "0x531e288",
+    "text": "stack.m_thread"
+  },
+  {
+    "rva": "0x531e2e0",
+    "text": "!m_latentScriptQueries.KeyExist( stack.m_thread->GetID() )"
+  },
+  {
+    "rva": "0x531e360",
+    "text": "stack.m_thread"
+  },
+  {
+    "rva": "0x531e3b0",
+    "text": "!m_latentScriptQueries.KeyExist( stack.m_thread->GetID() )"
+  },
+  {
+    "rva": "0x531e430",
+    "text": "stack.m_thread"
+  },
+  {
+    "rva": "0x531e480",
+    "text": "!m_latentScriptQueries.KeyExist( stack.m_thread->GetID() )"
+  },
+  {
+    "rva": "0x531e500",
+    "text": "stack.m_thread"
+  },
+  {
+    "rva": "0x531e550",
+    "text": "!m_latentScriptQueries.KeyExist( stack.m_thread->GetID() )"
+  },
+  {
+    "rva": "0x5324800",
+    "text": "UserProfileWorker"
+  },
+  {
+    "rva": "0x5349408",
+    "text": "Undetermined TextureArray platform specific compression"
+  },
+  {
+    "rva": "0x535ab10",
+    "text": "Modio logout requests must originate on the main thread."
+  },
+  {
+    "rva": "0x535af18",
+    "text": "SDK initialization must be requested on the main thread."
+  },
+  {
+    "rva": "0x535b040",
+    "text": "SDK callbacks must be processed by the Modio worker."
+  },
+  {
+    "rva": "0x535b5b8",
+    "text": "ModioThread"
+  },
+  {
+    "rva": "0x535ba28",
+    "text": "SDK shutdown requests must originate on the main thread."
+  },
+  {
+    "rva": "0x535bc60",
+    "text": "Only the Modio worker may drain SDK shutdown while the engine is running."
+  },
+  {
+    "rva": "0x535bf28",
+    "text": "LoadModsIntoGameSystems should be called from main thread."
+  },
+  {
+    "rva": "0x535c2c0",
+    "text": "Error NetworkError"
+  },
+  {
+    "rva": "0x535e980",
+    "text": "[MODIO] SDK initialization error : NetworkError "
+  },
+  {
+    "rva": "0x53601a0",
+    "text": "Script threads"
+  },
+  {
+    "rva": "0x5360760",
+    "text": "AdvanceThreads"
+  },
+  {
+    "rva": "0x5360968",
+    "text": "MAC_UpdateParallelMovement"
+  },
+  {
+    "rva": "0x5368680",
+    "text": "SIsMainThread()"
+  },
+  {
+    "rva": "0x53688d0",
+    "text": "SIsMainThread()"
+  },
+  {
+    "rva": "0x5368a38",
+    "text": "SIsMainThread()"
+  },
+  {
+    "rva": "0x5368b10",
+    "text": "SIsMainThread()"
+  },
+  {
+    "rva": "0x5368b98",
+    "text": "SIsMainThread()"
+  },
+  {
+    "rva": "0x5368c28",
+    "text": "SIsMainThread()"
+  },
+  {
+    "rva": "0x5376920",
+    "text": "Mounting off the main thread"
+  },
+  {
+    "rva": "0x5378eb8",
+    "text": "SIsMainThread()"
+  },
+  {
+    "rva": "0x537c160",
+    "text": "Entity spawned by async job was not picked up by main thread. FAIL!."
+  },
+  {
+    "rva": "0x53adf80",
+    "text": "stack.m_thread"
+  },
+  {
+    "rva": "0x53aeda0",
+    "text": "Call only from main thread"
+  },
+  {
+    "rva": "0x53d27b0",
+    "text": "This function must be called from main thread"
+  },
+  {
+    "rva": "0x53d2840",
+    "text": "This function must be called from main thread"
+  },
+  {
+    "rva": "0x53d28d0",
+    "text": "This function must be called from main thread"
+  },
+  {
+    "rva": "0x53dbb78",
+    "text": "Main thread only"
+  },
+  {
+    "rva": "0x53dbdc8",
+    "text": "Mounting off the main thread"
+  },
+  {
+    "rva": "0x53e48d0",
+    "text": "Dispatching in-game config events can be done only on main thread!"
+  },
+  {
+    "rva": "0x53e4980",
+    "text": "Registering for in-game config events can be done only on main thread!"
+  },
+  {
+    "rva": "0x53e4a30",
+    "text": "Unregistering from in-game config events can be done only on main thread!"
+  },
+  {
+    "rva": "0x53e4ae0",
+    "text": "Unregistering from in-game config events can be done only on main thread!"
+  },
+  {
+    "rva": "0x53e4ba0",
+    "text": "Flushing of remote connection should be done only from main thread"
+  },
+  {
+    "rva": "0x53e6790",
+    "text": "MVF_ParticleParallel"
+  },
+  {
+    "rva": "0x53f9170",
+    "text": "Use main tick, dataSource can use mainThreadUpdate"
+  },
+  {
+    "rva": "0x54d6208",
+    "text": "stack.m_thread"
+  },
+  {
+    "rva": "0x54d6268",
+    "text": "stack.m_thread"
+  },
+  {
+    "rva": "0x55137f8",
+    "text": "MEVT_DistanceToCameraParallel"
+  },
+  {
+    "rva": "0x5513d48",
+    "text": "Distance to Camera Parallel"
+  },
+  {
+    "rva": "0x5539480",
+    "text": "AnimationLogger can only be called from main thread"
+  },
+  {
+    "rva": "0x5539630",
+    "text": "AnimationLogger can only be called from main thread"
+  },
+  {
+    "rva": "0x553ad78",
+    "text": "Decompression thread contention"
+  },
+  {
+    "rva": "0x553ae08",
+    "text": "Inconsistent thread state"
+  },
+  {
+    "rva": "0x553b248",
+    "text": "Collision cache decompression thread started"
+  },
+  {
+    "rva": "0x553b288",
+    "text": "Thread waken up but there are no tasks"
+  },
+  {
+    "rva": "0x553b318",
+    "text": "Inconsistent thread state"
+  },
+  {
+    "rva": "0x553b3f0",
+    "text": "Collision cache decompression thread finished"
+  },
+  {
+    "rva": "0x553d8a0",
+    "text": "MarkersSystemUpdateThread"
+  },
+  {
+    "rva": "0x553def0",
+    "text": "Mounting off the main thread"
+  },
+  {
+    "rva": "0x553e298",
+    "text": "Main thread only"
+  },
+  {
+    "rva": "0x553e5f0",
+    "text": "Main thread only. m_enableSaving not synchronized"
+  },
+  {
+    "rva": "0x55406f0",
+    "text": "Sector streaming thread shouldn't be initialized"
+  },
+  {
+    "rva": "0x55407a8",
+    "text": "StreamingThread"
+  },
+  {
+    "rva": "0x55407b8",
+    "text": "Streaming thread started"
+  },
+  {
+    "rva": "0x55407e8",
+    "text": "Streaming thread finished"
+  },
+  {
+    "rva": "0x5540988",
+    "text": "PathLibThread"
+  },
+  {
+    "rva": "0x55515f8",
+    "text": "flags.ParallelCpuSkinning"
+  },
+  {
+    "rva": "0x5557c40",
+    "text": "SoftHandleProcessor"
+  },
+  {
+    "rva": "0x5557ff0",
+    "text": "AdvanceThreads"
+  },
+  {
+    "rva": "0x55581b0",
+    "text": "MAC_UpdateParallelMovement"
+  },
+  {
+    "rva": "0x55589e0",
+    "text": "ScriptThreads"
+  },
+  {
+    "rva": "0x555f668",
+    "text": "Time determining visibility by distance: "
+  },
+  {
+    "rva": "0x556a588",
+    "text": "Failed to create audio thread! errno=%d"
+  },
+  {
+    "rva": "0x557a988",
+    "text": "redAstcCompressorThread"
+  },
+  {
+    "rva": "0x557a9a0",
+    "text": "[CASTCCompresor] Failed to compress astc texture on thread %u: [%d] %s"
+  },
+  {
+    "rva": "0x5597050",
+    "text": "SoftHandleProcessor"
+  },
+  {
+    "rva": "0x5597460",
+    "text": "AdvanceThreads"
+  },
+  {
+    "rva": "0x5597668",
+    "text": "MAC_UpdateParallelMovement"
+  },
+  {
+    "rva": "0x55980c0",
+    "text": "Likely render-thread bound"
+  },
+  {
+    "rva": "0x5598118",
+    "text": "Likely gameplay/main-thread bound"
+  },
+  {
+    "rva": "0x55a4160",
+    "text": "Script Threads"
+  },
+  {
+    "rva": "0x55a47d8",
+    "text": "Script Threads"
+  },
+  {
+    "rva": "0x55a4800",
+    "text": "##ScriptThreadsTable"
+  },
+  {
+    "rva": "0x55bb620",
+    "text": "This should be called only from main thread"
+  },
+  {
+    "rva": "0x55fdff8",
+    "text": "Call from main thread only!"
+  },
+  {
+    "rva": "0x5606ab8",
+    "text": "!data.m_thread"
+  },
+  {
+    "rva": "0x5608cb0",
+    "text": "!m_thread.IsLost()"
+  },
+  {
+    "rva": "0x561bc88",
+    "text": "Main Thread"
+  },
+  {
+    "rva": "0x561c018",
+    "text": "Main Thread"
+  },
+  {
+    "rva": "0x561ffb8",
+    "text": "!!! RESOURCE LOADING THREAD CONTENTION !!!"
+  },
+  {
+    "rva": "0x5623cf8",
+    "text": "GC should be called only from main thread"
+  },
+  {
+    "rva": "0x56271f8",
+    "text": "stackFrame.m_thread"
+  },
+  {
+    "rva": "0x562bd48",
+    "text": "hasThreadData"
+  },
+  {
+    "rva": "0x562bd58",
+    "text": "hasThreadData"
+  },
+  {
+    "rva": "0x562bda8",
+    "text": "hasThreadData"
+  },
+  {
+    "rva": "0x562c2e8",
+    "text": "questThread"
+  },
+  {
+    "rva": "0x562c2f8",
+    "text": "questThread"
+  },
+  {
+    "rva": "0x562c340",
+    "text": "questThread"
+  },
+  {
+    "rva": "0x562c740",
+    "text": "pausedThread"
+  },
+  {
+    "rva": "0x562c750",
+    "text": "pausedThread"
+  },
+  {
+    "rva": "0x562c788",
+    "text": "pausedThread"
+  },
+  {
+    "rva": "0x562ca28",
+    "text": "numThreads"
+  },
+  {
+    "rva": "0x562ca38",
+    "text": "numThreads"
+  },
+  {
+    "rva": "0x562ca80",
+    "text": "numThreads"
+  },
+  {
+    "rva": "0x5657870",
+    "text": "FlushPendingJobs called from non-main thread. This is not supported."
+  },
+  {
+    "rva": "0x56579d0",
+    "text": "FlushProcessingJobs called from non-main thread. This is not supported."
+  },
+  {
+    "rva": "0x5659190",
+    "text": "Config loading has to be done on main thread only."
+  },
+  {
+    "rva": "0x5659220",
+    "text": "Config loading has to be done on main thread only."
+  },
+  {
+    "rva": "0x56592f0",
+    "text": "Config saving has to be done on main thread only."
+  },
+  {
+    "rva": "0x5659408",
+    "text": "Config loading has to be done on main thread only."
+  },
+  {
+    "rva": "0x5659808",
+    "text": "Config resetting has to be done on main thread only."
+  },
+  {
+    "rva": "0x5659898",
+    "text": "Config resetting has to be done on main thread only."
+  },
+  {
+    "rva": "0x565c268",
+    "text": "ThreadRoot"
+  },
+  {
+    "rva": "0x5660cc8",
+    "text": "topFrame && topFrame->m_thread == this"
+  },
+  {
+    "rva": "0x5660dc8",
+    "text": "topFrame && topFrame->m_thread == this"
+  },
+  {
+    "rva": "0x56613f8",
+    "text": "frame->m_thread == this"
+  },
+  {
+    "rva": "0x5661448",
+    "text": "Listener for thread %u set to: %s"
+  },
+  {
+    "rva": "0x5661470",
+    "text": "ScriptThread"
+  },
+  {
+    "rva": "0x5661480",
+    "text": "ScriptThread"
+  },
+  {
+    "rva": "0x5661490",
+    "text": "Listener for thread %u cleared"
+  },
+  {
+    "rva": "0x56614b0",
+    "text": "ScriptThread"
+  },
+  {
+    "rva": "0x56614c0",
+    "text": "ScriptThread"
+  },
+  {
+    "rva": "0x5661660",
+    "text": "CScriptThread"
+  },
+  {
+    "rva": "0x566dd10",
+    "text": "Resource unloader functions MUST be called from main thread"
+  },
+  {
+    "rva": "0x566dde8",
+    "text": "Resource unloader functions MUST be called from main thread"
+  },
+  {
+    "rva": "0x566de80",
+    "text": "Resource unloader functions MUST be called from main thread"
+  },
+  {
+    "rva": "0x566fc60",
+    "text": "NumThreads"
+  },
+  {
+    "rva": "0x56701a0",
+    "text": "Decompression thread flush took %1.2fms (%1.2f KB -> %1.2f KB, %d->%d)"
+  },
+  {
+    "rva": "0x56785d0",
+    "text": "ThreadID"
+  },
+  {
+    "rva": "0x5679e98",
+    "text": "Expected to be called on same thread as sync token Wait()"
+  },
+  {
+    "rva": "0x567c1d0",
+    "text": "threadParams.m_numTaskThreads > 0"
+  },
+  {
+    "rva": "0x567c230",
+    "text": "threadParams.m_numTaskThreads > 0"
+  },
+  {
+    "rva": "0x567c290",
+    "text": "CTaskScheduler initializing with %u task threads"
+  },
+  {
+    "rva": "0x567c2e0",
+    "text": "taskThread"
+  },
+  {
+    "rva": "0x567c328",
+    "text": "Only shutdown from the main thread!"
+  },
+  {
+    "rva": "0x567c390",
+    "text": "taskThread"
+  },
+  {
+    "rva": "0x567c5a8",
+    "text": "Only flush from the main thread!!! FIX THIS NOW."
+  },
+  {
+    "rva": "0x56892c0",
+    "text": "!GScriptingSystem->HasRunningThreads()"
+  },
+  {
+    "rva": "0x5689410",
+    "text": "!GScriptingSystem->HasRunningThreads()"
+  },
+  {
+    "rva": "0x56965a8",
+    "text": "LoadingJobThread"
+  },
+  {
+    "rva": "0x5698e78",
+    "text": "Write Buffer is too large, and will lock the thread!"
+  },
+  {
+    "rva": "0x569bb80",
+    "text": "Too many different threads try to read file '%s'. Access denied."
+  },
+  {
+    "rva": "0x569cf20",
+    "text": "NumThreads"
+  },
+  {
+    "rva": "0x569d4b8",
+    "text": "HTTPServerThread"
+  },
+  {
+    "rva": "0x569ef20",
+    "text": "Compressed data but no decompression thread"
+  },
+  {
+    "rva": "0x569f098",
+    "text": "DecompressionThread"
+  },
+  {
+    "rva": "0x569f0b0",
+    "text": "Decompression thread started"
+  },
+  {
+    "rva": "0x569f0e0",
+    "text": "Decompression thread finished"
+  },
+  {
+    "rva": "0x569f980",
+    "text": "Compressed data but no decompression thread"
+  },
+  {
+    "rva": "0x56a1108",
+    "text": "stack.m_thread"
+  },
+  {
+    "rva": "0x56a1148",
+    "text": "stack.m_thread"
+  },
+  {
+    "rva": "0x56a11a0",
+    "text": "KillThread"
+  },
+  {
+    "rva": "0x56adcc0",
+    "text": "Preprocessor directive '%s' expects an identifier"
+  },
+  {
+    "rva": "0x56adfd0",
+    "text": "Unexpected end of file before preprocessor directive at line '%i' was closed"
+  },
+  {
+    "rva": "0x56ae3e0",
+    "text": "[Preprocessor]: %s: %s"
+  },
+  {
+    "rva": "0x56bd540",
+    "text": "multithreadedTechniques"
+  },
+  {
+    "rva": "0x56c9f50",
+    "text": "Couldn't close thread: %d"
+  },
+  {
+    "rva": "0x56f7c20",
+    "text": "USE_SHUFFLING_OF_THREAD_GROUPS"
+  },
+  {
+    "rva": "0x56f93e0",
+    "text": "NIS_THREAD_GROUP_SIZE"
+  },
+  {
+    "rva": "0x5712f18",
+    "text": "Invalid gpu thread index %u (have %u)"
+  },
+  {
+    "rva": "0x5712f40",
+    "text": "threadIndex < dd.m_commandListMgr.m_numGpuThreads"
+  },
+  {
+    "rva": "0x5712fb8",
+    "text": "Invalid gpu thread index %u (have %u)"
+  },
+  {
+    "rva": "0x5712fe0",
+    "text": "threadIndex < dd.m_commandListMgr.m_numGpuThreads"
+  },
+  {
+    "rva": "0x5713058",
+    "text": "Don't have command queue for gpu thread %u"
+  },
+  {
+    "rva": "0x57130e0",
+    "text": "GpuApi: Failed to get GPU calibration for gpu thread %u (%s)"
+  },
+  {
+    "rva": "0x5713130",
+    "text": "Invalid gpu thread index %u (have %u)"
+  },
+  {
+    "rva": "0x5713158",
+    "text": "threadIndex < dd.m_commandListMgr.m_numGpuThreads"
+  },
+  {
+    "rva": "0x5713220",
+    "text": "Don't have command queue for gpu thread %u"
+  },
+  {
+    "rva": "0x57132f0",
+    "text": "GpuApi: Failed to get GPU frequency for gpu thread %u (%s)"
+  },
+  {
+    "rva": "0x57150f8",
+    "text": "GpuApi:       rayTracingThreadReorderingSupport: 0"
+  },
+  {
+    "rva": "0x572a2a0",
+    "text": "Getting a new command list, but it's already flagged as bound to a thread"
+  },
+  {
+    "rva": "0x572c180",
+    "text": "Overflow would write OOB descriptors and can cause non-deterministic GPU faults"
+  },
+  {
+    "rva": "0x572c330",
+    "text": "Overflow would write OOB descriptors and can cause non-deterministic GPU faults"
+  },
+  {
+    "rva": "0x5742e28",
+    "text": "Async compute block closed from a different thread"
+  },
+  {
+    "rva": "0x574ca68",
+    "text": "Thread data index out of range"
+  },
+  {
+    "rva": "0x57519f8",
+    "text": "VideoProcessor"
+  },
+  {
+    "rva": "0x57595a8",
+    "text": "Already have a command list bound to this thread"
+  },
+  {
+    "rva": "0x5759758",
+    "text": "Cannot bind a command list to multiple threads at once"
+  },
+  {
+    "rva": "0x575aff0",
+    "text": "Cannot close a command list that's currently bound to a thread."
+  },
+  {
+    "rva": "0x575cae8",
+    "text": "GpuApi:       rayTracingThreadReorderingSupport: %s"
+  },
+  {
+    "rva": "0x68ee420",
+    "text": "InlineThreadGroup64"
+  },
+  {
+    "rva": "0x68f9f20",
+    "text": "Invalid RT SRV texture %u at t%u space%u (frame=%d, renderThread=%u)"
+  },
+  {
+    "rva": "0x68fa2d0",
+    "text": "Invalid RT UAV texture %u at u%u space%u (frame=%d, renderThread=%u)"
+  },
+  {
+    "rva": "0x7a841a8",
+    "text": "        ShaderNode.pThreadLaunchOverrides: %p"
+  },
+  {
+    "rva": "0x7a85680",
+    "text": "THREAD_LAUNCH"
+  },
+  {
+    "rva": "0x7aa9710",
+    "text": "Generating LOD tiles using %d threads"
+  },
+  {
+    "rva": "0x7b1b138",
+    "text": "`local static thread guard'"
+  },
+  {
+    "rva": "0x7b222f8",
+    "text": "Unique planes (neglecting parallel opposites)"
+  },
+  {
+    "rva": "0x7b38138",
+    "text": "ParallelCpuSkinning"
+  },
+  {
+    "rva": "0x7b901f0",
+    "text": "ParallelPhysXMeshSkinning"
+  },
+  {
+    "rva": "0x7b90210",
+    "text": "ParallelMeshMeshSkinning"
+  },
+  {
+    "rva": "0x7c589c8",
+    "text": "determinant"
+  },
+  {
+    "rva": "0x7c8ae50",
+    "text": "GetThreadDescription"
+  },
+  {
+    "rva": "0x7ca2048",
+    "text": "Thread-unsafe function has been executed in parallel."
+  },
+  {
+    "rva": "0x7ca4b48",
+    "text": "E2004112603 : Can not create thread."
+  },
+  {
+    "rva": "0x7cc49e0",
+    "text": "SetJobMgrMaxActiveWorkers"
+  },
+  {
+    "rva": "0x7cdf338",
+    "text": "ConsumeFilter inside filter node object processor"
+  },
+  {
+    "rva": "0x7ce1090",
+    "text": "AK_MSCoreAudioThread"
+  },
+  {
+    "rva": "0x7ce10a8",
+    "text": "Microsoft Spatial Sound: Could not create worker thread."
+  },
+  {
+    "rva": "0x7cf7790",
+    "text": "Could not determine declared column type."
+  },
+  {
+    "rva": "0x7cf9680",
+    "text": "unable to determine if attribute exists"
+  },
+  {
+    "rva": "0x7cfaa98",
+    "text": "unable to determine if fill value is defined"
+  },
+  {
+    "rva": "0x7cfae78",
+    "text": "Parallel I/O does not support filters yet"
+  },
+  {
+    "rva": "0x7d00898",
+    "text": "unable to determine object type"
+  },
+  {
+    "rva": "0x7d008c8",
+    "text": "can't determine name"
+  },
+  {
+    "rva": "0x7d00918",
+    "text": "unable to determine object path"
+  },
+  {
+    "rva": "0x7d043b0",
+    "text": "thread 0"
+  },
+  {
+    "rva": "0x7d052c0",
+    "text": "unable to determine datatype size"
+  },
+  {
+    "rva": "0x7d05ba8",
+    "text": "can't determine attribute sharing status"
+  },
+  {
+    "rva": "0x7d05d18",
+    "text": "error determining if message should be shared"
+  },
+  {
+    "rva": "0x7d06298",
+    "text": "error determining if message is shared"
+  },
+  {
+    "rva": "0x7d06938",
+    "text": "unable to determine if '%s' exists"
+  },
+  {
+    "rva": "0x7d06c08",
+    "text": "unable to determine object class"
+  },
+  {
+    "rva": "0x7d0a2f8",
+    "text": "unable to determine size of message"
+  },
+  {
+    "rva": "0x7d0a9c8",
+    "text": "unable to determine if message should be shared"
+  },
+  {
+    "rva": "0x7d0cdc0",
+    "text": "unable to determine file size"
+  },
+  {
+    "rva": "0x7d12480",
+    "text": "can't determine"
+  },
+  {
+    "rva": "0x7d1a2d0",
+    "text": "cannot determine if datatype is a variable-length string"
+  },
+  {
+    "rva": "0x7d1d470",
+    "text": "can't determine if attributes are shared"
+  },
+  {
+    "rva": "0x7d1dd08",
+    "text": "can't determine if datatype is shared"
+  },
+  {
+    "rva": "0x7d1dd40",
+    "text": "can't determine if dataspace is shared"
+  },
+  {
+    "rva": "0x7d22998",
+    "text": "can't determine chunked dataset btree info"
+  },
+  {
+    "rva": "0x7d22a00",
+    "text": "can't determine EFL heap info"
+  },
+  {
+    "rva": "0x7d27d68",
+    "text": "unable to determine local heap address"
+  },
+  {
+    "rva": "0x7d28168",
+    "text": "can't determine object type"
+  },
+  {
+    "rva": "0x7d37638",
+    "text": "thread"
+  },
+  {
+    "rva": "0x7d43a48",
+    "text": "PxWorker%02d"
+  },
+  {
+    "rva": "0x7d4f060",
+    "text": "ThreadId"
+  },
+  {
+    "rva": "0x7d4f088",
+    "text": "ThreadPriority"
+  },
+  {
+    "rva": "0x7d5ef98",
+    "text": "PxsParallelSolverTask"
+  },
+  {
+    "rva": "0x7dd7e48",
+    "text": "Perforce operation should be done only from the main thread"
+  },
+  {
+    "rva": "0x7dd7e88",
+    "text": "SIsMainThread()"
+  },
+  {
+    "rva": "0x7dd8040",
+    "text": "Perforce operation should be done only from the main thread"
+  },
+  {
+    "rva": "0x7dd8080",
+    "text": "SIsMainThread()"
+  },
+  {
+    "rva": "0x7dd80d0",
+    "text": "Perforce operation should be done only from the main thread"
+  },
+  {
+    "rva": "0x7dd8110",
+    "text": "SIsMainThread()"
+  },
+  {
+    "rva": "0x7dd8170",
+    "text": "Perforce operation should be done only from the main thread"
+  },
+  {
+    "rva": "0x7dd81b0",
+    "text": "SIsMainThread()"
+  },
+  {
+    "rva": "0x7dd8200",
+    "text": "Perforce operation should be done only from the main thread"
+  },
+  {
+    "rva": "0x7dd8240",
+    "text": "SIsMainThread()"
+  },
+  {
+    "rva": "0x7dd8370",
+    "text": "Perforce operation should be done only from the main thread"
+  },
+  {
+    "rva": "0x7dd83b0",
+    "text": "SIsMainThread()"
+  },
+  {
+    "rva": "0x7dd8400",
+    "text": "Perforce operation should be done only from the main thread"
+  },
+  {
+    "rva": "0x7dd8440",
+    "text": "SIsMainThread()"
+  },
+  {
+    "rva": "0x7dd8490",
+    "text": "Perforce operation should be done only from the main thread"
+  },
+  {
+    "rva": "0x7dd84d0",
+    "text": "SIsMainThread()"
+  },
+  {
+    "rva": "0x7dd8590",
+    "text": "Perforce operation should be done only from the main thread"
+  },
+  {
+    "rva": "0x7dd85d0",
+    "text": "SIsMainThread()"
+  },
+  {
+    "rva": "0x7dd8620",
+    "text": "Perforce operation should be done only from the main thread"
+  },
+  {
+    "rva": "0x7dd8660",
+    "text": "SIsMainThread()"
+  },
+  {
+    "rva": "0x7dd86b0",
+    "text": "Perforce operation should be done only from the main thread"
+  },
+  {
+    "rva": "0x7dd86f0",
+    "text": "SIsMainThread()"
+  },
+  {
+    "rva": "0x7dd8740",
+    "text": "Perforce operation should be done only from the main thread"
+  },
+  {
+    "rva": "0x7dd8780",
+    "text": "SIsMainThread()"
+  },
+  {
+    "rva": "0x7dd87d0",
+    "text": "Perforce operation should be done only from the main thread"
+  },
+  {
+    "rva": "0x7dd8810",
+    "text": "SIsMainThread()"
+  },
+  {
+    "rva": "0x7dd8860",
+    "text": "Perforce operation should be done only from the main thread"
+  },
+  {
+    "rva": "0x7dd88a0",
+    "text": "SIsMainThread()"
+  },
+  {
+    "rva": "0x7dd88f0",
+    "text": "Perforce operation should be done only from the main thread"
+  },
+  {
+    "rva": "0x7dd8930",
+    "text": "SIsMainThread()"
+  },
+  {
+    "rva": "0x7dd8980",
+    "text": "Perforce operation should be done only from the main thread"
+  },
+  {
+    "rva": "0x7dd89c0",
+    "text": "SIsMainThread()"
+  },
+  {
+    "rva": "0x7dd8a10",
+    "text": "Perforce operation should be done only from the main thread"
+  },
+  {
+    "rva": "0x7dd8a50",
+    "text": "SIsMainThread()"
+  },
+  {
+    "rva": "0x7dd90f0",
+    "text": "RawNetworkThread"
+  },
+  {
+    "rva": "0x7dd9d00",
+    "text": "All queues are empty but the thread was woken up"
+  },
+  {
+    "rva": "0x7df0ab0",
+    "text": "_ParticleParallell"
+  },
+  {
+    "rva": "0x7df3310",
+    "text": "[NUMTHREADS(64, 1, 1)]"
+  },
+  {
+    "rva": "0x7df3330",
+    "text": "void cs_main( uint3 DispatchThreadID : SYS_DISPATCH_THREAD_ID ) {"
+  },
+  {
+    "rva": "0x7df3378",
+    "text": "if (DispatchThreadID.x >= VSC_NumVerticesToStream) return;"
+  },
+  {
+    "rva": "0x7df33e0",
+    "text": "VS_INPUT Input = UnPackVertex(DispatchThreadID.x);"
+  },
+  {
+    "rva": "0x7e30470",
+    "text": "relative addressing of indeterminate array"
+  },
+  {
+    "rva": "0x7e39ed8",
+    "text": "Determine instance %04x neighbours"
+  },
+  {
+    "rva": "0x7e3b878",
+    "text": "New loading thread [%u]: %u entries"
+  },
+  {
+    "rva": "0x7e3c040",
+    "text": "Thread [%d] - Processed: %d%% "
+  },
+  {
+    "rva": "0x7e3c060",
+    "text": "CPsoEntryLoaderThread"
+  },
+  {
+    "rva": "0x7e46040",
+    "text": "E2008073001:Failed to create thread."
+  },
+  {
+    "rva": "0x7e4ed98",
+    "text": "affinity"
+  },
+  {
+    "rva": "0x7e4fcb8",
+    "text": "threads"
+  },
+  {
+    "rva": "0x7e50238",
+    "text": "DEFAULT_WORKER_THREADS=0"
+  },
+  {
+    "rva": "0x7e50410",
+    "text": "MAX_WORKER_THREADS=8"
+  },
+  {
+    "rva": "0x7e50458",
+    "text": "THREADSAFE=1"
+  },
+  {
+    "rva": "0x7e50980",
+    "text": "RealAffinity"
+  },
+  {
+    "rva": "0x7e509d8",
+    "text": "Affinity"
+  },
+  {
+    "rva": "0x7e514d0",
+    "text": "non-deterministic use of %s() in %s"
+  },
+  {
+    "rva": "0x7e51c28",
+    "text": "non-deterministic functions"
+  },
+  {
+    "rva": "0x884e36e",
+    "text": "GetCurrentThread"
+  },
+  {
+    "rva": "0x884e382",
+    "text": "GetCurrentThreadId"
+  },
+  {
+    "rva": "0x884e398",
+    "text": "SetThreadPriority"
+  },
+  {
+    "rva": "0x884e3ac",
+    "text": "SuspendThread"
+  },
+  {
+    "rva": "0x884e3bc",
+    "text": "ResumeThread"
+  },
+  {
+    "rva": "0x884e3dc",
+    "text": "SetThreadAffinityMask"
+  },
+  {
+    "rva": "0x8852aee",
+    "text": "_beginthreadex"
+  },
+  {
+    "rva": "0x8852b00",
+    "text": "_endthreadex"
+  },
+  {
+    "rva": "0x8853378",
+    "text": "_register_thread_local_exe_atexit_callback"
+  },
+  {
+    "rva": "0x88533a6",
+    "text": "_configthreadlocale"
+  },
+  {
+    "rva": "0x8859d9a",
+    "text": "OpenThread"
+  },
+  {
+    "rva": "0x8859dba",
+    "text": "GetThreadContext"
+  },
+  {
+    "rva": "0x8859e08",
+    "text": "Thread32First"
+  },
+  {
+    "rva": "0x8859e18",
+    "text": "Thread32Next"
+  },
+  {
+    "rva": "0x8859e3c",
+    "text": "SwitchToThread"
+  },
+  {
+    "rva": "0x8859e4e",
+    "text": "SetThreadPriorityBoost"
+  },
+  {
+    "rva": "0x8859e68",
+    "text": "GetThreadId"
+  },
+  {
+    "rva": "0x8859e76",
+    "text": "SetThreadInformation"
+  },
+  {
+    "rva": "0x8859e8e",
+    "text": "SetThreadIdealProcessor"
+  },
+  {
+    "rva": "0x8859ec6",
+    "text": "SetThreadSelectedCpuSets"
+  },
+  {
+    "rva": "0x8859ee2",
+    "text": "GetLogicalProcessorInformationEx"
+  },
+  {
+    "rva": "0x8859f06",
+    "text": "SetProcessAffinityMask"
+  },
+  {
+    "rva": "0x885a572",
+    "text": "GetExitCodeThread"
+  },
+  {
+    "rva": "0x885a7f6",
+    "text": "GetCurrentProcessorNumber"
+  },
+  {
+    "rva": "0x885a84e",
+    "text": "CreateThreadpoolTimer"
+  },
+  {
+    "rva": "0x885a866",
+    "text": "SetThreadpoolTimer"
+  },
+  {
+    "rva": "0x885a87c",
+    "text": "WaitForThreadpoolTimerCallbacks"
+  },
+  {
+    "rva": "0x885a89e",
+    "text": "CloseThreadpoolTimer"
+  },
+  {
+    "rva": "0x885a8b6",
+    "text": "CreateThreadpoolWait"
+  },
+  {
+    "rva": "0x885a8ce",
+    "text": "SetThreadpoolWait"
+  },
+  {
+    "rva": "0x885a8e2",
+    "text": "CloseThreadpoolWait"
+  },
+  {
+    "rva": "0x885a984",
+    "text": "IsProcessorFeaturePresent"
+  },
+  {
+    "rva": "0x885a9b6",
+    "text": "CreateThread"
+  },
+  {
+    "rva": "0x885a9c6",
+    "text": "TerminateThread"
+  },
+  {
+    "rva": "0x885aafc",
+    "text": "GetThreadPriority"
+  },
+  {
+    "rva": "0x885ab10",
+    "text": "GetProcessAffinityMask"
+  },
+  {
+    "rva": "0x885b598",
+    "text": "_beginthread"
+  },
+  {
+    "rva": "0x885b5a8",
+    "text": "_endthread"
+  }
+]

@@ -1,0 +1,48 @@
+{
+  "format": "witcher-isolated-redkit-verification-proposal-v1",
+  "atUtc": "2026-10-06T12:47:31.500253+00:00",
+  "status": "Not authorized at this stage; user chose read-only inspection and planning. No proposed Windows operation executed.",
+  "purpose": "Verify the official installed toolchain on copied UI/scripts before choosing the full mod implementation approach. This is feasibility work, not installation of the finished mod.",
+  "workspace": "C:\\Users\\user\\Documents\\WitcherPlanner-Verification\\<unique timestamp and ID>",
+  "sourceReadOnly": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3 REDkit",
+  "initialCommands": [
+    {
+      "executable": "bin\\tools\\GFx4\\gfxexport_mult4fix.exe",
+      "arguments": [
+        "-help"
+      ],
+      "evidence": "Embedded usage/help strings read from the installed binary, SHA256 cebc71abb0700e0b80fe73cdf2779347998325e3d50263dca34e8aff33f910eb"
+    },
+    {
+      "executable": "bin\\x64_RedKit\\wcc_lite.exe",
+      "arguments": [
+        "-help"
+      ],
+      "evidence": "Help-only invocation proposed; actual command/subcommand syntax must be validated from its output before invoking compilation."
+    }
+  ],
+  "orderedSteps": [
+    "Create a new isolated workspace; capture native tool help, versions, exit codes and logs with bounded timeouts.",
+    "After confirming official arguments, stage original and diagnostic UI copies privately, convert/import into an isolated test resource with output paths explicitly inside the workspace.",
+    "Prepare a minimal compile-only script/project and invoke the supported script-blob/build path learned from current tool help; output stays inside the workspace.",
+    "Compare original files by SHA256, verify generated resource metadata and report exactly which import/cook/build steps passed."
+  ],
+  "permittedWritesIfApproved": [
+    "New verification workspace, copied input assets, temporary projects and generated outputs.",
+    "Tool-specific user-profile logs/cache/preferences only if required by native initialization; record actual locations and stop before an unexpected installation or game-target write."
+  ],
+  "excludedActions": [
+    "Do not modify game saves or installed game files/settings.",
+    "Do not install a mod, start the game/editor game executable, use Run in Game, or change Steam/REDlauncher configuration.",
+    "Do not publish copied native assets or sources in shared packages.",
+    "Do not refresh Windows Downloads; user deferred that update."
+  ],
+  "completionEvidence": [
+    "Actual official tool help/version and invocation receipts.",
+    "Import/cook/blob output hashes where successful, source hashes unchanged.",
+    "Precise blockers and remaining native game-runtime tests."
+  ],
+  "separateLaterAuthorization": "Installation of a temporary mod and native Steam game test require a separately reviewed test package and permission.",
+  "nativeRuntimeTested": false,
+  "userDecision": "Pozostań przy odczycie i planowaniu"
+}

@@ -1,0 +1,76 @@
+{
+  "kind": "native-path-query-probe-source-audit-v1",
+  "probe": "/home/user/projects/private/the-traveler/mod-development/verification/probes/traveler_path_query.ws",
+  "probeSHA256": "59c0c0b0091ccfa116bdf1c331dff86c2b7d4c4f253b2c04b0b97f03a7eb1e17",
+  "nativeDeclarations": [
+    {
+      "file": "scripts/engine/game.ws",
+      "symbol": "GetWorld",
+      "line": 155,
+      "sha256": "bd08072a0d58b33cde9ee67d32193491989a4a4becaaa3988868e69262137af4"
+    },
+    {
+      "file": "scripts/engine/game.ws",
+      "symbol": "GetEngineTimeAsSeconds",
+      "line": 58,
+      "sha256": "bd08072a0d58b33cde9ee67d32193491989a4a4becaaa3988868e69262137af4"
+    },
+    {
+      "file": "scripts/game/r4Game.ws",
+      "symbol": "GetVolumePathManager",
+      "line": 272,
+      "sha256": "d800caaf40fff71901f7c056b2fa1397b573710563a27ef766e466d5a2469431"
+    },
+    {
+      "file": "scripts/engine/world.ws",
+      "symbol": "NavigationLineTest",
+      "line": 43,
+      "sha256": "543a33b221ede62447c90d2db2a6e818dc56f7b83d3b3c77fd1d2340f9fc133c"
+    },
+    {
+      "file": "scripts/engine/world.ws",
+      "symbol": "GetDepotPath",
+      "line": 80,
+      "sha256": "543a33b221ede62447c90d2db2a6e818dc56f7b83d3b3c77fd1d2340f9fc133c"
+    },
+    {
+      "file": "scripts/game/ai/volumePathManager.ws",
+      "symbol": "GetPath",
+      "line": 8,
+      "sha256": "c2d5fa7645a73305d87cd688878ca8e7c04ccadd884ee43a02f595b50dc8bd98"
+    }
+  ],
+  "entryPoints": [
+    "traveler_probe_position",
+    "traveler_probe_path"
+  ],
+  "memberCalls": [
+    "GetDepotPath",
+    "GetEngineTimeAsSeconds",
+    "GetPath",
+    "GetVolumePathManager",
+    "GetWorld",
+    "GetWorldPosition",
+    "NavigationLineTest",
+    "Size"
+  ],
+  "sourceAuditPassed": true,
+  "compileVerified": false,
+  "runtimeVerified": false,
+  "groundRouteVerified": false,
+  "limits": {
+    "maximumEndpointSpanMeters": 30,
+    "maximumLoggedNativePoints": 64,
+    "nativeGetPathCallsPerTrigger": 1,
+    "maximumLineTestsPerTrigger": 64,
+    "nativeQueryInternalTimeBoundVerified": false
+  },
+  "gaps": [
+    "Declarations come from private captured source; isolated compilation must use the current REDkit depot.",
+    "GetPath is used by flying/underwater tasks and is not a verified ground or horse solver.",
+    "NavigationLineTest is a segment diagnostic, not a complete arbitrary route solver.",
+    "Native synchronous query time and temporary array size are not script-budgeted by these declarations.",
+    "TheTravelerProbe log-channel visibility must be confirmed before accepting any runtime result.",
+    "No renderer was exercised; native minimap path IDs and lifetime ownership remain unproven."
+  ]
+}

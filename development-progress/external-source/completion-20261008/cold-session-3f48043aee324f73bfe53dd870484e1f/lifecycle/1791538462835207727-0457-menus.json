@@ -1,0 +1,1188 @@
+{
+  "id": "ca98dcedd971475c9474341804cfc500",
+  "ok": true,
+  "elapsedMs": 78.302,
+  "workerPid": 28520,
+  "menus": [
+    {
+      "name": "File",
+      "command": 4294967295,
+      "children": [
+        {
+          "name": "",
+          "command": 65534,
+          "children": []
+        },
+        {
+          "name": "&New World",
+          "command": 34143,
+          "children": []
+        },
+        {
+          "name": "",
+          "command": 65534,
+          "children": []
+        },
+        {
+          "name": "&Open World",
+          "command": 34144,
+          "children": []
+        },
+        {
+          "name": "&Restore session",
+          "command": 34150,
+          "children": []
+        },
+        {
+          "name": "&Save World\tCtrl+S",
+          "command": 34145,
+          "children": []
+        },
+        {
+          "name": "Save World Modified Only",
+          "command": 34146,
+          "children": []
+        },
+        {
+          "name": "Save All Modified Files\tCtrl+Shift+S",
+          "command": 34147,
+          "children": []
+        },
+        {
+          "name": "",
+          "command": 65534,
+          "children": []
+        },
+        {
+          "name": "&Close Game",
+          "command": 34149,
+          "children": []
+        },
+        {
+          "name": "&Close World",
+          "command": 34148,
+          "children": []
+        },
+        {
+          "name": "",
+          "command": 65534,
+          "children": []
+        },
+        {
+          "name": "",
+          "command": 65534,
+          "children": []
+        },
+        {
+          "name": "",
+          "command": 65534,
+          "children": []
+        },
+        {
+          "name": "Restart...",
+          "command": 34155,
+          "children": []
+        },
+        {
+          "name": "E&xit\tAlt+F4",
+          "command": 34122,
+          "children": []
+        }
+      ]
+    },
+    {
+      "name": "&View",
+      "command": 4294967295,
+      "children": [
+        {
+          "name": "Panel",
+          "command": 4294967295,
+          "children": [
+            {
+              "name": "Scene",
+              "command": 4294967295,
+              "children": [
+                {
+                  "name": "Visible",
+                  "command": 9000,
+                  "children": []
+                },
+                {
+                  "name": "Tabbed",
+                  "command": 9001,
+                  "children": []
+                },
+                {
+                  "name": "Show",
+                  "command": 9002,
+                  "children": []
+                }
+              ]
+            },
+            {
+              "name": "Tools",
+              "command": 4294967295,
+              "children": [
+                {
+                  "name": "Visible",
+                  "command": 9020,
+                  "children": []
+                },
+                {
+                  "name": "Tabbed",
+                  "command": 9021,
+                  "children": []
+                },
+                {
+                  "name": "Show",
+                  "command": 9022,
+                  "children": []
+                }
+              ]
+            },
+            {
+              "name": "Properties",
+              "command": 4294967295,
+              "children": [
+                {
+                  "name": "Visible",
+                  "command": 9060,
+                  "children": []
+                },
+                {
+                  "name": "Tabbed",
+                  "command": 9061,
+                  "children": []
+                },
+                {
+                  "name": "Show",
+                  "command": 9062,
+                  "children": []
+                }
+              ]
+            },
+            {
+              "name": "Entities Browser",
+              "command": 4294967295,
+              "children": [
+                {
+                  "name": "Visible",
+                  "command": 9070,
+                  "children": []
+                },
+                {
+                  "name": "Tabbed",
+                  "command": 9071,
+                  "children": []
+                },
+                {
+                  "name": "Show",
+                  "command": 9072,
+                  "children": []
+                }
+              ]
+            },
+            {
+              "name": "World",
+              "command": 4294967295,
+              "children": [
+                {
+                  "name": "Visible",
+                  "command": 9090,
+                  "children": []
+                },
+                {
+                  "name": "Tabbed",
+                  "command": 9091,
+                  "children": []
+                },
+                {
+                  "name": "Show",
+                  "command": 9092,
+                  "children": []
+                }
+              ]
+            },
+            {
+              "name": "Show all",
+              "command": 8000,
+              "children": []
+            },
+            {
+              "name": "Hide all",
+              "command": 8001,
+              "children": []
+            },
+            {
+              "name": "All to windows",
+              "command": 8002,
+              "children": []
+            },
+            {
+              "name": "All to tab",
+              "command": 8003,
+              "children": []
+            }
+          ]
+        },
+        {
+          "name": "Toolbars",
+          "command": 4294967295,
+          "children": [
+            {
+              "name": "Main",
+              "command": 7001,
+              "children": []
+            },
+            {
+              "name": "Mode",
+              "command": 7002,
+              "children": []
+            }
+          ]
+        },
+        {
+          "name": "Viewport",
+          "command": 4294967295,
+          "children": [
+            {
+              "name": "Float",
+              "command": 7003,
+              "children": []
+            }
+          ]
+        },
+        {
+          "name": "Popup notification",
+          "command": 4294967295,
+          "children": [
+            {
+              "name": "Center",
+              "command": 7100,
+              "children": []
+            },
+            {
+              "name": "Top left",
+              "command": 7101,
+              "children": []
+            },
+            {
+              "name": "Top right",
+              "command": 7102,
+              "children": []
+            },
+            {
+              "name": "Bottom left",
+              "command": 7103,
+              "children": []
+            },
+            {
+              "name": "Bottom right",
+              "command": 7104,
+              "children": []
+            }
+          ]
+        },
+        {
+          "name": "",
+          "command": 65534,
+          "children": []
+        },
+        {
+          "name": "Field of view...",
+          "command": 7010,
+          "children": []
+        },
+        {
+          "name": "Cached aspect ratio...",
+          "command": 4294967295,
+          "children": [
+            {
+              "name": "21:9",
+              "command": 7108,
+              "children": []
+            },
+            {
+              "name": "16:9",
+              "command": 7105,
+              "children": []
+            },
+            {
+              "name": "16:10",
+              "command": 7106,
+              "children": []
+            },
+            {
+              "name": "4:3",
+              "command": 7107,
+              "children": []
+            },
+            {
+              "name": "NONE",
+              "command": 7109,
+              "children": []
+            }
+          ]
+        },
+        {
+          "name": "Overlay vertex sprites",
+          "command": 7011,
+          "children": []
+        },
+        {
+          "name": "List entities around camera...",
+          "command": 7012,
+          "children": []
+        },
+        {
+          "name": "",
+          "command": 65534,
+          "children": []
+        },
+        {
+          "name": "Meshes",
+          "command": 4294967295,
+          "children": [
+            {
+              "name": "None",
+              "command": 34214,
+              "children": []
+            },
+            {
+              "name": "Collision Type",
+              "command": 34216,
+              "children": []
+            },
+            {
+              "name": "Mesh entity type",
+              "command": 34215,
+              "children": []
+            },
+            {
+              "name": "Shadows",
+              "command": 34217,
+              "children": []
+            },
+            {
+              "name": "Texture density",
+              "command": 34219,
+              "children": []
+            },
+            {
+              "name": "Chunks count",
+              "command": 34218,
+              "children": []
+            },
+            {
+              "name": "Rendering LOD",
+              "command": 34220,
+              "children": []
+            },
+            {
+              "name": "Streaming LOD",
+              "command": 34221,
+              "children": []
+            },
+            {
+              "name": "Layer Build Tag",
+              "command": 34222,
+              "children": []
+            }
+          ]
+        },
+        {
+          "name": "Move to terrain level",
+          "command": 34223,
+          "children": []
+        },
+        {
+          "name": "Load layers around camera",
+          "command": 34224,
+          "children": []
+        },
+        {
+          "name": "Unload layers around camera",
+          "command": 34225,
+          "children": []
+        },
+        {
+          "name": "",
+          "command": 65534,
+          "children": []
+        },
+        {
+          "name": "Asset Browser\tCtrl+A",
+          "command": 34142,
+          "children": []
+        },
+        {
+          "name": "Log\tCtrl+L",
+          "command": 34203,
+          "children": []
+        },
+        {
+          "name": "Data Error Reporter",
+          "command": 34204,
+          "children": []
+        },
+        {
+          "name": "",
+          "command": 65534,
+          "children": []
+        },
+        {
+          "name": "Show free space around selection",
+          "command": 34226,
+          "children": []
+        },
+        {
+          "name": "Lock free space visualization",
+          "command": 34227,
+          "children": []
+        },
+        {
+          "name": "",
+          "command": 65534,
+          "children": []
+        },
+        {
+          "name": "Toggle display mode\tAlt+Ctrl+D",
+          "command": 34228,
+          "children": []
+        },
+        {
+          "name": "",
+          "command": 65534,
+          "children": []
+        },
+        {
+          "name": "&Customize editor shortcuts...\tAlt+Ctrl+G",
+          "command": 34213,
+          "children": []
+        },
+        {
+          "name": "Game Settings",
+          "command": 34212,
+          "children": []
+        },
+        {
+          "name": "Settings\tAlt+Ctrl+F",
+          "command": 34211,
+          "children": []
+        }
+      ]
+    },
+    {
+      "name": "&Edit",
+      "command": 4294967295,
+      "children": [
+        {
+          "name": "&Undo\tCtrl+Z",
+          "command": 33730,
+          "children": []
+        },
+        {
+          "name": "&Redo\tCtrl+Y",
+          "command": 33731,
+          "children": []
+        },
+        {
+          "name": "Undo History...",
+          "command": 34162,
+          "children": []
+        },
+        {
+          "name": "Undo tracks selection",
+          "command": 34163,
+          "children": []
+        },
+        {
+          "name": "",
+          "command": 65534,
+          "children": []
+        },
+        {
+          "name": "&Copy\tCtrl+C",
+          "command": 33778,
+          "children": []
+        },
+        {
+          "name": "Cu&t\tCtrl+X",
+          "command": 33777,
+          "children": []
+        },
+        {
+          "name": "&Paste\tCtrl+V",
+          "command": 33779,
+          "children": []
+        },
+        {
+          "name": "Paste Aligned Here\tCtrl+V",
+          "command": 34164,
+          "children": []
+        },
+        {
+          "name": "&Delete",
+          "command": 33732,
+          "children": []
+        },
+        {
+          "name": "",
+          "command": 65534,
+          "children": []
+        },
+        {
+          "name": "Copy Camera View\tAlt+Ctrl+C",
+          "command": 34165,
+          "children": []
+        },
+        {
+          "name": "Paste Camera View\tAlt+Ctrl+V",
+          "command": 34166,
+          "children": []
+        },
+        {
+          "name": "Reset Camera Rotation",
+          "command": 34167,
+          "children": []
+        },
+        {
+          "name": "",
+          "command": 65534,
+          "children": []
+        },
+        {
+          "name": "Paste Quest View\tCtrl+Shift+V",
+          "command": 34168,
+          "children": []
+        },
+        {
+          "name": "",
+          "command": 65534,
+          "children": []
+        },
+        {
+          "name": "Select",
+          "command": 4294967295,
+          "children": [
+            {
+              "name": "Select All\tCtrl+Shift+A",
+              "command": 34089,
+              "children": []
+            },
+            {
+              "name": "Unselect All\tCtrl+D",
+              "command": 34090,
+              "children": []
+            },
+            {
+              "name": "Invert Selection\tCtrl+I",
+              "command": 34091,
+              "children": []
+            },
+            {
+              "name": "Select By The Same",
+              "command": 4294967295,
+              "children": [
+                {
+                  "name": "Entity Template\tCtrl+Shift+E",
+                  "command": 34169,
+                  "children": []
+                },
+                {
+                  "name": "Tag\tCtrl+Shift+T",
+                  "command": 34170,
+                  "children": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Selection Mode",
+          "command": 4294967295,
+          "children": [
+            {
+              "name": "Active Layer",
+              "command": 34172,
+              "children": []
+            },
+            {
+              "name": "Multi Layer",
+              "command": 34171,
+              "children": []
+            }
+          ]
+        },
+        {
+          "name": "Center On Selected\tCtrl+Shift+C",
+          "command": 34173,
+          "children": []
+        },
+        {
+          "name": "",
+          "command": 65534,
+          "children": []
+        },
+        {
+          "name": "Layer Visibility",
+          "command": 4294967295,
+          "children": [
+            {
+              "name": "Hide Layers With Selected Objects",
+              "command": 34174,
+              "children": []
+            },
+            {
+              "name": "Unhide All Loaded Layers",
+              "command": 34175,
+              "children": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "&Mode",
+      "command": 4294967295,
+      "children": [
+        {
+          "name": "&Move",
+          "command": 34177,
+          "children": []
+        },
+        {
+          "name": "&Rotate",
+          "command": 34178,
+          "children": []
+        },
+        {
+          "name": "&Scale",
+          "command": 34179,
+          "children": []
+        },
+        {
+          "name": "Change\tSpace",
+          "command": 34180,
+          "children": []
+        },
+        {
+          "name": "",
+          "command": 65534,
+          "children": []
+        },
+        {
+          "name": "No snap",
+          "command": 34185,
+          "children": []
+        },
+        {
+          "name": "Snap to visual terrain",
+          "command": 34186,
+          "children": []
+        },
+        {
+          "name": "Snap to physical terrain",
+          "command": 34187,
+          "children": []
+        },
+        {
+          "name": "Snap to static collision",
+          "command": 34188,
+          "children": []
+        },
+        {
+          "name": "",
+          "command": 65534,
+          "children": []
+        },
+        {
+          "name": "Snap to pivot",
+          "command": 34189,
+          "children": []
+        },
+        {
+          "name": "Snap to bounding volume",
+          "command": 34190,
+          "children": []
+        },
+        {
+          "name": "",
+          "command": 65534,
+          "children": []
+        },
+        {
+          "name": "&Local space",
+          "command": 34182,
+          "children": []
+        },
+        {
+          "name": "&World space",
+          "command": 34181,
+          "children": []
+        },
+        {
+          "name": "&Change\tCtrl+Space",
+          "command": 34184,
+          "children": []
+        }
+      ]
+    },
+    {
+      "name": "Publish",
+      "command": 4294967295,
+      "children": [
+        {
+          "name": "Open Depot",
+          "command": 34129,
+          "children": []
+        },
+        {
+          "name": "Open Uncooked Depot",
+          "command": 34130,
+          "children": []
+        },
+        {
+          "name": "Open Workspace Depot",
+          "command": 34131,
+          "children": []
+        },
+        {
+          "name": "",
+          "command": 65534,
+          "children": []
+        },
+        {
+          "name": "Cook Occlusion for Marked Tiles",
+          "command": 34132,
+          "children": []
+        },
+        {
+          "name": "Cook Occlusion for All Tiles",
+          "command": 34133,
+          "children": []
+        },
+        {
+          "name": "Export Shadowmesh",
+          "command": 34134,
+          "children": []
+        },
+        {
+          "name": "Import Shadowmesh",
+          "command": 34135,
+          "children": []
+        },
+        {
+          "name": "Optimize Shadowmesh",
+          "command": 34136,
+          "children": []
+        },
+        {
+          "name": "Generate Navigation Data",
+          "command": 34137,
+          "children": []
+        },
+        {
+          "name": "",
+          "command": 65534,
+          "children": []
+        },
+        {
+          "name": "Resave Mod Xmls",
+          "command": 34138,
+          "children": []
+        },
+        {
+          "name": "",
+          "command": 65534,
+          "children": []
+        },
+        {
+          "name": "Cook Mod Strings",
+          "command": 34139,
+          "children": []
+        },
+        {
+          "name": "Cook Mod Sounds",
+          "command": 34140,
+          "children": []
+        },
+        {
+          "name": "Save and publish mod project",
+          "command": 34141,
+          "children": []
+        }
+      ]
+    },
+    {
+      "name": "Tools",
+      "command": 4294967295,
+      "children": [
+        {
+          "name": "",
+          "command": 65534,
+          "children": []
+        },
+        {
+          "name": "Script Studio...",
+          "command": 34124,
+          "children": []
+        },
+        {
+          "name": "Journal Editor...",
+          "command": 34251,
+          "children": []
+        },
+        {
+          "name": "World Environment Editor...",
+          "command": 34252,
+          "children": []
+        },
+        {
+          "name": "Attitude Editor...",
+          "command": 34259,
+          "children": []
+        },
+        {
+          "name": "Loot Editor...",
+          "command": 34260,
+          "children": []
+        },
+        {
+          "name": "Combine with loot entity",
+          "command": 34261,
+          "children": []
+        },
+        {
+          "name": "Localized Strings Editor...",
+          "command": 34242,
+          "children": []
+        },
+        {
+          "name": "Scene Sequencer...",
+          "command": 34243,
+          "children": []
+        },
+        {
+          "name": "Scene Validator...",
+          "command": 34244,
+          "children": []
+        },
+        {
+          "name": "Quest Blocks Validator...",
+          "command": 34245,
+          "children": []
+        },
+        {
+          "name": "Minimap Generator...",
+          "command": 34209,
+          "children": []
+        },
+        {
+          "name": "Blender Plugin Manager...",
+          "command": 34247,
+          "children": []
+        },
+        {
+          "name": "Asset Diff Tool",
+          "command": 34248,
+          "children": []
+        },
+        {
+          "name": "",
+          "command": 65534,
+          "children": []
+        },
+        {
+          "name": "Sound",
+          "command": 4294967295,
+          "children": [
+            {
+              "name": "Reload Soundbanks",
+              "command": 34151,
+              "children": []
+            },
+            {
+              "name": "Set Wwise path...",
+              "command": 34128,
+              "children": []
+            }
+          ]
+        },
+        {
+          "name": "Animation",
+          "command": 4294967295,
+          "children": [
+            {
+              "name": "Behaviors Listener...",
+              "command": 34232,
+              "children": []
+            },
+            {
+              "name": "Animations report...",
+              "command": 34250,
+              "children": []
+            },
+            {
+              "name": "Export list of anims...",
+              "command": 34253,
+              "children": []
+            }
+          ]
+        },
+        {
+          "name": "Level",
+          "command": 4294967295,
+          "children": [
+            {
+              "name": "Export global mappins",
+              "command": 34233,
+              "children": []
+            },
+            {
+              "name": "Export entity mappins",
+              "command": 34234,
+              "children": []
+            },
+            {
+              "name": "Export quest mappins",
+              "command": 34235,
+              "children": []
+            },
+            {
+              "name": "Export envProbes",
+              "command": 34236,
+              "children": []
+            },
+            {
+              "name": "",
+              "command": 65534,
+              "children": []
+            },
+            {
+              "name": "Update map pin entities",
+              "command": 34237,
+              "children": []
+            },
+            {
+              "name": "",
+              "command": 65534,
+              "children": []
+            },
+            {
+              "name": "Check Entities That Use Entity Handles",
+              "command": 34238,
+              "children": []
+            }
+          ]
+        },
+        {
+          "name": "Level specific",
+          "command": 4294967295,
+          "children": []
+        },
+        {
+          "name": "Gameplay",
+          "command": 4294967295,
+          "children": [
+            {
+              "name": "Update focus entity templates",
+              "command": 34239,
+              "children": []
+            },
+            {
+              "name": "Dump community agents",
+              "command": 34240,
+              "children": []
+            }
+          ]
+        },
+        {
+          "name": "Physics",
+          "command": 4294967295,
+          "children": [
+            {
+              "name": "Generate apex destruction statistics",
+              "command": 34152,
+              "children": []
+            },
+            {
+              "name": "Generate apex cloth statistics",
+              "command": 34153,
+              "children": []
+            },
+            {
+              "name": "Generate physx geometry statistics from collision cache",
+              "command": 34154,
+              "children": []
+            }
+          ]
+        },
+        {
+          "name": "",
+          "command": 65534,
+          "children": []
+        },
+        {
+          "name": "Debuggers",
+          "command": 4294967295,
+          "children": [
+            {
+              "name": "Launch The Marauder's Map...",
+              "command": 34241,
+              "children": []
+            },
+            {
+              "name": "World scene debugger",
+              "command": 34197,
+              "children": []
+            },
+            {
+              "name": "Run Community Debugger...",
+              "command": 34229,
+              "children": []
+            },
+            {
+              "name": "Quests Debugger...",
+              "command": 34230,
+              "children": []
+            },
+            {
+              "name": "Behavior Debugger...",
+              "command": 34231,
+              "children": []
+            },
+            {
+              "name": "",
+              "command": 65534,
+              "children": []
+            },
+            {
+              "name": "Static memory profiler...",
+              "command": 34698,
+              "children": []
+            },
+            {
+              "name": "",
+              "command": 65534,
+              "children": []
+            },
+            {
+              "name": "",
+              "command": 65534,
+              "children": []
+            },
+            {
+              "name": "Reload scripts",
+              "command": 34202,
+              "children": []
+            },
+            {
+              "name": "Reload resource definitions",
+              "command": 34200,
+              "children": []
+            },
+            {
+              "name": "Reload game definitions",
+              "command": 34201,
+              "children": []
+            }
+          ]
+        },
+        {
+          "name": "",
+          "command": 65534,
+          "children": []
+        },
+        {
+          "name": "Other tools ...",
+          "command": 4294967295,
+          "children": [
+            {
+              "name": "Move entities tool...",
+              "command": 34198,
+              "children": []
+            },
+            {
+              "name": "Entities Browser...",
+              "command": 34246,
+              "children": []
+            },
+            {
+              "name": "Screenshots",
+              "command": 34210,
+              "children": []
+            },
+            {
+              "name": "",
+              "command": 65534,
+              "children": []
+            },
+            {
+              "name": "Import texture source data",
+              "command": 34263,
+              "children": []
+            },
+            {
+              "name": "DLC List...",
+              "command": 34254,
+              "children": []
+            },
+            {
+              "name": "Show XML errors",
+              "command": 34256,
+              "children": []
+            },
+            {
+              "name": "Generate Env Paths",
+              "command": 34257,
+              "children": []
+            },
+            {
+              "name": "Create voiceset scenes from voicetag entries",
+              "command": 34258,
+              "children": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Help",
+      "command": 4294967295,
+      "children": [
+        {
+          "name": "",
+          "command": 65534,
+          "children": []
+        },
+        {
+          "name": "&Get help",
+          "command": 34125,
+          "children": []
+        },
+        {
+          "name": "&Report a bug...",
+          "command": 34127,
+          "children": []
+        },
+        {
+          "name": "&Share ideas and feedback...",
+          "command": 34126,
+          "children": []
+        },
+        {
+          "name": "",
+          "command": 65534,
+          "children": []
+        },
+        {
+          "name": "&About",
+          "command": 34123,
+          "children": []
+        }
+      ]
+    }
+  ],
+  "clientElapsedMs": 921.8049029586837
+}

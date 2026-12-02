@@ -1,0 +1,76 @@
+{
+  "schemaVersion": 1,
+  "parseTokenRVA": "0x3bdbaa0",
+  "nativeCodePageSHA256": "ea6e32bbb9c8aea278c2300ff0b1999c42b7721ddee9f08e8531ffa42ebabc07",
+  "rows": [
+    {
+      "source": "1:0:0:0",
+      "success": true,
+      "token": "1",
+      "consumed": 1,
+      "remaining": ":0:0:0",
+      "nativeAMD64CodeExecuted": true,
+      "stringAllocationAndASCIICRTStubbed": true,
+      "stubCalls": [
+        "0x1443b90c0",
+        "0x1443b90c0",
+        "0x1443b90c0",
+        "0x1439dfb70",
+        "0x1439dfff0",
+        "0x1439dfec0"
+      ]
+    },
+    {
+      "source": "\"1:0:0:0\"",
+      "success": true,
+      "token": "1:0:0:0",
+      "consumed": 9,
+      "remaining": "",
+      "nativeAMD64CodeExecuted": true,
+      "stringAllocationAndASCIICRTStubbed": true,
+      "stubCalls": [
+        "0x1439dfb70",
+        "0x1439dfff0",
+        "0x1439dfec0"
+      ]
+    },
+    {
+      "source": "unused",
+      "success": true,
+      "token": "unused",
+      "consumed": 6,
+      "remaining": "",
+      "nativeAMD64CodeExecuted": true,
+      "stringAllocationAndASCIICRTStubbed": true,
+      "stubCalls": [
+        "0x1443b90c0",
+        "0x1443b8df0",
+        "0x1443b8df0",
+        "0x1443b8df0",
+        "0x1443b8df0",
+        "0x1443b8df0",
+        "0x1443b8df0",
+        "0x1443b8df0",
+        "0x1439dfb70",
+        "0x1439dfff0",
+        "0x1439dfec0"
+      ]
+    },
+    {
+      "source": "\"v2:Line%C32one%C13Line%C32two\"",
+      "success": true,
+      "token": "v2:Line%C32one%C13Line%C32two",
+      "consumed": 31,
+      "remaining": "",
+      "nativeAMD64CodeExecuted": true,
+      "stringAllocationAndASCIICRTStubbed": true,
+      "stubCalls": [
+        "0x1439dfb70",
+        "0x1439dfff0",
+        "0x1439dfec0"
+      ]
+    }
+  ],
+  "nativeWindowsExecution": false,
+  "wholeConfigLoaderEmulated": false
+}

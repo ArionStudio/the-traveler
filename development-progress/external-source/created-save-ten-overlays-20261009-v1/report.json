@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "scope": "approved_Save210001_cold_loader_with_exact_ten_runtime_overlays",
+  "package": "/mnt/data/user/agent-state/the-traveler/created-save-ten-overlays-20261009-v1/package",
+  "privatePackage": "/tmp/witcher-audit/created-save-list-ready-v7",
+  "manifestSHA256": "e241a4603042e77f6615f053e0a02f0f7c89e432976b2b807c75623ed0209654",
+  "parentManifestSHA256": "48449ad63747a9f64ffb9ed6121361c6842edf315bd022a258cebe184f255fd6",
+  "files": {
+    "bootstrap_chain.py": "c6746259ea206d9d983e449b5506ce748424eeed8201f9598d6efe14f1fcf646",
+    "created_save_chain.py": "d0a6c541988d7d57051ab0e6f5e2af37540a134820d1ec595cdbfbf1a6a728d2",
+    "created_save_load.py": "38f233a3ed856cbf730d3e8fcbea0a6eebaea748df28a82d9010f3eb34e87102",
+    "created_save_loader.py": "37a6f1df92108ef5b7cae2471758a9524f7a25d9861b460213f74646ff4ebc50",
+    "created_save_operation.py": "b0a9e3b6b2ee850fd9d358b1e9f04144f489f04e2559d4cfa47273099f0392d8",
+    "isolated_cold_prepare.py": "63d5e9343f7dafd707943375f82c4272b96a014d74c5070d9c9d2239173fa3bc",
+    "isolated_relaunch.py": "eee018df362e56cbf3539ec29901db53dafb24626b3a8c5e8894ed34f5783d22",
+    "lifecycle.py": "76e37de1c534e56337f97b93e526b15c2e329f09e40995dc42afd71dab6ea939",
+    "created_save_intermediary.py": "146457cdf73f6314bacbf83aff8219788542e1d74d97a21838c27f7b27c69fd8",
+    "isolated_persistence.py": "9f9f8728c7d4ce5bc450cee3d96ddacd36b2f56bf79713b2a7856b71847b1076",
+    "worker.ps1": "9639e72d70c03b1a06898b0543f6b5e99dc5739453a47c330a1d400f3e2ddb13"
+  },
+  "peerReview": "approved",
+  "peer": "preview_context",
+  "sourceRecompositionVerifiedByPeer": true,
+  "localChecks": {
+    "historyAndOverlayCollectorCases": 23,
+    "overlaySubsetsActuallyExecuted": 1024,
+    "acceptedExactSets": 6,
+    "retainedOperationCacheCases": 10,
+    "pyCompile": true,
+    "totalNamedCases": 33
+  },
+  "integration": {
+    "sevenLoadHistoryCacheModulesByteExactFromApprovedV5": true,
+    "bothSelectionDescriptorsByteExactV5": true,
+    "originalSavePid": 28620,
+    "intermediaryNormalClosedPid": 28860,
+    "originalNativeMemoPhase": 9,
+    "brokerPhase": "unknown",
+    "createdSavePreviouslyLoaded": false,
+    "nativeMemoRewritten": false,
+    "nativeReadFunctions": 11,
+    "nativeWorkerSHA256": "9639e72d70c03b1a06898b0543f6b5e99dc5739453a47c330a1d400f3e2ddb13",
+    "privateBrokerOriginalSHA256": "1ae87a8de44ebdff6c2c44405a6f848d3a373ec20a3e0a0a7170ca5667c91f11",
+    "workerReadBoundAndSHAEveryExtraction": true
+  },
+  "nativeExecutedByThisAgent": false,
+  "checkpointRestorationVerified": false,
+  "diskDurabilityVerified": false,
+  "remaining": [
+    "Root native cold load of exact selected210001 file",
+    "Restored metadata/list/deferral/history snapshot comparison"
+  ]
+}

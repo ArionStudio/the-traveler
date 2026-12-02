@@ -1,0 +1,223 @@
+{
+  "schemaVersion": 1,
+  "createdUtc": "2026-10-08T11:56:44.480828+00:00",
+  "kind": "native-copy-v6-collision-and-source-review",
+  "artifacts": {
+    "/tmp/witcher-audit/isolated-bootstrap-native-source-v6/copy-runtime.ps1": {
+      "sha256": "8b774d6da164311825222a1a3cf0296ba15271298dad94b60cc42655c42e69e4",
+      "bytes": 40229
+    },
+    "/tmp/test-copy-collision-only-frozen-v6.ps1": {
+      "sha256": "9f6ceebf4eaf23bef6c923d040acf655f6618bde2f1a2516e8a403280fbc0332",
+      "bytes": 36930
+    },
+    "/tmp/test-copy-collision-reuse-frozen-v6.ps1": {
+      "sha256": "1b9df069c2a733927ede22be19bf3aa2bf31347acf4c317e117ad677b4834858",
+      "bytes": 46077
+    },
+    "/mnt/data/user/agent-state/the-traveler/completion-20261008/copy-collision-native-v6.json": {
+      "sha256": "672f2025eaf6b88371a16321481fc7d2eb4b3862272d98122da40f6614ae95e9",
+      "bytes": 314
+    }
+  },
+  "nativeCollisionReceipt": {
+    "schemaVersion": 1,
+    "readerSharingCollisionVerified": true,
+    "holdMilliseconds": 200,
+    "publicationMilliseconds": 247,
+    "deadlineDuringRetryRejected": true,
+    "expiredPublicationMilliseconds": 123,
+    "editorLaunched": false,
+    "inputInjected": false,
+    "personalFilesTouched": false,
+    "fixtureRetained": true,
+    "nativeFullRuntimeVerified": false
+  },
+  "independentSourceReview": {
+    "schemaVersion": 1,
+    "kind": "native-copy-v6-independent-review",
+    "executorSHA256": "8b774d6da164311825222a1a3cf0296ba15271298dad94b60cc42655c42e69e4",
+    "checks": {
+      "only_known_share_errors_retry": true,
+      "live_retry_deadline": true,
+      "authorized_deadline_wired": true,
+      "old_receipt_pin_before_retirement": true,
+      "old_pid_and_profiles_before_retirement": true,
+      "create_new_retirement": true,
+      "retirement_fsync_before_copy": true,
+      "old_count_still_exact": true,
+      "changed_size_cache_retained": true,
+      "obsolete_cache_retained": true,
+      "only_hash_equal_cache_moves": true,
+      "hash_miss_source_rewound_under_same_read_lock": true,
+      "fresh_fallback_rehashes_current_bytes": true,
+      "full_free_space_still_required": true,
+      "complete_source_after": true,
+      "complete_destination_readback": true
+    },
+    "sourceReviewApproved": true,
+    "originalNativeCollisionReproduced": true,
+    "originalCollisionReceipt": "/mnt/data/user/agent-state/the-traveler/completion-20261008/copy-original-collision-native-repro.json",
+    "v5NativeFixtureFailed": {
+      "operationId": "12e2f0bc20f043639cada3fe8b8d1b46",
+      "failureReceipt": "/mnt/data/user/agent-state/the-traveler/completion-20261008/copy-reuse-fixture-failure/24d740c934e547abba528da1107593b1.json",
+      "sha256": "732dccd49f0771dbed947fbfb0dfc813423234eab8199c93abd7874c1db18822",
+      "reason": "Any editor blocks partial reuse",
+      "filesCopied": 0,
+      "filesReused": 0,
+      "runtimeReused": false,
+      "notReplayed": true
+    },
+    "v6Fixtures": {
+      "test-copy-collision-only-frozen-v6.ps1": {
+        "path": "/tmp/test-copy-collision-only-frozen-v6.ps1",
+        "sha256": "9f6ceebf4eaf23bef6c923d040acf655f6618bde2f1a2516e8a403280fbc0332",
+        "nativeExecuted": false
+      },
+      "test-copy-collision-reuse-frozen-v6.ps1": {
+        "path": "/tmp/test-copy-collision-reuse-frozen-v6.ps1",
+        "sha256": "1b9df069c2a733927ede22be19bf3aa2bf31347acf4c317e117ad677b4834858",
+        "nativeExecuted": false
+      }
+    },
+    "reviewerWindowsOperations": false,
+    "nativeFullRuntimeVerified": false,
+    "limits": [
+      "Native collision/copy-cache execution pending root; source review alone not real disk proof.",
+      "Reuse moves matching owned files, does not hardlink; bad/obsolete cache retained and current source copied freshly.",
+      "Full current-source-after and complete new destination hash evidence required before adoption/launch.",
+      "Synthetic ten-file failure receipts are explicit fixture setup, not production provenance."
+    ]
+  },
+  "offlineReview": {
+    "coordinatorTestsPassed": 24,
+    "reusePrepareAdoptionTestsPassed": 7,
+    "sourceReviewApproved": true
+  },
+  "fullReuseNativeVerified": true,
+  "nativeFullRuntimeVerified": false,
+  "reviewerWindowsOperations": false,
+  "limits": [
+    "Native sharing-lock retry and nine ten-file cache/provenance cases passed; synthetic failed receipts were fixture setup.",
+    "Production268626-file copied runtime still requires complete source-after and destination hash readback; no launch/profile/save proof inferred."
+  ],
+  "nativeCacheFixture": {
+    "receipt": "/mnt/data/user/agent-state/the-traveler/completion-20261008/copy-reuse-native-v6/result.json",
+    "sha256": "7d8ce130b231ba6a51ea255b8b52c14e89ba7251d2b2f01294334a0e0398d07e",
+    "result": {
+      "reuse": {
+        "schemaVersion": 1,
+        "cases": [
+          {
+            "case": "valid",
+            "passed": true,
+            "newOperationId": "c310cd40a7da40809959f822bca98e5e",
+            "oldOperationId": "90efca7548634ecc8a09789e52829fc6",
+            "syntheticFailedReceipt": true,
+            "actualNativeCopyExecuted": true,
+            "complete": true
+          },
+          {
+            "case": "wrong_content",
+            "passed": true,
+            "newOperationId": "9a9c41036c2845f39021c8016e0cc84b",
+            "oldOperationId": "2b4eec5274a64ba9877e6873ea1d1e44",
+            "syntheticFailedReceipt": true,
+            "actualNativeCopyExecuted": true,
+            "complete": true
+          },
+          {
+            "case": "wrong_size",
+            "passed": true,
+            "newOperationId": "70d8adc6f0a94e29971d2ac7e157dd7f",
+            "oldOperationId": "8a9d4546d2db4020b11ba27fc1300f4d",
+            "syntheticFailedReceipt": true,
+            "actualNativeCopyExecuted": true,
+            "complete": true
+          },
+          {
+            "case": "obsolete_file",
+            "passed": true,
+            "newOperationId": "40cf7f444fc84af68a5e5774f76f6a61",
+            "oldOperationId": "92bd446fc134442295a9296244b4ca84",
+            "syntheticFailedReceipt": true,
+            "actualNativeCopyExecuted": true,
+            "complete": true
+          },
+          {
+            "case": "count_mismatch",
+            "passed": true,
+            "newOperationId": "4dc18421d902497f9a51b47df7e541f8",
+            "oldOperationId": "415e37940345434db618ed2cfc3a74d9",
+            "syntheticFailedReceipt": true,
+            "actualNativeCopyExecuted": true,
+            "complete": false
+          },
+          {
+            "case": "active_old_pid",
+            "passed": true,
+            "newOperationId": "ef1648a54aa24edc8a41439ba815a953",
+            "oldOperationId": "faf10daeec25419a98da56f937d9ebdf",
+            "syntheticFailedReceipt": true,
+            "actualNativeCopyExecuted": true,
+            "complete": false
+          },
+          {
+            "case": "wrong_receipt_hash",
+            "passed": true,
+            "newOperationId": "c95973d47ca44743a270a9f009c8a93c",
+            "oldOperationId": "1a8e5225354c4aa681181f0a18b9a0ab",
+            "syntheticFailedReceipt": true,
+            "actualNativeCopyExecuted": true,
+            "complete": false
+          },
+          {
+            "case": "foreign_retirement",
+            "passed": true,
+            "newOperationId": "ad874ba8059f4f909a9d2d05d26aadc1",
+            "oldOperationId": "5f04e5e20a3041bd870250bfb2a8e509",
+            "syntheticFailedReceipt": true,
+            "actualNativeCopyExecuted": true,
+            "complete": false
+          },
+          {
+            "case": "missing_retirement",
+            "passed": true,
+            "newOperationId": "fde22de09bc8403282603653063ae1fd",
+            "oldOperationId": "53a27ea886ed40d98ec8697ecb24468b",
+            "syntheticFailedReceipt": true,
+            "actualNativeCopyExecuted": true,
+            "complete": false
+          }
+        ],
+        "validTenFilePartialReuseVerified": true,
+        "verifiedCacheFallbackVerified": true,
+        "completeFinalHashEvidenceVerified": true,
+        "syntheticFailedReceipts": true,
+        "editorLaunched": false,
+        "inputInjected": false,
+        "personalFilesTouched": false,
+        "fixtureRetained": true,
+        "nativeFullRuntimeVerified": false
+      },
+      "inputInjected": false,
+      "nativeFullRuntimeVerified": false,
+      "collision": {
+        "schemaVersion": 1,
+        "readerSharingCollisionVerified": true,
+        "holdMilliseconds": 200,
+        "publicationMilliseconds": 251,
+        "deadlineDuringRetryRejected": true,
+        "expiredPublicationMilliseconds": 122,
+        "editorLaunched": false,
+        "inputInjected": false,
+        "personalFilesTouched": false,
+        "fixtureRetained": true,
+        "nativeFullRuntimeVerified": false
+      },
+      "schemaVersion": 1,
+      "editorLaunched": false
+    },
+    "verifiedScope": "Native ten-file private fixture with synthetic old failed receipts; changed bytes copied fresh, exact bytes moved, provenance/count/live-PID failures rejected."
+  }
+}

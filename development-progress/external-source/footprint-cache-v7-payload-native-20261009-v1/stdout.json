@@ -1,0 +1,150 @@
+{
+    "schemaVersion":  1,
+    "operationId":  "b4622633cb6d466bac09c4c90f7db5af",
+    "kind":  "two_footprint_texture_cache_observation",
+    "sourceRoot":  "C:/Program Files (x86)/Steam/steamapps/common/The Witcher 3/content/content0",
+    "readerSHA256":  "a1802079b1430c9a90bc69ed3ef0da19e130f7c87df4f20968f565cb36c0a572",
+    "cacheCount":  1,
+    "selectedEntries":  2,
+    "selectedPayloadBytes":  16075,
+    "nativeBytesRead":  13565978,
+    "records":  [
+                    {
+                        "path":  "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3\\content\\content0\\texture.cache",
+                        "state":  "version7_native_layout_verified",
+                        "modifiedUtc":  "2026-10-08T15:09:34.8298944Z",
+                        "tableSHA256":  "768867262da894f7aa70256f6f64729e896809258f2374aaac390ac4c02e1aaa",
+                        "footerSHA256":  "e4ceea4ac9eaf69cb2b117dbb3c547d33b859c8460dfe8d74ff369f6c15fd875",
+                        "bytes":  31255704789,
+                        "bytesRead":  13565978,
+                        "version":  7,
+                        "selected":  [
+                                         {
+                                             "side":  "left",
+                                             "depotName":  "environment\\textures_tileable\\decals\\human\\human_footprint_shoe_left_mud.xbm",
+                                             "cacheKey":  "569c9fec",
+                                             "tableRowSHA256":  "0914b5dc140ed4b4fa2ab9c09ce84eae81fd86a3923aa61e42d86d7aa165e568",
+                                             "width":  256,
+                                             "height":  256,
+                                             "mips":  9,
+                                             "slices":  1,
+                                             "format":  7,
+                                             "format2":  4,
+                                             "cube":  0,
+                                             "compression":  1,
+                                             "uncompressedBytes":  43704,
+                                             "mipOffsets":  3,
+                                             "parts":  [
+                                                           {
+                                                               "mipIndex":  3,
+                                                               "bytes":  5738,
+                                                               "uncompressedBytes":  32768,
+                                                               "offset":  24007782400,
+                                                               "sha256":  "edfd853f260c052eb6f21bb65ad173da2939bf2cb40d09365d028ba7bbc4d7ef",
+                                                               "outputPath":  "payloads/cache0-left-mip3.bin",
+                                                               "raw":  null
+                                                           },
+                                                           {
+                                                               "mipIndex":  2,
+                                                               "bytes":  1555,
+                                                               "uncompressedBytes":  8192,
+                                                               "offset":  24007788138,
+                                                               "sha256":  "6dd4705536e4fb3f30315e659659772be2eef6737a6f86b692241a948ff370e2",
+                                                               "outputPath":  "payloads/cache0-left-mip2.bin",
+                                                               "raw":  null
+                                                           },
+                                                           {
+                                                               "mipIndex":  1,
+                                                               "bytes":  492,
+                                                               "uncompressedBytes":  2048,
+                                                               "offset":  24007789693,
+                                                               "sha256":  "59d1b72f63176945486dd1f44f471f4ed179ebcdc331a17f3019fe34f54afcd0",
+                                                               "outputPath":  "payloads/cache0-left-mip1.bin",
+                                                               "raw":  null
+                                                           },
+                                                           {
+                                                               "mipIndex":  0,
+                                                               "bytes":  220,
+                                                               "uncompressedBytes":  696,
+                                                               "offset":  24007790185,
+                                                               "sha256":  "6c2d898f87e74c0db2a6e91d8c4281921e14647dae36e131f312e727f8fefb60",
+                                                               "outputPath":  "payloads/cache0-left-mip0.bin",
+                                                               "raw":  null
+                                                           }
+                                                       ]
+                                         },
+                                         {
+                                             "side":  "right",
+                                             "depotName":  "environment\\textures_tileable\\decals\\human\\human_footprint_shoe_right_mud.xbm",
+                                             "cacheKey":  "4838523b",
+                                             "tableRowSHA256":  "3f8d25327d0eaa0fbd0dc8b3a2f59820a3a698e32a9974798f47f8b503a9df6c",
+                                             "width":  256,
+                                             "height":  256,
+                                             "mips":  9,
+                                             "slices":  1,
+                                             "format":  7,
+                                             "format2":  4,
+                                             "cube":  0,
+                                             "compression":  1,
+                                             "uncompressedBytes":  43704,
+                                             "mipOffsets":  3,
+                                             "parts":  [
+                                                           {
+                                                               "mipIndex":  3,
+                                                               "bytes":  5723,
+                                                               "uncompressedBytes":  32768,
+                                                               "offset":  24007790592,
+                                                               "sha256":  "00e8f1ebf874f025c1204e9182797d8af7a7c551c23f2d3b14d7848062b93f86",
+                                                               "outputPath":  "payloads/cache0-right-mip3.bin",
+                                                               "raw":  null
+                                                           },
+                                                           {
+                                                               "mipIndex":  2,
+                                                               "bytes":  1627,
+                                                               "uncompressedBytes":  8192,
+                                                               "offset":  24007796315,
+                                                               "sha256":  "7c13cb9944fbaa164dcf8e63db45a913083eee67649db67317429fb1c5d39539",
+                                                               "outputPath":  "payloads/cache0-right-mip2.bin",
+                                                               "raw":  null
+                                                           },
+                                                           {
+                                                               "mipIndex":  1,
+                                                               "bytes":  482,
+                                                               "uncompressedBytes":  2048,
+                                                               "offset":  24007797942,
+                                                               "sha256":  "e1a5fef57bbe99daf460a8d97deff2d7e233c3d5997145aab92cd3e48163647f",
+                                                               "outputPath":  "payloads/cache0-right-mip1.bin",
+                                                               "raw":  null
+                                                           },
+                                                           {
+                                                               "mipIndex":  0,
+                                                               "bytes":  238,
+                                                               "uncompressedBytes":  696,
+                                                               "offset":  24007798424,
+                                                               "sha256":  "5c548bc9d096239a4ca0c1dd5b20f04b3e47ac88d7dc6eb1dedc2331f36666d9",
+                                                               "outputPath":  "payloads/cache0-right-mip0.bin",
+                                                               "raw":  null
+                                                           }
+                                                       ]
+                                         }
+                                     ],
+                        "wholeCacheHashVerified":  false,
+                        "cacheSnapshotAtomic":  false,
+                        "footerChecksumVerified":  false,
+                        "nativeTextureParserVerified":  false,
+                        "nativeCookVerified":  false,
+                        "nativeRenderVerified":  false
+                    }
+                ],
+    "stockWritten":  false,
+    "gameHookInstalled":  false,
+    "wholeCacheHashVerified":  false,
+    "cacheSnapshotAtomic":  false,
+    "originalUpperMipContentVerified":  false,
+    "nativeTextureParserVerified":  false,
+    "nativeCookVerified":  false,
+    "nativeRenderVerified":  false,
+    "offlineInflateAndResidentComparisonRequired":  true,
+    "replayAllowed":  false,
+    "createdUtc":  "2026-10-09T17:16:37.8728173Z"
+}

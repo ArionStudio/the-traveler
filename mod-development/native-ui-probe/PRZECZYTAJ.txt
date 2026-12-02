@@ -1,0 +1,540 @@
+Próba natywnej mapy, the_traveler
+
+Projekt Windows: C:\WitcherMod\project\the_traveler\the_traveler.w3edit
+Wyniki narzędzi: C:\WitcherMod\verification\native-map-slice-v1\logs
+
+Ta próba rozszerza oryginalną mapę o małe wejście i rozwijany panel.
+Planer jest trzecim przyciskiem we wspólnym natywnym pasku zmiany misji i celu.
+Wyświetla ujawnione cele aktualnie śledzonej misji: aktywne, ukończone i nieudane.
+Nie wyświetla przyszłych, nieujawnionych celów ani wierszy demonstracyjnych.
+Szczegóły zawierają bieżący, lokalizowany opis z dziennika gry.
+Nie jest pełnym planerem: optymalizacja trasy, historia wyborów i minimapa
+pozostają kolejnymi etapami.
+
+W kontekście działającej gry:
+- P lub tymczasowo R1: otwórz/zamknij panel.
+- Strzałki/D-pad: podgląd wiersza bez przesuwania mapy.
+- Enter/A: szczegóły; aktywny cel z natywnym znacznikiem wskazuje miejsce na mapie.
+- Strzałki/D-pad w szczegółach oraz kółko myszy: przewijanie długiego opisu.
+- Esc/B: szczegóły -> lista -> zwykła mapa.
+- Mysz: podgląd po wskazaniu wiersza; kliknięcie wskazuje aktywny cel na mapie.
+- Przycisk Szczegóły w stopce otwiera szczegóły; Lista/Mapa przywraca poprzedni widok.
+
+Do sprawdzenia w rendererze:
+1. Małe wejście i czytelność przy WQHD oraz bieżącej skali UI.
+2. Brak zasłaniania mapy przez schowany panel i brak przechwytywania wejścia.
+3. Długie polskie wpisy, zaznaczenie, podgląd, powrót i przewijanie stron.
+4. Podgląd nie przesuwa mapy; potwierdzenie prawdziwego celu wskazuje jego miejsce.
+5. Potwierdzenie nie zmienia śledzonego zadania ani wyróżnionego celu dziennika.
+6. Po zamknięciu działają oryginalne kontrolki mapy, quest tracker i szybka podróż.
+7. Po wykonaniu celu i ponownym otwarciu mapy status oraz opis są aktualne.
+8. Brak śledzonej misji lub znacznika daje czytelny komunikat bez zastępczych danych.
+
+Lista pobiera dane przy otwieraniu i co sekundę, gdy jest rozwinięta.
+Wywołania adaptera następują w kolejnej klatce, po zakończeniu natywnego
+powiadomienia o zmianie dziennika. Po trzech wywołaniach bez odpowiedzi
+interfejs wyświetla błąd i ponawia odczyt co 10 sekund.
+Zmiana stanu celu zachowuje zaznaczenie według jego identyfikatora.
+Mapa zatrzymuje czas gry, więc zwykły postęp sprawdza się po zamknięciu mapy.
+Testy stanów danych: python3 mod-development/native-ui-probe/test-projection.py.
+Testy te nie zastępują próby renderowania i dostarczenia danych w REDkicie.
+
+Pliki game UI i pełna klasa MapMenu w projekcie Windows to prywatne kopie
+z legalnej instalacji. Nie publikować ich automatycznie jako dokumentacji.
+Nie instalowano tej paczki do zwykłej gry. Podgląd i sterowanie v6 są potwierdzone
+przez użytkownika. Adapter danych v7 i AS3 kompilują się; import zachowuje natywne
+elementy graficzne. W próbie v7 gra nie rozpoznała OnPlannerRequestData,
+więc dostarczenie danych oraz wskazanie celu nadal nie są potwierdzone.
+Poprawka v8 ogranicza brak odpowiedzi i usuwa wywołania podczas powiadomień.
+Reload zasobu mapy przeładowuje interfejs, ale nie zastępuje kompilacji skryptów.
+Pełny log startu pokazuje 1527 plików gry i osobny przebieg jednego pliku
+projektu, z dodaniem metod oraz pomyślną kompilacją rozszerzenia.
+Późniejsze przeładowania w Script Studio i REDkicie wczytały tylko bazę.
+Liczba 1527 nie oznaczała więc, że projekt nigdy nie był podłączony.
+Następna próba: zapisać pracę i normalnie uruchomić ponownie REDkit,
+otworzyć ten sam projekt i sprawdzić Planer bez używania F7.
+Restart ma sprawdzić ponowne wczytanie rozszerzenia projektu przy starcie.
+Po tej próbie użytkownik potwierdził widoczne cele rzeczywistej misji.
+Nie zmieniono ustawienia useLooseScripts ani nie wgrano precompiled.rsblob.
+
+Użytkownik potwierdził rzeczywiste cele misji po normalnym restarcie REDkita.
+Wersja v9 używa natywnej lokalizacji przez CommonUtils.getLocalization i klucze
+the_traveler_planner_*. Własne teksty są zapisane w bazie projektu
+LocalEditorStringDataBaseW3_UTF8_mod.db, w kategorii The Traveler UI.
+Katalog źródłowy: source/planner-locales.json, 16 tekstów w 17 językach gry.
+Nie ma słownika tłumaczeń w pliku SWF. O języku tekstów decyduje gra.
+Identyfikatory 10000000-10000015 należą do istniejącej przestrzeni projektu.
+Aktualizacja bazy wymagała zamknięcia REDkita i utworzenia nowych połączeń
+przy starcie. Plik adaptera skryptowego oraz konfiguracja projektu pozostały te same.
+Testy bazy: python3 mod-development/native-ui-probe/test-localization.py.
+Użytkownik potwierdził angielskie teksty nowych kluczy po starcie REDkita.
+Potwierdził także opis misji, wskazanie aktywnego celu na mapie przez A/Enter
+oraz zachowanie tej samej śledzonej misji.
+Odświeżanie po ukończeniu celu przeszło testy stanów interfejsu;
+rzeczywista zmiana statusu podczas gry nie została jeszcze odtworzona.
+Renderowanie i układ pozostałych języków nie zostały jeszcze sprawdzone w grze.
+
+Podgląd web jako odniesienie funkcjonalne:
+https://workstation.example:19452/velen-trasa.html
+Rzeczywisty wygląd moda oceniamy w REDkicie; stare ilustracje planu nie są podglądem 1:1.
+
+Poprawka czytelności v12:
+Szczegóły zaczynają się od wybranego celu i jego stanu. Poniżej jest nazwa
+misji, przewijany opis dziennika i inne ujawnione cele tej samej misji.
+Nagłówki pozostają widoczne podczas przewijania. Lista zachowuje wybór.
+Podgląd listy pokazuje wybrany cel, stan i opis misji bez ruchu mapy.
+Opis jest kontekstem misji. Adapter nie zawiera odrębnej pomocy dla każdego
+kroku, zależności, wyborów ani przyszłych nieujawnionych etapów.
+Hover daje podgląd, klik celu wskazuje go na mapie, natywne Details otwiera
+szczegóły. Sterowanie klawiaturą i padem oraz lokalizacja pozostają natywne.
+
+33 testy stanów, wejścia i układu przeszły. Kompilacja AS3 i import zasobu
+zakończyły się kodem 0. Zachowano wszystkie 854 tagi i grafiki zasobu;
+zmienił się wyłącznie kod interfejsu. Renderowanie wymaga próby w grze.
+
+v10 odtworzył awarię także po pełnym restarcie, przy otwieraniu mapy.
+v11 zachowuje nowy układ, ale usuwa ColorTransform i wymuszony bold.
+Ten wariant również odtworzył awarię. v12 zastępuje odczyt maxScrollV
+pomiarem textHeight/height podczas inicjalizacji. Przyczyna pozostaje
+niepotwierdzona do końca próby natywnej.
+Podmianę trzech plików UI wykonano przy zamkniętym edytorze z kopią zapasową;
+konfiguracja projektu, adapter i baza lokalizacji pozostały bez zmian.
+Normalny start REDkita ładuje aktualny zasób. Nie używać F7.
+
+Punkt startowy zmieniono w preferencjach REDkita z part3_review.redgame
+na game/hub_definitions/novigrad_part1.redgame. Wybrany zasób jest widoczny
+na głównym pasku. Uruchamia go ikona joysticka bezpośrednio przed listą.
+To gotowy punkt testowy. Nie dodaje fikcyjnej historii dziennika ani faktów.
+Native runtime test v12 trwa; brak jeszcze potwierdzenia stabilności.
+
+Osobna poprawka odczytu ujawnionych wpisów opisu zgodnie z dziennikiem
+jest skompilowana prywatnie, ale nie została wgrana do projektu.
+Jej późniejsze włączenie wymaga normalnego restartu REDkita, bez F7.
+
+Istniejący kandydat do testu postępu w natywnym Load Game:
+zapis ręczny 2026-10-06 05:22:33, miniatura Geralta w słonecznym terenie.
+Zapis jest w wersji 5.0. Miniatura nie potwierdza historii misji.
+Agent nie wczytywał ani nie zmieniał tego zapisu.
+
+Aktualna zasada sterowania, 7 października 2026
+
+Użytkownik przejął sterowanie Windowsem i REDkitem. Agent nie wysyła
+kliknięć ani klawiszy oraz nie uruchamia, aktywuje, zatrzymuje ani zamyka
+okien. Zapisany poniżej pomocnik jest materiałem historycznym i sam
+w sobie nie zezwala na ponowne sterowanie. Kod, kompilację oraz analizę
+logów prowadzi agent. Próby w grze wykonuje użytkownik.
+
+Zdalne sterowanie REDkitem, sprawdzone 7 października 2026
+
+Te ustalenia zapisujemy, żeby kolejna sesja nie szukała ponownie sposobu
+otwierania projektu, uruchamiania próby i wysyłania klawiszy. Dotyczą REDkita
+na WINDOWS-PC, konto user. Nie są zgodą na przejęcie pulpitu ani
+potwierdzeniem, że aktualny kandydat UI działa. Stan kompilacji i prób jest
+w docs/reviews/feasibility-evidence/native-map-ui-slice.json.
+
+Połączenie i pomocnik:
+- SSH: user@windows-pc, BatchMode=yes, ConnectTimeout=10.
+- Program: C:\Program Files (x86)\Steam\steamapps\common\The Witcher 3 REDkit\bin\x64_RedKit\editor.exe
+- Projekt: C:\WitcherMod\project\the_traveler\the_traveler.w3edit.
+- Trwałe źródła własnego pomocnika w repozytorium:
+  mod-development/verification/remote-redkit/control.py i worker.ps1.
+- Dotychczasowa kopia robocza na work: /tmp/witcher-audit/desktop-map-test/control.py.
+- Dotychczasowy worker Windows: C:\WitcherMod\verification\desktop-map-test-20261007\worker.ps1.
+- Zadanie Windows: TravelerDesktopMapTest-20261007. Principal używa konta
+  WINDOWS-PC\user, LogonType Interactive i RunLevel Limited. PowerShell
+  działa z -STA w zalogowanej sesji pulpitu. Sam proces SSH nie zastępuje
+  tej sesji przy sterowaniu oknami.
+
+Pliki w /tmp i zadanie są robocze. Źródła pomocnika są zachowane w repo.
+Sprawdź obecność oraz treść kopii roboczej przed
+ponownym użyciem; nie odtwarzaj zadania automatycznie po samym odczycie
+tego dokumentu. Kontroler zapisuje job.json z unikalnym identyfikatorem,
+uruchamia istniejące zadanie i pobiera osobny JSON wyniku oraz screenshot.
+Nie uruchamiaj drugiej akcji, gdy poprzednie zadanie ma stan Running.
+Po timeout sprawdź wynik tej samej akcji zamiast ponownie wysyłać klawisz.
+
+Okno i kontrola fokusu:
+- Znajdź PID editor.exe w tej samej interaktywnej sesji co worker.
+- MainWindowTitle/MainWindowHandle może wskazywać Asset Browser albo być
+  puste. Dla głównego edytora użyj targetMain: true. Pomocnik wylicza okna
+  należące do PID i wybiera największy prostokąt. Potwierdź na obrazie,
+  że wybrane okno jest widoczne i nie jest zminimalizowane.
+- Autoryzowane sterowanie edytorem może przywrócić i aktywować wybrane
+  okno należące do sprawdzonego PID. W źródłach pomocnika akcje wejścia
+  wymagają expectedPid z poprzedniej inspekcji. Zmieniony PID blokuje akcję.
+- Po aktywacji oraz bezpośrednio przed kliknięciem/klawiszem sprawdź
+  GetForegroundWindow i GetWindowThreadProcessId. Jeśli aktywacja nie
+  zadziałała lub użytkownik przełączył się do innej aplikacji, zatrzymaj
+  akcję. Nie wysyłaj wejścia do tej aplikacji.
+  Warunek po zdefiniowaniu NativeMapDesktop i ustaleniu $p:
+
+  $front = [NativeMapDesktop]::GetForegroundWindow()
+  [uint32]$frontPid = 0
+  $null = [NativeMapDesktop]::GetWindowThreadProcessId($front, [ref]$frontPid)
+  if ($frontPid -ne $p.Id) { throw 'Inna aplikacja ma fokus; wejście zablokowane' }
+
+Zrzut CopyFromScreen pokazuje rzeczywisty pulpit w prostokącie okna.
+Przykryte lub zminimalizowane okno może dać obraz innej aplikacji albo
+pulpitu. Sam zrzut i Success=true nie dowodzą widocznego UI REDkita ani
+działania Planera. Sprawdź obraz, PID, prostokąt oraz log właściwej próby.
+
+CLI trwałej wersji pomocnika, najpierw inspekcja:
+  python3 mod-development/verification/remote-redkit/control.py --help
+  python3 mod-development/verification/remote-redkit/control.py --target user@windows-pc --remote-dir C:/WitcherMod/verification/desktop-map-test-20261007 --task TravelerDesktopMapTest-20261007 status
+  python3 mod-development/verification/remote-redkit/control.py --target user@windows-pc --remote-dir C:/WitcherMod/verification/desktop-map-test-20261007 --task TravelerDesktopMapTest-20261007 run snapshot '{"targetMain":true}'
+
+Nowe setup wymaga jawnego --windows-user 'WINDOWS-PC\user'. Nie zastępuje
+istniejącego zadania. Run gamekey przyjmuje np. '{"key":"F10","expectedPid":123,"targetMain":true}'.
+123 jest przykładem, użyj PID z aktualnego wyniku. Result JOB_ID odzyskuje
+wynik bez powtarzania akcji. Target, remote-dir, task, output-dir i editor-path
+są parametrami. Używaj jednego kontrolera i katalogu wyników dla danego zadania.
+Trwałe źródła dodają blokadę równoległych lokalnych wywołań, kontrolę PID
+oraz właściciela punktu kliknięcia. Nie zostały jeszcze wdrożone na Windows.
+Dotychczasowe zadanie nadal może wskazywać starszy worker.
+Kontrole lokalne bez połączenia: python3 mod-development/verification/remote-redkit/test_control.py.
+
+Otwarcie projektu i Play:
+- W Welcome wpis ostatniego projektu wymagał prawdziwego dwukliku myszy.
+  UIAutomation InvokePattern nie otworzył projektu. Sprawdzony punkt był
+  względnie x=140, y=463 przy prostokącie Welcome [930,296,1630,1096].
+- Play wybranej definicji gry to joystick bezpośrednio przed listą
+  .redgame na głównym pasku. Sprawdzony punkt był względnie x=489, y=95
+  przy prostokącie głównego okna [-8,-8,2568,1400]. Tooltip i natywna
+  dokumentacja potwierdzają przeznaczenie tej kontrolki.
+- Te liczby dotyczą wyłącznie sprawdzonego układu i rozdzielczości.
+  Przed użyciem zobacz aktualny zrzut i tooltip. Nie stosuj ich w ciemno
+  po przesunięciu okna, zmianie DPI, rozdzielczości lub układu pasków.
+- Niebieski zegar na pasku steruje streamingiem edytora. Nie traktuj go
+  jako pauzy gry. F9 wykonuje zrzut pamięci; nie uruchamia Play.
+
+Klawisze gry i normalne zamknięcie:
+- F10 przy fokusie gry kończy Play i wraca do edytora. Edytor zostaje
+  otwarty. Alt+F4 zamyka edytor normalnie; zachowaj dialog zapisu pracy.
+- SendKeys sprawdza się w natywnych oknach edytora, ale bywa ignorowane
+  przez uruchomioną grę. Dla gry pomocnik używa keybd_event z kodem
+  skanowania z MapVirtualKey(vk, 0), przytrzymuje klawisz przez 150 ms,
+  a zwolnienie wykonuje w finally. Sprawdzano w ten sposób M i F10.
+- Oczekuj na zamknięcie procesu krótkimi odczytami Get-Process. To osobny
+  krok po Alt+F4; wysłanie klawisza nie potwierdza zakończenia procesu.
+  Nie używaj Stop-Process/TaskKill ani wymuszonego zamknięcia.
+- Nie używaj F7 do odświeżania rozszerzenia projektu. W tej konfiguracji
+  późniejsze przeładowanie skryptów wczytywało samą bazę. Normalny restart
+  REDkita i otwarcie projektu ponownie ładowały rozszerzenie.
+
+Prywatne dowody metody są obok kontrolera i workera jako JSON/PNG.
+Przykłady: launch-c09d263f.json potwierdza okno Welcome i jego prostokąt;
+gamekey-4fd1e575.json zapisuje PID, fokus i prostokąt głównego okna.
+Nie publikuj pełnych źródeł gry ani screenshotów jako części pomocnika.
+
+Przerwa przed wyłączeniem Windowsa, 7 października 2026
+
+Ostatni znany stan z próby natywnej: na Windows wgrano UI v14 przy zamkniętym
+edytorze. Edytor PID 30664 zatrzymał się na Welcome. Projekt nie został otwarty,
+ponieważ kontrola fokusu zablokowała wejście przy aktywnym PID 12696.
+v14 nie ma potwierdzenia działania w grze. Prywatny kandydat v15 z leniwą
+inicjalizacją panelu skompilował się i przeszedł 41 kontroli, ale nie został
+wgrany. Wynik jego importu musi być sprawdzony w istniejącym raporcie.
+Wersje pełnych zasobów UI i fragmentu AS w repozytorium pozostały v12.
+Po wznowieniu najpierw sprawdź dostępność Windowsa, proces, okno i hashe
+projektu. Nie podmieniaj automatycznie zasobów ani definicji startowej gry.
+Na prośbę użytkownika zakończono zdalne akcje; ten zapis nie uruchamia zadania.
+
+Próba izolacji v15, 7 października 2026
+
+Log i raport Witcher3_20261007_120007441 potwierdzają kolejną awarię
+v14 podczas inicjalizacji mapy. Przy zamkniętym REDkicie wgrano v15,
+z kopią zapasową trzech plików UI. Skrypt adaptera, baza lokalizacji,
+projekt i ustawienia gry pozostały niezmienione. Rozszerzony panel nie
+powstaje przy otwieraniu mapy; tworzy się dopiero przy otwarciu Planera.
+Próba użytkownika: najpierw samo M po Play. Jeśli mapa działa, dopiero P.
+Wynik rozróżnia inicjalizację mapy od tworzenia i rysowania panelu.
+Wersja nie ma jeszcze potwierdzenia działania w REDkicie.
+
+Aktualny punkt kontynuacji, v18, 7 października 2026
+
+Użytkownik potwierdził, że v15 otwiera mapę przez M, a awaria występuje
+dopiero po P. MapTimer osiągnął END. Wcześniejszy odczyt wyniku jako
+awarii bez P był błędny. Przy zamkniętym edytorze wgrano v18, wyłącznie
+v15 z oznaczeniami [WP18] przed i po tworzeniu panelu oraz wywołaniach
+natywnego formatowania tekstu. 43 kontrole przeszły, import i kontrola
+zasobów przeszły. To diagnostyka, bez potwierdzonej naprawy. v16 i v17
+nie były wgrane. Prywatne artefakty oraz kopie są zachowane.
+Użytkownik uruchamia Play, M, P; agent tylko odczytuje log przez SSH.
+Odczytaj ostatnie [WP18] przed następną zmianą. Nie zmieniaj ustawień,
+adaptera, bazy tłumaczeń ani punktu startowego w tym teście.
+
+Próba v19, 7 października 2026
+
+v18 otwiera mapę, ale P nadal wywołuje AV. Log [WP18] kończy diagnostykę
+na pomyślnym zakończeniu początkowych klatek; brak oznaczeń wejścia P,
+wpShow, tworzenia panelu i formatowania. To nie wskazuje jeszcze metody
+sprawczej. Dump ma nieprawidłowe linki w wewnętrznym węźle natywnym;
+atrybucja do kompilatora pozostaje wnioskiem, bez pełnych symboli.
+Wgrano v19 przy zamkniętym edytorze. P/R1 zostaje przechwycone, bez
+wpShow i wpClose. Brak otwarcia Planera jest celowy w tej diagnostyce.
+Próba użytkownika: Play, M, P; nie klikać Planera myszą. Odczytaj [WP19]
+i sprawdź przetrwanie procesu. 45 kontroli, kompilacja, import i kontrola
+zasobów przeszły. To diagnostyka, nie gotowa naprawa.
+
+Próba v20, 7 października 2026
+
+v19 przechwycił P bez awarii; log potwierdza code80 i żywy PID25060.
+Dump v18 wskazuje natywne przetwarzanie węzłów instrukcji AVM2, co
+potwierdzają nazwy opkodów w natywnej tabeli. Nie wskazuje konkretnej
+metody moda ani dokładnego natywnego optymalizatora.
+Użytkownik zapisał pracę i zamknął REDkit normalnie. Wgrano v20; P znowu
+otwiera Planer. Duża wpDraw podzielona na mniejsze metody, bez zmiany
+nowego układu, tekstów i działania. Graf głównej metody zmalał z 490
+do 264 instrukcji; 45 kontroli, kompilacja, import i kontrola zasobów
+przeszły. Próba natywna użytkownika: Play, M, P, następnie Enter.
+Odczytaj [WP20] i rozróżnij listę od szczegółów. Naprawa niepotwierdzona.
+Nie promuj jeszcze prywatnego źródła i zasobów do bazowych plików repo.
+
+Kontrole bez Play i wskazany fragment awarii, 7 października 2026
+
+Na prośbę użytkownika wykonuj bez Play kontrole zasobów, kompilacji,
+sygnatur oraz stanów i danych Planera. JPEXS pokazuje natywne sprite'y,
+przyciski, tekst i fonty, ale statyczny podgląd nie wykonuje całego
+dynamicznego układu Planera. W sprawdzonych binariach REDkita znaleziono
+gfxexport_mult4fix.exe, bez osobnego GFxPlayer. Osobny player Scaleform
+może uruchamiać SWF, lecz nie dowodzi zgodności z konkretnym REDkitowym
+przetwarzaniem AS3 ani z dziennikiem i mapą gry. Podgląd HTML nie jest
+dowodem natywnego wyglądu; wcześniej wycofany projekt pozostaje wycofany.
+Play zostaw dla rzeczywistego renderowania dynamicznego panelu, natywnego
+kompilatora AS3, aktualnego kontrolera, odczytu dziennika i fokusowania mapy.
+
+v20 wyłączył się od razu po P. Dump Witcher3_20261007_125054771
+potwierdza dokładny wskaźnik oraz 755 bajtów metody wpSetText. Węzeł
+przetwarzania kodu wskazuje offset 0x20f, wywołanie Math.min po złożonym
+wyborze limitu wysokości heightLimit/320/132/90. Przygotowano v21:
+typowane zmienne dla fontu, koloru i limitu wysokości przed wywołaniami.
+48 kontroli przeszło; skompilowany Math.min nie ma już skoku łączącego
+alternatywne typy argumentu. Nowy układ, kolory i limity pozostają takie
+same. To kandydat do natywnego potwierdzenia, nie zweryfikowana naprawa.
+
+v21 wgrano przy zamkniętym procesie po awarii, 7 października 2026.
+Kopia: native-map-slice-v1/backups/planner-details-v21-20261007T125934Z.
+Trzy pliki UI mają potwierdzone hashe; pięć chronionych plików pozostało
+bez zmian. Próba użytkownika: Play, M, P, Enter na celu. Odczytaj [WP21].
+Pełne bazowe źródła i zasoby repo pozostają v12 do natywnego potwierdzenia
+naprawy; prywatny kandydat i dokumentacja odnotowują aktualną wersję.
+
+Prywatny v22 bez diagnostyki jest gotowy: 48 kontroli i kontrola
+skompilowanego Math.min przeszły, pełne AS składa się identycznie
+z przygotowanych fragmentów do promocji. v22 nie został importowany,
+wgrany ani promowany do bazowych źródeł repo. Najpierw wynik natywny
+v21 od użytkownika. Windows pozostaje na v21; ostatni odczyt nie
+pokazywał nowego procesu REDkita ani wpisów [WP21].
+
+Potwierdzona naprawa i aktualne pliki, 7 października 2026
+
+Użytkownik potwierdził na v21: Play, M, P otwiera listę Planera,
+a Enter otwiera szczegóły. Log procesu PID4864 zawiera pięć otwarć
+panelu, 91 zakończonych formatowań tekstu i dwa zakończone wywołania
+nagłówków oraz treści szczegółów. Ta próba nie zakończyła się awarią.
+
+Przyczyna odizolowana w wpSetText: natywne przetwarzanie instrukcji
+AVM2 zatrzymywało się przy Math.min po złożonym wyborze wysokości.
+Dump v20 wskazuje pełną, zgodną bajtowo metodę oraz offset 0x20f.
+Naprawa wybiera limit do zmiennej Number przed Math.min. Kolor i font
+również otrzymują jawnie typowane wartości przed wywołaniami.
+Nowy układ i działanie Planera pozostają zachowane.
+
+Czyste źródła i zasoby v22 są już promowane do repozytorium. v22 usuwa
+wyłącznie diagnostykę v21. Kompilacja, import zasobu, kontrola kodu
+Math.min i 48 kontroli zachowania przeszły. Ponowne złożenie MapMenu
+z fragmentów jest identyczne bajtowo z przygotowanym źródłem v22.
+Windows nadal ma działający v21; v22 czeka na normalne zamknięcie
+REDkita przez użytkownika. Nie zamykaj edytora ani gry zdalnie.
+Nie powtarzaj importu. Gotowy stage_hot_ui.py v22 sprawdza brak procesu
+edytora, hashe poprzedniej wersji, wykonuje kopię i weryfikuje podmianę
+trzech plików UI. Skrypt adaptera, baza tłumaczeń, projekt i ustawienia
+nie wchodzą w tę zmianę. Osobna próba natywna czystego v22 nie została
+wykonana; potwierdzenie działania w grze dotyczy v21.
+
+Powyższy zapis zastępuje wcześniejsze punkty kontynuacji v12-v22.
+Pełny plan moda pozostaje w docs/plans/witcher-mod-working-decisions.json.
+Naprawa awarii nie oznacza ukończenia wszystkich funkcji z tego planu.
+
+Finalna podmiana v22, 7 października 2026
+
+Użytkownik potwierdził normalne zamknięcie REDkita. Wgrano v22 bez
+diagnostyki. Hashe trzech plików UI zweryfikowane; pięć chronionych
+plików pozostało bez zmian. Kopia poprzedniej działającej wersji:
+C:/WitcherMod/verification/native-map-slice-v1/backups/planner-details-v22-20261007T131239Z/
+Windows i repozytorium mają teraz czysty v22. Agent nie uruchamiał
+edytora ani gry. Potwierdzenie listy i szczegółów w grze dotyczy v21;
+v22 usuwa tylko logi diagnostyczne. Osobnej próby gry v22 nie wykonano.
+Użytkownik może ponownie otworzyć REDkit normalnie.
+
+Potwierdzenie czystej wersji v22, 7 października 2026
+
+Po ponownym uruchomieniu REDkita użytkownik potwierdził: "Dziala wszystko"
+w próbie Play, M, P, Enter. Mapa, lista i szczegóły działają na v22.
+To aktualna potwierdzona baza kolejnych zmian. Wcześniejsza informacja
+o braku osobnej próby v22 jest już historyczna. Awaria z tego scenariusza
+jest naprawiona; nie oznacza to ukończenia pozostałych funkcji planu.
+Kolejne zmiany najpierw sprawdzaj bez Play. Grę uruchamiaj dla natywnego
+renderowania, wejścia kontrolera i integracji dziennika oraz mapy.
+
+Pierwszy pakiet implementacji, kandydat v23, 7 października 2026
+
+Użytkownik zlecił implementację pełnego zaakceptowanego planu. Baza v22
+pozostaje potwierdzona w grze. Kandydat v23 dodaje numery żądań do
+UI i adaptera: odrzuca spóźnione odpowiedzi, ustala nową granicę po
+ponownym otwarciu/zmianie misji i nie pokazuje wskazania ukończonego celu.
+Nie zmienia formattera, rysowania ani wyglądu potwierdzonego v22.
+Adapter zachowuje wszystkie ujawnione wpisy opisu pierwszej grupy i ich
+natywną kolejność. Poprzedni live v9 pomijał wpisy zakończone.
+58 kontroli panelu oraz20 kontroli rzeczywistej logiki adaptera przeszło.
+Porównanie opisów z natywnym GetDescription obejmuje64 permutacje.
+Trzy celowe regresje są odrzucane. Oficjalna kompilacja adaptera i import
+UI przeszły; same testy offline nie potwierdzają działania w grze.
+
+Gotowa podmiana obejmuje razem cztery pliki: MapMenu.as, SWF, REDSWF oraz
+workspace/scripts/local/witcherplanner/planner_map_focus.ws. Nie wgrywaj
+pojedynczej połowy nowego protokołu. Nowy skrypt Windows ma UTF-8 BOM.
+Stage helper wymaga zamkniętego REDkita, sprawdza poprzednie hashe,
+zapisuje kopię i wycofuje całość przy błędzie. Użytkownik dostał pytanie
+o normalne zapisanie pracy/zamknięcie. Nie zamykaj nic zdalnie.
+
+Po podmianie użytkownik uruchamia normalnie REDkit, projekt, Play, M, P,
+Enter; zamyka Planer przez Back i otwiera ponownie. Nie używaj F7/Install Mod.
+Potem osobno sprawdź prawdziwe ukończenie celu i wczytanie wcześniejszego
+zapisu na istniejącej reprezentatywnej misji, bez fikcyjnego zaliczania
+postępu ani generowania zapisów w tle. Brak reprezentatywnej misji nie
+jest dowodem pełnej obsługi zmian postępu.
+
+Próby native path/profile są osobnymi plikami w verification/probes.
+Skompilowały się oficjalnym kompilatorem, ale nie są w projekcie live.
+Nie rysują trasy ani nie wykonują zapisów podczas ładowania. Polecenia
+profilu wymagają jawnego wywołania przez użytkownika; read/context są
+odczytem, write/flush są oddzielne. Trwałość wymaga nowego procesu.
+Wynik GetPath pozostaje kandydatem objętościowym, bez gwarancji chodzenia.
+Dowody i dokładny punkt kontynuacji: docs/reviews/feasibility-evidence/
+native-planner-implementation-v23.json oraz verification/probes/*.txt.
+
+Podmiana v23 wykonana po potwierdzonym zamknięciu edytora. Cztery pliki
+zweryfikowane, cztery chronione pliki bez zmian. Kopia:
+C:/WitcherMod/verification/native-map-slice-v1/backups/planner-details-v23-20261007T133820Z/
+Repozytorium ma te same AS/SWF/REDSWF/WS. Użytkownik dostał prośbę o
+normalny start i Play/M/P/Enter oraz zamknięcie i ponowne otwarcie panelu.
+Próba w grze oczekuje wyniku. Nie uruchamiaj edytora ani nie wciskaj klawiszy.
+
+
+Ręczny plan — izolowany rdzeń offline, 7 października 2026
+
+source/TravelerItinerary.as przechowuje kolejność oraz przynależność punktów niezależnie od ich rzeczywistego ukończenia. Ukończone wiersze pozostają na liście; wskazanie następnego celu je pomija. Usunięcie punktu nigdy nie kończy zadania. Niedozwolone przeniesienie lub usunięcie wymaganego kroku zachowuje obecną listę. Proponowana kolejność może dodać brakujące wymagane kroki, ale zmiana następuje dopiero przez acceptProposal z aktualnym identyfikatorem, rewizją i kontekstem. Odświeżenie danych unieważnia wcześniejszą propozycję. Nowe dostępne punkty pozostają sugestiami.
+
+To prototyp dla maksymalnie 64 punktów z potwierdzonymi obowiązkowymi zależnościami AND. Schemat requiresAny jest odrzucany, a nie spłaszczany do AND. Jedna instancja należy do jednego przejścia gry. setCatalogue resetuje instancję; applySnapshot przyjmuje pełny, aktualny obraz po uzgodnieniu danych przez adapter. Nie przekazuj bezpośrednio częściowej listy celów jednej śledzonej misji. Po wczytaniu starszego zapisu stan ukończenia może się cofnąć, ale kolejność pozostaje ta sama. Brak dostępnego pierwszego nieukończonego punktu wstrzymuje wskazanie; rdzeń nie przeskakuje po cichu do dalszego zadania.
+
+python3 mod-development/native-ui-probe/test-itinerary.py --mutations
+
+Test wykonuje rzeczywiste metody po ograniczonym usunięciu składni typów AS3. Nie jest natywną maszyną AVM2. Kompilacja samodzielnej klasy przez istniejący FFDec 26.3.0 również przeszła; odtwarzalny helper to CompileItinerary.java. Ustaw TRAVELER_FFDEC_LIB na istniejący katalog lib narzędzia, a TRAVELER_BUILD na nowy katalog roboczy poza grą:
+
+javac -cp "$TRAVELER_FFDEC_LIB/*" -d "$TRAVELER_BUILD" mod-development/native-ui-probe/CompileItinerary.java
+java -cp "$TRAVELER_BUILD:$TRAVELER_FFDEC_LIB/*" CompileItinerary mod-development/native-ui-probe/source/TravelerItinerary.as "$TRAVELER_BUILD/TravelerItinerary.abc"
+
+Helper odmawia nadpisania istniejącego ABC. Nie wczytuje mapy ani SWF gry. Rdzeń nie jest jeszcze podłączony do UI, natywnego adaptera ani trwałego zapisu planu. Brak zmian w source/ui/MapMenu.as, workspace oraz zasobach zainstalowanego moda. Pełny zestaw kontroli Linuksa: python3 mod-development/verification/verify-offline.py.
+
+Odczyt całego ujawnionego dziennika i uzgadnianie ręcznego planu, 7 października 2026
+
+Nowy kandydat source/planner_journal_catalogue.ws udostępnia OnPlannerRequestJournalCatalogue(requestId, context). Odpowiedź map.planner.journal.catalogue obejmuje aktywowane misje i ich ujawnione cele. Nie czyta tylko śledzonej misji i nie zmienia śledzenia ani postępu. Identyfikatory journal:<tag> oraz quest:<tag> są kontrolowane przez natywny odczyt GUID i rodzica. Nazwa po lokalizacji ani pozycja wiersza nie stanowią tożsamości.
+
+complete=true dotyczy wyłącznie odczytanego zakresu, nie wszystkich przyszłych misji ani zależności fabularnych. Limity wynoszą 256 misji, 4096 celów i 8192 odwiedzonych elementów hierarchii. Niepełny, niespójny lub zbyt duży odczyt zwraca complete=false oraz puste tablice. Nie wolno interpretować tego jako braku celów. Natywna wydajność pozostaje do sprawdzenia. Późniejszą oficjalną kompilację WS opisano poniżej; nie potwierdza ona wykonania w grze.
+
+TravelerJournalSession łączy taki odczyt z TravelerItinerary dla jawnie skonfigurowanego katalogu do 64 celów. Dodatkowe cele natywne są liczone poza wybranym katalogiem, a nie globalnie przycinane. Kolejność ręczna pozostaje przy zmianie postępu lub starszym zapisie. Odświeżanie blokuje użycie starych danych; błędna odpowiedź pozostawia kolejność, ale ukrywa nieaktualne stany. Epoka konfiguracji chroni zarówno odpowiedzi dziennika, jak i akceptację korekt kolejności.
+
+Wywołujący odpowiada za unikalną tożsamość sesji wykonania, zmianę generacji przy wczytaniu i rosnący numer zapytania. Nowa instancja kontrolera nie może współdzielić tokenu własności ze starą instancją, której odpowiedzi nadal mogą dotrzeć. Nie ma jeszcze natywnego wykrywania trwałej tożsamości rozgrywki ani integracji subskrypcji UI. Polityka zależności wymaga jawnego potwierdzenia znanych obowiązkowych krawędzi. Nieznany zakres zależności pozostaje nieznany; kolejność dziennika nie tworzy krawędzi. available, nativeActive i dependencyReady opisują różne rzeczy. canNavigate pozostaje false, ponieważ ta warstwa nie sprawdza geometrii trasy.
+
+Testy:
+python3 mod-development/native-ui-probe/test-journal-catalogue.py --mutations
+python3 mod-development/native-ui-probe/test-journal-session.py --mutations
+python3 mod-development/native-ui-probe/test-journal-pipeline.py
+
+Kompilacja obu własnych klas AS3, bez ładowania zasobu gry:
+java -cp '<katalog klas Java>:<katalog FFDec>/lib/*' CompileItinerary mod-development/native-ui-probe/source/TravelerItinerary.as mod-development/native-ui-probe/source/TravelerJournalSession.as <nowy plik wyjściowy>.abc
+
+To przygotowane źródła i testy offline. Nie dodano ich jeszcze do uruchomionego UI, zapisu gry ani wdrożonego zasobu mapy. Dowody: docs/reviews/feasibility-evidence/linux-journal-integration.json.
+
+Oficjalna kompilacja kolektora i próby odczytu, 8 października 2026
+
+Izolowany WCC skompilował razem planner_journal_catalogue.ws i własny
+verification/probes/traveler_journal_catalogue_probe.ws. Proces zakończył się
+kodem 0, powstał blob 8872 bajtów z wymaganymi symbolami kolektora i exec.
+45 przypadków kolektora, 4 przypadki próby i 5 kontroli regresji przeszły
+według zachowanego wyniku. Oficjalny kompilator przyjął bezpośrednie
+wywołanie eventu MapMenu z tej próby. Wynik nie dowodzi subskrypcji AS3.
+
+Log zachowuje 0 błędów skryptów, 26 diagnostyk bootstrap i 5 assertów
+metadanych. Nie pomijaj tych liczb podczas porównywania następnej kompilacji.
+Hash bloba: f0d274cafa40a28aa5771f8606f28c3bc71beb994106dc3b88e965c7a77dc1e9.
+Dokładne hashe źródeł, argumenty i granice dowodu są w
+docs/reviews/feasibility-evidence/native-journal-catalogue-probe-build.json.
+Starszy raport Linuksa zachowuje własną datę, źródła i wyniki historyczne.
+
+Po kontrolowanym wczytaniu izolowanego kandydata, w istniejącej sesji gry
+z już otwartą mapą, jawne polecenie próby to:
+traveler_probe_journal_catalogue(101)
+
+Próba nie otwiera mapy, nie zmienia śledzenia ani postępu i nie zapisuje gry.
+Receipt TRAVELER_JOURNAL ma wskazać skorelowane żądanie/kontekst, wynik
+complete lub powód odrzucenia oraz liczby odczytanych misji i celów.
+W tym wyniku runtimeLoaded=false i deployed=false. Zmierz rzeczywisty
+czas odczytu oraz sprawdź cele nieśledzonych misji, zanim uznasz odczyt
+za zweryfikowany. Odbiór odpowiedzi przez AS3, stan po starszym zapisie,
+tożsamość rozgrywki, trwały zapis planu i cały cykl automatyzacji wymagają
+odrębnych prób. Samo wyjście kompilatora ani screenshot ich nie potwierdza.
+
+Pułapki składni wykryte przez natywny WCC, 8 października 2026
+
+Testy JS uruchamiają logikę po obniżeniu składni WS, lecz nie sprawdzają
+całego systemu typów i parsera REDengine. Przed instalacją zawsze uruchom
+oficjalny compilescripts na wspólnym zestawie nowych i zależnych skryptów.
+
+- @wrapMethod(CR4MapMenu) używa deklaracji function, także przy opakowaniu
+  istniejącego OnPlannerRequestJournalCatalogue. Próba z event została
+  odrzucona: TOKEN_EVENT, oczekiwano TOKEN_FUNCTION (build v9).
+- quest, state i parent mogą być tokenami zastrzeżonymi w miejscu nazwy
+  zmiennej. Używaj konkretnych nazw: trackedQuest, checkpoint, parentQuest.
+- CMenu.GetSubMenu() zwraca bazowe CMenu. Przypisanie do CR4Menu wymaga
+  jawnego rzutowania (CR4Menu)menu.GetSubMenu() oraz obsługi null. WCC v10
+  odrzucił przypisanie bez rzutowania; v11 przyjął poprawione źródło.
+- Globalne exec nie ma dostępu do private pól CR4Game. Umieść odczyt lub
+  zmianę w @addMethod(CR4Game), a exec niech deleguje do tej metody.
+  WCC v13-persistence wykrył takie dostępy w komendach abort/status.
+- W zdarzeniach dodanych przez @addMethod używany i kompilowany wzorzec
+  wcześniejszego wyjścia to return false; mimo deklarowanego : void.
+  Zwykłe funkcje void zachowują return;. Nie zamieniaj ich zbiorczo.
+- GetNumSaveSlots(SGT_Manual) może zwrócić -1 zgodnie z natywnym kodem
+  obsługi nowych zapisów. Nie utożsamiaj tego ze zweryfikowanym pustym
+  slotem: osobno sprawdź konkretny ograniczony indeks przez GetSaveInSlot.
+
+Dowody kompilacji są w archiwum agent-state/the-traveler:
+checkpoint-integration-20261008-v9, -v10, -v11, -v12 i -v13-persistence.
+Wynik kompilacji nie dowodzi działania zdarzeń ani serializacji zapisów.
+
+Dodatkowe reguły potwierdzone przez WCC w prototypie natywnej zakładki
+
+- Deklaracja po @wrapMethod zaczyna się bezpośrednio od function.
+  Modyfikator private z oryginalnej DefineMenuStructure nie należy do
+  nagłówka łatki: v18 odrzucił TOKEN_PRIVATE, oczekując TOKEN_FUNCTION.
+- W tym kompilatorze używaj jednego odwołania wrappedMethod w danym
+  opakowaniu. V19 rozwiązał pierwsze wywołanie, ale pięć następnych
+  zgłosiło jako nieznane. Wybierz argumenty oraz flagi kontynuacji przed
+  jednym wywołaniem. Nie kopiuj całego oryginalnego zdarzenia.
+- OnPlannerReleaseDestination dodane jako event odrzuciło return;:
+  void nie został przekonwertowany do Bool mimo nagłówka : void. V20
+  zachowuje logikę przez dodatni warunek otaczający ciało zdarzenia.
+  To nie jest powód do zmieniania return; w zwykłych funkcjach void.
+- Sprawdzaj te nagłówki i odwołania w surowym WS przed obniżaniem do JS;
+  test samych wyciętych ciał funkcji nie widzi błędu parsera adnotacji.
+
+Zachowane pełne źródła/diagnostyka i wynik oficjalnego kompilatora:
+agent-state/the-traveler/checkpoint-integration-20261008-v18-native-tab-
+10b0cf4f3bc8479e862189f004020cb5 (TOKEN_PRIVATE),
+-v19-native-tab-80c12fb10c164355a47119cd34b25bc0 (wrappedMethod/Bool),
+-v20-native-tab-f8b7d5da9acd49488a323d9bc99dcd75 (exit 0, zaakceptowany).
+V20 obejmuje niezmienione 21 źródeł v15 i osobny skrypt zakładki.
+Pozostają ostrzeżenia/asercje bazowego WCC; nie deklarujemy kompilacji
+bez ostrzeżeń ani potwierdzonego działania zakładki w grze.

@@ -1,0 +1,96 @@
+{
+  "status": "not-saved",
+  "newestPendingRequest": "/tmp/witcher-expanded-source-device-memory-request.json",
+  "supersedes": "Earlier REDkit downloading observation is superseded by installed record; source-graph observation is separate and preserves the installed pending record.",
+  "reason": "devicectl: Device must resolve to exactly one enrolled identity\n",
+  "pendingRequests": [
+    {
+      "request": "/tmp/witcher-redkit-installed-memory-request.json",
+      "subject": "witcher3:redkit-installed",
+      "status": "not-saved"
+    },
+    {
+      "request": "/tmp/witcher-cutoff-graph-device-memory-request.json",
+      "subject": "witcher3:redkit-quest-graph-sources",
+      "selectedFilesCopied": 15,
+      "report": "docs/reviews/feasibility-evidence/native-cutoff-graph-source-review.json",
+      "status": "not-saved"
+    },
+    {
+      "request": "/tmp/witcher-expanded-source-device-memory-request.json",
+      "subject": "witcher3:expanded-cutoff-source-audit",
+      "status": "queued; known unenrolled-device identity failure prevents persistence",
+      "report": "docs/reviews/feasibility-evidence/all-current-cutoff-source-index.json"
+    },
+    {
+      "subject": "witcher3:isolated-redkit-tool-trials",
+      "status": "queued; existing target is not enrolled, previous device identity persistence failure remains",
+      "report": "docs/reviews/feasibility-evidence/isolated-redkit-g0-trials.json",
+      "observations": {
+        "wccBuild": "5.0.1044630 P4CL13360103",
+        "compiler": "minimal scope/wrappers compiled twice",
+        "ui": "direct GFX passed; REDSWF import crash in partial depot",
+        "requiredFlags": "-agreetoterms -noasserts -noerrors -noninteractivecrash -uncookDir <verification-root>/depot/ -workspaceDir <verification-root>/workspace/",
+        "profileIsolation": "Copied gameconf title WitcherPlanner-Verification keeps tool config under Documents\\WitcherPlanner-Verification"
+      }
+    },
+    {
+      "subject": "witcher3:isolated-redkit-continuation",
+      "status": "queued; existing target not enrolled; do not change enrollment within this task",
+      "report": "docs/reviews/feasibility-evidence/isolated-redkit-g0-trials.json",
+      "observations": {
+        "officialNestedDependency": "D3D12_0 required for device initialization",
+        "fullMapClass": "compile and GFX passed; native texture import blocked",
+        "controls": "cook/pack/unbundle hash roundtrip passed",
+        "commandFlags": "unbundle -dir=; cook -file= and -outdir=; -depot=local"
+      }
+    },
+    {
+      "subject": "witcher3:isolated-ui-build-resolved",
+      "status": "queued; target not enrolled, previous persistence failure remains",
+      "report": "docs/reviews/feasibility-evidence/isolated-redkit-g0-trials.json",
+      "supersedes": "Earlier UI import blocker observations",
+      "observations": {
+        "rootCause": "Missing copied engine/textures/texturegroups.xml",
+        "strictImport": "Generic import with absolute output path; no noasserts/noerrors; two byte-identical outputs",
+        "build": "Modified MapMenu cook/pack/unbundle passed; native atlases identical",
+        "runtime": "not authorized or performed"
+      }
+    },
+    {
+      "subject": "witcher3:standalone-ui-player-inventory",
+      "status": "queued; existing unenrolled-device persistence failure remains",
+      "observations": {
+        "checked": "Installed REDkit bin recursively via read-only SSH",
+        "player": "No matching GFxPlayer, FxPlayer, Flash player or Scaleform-named file found",
+        "exporter": "bin/tools/GFx4/gfxexport_mult4fix.exe present; exporter is not a UI player",
+        "limit": "Does not rule out other editor preview capabilities"
+      }
+    },
+    {
+      "subject": "witcher3:working-location",
+      "kind": "preference",
+      "status": "queued; existing unenrolled-device identity failure remains",
+      "source": "Explicit user selection plus read-only SSH directory inventory",
+      "scope": "Witcher mod development and isolated REDkit verification",
+      "value": {
+        "root": "C:\\WitcherMod",
+        "directoriesVerified": [
+          "depot",
+          "depot_temp",
+          "project",
+          "verification"
+        ],
+        "avoid": "Documents for future mod working files",
+        "depotCompletion": "not verified"
+      }
+    }
+  ],
+  "updatedAtUtc": "2026-10-06T20:21:10.659257+00:00",
+  "latestNativeProject": {
+    "windowsPath": "C:\\WitcherMod\\project\\the_traveler",
+    "explicitUserPreference": true,
+    "evidence": "Project .w3edit read and staging receipt verified through SSH",
+    "status": "queued because Windows SSH target is not enrolled in devicectl"
+  }
+}

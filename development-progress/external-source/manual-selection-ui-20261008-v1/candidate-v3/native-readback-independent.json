@@ -1,0 +1,28 @@
+{
+  "kind": "independent-local-native-import-readback",
+  "exitCode": 0,
+  "abcCarrierTagsByteIdentical": 2,
+  "supportClasses": 2,
+  "supportBodies": 57,
+  "classCounts": {
+    "Browser": 1,
+    "ManualSelection": 1,
+    "MapMenu": 1
+  },
+  "manualTraits": 52,
+  "journalMethodsPreserved": 26,
+  "routeMethodsPreserved": 25,
+  "candidateSWF": {
+    "path": "/mnt/data/user/agent-state/the-traveler/manual-selection-ui-20261008-v1/candidate-v3/panel_worldmap.candidate.swf",
+    "sha256": "2ca58dedefc25ddc91038a0057a4c6c2eb414683c1b181d668c4704549943c91",
+    "bytes": 5169056
+  },
+  "importedGFX": {
+    "path": "/mnt/data/user/agent-state/the-traveler/manual-selection-ui-20261008-v1/candidate-v3/panel_worldmap.gfx",
+    "sha256": "b9e691455c1a8ca526acc2bf335652e8bf508a3d49ec240766e174c57753b31f",
+    "bytes": 619908
+  },
+  "nativeRuntimeVerified": false,
+  "nativeRenderingVerified": false,
+  "command": "java -cp ffdec-cli.jar:candidate-v3 VerifyImportedManual panel_worldmap.candidate.swf panel_worldmap.gfx"
+}

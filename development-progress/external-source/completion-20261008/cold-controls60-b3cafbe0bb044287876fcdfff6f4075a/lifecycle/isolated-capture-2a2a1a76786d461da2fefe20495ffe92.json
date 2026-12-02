@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "identity": {
+    "pid": 5240,
+    "startedUtc": "2026-10-09T17:33:37.5557350Z",
+    "hwnd": 1380154
+  },
+  "windowRect": [
+    20,
+    40,
+    1620,
+    1040
+  ],
+  "capture": {
+    "file": "/mnt/data/user/agent-state/the-traveler/completion-20261008/cold-controls60-b3cafbe0bb044287876fcdfff6f4075a/lifecycle/2a2a1a76786d461da2fefe20495ffe92.png",
+    "captureMode": "visible-screen-region",
+    "targetPixelsVerified": false,
+    "visualStateVerified": false,
+    "visualPending": true
+  },
+  "captureSHA256": "e7eb0dead44c9e2083499729017fc5c0610af1dab464059000c9575ccc62bb51",
+  "capturedAtUtc": "2026-10-09T17:57:55.865499Z",
+  "visualVerified": false,
+  "smokeVerified": false
+}

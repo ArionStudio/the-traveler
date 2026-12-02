@@ -1,0 +1,244 @@
+{
+  "schemaVersion": 1,
+  "cycle": 21,
+  "operator": "root",
+  "nativeOperationsPerformedByJournalAdapter": false,
+  "scope": "Owned verification clone native save snapshot, explicit map lifecycle and protected normal close; root-reviewed screenshots separate from machine flags.",
+  "sourceHashes": {
+    "mod-development/verification/desktop-runner/save_snapshot.py": "be377e5266d1ce56ed3e74509c5abaf76313908f7a6bfe6dcc9315e1e6247f2f",
+    "mod-development/verification/desktop-runner/lifecycle.py": "084b21f57ef20cfbc1842a38d9cc82ec9ed70ed4afe0e0adfb707fcb51be4350",
+    "mod-development/verification/desktop-runner/smoke.py": "09222ff09e119667836d563d3f86631bffea6bc14ba6bc676d6eca2a819262b0",
+    "mod-development/verification/desktop-runner/scenario.py": "07b9ecf3b843ecd34594fcf0e901fa930d3d458741cf4f4634063a18947b1c80",
+    "mod-development/verification/desktop-runner/native_map.py": "9fce37891c147a53dbe59e950f1375de0e7d28958246a4bc2da4af7a63db6a87",
+    "mod-development/verification/desktop-runner/console_state.py": "f8dab84c2f9a99f2fc0a4fa054bf735ad03d0934980343e6f7d361e8769f17c7",
+    "mod-development/verification/desktop-runner/traveler_test_session.ws": "d350e8d96b1cdaa6e1227142e2d864864bb376c370b7ef57a7e2db91c0ab7b44",
+    "mod-development/verification/desktop-runner/traveler_test_map_lifecycle.ws": "372c9d860835493c0987cb3cf6b0b74e4589d3488d0354d9ef966bbfcc1e4a15"
+  },
+  "snapshot": {
+    "complete": true,
+    "files": 80,
+    "bytes": 34243339,
+    "cachedFiles": 78,
+    "downloadedFiles": 2,
+    "downloadedBytes": 1188248,
+    "sourceAtomicityVerified": false
+  },
+  "mapLifecycle": [
+    {
+      "requestToken": 2110,
+      "mapToken": 2110,
+      "operation": "open",
+      "phase": "requested",
+      "result": {
+        "path": "/mnt/data/user/agent-state/the-traveler/windows-resume-20261008/cycle21/native-map-2110-result.json",
+        "sha256": "51ef2e6b20779d9f7e41edc9b46bab6dbbbe0c89f339f2ce98c6abc888d0c899",
+        "bytes": 1678
+      },
+      "capture": {
+        "path": "/mnt/data/user/agent-state/the-traveler/windows-resume-20261008/cycle21/93b6082c539c4dee9c57b0d7446e2b97.png",
+        "sha256": "e60df37d544a8cd66061293fd0357ddbea37a561a8b88a284dd7be3a39047e97",
+        "bytes": 4094215
+      },
+      "rootVisualReview": "map open and console empty",
+      "machineRenderVerified": false,
+      "machineKeyboardVerified": false,
+      "machineSmokeVerified": false,
+      "independentVisualReview": {
+        "reviewer": "ui_data_review",
+        "expectedSceneMatches": true,
+        "consoleOverlayVisible": true,
+        "consoleInputVisuallyEmpty": true,
+        "observedScene": "world_map"
+      }
+    },
+    {
+      "requestToken": 2111,
+      "mapToken": 2110,
+      "operation": "status",
+      "phase": "configured",
+      "result": {
+        "path": "/mnt/data/user/agent-state/the-traveler/windows-resume-20261008/cycle21/native-map-2111-result.json",
+        "sha256": "74c62e764f7f20734ccfbfbed2874478a220aacaa02bd5b3453e5b4661f7a152",
+        "bytes": 1679
+      },
+      "capture": {
+        "path": "/mnt/data/user/agent-state/the-traveler/windows-resume-20261008/cycle21/ae8112b9556a48879ac64bd5c96c9b54.png",
+        "sha256": "3fc31d2dca8c84c5c608c41c32fab7dda2fe44b44a3f76b42a3aceccaa8f5e17",
+        "bytes": 4160920
+      },
+      "rootVisualReview": "map open and console empty",
+      "machineRenderVerified": false,
+      "machineKeyboardVerified": false,
+      "machineSmokeVerified": false,
+      "independentVisualReview": {
+        "reviewer": "ui_data_review",
+        "expectedSceneMatches": true,
+        "consoleOverlayVisible": true,
+        "consoleInputVisuallyEmpty": true,
+        "observedScene": "world_map"
+      }
+    },
+    {
+      "requestToken": 2112,
+      "mapToken": 2110,
+      "operation": "close",
+      "phase": "closing",
+      "result": {
+        "path": "/mnt/data/user/agent-state/the-traveler/windows-resume-20261008/cycle21/native-map-2112-result.json",
+        "sha256": "942fa9b19831c5741c47f102f722f34167e8e858be91b2a4d34664cebd0a17ef",
+        "bytes": 1677
+      },
+      "capture": {
+        "path": "/mnt/data/user/agent-state/the-traveler/windows-resume-20261008/cycle21/2363f9c0f87f483097b5b5fc4f848942.png",
+        "sha256": "f55f9c6e67732c66b977d311aec37970dfcf89b1aedbf6aa69d6e3d5b685cb2d",
+        "bytes": 4572876
+      },
+      "rootVisualReview": "gameplay returned and console empty",
+      "machineRenderVerified": false,
+      "machineKeyboardVerified": false,
+      "machineSmokeVerified": false,
+      "independentVisualReview": {
+        "reviewer": "ui_data_review",
+        "expectedSceneMatches": true,
+        "consoleOverlayVisible": true,
+        "consoleInputVisuallyEmpty": true,
+        "observedScene": "gameplay"
+      }
+    },
+    {
+      "requestToken": 2113,
+      "mapToken": 2110,
+      "operation": "status",
+      "phase": "closed",
+      "result": {
+        "path": "/mnt/data/user/agent-state/the-traveler/windows-resume-20261008/cycle21/native-map-2113-result.json",
+        "sha256": "6e0628db132c01d4ed8d9ceca6fb3a71e554815c7a834387ff381849bf4ff392",
+        "bytes": 1678
+      },
+      "capture": {
+        "path": "/mnt/data/user/agent-state/the-traveler/windows-resume-20261008/cycle21/48d2e0b62f474c9f868a96774964e1d8.png",
+        "sha256": "684e29d8dd6a7dcba5783b19bc18f451795ce365fd467b52b627b106955f886b",
+        "bytes": 4574004
+      },
+      "rootVisualReview": "gameplay returned and console empty",
+      "machineRenderVerified": false,
+      "machineKeyboardVerified": false,
+      "machineSmokeVerified": false,
+      "independentVisualReview": {
+        "reviewer": "ui_data_review",
+        "expectedSceneMatches": true,
+        "consoleOverlayVisible": true,
+        "consoleInputVisuallyEmpty": true,
+        "observedScene": "gameplay"
+      }
+    }
+  ],
+  "protectedClose": {
+    "requestToken": 2190,
+    "sourceToken": "test-session-close-guard-v3",
+    "error": 0,
+    "closePrepared": true,
+    "lockAndPauseHeldAtPreparation": true,
+    "sessionState": "closed",
+    "cleanCloseVerified": true,
+    "machineSmokeVerified": false
+  },
+  "saveComparison": {
+    "beforeFiles": 80,
+    "afterFiles": 80,
+    "allNamesAndHashesExactlyEqual": true,
+    "differences": [],
+    "unexpectedExtras": [],
+    "evidence": {
+      "path": "/mnt/data/user/agent-state/the-traveler/windows-resume-20261008/after-protected-close21-save-integrity.json",
+      "sha256": "0563ffca708e4470791ae4bf8100b3b54bfce70abc4c442a90c80e3cd5c93c81",
+      "bytes": 9210
+    }
+  },
+  "evidence": [
+    {
+      "path": "/mnt/data/user/agent-state/the-traveler/windows-resume-20261008/cycle21/save-snapshot-before-launch.json",
+      "sha256": "6f66da4595d362c0707b7caf04f65a42ebf8ef667c59f933e9cfcb42cdafd69e",
+      "bytes": 29807
+    },
+    {
+      "path": "/mnt/data/user/agent-state/the-traveler/windows-resume-20261008/cycle21/session.json",
+      "sha256": "0f90fcb4e0acbc8dba2115c492d7bb9d744167909485dd081a33e0406d97756d",
+      "bytes": 628
+    },
+    {
+      "path": "/mnt/data/user/agent-state/the-traveler/windows-resume-20261008/cycle21/console-session-state.json",
+      "sha256": "d32435b78a7752f5b3afb78ce48e41e54134dfcc05c84f8da19ebe8428455548",
+      "bytes": 1163
+    },
+    {
+      "path": "/mnt/data/user/agent-state/the-traveler/windows-resume-20261008/cycle21/1791444324893701031-0042-close-complete.json",
+      "sha256": "536f230c8a3a94ad6dba05fbf56af80b55fb86b8ea94e03f3e0a3f4e3950c5ba",
+      "bytes": 79
+    },
+    {
+      "path": "/mnt/data/user/agent-state/the-traveler/windows-resume-20261008/after-protected-close21-save-integrity.json",
+      "sha256": "0563ffca708e4470791ae4bf8100b3b54bfce70abc4c442a90c80e3cd5c93c81",
+      "bytes": 9210
+    },
+    {
+      "path": "/mnt/data/user/agent-state/the-traveler/windows-resume-20261008/final-cleanup21/receipt.json",
+      "sha256": "07c8fc811d0e136c8f825767324fcd04c7e263c55bab5bd0854fb0411564d0cd",
+      "bytes": 1989
+    },
+    {
+      "path": "/mnt/data/user/agent-state/the-traveler/windows-resume-20261008/cycle21/native-map-independent-visual-review.json",
+      "sha256": "4df938fdc2696ecad084c563c8df3f7ea7a1c10894fc2a93273f4836e777a111",
+      "bytes": 5086
+    }
+  ],
+  "finalOffline": {
+    "report": {
+      "path": "/mnt/data/user/agent-state/the-traveler/offline-final-20261008-v6/report.json",
+      "sha256": "4f8a1837df792004f0604f1f7ae27d3eec9613bc2d4e79260c3e9a2857519e2a",
+      "bytes": 25426
+    },
+    "suites": 23,
+    "passed": true,
+    "sourceChangedDuringRun": false
+  },
+  "limits": [
+    "Single native cycle; no repeated stress or arbitrary-dialog recovery proof.",
+    "Does not isolate personal save directory or guarantee future forced-save/crash behavior.",
+    "Native machine flags remain false for screenshot-only facts.",
+    "No current native manual-list sequence, route navigation, dependency correctness or keyboard M handling is inferred from helper calls."
+  ],
+  "finalPersonalConfigurationCleanup": {
+    "pending": false,
+    "complete": true,
+    "completedUtc": "2026-10-08T07:32:15.059681+00:00",
+    "evidence": {
+      "path": "/mnt/data/user/agent-state/the-traveler/windows-resume-20261008/final-cleanup21/receipt.json",
+      "sha256": "07c8fc811d0e136c8f825767324fcd04c7e263c55bab5bd0854fb0411564d0cd",
+      "bytes": 1989
+    },
+    "iniRestoredSha256": "feae35bf78bf9eb49199344213dd78993a9f551b5d7f26083359e3b20ff9a055",
+    "iniBackupReconciliation": {
+      "initialAttemptStoppedBeforeWrites": true,
+      "remoteBaselineSHA256": "5994c0ff489958b7c2ce7a1abcf1980051fa630314b5c546d83c4f39c3226356",
+      "chosenBackup": "desktop-runner-v1/r4LavaEditor2.before.ini",
+      "chosenSHA256": "feae35bf78bf9eb49199344213dd78993a9f551b5d7f26083359e3b20ff9a055",
+      "difference": "Remote baseline has different Asset Browser path and older debug console history. Both retain original project and same window layout. Restore local before-automation snapshot; both backups preserved."
+    },
+    "originalFilesUnchanged": true,
+    "editorAbsent": true,
+    "workerPidAbsent": true,
+    "taskState": "Ready",
+    "postPrepareSaveEvents": []
+  },
+  "independentVisualReview": {
+    "reviewer": "ui_data_review",
+    "result": "all_four_expected_scenes_and_empty_console_inputs_observed",
+    "sourceMachineFlagsPreservedFalse": true,
+    "evidence": {
+      "path": "/mnt/data/user/agent-state/the-traveler/windows-resume-20261008/cycle21/native-map-independent-visual-review.json",
+      "sha256": "4df938fdc2696ecad084c563c8df3f7ea7a1c10894fc2a93273f4836e777a111",
+      "bytes": 5086
+    }
+  }
+}

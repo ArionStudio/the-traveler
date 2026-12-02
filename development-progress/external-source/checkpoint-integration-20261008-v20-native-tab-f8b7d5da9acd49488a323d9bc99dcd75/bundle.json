@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "baselineSourceCount": 21,
+  "candidateSourceCount": 22,
+  "baselineManifestSHA256": "4b6065f799bf4608977c385ac1facf3c75eb945298ca867e1f766d008b786898",
+  "all21BaselineSourceHashesPreserved": true,
+  "utf8BomStagingOnly": true,
+  "remoteRoot": "C:/WitcherMod/verification/checkpoint-integration-20261008-v20-native-tab-f8b7d5da9acd49488a323d9bc99dcd75",
+  "operation": "compile-checkpoint-integration-v20-native-tab",
+  "nativeCompilationVerified": false,
+  "remoteExecutionPerformed": false,
+  "newTabSourceSHA256": "46ebd6fe489bef10f6107dfaa7bb7f144bdd820d25dc3b9415dae2d1a5954904",
+  "receiptReservedBeforeToolStart": true,
+  "v18AndV19FailureRetained": true,
+  "repair": "One wrappedMethod reference after choosing original arguments/refusal/continuation; OnPlannerReleaseDestination positive guard instead of bare event return."
+}

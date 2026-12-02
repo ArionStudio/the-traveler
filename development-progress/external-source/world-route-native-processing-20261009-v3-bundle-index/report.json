@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "kind": "world_route_readonly_bundle_index_source_review",
+  "createdUtc": "2026-10-09T01:37:15.913410+00:00",
+  "localBundle": "/tmp/witcher-audit/world-route-bundle-index-v3",
+  "durableBundle": "/mnt/data/user/agent-state/the-traveler/world-route-native-processing-20261009-v3-bundle-index",
+  "remoteRoot": "C:/WitcherMod/verification/world-route-bundle-index-efd55a1c1b4a4cad9bf88155db266613",
+  "manifestSHA256": "34818b245abd29922c06b3ad7ca861aee61030091168c08b78cec837987482b1",
+  "hashes": {
+    "inspect-bundles.ps1": "633667420d505178af6817d126f3acacc83757a4405f2f8d5683e0352305aec3",
+    "test-native.ps1": "9fe7476ece683e0c25060b986221d5f213315aa8addd0f0db76e16abc95a6c96",
+    "WorldRouteBundleIndex.cs": "fe211b5ed458fe282f35f2c4f19e81e62da80dd49f7fcd18e554320a2931f144"
+  },
+  "primarySource": "https://github.com/WolvenKit/WolvenKit-7/blob/c3c1c2028177de37c97a2706412b499a5c04cbf4/WolvenKit.Bundles/Bundle.cs",
+  "localGeneratorContractChecks": 6,
+  "nativeFixtureExpectedChecks": 11,
+  "independentSourceReview": {
+    "reviewer": "preview_context",
+    "approved": true,
+    "scope": "format-layout/source bounds, PS5 inspection, conservative failed-scan aggregate accounting"
+  },
+  "failurePreserved": {
+    "v1": "/mnt/data/user/agent-state/the-traveler/world-route-native-processing-20261009-v1",
+    "v2": "/mnt/data/user/agent-state/the-traveler/world-route-native-processing-20261009-v2",
+    "reason": "uncook trials exited zero without exact texture; no broad fallback ran"
+  },
+  "limits": {
+    "tableBytesPerArchive": 33554432,
+    "tableBytesTotal": 536870912,
+    "archives": 1024,
+    "directories": 4096,
+    "files": 32768,
+    "seconds": 180,
+    "exceptionChainDepth": 8,
+    "rawDataRead": false,
+    "failedScansChargeAdmittedBytes": true
+  },
+  "nativeFixtureExecuted": false,
+  "installedArchiveFormatVerified": false,
+  "extractorImplemented": false,
+  "duplicateWinnerSelected": false,
+  "wholeArchiveHashesVerified": false,
+  "stockWritten": false,
+  "nativeResourceParserVerified": false,
+  "nativeCookVerified": false,
+  "nativeRenderVerified": false
+}

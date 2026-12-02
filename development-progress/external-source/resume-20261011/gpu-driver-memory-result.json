@@ -1,0 +1,30 @@
+{
+  "version": 1,
+  "result": {
+    "id": "db054f1c-9532-4b09-ad03-faf073cf1d90",
+    "record_id": "a281ffe8-d187-5e0d-9672-c677554cd5a9",
+    "device": "desktop-clarke",
+    "kind": "knowledge",
+    "subject": "redkit-windows:20261011-nvidia-driver",
+    "text": "After user-installed GPU drivers, Windows CIM reports NVIDIA GeForce GTX 1070 Ti driver32.0.15.8278 and Intel UHD31.0.101.3302. REDkit and desktop worker were absent. The pinned v13 worker task was restarted with current input authorization. GPU rendering under the new NVIDIA driver has not yet been verified.",
+    "source": "Fresh SSH Get-CimInstance Win32_VideoController, 2026-10-11 01:22 UTC",
+    "value": {
+      "platform": "Windows",
+      "target": "windows-pc",
+      "nvidiaDriver": "32.0.15.8278",
+      "intelDriver": "31.0.101.3302",
+      "nvidiaRenderingVerified": false
+    },
+    "project": null,
+    "tool": "redkit-desktop-runner",
+    "state": "verified",
+    "ttl": 86400,
+    "created": "2026-10-11T01:22:47.134465+00:00",
+    "seen": "2026-10-11T01:22:47.134465+00:00",
+    "parents": [],
+    "author": "Codex the-traveler verification",
+    "account": null,
+    "operation": null,
+    "scope": {}
+  }
+}

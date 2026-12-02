@@ -1,0 +1,60 @@
+{
+  "foreground": 398826,
+  "windows": [
+    {
+      "hwnd": 464580,
+      "pid": 11968,
+      "startedUtc": "2026-10-08T23:18:06.3931832Z",
+      "title": "Settings",
+      "enabled": true,
+      "minimized": false,
+      "rect": [
+        50,
+        50,
+        777,
+        702
+      ]
+    },
+    {
+      "hwnd": 331766,
+      "pid": 11968,
+      "startedUtc": "2026-10-08T23:18:06.3931832Z",
+      "title": "Asset Browser",
+      "enabled": true,
+      "minimized": false,
+      "rect": [
+        80,
+        223,
+        949,
+        868
+      ]
+    },
+    {
+      "hwnd": 1186552,
+      "pid": 11968,
+      "startedUtc": "2026-10-08T23:18:06.3931832Z",
+      "title": "",
+      "enabled": true,
+      "minimized": false,
+      "rect": [
+        980,
+        420,
+        1580,
+        934
+      ]
+    }
+  ],
+  "id": "2c66f7ebe85f4e2b84efc988cdc66137",
+  "ok": true,
+  "elapsedMs": 167.21880000000002,
+  "workerPid": 14520,
+  "editorProcesses": [
+    {
+      "pid": 11968,
+      "startedUtc": "2026-10-08T23:18:06.3931832Z",
+      "session": 1
+    }
+  ],
+  "session": 1,
+  "clientElapsedMs": 798.0168650392443
+}

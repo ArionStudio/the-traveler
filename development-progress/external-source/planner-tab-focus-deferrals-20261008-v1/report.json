@@ -1,0 +1,382 @@
+{
+  "schemaVersion": 1,
+  "kind": "private-combined-native-tab-controller-deferrals-v1",
+  "createdUtc": "2026-10-08T16:15:07.644521+00:00",
+  "inputs": {
+    "controllerSource": {
+      "path": "/tmp/witcher-audit/planner-controller-focus-v1/MapMenu.as",
+      "sha256": "d87b3b36b0c13cff52e430d0131e841507873df6764d34f5ef8b823611a0f4af"
+    },
+    "controllerSWF": {
+      "path": "/tmp/witcher-audit/planner-controller-focus-v1/panel_worldmap.focus-final.swf",
+      "sha256": "62fb01fd685a635f6a37894023eec08fd46cbdfe772576d61a3c37ed5397df72"
+    },
+    "tabNativeSource": {
+      "path": "/tmp/witcher-audit/planner-native-tab-v1/planner_native_tab.ws",
+      "sha256": "46ebd6fe489bef10f6107dfaa7bb7f144bdd820d25dc3b9415dae2d1a5954904"
+    },
+    "tabLocaleBase": {
+      "path": "/tmp/witcher-audit/planner-native-tab-v1/LocalEditorStringDataBaseW3_UTF8_mod.db",
+      "sha256": "7834c3b88a0a056741f28cb2ce10496391ec15ca37a4b07fb65ffcf986204941"
+    },
+    "deferralFragment": {
+      "path": "/home/user/projects/private/the-traveler/mod-development/native-ui-probe/source/PlannerDeferrals.as.inc",
+      "sha256": "2a1c68fc604b5a3f2beaff621734c938d540500839406307c85ef8aa9e6297f1"
+    },
+    "deferralCore": {
+      "path": "/home/user/projects/private/the-traveler/mod-development/native-ui-probe/source/TravelerDeferredStops.as",
+      "sha256": "d770839c4faa6bd34e8afdc0cb00785733921f8137251750a92c5ef8ffb3f3cf"
+    },
+    "deferralNativeBridge": {
+      "path": "/home/user/projects/private/the-traveler/mod-development/native-ui-probe/source/planner_deferral_bridge.ws",
+      "sha256": "4b25f16fb91d49d1c158c1300dcc1a3230384691e26266b6ac22db4b8755744c"
+    },
+    "deferralNativeCheckpoint": {
+      "path": "/home/user/projects/private/the-traveler/mod-development/native-ui-probe/source/planner_deferred_checkpoint.ws",
+      "sha256": "2002f125701517730442fb9bb55d3410cd084d5e9a8fadfbf2992865623f8a5b"
+    }
+  },
+  "sourceFiles": [
+    {
+      "path": "/home/user/projects/private/the-traveler/mod-development/native-ui-probe/compose-deferrals.py",
+      "sha256": "340ecdd616e01b3474b2032a7e40599e6004bdcb289f846d75ccc6332bc2c2cb",
+      "archive": "/mnt/data/user/agent-state/the-traveler/planner-tab-focus-deferrals-20261008-v1/source/compose-deferrals.py"
+    },
+    {
+      "path": "/home/user/projects/private/the-traveler/mod-development/native-ui-probe/test-tab-focus-deferrals.py",
+      "sha256": "7ae2a0c483d91316aec0841639fe0e156939bf57b4ea609001bdb83e4cfad955",
+      "archive": "/mnt/data/user/agent-state/the-traveler/planner-tab-focus-deferrals-20261008-v1/source/test-tab-focus-deferrals.py"
+    },
+    {
+      "path": "/home/user/projects/private/the-traveler/mod-development/native-ui-probe/test-tab-focus-deferral-localization.py",
+      "sha256": "5c27e9df76f936fa079f0988dd203a40ea88e5b4dd745d3d722bb05c2e71e284",
+      "archive": "/mnt/data/user/agent-state/the-traveler/planner-tab-focus-deferrals-20261008-v1/source/test-tab-focus-deferral-localization.py"
+    },
+    {
+      "path": "/home/user/projects/private/the-traveler/mod-development/native-ui-probe/test-deferral-ui.py",
+      "sha256": "d59e083b889f6e2b6057cf00868ef1bd21db36dc89036716fb5dd0f57b29d06e",
+      "archive": "/mnt/data/user/agent-state/the-traveler/planner-tab-focus-deferrals-20261008-v1/source/test-deferral-ui.py"
+    },
+    {
+      "path": "/home/user/projects/private/the-traveler/mod-development/native-ui-probe/test-deferral-pipeline.py",
+      "sha256": "ca5741458fbd0018a12b82190e3159083907ce1afaecbc8f432250889903d667",
+      "archive": "/mnt/data/user/agent-state/the-traveler/planner-tab-focus-deferrals-20261008-v1/source/test-deferral-pipeline.py"
+    },
+    {
+      "path": "/home/user/projects/private/the-traveler/mod-development/native-ui-probe/test-deferral-layout.py",
+      "sha256": "edaac05ef297ff4cf5494e32c502fb84a6903ede8a01f51a102d60b9b5578b59",
+      "archive": "/mnt/data/user/agent-state/the-traveler/planner-tab-focus-deferrals-20261008-v1/source/test-deferral-layout.py"
+    },
+    {
+      "path": "/home/user/projects/private/the-traveler/mod-development/native-ui-probe/prepare-deferral-localization.py",
+      "sha256": "550950241cdc3e43e337ce23d20ffc5836042516ad1d262b693cca1e143aab1d",
+      "archive": "/mnt/data/user/agent-state/the-traveler/planner-tab-focus-deferrals-20261008-v1/source/prepare-deferral-localization.py"
+    },
+    {
+      "path": "/home/user/projects/private/the-traveler/mod-development/native-ui-probe/test-deferral-localization.py",
+      "sha256": "ed79cc6f2629cd4f9b66bc99d4d7798d99efb6358b86d9c983afeacb875d853b",
+      "archive": "/mnt/data/user/agent-state/the-traveler/planner-tab-focus-deferrals-20261008-v1/source/test-deferral-localization.py"
+    },
+    {
+      "path": "/home/user/projects/private/the-traveler/mod-development/native-ui-probe/source/planner-deferral-locales.json",
+      "sha256": "d4315db490d52e2944c79211b22ca48af375503a68704ab66a41b4dd01586ecf",
+      "archive": "/mnt/data/user/agent-state/the-traveler/planner-tab-focus-deferrals-20261008-v1/source/source/planner-deferral-locales.json"
+    },
+    {
+      "path": "/home/user/projects/private/the-traveler/mod-development/native-ui-probe/source/PlannerDeferrals.as.inc",
+      "sha256": "2a1c68fc604b5a3f2beaff621734c938d540500839406307c85ef8aa9e6297f1",
+      "archive": "/mnt/data/user/agent-state/the-traveler/planner-tab-focus-deferrals-20261008-v1/source/source/PlannerDeferrals.as.inc"
+    },
+    {
+      "path": "/home/user/projects/private/the-traveler/mod-development/native-ui-probe/source/TravelerDeferredStops.as",
+      "sha256": "d770839c4faa6bd34e8afdc0cb00785733921f8137251750a92c5ef8ffb3f3cf",
+      "archive": "/mnt/data/user/agent-state/the-traveler/planner-tab-focus-deferrals-20261008-v1/source/source/TravelerDeferredStops.as"
+    }
+  ],
+  "composition": {
+    "kind": "private-planner-deferrals",
+    "baseline": "/tmp/witcher-audit/planner-controller-focus-v1/MapMenu.as",
+    "baselineSHA256": "d87b3b36b0c13cff52e430d0131e841507873df6764d34f5ef8b823611a0f4af",
+    "output": "/tmp/witcher-audit/planner-tab-focus-deferrals-v2/source/ui/MapMenu.as",
+    "outputSHA256": "c91f1e20f43f1476a665dc75d73a036a4a6131e0ebc6fd0137390af353b6a399",
+    "changedMethods": [
+      "cfActions",
+      "cfActivate",
+      "cfCapture",
+      "cfCurrent",
+      "closeMenu",
+      "ndCancel",
+      "ndDrawDetails",
+      "ndFrame",
+      "ndInit",
+      "ndReset",
+      "wmDraw",
+      "wmInfo",
+      "wmSetListRow"
+    ],
+    "allWpMethodsUnchanged": true,
+    "routeDrawingUnchanged": true,
+    "nativeRuntimeVerified": false,
+    "diskDurabilityVerified": false,
+    "liveFilesChanged": false
+  },
+  "candidate": {
+    "SWF": "/tmp/witcher-audit/planner-tab-focus-deferrals-v2/panel_worldmap.candidate.swf",
+    "SWFSHA256": "b1cf15c7def67e537e18b7d5bf848b3be90e7f6f783447ec623d7d49567956c7",
+    "MapMenuSHA256": "c91f1e20f43f1476a665dc75d73a036a4a6131e0ebc6fd0137390af353b6a399",
+    "archive": "/mnt/data/user/agent-state/the-traveler/planner-tab-focus-deferrals-20261008-v1/candidate-v2",
+    "localFFDecCompileExitCode": 0
+  },
+  "tests": [
+    {
+      "name": "combined-controls",
+      "command": [
+        "python3",
+        "mod-development/native-ui-probe/test-tab-focus-deferrals.py",
+        "--candidate",
+        "/tmp/witcher-audit/planner-tab-focus-deferrals-v2/source/ui/MapMenu.as",
+        "--mutations"
+      ],
+      "cases": 35,
+      "mutationControls": 15,
+      "exitCode": 0,
+      "output": "/mnt/data/user/agent-state/the-traveler/planner-tab-focus-deferrals-20261008-v1/combined-controls-tests.txt"
+    },
+    {
+      "name": "native-source-pipeline",
+      "command": [
+        "python3",
+        "mod-development/native-ui-probe/test-deferral-pipeline.py",
+        "--baseline",
+        "/tmp/witcher-audit/planner-controller-focus-v1/MapMenu.as"
+      ],
+      "cases": 3,
+      "mutationControls": 0,
+      "exitCode": 0,
+      "output": "/mnt/data/user/agent-state/the-traveler/planner-tab-focus-deferrals-20261008-v1/native-source-pipeline-tests.txt"
+    },
+    {
+      "name": "layout",
+      "command": [
+        "python3",
+        "mod-development/native-ui-probe/test-deferral-layout.py",
+        "--candidate",
+        "/tmp/witcher-audit/planner-tab-focus-deferrals-v2/source/ui/MapMenu.as",
+        "--mutations"
+      ],
+      "cases": 4,
+      "mutationControls": 1,
+      "exitCode": 0,
+      "output": "/mnt/data/user/agent-state/the-traveler/planner-tab-focus-deferrals-20261008-v1/layout-tests.txt"
+    },
+    {
+      "name": "localization",
+      "command": [
+        "python3",
+        "mod-development/native-ui-probe/test-tab-focus-deferral-localization.py",
+        "--candidate",
+        "/tmp/witcher-audit/planner-tab-focus-deferral-localization-v1/LocalEditorStringDataBaseW3_UTF8_mod.db"
+      ],
+      "cases": 5,
+      "mutationControls": 0,
+      "exitCode": 0,
+      "output": "/mnt/data/user/agent-state/the-traveler/planner-tab-focus-deferrals-20261008-v1/localization-tests.txt"
+    }
+  ],
+  "additionalNativeTabSourceAssertions": 47,
+  "bytecodeGate": {
+    "schemaVersion": 1,
+    "valid": true,
+    "methodsChecked": 332,
+    "instructionsChecked": 33507,
+    "reachableInstructions": 33502,
+    "exceptionMethods": 1,
+    "exceptionHandlersSupported": true,
+    "exceptionEdgesConservative": true,
+    "typeVerification": false,
+    "nativeRuntimeVerified": false,
+    "failureCount": 0,
+    "failures": [],
+    "artifact": "/tmp/witcher-audit/planner-tab-focus-deferrals-v2/panel_worldmap.candidate.swf",
+    "artifactSHA256": "b1cf15c7def67e537e18b7d5bf848b3be90e7f6f783447ec623d7d49567956c7",
+    "validatorSourceSHA256": "5a6907979f5ad256c389ff8e57acfa02a49b7d4fa6a6bfc87992f9cd7ec91915",
+    "ffdecJarSHA256": "2e368522ea8ae2b5644851a5dad3ead4053d978b247af3d4a3b1ae152817592d",
+    "ownedClasses": [
+      "TravelerJournalBrowser",
+      "TravelerManualSelection",
+      "TravelerRouteCandidateAdapter",
+      "TravelerRouteEligibility",
+      "TravelerNextDestination",
+      "TravelerDeferredStops"
+    ],
+    "ownedMapPrefixes": [
+      "wp",
+      "wm",
+      "wj",
+      "nd",
+      "rp",
+      "ep",
+      "rs",
+      "df",
+      "cf",
+      "pt",
+      "Configure",
+      "Request",
+      "Get",
+      "Open",
+      "ApplyTraveler"
+    ]
+  },
+  "assetAudit": {
+    "nativeAssetTagsByteIdentical": 852,
+    "existingSupportClassesABCByteIdentical": 5,
+    "supportClasses": 6,
+    "MapMenuClasses": 1,
+    "nativeRuntimeVerified": false
+  },
+  "localization": {
+    "kind": "private-native-deferral-localization-v1",
+    "source": "/tmp/witcher-audit/planner-native-tab-v1/LocalEditorStringDataBaseW3_UTF8_mod.db",
+    "sourceSHA256": "7834c3b88a0a056741f28cb2ce10496391ec15ca37a4b07fb65ffcf986204941",
+    "sourceUnchanged": true,
+    "candidate": "/tmp/witcher-audit/planner-tab-focus-deferral-localization-v1/LocalEditorStringDataBaseW3_UTF8_mod.db",
+    "candidateSHA256": "67ca552bc824b0d8d07853a0334010d7cc680acc91010e249000b15c83217cbd",
+    "idSpace": 10000000,
+    "keys": {
+      "the_traveler_planner_deferralApplied": 10000087,
+      "the_traveler_planner_deferralBadge": 10000088,
+      "the_traveler_planner_deferralFailed": 10000089,
+      "the_traveler_planner_deferralLevel": 10000090,
+      "the_traveler_planner_deferralLevelInfo": 10000091,
+      "the_traveler_planner_deferralManual": 10000092,
+      "the_traveler_planner_deferralManualInfo": 10000093,
+      "the_traveler_planner_deferralPending": 10000094,
+      "the_traveler_planner_deferralRefresh": 10000095,
+      "the_traveler_planner_deferralRestore": 10000096,
+      "the_traveler_planner_deferralWarning": 10000097
+    },
+    "languages": [
+      "AR",
+      "BR",
+      "CN",
+      "CZ",
+      "DE",
+      "EN",
+      "ES",
+      "ESMX",
+      "FR",
+      "HU",
+      "IT",
+      "JP",
+      "KR",
+      "PL",
+      "RU",
+      "TR",
+      "ZH"
+    ],
+    "newTextVersions": 187,
+    "existingRowsPreserved": {
+      "LANGUAGES": 18,
+      "STRING_INFO": 87,
+      "STRINGS": 2108
+    },
+    "integrityCheck": "ok",
+    "foreignKeyErrors": [],
+    "nativeLocalizationDatabaseFormat": true,
+    "nativeRenderingVerified": false,
+    "remoteCloneInstalled": false,
+    "originalProjectDatabaseChanged": false,
+    "liveFilesChanged": false,
+    "requiresColdCloneStart": true
+  },
+  "independentReview": {
+    "reviewer": "/root/ui_data_review",
+    "sourceAndEmittedArtifactApproved": true,
+    "same332MethodGateRerun": true,
+    "same852AssetAndFiveSupportAuditRerun": true,
+    "controllerTabAndDeferralActualSourceHandlersReviewed": true,
+    "newDeferralMetadataStampReviewed": true,
+    "rebasedDatabasePreservationReviewed": true,
+    "noWindowsActions": true
+  },
+  "behavior": {
+    "entry": "registered native Planner tab and existing mouse entry; no new shortcut",
+    "actionFocus": "Right enters actions; Up/Down chooses; A/Enter confirms; Left/B/Escape returns; settings uses existing field semantics",
+    "legacyXYCommaPeriodActionsEnabled": false,
+    "nativeReservedInputsRetained": true,
+    "fourDeferralActionsReachableByStandardFocus": true,
+    "deferralMetadataSerialReadAndCheckpointFencedByControllerStamp": true,
+    "currentSelectionOrderAndCompletionUnchanged": true,
+    "greaterNativeLevelReturnsGuidanceWithoutAutomaticWrite": true,
+    "nativeReadApplyCancelDeferredToOwnFrame": true,
+    "unknownForcedPrerequisitesAndWarningsPreserved": true,
+    "regionOrWholeVisitProducerClaimed": false,
+    "trackingAutomatic": false,
+    "canNavigate": false
+  },
+  "pending": [
+    "actual CommonMenu tab allocation/correction/Back callbacks",
+    "mouse/native action-frame layout and all17language font fit",
+    "physical controller focus/navigation/confirmation",
+    "real player-level return and latency",
+    "native saved checkpoint/disk durability",
+    "region and whole-visit semantics with a genuine producer"
+  ],
+  "previousArchivesPreserved": true,
+  "installedV9Changed": false,
+  "nativeRenderingVerified": false,
+  "physicalControllerVerified": false,
+  "diskDurabilityVerified": false,
+  "remoteActionsPerformed": false,
+  "fullyCompleteAcceptedRequirements": 0,
+  "nativeImport": {
+    "schemaVersion": 1,
+    "scope": "Independent local imported GFX review; import performed by root",
+    "reviewedAtUtc": "2026-10-08T17:13:32.777475+00:00",
+    "candidateSHA256": "b1cf15c7def67e537e18b7d5bf848b3be90e7f6f783447ec623d7d49567956c7",
+    "importedGfxSHA256": "83491d89b49e49208f2f21bf7d84dba9ff8b020a688dfa7a6e68d312455f1f98",
+    "importedRedSwfSHA256": "2e7e0c265e5541d80fea66d833ac8898a817165123cc7d828b80173c76a55e96",
+    "nativeImportExitCode": 0,
+    "allCookedABCBytesExactlyMatchCandidate": true,
+    "cookedABCTagsByteIdentical": 5,
+    "sourceNativeAssetsBeforeImportByteIdentical": 852,
+    "nativeImportedAssets": {
+      "frameHeaderUnchanged": true,
+      "allCookedABCBytesExactlyMatchCandidate": true,
+      "ABCTagsByteIdentical": 5,
+      "nativeImportedNonABCTags": 855,
+      "nativeTagsByteIdenticalToPriorImport": 849,
+      "generatedNamespaceOnlyTags": 6,
+      "allNativeTagsEqualAfterExactNamespaceNormalization": true,
+      "ownedClassesExactlyOnce": 7,
+      "nativeTexturePixelsVerified": false,
+      "nativeRenderingVerified": false,
+      "comparisonBaseline": "/mnt/data/user/agent-state/the-traveler/completion-20261008/native-ui-v10-controller/panel_worldmap.gfx",
+      "comparisonBaselineSHA256": "517a5173606c036305300be5c5df61bdd9da13b21cf00c088f0493588db1ff1a",
+      "candidateSHA256": "b1cf15c7def67e537e18b7d5bf848b3be90e7f6f783447ec623d7d49567956c7",
+      "importedGfxSHA256": "83491d89b49e49208f2f21bf7d84dba9ff8b020a688dfa7a6e68d312455f1f98",
+      "validatorSourceSHA256": "29d7aec873b650b88319b4284de55cdbb01c209c2c58e8970945e79b61398072",
+      "claimLimit": "Exact cooked ABC and native asset structure/reference equality after narrowly replacing the generated exporter namespace. Native texture pixels, rendering and inputs unverified."
+    },
+    "bytecodeGate": {
+      "valid": true,
+      "methodsChecked": 332,
+      "instructionsChecked": 33507,
+      "failureCount": 0,
+      "typeVerification": false
+    },
+    "protectedBeforeAfterHashMapsExactlyEqual": true,
+    "nativeUIRuntimeVerified": false,
+    "physicalControllerVerified": false,
+    "nativeTexturePixelsVerified": false,
+    "diskDurabilityVerified": false,
+    "cloneInstalled": false,
+    "localizationInstalled": false,
+    "WindowsActionsByReviewer": false,
+    "archive": "/mnt/data/user/agent-state/the-traveler/planner-tab-focus-deferrals-20261008-v1/native-import-v1",
+    "independentReview": "/mnt/data/user/agent-state/the-traveler/planner-tab-focus-deferrals-20261008-v1/native-import-v1/independent-import-review.json",
+    "importEvidence": "/mnt/data/user/agent-state/the-traveler/planner-tab-focus-deferrals-20261008-v1/native-import-v1/native-import-evidence.json"
+  },
+  "nativeImportVerified": true,
+  "remoteActionsPerformedScope": "This preparing/reviewing agent only; root performed the recorded private native import."
+}

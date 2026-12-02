@@ -1,0 +1,14 @@
+{
+  "atUtc": "2026-10-07T14:59:06.939178+00:00",
+  "source": "mod-development/verification/probes/traveler_local_route.ws",
+  "sourceSHA256": "9967cf5269eab2e401467821444eced3fc5c42f8e333273a41e27886b14ba0b5",
+  "target": "C:/WitcherMod/project/the_traveler/workspace/scripts/local/travelerprobes/traveler_local_route.ws",
+  "filesToAdd": 1,
+  "protectedFilesCount": 10,
+  "uiReplacement": false,
+  "automaticExecution": false,
+  "freshEditorRequired": true,
+  "normalCloseStatusRequired": true,
+  "nativeRuntimeVerified": false,
+  "isolatedCompileReceipt": "docs/reviews/feasibility-evidence/native-local-route-probe-build.json"
+}

@@ -1,0 +1,98 @@
+{
+  "atUtc": "2026-10-06T14:27:28.117960+00:00",
+  "method": "Read-only SSH file reads and static inspection of actual installed game source/configuration. Extends earlier native-feasibility raw-config findings; no native calls invoked. User settings inspection returned existence and PhotomodePresets presence/count only, no values.",
+  "nativeRuntimeTested": false,
+  "remoteFilesChanged": false,
+  "sources": [
+    {
+      "relative": "scripts/game/r4Game.ws",
+      "lines": "302",
+      "sha256": "d800caaf40fff71901f7c056b2fa1397b573710563a27ef766e466d5a2469431",
+      "bytes": 66319
+    },
+    {
+      "relative": "scripts/game/inGameConfigWrapper.ws",
+      "lines": "9-14,21-22,45,52-53",
+      "sha256": "7393bd3965a311789f3d57d954e7c64f1bdd7c87d3fe0d1539223438a9515202",
+      "bytes": 7573
+    },
+    {
+      "relative": "scripts/game/gui/menus/photomodeMenu.ws",
+      "lines": "3725-3776,3874-3885,3934-3945,3972-3989",
+      "sha256": "21f586891a43c40cdd2ac34a1abe7e0ab63589c862e13ca6bb30d6924f610910",
+      "bytes": 142936
+    },
+    {
+      "relative": "profile-storage/bin/config/base/hidden.ini",
+      "lines": "1-9",
+      "sha256": "9ee6656fcf7bdb76139d1511c60f734be5cf083540a20f4b7ee4e2d1dbc7b04e",
+      "bytes": 206
+    },
+    {
+      "relative": "profile-storage/bin/config/r4game/user_config_matrix/pc/hidden.xml",
+      "lines": "4-19",
+      "sha256": "d540ed920761fc6614365eac332683153aa7027b459ffb8dd40e7b80e9cbc9b4",
+      "bytes": 1327
+    },
+    {
+      "relative": "profile-storage/content/content0/scripts/game/gui/commonMainMenuBase.ws",
+      "lines": "50-53",
+      "sha256": "98e4ea07c54119d1ac27826995e4b02c87567482dd758a1eaad0e67ed7e52049",
+      "bytes": 6211
+    },
+    {
+      "relative": "profile-storage/content/content0/scripts/game/gui/r4guimanager.ws",
+      "lines": "623-645",
+      "sha256": "5d3b3c9259364c15a071a55f2fd7d90185cba1dbe0c065ae9b9e50d307748312",
+      "bytes": 51952
+    }
+  ],
+  "observations": [
+    {
+      "finding": "Native photo mode serializes numeric preference maps and camera locations to named raw configuration keys, reads them back and clears location values. This is a real built-in small-preset precedent, not proof of arbitrary named libraries or complete histories.",
+      "source": "scripts/game/gui/menus/photomodeMenu.ws",
+      "lines": "3725-3776,3874-3885,3934-3945,3972-3989"
+    },
+    {
+      "finding": "SaveUserSettings declaration returns void. Wrapper setters/raw getters return no durable commit receipt. Caller return or immediate read-back cannot certify disk persistence, atomicity or restart behaviour.",
+      "source": "scripts/game/r4Game.ws and scripts/game/inGameConfigWrapper.ws",
+      "lines": "302;21-22,45,52-53"
+    },
+    {
+      "finding": "Native map preview and HasSetup UI flags use configuration and SaveUserSettings rather than quest facts. Planner must use its own namespace, never native HasSetup or photo keys.",
+      "source": "scripts/game/gui/menus/mapMenu.ws and profile-storage/content/content0/scripts/game/gui/commonMainMenuBase.ws",
+      "lines": "1404-1405;50-53"
+    },
+    {
+      "finding": "Native config buffer finalization clears buffered values when retaining current settings; cancel may call UndoAndFlushBuffer then SaveUserSettings. This is not a no-write planner draft discard.",
+      "source": "profile-storage/content/content0/scripts/game/gui/r4guimanager.ws",
+      "lines": "623-645"
+    },
+    {
+      "finding": "Hidden values have native base INI and matrix XML definitions. Static group presets exist, but user-created templates need their own identity/index/schema, not ApplyGroupPreset by row index. Configuration XML/mount registration still unverified.",
+      "source": "profile-storage/bin/config/base/hidden.ini and profile-storage/bin/config/r4game/user_config_matrix/pc/hidden.xml"
+    },
+    {
+      "finding": "Read-only inspection found the existing user.settings file but no PhotomodePresets section at the inspected location. This establishes neither successful native persistence nor lack of support. No photo mode was launched and no preset created.",
+      "scope": "Targeted current-file presence only; values not retained"
+    }
+  ],
+  "unknowns": [
+    "Supported planner namespace/group registration and load-menu lifetime before active session.",
+    "Unicode, escaping, finite key/value limits and realistic growing history size.",
+    "Which path/store raw config uses, when/how it flushes and what disk failure exposes.",
+    "Atomic/recoverable multi-record commit and migration; cannot claim generic filesystem API.",
+    "Durability across restart, old-save load and mod update; cross-save registry must not leak future facts into active checkpoint.",
+    "mod.io versus standalone config availability and collision behaviour."
+  ],
+  "implementationProposal": {
+    "candidate": "Native namespaced raw configuration for bounded preferences/template records first; registry remains separately sized and verified. No unapproved helper or cloud service.",
+    "separation": "Global preferences/custom templates/onboarding completion; per-run routing; branch goals/plans; immutable checkpoint observations/annotations. Independent revision and ownership.",
+    "commit": "Own draft validation before native writes; distinguish in-memory application, read-back and independently proven durability. Native void return is not success receipt. If durability cannot be detected, report limits rather than inventing an API.",
+    "schema": "Versioned stable IDs and validated encoded values/index; exact format/storage layout chosen only after native limits/probe. Preserve unknown data during migration, do not force native photomode schema."
+  },
+  "futureVerification": [
+    "G3-registry",
+    "G2-onboarding"
+  ]
+}

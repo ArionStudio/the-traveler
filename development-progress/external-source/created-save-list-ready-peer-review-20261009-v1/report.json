@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "sourcePackage": "/tmp/witcher-audit/created-save-list-ready-v5",
+  "manifestSHA256": "48449ad63747a9f64ffb9ed6121361c6842edf315bd022a258cebe184f255fd6",
+  "modulePinsVerified": 9,
+  "moduleRecompositionByteExact": true,
+  "independentTests": {
+    "command": "python3 mod-development/verification/desktop-runner/candidates/created-save-list-ready-v1/test-created-save-ready.py /tmp/witcher-audit/created-save-list-ready-v5",
+    "cases": 15,
+    "result": "pass",
+    "testSHA256": "c376877b114b5d15c85106f9f0ae43ccce1065047918f240f78564941d9c3c87"
+  },
+  "actualIntermediarySelectionSHA256": "63058093099794bc93123f3b20c21a2aa019f9c7fe3f67da3f4e6bbf28b0cbcd",
+  "actualHistoricalPinsVerified": 9,
+  "originalSaveProcessPID": 28620,
+  "intermediaryBaselineClosedPID": 28860,
+  "originalMemoPhase": 9,
+  "createdSavePreviouslyLoaded": false,
+  "approvedScope": "bounded source/history/immutable-cache composition only",
+  "concreteBlockers": [],
+  "nativeActionsPerformed": false,
+  "newNativeRestorationVerified": false,
+  "diskDurabilityVerified": false
+}

@@ -1,0 +1,56 @@
+{
+  "kind": "native-completion-package-trial",
+  "cycle": 22,
+  "runtime": "official REDkit verification clone",
+  "closedNormally": true,
+  "originalProjectDeployed": false,
+  "passed": [
+    "fresh normal launch and fixed save load",
+    "map and Planner list display:8 known objectives across6quests",
+    "initial checkpoint read:empty/uninitialized, validdefaults",
+    "13 shared preference defaults read without writes",
+    "explicit emptylist and2adds captured tocheckpoint fields",
+    "Y\u2192Down\u2192Enter stagedreorder commits onlyatConfirm",
+    "Y\u2192Up\u2192Esc cancellation leavesorderunchanged",
+    "Plannerclose/reopen retains2rows andorder in sameGUI",
+    "Enteropensnativeprose details",
+    "all-known route-policy projection8rows",
+    "selection-only route-policy projection2rows",
+    "checkpoint currentlistmatchescaptured2stops rev4",
+    "protectednormaleditorclose"
+  ],
+  "failedOrPending": [
+    {
+      "item": "absolute-pointer drag",
+      "result": "OSinputdelivered butnativecursor/mapmovementdiffers; no UI drag acceptance",
+      "next": "guardedbutton-uprelativepointer calibration"
+    },
+    {
+      "item": "routepolicy sameframe recursiveUI warning",
+      "next": "deferredframefixcompiled32cafdb8,retestpending"
+    },
+    {
+      "item": "row detailsbuttons remainonDetails",
+      "next": "hidefixcompiled32cafdb8,retestpending"
+    },
+    {
+      "item": "save/reload serialization",
+      "result": "notattempted; saveprotected currentprofile; isolatedprofile bootstrap pending"
+    },
+    {
+      "item": "physicalcontroller input",
+      "result": "notverified"
+    }
+  ],
+  "evidence": {
+    "initial": "checkpoint-initial.log",
+    "checkpointAfterReorder": "checkpoint-after-move.log",
+    "allPolicy": "route-policy-all.log",
+    "selectedPolicy": "route-policy-selected.log",
+    "reorder": "162b806237054eaea13f662e7c87ee98.png",
+    "detailsAndReopen": "2d1a3c58aa0f406abd43883551e6f3ac.png",
+    "pointerFailure": "80a6670b41354036847a87b325ec72b1.png",
+    "close": "finish-result.json"
+  },
+  "fullAcceptedRequirementsComplete": false
+}

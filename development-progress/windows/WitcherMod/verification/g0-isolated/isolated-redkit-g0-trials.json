@@ -1,0 +1,1070 @@
+{
+  "format": "witcher-isolated-redkit-g0-trials-v1",
+  "atUtc": "2026-10-06T20:10:22.655514+00:00",
+  "status": "Authorized isolated tool phase completed. Minimal scripts compile; full copied MapMenu compiles, imports twice byte-identically, cooks, packs and unpacks with matching SHA256. Import crash resolved by restoring official texture-group configuration. No game runtime or installation.",
+  "authorization": {
+    "userDecision": "Tak, wykonaj tylko izolowane próby REDkit (rekomendowane)",
+    "windowsWriteRoot": "Documents\\WitcherPlanner-Verification",
+    "nativeModInstallation": false,
+    "gameLaunch": false,
+    "gameSaveChanges": false,
+    "steamChanges": false,
+    "additionalToolInstallation": false,
+    "customDllLoaderInjection": false,
+    "windowsDownloadsRefresh": "deferred by user"
+  },
+  "tools": {
+    "wccBuild": "5.0.1044630 P4CL13360103",
+    "wccSha256": "37ac28519adc8bc234653fcf973ba76935096aea50003b0f3a03af4007788f7d",
+    "editorFileVersion": "5.0.0.1044630(Build Machine)",
+    "scaleform": "GFxExport v4.01 for SDK v4.3.27",
+    "ffdec": "26.3.0, pre-existing Linux tool; not installed on Windows"
+  },
+  "environment": {
+    "officialExecutablesAndDependencies": "Copied from installed REDkit into verification root. Original binaries were not patched.",
+    "depot": "Isolated copied depot extended with the full installed engine, game and items directories. This resolves SWF texture import after the official texturegroups.xml becomes available. Some unrelated missing assets/configuration and Wwise bootstrap warnings remain; this is not a full initialized-editor runtime test.",
+    "profileIsolation": "Copied gameconf title changed to WitcherPlanner-Verification; confirmed tool logs redirect save/config paths into allowed root. Initial bootstrap used original title and stalled; final original profile root inventory has no new files.",
+    "workingDirectory": "<verification-root>\\toolkit\\bin\\x64_RedKit",
+    "globalFlags": "-agreetoterms -noasserts -noerrors -noninteractivecrash -uncookDir <verification-root>/depot/ -workspaceDir <verification-root>/workspace/",
+    "argumentFindings": [
+      "Use -noasserts; singular -noassert triggered a test assertion.",
+      "Global uncookDir/workspaceDir paths require separate argument tokens.",
+      "compilescripts -patch= and -out= use equals; out is a directory containing blob.rsblob.",
+      "A help-labelled compilescripts invocation actually compiled the copied base depot. Operation labels alone do not prove help-only behavior.",
+      "Exit 0 is insufficient: the initial original UI control had no input due a copy-path typo, produced no REDSWF and was rejected. A corrected populated control was run.",
+      "Generic import must use -depot=local with the split editor depot. Absolute depot remapping asserted.",
+      "Relative generic import -out resolved under toolkit/bin; all observed files remain within the verification root.",
+      "unbundle uses -dir=, not -indir=. The incorrect attempt failed and was not counted as a pass.",
+      "Cook/pack/unbundle controls were repeated without -noerrors. Bootstrap warnings and missing assets still appear.",
+      "Standalone DDS import emitted an XBM but timed out during process termination; it is not recorded as a clean commandlet pass.",
+      "For a clean import, use generic import -depot=local -file=<copied SWF> -out=<absolute output REDSWF> after copying engine/textures/texturegroups.xml. Two runs completed without -noasserts or -noerrors, emitted real modified map resources and had no assertion entries."
+    ],
+    "directXDependency": {
+      "copiedOfficialFolder": "toolkit/bin/x64_RedKit/D3D12_0",
+      "finding": "Adjacent-DLL-only copy omitted the nested official D3D12 Agility SDK. Before correction, standalone DDS import logged 0x887e0003 invalid SDK configuration. After copying the installed folder, WCC recognized AMD Radeon RX 7900 XTX and emitted an XBM. This did not fix SWF texture import.",
+      "originalInstallationChanged": false,
+      "newToolInstalled": false
+    },
+    "tempIsolation": {
+      "initialDefaultTempUse": "Three native GFx temporary directories were created in default Windows TEMP before the wrapper explicitly set TEMP/TMP. This exceeded the intended write-root isolation.",
+      "correction": "TEMP/TMP now point inside the verification root. The three exact owned directories were matched to recorded operation stdout, relocated into legacy-temp, and every file SHA256 checked. No unrelated temp contents touched.",
+      "relocations": [
+        {
+          "Source": "<original-windows-temp>\\gfximport{653F41CE-4E87CCCC-08CE0BBC-3F3DE7A5}",
+          "Destination": "<verification-root>\\legacy-temp\\gfximport{653F41CE-4E87CCCC-08CE0BBC-3F3DE7A5}",
+          "Files": 7,
+          "HashesVerified": true,
+          "SourceRemains": false
+        },
+        {
+          "Source": "<original-windows-temp>\\gfximport{9E559CA4-473A71D2-F34D4B81-3249EE9B}",
+          "Destination": "<verification-root>\\legacy-temp\\gfximport{9E559CA4-473A71D2-F34D4B81-3249EE9B}",
+          "Files": 7,
+          "HashesVerified": true,
+          "SourceRemains": false
+        },
+        {
+          "Source": "<original-windows-temp>\\gfximport{E452B047-48FAC096-7F343D94-32EC2963}",
+          "Destination": "<verification-root>\\legacy-temp\\gfximport{E452B047-48FAC096-7F343D94-32EC2963}",
+          "Files": 7,
+          "HashesVerified": true,
+          "SourceRemains": false
+        }
+      ],
+      "osSideEffects": "Native crashes may produce standard Windows Error Reporting records outside the task root. No OS logging configuration was changed."
+    },
+    "bootstrapCopy": [
+      {
+        "Source": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3 REDkit\\r4data\\engine",
+        "Target": "<verification-root>\\toolkit\\r4data\\engine",
+        "ExitCode": 1,
+        "Files": 2275
+      },
+      {
+        "Source": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3 REDkit\\r4data\\game",
+        "Target": "<verification-root>\\toolkit\\r4data\\game",
+        "ExitCode": 0,
+        "Files": 50
+      },
+      {
+        "Source": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3 REDkit\\r4data\\items",
+        "Target": "<verification-root>\\toolkit\\r4data\\items",
+        "ExitCode": 1,
+        "Files": 1919
+      }
+    ]
+  },
+  "compiler": {
+    "status": "compile-passed; native-runtime-and-channel-verification-not-run",
+    "fixture": "Minimal CR4MapMenu extends CR4MenuBase scope with pure token method; wrapMethod CCommonGame.AreSavesLocked and CR4Game.OnSaveCompleted. No save operation or runtime invocation.",
+    "successRuns": [
+      "planner-script-blob-exact-base",
+      "planner-script-blob-repeat"
+    ],
+    "negativeChecks": [
+      "Top-level annotated event syntax rejected; annotated function wrapping the event compiled.",
+      "Scope override without exact CR4MenuBase rejected; exact installed base compiled."
+    ],
+    "artifacts": [
+      {
+        "Path": "outputs\\planner-verification-repeat.rsblob\\blob.rsblob",
+        "Length": 327,
+        "SHA256": "3d587a1f79eb60c241f9e401d7ccd3fdb0c3f2b50747b271a23f80f728db6dd1"
+      },
+      {
+        "Path": "outputs\\planner-verification.rsblob\\blob.rsblob",
+        "Length": 327,
+        "SHA256": "974c7c7e06c0fa43cdad4481aec893b6a3a5bd7e4d1288a9abefb33911a46b87"
+      }
+    ],
+    "repeatability": {
+      "bothCompileSuccessfully": true,
+      "byteIdentical": false,
+      "differentByteOffsets": [
+        20,
+        21,
+        22
+      ],
+      "unknownHeaderFieldMeaning": true,
+      "allOtherBytesEqual": true
+    },
+    "limitations": "A 327-byte minimal probe is not the full mod. Runtime behavior, package installation and both distribution channels remain untested."
+  },
+  "ui": {
+    "status": "Copied full-map code build pipeline passed; native visual/input behavior not tested",
+    "sourceOriginalSha256": "6cc55900503afa12c09b06f3c99f3146929f32ba9f229d3c2379b5617948c6c4",
+    "modifiedSwfSha256": "813d92834e69cc901220f3fdb34fc20acf485bdb0a3dd8c6a21d89660001778f",
+    "modifiedSwfBytes": 5143438,
+    "smallClassEdit": {
+      "class": "red.game.witcher3.data.StaticMapPinData",
+      "pureUnusedMethodAdded": true,
+      "allExistingFieldsAndTypesPreserved": true,
+      "existingFieldCount": 21,
+      "decompileVerification": true
+    },
+    "binaryReview": {
+      "frameHeaderUnchanged": true,
+      "tagCount": 854,
+      "changedTags": [
+        {
+          "tagIndex": 850,
+          "code": 82,
+          "oldBytes": 1238697,
+          "newBytes": 1238846
+        }
+      ],
+      "allNonAbcTagsIdentical": true,
+      "visualFidelityNativeTested": false
+    },
+    "directScaleform": {
+      "status": "passed",
+      "operation": "gfxexport-pin-probe-tga",
+      "exitCode": 0,
+      "outputGfx": [
+        {
+          "Path": "outputs\\gfx-direct\\panel_worldmap-pin-probe.gfx",
+          "Length": 1404022,
+          "SHA256": "56b22470497ee105c201d28e903473de0c361c2c80a4b0d6d3be713256091103"
+        }
+      ],
+      "exportedTgaCount": 180,
+      "limitations": "Direct TGA/GFX conversion is not a REDSWF import, cook or native visual/input test."
+    },
+    "fullMapClass": {
+      "status": "Copied-class compile, native REDSWF import, cook and pack/unpack passed",
+      "class": "red.game.witcher3.menus.worldmap.MapMenu",
+      "source": "Copied installed official ActionScript source compiled with pre-existing FFDec 26.3.0",
+      "copiedSourceNormalizations": [
+        "Explicit empty Point constructor calls",
+        "Grouped declarations split while retaining the original untyped first variable and typed second variable",
+        "TooltipMap field type fully qualified",
+        "PinPointersManager and InputManager singleton accesses fully qualified and cast to their installed classes"
+      ],
+      "pureUnusedMethodAdded": true,
+      "staticReview": {
+        "frameHeaderUnchanged": true,
+        "tagCount": 854,
+        "changedTags": [
+          {
+            "tagIndex": 850,
+            "code": 82,
+            "oldBytes": 1238697,
+            "newBytes": 1239541
+          }
+        ],
+        "allNonAbcTagsIdentical": true,
+        "oldMethodCount": 106,
+        "newMethodCount": 107,
+        "missingMethodNames": [],
+        "addedMethodNames": [
+          "WitcherPlannerVerificationToken"
+        ],
+        "visualAndInputRuntimeTested": false,
+        "swfSha256": "cbc02fdb9bd5896fc0115a761e228205c992afcb0cf28fe250968f1d96b4b3ed",
+        "swfBytes": 5141824
+      },
+      "directGfxOperation": "gfxexport-full-mapmenu-tga",
+      "exportedTgaCount": 180,
+      "gfxArtifacts": [
+        {
+          "Path": "outputs\\gfx-full-mapmenu\\panel_worldmap-mapmenu-probe.gfx",
+          "Length": 1404921,
+          "SHA256": "29c14ca28d8c8013bd362b9b3e7afe2e255cdd296c92cd858114027e1b10f999"
+        }
+      ],
+      "fullFreeAuthoringProven": false,
+      "claimLimit": "The existing class can be edited and built with the pre-existing free FFDec and official REDkit tools. All planner screen layouts, maintainable visual authoring and runtime behavior still require verification.",
+      "nativeImportOperations": [
+        "ui-generic-full-mapmenu-strict-corrected",
+        "ui-generic-full-mapmenu-strict-repeat"
+      ],
+      "nativeBuildOperations": [
+        "cook-modified-map-strict",
+        "pack-modified-map-strict",
+        "unbundle-modified-map-strict"
+      ],
+      "freeCopiedClassCodeBuildProven": true
+    },
+    "nativeImport": {
+      "status": "passed and repeated",
+      "operations": [
+        "ui-generic-full-mapmenu-strict-corrected",
+        "ui-generic-full-mapmenu-strict-repeat"
+      ],
+      "exitCodes": [
+        0,
+        0
+      ],
+      "noErrorsOrAssertsSuppressed": true,
+      "assertionEntriesInBothRuns": 0,
+      "actualRedSwfProduced": true,
+      "artifacts": [
+        {
+          "Path": "outputs\\ui-generic-corrected\\panel_worldmap.redswf",
+          "Length": 8938639,
+          "SHA256": "2b5a02eeebab3009e95615ef655b405074fd5506f233bc36b215102c4b00b618"
+        },
+        {
+          "Path": "outputs\\ui-generic-corrected-repeat\\panel_worldmap.redswf",
+          "Length": 8938639,
+          "SHA256": "2b5a02eeebab3009e95615ef655b405074fd5506f233bc36b215102c4b00b618"
+        }
+      ],
+      "nativeContentReview": {
+        "redswfBytes": 8938639,
+        "redswfSHA256": "2b5a02eeebab3009e95615ef655b405074fd5506f233bc36b215102c4b00b618",
+        "embeddedGfxOffset": 1136,
+        "embeddedCompressedGfxHasCompleteZlibStream": true,
+        "embeddedGfxTagStreamEndsAtEndTag": true,
+        "DoAbcCount": 1,
+        "probeTokenFoundInNativeAbc": true,
+        "tagCount": 857,
+        "nativeAppearanceTested": false
+      },
+      "repeatability": {
+        "NativePackedDDSCount": 5,
+        "AllOriginalAndEditedDDSHashesIdentical": true,
+        "PackedDDS": [
+          {
+            "Length": 276768,
+            "SHA256": "03f5a5a4597ee76829c84c59cbb7ae39727139b8b62715b74474d0d3af732407"
+          },
+          {
+            "Length": 1040512,
+            "SHA256": "344730d3bf21e3c5eea38e15eb11dc85678d3fd682f7c630f12ec813d10d1e22"
+          },
+          {
+            "Length": 1449128,
+            "SHA256": "5542d22dd025a37ba9645f42f09b02afbb0d48e991cb3fdfd41db046869dcaf0"
+          },
+          {
+            "Length": 2048,
+            "SHA256": "d4063dec4cbf7ca1631a550d2f1810a45cf1dc40e488f750017a309f6dd89eee"
+          },
+          {
+            "Length": 434528,
+            "SHA256": "f0818fbfcdd8aae9ebd2d69643d2a3819b7d85d6fc36f8f2b7fa087fc5dc358d"
+          }
+        ],
+        "StrictImportAssertionCount": 0,
+        "FirstSHA256": "2b5a02eeebab3009e95615ef655b405074fd5506f233bc36b215102c4b00b618",
+        "RepeatSHA256": "2b5a02eeebab3009e95615ef655b405074fd5506f233bc36b215102c4b00b618",
+        "RepeatByteIdentical": true
+      },
+      "claimLimit": "This proves the installed tool pipeline for the copied full MapMenu with an unused token method. It does not verify game rendering, inputs, all new UI layouts, or loading through either distribution channel."
+    },
+    "nativeAppearanceAndControllerInput": "not-run",
+    "diagnosis": {
+      "method": "Read-only debugger APIs observing only owned copied WCC processes. No game attachment, process-memory write, injected DLL, or installation. Add-Type used existing PowerShell/.NET inside redirected diagnostic TEMP.",
+      "observedRuns": [
+        "ui-import-observed",
+        "ui-generic-sdk-observed"
+      ],
+      "exception": "0xC0000005",
+      "wccFaultRva": "0x4a8532b",
+      "operationAtFault": "rep movsb / memcpy in texture row copying",
+      "sourceDds": {
+        "dimensions": [
+          2100,
+          1380
+        ],
+        "fourCC": "DXT1",
+        "payloadBytes": 1449000,
+        "fileBytes": 1449128
+      },
+      "copyRowBytes": 8400,
+      "copyRows": 1380,
+      "observedSourceUnreadableAtFault": true,
+      "rejectedHypotheses": [
+        "Nested D3D12 SDK omission was corrected but full SWF import still failed.",
+        "Private opaque-alpha conversion changed the atlas from DXT1 to DXT5 but still failed. This transformation is not a recommended authoring workaround.",
+        "The binary -gpu string belonged to the test framework; it was not assumed to be a WCC initialization switch.",
+        "The early suspicion of a REDkit texture-copy defect was superseded by the texturegroups.xml ablation and successful strict imports."
+      ],
+      "noInputFalsePasses": [
+        "ui-original-control-swfimport",
+        "ui-opaque-alpha-import"
+      ],
+      "nativeToolPatched": false,
+      "status": "resolved",
+      "earlierInference": "The captured stack and size mismatch point to the SWF DDS texture conversion/copy path. They do not establish the exact faulty condition or exclude missing initialization in this isolated setup.",
+      "rootCause": {
+        "file": "engine/textures/texturegroups.xml",
+        "bytes": 6153,
+        "sha256": "8c22259fabd1ee8e63c2df12419cbc6732cd4d3fa6dd997947a9a29cec5c3c22",
+        "missingFromEarlyIsolatedCopy": true,
+        "officialGuiGroups": [
+          "GUIWithoutAlpha: TCM_DXTNoAlpha",
+          "GUIWithAlpha: TCM_DXTAlpha"
+        ],
+        "controlledNegative": "Moving only the copied file away reproduced 0xC0000005 while all other newly copied bootstrap resources remained.",
+        "restoration": "Copied file restored with identical SHA256; modified map imports succeeded. The original installed file was never moved or edited.",
+        "configurationRestored": {
+          "Path": "<verification-root>\\toolkit\\r4data\\engine\\textures\\texturegroups.xml",
+          "Restored": true,
+          "SHA256": "8c22259fabd1ee8e63c2df12419cbc6732cd4d3fa6dd997947a9a29cec5c3c22"
+        },
+        "scope": "Confirmed cause of this isolated SWF crash. No claim of a defect in the installed REDkit build."
+      },
+      "alternativeSavePath": {
+        "newWorkspaceSwfimport": "Emits resources but asserts internal m_isLoaded flag. Historical vector and full-map resources could be cooked, but these were not promoted as clean importer passes.",
+        "existingReadonlyPath": "ui-full-mapmenu-complete-engine-existing-path returned 0 but logged Failed to save and left the original copied resource unchanged. Rejected as a successful modified-map import.",
+        "resolvedPath": "Generic import with an absolute output path avoids this registration/save issue and completed without suppression flags."
+      }
+    },
+    "vectorControl": {
+      "operation": "ui-vector-control-swfimport",
+      "source": "Copy of installed loading/blackscreen.swf",
+      "swfBytes": 1675,
+      "bitmapTagCount": 0,
+      "exitCode": 0,
+      "redswfEmitted": true,
+      "artifact": [
+        {
+          "Path": "workspace\\workspace\\verification\\vector_control\\blackscreen.redswf",
+          "Length": 4962,
+          "SHA256": "29927e37923fd44841663f96d14b0744e0c01a39e304e5fd75ed749c5846b5b4"
+        }
+      ],
+      "assertion": "diskFile.cpp:2633 m_monitorData->m_isLoaded == 1, corrupted internal flag state. -noasserts was active. Therefore this is an emitted-and-cooked control, not a clean importer pass.",
+      "cookOperation": "cook-vector-imported-strict"
+    },
+    "standaloneDdsControl": {
+      "operation": "dds-atlas-import-with-d3d12-sdk",
+      "importSuccessLogPresent": true,
+      "exitStatus": "timeout-owned-process-stopped",
+      "artifact": [
+        {
+          "Path": "toolkit\\bin\\verification\\atlas-original.xbm",
+          "Length": 27047270,
+          "SHA256": "2b684b19fd046802a0dcb04ef62fd4ee9e9270841b416e4d694b17a1284a5932"
+        }
+      ],
+      "cleanCommandletPass": false
+    },
+    "previousBlockedImport": {
+      "status": "textured-map import failed after dependency correction",
+      "editedExitCode": -1073741819,
+      "editedExitHex": "0xC0000005",
+      "originalPopulatedControlExitCode": -1073741819,
+      "actualRedSwfProduced": false,
+      "claimLimit": "Original and changed full map crash in the isolated partial depot. Crash mechanism narrowed; exact cause and fully initialized editor behavior are not established.",
+      "earlierGenericImportExitCode": -2147483645,
+      "nativeCook": "Control original resource and imported vector resource cooked; modified full-map cook cannot run without successful import",
+      "actualRedSwfProducedMeaning": "No newly imported original/edited full-map REDSWF. A distinct vector-only control did emit REDSWF.",
+      "sdkCorrectedOriginalOperation": "ui-original-import-with-d3d12-sdk",
+      "sdkCorrectedGenericOperation": "ui-generic-local-import-with-sdk",
+      "fullMapClassOperation": "ui-full-mapmenu-swfimport-sdk"
+    }
+  },
+  "integrity": {
+    "checkedFiles": 39,
+    "allSha256Unchanged": true,
+    "allLengthsUnchanged": true,
+    "allModifiedTimesUnchanged": true,
+    "checkedKinds": [
+      "Selected game/REDkit binaries and UI/script source fixtures",
+      "Steam app manifests",
+      "All pre-existing files directly in Documents/The Witcher 3",
+      "Recorded .sav files in gamesaves"
+    ],
+    "newGameProfileRootFiles": [],
+    "activeGameOrOwnedNativeToolProcessesAtEnd": [],
+    "scopeLimit": "Selected-file integrity comparison, not a hash of the entire installation or a monitor of every OS/Steam background write.",
+    "atUtc": "2026-10-06T20:08:21.0294081Z"
+  },
+  "operationReceipts": [
+    {
+      "Name": "compiler-help-batch-flags",
+      "ProcessId": 29408,
+      "Executable": "<verification-root>\\toolkit\\bin\\x64_RedKit\\wcc_lite.exe",
+      "Arguments": "compilescripts -help -agreetoterms -noasserts -noerrors -noninteractivecrash -uncookDir <verification-root>/depot/ -workspaceDir <verification-root>/workspace/",
+      "StartedUtc": "2026-10-06T19:18:40.6042191Z",
+      "EndedUtc": "2026-10-06T19:19:40.7025546Z",
+      "Status": "timeout-owned-process-stopped",
+      "ExitCode": -1,
+      "GameLaunchRequested": false
+    },
+    {
+      "Name": "compiler-help-complete-bootstrap",
+      "ProcessId": 25776,
+      "Executable": "<verification-root>\\toolkit\\bin\\x64_RedKit\\wcc_lite.exe",
+      "Arguments": "compilescripts -help -agreetoterms -noasserts -noerrors -noninteractivecrash -uncookDir <verification-root>/depot/ -workspaceDir <verification-root>/workspace/",
+      "StartedUtc": "2026-10-06T19:21:35.5310848Z",
+      "EndedUtc": "2026-10-06T19:22:01.1209478Z",
+      "Status": "exited",
+      "ExitCode": 0,
+      "GameLaunchRequested": false
+    },
+    {
+      "Name": "compiler-help-configured",
+      "ProcessId": 15988,
+      "Executable": "<verification-root>\\toolkit\\bin\\x64_RedKit\\wcc_lite.exe",
+      "Arguments": "compilescripts -help -agreetoterms -noassert -noninteractivecrash",
+      "StartedUtc": "2026-10-06T19:15:30.5351180Z",
+      "EndedUtc": "2026-10-06T19:16:30.5854596Z",
+      "Status": "timeout-owned-process-stopped",
+      "ExitCode": -1,
+      "GameLaunchRequested": false
+    },
+    {
+      "Name": "compiler-help-isolated-profile",
+      "ProcessId": 29160,
+      "Executable": "<verification-root>\\toolkit\\bin\\x64_RedKit\\wcc_lite.exe",
+      "Arguments": "compilescripts -help -agreetoterms -silent -noassert -noninteractivecrash",
+      "StartedUtc": "2026-10-06T19:16:43.6964589Z",
+      "EndedUtc": "2026-10-06T19:17:43.7929336Z",
+      "Status": "timeout-owned-process-stopped",
+      "ExitCode": -1,
+      "GameLaunchRequested": false
+    },
+    {
+      "Name": "compiler-help-noninteractive",
+      "ProcessId": 9896,
+      "Executable": "<verification-root>\\toolkit\\bin\\x64_RedKit\\wcc_lite.exe",
+      "Arguments": "compilescripts -help -agreetoterms -noassert -noninteractivecrash",
+      "StartedUtc": "2026-10-06T19:15:04.1266755Z",
+      "EndedUtc": "2026-10-06T19:15:04.3068963Z",
+      "Status": "exited",
+      "ExitCode": 3,
+      "GameLaunchRequested": false
+    },
+    {
+      "Name": "compiler-help",
+      "ProcessId": 26848,
+      "Executable": "<verification-root>\\toolkit\\bin\\x64_RedKit\\wcc_lite.exe",
+      "Arguments": "compilescripts -help",
+      "StartedUtc": "2026-10-06T19:13:05.2080155Z",
+      "Status": "running",
+      "ExitCode": null,
+      "GameLaunchRequested": false
+    },
+    {
+      "Name": "compiler-help-virtual-depot",
+      "ProcessId": 29744,
+      "Executable": "<verification-root>\\toolkit\\bin\\x64_RedKit\\wcc_lite.exe",
+      "Arguments": "compilescripts -help -agreetoterms -silent -noassert -noninteractivecrash -uncookDir=<verification-root>/depot/ -workspaceDir=<verification-root>/workspace/",
+      "StartedUtc": "2026-10-06T19:17:25.0135527Z",
+      "EndedUtc": "2026-10-06T19:18:25.1165422Z",
+      "Status": "timeout-owned-process-stopped",
+      "ExitCode": -1,
+      "GameLaunchRequested": false
+    },
+    {
+      "Name": "compiler-help-with-caches",
+      "ProcessId": 28892,
+      "Executable": "<verification-root>\\toolkit\\bin\\x64_RedKit\\wcc_lite.exe",
+      "Arguments": "compilescripts -help -agreetoterms -noasserts -noerrors -noninteractivecrash -uncookDir <verification-root>/depot/ -workspaceDir <verification-root>/workspace/",
+      "StartedUtc": "2026-10-06T19:19:44.0994053Z",
+      "EndedUtc": "2026-10-06T19:20:09.5724358Z",
+      "Status": "exited",
+      "ExitCode": -1073741819,
+      "GameLaunchRequested": false
+    },
+    {
+      "Name": "compiler-help-with-definitions",
+      "ProcessId": 28612,
+      "Executable": "<verification-root>\\toolkit\\bin\\x64_RedKit\\wcc_lite.exe",
+      "Arguments": "compilescripts -help -agreetoterms -noasserts -noerrors -noninteractivecrash -uncookDir <verification-root>/depot/ -workspaceDir <verification-root>/workspace/",
+      "StartedUtc": "2026-10-06T19:20:54.3640362Z",
+      "EndedUtc": "2026-10-06T19:21:08.8031380Z",
+      "Status": "exited",
+      "ExitCode": -1073741819,
+      "GameLaunchRequested": false
+    },
+    {
+      "Name": "compiler-help-with-depot",
+      "ProcessId": 26652,
+      "Executable": "<verification-root>\\toolkit\\bin\\x64_RedKit\\wcc_lite.exe",
+      "Arguments": "compilescripts -help",
+      "StartedUtc": "2026-10-06T19:14:01.8249564Z",
+      "EndedUtc": "2026-10-06T19:15:01.9178422Z",
+      "Status": "timeout-owned-process-stopped",
+      "ExitCode": -1,
+      "GameLaunchRequested": false
+    },
+    {
+      "Name": "cook-modified-map-strict",
+      "ProcessId": 26976,
+      "Executable": "<verification-root>\\toolkit\\bin\\x64_RedKit\\wcc_lite.exe",
+      "Arguments": "cook -platform=pc -file=verification/modified_map/panel_worldmap.redswf -outdir=<verification-root>/outputs/cook-modified-map/ -agreetoterms -noninteractivecrash -uncookDir <verification-root>/depot/ -workspaceDir <verification-root>/workspace/",
+      "StartedUtc": "2026-10-06T20:06:18.4642429Z",
+      "EndedUtc": "2026-10-06T20:06:28.9834737Z",
+      "Status": "exited",
+      "ExitCode": 0,
+      "GameLaunchRequested": false
+    },
+    {
+      "Name": "cook-original-redswf-control",
+      "ProcessId": 24396,
+      "Executable": "<verification-root>\\toolkit\\bin\\x64_RedKit\\wcc_lite.exe",
+      "Arguments": "cook -platform=pc -file=gameplay/gui_new/swf/worldmap/panel_worldmap.redswf -outdir=<verification-root>/outputs/cook-original/ -agreetoterms -noasserts -noerrors -noninteractivecrash -uncookDir <verification-root>/depot/ -workspaceDir <verification-root>/workspace/",
+      "StartedUtc": "2026-10-06T19:51:36.2223549Z",
+      "EndedUtc": "2026-10-06T19:51:46.7231083Z",
+      "Status": "exited",
+      "ExitCode": 0,
+      "GameLaunchRequested": false
+    },
+    {
+      "Name": "cook-original-redswf-strict",
+      "ProcessId": 1920,
+      "Executable": "<verification-root>\\toolkit\\bin\\x64_RedKit\\wcc_lite.exe",
+      "Arguments": "cook -platform=pc -file=gameplay/gui_new/swf/worldmap/panel_worldmap.redswf -outdir=<verification-root>/outputs/cook-original-strict/ -agreetoterms -noasserts -noninteractivecrash -uncookDir <verification-root>/depot/ -workspaceDir <verification-root>/workspace/",
+      "StartedUtc": "2026-10-06T19:52:04.1530682Z",
+      "EndedUtc": "2026-10-06T19:52:14.6908487Z",
+      "Status": "exited",
+      "ExitCode": 0,
+      "GameLaunchRequested": false
+    },
+    {
+      "Name": "cook-vector-imported-strict",
+      "ProcessId": 26724,
+      "Executable": "<verification-root>\\toolkit\\bin\\x64_RedKit\\wcc_lite.exe",
+      "Arguments": "cook -platform=pc -file=verification/vector_control/blackscreen.redswf -outdir=<verification-root>/outputs/cook-vector-strict/ -agreetoterms -noasserts -noninteractivecrash -uncookDir <verification-root>/depot/ -workspaceDir <verification-root>/workspace/",
+      "StartedUtc": "2026-10-06T19:53:50.1547052Z",
+      "EndedUtc": "2026-10-06T19:54:00.6962266Z",
+      "Status": "exited",
+      "ExitCode": 0,
+      "GameLaunchRequested": false
+    },
+    {
+      "Name": "dds-atlas-generic-import",
+      "ProcessId": 5652,
+      "Executable": "<verification-root>\\toolkit\\bin\\x64_RedKit\\wcc_lite.exe",
+      "Arguments": "import -depot=local -file=<verification-root>/fixtures/problem-atlas.dds -out=verification/atlas-original.xbm -agreetoterms -noasserts -noerrors -noninteractivecrash -uncookDir <verification-root>/depot/ -workspaceDir <verification-root>/workspace/",
+      "StartedUtc": "2026-10-06T19:44:57.9235020Z",
+      "EndedUtc": "2026-10-06T19:45:08.3724929Z",
+      "Status": "exited",
+      "ExitCode": 1,
+      "GameLaunchRequested": false
+    },
+    {
+      "Name": "dds-atlas-import-with-d3d12-sdk",
+      "ProcessId": 26352,
+      "Executable": "<verification-root>\\toolkit\\bin\\x64_RedKit\\wcc_lite.exe",
+      "Arguments": "import -depot=local -file=<verification-root>/fixtures/problem-atlas.dds -out=verification/atlas-original.xbm -agreetoterms -noasserts -noerrors -noninteractivecrash -uncookDir <verification-root>/depot/ -workspaceDir <verification-root>/workspace/",
+      "StartedUtc": "2026-10-06T19:48:12.1443316Z",
+      "EndedUtc": "2026-10-06T19:49:12.4305571Z",
+      "Status": "timeout-owned-process-stopped",
+      "ExitCode": -1,
+      "GameLaunchRequested": false
+    },
+    {
+      "Name": "gfxexport-full-mapmenu-tga",
+      "ProcessId": 25688,
+      "Executable": "<verification-root>\\toolkit\\bin\\tools\\GFx4\\gfxexport_mult4fix.exe",
+      "Arguments": "-i TGA -ndp -d <verification-root>/outputs/gfx-full-mapmenu -o <verification-root>/outputs/gfx-full-mapmenu <verification-root>/fixtures/panel_worldmap-mapmenu-probe.swf",
+      "StartedUtc": "2026-10-06T19:52:51.0661515Z",
+      "EndedUtc": "2026-10-06T19:52:51.5554621Z",
+      "Status": "exited",
+      "ExitCode": 0,
+      "GameLaunchRequested": false
+    },
+    {
+      "Name": "gfxexport-help",
+      "ProcessId": 9268,
+      "Executable": "<verification-root>\\toolkit\\bin\\tools\\GFx4\\gfxexport_mult4fix.exe",
+      "Arguments": "-help",
+      "StartedUtc": "2026-10-06T19:30:54.7887150Z",
+      "EndedUtc": "2026-10-06T19:30:54.8429342Z",
+      "Status": "exited",
+      "ExitCode": -1,
+      "GameLaunchRequested": false
+    },
+    {
+      "Name": "gfxexport-pin-probe-tga",
+      "ProcessId": 27708,
+      "Executable": "<verification-root>\\toolkit\\bin\\tools\\GFx4\\gfxexport_mult4fix.exe",
+      "Arguments": "-i TGA -ndp -d \"<verification-root>\\outputs\\gfx-direct\" -o \"<verification-root>\\outputs\\gfx-direct\" \"<verification-root>\\ui-source\\worldmap\\panel_worldmap-pin-probe.swf\"",
+      "StartedUtc": "2026-10-06T19:31:08.5066947Z",
+      "EndedUtc": "2026-10-06T19:31:09.0186080Z",
+      "Status": "exited",
+      "ExitCode": 0,
+      "GameLaunchRequested": false
+    },
+    {
+      "Name": "pack-cooked-controls",
+      "ProcessId": 26240,
+      "Executable": "<verification-root>\\toolkit\\bin\\x64_RedKit\\wcc_lite.exe",
+      "Arguments": "pack -dir=<verification-root>\\package-staging/ -outdir=<verification-root>/outputs/packed-controls/ -agreetoterms -noasserts -noninteractivecrash -uncookDir <verification-root>/depot/ -workspaceDir <verification-root>/workspace/",
+      "StartedUtc": "2026-10-06T19:54:23.5026272Z",
+      "EndedUtc": "2026-10-06T19:54:33.9885618Z",
+      "Status": "exited",
+      "ExitCode": 0,
+      "GameLaunchRequested": false
+    },
+    {
+      "Name": "pack-modified-map-strict",
+      "ProcessId": 28008,
+      "Executable": "<verification-root>\\toolkit\\bin\\x64_RedKit\\wcc_lite.exe",
+      "Arguments": "pack -dir=<verification-root>\\modified-map-staging/ -outdir=<verification-root>/outputs/packed-modified-map/ -agreetoterms -noninteractivecrash -uncookDir <verification-root>/depot/ -workspaceDir <verification-root>/workspace/",
+      "StartedUtc": "2026-10-06T20:06:29.0186350Z",
+      "EndedUtc": "2026-10-06T20:06:39.5583404Z",
+      "Status": "exited",
+      "ExitCode": 0,
+      "GameLaunchRequested": false
+    },
+    {
+      "Name": "planner-script-blob-callback-function",
+      "ProcessId": 27976,
+      "Executable": "<verification-root>\\toolkit\\bin\\x64_RedKit\\wcc_lite.exe",
+      "Arguments": "compilescripts <verification-root>/depot/scripts -patch=<verification-root>/patch -out=<verification-root>/outputs/planner-verification.rsblob -agreetoterms -noasserts -noerrors -noninteractivecrash -uncookDir <verification-root>/depot/ -workspaceDir <verification-root>/workspace/",
+      "StartedUtc": "2026-10-06T19:23:28.2490897Z",
+      "EndedUtc": "2026-10-06T19:23:47.9142517Z",
+      "Status": "exited",
+      "ExitCode": 1,
+      "GameLaunchRequested": false
+    },
+    {
+      "Name": "planner-script-blob-exact-base",
+      "ProcessId": 28892,
+      "Executable": "<verification-root>\\toolkit\\bin\\x64_RedKit\\wcc_lite.exe",
+      "Arguments": "compilescripts <verification-root>/depot/scripts -patch=<verification-root>/patch -out=<verification-root>/outputs/planner-verification.rsblob -agreetoterms -noasserts -noerrors -noninteractivecrash -uncookDir <verification-root>/depot/ -workspaceDir <verification-root>/workspace/",
+      "StartedUtc": "2026-10-06T19:24:22.6754933Z",
+      "EndedUtc": "2026-10-06T19:24:41.6569780Z",
+      "Status": "exited",
+      "ExitCode": 0,
+      "GameLaunchRequested": false
+    },
+    {
+      "Name": "planner-script-blob",
+      "ProcessId": 26252,
+      "Executable": "<verification-root>\\toolkit\\bin\\x64_RedKit\\wcc_lite.exe",
+      "Arguments": "compilescripts <verification-root>/depot/scripts -patch=<verification-root>/patch -out=<verification-root>/outputs/planner-verification.rsblob -agreetoterms -noasserts -noerrors -noninteractivecrash -uncookDir <verification-root>/depot/ -workspaceDir <verification-root>/workspace/",
+      "StartedUtc": "2026-10-06T19:22:30.3962983Z",
+      "EndedUtc": "2026-10-06T19:22:50.2593370Z",
+      "Status": "exited",
+      "ExitCode": 1,
+      "GameLaunchRequested": false
+    },
+    {
+      "Name": "planner-script-blob-repeat",
+      "ProcessId": 9240,
+      "Executable": "<verification-root>\\toolkit\\bin\\x64_RedKit\\wcc_lite.exe",
+      "Arguments": "compilescripts <verification-root>/depot/scripts -patch=<verification-root>/patch -out=<verification-root>/outputs/planner-verification-repeat.rsblob -agreetoterms -noasserts -noerrors -noninteractivecrash -uncookDir <verification-root>/depot/ -workspaceDir <verification-root>/workspace/",
+      "StartedUtc": "2026-10-06T19:25:36.5852635Z",
+      "EndedUtc": "2026-10-06T19:25:55.5191998Z",
+      "Status": "exited",
+      "ExitCode": 0,
+      "GameLaunchRequested": false
+    },
+    {
+      "Name": "ui-full-mapmenu-complete-engine-existing-path",
+      "ProcessId": 30168,
+      "Executable": "<verification-root>\\toolkit\\bin\\x64_RedKit\\wcc_lite.exe",
+      "Arguments": "swfimport -fromAbsPath=<verification-root>/ui-source/full-mapmenu/ -toDepotPath=gameplay/gui_new/swf/worldmap/ -agreetoterms -noasserts -noerrors -noninteractivecrash -uncookDir <verification-root>/depot/ -workspaceDir <verification-root>/workspace/",
+      "StartedUtc": "2026-10-06T20:03:21.1729857Z",
+      "EndedUtc": "2026-10-06T20:03:32.6776320Z",
+      "Status": "exited",
+      "ExitCode": 0,
+      "GameLaunchRequested": false
+    },
+    {
+      "Name": "ui-full-mapmenu-swfimport-sdk",
+      "ProcessId": 14912,
+      "Executable": "<verification-root>\\toolkit\\bin\\x64_RedKit\\wcc_lite.exe",
+      "Arguments": "swfimport -fromAbsPath=<verification-root>/ui-source/full-mapmenu/ -toDepotPath=verification/full_mapmenu/ -agreetoterms -noasserts -noerrors -noninteractivecrash -uncookDir <verification-root>/depot/ -workspaceDir <verification-root>/workspace/",
+      "StartedUtc": "2026-10-06T19:53:25.0961505Z",
+      "EndedUtc": "2026-10-06T19:53:40.0786833Z",
+      "Status": "exited",
+      "ExitCode": -1073741819,
+      "GameLaunchRequested": false
+    },
+    {
+      "Name": "ui-full-mapmenu-texturegroups-restored",
+      "ProcessId": 15084,
+      "Executable": "<verification-root>\\toolkit\\bin\\x64_RedKit\\wcc_lite.exe",
+      "Arguments": "swfimport -fromAbsPath=<verification-root>/ui-source/full-mapmenu/ -toDepotPath=verification/full_mapmenu_verified/ -agreetoterms -noasserts -noerrors -noninteractivecrash -uncookDir <verification-root>/depot/ -workspaceDir <verification-root>/workspace/",
+      "StartedUtc": "2026-10-06T20:04:31.8622973Z",
+      "EndedUtc": "2026-10-06T20:04:43.3844223Z",
+      "Status": "exited",
+      "ExitCode": 0,
+      "GameLaunchRequested": false
+    },
+    {
+      "Name": "ui-generic-full-mapmenu-strict-corrected",
+      "ProcessId": 28836,
+      "Executable": "<verification-root>\\toolkit\\bin\\x64_RedKit\\wcc_lite.exe",
+      "Arguments": "import -depot=local -file=<verification-root>/fixtures/panel_worldmap-mapmenu-probe.swf -out=<verification-root>/outputs/ui-generic-corrected/panel_worldmap.redswf -agreetoterms -noninteractivecrash -uncookDir <verification-root>/depot/ -workspaceDir <verification-root>/workspace/",
+      "StartedUtc": "2026-10-06T20:04:55.6367666Z",
+      "EndedUtc": "2026-10-06T20:05:41.0903387Z",
+      "Status": "exited",
+      "ExitCode": 0,
+      "GameLaunchRequested": false
+    },
+    {
+      "Name": "ui-generic-full-mapmenu-strict-repeat",
+      "ProcessId": 3244,
+      "Executable": "<verification-root>\\toolkit\\bin\\x64_RedKit\\wcc_lite.exe",
+      "Arguments": "import -depot=local -file=<verification-root>/fixtures/panel_worldmap-mapmenu-probe.swf -out=<verification-root>/outputs/ui-generic-corrected-repeat/panel_worldmap.redswf -agreetoterms -noninteractivecrash -uncookDir <verification-root>/depot/ -workspaceDir <verification-root>/workspace/",
+      "StartedUtc": "2026-10-06T20:07:21.3810375Z",
+      "EndedUtc": "2026-10-06T20:07:33.5165654Z",
+      "Status": "exited",
+      "ExitCode": 0,
+      "GameLaunchRequested": false
+    },
+    {
+      "Name": "ui-generic-import-after-bootstrap",
+      "ProcessId": 30704,
+      "Executable": "<verification-root>\\toolkit\\bin\\x64_RedKit\\wcc_lite.exe",
+      "Arguments": "import -depot=<verification-root>/depot/ -file=<verification-root>/fixtures/panel_worldmap-pin-probe.swf -out=gameplay/gui_new/swf/worldmap/planner_verification.redswf -agreetoterms -noasserts -noerrors -noninteractivecrash -uncookDir <verification-root>/depot/ -workspaceDir <verification-root>/workspace/",
+      "StartedUtc": "2026-10-06T19:43:03.9642362Z",
+      "EndedUtc": "2026-10-06T19:43:14.9180008Z",
+      "Status": "exited",
+      "ExitCode": -2147483645,
+      "GameLaunchRequested": false
+    },
+    {
+      "Name": "ui-generic-local-import",
+      "ProcessId": 13116,
+      "Executable": "<verification-root>\\toolkit\\bin\\x64_RedKit\\wcc_lite.exe",
+      "Arguments": "import -depot=local -file=<verification-root>/fixtures/panel_worldmap-pin-probe.swf -out=gameplay/gui_new/swf/worldmap/planner_verification.redswf -agreetoterms -noasserts -noerrors -noninteractivecrash -uncookDir <verification-root>/depot/ -workspaceDir <verification-root>/workspace/",
+      "StartedUtc": "2026-10-06T19:43:36.8906725Z",
+      "EndedUtc": "2026-10-06T19:43:53.0899655Z",
+      "Status": "exited",
+      "ExitCode": -1073741819,
+      "GameLaunchRequested": false
+    },
+    {
+      "Name": "ui-generic-local-import-with-sdk",
+      "ProcessId": 17244,
+      "Executable": "<verification-root>\\toolkit\\bin\\x64_RedKit\\wcc_lite.exe",
+      "Arguments": "import -depot=local -file=<verification-root>/ui-source/worldmap/panel_worldmap-pin-probe.swf -out=verification/panel_worldmap-pin-probe.redswf -agreetoterms -noasserts -noerrors -noninteractivecrash -uncookDir <verification-root>/depot/ -workspaceDir <verification-root>/workspace/",
+      "StartedUtc": "2026-10-06T19:50:29.8144537Z",
+      "EndedUtc": "2026-10-06T19:50:46.3864606Z",
+      "Status": "exited",
+      "ExitCode": -1073741819,
+      "GameLaunchRequested": false
+    },
+    {
+      "Name": "ui-opaque-alpha-import",
+      "ProcessId": 29260,
+      "Executable": "<verification-root>\\toolkit\\bin\\x64_RedKit\\wcc_lite.exe",
+      "Arguments": "swfimport -fromAbsPath=<verification-root>/ui-source/opaque-alpha/ -toDepotPath=gameplay/gui_new/swf/verification_alpha/ -agreetoterms -noasserts -noerrors -noninteractivecrash -uncookDir <verification-root>/depot/ -workspaceDir <verification-root>/workspace/",
+      "StartedUtc": "2026-10-06T19:46:34.6043488Z",
+      "EndedUtc": "2026-10-06T19:46:45.0931668Z",
+      "Status": "exited",
+      "ExitCode": 0,
+      "GameLaunchRequested": false
+    },
+    {
+      "Name": "ui-opaque-alpha-populated-import",
+      "ProcessId": 22460,
+      "Executable": "<verification-root>\\toolkit\\bin\\x64_RedKit\\wcc_lite.exe",
+      "Arguments": "swfimport -fromAbsPath=<verification-root>/ui-source/opaque-alpha/ -toDepotPath=gameplay/gui_new/swf/verification_alpha/ -agreetoterms -noasserts -noerrors -noninteractivecrash -uncookDir <verification-root>/depot/ -workspaceDir <verification-root>/workspace/",
+      "StartedUtc": "2026-10-06T19:47:00.8916699Z",
+      "EndedUtc": "2026-10-06T19:47:16.4595676Z",
+      "Status": "exited",
+      "ExitCode": -1073741819,
+      "GameLaunchRequested": false
+    },
+    {
+      "Name": "ui-original-complete-engine-import",
+      "ProcessId": 30620,
+      "Executable": "<verification-root>\\toolkit\\bin\\x64_RedKit\\wcc_lite.exe",
+      "Arguments": "swfimport -fromAbsPath=<verification-root>/ui-source/original-control/ -toDepotPath=verification/full_engine_control/ -agreetoterms -noasserts -noerrors -noninteractivecrash -uncookDir <verification-root>/depot/ -workspaceDir <verification-root>/workspace/",
+      "StartedUtc": "2026-10-06T20:02:28.2237553Z",
+      "EndedUtc": "2026-10-06T20:02:39.8905340Z",
+      "Status": "exited",
+      "ExitCode": 0,
+      "GameLaunchRequested": false
+    },
+    {
+      "Name": "ui-original-control-swfimport",
+      "ProcessId": 28960,
+      "Executable": "<verification-root>\\toolkit\\bin\\x64_RedKit\\wcc_lite.exe",
+      "Arguments": "swfimport -fromAbsPath=<verification-root>/ui-source/original-control/ -toDepotPath=gameplay/gui_new/swf/verification_original_control/ -agreetoterms -noasserts -noerrors -noninteractivecrash -uncookDir <verification-root>/depot/ -workspaceDir <verification-root>/workspace/",
+      "StartedUtc": "2026-10-06T19:31:25.7765294Z",
+      "EndedUtc": "2026-10-06T19:31:36.2744076Z",
+      "Status": "exited",
+      "ExitCode": 0,
+      "GameLaunchRequested": false
+    },
+    {
+      "Name": "ui-original-import-with-d3d12-sdk",
+      "ProcessId": 9860,
+      "Executable": "<verification-root>\\toolkit\\bin\\x64_RedKit\\wcc_lite.exe",
+      "Arguments": "swfimport -fromAbsPath=<verification-root>/ui-source/original-control/ -toDepotPath=gameplay/gui_new/swf/verification_original_control/ -agreetoterms -noasserts -noerrors -noninteractivecrash -uncookDir <verification-root>/depot/ -workspaceDir <verification-root>/workspace/",
+      "StartedUtc": "2026-10-06T19:47:44.4488579Z",
+      "EndedUtc": "2026-10-06T19:48:00.4029580Z",
+      "Status": "exited",
+      "ExitCode": -1073741819,
+      "GameLaunchRequested": false
+    },
+    {
+      "Name": "ui-original-populated-control-swfimport",
+      "ProcessId": 28288,
+      "Executable": "<verification-root>\\toolkit\\bin\\x64_RedKit\\wcc_lite.exe",
+      "Arguments": "swfimport -fromAbsPath=<verification-root>/ui-source/original-control/ -toDepotPath=gameplay/gui_new/swf/verification_original_control/ -agreetoterms -noasserts -noerrors -noninteractivecrash -uncookDir <verification-root>/depot/ -workspaceDir <verification-root>/workspace/",
+      "StartedUtc": "2026-10-06T19:31:53.9505207Z",
+      "EndedUtc": "2026-10-06T19:32:10.2368250Z",
+      "Status": "exited",
+      "ExitCode": -1073741819,
+      "GameLaunchRequested": false
+    },
+    {
+      "Name": "ui-pin-probe-import",
+      "ProcessId": 24996,
+      "Executable": "<verification-root>\\toolkit\\bin\\x64_RedKit\\wcc_lite.exe",
+      "Arguments": "import -depot=<verification-root>/depot -file=<verification-root>/fixtures/panel_worldmap-pin-probe.swf -out=gameplay/gui_new/swf/worldmap/planner_verification.redswf -agreetoterms -noasserts -noerrors -noninteractivecrash -uncookDir <verification-root>/depot/ -workspaceDir <verification-root>/workspace/",
+      "StartedUtc": "2026-10-06T19:26:20.8315567Z",
+      "EndedUtc": "2026-10-06T19:26:31.7591303Z",
+      "Status": "exited",
+      "ExitCode": -2147483645,
+      "GameLaunchRequested": false
+    },
+    {
+      "Name": "ui-pin-probe-swfimport-bin-cwd",
+      "ProcessId": 29572,
+      "Executable": "<verification-root>\\toolkit\\bin\\x64_RedKit\\wcc_lite.exe",
+      "Arguments": "swfimport -fromAbsPath=<verification-root>/ui-source/worldmap/ -toDepotPath=gameplay/gui_new/swf/worldmap/ -agreetoterms -noasserts -noerrors -noninteractivecrash -uncookDir <verification-root>/depot/ -workspaceDir <verification-root>/workspace/",
+      "StartedUtc": "2026-10-06T19:28:47.2552097Z",
+      "EndedUtc": "2026-10-06T19:28:47.3850698Z",
+      "Status": "exited",
+      "ExitCode": 3,
+      "GameLaunchRequested": false
+    },
+    {
+      "Name": "ui-pin-probe-swfimport",
+      "ProcessId": 25008,
+      "Executable": "<verification-root>\\toolkit\\bin\\x64_RedKit\\wcc_lite.exe",
+      "Arguments": "swfimport -fromAbsPath=<verification-root>/ui-source/worldmap/ -toDepotPath=gameplay/gui_new/swf/worldmap/ -agreetoterms -noasserts -noerrors -noninteractivecrash -uncookDir <verification-root>/depot/ -workspaceDir <verification-root>/workspace/",
+      "StartedUtc": "2026-10-06T19:27:49.7701454Z",
+      "EndedUtc": "2026-10-06T19:28:06.1527056Z",
+      "Status": "exited",
+      "ExitCode": -1073741819,
+      "GameLaunchRequested": false
+    },
+    {
+      "Name": "ui-pin-probe-swfimport-resolved-gfx",
+      "ProcessId": 15964,
+      "Executable": "<verification-root>\\toolkit\\bin\\x64_RedKit\\wcc_lite.exe",
+      "Arguments": "swfimport -fromAbsPath=<verification-root>/ui-source/worldmap/ -toDepotPath=gameplay/gui_new/swf/worldmap/ -agreetoterms -noasserts -noerrors -noninteractivecrash -uncookDir <verification-root>/depot/ -workspaceDir <verification-root>/workspace/",
+      "StartedUtc": "2026-10-06T19:29:08.0799655Z",
+      "EndedUtc": "2026-10-06T19:29:23.7914182Z",
+      "Status": "exited",
+      "ExitCode": -1073741819,
+      "GameLaunchRequested": false
+    },
+    {
+      "Name": "ui-texturegroups-absent-negative",
+      "ProcessId": 29308,
+      "Executable": "<verification-root>\\toolkit\\bin\\x64_RedKit\\wcc_lite.exe",
+      "Arguments": "swfimport -fromAbsPath=<verification-root>/ui-source/original-control/ -toDepotPath=verification/texturegroups_negative/ -agreetoterms -noasserts -noerrors -noninteractivecrash -uncookDir <verification-root>/depot/ -workspaceDir <verification-root>/workspace/",
+      "StartedUtc": "2026-10-06T20:04:15.9834781Z",
+      "EndedUtc": "2026-10-06T20:04:31.8297429Z",
+      "Status": "exited",
+      "ExitCode": -1073741819,
+      "GameLaunchRequested": false
+    },
+    {
+      "Name": "ui-vector-control-swfimport",
+      "ProcessId": 26436,
+      "Executable": "<verification-root>\\toolkit\\bin\\x64_RedKit\\wcc_lite.exe",
+      "Arguments": "swfimport -fromAbsPath=<verification-root>/ui-source/vector-control/ -toDepotPath=verification/vector_control/ -agreetoterms -noasserts -noerrors -noninteractivecrash -uncookDir <verification-root>/depot/ -workspaceDir <verification-root>/workspace/",
+      "StartedUtc": "2026-10-06T19:52:32.2792785Z",
+      "EndedUtc": "2026-10-06T19:52:42.7319254Z",
+      "Status": "exited",
+      "ExitCode": 0,
+      "GameLaunchRequested": false
+    },
+    {
+      "Name": "unbundle-cooked-controls-roundtrip",
+      "ProcessId": 29568,
+      "Executable": "<verification-root>\\toolkit\\bin\\x64_RedKit\\wcc_lite.exe",
+      "Arguments": "unbundle -indir=<verification-root>/outputs/packed-controls/ -outdir=<verification-root>/outputs/roundtrip-controls/ -agreetoterms -noasserts -noninteractivecrash -uncookDir <verification-root>/depot/ -workspaceDir <verification-root>/workspace/",
+      "StartedUtc": "2026-10-06T19:54:40.1393189Z",
+      "EndedUtc": "2026-10-06T19:54:50.6460560Z",
+      "Status": "exited",
+      "ExitCode": 1,
+      "GameLaunchRequested": false
+    },
+    {
+      "Name": "unbundle-dir-controls-roundtrip",
+      "ProcessId": 15920,
+      "Executable": "<verification-root>\\toolkit\\bin\\x64_RedKit\\wcc_lite.exe",
+      "Arguments": "unbundle -dir=<verification-root>/outputs/packed-controls/ -outdir=<verification-root>/outputs/roundtrip-controls-final/ -agreetoterms -noasserts -noninteractivecrash -uncookDir <verification-root>/depot/ -workspaceDir <verification-root>/workspace/",
+      "StartedUtc": "2026-10-06T19:56:18.9816732Z",
+      "EndedUtc": "2026-10-06T19:56:29.5185859Z",
+      "Status": "exited",
+      "ExitCode": 0,
+      "GameLaunchRequested": false
+    },
+    {
+      "Name": "unbundle-modified-map-strict",
+      "ProcessId": 28120,
+      "Executable": "<verification-root>\\toolkit\\bin\\x64_RedKit\\wcc_lite.exe",
+      "Arguments": "unbundle -dir=<verification-root>/outputs/packed-modified-map/ -outdir=<verification-root>/outputs/roundtrip-modified-map/ -agreetoterms -noninteractivecrash -uncookDir <verification-root>/depot/ -workspaceDir <verification-root>/workspace/",
+      "StartedUtc": "2026-10-06T20:06:39.5896014Z",
+      "EndedUtc": "2026-10-06T20:06:50.0559073Z",
+      "Status": "exited",
+      "ExitCode": 0,
+      "GameLaunchRequested": false
+    },
+    {
+      "Name": "uncook-unbundleonly-controls-roundtrip",
+      "ProcessId": 26364,
+      "Executable": "<verification-root>\\toolkit\\bin\\x64_RedKit\\wcc_lite.exe",
+      "Arguments": "uncook -indir=<verification-root>/outputs/packed-controls/ -outdir=<verification-root>/outputs/roundtrip-controls-valid/ -unbundleonly -agreetoterms -noasserts -noninteractivecrash -uncookDir <verification-root>/depot/ -workspaceDir <verification-root>/workspace/",
+      "StartedUtc": "2026-10-06T19:55:08.2925030Z",
+      "EndedUtc": "2026-10-06T19:56:08.5591873Z",
+      "Status": "timeout-owned-process-stopped",
+      "ExitCode": -1,
+      "GameLaunchRequested": false
+    }
+  ],
+  "nextWork": [
+    "Prepare a minimal reviewable native integration package and its exact installation/runtime verification scope. Current artifacts are isolated build probes, not a finished planner mod.",
+    "The next native tests must verify the script/Flash bridge, unchanged native map controls on keyboard/mouse/controller and mod loading. These need separate authorization; no installation or game launch was performed.",
+    "Continue native state/data design using the 68 accepted groups and 24-case matrix. The remaining 22 probe cases were not executed in this tools-only phase."
+  ],
+  "remainingNativeProbes": 22,
+  "fullRequirementsRetained": 68,
+  "controlBuild": {
+    "status": "Control cook, pack and unpack with hash comparison passed",
+    "target": "PC using installed WCC cook -platform=pc",
+    "operations": [
+      "cook-original-redswf-strict",
+      "cook-vector-imported-strict",
+      "pack-cooked-controls",
+      "unbundle-dir-controls-roundtrip"
+    ],
+    "noErrorsFlagUsed": false,
+    "inputMeaning": "Copied original full map REDSWF plus a newly imported vector-only loading control. Neither is the planner UI. The compiled script probe was not installed or represented as a finished mod.",
+    "cookResults": [
+      "Original map: 1 CSwfResource and 5 CSwfTexture objects",
+      "Vector control: 1 CSwfResource"
+    ],
+    "bundleArtifact": [
+      {
+        "Path": "outputs\\packed-controls\\blob0.bundle",
+        "Length": 1882762,
+        "SHA256": "dbf687952633334c9632c02c029ef13f75ba2070cb1a8896d61a646de04a5758"
+      }
+    ],
+    "unpackedFiles": 2,
+    "roundtrip": [
+      {
+        "Path": "gameplay\\gui_new\\swf\\worldmap\\panel_worldmap.redswf",
+        "Bytes": 3797987,
+        "SHA256": "30c8e28ab52783c69794e10b756c186a1f77b1481bf50cfaad06fd024d5f373d",
+        "RoundtripSHA256": "30c8e28ab52783c69794e10b756c186a1f77b1481bf50cfaad06fd024d5f373d",
+        "Matches": true
+      },
+      {
+        "Path": "verification\\vector_control\\blackscreen.redswf",
+        "Bytes": 2667,
+        "SHA256": "5547bdc7393551540960cd886cfcdaca4a4aa618e9cb0e181291ab74277350f9",
+        "RoundtripSHA256": "5547bdc7393551540960cd886cfcdaca4a4aa618e9cb0e181291ab74277350f9",
+        "Matches": true
+      }
+    ],
+    "runtimeTested": false,
+    "distributionFormatValidated": false,
+    "publicPackageContainsGameResources": false
+  },
+  "gateDecision": {
+    "authorizedToolPhase": "completed successfully after configuration correction",
+    "G0": "not fully accepted",
+    "reason": "Native script/Flash bridge behavior, game render/input and both mod distribution/load paths remain untested. The UI build blocker has been removed.",
+    "fullModImplementationReady": false
+  },
+  "modifiedMapBuild": {
+    "status": "passed",
+    "operations": [
+      "ui-generic-full-mapmenu-strict-corrected",
+      "ui-generic-full-mapmenu-strict-repeat",
+      "cook-modified-map-strict",
+      "pack-modified-map-strict",
+      "unbundle-modified-map-strict"
+    ],
+    "allExitCodes": 0,
+    "noErrorsOrAssertsSuppressed": true,
+    "inputContent": "Full compiled MapMenu plus one unused token method; original map graphic tags preserved.",
+    "importedContent": {
+      "redswfBytes": 8938639,
+      "redswfSHA256": "2b5a02eeebab3009e95615ef655b405074fd5506f233bc36b215102c4b00b618",
+      "embeddedGfxOffset": 1136,
+      "embeddedCompressedGfxHasCompleteZlibStream": true,
+      "embeddedGfxTagStreamEndsAtEndTag": true,
+      "DoAbcCount": 1,
+      "probeTokenFoundInNativeAbc": true,
+      "tagCount": 857,
+      "nativeAppearanceTested": false
+    },
+    "cookObjects": {
+      "CSwfResource": 1,
+      "CSwfTexture": 5
+    },
+    "artifacts": [
+      {
+        "Path": "outputs\\cook-modified-map\\verification\\modified_map\\panel_worldmap.redswf",
+        "Length": 3796444,
+        "SHA256": "acccf17110b4df8e04a5224e2031d391dcb167f8b42a74125b177dbc99a59144"
+      },
+      {
+        "Path": "outputs\\packed-modified-map\\blob0.bundle",
+        "Length": 1878400,
+        "SHA256": "12f7cc6d1286fabe92908ca438a320bfa60528be6d0761e92a46bf88991e52b9"
+      },
+      {
+        "Path": "outputs\\roundtrip-modified-map\\verification\\modified_map\\panel_worldmap.redswf",
+        "Length": 3796444,
+        "SHA256": "acccf17110b4df8e04a5224e2031d391dcb167f8b42a74125b177dbc99a59144"
+      }
+    ],
+    "roundtrip": {
+      "Files": 1,
+      "Source": "Modified full MapMenu import",
+      "CookedSHA256": "acccf17110b4df8e04a5224e2031d391dcb167f8b42a74125b177dbc99a59144",
+      "UnpackedSHA256": "acccf17110b4df8e04a5224e2031d391dcb167f8b42a74125b177dbc99a59144",
+      "Matches": true,
+      "AllCommandsSuppressionFlags": false,
+      "GameLaunchRequested": false
+    },
+    "installed": false,
+    "nativeVisualInputTested": false,
+    "modIoOrStandaloneLoadValidated": false,
+    "publicArchiveContainsGameResources": false
+  }
+}

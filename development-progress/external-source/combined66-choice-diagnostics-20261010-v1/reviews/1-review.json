@@ -1,0 +1,41 @@
+{
+  "verdict": "No supported unresolved blocker",
+  "sourcePins": {
+    "compose-exporter.py": "c588c8c7fdebcde83df185bd5c43d4754edfc66a73febfab404cd1cbe38e24ce",
+    "test-snapshots.py": "2348f093bae3bce4eaf65633ad70ecd67e3ed7c5813d7de8f6193ad0070019b6",
+    "test-exporter.py": "65659d18900c88d4dd4ca66b3f0f2f10597926cde649799763f5825caa0959e9",
+    "compare-snapshots.py": "461f3d1cbc4c231520ee50c81f225fd6854a6ccbf6cebb060960f8440db55afa"
+  },
+  "historicalReceipts": [
+    {
+      "path": "/mnt/data/user/agent-state/the-traveler/completion-20261008/cold-branch58-b97e4078aa73425e8bb6db834fb20d11/lifecycle/checkpoint-snapshot-310001.recovered.json",
+      "sha256": "ddd65d640ba0e83b3d0feb4343e27d1cfb6f2eb7909ba1db6fd6b625e90fe7ae",
+      "fields": 31,
+      "codec": "native_strchar_clamped_legacy_v1",
+      "exactLegacyReparse": true
+    },
+    {
+      "path": "/mnt/data/user/agent-state/the-traveler/completion-20261008/cold-controls60-b3cafbe0bb044287876fcdfff6f4075a/lifecycle/checkpoint-snapshot-313001.snapshot.json",
+      "sha256": "09b8c820958d318c9184da63e35badc57d805e80747e102a2162f657e4baf313",
+      "fields": 31,
+      "codec": "literal_space_cr_lf_tab_v2",
+      "exactLegacyReparse": true
+    }
+  ],
+  "parserCases": 12,
+  "actualExporterBodyCases": 10,
+  "mutantsRejected": 4,
+  "review": [
+    "Assigned IDs validate against their own run/branch prefix",
+    "Legacy11 and current12 preferences remain distinguishable without invented defaults",
+    "Schema2 tail enforces native ASCII identity grammar, bounded32 unique decisions and complete consumption",
+    "Union-key comparison detects intent metadata appearing/disappearing across schemas",
+    "Composer adds only bounded opt-in reads; invalid intent prevents successful chunk publication",
+    "Final native/current ownership checks still occur after intent read, before each chunk and after final chunk",
+    "Lowering preserves exporter body and control flow; explicit API/codec mocks do not establish native ABI or codec correctness"
+  ],
+  "limitations": [
+    "No native script compilation, engine execution or disk durability claim",
+    "Exporter body tests mock checkpoint/read and codec dependencies; native intent parser is independently covered in planned-choice tests"
+  ]
+}

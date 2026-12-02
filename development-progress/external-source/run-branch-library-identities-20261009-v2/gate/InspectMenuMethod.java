@@ -1,0 +1,2 @@
+import java.nio.file.*;import java.util.*;import com.jpexs.decompiler.flash.SWF;
+public class InspectMenuMethod{public static void main(String[]a)throws Exception{for(String p:List.of(a[0],a[1])){System.out.println(p);var methods=VerifyLibraryOnly.methods(new SWF(Files.newInputStream(Path.of(p)),false));for(var e:methods.entrySet()){if(!e.getKey().startsWith(a[2]+"/"))continue;var r=e.getValue();for(var i:r.body().getCode().code)System.out.println(i.getAddress()+" "+i.toStringNoAddress(r.abc().constants,new ArrayList<>()));}}}}

@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "kind": "frozen-local-complete49-compile-readiness",
+  "localRoot": "/tmp/witcher-audit/checkpoint-library-world-selected-native-20261009-3431ba0695b64263a3eb03852c0542b0",
+  "files": {
+    "bundle.json": "0514a6d68ec8c5e32dd51e9c31a3543784f1c13fdfa6ffffaccf4261eee889a8",
+    "native-staged-source-hashes.json": "bc80dbeae6fae0f96d4e18dd68c2e002be84bdf0f91c1bab521a65980eae5304",
+    "compile.ps1": "5d4e744e852ae3542979ed7f1407d16399a5708b6bbf9f0706de073cf96f1263",
+    "run-tool.ps1": "403614982a56f422277dd7777abb7d437c50e048eafcea98ff9102be5b0fcb5f"
+  },
+  "sourceCount": 49,
+  "sourceBytes": 590911,
+  "baseline47ByteExact": true,
+  "sourceMembershipHashValidated": true,
+  "uniqueHelperRootsValidated": true,
+  "nativeExecutionVerified": false,
+  "postHandoffMutationsPermitted": false
+}

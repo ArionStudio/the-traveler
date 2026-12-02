@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "identity": {
+    "pid": 28620,
+    "startedUtc": "2026-10-09T15:07:31.6864385Z",
+    "hwnd": 1184888
+  },
+  "windowRect": [
+    20,
+    40,
+    1620,
+    1040
+  ],
+  "capture": {
+    "file": "/mnt/data/user/agent-state/the-traveler/completion-20261008/cold-branch58-b97e4078aa73425e8bb6db834fb20d11/lifecycle/2a46e4ce660a495aa4c540ae33d0e013.png",
+    "captureMode": "visible-screen-region",
+    "targetPixelsVerified": false,
+    "visualStateVerified": false,
+    "visualPending": true
+  },
+  "captureSHA256": "8cbf4d631971f3e75c1510e7f0dc476f60467fb6b70bfff7dd5adbffd411eefb",
+  "capturedAtUtc": "2026-10-09T15:15:04.558210Z",
+  "visualVerified": false,
+  "smokeVerified": false
+}

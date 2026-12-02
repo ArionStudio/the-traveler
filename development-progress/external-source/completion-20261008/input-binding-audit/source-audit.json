@@ -1,0 +1,202 @@
+{
+  "schemaVersion": 1,
+  "sourceReadOnly": true,
+  "nativeExecutionPerformed": false,
+  "sourceSHA256": {
+    "/tmp/witcher-feasibility-current/redkit/r4data/gameplay/gui_new/actionscript/red/game/witcher3/menus/worldmap/MapMenu.as": "38e324e14746c344b3d44aa81af182a45c0ed021e0cb54ecf909b96d52bef825",
+    "/tmp/witcher-feasibility-current/redkit/r4data/gameplay/gui_new/actionscript/red/game/witcher3/menus/worldmap/HubMap.as": "4c1b664fab16525be2b9fcc4dc220631b8ede52c5069085b77c8fa21b18e21a3",
+    "/tmp/witcher-feasibility-current/redkit/r4data/gameplay/gui_new/actionscript/red/game/witcher3/menus/worldmap/HubMapQuestTracker.as": "d7ff4d999a3c63dbaf356a59172b533574470fe795e87e6ef9f9e7bfafe0946e",
+    "/tmp/witcher-feasibility-current/redkit/r4data/gameplay/gui_new/actionscript/red/game/witcher3/menus/common_menu/TopBarNew.as": "30852a7e548c9ae37a2cf9d6f85dcac9d0f4a1139a3a7d59eebd7d492c52edf8",
+    "/tmp/witcher-feasibility-current/redkit/r4data/gameplay/gui_new/actionscript/red/game/witcher3/menus/common_menu/MenuCommon.as": "00058842351f80b919a197353adccd7a11fd8453db1b945ff4ac6fc484656fbf",
+    "/tmp/witcher-feasibility-current/ground-route-full-imports/scripts/game/gui/menus/commonMenu.ws": "65182abd51d8116343eda68e2d46b40a6c653e24ae2b1f7fd8788b7a17290331",
+    "/mnt/data/user/agent-state/the-traveler/completion-20261008/input-binding-audit/personal-input.settings": "42f6bbd1691ffaf1e636bd65c0788f48c99eb2eed3a4fc2c9ac9ad48b518eb11",
+    "/mnt/data/user/agent-state/the-traveler/completion-20261008/input-binding-audit/stock-input.xml": "05ece96524090442817b10c3f76d4c015ed4cae0d99eae80987ae1faac4361fb"
+  },
+  "currentProfileGlobalPanelBindings": {
+    "PanelGlossary": {
+      "key": "IK_G",
+      "line": 503
+    },
+    "PanelInv": {
+      "key": "IK_I",
+      "line": 505
+    },
+    "PanelJour": {
+      "key": "IK_J",
+      "line": 506
+    },
+    "PanelChar": {
+      "key": "IK_K",
+      "line": 507
+    },
+    "PanelAlch": {
+      "key": "IK_L",
+      "line": 509
+    },
+    "PanelMapPC": {
+      "key": "IK_M",
+      "line": 510
+    },
+    "PanelMeditation": {
+      "key": "IK_N",
+      "line": 512
+    },
+    "PanelCrafting": {
+      "key": "IK_O",
+      "line": 513
+    },
+    "PanelBestiary": {
+      "key": "IK_B",
+      "line": 514
+    }
+  },
+  "conflicts": [
+    {
+      "action": "Planner entry",
+      "ownedShortcut": "P",
+      "nativeBehavior": "DebugInput in BASE_DEBUG and gameplay contexts",
+      "source": "personal-input.settings",
+      "line": 72,
+      "repair": "removed; no claim universally unused"
+    },
+    {
+      "action": "Planner entry",
+      "ownedShortcut": "R1",
+      "nativeBehavior": "next CommonMenu tab",
+      "source": "menus/common_menu/TopBarNew.as",
+      "line": 557,
+      "repair": "removed"
+    },
+    {
+      "action": "Next",
+      "ownedShortcut": "N",
+      "nativeBehavior": "PanelMeditation",
+      "source": "personal-input.settings",
+      "line": 512,
+      "repair": "removed"
+    },
+    {
+      "action": "Next",
+      "ownedShortcut": "R2",
+      "nativeBehavior": "cycle tracked objective; Switch2 Mouser map preview",
+      "source": "menus/worldmap/MapMenu.as",
+      "line": 1152,
+      "repair": "removed"
+    },
+    {
+      "action": "Follow",
+      "ownedShortcut": "F",
+      "nativeBehavior": "toggle native tracked-quest selection",
+      "source": "menus/worldmap/MapMenu.as",
+      "line": 1163,
+      "repair": "removed"
+    },
+    {
+      "action": "Follow",
+      "ownedShortcut": "X / Square",
+      "nativeBehavior": "place user pin (non-Switch), journal action during native tracker selection",
+      "source": "menus/worldmap/HubMap.as",
+      "line": 293,
+      "repair": "removed as direct destination shortcut"
+    },
+    {
+      "action": "Run settings",
+      "ownedShortcut": "C",
+      "nativeBehavior": "keyboard zoom-out",
+      "source": "menus/worldmap/HubMap.as",
+      "line": 201,
+      "repair": "removed"
+    },
+    {
+      "action": "Run settings",
+      "ownedShortcut": "L2",
+      "nativeBehavior": "toggle native tracked-quest selection",
+      "source": "menus/worldmap/MapMenu.as",
+      "line": 1164,
+      "repair": "removed"
+    },
+    {
+      "action": "Manual up",
+      "ownedShortcut": "L3",
+      "nativeBehavior": "center between player and quest",
+      "source": "menus/worldmap/HubMap.as",
+      "line": 343,
+      "repair": "removed direct reorder; staged move available"
+    },
+    {
+      "action": "Manual down",
+      "ownedShortcut": "R3",
+      "nativeBehavior": "expand/cycle native quest tracker",
+      "source": "menus/worldmap/HubMapQuestTracker.as",
+      "line": 390,
+      "repair": "removed direct reorder; staged move available"
+    },
+    {
+      "action": "Old manual reorder",
+      "ownedShortcut": "PageUp/PageDown",
+      "nativeBehavior": "CommonMenu tab switching",
+      "source": "menus/common_menu/TopBarNew.as",
+      "line": 566,
+      "repair": "previously removed; preserved propagation"
+    }
+  ],
+  "propagationRepair": {
+    "reservedKeyboard": [
+      "P",
+      "B",
+      "G",
+      "I",
+      "J",
+      "K",
+      "L",
+      "M",
+      "N",
+      "O",
+      "C",
+      "F",
+      "H",
+      "Q",
+      "Z",
+      "V",
+      "Tab",
+      "Space",
+      "E",
+      "W",
+      "A",
+      "S",
+      "D",
+      "+",
+      "-",
+      "Num+",
+      "Num-",
+      "PageUp",
+      "PageDown",
+      "1",
+      "2",
+      "3",
+      "Num1",
+      "Num2",
+      "Num3"
+    ],
+    "reservedController": [
+      "L1",
+      "R1",
+      "L2",
+      "R2",
+      "L3",
+      "R3",
+      "Switch2 native objective RStickDown"
+    ],
+    "unknownEvents": "propagate; never broad consume",
+    "focusedNavigation": "arrows/Enter/A/B and explicit manual membership controls only",
+    "entry": "clickable native label; keyboard/controller shortcut absent"
+  },
+  "conditionsAndLimitations": [
+    "L2/R2 manual LOD is debug-only (_manualLod), not normal zoom evidence",
+    "Native topbar R1 is platform-conditional (not Switch2 Mouser), sufficient to reject universal reuse",
+    "Current configuration remappable global keys are exact snapshot; arbitrary future remaps require fresh native mapping propagation",
+    "P DebugInput declared but no normal MapMenu P handler found; strict user requirement removes it anyway",
+    "Clickable controls do not prove physical controller entry/focus parity; that requires further source implementation and native pad verification",
+    "No guessed replacement shortcut recommended"
+  ]
+}

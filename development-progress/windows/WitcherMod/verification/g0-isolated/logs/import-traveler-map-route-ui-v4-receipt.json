@@ -1,0 +1,11 @@
+{
+    "Name":  "import-traveler-map-route-ui-v4",
+    "ProcessId":  9244,
+    "Executable":  "C:\\WitcherMod\\verification\\g0-isolated\\toolkit\\bin\\x64_RedKit\\wcc_lite.exe",
+    "Arguments":  "import -depot=local -file=C:/WitcherMod/verification/native-map-slice-v1/source/panel_worldmap-map-route-v4.swf -out=C:/WitcherMod/verification/native-map-slice-v1/outputs/panel_worldmap-map-route-v4.redswf -agreetoterms -noninteractivecrash -uncookDir C:/WitcherMod/verification/g0-isolated/depot/ -workspaceDir C:/WitcherMod/verification/native-map-slice-v1/workspace/",
+    "StartedUtc":  "2026-10-07T15:50:46.8923905Z",
+    "EndedUtc":  "2026-10-07T15:50:58.9916341Z",
+    "Status":  "exited",
+    "ExitCode":  0,
+    "GameLaunchRequested":  false
+}

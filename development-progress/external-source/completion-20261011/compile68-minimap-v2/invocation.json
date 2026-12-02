@@ -1,0 +1,24 @@
+{
+  "command": "powershell.exe -NoProfile -NonInteractive -ExecutionPolicy Bypass -File C:/WitcherMod/verification/combined68-minimap-15454584bcd14d54b6faf5264b71d4c6/compile.ps1",
+  "preparation": {
+    "schemaVersion": 1,
+    "operation": "combined68-minimap-15454584bcd14d54b6faf5264b71d4c6",
+    "windowsRoot": "C:/WitcherMod/verification/combined68-minimap-15454584bcd14d54b6faf5264b71d4c6",
+    "base": "/mnt/data/user/agent-state/the-traveler/windows-resume-20261010/native67-v2",
+    "candidateVersion": 68,
+    "sourceCount": 67,
+    "sourceManifestSHA256": "000558f393cfce1f1d85bec49b840d9f014172a2b4784e51fb4ce4ead8a195ac",
+    "runnerSHA256": "d1f43659438f9b9f796d1f6dc4c1ef502689f79fd510ae89a207e0c1e7490273",
+    "compileScriptSHA256": "11a59ec1e8e9cffbf7b4bedf9c6b7d8248ec30c090bf74183d1b61367be82a7c",
+    "wccPath": "C:/WitcherMod/verification/g0-isolated/toolkit/bin/x64_RedKit/wcc_lite.exe",
+    "wccSHA256": "37ac28519adc8bc234653fcf973ba76935096aea50003b0f3a03af4007788f7d",
+    "changedSource": [
+      "planner_minimap_guidance.ws",
+      "planner_ground_lookahead.ws",
+      "planner_minimap_lookahead.ws"
+    ],
+    "preservedSourceFiles": 64,
+    "nativeExecuted": false
+  },
+  "desktopInput": false
+}

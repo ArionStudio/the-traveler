@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "kind": "matched_native_ini_tokenizer_diagnosis",
+  "matchedEditorSHA256": "422cebbcefde36375908cdd78d097a4672ef26f28494b2f1dc09b66b7a72aa46",
+  "actualNativeRegistryLog": "/mnt/data/user/agent-state/the-traveler/completion-20261008/cold-storage59-a69f7b2b1df04394b1692de9aafde8f0/lifecycle/registry-321001.log",
+  "wrapperRVA": "0x211d930",
+  "configGetValueRVA": "0x3ab5e10",
+  "configLoadFromStringRVA": "0x3b0ad60",
+  "parseTokenRVA": "0x3bdbaa0",
+  "parseNumberRVA": "0x3bdb7a0",
+  "parseStringRVA": "0x3bdb900",
+  "configSaveToStringRVA": "0x3b0b620",
+  "facts": [
+    "Raw script getter forwards to string ConfigSystem::GetValue, no wrapper integer conversion.",
+    "Config loader calls ParseToken after equals.",
+    "ParseToken takes quoted string branch before trying ParseNumber.",
+    "Exact AMD64 ParseToken emulation reads unquoted1:0:0:0 as1 leaving:0:0:0; quoted reads the complete head.",
+    "ParseIdent calls matched CRTisalnum; numeric key suffixes are supported.",
+    "SaveToString can surround nonnumeric values with quotes."
+  ],
+  "limits": [
+    "Emulation stubs TString memory and ASCII CRT boundaries; it is not Windows/native full-loader execution.",
+    "Native cold config heads/ready after replacement still unverified.",
+    "Existing profile overlays require fresh evidence before any repair; no blind initialization or profile migration.",
+    "Codec lexical/literalUnicode semantics require the expanded protected native probe."
+  ],
+  "changes": "Only double-quote head andready0 defaults, preserve semanticvalues/keynames/records; threevalidators now require exactquoted source.",
+  "tests": {
+    "nativeParserAndDefaults": 3,
+    "libraryRegistration": 5,
+    "branchRegistration": 5,
+    "runCopyRegistration": 5,
+    "readonlyProbeActualCases": 14,
+    "probeMutants": 5
+  },
+  "WindowsOperationsPerformed": false,
+  "nativeRuntimeVerified": false
+}

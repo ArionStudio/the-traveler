@@ -1,0 +1,36 @@
+Przygotowanie moda planera — Wiedźmin 3 5.00c
+
+Ta paczka to materiały do rozwoju, NIE gotowy mod. Nie kopiuj jej do katalogu Mods.
+Nie zawiera skompilowanych script blobs, REDSWF ani bundli instalacyjnych.
+
+Zawartość:
+- native-catalog-v1.json: pełny katalog strony, stabilne ID, opisy, cele i reguły.
+  Usunięto stany saveState ze starego odczytu; nie oznaczają aktualnego postępu.
+  Współrzędne są pikselami mapy planera. NIE są współrzędnymi świata gry.
+- Inspect-REDkit.ps1: odczyt wersji i źródeł. Tworzy tylko raport poza instalacją.
+  Nie uruchamia narzędzi, nie zmienia gry, zapisu, ustawień ani Steam.
+- witcher-map-mod-5.00c.html: samodzielny plan, instrukcja oraz projekt UI.
+
+Przed użyciem skryptu zainstaluj oficjalny REDkit w Steam i przygotuj osobny depot
+według jego kreatora. Aktualne wydanie REDkit 5.0 dostarcza skrypty poza depot.
+W tym środowisku nie wykonano kompilacji ani próby w grze.
+
+Przykład — zmień ścieżki na istniejące katalogi na własnym komputerze:
+powershell -NoProfile -File .\Inspect-REDkit.ps1 -GamePath "D:\SteamLibrary\steamapps\common\The Witcher 3" -RedkitPath "D:\SteamLibrary\steamapps\common\The Witcher 3 REDkit" -DepotPath "D:\WitcherModding\depot" -OutputDirectory ".\inspection"
+
+Skrypt może wymagać zgodnego z Twoją konfiguracją sposobu uruchamiania lokalnych
+skryptów. Nie zmienia polityki PowerShell. Raport zawiera ścieżki lokalne.
+Przejrzyj go przed udostępnieniem. Wyszukane nazwy są wskazówkami do inspekcji,
+a nie zweryfikowanymi podpisami API. Nie odczytuje plików .sav.
+
+Po inspekcji potrzebne są próby G0–G3 z planu: kompilacja małego projektu,
+odczyt rzeczywiście wczytanego save, warstwa oryginalnej mapy, serializacja,
+quickload i cofanie wyborów. Uruchamianie gry musi pozostać przez Steam oraz
+REDlauncher. Testy wykonujemy na kopiach zapisów; główny zapis pozostaje osobno.
+Strona pozostaje planerem z ręcznym importem/eksportem.
+
+Źródła:
+https://www.thewitcher.com/us/en/redkit/modding
+https://cdprojektred.atlassian.net/wiki/spaces/W3REDkit/pages/12058625/Changelog
+https://www.youtube.com/watch?v=xngLUpXj2Hs
+https://support.cdprojektred.com/en/witcher-3/xbox/gameplay/issue/3001/cross-platform-mod-support-how-to

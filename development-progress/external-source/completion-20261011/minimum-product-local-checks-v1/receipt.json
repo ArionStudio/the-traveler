@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "checks": [
+    {
+      "name": "minimum-graphics",
+      "command": [
+        "python3",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "mod-development/verification/desktop-runner",
+        "-p",
+        "test_minimum_graphics.py",
+        "-v"
+      ],
+      "exitCode": 0
+    },
+    {
+      "name": "product-sources",
+      "command": [
+        "python3",
+        "mod-development/native-ui-probe/test-product-sources.py",
+        "-v"
+      ],
+      "exitCode": 0
+    }
+  ],
+  "testCases": 12,
+  "windowsInputSent": false,
+  "windowsSettingsApplied": false,
+  "nativeProductCompiled": false
+}

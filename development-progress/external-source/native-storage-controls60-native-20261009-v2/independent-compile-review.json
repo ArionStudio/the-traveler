@@ -1,0 +1,41 @@
+{
+  "schemaVersion": 1,
+  "scope": "actual official WCC compile of reviewed exact 60-source controls candidate; no runtime or disk proof",
+  "sourceBundle": "/tmp/witcher-audit/native-storage-controls60-20261009-v2",
+  "sourceManifestSHA256": "87d000d6847a52321e7d70e7938a498694c3cb1eccca6e87088b2e12ad9b8e48",
+  "nativeReceipt": {
+    "Name": "compile-native-storage-controls60",
+    "Executable": "C:\\WitcherMod\\verification\\g0-isolated\\toolkit\\bin\\x64_RedKit\\wcc_lite.exe",
+    "GameLaunchRequested": false,
+    "ProcessId": 20048,
+    "StartedUtc": "2026-10-09T17:28:05.4610478Z",
+    "Status": "exited",
+    "ExitCode": 0,
+    "Arguments": "compilescripts C:/WitcherMod/verification/g0-isolated/depot/scripts -patch=C:/WitcherMod/verification/native-storage-controls60-20261009-c8728bc68aa64e4c81cf7919db80898c/source -out=C:/WitcherMod/verification/native-storage-controls60-20261009-c8728bc68aa64e4c81cf7919db80898c/outputs/v1/ -agreetoterms -noninteractivecrash -uncookDir C:/WitcherMod/verification/g0-isolated/depot/ -workspaceDir C:/WitcherMod/verification/native-storage-controls60-20261009-c8728bc68aa64e4c81cf7919db80898c/workspace/"
+  },
+  "stdoutSHA256": "49925c3972a0bad4fba91b020e9b149e71a93f11fe195ee6e928b3d0a73e14fd",
+  "stdoutBytes": 131629,
+  "stderrBytes": 0,
+  "scriptCoreScriptWCCErrors": 0,
+  "generatedCodeNodes": 117977,
+  "blobSHA256": "d48f996d86a0615ca9a779ec877ae1ed13e809c36f72310555b7818126ec4ea2",
+  "blobBytes": 449979,
+  "warningCount": 362,
+  "priorComplete60WarningCount": 362,
+  "warningMultisetMatchesPriorComplete60": true,
+  "addedWarnings": [],
+  "removedWarnings": [],
+  "otherErrorTags": {
+    "Core": 16,
+    "Engine": 2,
+    "Assertion": 4,
+    "RedIO": 1,
+    "Wwise_Global": 3,
+    "SoundFileLoader": 1,
+    "Net": 1,
+    "Assert": 522
+  },
+  "runtimeControlSemanticsVerified": false,
+  "storageMigrationPerformed": false,
+  "diskDurabilityVerified": false
+}

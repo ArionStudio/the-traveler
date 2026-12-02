@@ -1,0 +1,9 @@
+[
+  "java",
+  "-cp",
+  "/tmp/witcher-audit/ffdec/ffdec-cli.jar:/mnt/data/user/agent-state/the-traveler/completion-20261011/map71-authored-v2/gate",
+  "MutateInsertionArtifact",
+  "/mnt/data/user/agent-state/the-traveler/completion-20261011/map71-authored-v2/panel_worldmap.candidate.swf",
+  "/mnt/data/user/agent-state/the-traveler/completion-20261011/map71-authored-v2/maxstack.mutant.swf",
+  "maxstack"
+]

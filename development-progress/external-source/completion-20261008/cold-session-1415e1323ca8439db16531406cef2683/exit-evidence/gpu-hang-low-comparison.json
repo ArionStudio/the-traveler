@@ -1,0 +1,257 @@
+{
+  "schemaVersion": 1,
+  "comparisonScope": "local_logs_and_persisted_settings_only",
+  "current": {
+    "log": {
+      "path": "/mnt/data/user/agent-state/the-traveler/completion-20261008/cold-session-1415e1323ca8439db16531406cef2683/exit-evidence/editor.raw.log",
+      "bytes": 10670984,
+      "sha256": "2bcb86949da020cf85cea0367308308f6ee4bbd459d1030b58ccc58a64a5d99e"
+    },
+    "breadcrumbs": {
+      "path": "/mnt/data/user/agent-state/the-traveler/completion-20261008/cold-session-1415e1323ca8439db16531406cef2683/exit-evidence/breadcrumbs.log",
+      "bytes": 30769,
+      "sha256": "573a81aa018601d6c57dc7fd6c9d07ca04a147215e5d4f4117cc4e2c7b2e10a0"
+    },
+    "settings": {
+      "path": "/mnt/data/user/agent-state/the-traveler/completion-20261008/cold-session-1415e1323ca8439db16531406cef2683/exit-evidence/editoruser.settings",
+      "bytes": 7763,
+      "sha256": "c6666f5241d3bc169ff37d1d369383e0a7a46b21b79ae6f59aae98574dc3c0e3"
+    },
+    "failureUTC": "2026-10-08T20:16:00Z",
+    "hr": "0x887a0005",
+    "removedReason": "0x887a0006",
+    "engineReason": "Unknown",
+    "inProgress": "TaskGroupId::NormalFrameEpilogue",
+    "observedCommands": 352,
+    "totalCommands": 976,
+    "markedOperation": "Dispatch",
+    "DREDPageFaultVA": "0000000000000000",
+    "semanticContextCount": 0,
+    "allocationEntriesObserved": 0,
+    "lowPersistedSelectorsVerified": true,
+    "lowMatchedCount": 47,
+    "lowDifferences": [
+      {
+        "section": "PostProcess",
+        "key": "SSAOEnabled",
+        "expected": "3",
+        "observed": "0"
+      }
+    ],
+    "lowExceptions": [
+      {
+        "section": "PostProcess",
+        "key": "SSAOEnabled",
+        "expected": "3",
+        "observed": "0",
+        "name": "native_ssao_disabled",
+        "meaning": "Screen-space ambient occlusion explicitly disabled",
+        "nativeOptionId": 0,
+        "nativeDisplayName": "panel_mainmenu_option_value_off",
+        "definition": "Graphics/VisibleVars/SSAOEnabled/OptionsArray/Option[@id='0']",
+        "performanceMeasured": false
+      }
+    ],
+    "lowUnobservedCount": 9,
+    "inMemoryPresetVerified": false,
+    "parentReportedViewportInputDispatchedBeforeCrash": false
+  },
+  "priorHeavy": {
+    "log": {
+      "path": "/mnt/data/user/agent-state/the-traveler/completion-20261008/cold-session-123fc8a09e40434491888b82f0be572a/exit-evidence/editor.raw.log",
+      "bytes": 7522425,
+      "sha256": "76ab437bbf3894fe1f92b28410d93679a71ee4c02d62814a94da449d2070d3e6"
+    },
+    "failureUTC": "2026-10-08T16:30:58Z",
+    "hr": "0x887a0005",
+    "removedReason": "0x887a0006",
+    "inProgress": "TaskGroupId::NormalFrameEpilogue",
+    "observedCommands": 360,
+    "totalCommands": 985,
+    "markedOperation": "Dispatch",
+    "lowPersistedSelectorsVerified": false
+  },
+  "successfulOriginalReference": {
+    "log": {
+      "path": "/mnt/data/user/agent-state/the-traveler/windows-resume-20261008/final-cleanup21/editor-final.log",
+      "bytes": 11312811,
+      "sha256": "5e66c476219c9d0b356e40b783d670b45ab00ae41099ab82c2d64e4be29c824e"
+    },
+    "settings": {
+      "path": "/mnt/data/user/agent-state/the-traveler/completion-20261008/cold-session-c8ed05a0325c43e6b00f7fe4aefdaac0/exit-evidence/personal-editoruser.settings",
+      "bytes": 7733,
+      "sha256": "c66d9f8b47fc5def8f896b26fa24aa54bc06c01ebd0cb659a234b6f56bcedc28"
+    },
+    "settingsTimingLimit": "Captured original-runtime settings reference; not embedded runtime getters at cycle21 render time.",
+    "sharedGenericWarnings": [
+      {
+        "line": 2137,
+        "text": "[2026.10.08 09:10:44][Warning][GpuApi] GpuApi: Failed to initialize AMD GPU Services. agsInit returned 2"
+      },
+      {
+        "line": 2220,
+        "text": "[2026.10.08 09:10:44][Info][GpuApi] GpuApi: Driver version: <UNKNOWN VERSION>"
+      },
+      {
+        "line": 5352,
+        "text": "[2026.10.08 09:10:48][Error][GpuApiDX12] ResizeBuffers: Unsupported HDR mode requested. It may work incorrectly."
+      }
+    ]
+  },
+  "persistedReferenceDifferences": [
+    {
+      "section": "Gameplay/EntityPool",
+      "key": "SpawnedLimit",
+      "reference": "160",
+      "current": "75"
+    },
+    {
+      "section": "Hidden",
+      "key": "HasSetup",
+      "reference": "true",
+      "current": null
+    },
+    {
+      "section": "PostProcess",
+      "key": "AAMode",
+      "reference": "1",
+      "current": "5"
+    },
+    {
+      "section": "Rendering",
+      "key": "AtlasTextureDownscale",
+      "reference": null,
+      "current": "2"
+    },
+    {
+      "section": "Rendering",
+      "key": "DetailTextureDownscale",
+      "reference": "1",
+      "current": "2"
+    },
+    {
+      "section": "Rendering",
+      "key": "HairWorksAALevel",
+      "reference": "8",
+      "current": "0"
+    },
+    {
+      "section": "Rendering",
+      "key": "HairWorksGlobalDensityQuality",
+      "reference": "1",
+      "current": "0.75"
+    },
+    {
+      "section": "Rendering",
+      "key": "HairWorksGlobalDetailLODFactor",
+      "reference": "1",
+      "current": "0.65"
+    },
+    {
+      "section": "Rendering",
+      "key": "HairWorksGlobalStrandSmoothness",
+      "reference": null,
+      "current": "2"
+    },
+    {
+      "section": "Rendering",
+      "key": "HairWorksGlobalWidthLimit",
+      "reference": "5",
+      "current": "2.25"
+    },
+    {
+      "section": "Rendering",
+      "key": "HairWorkstGlobalDensityLimit",
+      "reference": "2",
+      "current": "0.35"
+    },
+    {
+      "section": "Rendering",
+      "key": "MaxAtlasTextureSize",
+      "reference": "4096",
+      "current": null
+    },
+    {
+      "section": "Rendering",
+      "key": "MaxTerrainShadowAtlasCount",
+      "reference": "4",
+      "current": "2"
+    },
+    {
+      "section": "Rendering",
+      "key": "MaxTextureAnizotropy",
+      "reference": "4",
+      "current": "1"
+    },
+    {
+      "section": "Rendering",
+      "key": "MaxTextureSize",
+      "reference": "2048",
+      "current": "1024"
+    },
+    {
+      "section": "Rendering",
+      "key": "TextureDownscale",
+      "reference": "1",
+      "current": "2"
+    },
+    {
+      "section": "Rendering",
+      "key": "TextureMemoryBudget",
+      "reference": "600",
+      "current": "400"
+    },
+    {
+      "section": "Rendering/RT",
+      "key": "RTGIPreset",
+      "reference": "true",
+      "current": "false"
+    },
+    {
+      "section": "Rendering/Shadows",
+      "key": "ScreenShadows",
+      "reference": "false",
+      "current": "true"
+    }
+  ],
+  "nextExperiment": {
+    "hypothesisOnly": "FSR upscaling path differs from captured working reference and is not changed by Low preset. No DRED identification proves it caused the failure.",
+    "singleChange": {
+      "section": "PostProcess",
+      "key": "AAMode",
+      "from": "5",
+      "to": "1",
+      "fromNativeLabel": "AMD FSR Upscaling",
+      "toNativeLabel": "FXAA"
+    },
+    "nativeDefinition": {
+      "xml": {
+        "path": "/mnt/data/user/agent-state/the-traveler/completion-20261008/runtime-config-graphics/r4game__user_config_matrix__pc__graphics.xml",
+        "bytes": 54063,
+        "sha256": "bed2d938803828f82aa47c262053f7401016a74206a4e3c08ff077fd2bd7c522"
+      },
+      "lines": "217\u2013237",
+      "optionIndexFXAA": 1,
+      "optionIndexFSR": 2,
+      "rawValueFXAA": "1",
+      "rawValueFSR": "5"
+    },
+    "steps": [
+      "Use native Game Settings Anti Aliasing FXAA, then native Save.",
+      "Read owned settings after project and immediately before fixture; require AAMode=1 and existing approvedLow criticalselectors unchanged.",
+      "Load the same validated owned fixture once and preserve full log/settings/action receipts; no automatic input retry."
+    ],
+    "decisionLimit": "One success would support this configuration experiment; it would not establish hardware/driver fault or an FSR implementation root cause."
+  },
+  "notEstablished": [
+    "Responsible shader or command",
+    "System-wide driver reset",
+    "GPU hardware fault",
+    "Out-of-memory failure",
+    "Actual in-memory runtime setting getters"
+  ],
+  "primaryReferences": [
+    "https://learn.microsoft.com/en-us/windows/win32/direct3ddxgi/dxgi-error",
+    "https://learn.microsoft.com/windows/win32/direct3d12/use-dred"
+  ]
+}

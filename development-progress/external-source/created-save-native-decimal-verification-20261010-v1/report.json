@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "createdAtUtc": "2026-10-10T14:43:17.202917+00:00",
+  "candidate": "/mnt/data/user/agent-state/the-traveler/created-save-list-client-clock-v10-1",
+  "manifestSHA256": "f0b410bb25317c0f08a2698d94491997f9c1c7d456b100ae4aa445928b375029",
+  "runtimePinsVerified": 11,
+  "parentManifestSHA256": "c518f3a015476780ee8f0adb7ff8e9f86efdd59ca0fd32c182e77a1362868447",
+  "changedRuntimeFiles": {
+    "isolated_persistence.py": {
+      "before": "9a4b3b6550a510e3cb13ae9aa4470a9e84d082ee630a37fe5dc8a588a6992899",
+      "after": "121f74ca555ce180e24844820920281d221f78f9bf5279c654736bd72997c4bd"
+    },
+    "worker.ps1": {
+      "before": "7a8e726a65dd9a54ca15c01c29a3fa752feffcc3daaacc6897c07b60dc3e1cdb",
+      "after": "149fc482497b577424824c5ab05d192a70886c35d63b0d942fbc211f321a9f8f"
+    }
+  },
+  "cause": "Windows PowerShell ConvertFrom-Json parsed elapsed0.6345927020302042 as System.Decimal. The v10 guard excluded that valid numeric type; its0.5 fixture had not exercised Decimal parsing.",
+  "fix": "Add System.Decimal to the existing numeric allowlist; retain finite, nonnegative and <=120 checks and all provenance/clock gates. Repin the exact worker bytes in the read-only broker.",
+  "nativeTest": {
+    "path": "/mnt/data/user/agent-state/the-traveler/windows-resume-20261010/native-clock-guard-v10-1/result.txt",
+    "sha256": "fbd1ab20361213826e4f2b22893455848763e3116ed3c75b8f205a7dd93c4fc2",
+    "cases": 28,
+    "actualGuardExecuted": true,
+    "exactHighPrecisionJSONParsedWithoutCast": true,
+    "testSourceSHA256": "95c3837918e24d924d4bdbcb3702680909f0f3f9d047c8eb568be4d244c2fefe",
+    "performedBy": "root"
+  },
+  "linuxTest": {
+    "path": "/mnt/data/user/agent-state/the-traveler/created-save-list-client-clock-v10-1/checks/absence.stderr",
+    "sha256": "57e9bf7503f1f5a69bdf48bdb006d7605fa0880096a5f1e92081842fe4734847",
+    "cases": 19
+  },
+  "review": {
+    "agent": "/root/footprint_review",
+    "exactDeltaAndPinsReviewed": true,
+    "supportedSourceBlocker": false
+  },
+  "frozenV10Unchanged": true,
+  "remoteActionsByThisAgent": false,
+  "editorLaunchedByTest": false,
+  "sharedDeadlineFixImplemented": false,
+  "sharedDeadlineProposal": "Private client/worker clock observation bridge; preserve original client cutoff, derive conservative worker monotonic deadline from native observation and client remaining duration, including C# guarded input. Bootstrap private client and repin read broker. Implementation paused by root until current launch succeeds."
+}

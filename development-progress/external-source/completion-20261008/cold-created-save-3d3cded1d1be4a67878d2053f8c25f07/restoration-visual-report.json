@@ -1,0 +1,39 @@
+{
+  "schemaVersion": 1,
+  "scope": "actual saved UI fields restored in fresh REDkit process",
+  "pid": 12368,
+  "processStartedUtc": "2026-10-09T14:27:03.6986188Z",
+  "loadedSave": "ManualSave_11eed1_7ea4a000_3f37cba.sav",
+  "loadedSaveSHA256": "6c9ecdf1698fc0727eb3164517490c63efd499971e3241fff831736b36d3d93e",
+  "freshProcessLoadVerified": true,
+  "observed": {
+    "orderedStops": [
+      "Visit Triss in her house.",
+      "Find out if Ciri is in Novigrad."
+    ],
+    "secondStopDeferred": true,
+    "runName": "VerificationRun",
+    "branchName": "NativeBranch",
+    "checkpointTitle": "PersistenceTest",
+    "notes": "Lineone\nLinetwo",
+    "respectRecommendedLevels": false,
+    "levelMargin": 5,
+    "informationScope": "Natural progression",
+    "includeRevealedPlaces": false
+  },
+  "scopeLimit": "Visual readback of listed fields only; full stable-ID/export comparison pending. Prior diagnostic phase9 remains unchanged; no in-process persistence retry occurred.",
+  "evidence": {
+    "list": {
+      "path": "/mnt/data/user/agent-state/the-traveler/completion-20261008/cold-created-save-3d3cded1d1be4a67878d2053f8c25f07/lifecycle/a00c00a471084437ae3a00f591920ba8.png",
+      "sha256": "201d1ac08b83c1d4ce7ca959b54543efc935668bb4c3a73a15a4c662f832a34b"
+    },
+    "metadata": {
+      "path": "/mnt/data/user/agent-state/the-traveler/completion-20261008/cold-created-save-3d3cded1d1be4a67878d2053f8c25f07/lifecycle/e1ecfb3559da492fb2b65a38cc58af20.png",
+      "sha256": "8da3845ab28414aeedd0e95b864593ff205ee0b3eb8f6d865888d37e707b1909"
+    },
+    "settings": {
+      "path": "/mnt/data/user/agent-state/the-traveler/completion-20261008/cold-created-save-3d3cded1d1be4a67878d2053f8c25f07/lifecycle/a7b07cb6bc834af2925f532f2e1cf225.png",
+      "sha256": "96189ea232c7a679980ece4e0ce24963a4edcf306c61ee564434af79040a4425"
+    }
+  }
+}

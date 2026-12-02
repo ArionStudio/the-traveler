@@ -1,0 +1,238 @@
+{
+  "schemaVersion": 1,
+  "kind": "official-import-pair-readiness",
+  "createdUtc": "2026-10-09T12:29:24.243988+00:00",
+  "ready": true,
+  "preparedOnLinux": true,
+  "inputs": [
+    {
+      "path": "/mnt/data/user/agent-state/the-traveler/combined-v3-import-pair-20261009-5e8a9821e59c4368bc6c534f47dea420/README.md",
+      "sha256": "5d9261fe7a9c74eb3530f0e44ec70b576a8d4e68fbd801ee25aba734b4cbebd6",
+      "bytes": 1478
+    },
+    {
+      "path": "/mnt/data/user/agent-state/the-traveler/combined-v3-import-pair-20261009-5e8a9821e59c4368bc6c534f47dea420/clone-baseline-receipt.json",
+      "sha256": "4706fa44829ad84298acc88d0c6648515dbe7692b798702379833bdb40b07da6",
+      "bytes": 3064
+    },
+    {
+      "path": "/mnt/data/user/agent-state/the-traveler/combined-v3-import-pair-20261009-5e8a9821e59c4368bc6c534f47dea420/gate/VerifyAllMap.class",
+      "sha256": "5b10c8aab2840b760e663c724b2051547034cf543dcab956ac7cdf922e0c4838",
+      "bytes": 1383
+    },
+    {
+      "path": "/mnt/data/user/agent-state/the-traveler/combined-v3-import-pair-20261009-5e8a9821e59c4368bc6c534f47dea420/gate/VerifyAllMap.java",
+      "sha256": "38de1c3b5213072c307a0985e22a3fd621154a496ea5411d525a391762cbb71a",
+      "bytes": 372
+    },
+    {
+      "path": "/mnt/data/user/agent-state/the-traveler/combined-v3-import-pair-20261009-5e8a9821e59c4368bc6c534f47dea420/gate/VerifyAllMenu.class",
+      "sha256": "a18be3403561afd4c7954a997dea195a2718b041f4c4b7eca22b832431302806",
+      "bytes": 5224
+    },
+    {
+      "path": "/mnt/data/user/agent-state/the-traveler/combined-v3-import-pair-20261009-5e8a9821e59c4368bc6c534f47dea420/gate/VerifyAllMenu.java",
+      "sha256": "dedd45b13705cff73742be0bfeaa30b17f1add2d84becaab5a3b237c0730f5d6",
+      "bytes": 2034
+    },
+    {
+      "path": "/mnt/data/user/agent-state/the-traveler/combined-v3-import-pair-20261009-5e8a9821e59c4368bc6c534f47dea420/gate/VerifyDeferralCacheAssets.class",
+      "sha256": "6c0cd8ca01bb9b2087ccfffb3575814564789dc233f6b7de4afea6ee76b4b069",
+      "bytes": 11299
+    },
+    {
+      "path": "/mnt/data/user/agent-state/the-traveler/combined-v3-import-pair-20261009-5e8a9821e59c4368bc6c534f47dea420/gate/VerifyDeferralCacheAssets.java",
+      "sha256": "6068c27372dab8a22506f2834855d62c68aca01af4b7f4153c84ef4c47f7b021",
+      "bytes": 7882
+    },
+    {
+      "path": "/mnt/data/user/agent-state/the-traveler/combined-v3-import-pair-20261009-5e8a9821e59c4368bc6c534f47dea420/gate/VerifyEditorClosures.class",
+      "sha256": "bc15b8060c2b296e1ae264efdeecef1049c22987ac2b862218907ebce800a94e",
+      "bytes": 4016
+    },
+    {
+      "path": "/mnt/data/user/agent-state/the-traveler/combined-v3-import-pair-20261009-5e8a9821e59c4368bc6c534f47dea420/gate/VerifyEditorClosures.java",
+      "sha256": "1774c157e82891bcef28b018de0a75318c86474bb1dfef1d27832a97763fbffb",
+      "bytes": 1135
+    },
+    {
+      "path": "/mnt/data/user/agent-state/the-traveler/combined-v3-import-pair-20261009-5e8a9821e59c4368bc6c534f47dea420/gate/VerifyImportedABC.class",
+      "sha256": "142372abb42b0d7cada47b0786edb684384e951d886bbfcf8ef5871780840f21",
+      "bytes": 2231
+    },
+    {
+      "path": "/mnt/data/user/agent-state/the-traveler/combined-v3-import-pair-20261009-5e8a9821e59c4368bc6c534f47dea420/gate/VerifyImportedABC.java",
+      "sha256": "38959943c2d5e02531bab26e73fa4ab4e232e8e33a001f74ca9c2732d0609197",
+      "bytes": 821
+    },
+    {
+      "path": "/mnt/data/user/agent-state/the-traveler/combined-v3-import-pair-20261009-5e8a9821e59c4368bc6c534f47dea420/gate/VerifyManagement$Ref.class",
+      "sha256": "887501a922cba22e35a53c9416d7dbf2d4a80cd73efdca05f1a9e2ac842caec5",
+      "bytes": 1637
+    },
+    {
+      "path": "/mnt/data/user/agent-state/the-traveler/combined-v3-import-pair-20261009-5e8a9821e59c4368bc6c534f47dea420/gate/VerifyManagement.class",
+      "sha256": "c80e6797dca30b72bcb8c39e3243ea8507d0bbb058a89ad3690e466c511901ed",
+      "bytes": 14803
+    },
+    {
+      "path": "/mnt/data/user/agent-state/the-traveler/combined-v3-import-pair-20261009-5e8a9821e59c4368bc6c534f47dea420/gate/VerifyManagement.java",
+      "sha256": "950f21511efd4a4f434926bfcfea4efc9c8c258b53cf918304cba9b00a2dc333",
+      "bytes": 9324
+    },
+    {
+      "path": "/mnt/data/user/agent-state/the-traveler/combined-v3-import-pair-20261009-5e8a9821e59c4368bc6c534f47dea420/gate/VerifyOwnedBytecode$Failure.class",
+      "sha256": "5144c804416b3a4ff75b22f62053a222129c1f65f9bbb5d877fed5584cb1bac9",
+      "bytes": 470
+    },
+    {
+      "path": "/mnt/data/user/agent-state/the-traveler/combined-v3-import-pair-20261009-5e8a9821e59c4368bc6c534f47dea420/gate/VerifyOwnedBytecode$Report.class",
+      "sha256": "3ad0a5b46119450f7217fed70e307467e1817a94e67eb2f08f7488d20f0ed86b",
+      "bytes": 1027
+    },
+    {
+      "path": "/mnt/data/user/agent-state/the-traveler/combined-v3-import-pair-20261009-5e8a9821e59c4368bc6c534f47dea420/gate/VerifyOwnedBytecode$State.class",
+      "sha256": "db51f06138cde9783a9028d9bf6dcbf3960408f0517707fff38d46232cbaab06",
+      "bytes": 375
+    },
+    {
+      "path": "/mnt/data/user/agent-state/the-traveler/combined-v3-import-pair-20261009-5e8a9821e59c4368bc6c534f47dea420/gate/VerifyOwnedBytecode.class",
+      "sha256": "811bdac2af13a0d624ebee714b815eb86dcaf82b2e70f60a0c6ed9b2c05cda8f",
+      "bytes": 15737
+    },
+    {
+      "path": "/mnt/data/user/agent-state/the-traveler/combined-v3-import-pair-20261009-5e8a9821e59c4368bc6c534f47dea420/gate/VerifyOwnedBytecode.java",
+      "sha256": "5a6907979f5ad256c389ff8e57acfa02a49b7d4fa6a6bfc87992f9cd7ec91915",
+      "bytes": 12398
+    },
+    {
+      "path": "/mnt/data/user/agent-state/the-traveler/combined-v3-import-pair-20261009-5e8a9821e59c4368bc6c534f47dea420/import-pair-plan.json",
+      "sha256": "23f0e9108280fd991acd36aabc1ababfe428d0fcc75f61c515ac46ec50bd778c",
+      "bytes": 3739
+    },
+    {
+      "path": "/mnt/data/user/agent-state/the-traveler/combined-v3-import-pair-20261009-5e8a9821e59c4368bc6c534f47dea420/ingamemenu-local-gate-0.json",
+      "sha256": "3812cf48d5c89d9365939215d3e1ba6c8c48814dfc86cd10c518f83d07197974",
+      "bytes": 71
+    },
+    {
+      "path": "/mnt/data/user/agent-state/the-traveler/combined-v3-import-pair-20261009-5e8a9821e59c4368bc6c534f47dea420/ingamemenu-local-gate-1.json",
+      "sha256": "2d3739c4143583e264bea8f631218d7110353b9a6261f6b8dea67c46a2aab5ed",
+      "bytes": 287
+    },
+    {
+      "path": "/mnt/data/user/agent-state/the-traveler/combined-v3-import-pair-20261009-5e8a9821e59c4368bc6c534f47dea420/original-template.py",
+      "sha256": "a8331526ad065393e4a05015a4e6c12072ea933919994d79dd783bd6fe3aa6c8",
+      "bytes": 8306
+    },
+    {
+      "path": "/mnt/data/user/agent-state/the-traveler/combined-v3-import-pair-20261009-5e8a9821e59c4368bc6c534f47dea420/post-import-gates.json",
+      "sha256": "aca208fd406666278ffbd2f58edf3b9b14a50021a13e7d2a89ddc2b80bac9dfc",
+      "bytes": 3679
+    },
+    {
+      "path": "/mnt/data/user/agent-state/the-traveler/combined-v3-import-pair-20261009-5e8a9821e59c4368bc6c534f47dea420/prepare-gates.py",
+      "sha256": "9a4fa7bef22fea26ed332e8ce66d676f36b68074b08478f9e9c1b4e1079b3d23",
+      "bytes": 4036
+    },
+    {
+      "path": "/mnt/data/user/agent-state/the-traveler/combined-v3-import-pair-20261009-5e8a9821e59c4368bc6c534f47dea420/prepare-pair.py",
+      "sha256": "cefec305653254dff8f9bbe3fcf78857f5184daf9bc600fe8832ead5c24f4cf9",
+      "bytes": 5143
+    },
+    {
+      "path": "/mnt/data/user/agent-state/the-traveler/combined-v3-import-pair-20261009-5e8a9821e59c4368bc6c534f47dea420/run-post-import-gates.py",
+      "sha256": "a358a6582d669024015b21c033cee8eb98f06c8d73e90eb53ffc5e2112ecc73a",
+      "bytes": 1915
+    },
+    {
+      "path": "/mnt/data/user/agent-state/the-traveler/combined-v3-import-pair-20261009-5e8a9821e59c4368bc6c534f47dea420/test_import_plan.py",
+      "sha256": "0e0279abe136bb8a1d61ca421e029d1272756288889195554bebfc3f6febdea6",
+      "bytes": 3721
+    },
+    {
+      "path": "/mnt/data/user/agent-state/the-traveler/combined-v3-import-pair-20261009-5e8a9821e59c4368bc6c534f47dea420/worldmap-local-gate-0.json",
+      "sha256": "45aca451924926eb1dde8e35089eb9ee6fa2754f4f8bc5166cabd252511f7e33",
+      "bytes": 71
+    },
+    {
+      "path": "/mnt/data/user/agent-state/the-traveler/combined-v3-import-pair-20261009-5e8a9821e59c4368bc6c534f47dea420/worldmap-local-gate-1.json",
+      "sha256": "481e47a13c2b89eca982f144f69c74c6be59dea0bcf1dc3d4da44b8f9c6a3d51",
+      "bytes": 287
+    },
+    {
+      "path": "/mnt/data/user/agent-state/the-traveler/combined-v3-import-pair-20261009-5e8a9821e59c4368bc6c534f47dea420/worldmap-local-gate-2.json",
+      "sha256": "06b014c3b9b1d35b0499be2fd4ba5c0cdfb2b79e776ec5d20949289b9465ecdd",
+      "bytes": 284
+    },
+    {
+      "path": "/mnt/data/user/agent-state/the-traveler/combined-v3-import-pair-20261009-5e8a9821e59c4368bc6c534f47dea420/worldmap-local-gate-3.json",
+      "sha256": "77bbdadab0d414d25a169c40b1cb52155dba5e44062303b1375eb87a2e1d42d3",
+      "bytes": 279
+    },
+    {
+      "path": "/mnt/data/user/agent-state/the-traveler/import-traveler-combined-v3-worldmap-20261009-df5d3f8c98744c1891e2f2902e33276b/import-candidate.py",
+      "sha256": "72130bfea875c720f1937c216e2ff68d421365b0e5dbd610589f937142d1ccd7",
+      "bytes": 8717
+    },
+    {
+      "path": "/mnt/data/user/agent-state/the-traveler/import-traveler-combined-v3-worldmap-20261009-df5d3f8c98744c1891e2f2902e33276b/protected-baseline.json",
+      "sha256": "7eea4801578f6bcf9cb943951f9950261d49287407839596aadae11eceb4568d",
+      "bytes": 867
+    },
+    {
+      "path": "/mnt/data/user/agent-state/the-traveler/import-traveler-combined-v3-worldmap-20261009-df5d3f8c98744c1891e2f2902e33276b/panel_worldmap.candidate.swf",
+      "sha256": "e51669defab0eb5ee56589fae43f746d65d906a76e45665c73a48a000269593c",
+      "bytes": 5224605
+    },
+    {
+      "path": "/mnt/data/user/agent-state/the-traveler/import-traveler-combined-v3-ingamemenu-20261009-29506d6a7c6241c180b6d390bbc92812/import-candidate.py",
+      "sha256": "28468956b3d12ebbebab2048d56334057f33e2d5bae66a3616ac106171f0421a",
+      "bytes": 8737
+    },
+    {
+      "path": "/mnt/data/user/agent-state/the-traveler/import-traveler-combined-v3-ingamemenu-20261009-29506d6a7c6241c180b6d390bbc92812/protected-baseline.json",
+      "sha256": "7eea4801578f6bcf9cb943951f9950261d49287407839596aadae11eceb4568d",
+      "bytes": 867
+    },
+    {
+      "path": "/mnt/data/user/agent-state/the-traveler/import-traveler-combined-v3-ingamemenu-20261009-29506d6a7c6241c180b6d390bbc92812/panel_ingamemenu.candidate.swf",
+      "sha256": "1d5d3089db6e293f49ca3f7c9537298e42f47946d35f8ea5749d55212655e5ca",
+      "bytes": 4038183
+    },
+    {
+      "path": "/tmp/witcher-audit/ffdec/ffdec-cli.jar",
+      "sha256": "2e368522ea8ae2b5644851a5dad3ead4053d978b247af3d4a3b1ae152817592d",
+      "bytes": 1580
+    }
+  ],
+  "checks": {
+    "transportDisabledTestsPassed": 6,
+    "bothImportersExercised": true,
+    "allSourcePackagePinsVerified": 98,
+    "mapGate": {
+      "methods": 409,
+      "instructions": 38068,
+      "failures": 0
+    },
+    "windowGate": {
+      "methods": 15,
+      "instructions": 1743,
+      "failures": 0
+    },
+    "editorGate": {
+      "methods": 2,
+      "instructions": 69,
+      "failures": 0
+    },
+    "menuGate": {
+      "methods": 204,
+      "instructions": 16740,
+      "failures": 0
+    }
+  },
+  "nativeImportExecuted": false,
+  "nativeImportedGFXVerified": false,
+  "cloneInstalled": false,
+  "nativeUIRuntimeVerified": false
+}

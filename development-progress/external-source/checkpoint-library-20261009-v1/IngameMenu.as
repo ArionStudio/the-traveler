@@ -1,0 +1,3440 @@
+package red.game.witcher3.menus.mainmenu
+{
+   import com.gskinner.motion.GTweener;
+   import com.gskinner.motion.easing.Exponential;
+   import flash.display.DisplayObject;
+   import flash.display.MovieClip;
+   import flash.events.Event;
+   import flash.utils.getTimer;
+   import flash.events.GestureEvent;
+   import flash.events.MouseEvent;
+   import flash.events.TimerEvent;
+   import flash.text.TextField;
+   import flash.text.TextFormat;
+   import flash.text.TextFormatAlign;
+   import flash.utils.Timer;
+   import red.core.CoreComponent;
+   import red.core.CoreMenu;
+   import red.core.constants.KeyCode;
+   import red.core.events.GameEvent;
+   import red.core.events.GestureEventEx;
+   import red.game.witcher3.constants.AspectRatio;
+   import red.game.witcher3.constants.EInputDeviceType;
+   import red.game.witcher3.constants.PlatformType;
+   import red.game.witcher3.controls.BaseListItem;
+   import red.game.witcher3.controls.ConditionalCloseButton;
+   import red.game.witcher3.controls.InputFeedbackButton;
+   import red.game.witcher3.controls.W3Background;
+   import red.game.witcher3.controls.W3TextArea;
+   import red.game.witcher3.controls.W3UILoader;
+   import red.game.witcher3.managers.InputManager;
+   import red.game.witcher3.menus.common_menu.ModuleInputFeedback;
+   import red.game.witcher3.menus.modmenu.ModImageLoadHandler;
+   import red.game.witcher3.menus.overlay.CheckboxListPopup;
+   import red.game.witcher3.menus.overlay.ModVerificationPopup;
+   import red.game.witcher3.menus.overlay.W3LicenseAgreementPopup;
+   import red.game.witcher3.modules.SimpleListModule;
+   import red.game.witcher3.utils.CommonUtils;
+   import scaleform.clik.constants.InputValue;
+   import scaleform.clik.constants.NavigationCode;
+   import scaleform.clik.data.DataProvider;
+   import scaleform.clik.events.ButtonEvent;
+   import scaleform.clik.events.InputEvent;
+   import scaleform.clik.events.ListEvent;
+   import scaleform.clik.ui.InputDetails;
+   import scaleform.gfx.MouseEventEx;
+   
+   [SWF(width="1920", height="1080", backgroundColor="#63769c", frameRate="30")]
+   public class IngameMenu extends CoreMenu
+   {
+      
+              // Native menu lists supply rendering, mouse, controller and keyboard input.
+        // No reserved hotkey or load action is introduced by this section.
+        private var mgSerial:int=0;
+        private var mgRead:int=0;
+        private var mgPending:Object=null;
+        private var mgRows:Array=[];
+        private var mgEntry:Object=null;
+        private var mgActive:Boolean=false;
+        private function mgText(key:String):String
+        {return CommonUtils.getLocalization("the_traveler_management_"+key);}
+        private function mgNode(id:String,label:String,children:Array=null):Object
+        {return {id:"traveler.management."+id,label:label,listTitle:label,type:IGMActionType_MenuHolder,tag:0,subElements:children==null?[]:children,travelerManagement:true};}
+        private function mgInit():void
+        {
+            lbInit();
+            dispatchEvent(new GameEvent(GameEvent.REGISTER,"planner.management",[mgReceive]));
+            addEventListener(Event.ENTER_FRAME,mgFrame,false,0,true);
+        }
+        private function mgAppend(nativeEntries:Array):Array
+        {
+            mgCancel();
+            if(nativeEntries==null)return nativeEntries;
+            var rows:Array=nativeEntries.concat();
+            // Reject a duplicate/foreign-owned ID rather than replacing any row.
+            for(var i:int=0;i<rows.length;i++)if(rows[i]!=null && rows[i].id=="traveler.management.home")return rows;
+            mgEntry=mgNode("home",CommonUtils.getLocalization("the_traveler_planner_planner"));
+            rows.push(mgEntry);return rows;
+        }
+        private function mgCancel():void
+        {
+            lbCancel();
+            var token:int=mgPending!=null?mgPending.token:mgRead;
+            mgActive=false;mgPending=null;mgRead=0;mgRows=[];
+            if(token>0)dispatchEvent(new GameEvent(GameEvent.CALL,"OnPlannerManagementCancel",[token]));
+        }
+        private function mgRequest(kind:String,key:String="",value:String=""):void
+        {
+            if(mgPending!=null || mgSerial==2147483647)return;
+            mgSerial++;
+            var token:int=mgSerial;var started:int=getTimer();
+            if(mgSerial!=token || mgPending!=null || started<0)return;
+            mgPending={token:token,kind:kind,key:key,value:value,read:mgRead,view:mgTop(),started:started,sent:false};
+        }
+        private function mgTop():Object
+        {
+            if(previousContainers.length==0)return null;
+            var top:Object=previousContainers[previousContainers.length-1];
+            return top!=null && top.travelerManagement===true?top:null;
+        }
+        private function mgFrame(event:Event):void
+        {
+            if(!mgActive)return;
+            if(mgTop()==null || !visible){mgCancel();return;}
+            var request:Object=mgPending;
+            if(request==null)return;
+            var now:int=getTimer();
+            if(mgPending!==request || !mgActive)return;
+            if(request.view!==mgTop() || now<request.started || now-request.started>5000)
+            {
+                mgPending=null;mgRead=0;
+                dispatchEvent(new GameEvent(GameEvent.CALL,"OnPlannerManagementCancel",[request.token]));
+                if(mgPending==null && mgActive && request.view===mgTop())mgShowMessage("unavailable");
+                return;
+            }
+            if(request.sent===true)return;
+            request.sent=true;
+            if(request.kind=="read")dispatchEvent(new GameEvent(GameEvent.CALL,"OnPlannerManagementRead",[request.token]));
+            else dispatchEvent(new GameEvent(GameEvent.CALL,"OnPlannerManagementApply",[request.token,request.read,request.key,request.value]));
+        }
+        private function mgShowMessage(key:String):void
+        {
+            var row:Object=mgNode("message",mgText(key));row.unavailable=true;
+            var rows:Array=[row];
+            if(key=="unavailable" || key=="apply_failed")
+            {var retry:Object=mgNode("retry",mgText("retry"));retry.retry=true;rows.push(retry);}
+            setListData(new DataProvider(rows));
+        }
+        private function mgOptions(key:String):Array
+        {
+            if(key=="route_detail_view")return ["automatic","overview","detailed"];
+            if(key=="spoiler_knowledge_basis")return ["checkpoint","checkpoint_and_selected_archives"];
+            if(key=="minimap_lookahead_visits")return ["1","2","3","4","5","6","7","8","9","10","11","12","13","14","15","16","17","18","19","20"];
+            if(["map_planner_enabled","minimap_guidance_enabled","cutoff_alerts_enabled","history_tools_enabled","goal_tools_enabled","show_native_quest_direction","spoiler_protection_enabled"].indexOf(key)>=0)return ["false","true"];
+            return [];
+        }
+        private function mgValue(key:String,value:String):String
+        {return key=="minimap_lookahead_visits"?value:mgText("value_"+value);}
+        private function mgSettings():Array
+        {
+            var result:Array=[];
+            for(var i:int=0;i<mgRows.length;i++)
+            {
+                var source:Object=mgRows[i];var options:Array=mgOptions(source.key);
+                if(options.length==0)continue;
+                var choices:Array=[];
+                for(var j:int=0;j<options.length;j++)
+                {
+                    var choice:Object=mgNode("set."+source.key+"."+options[j],(options[j]==source.value?"✓ ":"")+mgValue(source.key,options[j]));
+                    choice.key=source.key;choice.value=options[j];choice.apply=true;choices.push(choice);
+                }
+                result.push(mgNode("field."+source.key,mgText(source.key)+": "+mgValue(source.key,source.value),choices));
+            }
+            return result;
+        }
+        private function mgHome():void
+        {
+            lbEntry=lbNode("home",lbText("library"));
+            var unavailable:Object=lbEntry;
+            var settings:Object=mgNode("shared",mgText("shared_settings"),mgSettings());
+            mgEntry.subElements=[settings,unavailable];
+            setListData(new DataProvider(mgEntry.subElements));
+        }
+        private function mgReceive(data:Object):void
+        {
+            var request:Object=mgPending;
+            if(!mgActive || mgTop()==null || request==null || request.view!==mgTop() || request.sent!==true || data==null)return;
+            // Read foreign envelope properties once, then recheck owned state.
+            var schema:Object=data.schemaVersion;var token:Object=data.requestId;
+            var kind:Object=data.kind;var success:Object=data.success;
+            if(schema!==1 || token!==request.token)return;
+            if(request.kind=="apply")
+            {
+                var prior:Object=data.readRequestId;var key:Object=data.key;var durable:Object=data.durabilityVerified;
+                if(kind!=="apply_shared_preference" || prior!==request.read || key!==request.key || typeof success!="boolean" || durable!==false)return;
+                if(mgPending!==request || !mgActive || request.view!==mgTop())return;
+                mgPending=null;mgRead=0;
+                if(success!==true){mgShowMessage("apply_failed");return;}
+                while(mgTop()!=null && mgTop()!==mgEntry)handleNavigateBack();
+                if(!mgActive || mgPending!=null || mgTop()!==mgEntry)return;
+                mgRequest("read");mgShowMessage("reading");return;
+            }
+            var archives:Object=data.archiveAvailable;var supplied:Object=data.rows;
+            if(kind!=="shared_preferences" || success!==true || archives!==false || !(supplied is Array) || supplied.length!=11)return;
+            var rows:Array=[];var seen:Object={};
+            for(var i:int=0;i<11;i++)
+            {
+                var row:Object=supplied[i];
+                if(row==null)return;
+                var field:Object=row.key;var value:Object=row.value;var stored:Object=row.stored;
+                if(typeof field!="string" || seen[field] || typeof value!="string" || typeof stored!="string" || value.length>128 || stored.length>128)return;
+                if(mgOptions(field).indexOf(value)<0 && field!="world_route_mode")return;
+                seen[field]=true;rows.push({key:field,value:value,stored:stored});
+            }
+            if(supplied.length!=11 || mgPending!==request || !mgActive || request.view!==mgTop())return;
+            mgRows=rows;mgRead=request.token;mgPending=null;mgHome();
+        }
+        private function mgSelect(data:Object):Boolean
+        {
+            if(data==null || data.travelerManagement!==true)return false;
+            if(data.unavailable===true || mgPending!=null)return true;
+            if(data===mgEntry)
+            {
+                storeCurrentMenuState(data,false);mgActive=true;mgRequest("read");mgShowMessage("reading");
+            }
+            else if(data.retry===true)
+            {
+                while(mgTop()!=null && mgTop()!==mgEntry)handleNavigateBack();
+                mgRequest("read");mgShowMessage("reading");
+            }
+            else if(data.apply===true)
+            {
+                if(mgRead<=0 || mgOptions(data.key).indexOf(data.value)<0)return true;
+                mgRequest("apply",data.key,data.value);mgShowMessage("applying");
+            }
+            else
+            {
+                storeCurrentMenuState(data,false);setListData(new DataProvider(data.subElements));
+            }
+            mcInputFeedbackModule.appendButton(ACTION_USE,NavigationCode.GAMEPAD_A,KeyCode.E,"[[panel_button_common_select]]",true);
+            mcInputFeedbackModule.appendButton(ACTION_CLOSE,NavigationCode.GAMEPAD_B,-1,"[[panel_mainmenu_back]]",true);
+            return true;
+        }
+
+        // Native list stack and native text input; no custom shortcut bindings.
+        private var lbSerial:int=0;
+        private var lbPending:Object=null;
+        private var lbRead:int=0;
+        private var lbHead:String="";
+        private var lbRows:Array=[];
+        private var lbDetached:Array=[];
+        private var lbActive:Boolean=false;
+        private var lbEntry:Object=null;
+        private var lbDraft:Object=null;
+        private var lbDetailView:Object=null;
+        private var lbCancels:Array=[];
+        private var lbRender:Object=null;
+        private function lbText(key:String):String
+        {
+            var aliases:Object={runName:"plannerRunName",branchName:"plannerBranchName",title:"plannerCheckpointTitle",note:"plannerCheckpointNote",edit:"plannerMetadataEdit",clear:"plannerMetadataClear",apply:"runSettingsApply",back:"runSettingsCancel"};
+            if(["reading","applying","unavailable","apply_failed","retry"].indexOf(key)>=0)return mgText(key);
+            if(aliases.hasOwnProperty(key))return CommonUtils.getLocalization("the_traveler_planner_"+aliases[key]);
+            return CommonUtils.getLocalization("the_traveler_library_"+key);
+        }
+        private function lbPlain(value:String):String
+        {return value.split("&").join("&amp;").split("<").join("&lt;").split(">").join("&gt;");}
+        private function lbDiagnostic(stage:String,token:int,kind:String,count:int):void
+        {trace("TRAVELER_LIBRARY_UI|stage="+stage+"|request="+token+"|kind="+kind+"|count="+count+"|durability_verified=false|byte_identity_verified=false");}
+        private function lbNode(id:String,label:String,children:Array=null):Object
+        {
+            var node:Object=mgNode("library."+id,lbPlain(label),children);node.travelerLibrary=true;node.libraryRead=lbRead;node.libraryHead=lbHead;return node;
+        }
+        private function lbInit():void
+        {
+            dispatchEvent(new GameEvent(GameEvent.REGISTER,"planner.library",[lbReceive]));
+            addEventListener(Event.ENTER_FRAME,lbFrame,false,0,true);
+        }
+        private function lbTop():Object
+        {
+            if(previousContainers.length==0)return null;
+            var top:Object=previousContainers[previousContainers.length-1];
+            return top!=null && top.travelerLibrary===true?top:null;
+        }
+        private function lbCancel():void
+        {
+            var token:int=lbPending!=null?lbPending.token:lbRead;
+            lbActive=false;lbPending=null;lbRead=0;lbHead="";lbRows=[];lbDetached=[];lbDraft=null;lbDetailView=null;lbRender=null;
+            if(token>0 && lbCancels.length<8)lbCancels.push(token);
+        }
+        private function lbRequest(kind:String,field:String="",filename:String=""):Boolean
+        {
+            if(!lbActive || lbPending!=null || lbSerial==2147483647 || lbTop()==null)return false;
+            if(kind!="read" && (lbRead<=0 || lbHead==""))return false;
+            if((kind=="text" || kind=="apply") && lbDraft==null)return false;
+            var view:Object=lbTop();var read:int=lbRead;var head:String=lbHead;
+            lbSerial++;var token:int=lbSerial;var started:int=getTimer();
+            if(lbSerial!=token || lbPending!=null || !lbActive || view!==lbTop() || started<0)return false;
+            var draft:Object=lbDraft==null?null:lbCopy(lbDraft);
+            lbPending={token:token,kind:kind,field:field,filename:filename,read:read,head:head,view:view,started:started,sent:false,draft:draft};
+            if(kind=="read"){lbRead=0;lbHead="";lbRows=[];lbDetached=[];lbDraft=null;lbDetailView=null;}
+            return true;
+        }
+        private function lbFrame(event:Event):void
+        {
+            var cancels:Array=lbCancels;lbCancels=[];
+            for(var i:int=0;i<cancels.length;i++)dispatchEvent(new GameEvent(GameEvent.CALL,"OnPlannerLibraryCancel",[cancels[i]]));
+            if(!lbActive)return;
+            if(lbTop()==null || !visible){lbCancel();return;}
+            var rendering:Object=lbRender;
+            if(rendering!=null)
+            {
+                lbRender=null;
+                if(rendering.serial!=lbSerial || rendering.view!==lbTop())return;
+                if(rendering.kind=="detail")lbDetail();
+                else
+                {
+                    lbHomeBoundary();
+                    if(lbActive && lbSerial==rendering.serial && lbPending==null && lbTop()===lbEntry){lbRequest("read");lbMessage("reading");}
+                }
+                return;
+            }
+            var request:Object=lbPending;if(request==null)return;
+            var now:int=getTimer();var top:Object=lbTop();
+            if(lbPending!==request || !lbActive)return;
+            if(top!==request.view || now<request.started || now-request.started>30000)
+            {
+                lbPending=null;lbRead=0;lbHead="";lbDraft=null;
+                if(lbCancels.length<8)lbCancels.push(request.token);
+                if(top===request.view)lbMessage("unavailable");return;
+            }
+            if(request.sent===true)return;
+            request.sent=true;
+            lbDiagnostic("dispatch",request.token,request.kind,lbRows.length);
+            if(request.kind=="read")dispatchEvent(new GameEvent(GameEvent.CALL,"OnPlannerLibraryRead",[request.token]));
+            else if(request.kind=="text")dispatchEvent(new GameEvent(GameEvent.CALL,"OnPlannerLibraryEdit",[request.token,request.read,request.head,request.field,request.draft[request.field]]));
+            else if(request.kind=="forget")dispatchEvent(new GameEvent(GameEvent.CALL,"OnPlannerLibraryForget",[request.token,request.read,request.head,request.filename,true]));
+            else dispatchEvent(new GameEvent(GameEvent.CALL,"OnPlannerLibraryApply",[request.token,request.read,request.head,request.draft.index,lbPack(request.draft),request.draft.unassignConfirmed,request.draft.replaceConfirmed]));
+        }
+        private function lbMessage(key:String):void
+        {
+            var notice:Object=lbNode("notice",lbText(key));notice.inert=true;
+            var retry:Object=lbNode("retry",lbText("retry"));retry.libraryAction="read";
+            setListData(new DataProvider([notice,retry]));
+        }
+        private function lbCopy(row:Object):Object
+        {
+            return {index:row.index,filename:row.filename,saveType:row.saveType,slot:row.slot,displayName:row.displayName,associationAssigned:row.associationAssigned,metadataMismatch:row.metadataMismatch,runName:row.runName,branchName:row.branchName,title:row.title,note:row.note,unassignConfirmed:row.unassignConfirmed===true,replaceConfirmed:row.replaceConfirmed===true};
+        }
+        private function lbPack(row:Object):String
+        {
+            var fields:Array=[row.filename,row.saveType,String(row.slot),row.displayName,row.runName,row.branchName,row.title,row.note];var result:String="";
+            for(var i:int=0;i<fields.length;i++)result+=String(fields[i].length)+":"+fields[i];return result;
+        }
+        private function lbSafeString(value:Object,maximum:int):Boolean
+        {return typeof value=="string" && value.length<=maximum;}
+        private function lbValidateRow(source:Object,index:int,detached:Boolean):Object
+        {
+            if(source==null)return null;
+            var filename:Object=source.filename;var run:Object=source.runName;var branch:Object=source.branchName;var title:Object=source.title;var note:Object=source.note;
+            if(!lbSafeString(filename,512) || filename.length==0 || !lbSafeString(run,96) || !lbSafeString(branch,96) || (run=="")!=(branch=="") || !lbSafeString(title,160) || !lbSafeString(note,2048))return null;
+            if(detached)return {filename:filename,runName:run,branchName:branch,title:title,note:note};
+            var ordinal:Object=source.index;var type:Object=source.saveType;var slot:Object=source.slot;var display:Object=source.displayName;var assigned:Object=source.associationAssigned;var mismatch:Object=source.metadataMismatch;
+            if(ordinal!==index || !lbSafeString(type,32) || type.length==0 || !(slot is Number) || slot!=Math.floor(slot) || slot<-2147483648 || slot>2147483647 || !lbSafeString(display,512) || typeof assigned!="boolean" || typeof mismatch!="boolean" || assigned!==(run!="") || (mismatch===true && (run!="" || title!="" || note!="")))return null;
+            return {index:index,filename:filename,saveType:type,slot:slot,displayName:display,associationAssigned:assigned,metadataMismatch:mismatch,runName:run,branchName:branch,title:title,note:note,unassignConfirmed:false,replaceConfirmed:false};
+        }
+        private function lbReceive(data:Object):void
+        {
+            var request:Object=lbPending;
+            if(!lbActive || request==null || request.sent!==true || request.view!==lbTop() || data==null)return;
+            var schema:Object=data.schemaVersion;var token:Object=data.requestId;var kind:Object=data.kind;var success:Object=data.success;var applied:Object=data.applied;
+            var durable:Object=data.durabilityVerified;var bytes:Object=data.byteIdentityVerified;var history:Object=data.historyAvailable;var reason:Object=data.reason;
+            if(schema!==1 || token!==request.token || kind!==request.kind || typeof success!="boolean" || typeof applied!="boolean" || durable!==false || bytes!==false || history!==false || !lbSafeString(reason,128))return;
+            if(request.kind!="read")
+            {
+                var prior:Object=data.readRequestId;if(prior!==request.read)return;
+            }
+            if(request.kind=="text")
+            {
+                var textHead:Object=data.head;var field:Object=data.field;var text:Object=data.text;var maximum:int=field=="note"?2048:field=="title"?160:96;
+                if(textHead!==request.head || field!==request.field || !lbSafeString(text,maximum) || applied!==false)return;
+                if(lbPending!==request || !lbActive || request.view!==lbTop())return;
+                lbPending=null;
+                if(success===true && lbDraft!=null)lbDraft[field]=text;
+                else if(reason!="input_cancelled"){lbRead=0;lbHead="";lbDraft=null;lbMessage("unavailable");return;}
+                lbDiagnostic(success===true?"accepted":"rejected",request.token,"text",lbRows.length);lbRender={kind:"detail",serial:lbSerial,view:request.view};return;
+            }
+            if(request.kind!="read")
+            {
+                if(lbPending!==request || !lbActive || request.view!==lbTop())return;
+                lbPending=null;lbRead=0;lbHead="";lbDraft=null;
+                // A failed/uncertain mutation needs an explicit fresh read. It
+                // never replays the write or restores an old draft silently.
+                if(success!==true || applied!==true){lbDiagnostic("uncertain",request.token,request.kind,0);lbMessage("apply_failed");return;}
+                lbDiagnostic("accepted",request.token,request.kind,0);
+                lbRender={kind:"reread",serial:lbSerial,view:request.view};return;
+            }
+            if(applied!==false)return;
+            if(success!==true)
+            {
+                if(lbPending!==request || !lbActive || request.view!==lbTop())return;
+                lbPending=null;lbRead=0;lbHead="";lbDiagnostic("rejected",request.token,"read",0);lbMessage("unavailable");return;
+            }
+            var head:Object=data.head;var revision:Object=data.revision;var supplied:Object=data.rows;var detached:Object=data.detached;
+            if(!lbSafeString(head,40) || !/^1:[01]:(0|[1-9][0-9]*):(0|[1-9][0-9]*)$/.test(head) || !(revision is Number) || revision!=Math.floor(revision) || revision<0 || revision>2147483647 || String(head.split(":")[2])!==String(revision) || Number(head.split(":")[3])>64 || !(supplied is Array) || supplied.length>512 || !(detached is Array) || detached.length>64)return;
+            var rows:Array=[];var lost:Array=[];var seen:Object={};var length:int=supplied.length;var lostLength:int=detached.length;var total:int=0;
+            for(var i:int=0;i<length;i++)
+            {
+                var row:Object=lbValidateRow(supplied[i],i,false);if(row==null || seen["$"+row.filename])return;
+                seen["$"+row.filename]=true;total+=row.filename.length+row.displayName.length+row.runName.length+row.branchName.length+row.title.length+row.note.length;if(total>262144)return;rows.push(row);
+            }
+            seen={};
+            for(i=0;i<lostLength;i++)
+            {
+                row=lbValidateRow(detached[i],i,true);if(row==null || seen["$"+row.filename])return;seen["$"+row.filename]=true;
+                total+=row.filename.length+row.runName.length+row.branchName.length+row.title.length+row.note.length;if(total>262144)return;lost.push(row);
+            }
+            if(supplied.length!=length || detached.length!=lostLength || lbPending!==request || !lbActive || request.view!==lbTop())return;
+            lbRows=rows;lbDetached=lost;lbRead=request.token;lbHead=head;lbPending=null;lbDiagnostic("accepted",request.token,"read",rows.length);lbHome();
+        }
+        private function lbHomeBoundary():void
+        {var serial:int=lbSerial;for(var depth:int=0;depth<16 && lbTop()!=null && lbTop()!==lbEntry;depth++){handleNavigateBack();if(!lbActive || lbSerial!=serial || lbPending!=null)return;}}
+        private function lbHome():void
+        {
+            var result:Array=[];var groups:Array=[];var unassigned:Array=[];
+            for(var i:int=0;i<lbRows.length;i++)
+            {
+                var row:Object=lbRows[i];var node:Object=lbNode("save."+i,row.title!=""?row.title:row.displayName!=""?row.displayName:row.filename);node.libraryRow=row;
+                if(!row.associationAssigned){unassigned.push(node);continue;}
+                var run:Object=null;
+                for(var j:int=0;j<groups.length;j++)if(groups[j].runName===row.runName)run=groups[j];
+                if(run==null){run=lbNode("run."+groups.length,row.runName,[]);run.runName=row.runName;groups.push(run);}
+                var branch:Object=null;
+                for(j=0;j<run.subElements.length;j++)if(run.subElements[j].branchName===row.branchName)branch=run.subElements[j];
+                if(branch==null){branch=lbNode("branch."+run.subElements.length,row.branchName,[]);branch.branchName=row.branchName;run.subElements.push(branch);}
+                branch.subElements.push(node);
+            }
+            result=groups.concat();result.push(lbNode("unassigned",lbText("unassigned"),unassigned));
+            if(lbDetached.length>0)
+            {
+                var lost:Array=[];
+                for(i=0;i<lbDetached.length;i++){var old:Object=lbDetached[i];node=lbNode("detached."+i,old.title!=""?old.title:old.filename);node.libraryDetached=old;lost.push(node);}
+                result.push(lbNode("detached",lbText("detached"),lost));
+            }
+            if(lbRows.length==0){node=lbNode("empty",lbText("empty"));node.inert=true;result.push(node);}
+            node=lbNode("grouping",lbText("explicit_grouping"));node.inert=true;result.push(node);
+            var load:Object=lbNativeLoadEntry();if(load!=null){node=lbNode("load",lbText("open_load"));node.libraryLoad=load;result.push(node);}
+            setListData(new DataProvider(result));
+        }
+        private function lbNativeLoadEntry():Object
+        {
+            if(rootData==null)return null;
+            var count:int=rootData.length;if(count>512)return null;
+            for(var i:int=0;i<count;i++)if(rootData[i]!=null && rootData[i].type==IGMActionType_Load)return rootData[i];return null;
+        }
+        private function lbDetail():void
+        {
+            if(lbDraft==null || lbDetailView==null)return;
+            var serial:int=lbSerial;var draft:Object=lbDraft;
+            for(var depth:int=0;depth<16 && lbTop()!=null && lbTop()!==lbDetailView;depth++){handleNavigateBack();if(!lbActive || lbSerial!=serial || lbDraft!==draft || lbPending!=null)return;}
+            if(lbTop()!==lbDetailView)return;
+            var result:Array=[];var fields:Array=["runName","branchName","title","note"];
+            for(var i:int=0;i<fields.length;i++)
+            {
+                var field:String=fields[i];var value:String=lbDraft[field];var children:Array=[];
+                if(field=="note")for(var j:int=0;j<value.length;j+=120){var part:Object=lbNode("note."+j,value.substr(j,120));part.inert=true;children.push(part);}
+                var edit:Object=lbNode("edit."+field,lbText("edit"));edit.libraryAction="text";edit.libraryField=field;children.push(edit);
+                var clear:Object=lbNode("clear."+field,lbText("clear"));clear.libraryAction="clear";clear.libraryField=field;children.push(clear);
+                result.push(lbNode("field."+field,lbText(field)+": "+(value.length>80?value.substr(0,80)+"…":value),children));
+            }
+            var apply:Object=lbNode("apply",lbText("apply"));apply.libraryAction="apply";result.push(apply);
+            if(lbDraft.metadataMismatch && !lbDraft.replaceConfirmed){var replace:Object=lbNode("replace",lbText("confirm_replace"));replace.libraryAction="confirm_replace";result.push(replace);}
+            var forget:Object=lbNode("forget",lbText("forget"));var confirm:Object=lbNode("confirm_forget",lbText("confirm_forget"));confirm.libraryAction="forget";confirm.libraryFilename=lbDraft.filename;forget.subElements=[confirm];result.push(forget);
+            var message:Object=lbNode("history",lbText("history_unavailable"));message.inert=true;result.push(message);
+            setListData(new DataProvider(result));
+        }
+        private function lbSelect(data:Object):Boolean
+        {
+            if(data==null || data.travelerLibrary!==true)return false;
+            if(data.inert===true || lbPending!=null)return true;
+            if(data!==lbEntry && data.libraryAction!=="read" && (data.libraryRead!==lbRead || data.libraryHead!==lbHead))return true;
+            if(data===lbEntry)
+            {storeCurrentMenuState(data,false);lbActive=true;lbRequest("read");lbMessage("reading");}
+            else if(data.libraryRow!=null)
+            {if(lbRead<=0 || lbRows[data.libraryRow.index]!==data.libraryRow)return true;lbDraft=lbCopy(data.libraryRow);storeCurrentMenuState(data,false);lbDetailView=data;lbDetail();}
+            else if(data.libraryDetached!=null)
+            {
+                var old:Object=data.libraryDetached;if(lbDetached.indexOf(old)<0 || lbRead<=0)return true;var rows:Array=[];
+                var note:Object=lbNode("lost.note",old.note);note.inert=true;rows.push(note);
+                var confirm:Object=lbNode("lost.forget",lbText("confirm_forget"));confirm.libraryAction="forget";confirm.libraryFilename=old.filename;rows.push(confirm);
+                storeCurrentMenuState(data,false);setListData(new DataProvider(rows));
+            }
+            else if(data.libraryLoad!=null)
+            {var load:Object=data.libraryLoad;lbCancel();mgCancel();handleEntrySelected(load);}
+            else if(data.libraryAction=="read")
+            {lbHomeBoundary();lbRequest("read");lbMessage("reading");}
+            else if(data.libraryAction=="text")
+            {if(lbRequest("text",data.libraryField))lbMessage("editing");}
+            else if(data.libraryAction=="clear")
+            {if(lbRead>0 && lbDraft!=null && ["runName","branchName","title","note"].indexOf(data.libraryField)>=0){lbDraft[data.libraryField]="";lbDetail();}}
+            else if(data.libraryAction=="confirm_replace")
+            {if(lbDraft!=null && lbRead>0){lbDraft.replaceConfirmed=true;lbDetail();}}
+            else if(data.libraryAction=="confirm_unassign")
+            {if(lbDraft!=null && lbRead>0){lbDraft.unassignConfirmed=true;if(lbRequest("apply"))lbMessage("applying");}}
+            else if(data.libraryAction=="apply")
+            {
+                if(lbDraft==null || lbRead<=0 || lbDraft.saveType=="native_unknown" || (lbDraft.runName=="")!=(lbDraft.branchName==""))return true;
+                if(lbDraft.metadataMismatch && !lbDraft.replaceConfirmed)return true;
+                if(lbDraft.associationAssigned && lbDraft.runName=="" && !lbDraft.unassignConfirmed)
+                {var accept:Object=lbNode("confirm_unassign",lbText("confirm_unassign"));accept.libraryAction="confirm_unassign";setListData(new DataProvider([accept]));}
+                else if(lbRequest("apply"))lbMessage("applying");
+            }
+            else if(data.libraryAction=="forget")
+            {if(lbRequest("forget","",data.libraryFilename))lbMessage("applying");}
+            else {storeCurrentMenuState(data,false);setListData(new DataProvider(data.subElements));}
+            return true;
+        }
+
+public static const IGMActionType_CommonMenu:uint = 0;
+      
+      public static const IGMActionType_Close:uint = 1;
+      
+      public static const IGMActionType_MenuHolder:uint = 2;
+      
+      public static const IGMActionType_MenuLastHolder:uint = 3;
+      
+      public static const IGMActionType_Load:uint = 4;
+      
+      public static const IGMActionType_Save:uint = 5;
+      
+      public static const IGMActionType_Quit:uint = 6;
+      
+      public static const IGMActionType_Preset:uint = 7;
+      
+      public static const IGMActionType_Toggle:uint = 8;
+      
+      public static const IGMActionType_List:uint = 9;
+      
+      public static const IGMActionType_Slider:uint = 10;
+      
+      public static const IGMActionType_LoadLastSave:uint = 11;
+      
+      public static const IGMActionType_Tutorials:uint = 12;
+      
+      public static const IGMActionType_Credits:uint = 13;
+      
+      public static const IGMActionType_Help:uint = 14;
+      
+      public static const IGMActionType_Controls:uint = 15;
+      
+      public static const IGMActionType_ControllerHelp:uint = 16;
+      
+      public static const IGMActionType_NewGame:uint = 17;
+      
+      public static const IGMActionType_CloseGame:uint = 18;
+      
+      public static const IGMActionType_UIRescale:uint = 19;
+      
+      public static const IGMActionType_Gamma:uint = 20;
+      
+      public static const IGMActionType_DbgStartQuest:uint = 21;
+      
+      public static const IGMActionType_Gwint:uint = 22;
+      
+      public static const IGMActionType_ImportSave:uint = 23;
+      
+      public static const IGMActionType_KeyBinds:uint = 24;
+      
+      public static const IGMActionType_Back:uint = 25;
+      
+      public static const IGMActionType_NewGamePlus:uint = 26;
+      
+      public static const IGMActionType_InstalledDLC:uint = 27;
+      
+      public static const IGMActionType_Button:uint = 28;
+      
+      public static const IGMActionType_ToggleRender:uint = 29;
+      
+      public static const IGMActionType_ListWithCondition:uint = 32;
+      
+      public static const IGMActionType_Stepper:uint = 33;
+      
+      public static const IGMActionType_ToggleStepper:uint = 34;
+      
+      public static const IGMActionType_Separator:uint = 35;
+      
+      public static const IGMActionType_SubtleSeparator:uint = 36;
+      
+      public static const IGMActionType_PurchaseEP3:uint = 43;
+      
+      public static const IGMActionType_NewGameLY:uint = 50;
+      
+      public static const IGMActionType_Options:uint = 100;
+      
+      private static const ACTION_CLOSE:uint = 0;
+      
+      private static const ACTION_SCROLL:uint = 1;
+      
+      private static const ACTION_USE:uint = 2;
+      
+      private static const ACTION_Y:uint = 3;
+      
+      private static const ACTION_X:uint = 4;
+      
+      private static const ACTION_APPLY_PRESET:uint = 5;
+      
+      private static const ACTION_DOWNLOAD:uint = 66;
+      
+      public static const CST_CLOUD:* = 30;
+      
+      public static const OnOptionPanelClosed:String = "OnOptionPanelClosed";
+      
+      public static var _DLSSIsSupported:Boolean = true;
+      
+      public static var _RTEnabled:Boolean = true;
+      
+      public static var AAModeIntTag:uint = 0;
+      
+      public static var Virtual_SSAOSolutionIntTag:uint = 0;
+      
+      internal static const BALLAD_TOOLTIP_TEXT_MARGIN:Number = 12;
+      
+      internal static const BALLAD_TOOLTIP_FRAME_EXTRA:Number = 6;
+      
+      private var importME:IngameMenuEntry;
+      
+      public var mcInputFeedbackModule:ModuleInputFeedback;
+      
+      public var mcCloseBtn:ConditionalCloseButton;
+      
+      public var menuListModule:SimpleListModule;
+      
+      public var mcCustomDialogEp1:MovieClip;
+      
+      public var mcCustomDialogEp2:MovieClip;
+      
+      public var mcCustomDialogGOTY:MovieClip;
+      
+      public var mcCustomDialogGOTY_NGE:MovieClip;
+      
+      public var mcCustomDialogGalaxySignIn:MovieClip;
+      
+      public var mcCustomDialogMod:MovieClip;
+      
+      public var mcCustomDialogMarketing:CheckboxListPopup;
+      
+      public var mcCustomDialogLicenseAgreement:W3LicenseAgreementPopup;
+      
+      public var mcCustomDialogReminder:MovieClip;
+      
+      public var mcTermsOfUseDialog:MovieClip;
+      
+      public var mcErrorDialog:MovieClip;
+      
+      public var mcCloudSavesModalDialog:MovieClip;
+      
+      public var mcGammaModule:GammaSettingModule;
+      
+      public var mcHelpModule:StaticOptionModule;
+      
+      public var mcUIRescaleModule:UIRescaleModule;
+      
+      public var mcGameMappingModule:GamepadMappingModule;
+      
+      public var mcOptionListModule:OptionListModule;
+      
+      public var mcSaveSlotListModule:SaveSlotListModule;
+      
+      public var mcKeyBindModule:KeyBindsOptionModule;
+      
+      public var mcInstalledDLCModule:InstalledDLCModule;
+      
+      public var mcLoadIndicator:MovieClip;
+      
+      public var mcModdedTooltip:TooltipModded;
+      
+      public var _lastRequestedUrl:String;
+      
+      public var mcBlackBackground:W3Background;
+      
+      public var mcInputBackground:MovieClip;
+      
+      public var txtUserName:TextField;
+      
+      public var txtVersion:TextField;
+      
+      public var txtFrameRateMode:TextField;
+      
+      public var mcCloudSaveButton:InputFeedbackButton;
+      
+      public var brCloudSaveBorder:DisplayObject;
+      
+      public var isCloudUserSignedIn:Boolean = false;
+      
+      public var mcAnchor_MODULE_Tooltip:MovieClip;
+      
+      public var previousEntries:Vector.<DataProvider>;
+      
+      public var previousContainers:Vector.<Object>;
+      
+      public var previousSelections:Vector.<int>;
+      
+      public var rootData:Array;
+      
+      private var _isMainMenu:Boolean = false;
+      
+      private var _ignoreInput:Boolean = false;
+      
+      public var _hardwareCursorOn:Boolean = false;
+      
+      public var _telemetryConsent:Boolean = false;
+      
+      public var _consentPopupWasShown:Boolean = false;
+      
+      public var _waitingQRCodePicture:Boolean = false;
+      
+      public var _hidNavButtUse:Boolean = false;
+      
+      public var _hidNavButtStick:Boolean = false;
+      
+      public var _hidNavButtProfile:Boolean = false;
+      
+      private var _hideAnimationPlaying:Boolean = false;
+      
+      private var _platform:int = 0;
+      
+      private var _isPlatformXBox:Boolean = false;
+      
+      private var _isPlatformPlayStation:Boolean = false;
+      
+      private var _panelMode:Boolean = false;
+      
+      private var _inPanel:Boolean = false;
+      
+      private var popupQueue:Array = [];
+      
+      private var _reminderIsPlatformPC:Boolean;
+      
+      public var switchFeaturesPopUp:SwitchFeaturesPopUp;
+      
+      public var mcSwitchHoldMode:W3TextArea;
+      
+      public var mcMyRewardsPanel:MyRewardsPanel;
+      
+      public var mcAccountButtonPanel:AccountButtonPanel;
+      
+      public var mcUserNamePanel:MainMenuUserNamePanel;
+      
+      internal var cachedBalladTooltipVis:Boolean = false;
+      
+      internal var cachedBalladTooltipText:String = "";
+      
+      private var _currentDialogIndex:int = -1;
+      
+      private var _queuedDialogIndices:Vector.<int> = new Vector.<int>();
+      
+      private var _currentDialogTimer:Timer;
+      
+      private var _fontLoadTimer:Timer;
+      
+      private var _fontLoadDelay:Number = 1000;
+      
+      protected var _lastSetShowPresetInputFeedback:Boolean = false;
+      
+      private var logoLoadHandler:ModImageLoadHandler;
+      
+      public function IngameMenu()
+      {
+         addFrameScript(0,this.frame1);
+         super();
+         this.previousEntries = new Vector.<DataProvider>();
+         this.previousContainers = new Vector.<Object>();
+         this.previousSelections = new Vector.<int>();
+         upToCloseEnabled = false;
+         this.mcInputFeedbackModule.clickable = false;
+         this.mcInputFeedbackModule.showBackground = true;
+         this.mcInputBackground = this.mcInputFeedbackModule["mcInputBackground"] as MovieClip;
+         stage.addEventListener(MouseEvent.CLICK,this.onStageClicked,false,1,true);
+         stage.addEventListener(GestureEvent.GESTURE_TWO_FINGER_TAP,this.handleGestureTwoFingerTap,false,0,true);
+         this.mcBlackBackground.visibilityChangeCallback = this.onBackgroundVisibilityChanged;
+         this.__setProp_mcCloudSaveButton_Scene1_mcCloudSaveButton_0();
+         this.__setProp_mcCloseBtn_Scene1_mcCloseBtn_0();
+      }
+      
+      public function set inPanel(param1:Boolean) : void
+      {
+         this._inPanel = param1;
+         if(this.mcAccountButtonPanel)
+         {
+            this.mcAccountButtonPanel.visible = this._isMainMenu && !this._inPanel;
+         }
+         if(this.mcUserNamePanel)
+         {
+            this.mcUserNamePanel.setIsInPanel(this._inPanel);
+         }
+         if(this.menuListModule)
+         {
+            this.menuListModule.lockSelection = this._inPanel;
+         }
+         if(this.mcCloseBtn)
+         {
+            this.mcCloseBtn.visible = this._inPanel;
+         }
+      }
+      
+      public function get inPanel() : Boolean
+      {
+         return this._inPanel;
+      }
+      
+      public function handleGestureTwoFingerTap(param1:GestureEvent) : void
+      {
+         if(!this.handleNavigateBack())
+         {
+            if(!this._isMainMenu)
+            {
+               this.hideAnimation();
+            }
+         }
+      }
+      
+      public function onBackgroundVisibilityChanged(param1:Boolean) : void
+      {
+         this.mcInputFeedbackModule.showBackground = !param1;
+      }
+      
+      public function setGogCloudState(param1:Object) : *
+      {
+         this.isCloudUserSignedIn = param1.isUserSignedIn;
+      }
+      
+      public function SetCloudSaveVisibility(param1:Boolean) : void
+      {
+         if(this.brCloudSaveBorder)
+         {
+            this.brCloudSaveBorder.visible = false;
+         }
+         if(this.mcCloudSaveButton)
+         {
+            this.mcCloudSaveButton.visible = false;
+            this.mcCloudSaveButton.clickable = false;
+            this.mcCloudSaveButton.label = "[[ui_gog_cloud_saves_sign_in]]";
+            this.mcCloudSaveButton.setDataFromStage(NavigationCode.GAMEPAD_L2,KeyCode.NUMBER_1);
+            this.mcCloudSaveButton.validateNow();
+         }
+         if(param1)
+         {
+            this.mcInputFeedbackModule.appendButton(ACTION_APPLY_PRESET,NavigationCode.GAMEPAD_L2,KeyCode.C,"[[ui_gog_cloud_saves_title]]",true);
+         }
+         else
+         {
+            this.mcInputFeedbackModule.removeButton(ACTION_APPLY_PRESET,true);
+         }
+      }
+      
+      override protected function configUI() : void
+      {
+         var _loc1_:MovieClip = null;
+         super.configUI();
+            mgInit();
+         this.inPanel = false;
+         _contextMgr.defaultAnchor = this.mcAnchor_MODULE_Tooltip;
+         _contextMgr.addGridEventsTooltipHolder(stage);
+         if(this.txtUserName)
+         {
+            this.txtUserName.text = "";
+         }
+         if(this.txtVersion)
+         {
+            this.txtVersion.text = "";
+         }
+         this.SetCloudSaveVisibility(false);
+         if(this.mcCustomDialogEp1)
+         {
+            this.closeCustomDialog(1,false);
+         }
+         if(this.mcCustomDialogEp2)
+         {
+            this.closeCustomDialog(2,false);
+         }
+         if(this.mcCustomDialogGOTY)
+         {
+            this.closeCustomDialog(3,false);
+         }
+         if(this.mcCustomDialogMod)
+         {
+            this.mcCustomDialogMod.visible = false;
+         }
+         if(this.mcCustomDialogMarketing)
+         {
+            this.mcCustomDialogMarketing.visible = false;
+         }
+         if(this.mcCustomDialogLicenseAgreement)
+         {
+            this.mcCustomDialogLicenseAgreement.visible = false;
+         }
+         if(this.mcCustomDialogReminder)
+         {
+            this.mcCustomDialogReminder.visible = false;
+         }
+         if(this.mcCustomDialogGOTY)
+         {
+            this.mcCustomDialogGOTY.visible = false;
+         }
+         if(this.mcCustomDialogGOTY_NGE)
+         {
+            this.mcCustomDialogGOTY_NGE.visible = false;
+         }
+         this.closeGalaxySignInDialog();
+         if(this.mcErrorDialog)
+         {
+            this.mcErrorDialog.visible = false;
+         }
+         if(this.mcCloudSavesModalDialog)
+         {
+            this.mcCloudSavesModalDialog.visible = false;
+         }
+         if(this.mcTermsOfUseDialog)
+         {
+            this.mcTermsOfUseDialog.visible = false;
+         }
+         if(this.mcMyRewardsPanel)
+         {
+            this.mcMyRewardsPanel.visible = false;
+         }
+         this._lastRequestedUrl = "Requested. Please wait";
+         focused = 1;
+         if(this.mcBlackBackground)
+         {
+            this.mcBlackBackground.forceHide();
+         }
+         if(this.menuListModule)
+         {
+            this.menuListModule.focusable = false;
+            this.menuListModule.titleText = "";
+            _loc1_ = this.menuListModule.getChildByName("MenuContinue") as MovieClip;
+            if(_loc1_)
+            {
+               _loc1_.visible = false;
+            }
+         }
+         if(this.txtFrameRateMode)
+         {
+            this.txtFrameRateMode.visible = false;
+         }
+         if(this.mcCloseBtn)
+         {
+            this.mcCloseBtn.addEventListener(ButtonEvent.PRESS,this.handleClosePressed,false,0,true);
+            this.mcCloseBtn.showOnSwitch2Mouser = true;
+         }
+         if(this.mcGammaModule)
+         {
+            this.mcGammaModule.addEventListener(OnOptionPanelClosed,this.handlePanelClosed,false,0,true);
+         }
+         if(this.mcKeyBindModule)
+         {
+            this.mcKeyBindModule.addEventListener(OnOptionPanelClosed,this.handlePanelClosed,false,0,true);
+         }
+         if(this.mcInstalledDLCModule)
+         {
+            this.mcInstalledDLCModule.addEventListener(OnOptionPanelClosed,this.handlePanelClosed,false,0,true);
+         }
+         if(this.mcHelpModule)
+         {
+            this.mcHelpModule.addEventListener(OnOptionPanelClosed,this.handlePanelClosed,false,0,true);
+         }
+         if(this.mcUIRescaleModule)
+         {
+            this.mcUIRescaleModule.addEventListener(OnOptionPanelClosed,this.handlePanelClosed,false,0,true);
+         }
+         if(this.mcGameMappingModule)
+         {
+            this.mcGameMappingModule.addEventListener(OnOptionPanelClosed,this.handlePanelClosed,false,0,true);
+         }
+         if(this.mcOptionListModule)
+         {
+            this.mcOptionListModule.addEventListener(OnOptionPanelClosed,this.handlePanelClosed,false,0,true);
+         }
+         if(this.mcSaveSlotListModule)
+         {
+            this.mcSaveSlotListModule.addEventListener(OnOptionPanelClosed,this.handlePanelClosed,false,0,true);
+            this.mcSaveSlotListModule.mcScrollingList.addEventListener(ListEvent.INDEX_CHANGE,this.onSaveSlotSelected,false,0,true);
+         }
+         if(this.mcLoadIndicator)
+         {
+            this.mcLoadIndicator.visible = false;
+         }
+         if(this.mcSwitchHoldMode)
+         {
+            this.mcSwitchHoldMode.visible = false;
+         }
+         if(this.mcAccountButtonPanel)
+         {
+            this.mcAccountButtonPanel.addEventListener(MouseEvent.CLICK,this.handleAccountButtonClickOrTap,false,0,true);
+            this.mcAccountButtonPanel.addEventListener(GestureEventEx.GESTURE_TAP,this.handleAccountButtonClickOrTap,false,0,true);
+         }
+         dispatchEvent(new GameEvent(GameEvent.REGISTER,"ingamemenu.entries",[this.handleEntriesSet]));
+         dispatchEvent(new GameEvent(GameEvent.REGISTER,"ingamemenu.addloading",[this.handleAddLoadingOption]));
+         dispatchEvent(new GameEvent(GameEvent.REGISTER,"ingamemenu.gamepad.mappings",[this.handleGamepadInfoRecieved]));
+         dispatchEvent(new GameEvent(GameEvent.REGISTER,"ingamemenu.loadSlots",[this.handleRecievedLoadSlots]));
+         dispatchEvent(new GameEvent(GameEvent.REGISTER,"ingamemenu.saveSlots",[this.handleRecievedSaveSlots]));
+         dispatchEvent(new GameEvent(GameEvent.REGISTER,"ingamemenu.importSlots",[this.handleReceivedImportSlots]));
+         dispatchEvent(new GameEvent(GameEvent.REGISTER,"ingamemenu.newGamePlusSlots",[this.handleReceivedNewGamePlusSlots]));
+         dispatchEvent(new GameEvent(GameEvent.REGISTER,"ingamemenu.uirescale",[this.handleSetUIRescale]));
+         dispatchEvent(new GameEvent(GameEvent.REGISTER,"ingamemenu.options.entries",[this.handleOptionsSet]));
+         dispatchEvent(new GameEvent(GameEvent.REGISTER,"ingamemenu.optionPresetChange",[this.handleOptionPresetChanged]));
+         dispatchEvent(new GameEvent(GameEvent.REGISTER,"ingamemenu.keybindValues",[this.handleKeybindValuesSet]));
+         dispatchEvent(new GameEvent(GameEvent.REGISTER,"ingamemenu.installedDLCs",[this.handleInstalledDLCsSet]));
+         dispatchEvent(new GameEvent(GameEvent.REGISTER,"ingamemenu.bigMessage1",[this.prepareBigMessageEp1]));
+         dispatchEvent(new GameEvent(GameEvent.REGISTER,"ingamemenu.bigMessage2",[this.prepareBigMessageEp2]));
+         dispatchEvent(new GameEvent(GameEvent.REGISTER,"ingamemenu.bigMessage3",[this.prepareBigMessageGOTY]));
+         dispatchEvent(new GameEvent(GameEvent.REGISTER,"ingamemenu.bigMessage4",[this.prepareBigMessageGalaxySignIn]));
+         dispatchEvent(new GameEvent(GameEvent.REGISTER,"ingamemenu.bigMessageMod",[this.prepareBigMessageMod]));
+         dispatchEvent(new GameEvent(GameEvent.REGISTER,"ingamemenu.MarketingWindow",[this.setMarketingWindow]));
+         dispatchEvent(new GameEvent(GameEvent.REGISTER,"ingamemenu.LicenseAgreementWindow",[this.setLicenseAgreementWindow]));
+         dispatchEvent(new GameEvent(GameEvent.REGISTER,"ingamemenu.ReminderWindow",[this.setRedReminderWindow]));
+         dispatchEvent(new GameEvent(GameEvent.REGISTER,"ingamemenu.framerateModeTooltip",[this.handleSetFramrateModeTooltip]));
+         dispatchEvent(new GameEvent(GameEvent.REGISTER,"ingamemenu.ErrorHandleWindow",[this.setErrorHandlingWindow]));
+         dispatchEvent(new GameEvent(GameEvent.REGISTER,"ingamemenu.AccountsTermsOfUseWindow",[this.setTermsOfUseWindow]));
+         dispatchEvent(new GameEvent(GameEvent.REGISTER,"ingamemenu.gogCloudState",[this.setGogCloudState]));
+         dispatchEvent(new GameEvent(GameEvent.REGISTER,"ingamemenu.myrewardspanel",[this.showMyRewardsPanel]));
+         dispatchEvent(new GameEvent(GameEvent.CALL,"OnConfigUI"));
+         this.mcInputFeedbackModule.appendButton(ACTION_USE,NavigationCode.GAMEPAD_A,KeyCode.E,"[[panel_button_common_select]]",false);
+         this.mcInputFeedbackModule.appendButton(ACTION_SCROLL,NavigationCode.GAMEPAD_L3,-1,"[[panel_button_common_navigation]]",true);
+         dispatchEvent(new GameEvent(GameEvent.REGISTER,"ingamemenu.switchPopUp",[this.prepareSwtichPopUp]));
+         dispatchEvent(new GameEvent(GameEvent.REGISTER,"panel.switch.setup",[this.callSwitchFeatureFillData]));
+      }
+      
+      public function callSwitchFeatureFillData(param1:Array) : void
+      {
+         this.switchFeaturesPopUp.fillDataSwitchFeatureTabs(param1);
+      }
+      
+      override public function setPlatform(param1:uint) : void
+      {
+         var _loc2_:PatchNotesPopup = null;
+         super.setPlatform(param1);
+         this._platform = param1;
+         this._isPlatformXBox = _inputMgr.isXboxPlatform();
+         this._isPlatformPlayStation = _inputMgr.isPsPlatform();
+         if(this._isMainMenu && this._platform == PlatformType.PLATFORM_XBOX1)
+         {
+            this.mcInputFeedbackModule.appendButton(ACTION_Y,NavigationCode.GAMEPAD_Y,-1,"[[panel_button_common_choose_profile]]",true);
+         }
+         _loc2_ = this.mcCustomDialogGOTY_NGE.getChildByName("content") as PatchNotesPopup;
+         _loc2_.SetupData_41();
+      }
+      
+      public function setIgnoreInput(param1:Boolean) : void
+      {
+         this._ignoreInput = param1;
+      }
+      
+      public function setHardwareCursorOn(param1:Boolean) : void
+      {
+         this._hardwareCursorOn = param1;
+      }
+      
+      private function addToPopupQueue(param1:MovieClip) : void
+      {
+         if(this.popupQueue.length == 0)
+         {
+            this.popupQueue.push(param1);
+            param1.visible = true;
+         }
+         else
+         {
+            this.popupQueue.push(param1);
+            param1.visible = false;
+         }
+      }
+      
+      private function showNextPopup() : void
+      {
+         if(this.popupQueue.length > 0)
+         {
+            this.popupQueue.splice(0,1);
+            if(this.popupQueue.length > 0)
+            {
+               this.popupQueue[0].visible = true;
+            }
+         }
+      }
+      
+      private function getCustomDialogByIndex(param1:int) : MovieClip
+      {
+         switch(param1)
+         {
+            case 1:
+            case 2:
+               return getChildByName("mcCustomDialogEp" + param1) as MovieClip;
+            case 3:
+               if(this._platform == PlatformType.PLATFORM_PC || this._platform == PlatformType.PLATFORM_PC_GDK || this._platform == PlatformType.PLATFORM_PS5 || this._platform == PlatformType.PLATFORM_XB_SCARLETT_LOCKHART || this._platform == PlatformType.PLATFORM_XB_SCARLETT_ANACONDA || this._platform == PlatformType.PLATFORM_SWITCH2)
+               {
+                  return getChildByName("mcCustomDialogGOTY_NGE") as MovieClip;
+               }
+               return getChildByName("mcCustomDialogGOTY") as MovieClip;
+               break;
+            case 4:
+               return getChildByName("mcCustomDialogGalaxySignIn") as MovieClip;
+            case 5:
+               return getChildByName("mcCustomDialogMod") as MovieClip;
+            case 6:
+               return getChildByName("mcCustomDialogMarketing") as MovieClip;
+            case 7:
+               return getChildByName("mcCustomDialogLicenseAgreement") as MovieClip;
+            case 8:
+               return getChildByName("mcCustomDialogReminder") as MovieClip;
+            default:
+               return null;
+         }
+      }
+      
+      public function handleSetFramrateModeTooltip(param1:Object) : *
+      {
+         this.txtFrameRateMode.visible = param1.isVisible;
+         if(param1.text)
+         {
+            this.txtFrameRateMode.text = param1.text;
+         }
+      }
+      
+      public function prepareSwtichPopUp(param1:Object) : *
+      {
+         this.switchFeaturesPopUp.openSwitchFeaturePopUpMenu();
+      }
+      
+      public function prepareBigMessageEp1(param1:Object) : *
+      {
+         this.prepareBigMessage(param1);
+      }
+      
+      public function prepareBigMessageEp2(param1:Object) : void
+      {
+         this.prepareBigMessage(param1);
+      }
+      
+      public function prepareBigMessage(param1:Object) : Boolean
+      {
+         if(!param1)
+         {
+            return false;
+         }
+         var _loc2_:MovieClip = this.getCustomDialogByIndex(param1.index);
+         if(!_loc2_)
+         {
+            return false;
+         }
+         this.addToPopupQueue(_loc2_);
+         this.setMessageTextValue(_loc2_,"tfTitle1",param1.tfTitle1,true);
+         this.setMessageTextValue(_loc2_,"tfTitle2",param1.tfTitle2,true);
+         this.setMessageTextValue(_loc2_,"tfTitlePath1",param1.tfTitlePath1,true,"mcPathTitle");
+         this.setMessageTextValue(_loc2_,"tfTitlePath2",param1.tfTitlePath2,true,"mcPathTitle");
+         this.setMessageTextValue(_loc2_,"tfTitlePath3",param1.tfTitlePath3,true,"mcPathTitle");
+         this.setMessageTextValue(_loc2_,"tfDescPath1",param1.tfDescPath1,false,"mcPathDescription");
+         this.setMessageTextValue(_loc2_,"tfDescPath2",param1.tfDescPath2,false,"mcPathDescription");
+         this.setMessageTextValue(_loc2_,"tfDescPath3",param1.tfDescPath3,false,"mcPathDescription");
+         this.setMessageTextValue(_loc2_,"tfWarning1",param1.tfWarning,false,"mcPathWarning");
+         this.setMessageTextValue(_loc2_,"tfWarning2",param1.tfWarning,false,"mcPathWarning");
+         this.setMessageTextValue(_loc2_,"tfGoodLuck",param1.tfGoodLuck,true);
+         if(this._queuedDialogIndices)
+         {
+            this._queuedDialogIndices[this._queuedDialogIndices.length] = param1.index;
+         }
+         this.showNextCustomDialog();
+         return true;
+      }
+      
+      public function prepareBigMessageGOTY(param1:Object) : Boolean
+      {
+         if(!param1)
+         {
+            return false;
+         }
+         var _loc2_:MovieClip = this.getCustomDialogByIndex(param1.index);
+         if(!_loc2_)
+         {
+            return false;
+         }
+         this.setMessageTextValue(_loc2_,"tfTitle1",param1.tfTitle1,true);
+         this.setMessageTextValue(_loc2_,"tfContent",param1.tfContent,false);
+         this.setMessageTextValue(_loc2_,"tfTitleEnd",param1.tfTitleEnd,true);
+         this.addToPopupQueue(_loc2_);
+         if(this._queuedDialogIndices)
+         {
+            this._queuedDialogIndices[this._queuedDialogIndices.length] = param1.index;
+         }
+         this.showNextCustomDialog();
+         return true;
+      }
+      
+      public function prepareBigMessageMod(param1:Object) : Boolean
+      {
+         if(!param1)
+         {
+            return false;
+         }
+         var _loc2_:MovieClip = this.getCustomDialogByIndex(5);
+         if(!_loc2_)
+         {
+            return false;
+         }
+         var _loc3_:ModVerificationPopup = _loc2_ as ModVerificationPopup;
+         if(_loc3_)
+         {
+            _loc3_.data = param1;
+         }
+         this.addToPopupQueue(_loc2_);
+         return true;
+      }
+      
+      public function prepareBigMessageGalaxySignIn(param1:Object) : Boolean
+      {
+         var _loc5_:MovieClip = null;
+         var _loc6_:int = 0;
+         var _loc7_:DisplayObject = null;
+         if(!param1)
+         {
+            return false;
+         }
+         var _loc2_:MovieClip = this.getCustomDialogByIndex(param1.index);
+         if(!_loc2_)
+         {
+            return false;
+         }
+         _loc2_.visible = true;
+         this.setMessageTextValue(_loc2_,"tfTitleSignIn",param1.tfTitleSignIn,false);
+         this.setMessageTextValue(_loc2_,"tfContentSignInTopA",param1.tfContentSignInTopA,false);
+         this.setMessageTextValue(_loc2_,"tfContentSignInTopB",param1.tfContentSignInTopB,false);
+         this.setMessageTextValue(_loc2_,"tfContentSignInTopC",param1.tfContentSignInTopC,false);
+         this.setMessageTextValue(_loc2_,"tfContentSignIn2",param1.tfContentSignIn2,false);
+         this.setMessageTextValue(_loc2_,"tfContentSignIn3",param1.tfContentSignIn3,false);
+         this.setMessageTextValue(_loc2_,"tfLink1",param1.tfLink1,false);
+         var _loc3_:W3UILoader = this.mcCustomDialogGalaxySignIn.getChildByName("mcQrCodeLoader") as W3UILoader;
+         if(_loc3_)
+         {
+            _loc3_.visible = false;
+            _loc3_.source = "";
+         }
+         if(param1.isPlatformPC)
+         {
+            _loc5_ = _loc2_.getChildByName("textFieldBackground") as MovieClip;
+            _loc5_.visible = false;
+         }
+         if(this._queuedDialogIndices)
+         {
+            this._queuedDialogIndices[this._queuedDialogIndices.length] = param1.index;
+         }
+         var _loc4_:InputFeedbackButton = _loc2_.getChildByName("mcCancelButton") as InputFeedbackButton;
+         if(_loc4_)
+         {
+            _loc6_ = 227;
+            _loc4_.x = 513 + _loc6_;
+            _loc7_ = _loc2_.getChildByName("brEscBorder") as DisplayObject;
+            if(_loc7_)
+            {
+               _loc7_.x = 468 + _loc6_;
+               _loc7_.visible = false;
+            }
+            _loc4_.visible = true;
+            _loc4_.clickable = true;
+            _loc4_.label = "[[panel_common_cancel]]";
+            _loc4_.setShiftForGamepad(26,0);
+            _loc4_.setDataFromStage(NavigationCode.GAMEPAD_B,KeyCode.ESCAPE);
+            _loc4_.addEventListener(ButtonEvent.PRESS,this.showBigMessageFinished4,false,0,true);
+            _loc4_.validateNow();
+         }
+         this.setupTermsButton(_loc2_);
+         this.hideNavButtonsMainMenu();
+         return true;
+      }
+      
+      public function closeGalaxySignInDialog() : *
+      {
+         if(this.mcCustomDialogGalaxySignIn)
+         {
+            if(this.mcCustomDialogGalaxySignIn.visible)
+            {
+               this.showNavButtonsMainMenu();
+            }
+            this.mcCustomDialogGalaxySignIn.visible = false;
+         }
+         if(this.mcCustomDialogReminder)
+         {
+            if(this.mcCustomDialogReminder.visible)
+            {
+               this.showNextPopup();
+               this.mcCustomDialogReminder.visible = false;
+            }
+         }
+      }
+      
+      public function ShowCloudModal(param1:String) : *
+      {
+         var _loc2_:TextField = null;
+         var _loc3_:TextField = null;
+         if(!this.mcCloudSavesModalDialog)
+         {
+            return;
+         }
+         var _loc4_:TextField = this.mcCloudSavesModalDialog.getChildByName("tfPersonaName") as TextField;
+         if(_loc4_ != null)
+         {
+            _loc4_.htmlText = param1;
+         }
+         _loc2_ = _loc4_;
+         _loc4_ = this.mcCloudSavesModalDialog.getChildByName("tfTitle") as TextField;
+         if(_loc4_ != null)
+         {
+            _loc4_.htmlText = "[[ui_gog_cloud_saves_title]]";
+         }
+         _loc4_ = this.mcCloudSavesModalDialog.getChildByName("tfExplain") as TextField;
+         if(_loc4_ != null)
+         {
+            _loc4_.htmlText = "[[ui_gog_cloud_saves_explained]]";
+         }
+         _loc4_ = this.mcCloudSavesModalDialog.getChildByName("tfLoggedIn") as TextField;
+         if(_loc4_ != null)
+         {
+            _loc4_.htmlText = "[[ui_gog_cloud_logged_in]]";
+         }
+         _loc3_ = _loc4_;
+         var _loc5_:TextFormat = new TextFormat();
+         if(CoreComponent.isArabicAligmentMode)
+         {
+            _loc2_.x = -146.05;
+            _loc3_.x = 220.05;
+            _loc5_.align = "right";
+            _loc2_.setTextFormat(_loc5_);
+            _loc5_.align = "left";
+            _loc3_.setTextFormat(_loc5_);
+         }
+         else
+         {
+            _loc2_.x = 220.05;
+            _loc3_.x = -146.05;
+            _loc5_.align = "left";
+            _loc2_.setTextFormat(_loc5_);
+            _loc5_.align = "right";
+            _loc3_.setTextFormat(_loc5_);
+         }
+         var _loc6_:InputFeedbackButton = this.mcCloudSavesModalDialog.getChildByName("mcSignOutButton") as InputFeedbackButton;
+         if(!_loc6_)
+         {
+            return;
+         }
+         var _loc7_:Boolean = InputManager.getInstance().isSwitchPlatform();
+         _loc6_.visible = true;
+         _loc6_.clickable = true;
+         _loc6_.label = "[[ui_gog_button_signout]]";
+         _loc6_.setDataFromStage(_loc7_ ? NavigationCode.GAMEPAD_Y : NavigationCode.GAMEPAD_X,KeyCode.Q);
+         _loc6_.addEventListener(ButtonEvent.PRESS,this.handleMyRewardsSignOut,false,0,false);
+         _loc6_.validateNow();
+         var _loc8_:InputFeedbackButton = this.mcCloudSavesModalDialog.getChildByName("mcAcceptButton") as InputFeedbackButton;
+         if(!_loc8_)
+         {
+            return;
+         }
+         _loc8_.visible = true;
+         _loc8_.clickable = true;
+         _loc8_.label = "[[panel_common_accept]]";
+         _loc8_.setDataFromStage(NavigationCode.GAMEPAD_A,KeyCode.ENTER);
+         _loc8_.addEventListener(ButtonEvent.PRESS,this.handleMyRewardsAccept,false,0,false);
+         _loc8_.validateNow();
+         if(this._platform == PlatformType.PLATFORM_PC)
+         {
+            _loc8_.x = 146.6;
+            _loc8_.setShiftForGamepad(10,0);
+         }
+         else
+         {
+            _loc8_.x = 317.65;
+            _loc8_.setShiftForGamepad(20,0);
+         }
+         if(this.mcInputFeedbackModule)
+         {
+            this.mcInputFeedbackModule.setVisibility(false);
+         }
+         this.addToPopupQueue(this.mcCloudSavesModalDialog);
+      }
+      
+      public function GalaxyQRSignInCancel() : *
+      {
+         this.closeGalaxySignInDialog();
+         dispatchEvent(new GameEvent(GameEvent.CALL,"OnGalaxyQRSignInCancel"));
+      }
+      
+      private function LoadQR(param1:MovieClip) : *
+      {
+         var _loc3_:TextField = null;
+         var _loc2_:W3UILoader = param1.getChildByName("mcQrCodeLoader") as W3UILoader;
+         if(_loc2_)
+         {
+            _loc2_.source = "qrcode.qrcode";
+            _loc2_.visible = true;
+            _loc2_.validateNow();
+         }
+         if(param1.getChildByName("tfLink1"))
+         {
+            _loc3_ = param1.getChildByName("tfLink1") as TextField;
+            _loc3_.addEventListener(MouseEvent.CLICK,this.handleTfUrl,false,0,true);
+            if(_loc3_.htmlText != this._lastRequestedUrl)
+            {
+               _loc3_.htmlText = this._lastRequestedUrl;
+            }
+         }
+      }
+      
+      public function QRCodeReadyToLoad(param1:String) : *
+      {
+         if(this._lastRequestedUrl != param1)
+         {
+            this._lastRequestedUrl = param1;
+         }
+         if(this.mcCustomDialogGalaxySignIn)
+         {
+            this.LoadQR(this.mcCustomDialogGalaxySignIn);
+         }
+         if(this.mcCustomDialogReminder)
+         {
+            this.LoadQR(this.mcCustomDialogReminder.mcQRPanel);
+         }
+      }
+      
+      protected function handleTfUrl() : *
+      {
+         dispatchEvent(new GameEvent(GameEvent.CALL,"OnVisitSignInPage"));
+      }
+      
+      public function setMarketingWindow(param1:Object) : Boolean
+      {
+         if(!param1)
+         {
+            return false;
+         }
+         var _loc2_:MovieClip = this.getCustomDialogByIndex(6);
+         if(!_loc2_)
+         {
+            return false;
+         }
+         var _loc3_:CheckboxListPopup = _loc2_ as CheckboxListPopup;
+         if(_loc3_)
+         {
+            _loc3_.data = param1;
+         }
+         this.addToPopupQueue(_loc2_);
+         return true;
+      }
+      
+      public function setLicenseAgreementWindow(param1:Object) : Boolean
+      {
+         if(!param1)
+         {
+            return false;
+         }
+         var _loc2_:MovieClip = this.getCustomDialogByIndex(7);
+         if(!_loc2_)
+         {
+            return false;
+         }
+         var _loc3_:W3LicenseAgreementPopup = _loc2_ as W3LicenseAgreementPopup;
+         if(_loc3_)
+         {
+            _loc3_.data = param1;
+            _loc3_.btnAccept.addEventListener(ButtonEvent.PRESS,this.onLAButtonAcceptClicked,false,0,true);
+            _loc3_.btnDecline.addEventListener(ButtonEvent.PRESS,this.onLAButtonDeclineClicked,false,0,true);
+         }
+         this.addToPopupQueue(_loc2_);
+         return true;
+      }
+      
+      public function setRedReminderWindow(param1:Object) : Boolean
+      {
+         var _loc3_:String = null;
+         var _loc4_:* = undefined;
+         var _loc5_:W3UILoader = null;
+         if(!param1)
+         {
+            return false;
+         }
+         var _loc2_:MovieClip = this.getCustomDialogByIndex(8);
+         if(!_loc2_)
+         {
+            return false;
+         }
+         if(_loc2_)
+         {
+            _loc3_ = CommonUtils.toUpperCaseSafe(param1.TextTitle);
+            this.setMessageTextValue(_loc2_,"txtTitle",_loc3_,false,"",true);
+            this.setMessageTextValue(_loc2_,"txtMessage",param1.TextContent,false,"",true);
+            this.setMessageTextValue(_loc2_,"txtPcLoginInfo",param1.TextLoginInfo,false,"",true);
+            this.setMessageTextValue(_loc2_.mcQRPanel,"txtSignin",param1.TextSignIn,false,"",true);
+            this._reminderIsPlatformPC = param1.isPlatformPC;
+            _loc2_.mcQRPanel.visible = !param1.isPlatformPC;
+            _loc2_.txtPcLoginInfo.visible = param1.isPlatformPC;
+            _loc2_.x = (1920 - _loc2_.mcBackground.width) / 2;
+            _loc2_.y = (1080 - _loc2_.mcBackground.height) / 2;
+            _loc4_ = _loc2_.getChildByName("btnOkay");
+            _loc4_.visible = true;
+            _loc4_.clickable = true;
+            _loc4_.label = "[[panel_common_cancel]]";
+            _loc4_.setDataFromStage(NavigationCode.GAMEPAD_B,KeyCode.ESCAPE);
+            _loc4_.addEventListener(ButtonEvent.PRESS,this.onReminderOkClicked,false,0,false);
+            _loc4_.validateNow();
+            _loc5_ = _loc2_.mcQRPanel.getChildByName("mcQrCodeLoader") as W3UILoader;
+            if(_loc5_)
+            {
+               _loc5_.visible = false;
+               _loc5_.source = "";
+            }
+         }
+         this.addToPopupQueue(_loc2_);
+         return true;
+      }
+      
+      private function feedbackViewTerms(param1:ButtonEvent) : void
+      {
+         this.setTermsOfUseWindow(null);
+      }
+      
+      private function setupTermsButton(param1:MovieClip) : void
+      {
+         var _loc2_:InputFeedbackButton = param1.getChildByName("mcTermsButton") as InputFeedbackButton;
+         if(!_loc2_)
+         {
+            return;
+         }
+         var _loc3_:DisplayObject = param1.getChildByName("brTermsBorder") as DisplayObject;
+         if(_loc3_)
+         {
+            _loc3_.visible = false;
+         }
+         _loc2_.visible = false;
+      }
+      
+      private function onLAButtonAcceptClicked(param1:ButtonEvent) : void
+      {
+         if(this.mcCustomDialogLicenseAgreement.hasScrolledDownFully())
+         {
+            this.mcCustomDialogLicenseAgreement.visible = false;
+            this.mcCustomDialogLicenseAgreement.tryAcceptFromOutside();
+            this.showNextPopup();
+         }
+      }
+      
+      private function onLAButtonDeclineClicked(param1:ButtonEvent) : void
+      {
+         if(this.mcCustomDialogLicenseAgreement.hasScrolledDownFully())
+         {
+         }
+      }
+      
+      private function onReminderOkClicked(param1:ButtonEvent) : void
+      {
+         if(this.mcCustomDialogReminder.visible)
+         {
+            dispatchEvent(new GameEvent(GameEvent.CALL,"OnGalaxyQRSignInCancel"));
+            this.showNextPopup();
+            this.mcCustomDialogReminder.visible = false;
+         }
+      }
+      
+      public function setErrorHandlingWindow(param1:Object) : *
+      {
+         if(!param1 || !this.mcErrorDialog)
+         {
+            return false;
+         }
+         this.closeGalaxySignInDialog();
+         this.addToPopupQueue(this.mcErrorDialog);
+         this.setMessageTextValue(this.mcErrorDialog,"tfTitleError",param1.tfTitleError,false);
+         this.setMessageTextValue(this.mcErrorDialog,"tfDescription",param1.tfDescription,false);
+         var _loc2_:InputFeedbackButton = this.mcErrorDialog.getChildByName("mcTryButton") as InputFeedbackButton;
+         if(_loc2_ == null)
+         {
+            return false;
+         }
+         var _loc3_:Boolean = InputManager.getInstance().isSwitchPlatform();
+         _loc2_.visible = true;
+         _loc2_.clickable = true;
+         _loc2_.label = "[[ui_gog_error_close_button]]";
+         _loc2_.setDataFromStage(_loc3_ ? NavigationCode.GAMEPAD_Y : NavigationCode.GAMEPAD_X,KeyCode.ENTER);
+         _loc2_.addEventListener(ButtonEvent.PRESS,this.feedbackErrorHandling,false,0,false);
+         _loc2_.validateNow();
+      }
+      
+      public function hideErrorHandlingWindow() : void
+      {
+         if(this.mcErrorDialog)
+         {
+            this.mcErrorDialog.visible = false;
+         }
+      }
+      
+      private function handleMyRewardsAccept(param1:ButtonEvent) : void
+      {
+         if(this.mcCloudSavesModalDialog)
+         {
+            this.mcCloudSavesModalDialog.visible = false;
+         }
+         if(this.mcInputFeedbackModule)
+         {
+            this.mcInputFeedbackModule.setVisibility(true);
+         }
+         this.showNextPopup();
+      }
+      
+      private function handleMyRewardsSignOut(param1:ButtonEvent) : void
+      {
+         dispatchEvent(new GameEvent(GameEvent.CALL,"OnGalaxyUnlinkAccounts"));
+         this.handleMyRewardsAccept(null);
+      }
+      
+      private function hideNavButtonsMainMenu() : void
+      {
+         if(this.mcInputFeedbackModule)
+         {
+            this._hidNavButtUse = this.mcInputFeedbackModule.removeButton(ACTION_USE,true);
+            this._hidNavButtStick = this.mcInputFeedbackModule.removeButton(ACTION_SCROLL,true);
+            this._hidNavButtProfile = this.mcInputFeedbackModule.removeButton(ACTION_Y,true);
+            this.mcInputFeedbackModule.removeButton(ACTION_X,true);
+            this.mcInputFeedbackModule.removeButton(ACTION_CLOSE,true);
+         }
+      }
+      
+      private function showNavButtonsMainMenu() : void
+      {
+         var _loc1_:Boolean = false;
+         if(this._hidNavButtUse)
+         {
+            this.mcInputFeedbackModule.appendButton(ACTION_USE,NavigationCode.GAMEPAD_A,KeyCode.E,"[[panel_button_common_select]]",true);
+         }
+         if(this._hidNavButtStick)
+         {
+            this.mcInputFeedbackModule.appendButton(ACTION_SCROLL,NavigationCode.GAMEPAD_L3,-1,"[[panel_button_common_navigation]]",true);
+         }
+         if(this._hidNavButtProfile)
+         {
+            _loc1_ = InputManager.getInstance().isSwitchPlatform();
+            this.mcInputFeedbackModule.appendButton(ACTION_Y,_loc1_ ? NavigationCode.GAMEPAD_X : NavigationCode.GAMEPAD_Y,-1,"[[panel_button_common_choose_profile]]",true);
+         }
+      }
+      
+      public function showMainMenuButtonPanel(param1:Boolean) : void
+      {
+         this.mcInputFeedbackModule.visible = param1;
+      }
+      
+      private function feedbackTermsOfUse(param1:ButtonEvent) : void
+      {
+         if(this.mcTermsOfUseDialog)
+         {
+            this.mcTermsOfUseDialog.visible = false;
+            this.showNextPopup();
+         }
+      }
+      
+      private function chooseTermsOfUseText() : String
+      {
+         return "[[ui_gog_terms_big_text_xb1]]";
+      }
+      
+      public function setTermsOfUseWindow(param1:Object) : *
+      {
+         return false;
+      }
+      
+      public function DLSSIsSupported(param1:Boolean, param2:uint) : *
+      {
+         _DLSSIsSupported = param1;
+         if(AAModeIntTag == 0)
+         {
+            AAModeIntTag = param2;
+         }
+      }
+      
+      public function RTEnabled(param1:Boolean, param2:uint) : *
+      {
+         _RTEnabled = param1;
+         if(Virtual_SSAOSolutionIntTag == 0)
+         {
+            Virtual_SSAOSolutionIntTag = param2;
+         }
+      }
+      
+      private function feedbackErrorHandling(param1:ButtonEvent) : void
+      {
+         if(this.mcErrorDialog)
+         {
+            this.mcErrorDialog.visible = false;
+            this.showNextPopup();
+         }
+      }
+      
+      private function showNextCustomDialog() : *
+      {
+         if(this._currentDialogIndex == -1)
+         {
+            if(this._queuedDialogIndices.length > 0)
+            {
+               this._currentDialogIndex = this._queuedDialogIndices[0];
+               this.showBigMessageByIndex(this._currentDialogIndex);
+            }
+         }
+      }
+      
+      public function showBigMessageByIndex(param1:int) : void
+      {
+         var _loc2_:MovieClip = this.getCustomDialogByIndex(param1);
+         if(_loc2_)
+         {
+            this.showBigMessage(_loc2_);
+         }
+      }
+      
+      public function setOunceGamepadType(param1:int) : void
+      {
+         this.updateSwitchHoldMode(param1);
+      }
+      
+      private function showBigMessage(param1:MovieClip) : *
+      {
+         param1.gotoAndPlay(2);
+         var _loc2_:MovieClip = param1.getChildByName("animTitleGlow1") as MovieClip;
+         var _loc3_:MovieClip = param1.getChildByName("animTitleGlow2") as MovieClip;
+         var _loc4_:MovieClip = param1.getChildByName("animTitleGlow3") as MovieClip;
+         if(_loc2_)
+         {
+            _loc2_.gotoAndPlay(2);
+         }
+         if(_loc3_)
+         {
+            _loc3_.gotoAndPlay(2);
+         }
+         if(_loc4_)
+         {
+            _loc4_.gotoAndPlay(2);
+         }
+         this.createDialogTimer();
+         var _loc5_:InputFeedbackButton = param1.getChildByName("mcOkButton") as InputFeedbackButton;
+         if(_loc5_ != null)
+         {
+            _loc5_.visible = false;
+         }
+      }
+      
+      private function createDialogTimer() : *
+      {
+         this.removeDialogTimer();
+         this._currentDialogTimer = new Timer(10);
+         this._currentDialogTimer.addEventListener(TimerEvent.TIMER,this.handleCurrentDialogTimer,false,0,true);
+         this._currentDialogTimer.start();
+      }
+      
+      private function removeDialogTimer() : *
+      {
+         if(this._currentDialogTimer)
+         {
+            this._currentDialogTimer.stop();
+            this._currentDialogTimer.removeEventListener(TimerEvent.TIMER,this.handleCurrentDialogTimer);
+            this._currentDialogTimer = null;
+         }
+      }
+      
+      private function handleCurrentDialogTimer(param1:TimerEvent) : *
+      {
+         var _loc3_:InputFeedbackButton = null;
+         var _loc2_:MovieClip = this.getCustomDialogByIndex(this._currentDialogIndex);
+         if(_loc2_)
+         {
+            _loc3_ = _loc2_.getChildByName("mcOkButton") as InputFeedbackButton;
+            if(_loc3_ != null)
+            {
+               _loc3_.visible = true;
+               _loc3_.clickable = true;
+               _loc3_.label = "[[panel_common_ok]]";
+               _loc3_.setDataFromStage(NavigationCode.GAMEPAD_A,KeyCode.E);
+               if(_loc2_ == this.mcCustomDialogEp1)
+               {
+                  _loc3_.addEventListener(ButtonEvent.PRESS,this.showBigMessageFinished1,false,0,true);
+               }
+               else if(_loc2_ == this.mcCustomDialogEp2)
+               {
+                  _loc3_.addEventListener(ButtonEvent.PRESS,this.showBigMessageFinished2,false,0,true);
+               }
+               else if(_loc2_ == this.mcCustomDialogGOTY || _loc2_ == this.mcCustomDialogGOTY_NGE)
+               {
+                  _loc3_.addEventListener(ButtonEvent.PRESS,this.showBigMessageFinished3,false,0,true);
+               }
+               _loc3_.validateNow();
+            }
+         }
+         this.removeDialogTimer();
+      }
+      
+      private function closeCustomDialog(param1:int, param2:Boolean = true) : *
+      {
+         if(this._currentDialogTimer)
+         {
+            return;
+         }
+         var _loc3_:MovieClip = this.getCustomDialogByIndex(param1);
+         if(_loc3_)
+         {
+            _loc3_.visible = false;
+            if(param2)
+            {
+               this._currentDialogIndex = -1;
+               if(this._queuedDialogIndices.length > 0)
+               {
+                  this._queuedDialogIndices.splice(0,1);
+               }
+               this.showNextCustomDialog();
+            }
+         }
+      }
+      
+      private function setMessageTextValue(param1:MovieClip, param2:String, param3:String, param4:Boolean = false, param5:String = "", param6:Boolean = false) : void
+      {
+         var _loc7_:TextField = null;
+         var _loc8_:MovieClip = null;
+         var _loc9_:TextFormat = null;
+         if(param5 == "")
+         {
+            _loc7_ = param1.getChildByName(param2) as TextField;
+         }
+         else
+         {
+            _loc8_ = param1.getChildByName(param5) as MovieClip;
+            _loc7_ = _loc8_.getChildByName(param2) as TextField;
+         }
+         if(_loc7_ != null)
+         {
+            if(param3)
+            {
+               if(param4)
+               {
+                  _loc7_.htmlText = CommonUtils.toUpperCaseSafe(param3);
+               }
+               else
+               {
+                  _loc7_.htmlText = param3;
+               }
+               _loc7_.visible = true;
+            }
+            else
+            {
+               _loc7_.visible = false;
+            }
+            if(param6)
+            {
+               _loc9_ = _loc7_.getTextFormat();
+               if(CoreComponent.isArabicAligmentMode && _loc9_.align == TextFormatAlign.LEFT)
+               {
+                  _loc9_.align = TextFormatAlign.RIGHT;
+               }
+               _loc7_.setTextFormat(_loc9_);
+            }
+         }
+      }
+      
+      protected function showBigMessageFinished1(param1:ButtonEvent) : void
+      {
+         this.closeCustomDialog(1);
+         this.showNextPopup();
+      }
+      
+      protected function showBigMessageFinished2(param1:ButtonEvent) : void
+      {
+         this.closeCustomDialog(2);
+         this.showNextPopup();
+      }
+      
+      protected function showBigMessageFinished3(param1:ButtonEvent) : void
+      {
+         this.closeCustomDialog(3);
+         this.showNextPopup();
+      }
+      
+      protected function showBigMessageFinished4(param1:ButtonEvent) : void
+      {
+         this.GalaxyQRSignInCancel();
+      }
+      
+      public function updateInputFeedback() : void
+      {
+         if(this.mcInputFeedbackModule)
+         {
+            this.mcInputFeedbackModule.buttonsContainer.visible = false;
+         }
+         if(this.mcUserNamePanel)
+         {
+            this.mcUserNamePanel.HACK_languageUpdateStart();
+         }
+         if(!this._fontLoadTimer)
+         {
+            this._fontLoadTimer = new Timer(this._fontLoadDelay);
+            this._fontLoadTimer.addEventListener(TimerEvent.TIMER,this.delayedUpdateInputFeedback,false,0,true);
+         }
+         this._fontLoadTimer.reset();
+         this._fontLoadTimer.start();
+      }
+      
+      public function delayedUpdateInputFeedback(param1:Event = null) : void
+      {
+         if(this._fontLoadTimer)
+         {
+            this._fontLoadTimer.stop();
+            this._fontLoadTimer.removeEventListener(TimerEvent.TIMER,this.delayedUpdateInputFeedback,false);
+            this._fontLoadTimer = null;
+         }
+         if(this.mcInputFeedbackModule)
+         {
+            this.mcInputFeedbackModule.refreshButtonList();
+            this.mcInputFeedbackModule.buttonsContainer.visible = true;
+         }
+         if(this.mcUserNamePanel)
+         {
+            this.mcUserNamePanel.HACK_languageUpdateEnd();
+         }
+         if(this.mcMyRewardsPanel)
+         {
+            this.mcMyRewardsPanel.HACK_languageUpdateEnd();
+         }
+      }
+      
+      public function setVisible(param1:Boolean) : void
+      {
+         visible = param1;
+      }
+      
+      public function setPanelMode(param1:Boolean) : void
+      {
+         this._panelMode = param1;
+         this.inPanel = param1;
+         this.menuListModule.visible = !param1;
+      }
+      
+      override protected function get menuName() : String
+      {
+         return "IngameMenu";
+      }
+      
+      override protected function closeMenu() : void
+      {
+         var _loc1_:InputManager = null;
+         _loc1_ = InputManager.getInstance();
+         _loc1_.reset();
+         dispatchEvent(new GameEvent(GameEvent.CALL,"OnBack"));
+      }
+      
+      override protected function showAnimation() : void
+      {
+         visible = true;
+         alpha = 0;
+         GTweener.to(this,SHOW_ANIM_DURATION,{"alpha":1},{
+            "ease":Exponential.easeOut,
+            "onComplete":handleShowAnimComplete
+         });
+      }
+      
+      override public function hideAnimation() : void
+      {
+         if(!this._hideAnimationPlaying)
+         {
+            this._hideAnimationPlaying = true;
+            GTweener.removeTweens(this);
+            GTweener.to(this,0.3,{"alpha":0},{
+               "ease":Exponential.easeOut,
+               "onComplete":handleHideAnimComplete
+            });
+         }
+      }
+      
+      public function setForceBackgroundVisible(param1:Boolean) : void
+      {
+         if(this.mcBlackBackground)
+         {
+            this.mcBlackBackground.backgroundForceVisible = param1;
+         }
+      }
+      
+      public function setCurrentUsername(param1:String) : void
+      {
+         if(this.txtUserName)
+         {
+            this.txtUserName.text = param1;
+         }
+      }
+      
+      public function setVersion(param1:String) : void
+      {
+         if(this.txtVersion)
+         {
+            this.txtVersion.text = param1;
+         }
+      }
+      
+      public function removeOption(param1:int) : void
+      {
+         var _loc2_:int = 0;
+         var _loc3_:Object = null;
+         var _loc4_:Boolean = false;
+         if(this.rootData != null)
+         {
+            _loc2_ = 0;
+            while(_loc2_ < this.rootData.length)
+            {
+               _loc3_ = this.rootData[_loc2_];
+               if(_loc3_.tag == param1)
+               {
+                  this.rootData.splice(_loc2_,1);
+                  _loc4_ = true;
+                  break;
+               }
+               _loc2_++;
+            }
+         }
+         if(_loc4_)
+         {
+            this.refreshRootData();
+         }
+      }
+      
+      protected function handleEntriesSet(param1:Array) : void
+      {
+         this.rootData = mgAppend(param1);
+         while(this.previousContainers.length > 0)
+         {
+            this.handleNavigateBack();
+         }
+         this.setListData(new DataProvider(this.rootData));
+      }
+      
+      protected function refreshRootData() : void
+      {
+         if(this.previousContainers.length == 0)
+         {
+            this.setListData(new DataProvider(this.rootData),this.menuListModule.mcList.selectedIndex);
+         }
+         else
+         {
+            if(this.previousContainers.length == 1 && this.inPanel == true)
+            {
+               this.setListData(new DataProvider(this.rootData),this.menuListModule.mcList.selectedIndex);
+            }
+            this.previousEntries[0] = new DataProvider(this.rootData);
+         }
+      }
+      
+      protected function handleAddLoadingOption(param1:Object) : void
+      {
+         var _loc2_:int = 0;
+         var _loc3_:int = -1;
+         _loc2_ = 0;
+         while(_loc2_ < this.rootData.length)
+         {
+            if(this.rootData[_loc2_].type == IGMActionType_Load)
+            {
+               return;
+            }
+            if(this.rootData[_loc2_].type == IGMActionType_Save)
+            {
+               _loc3_ = _loc2_;
+            }
+            _loc2_++;
+         }
+         if(_loc3_ != -1)
+         {
+            this.rootData.splice(_loc3_ + 1,0,param1);
+         }
+         this.refreshRootData();
+      }
+      
+      protected function setListData(param1:DataProvider, param2:int = 0) : void
+      {
+         this.menuListModule.setListData(param1,param2);
+      }
+      
+      public function activateMenuListItem(param1:int = -1) : void
+      {
+         if(param1 == -1)
+         {
+            param1 = this.menuListModule.mcList.selectedIndex;
+         }
+         var _loc2_:int = 0;
+         if(Boolean(this.menuListModule.mcList.getRenderers()) && this.menuListModule.mcList.getRenderers().length > 0)
+         {
+            _loc2_ = int(this.menuListModule.mcList.getRenderers()[0].index);
+         }
+         var _loc3_:BaseListItem = this.menuListModule.mcList.getRendererAt(param1 - _loc2_) as BaseListItem;
+         if(!_loc3_ || !_loc3_.data)
+         {
+            return;
+         }
+         if(this.mcCustomDialogEp1 != null && this.mcCustomDialogEp1.visible || this.mcCustomDialogEp2 != null && this.mcCustomDialogEp2.visible || this.mcCustomDialogGOTY != null && this.mcCustomDialogGOTY.visible || this.mcCustomDialogGalaxySignIn != null && this.mcCustomDialogGalaxySignIn.visible || this.mcCustomDialogMod != null && this.mcCustomDialogMod.visible || this.mcCustomDialogMarketing != null && this.mcCustomDialogMarketing.visible || this.mcCustomDialogLicenseAgreement != null && this.mcCustomDialogLicenseAgreement.visible || this.mcCustomDialogReminder != null && this.mcCustomDialogReminder.visible)
+         {
+            return;
+         }
+         var _loc4_:Object = _loc3_.data;
+         var _loc5_:int = int(_loc4_.tag);
+         var _loc6_:int = int(_loc4_.type);
+         if(_loc4_.unavailable)
+         {
+            return;
+         }
+         if(this.inPanel)
+         {
+            if(this.previousContainers.length > 0 && this.previousContainers[this.previousContainers.length - 1] == _loc4_)
+            {
+               return;
+            }
+            this.handleNavigateBack();
+            if(_loc6_ == IGMActionType_Back)
+            {
+               this.showBardsBalladTooltip(false);
+               dispatchEvent(new GameEvent(GameEvent.CALL,"OnItemActivated",[_loc6_,_loc5_]));
+               return;
+            }
+         }
+         if(!this.handleEntrySelected(_loc4_))
+         {
+            dispatchEvent(new GameEvent(GameEvent.CALL,"OnItemActivated",[_loc6_,_loc5_]));
+         }
+      }
+      
+      override protected function handleInputNavigate(param1:InputEvent) : void
+      {
+         if(!visible || this._ignoreInput)
+         {
+            param1.handled = true;
+            return;
+         }
+         var _loc2_:InputDetails = param1.details;
+         var _loc3_:Boolean = _loc2_.value == InputValue.KEY_UP;
+         var _loc4_:Boolean = _loc2_.value == InputValue.KEY_DOWN;
+         var _loc5_:Boolean = InputManager.getInstance().isSwitchPlatform();
+         var _loc6_:Boolean = InputManager.getInstance().gamepadType == EInputDeviceType.IDT_Switch2_Mouser;
+         if(this.switchFeaturesPopUp != null && this.switchFeaturesPopUp.isSwitchFeaturesPopUpOpen)
+         {
+            if(_loc3_ && (_loc2_.code == KeyCode.RIGHT || !_loc6_ && _loc2_.navEquivalent == NavigationCode.GAMEPAD_R1))
+            {
+               this.switchFeaturesPopUp.openNextSwitchFeatureTab();
+               param1.handled = true;
+               return;
+            }
+            if(_loc3_ && (_loc2_.code == KeyCode.LEFT || !_loc6_ && _loc2_.navEquivalent == NavigationCode.GAMEPAD_L1))
+            {
+               this.switchFeaturesPopUp.openPreviousSwitchFeatureTab();
+               param1.handled = true;
+               return;
+            }
+            if(_loc3_ && (_loc2_.code == KeyCode.ESCAPE || _loc2_.navEquivalent == NavigationCode.GAMEPAD_B))
+            {
+               this.switchFeaturesPopUp.closeSwitchFeaturePopUpMenu();
+               param1.handled = true;
+               return;
+            }
+            return;
+         }
+         if(this.mcCustomDialogEp1 != null && this.mcCustomDialogEp1.visible)
+         {
+            if(_loc3_ && (_loc2_.navEquivalent == NavigationCode.GAMEPAD_A || _loc2_.code == KeyCode.SPACE || _loc2_.code == KeyCode.E))
+            {
+               this.closeCustomDialog(1);
+               this.showNextPopup();
+            }
+            param1.handled = true;
+            return;
+         }
+         if(this.mcCustomDialogEp2 != null && this.mcCustomDialogEp2.visible)
+         {
+            if(_loc3_ && (_loc2_.navEquivalent == NavigationCode.GAMEPAD_A || _loc2_.code == KeyCode.SPACE || _loc2_.code == KeyCode.E))
+            {
+               this.closeCustomDialog(2);
+               this.showNextPopup();
+            }
+            param1.handled = true;
+            return;
+         }
+         var _loc7_:* = this.getCustomDialogByIndex(3);
+         if(_loc7_ != null && Boolean(_loc7_.visible))
+         {
+            if(_loc3_ && (_loc2_.navEquivalent == NavigationCode.GAMEPAD_A || _loc2_.code == KeyCode.SPACE || _loc2_.code == KeyCode.E || _loc2_.code == KeyCode.ESCAPE))
+            {
+               this.closeCustomDialog(3);
+               this.showNextPopup();
+            }
+            param1.handled = true;
+            return;
+         }
+         if(this.mcErrorDialog != null && this.mcErrorDialog.visible)
+         {
+            if(_loc3_ && (_loc2_.code == KeyCode.ENTER || _loc5_ && _loc2_.navEquivalent == NavigationCode.GAMEPAD_Y || !_loc5_ && _loc2_.navEquivalent == NavigationCode.GAMEPAD_X))
+            {
+               this.mcErrorDialog.visible = false;
+               this.showNextPopup();
+            }
+            param1.handled = true;
+            return;
+         }
+         if(this.mcTermsOfUseDialog != null && this.mcTermsOfUseDialog.visible)
+         {
+            if(_loc3_ && (_loc2_.code == KeyCode.ENTER || _loc5_ && _loc2_.navEquivalent == NavigationCode.GAMEPAD_Y || !_loc5_ && _loc2_.navEquivalent == NavigationCode.GAMEPAD_X))
+            {
+               this.mcTermsOfUseDialog.visible = false;
+               this.showNextPopup();
+            }
+            param1.handled = true;
+            return;
+         }
+         if(this.mcCustomDialogGalaxySignIn != null && this.mcCustomDialogGalaxySignIn.visible)
+         {
+            if(_loc3_ && (_loc2_.navEquivalent == NavigationCode.GAMEPAD_B || _loc2_.code == KeyCode.SPACE || _loc2_.code == KeyCode.ESCAPE))
+            {
+               this.GalaxyQRSignInCancel();
+            }
+            if(_loc3_ && (_loc5_ && _loc2_.navEquivalent == NavigationCode.GAMEPAD_X || !_loc5_ && _loc2_.navEquivalent == NavigationCode.GAMEPAD_Y || _loc2_.code == KeyCode.T))
+            {
+               this.setTermsOfUseWindow(null);
+            }
+            param1.handled = true;
+            return;
+         }
+         if(this.mcCustomDialogMarketing != null && this.mcCustomDialogMarketing.visible)
+         {
+            if(_loc3_ && (_loc2_.navEquivalent == NavigationCode.GAMEPAD_B || _loc2_.code == KeyCode.ENTER || _loc2_.code == KeyCode.ESCAPE || _loc2_.navEquivalent == NavigationCode.GAMEPAD_A || _loc2_.code == KeyCode.F || _loc5_ && _loc2_.navEquivalent == NavigationCode.GAMEPAD_X || !_loc5_ && _loc2_.navEquivalent == NavigationCode.GAMEPAD_Y))
+            {
+               if(_loc2_.code != KeyCode.SPACE || _loc2_.navEquivalent != NavigationCode.GAMEPAD_A)
+               {
+                  dispatchEvent(new GameEvent(GameEvent.CALL,"OnInputHandled",[_loc2_.navEquivalent,uint(_loc2_.code),0]));
+                  this.mcCustomDialogMarketing.visible = false;
+                  this.showNextPopup();
+               }
+            }
+            param1.handled = true;
+            return;
+         }
+         if(this.mcCustomDialogLicenseAgreement != null && this.mcCustomDialogLicenseAgreement.visible)
+         {
+            if(_loc3_ && this.mcCustomDialogLicenseAgreement.hasScrolledDownFully() && (_loc2_.code == KeyCode.ENTER || _loc2_.navEquivalent == NavigationCode.GAMEPAD_A))
+            {
+               this.mcCustomDialogLicenseAgreement.visible = false;
+               this.mcCustomDialogLicenseAgreement.tryAcceptFromOutside();
+               this.showNextPopup();
+            }
+            else if(_loc3_ && this.mcCustomDialogLicenseAgreement.hasScrolledDownFully() && (_loc2_.navEquivalent == NavigationCode.GAMEPAD_B || _loc2_.code == KeyCode.ESCAPE))
+            {
+            }
+            param1.handled = true;
+            return;
+         }
+         if(this.mcCustomDialogReminder != null && this.mcCustomDialogReminder.visible)
+         {
+            if(_loc3_ && (_loc2_.code == KeyCode.ESCAPE || _loc2_.navEquivalent == NavigationCode.GAMEPAD_B))
+            {
+               this.GalaxyQRSignInCancel();
+               this.showNextPopup();
+            }
+            param1.handled = true;
+            return;
+         }
+         if(this.mcCustomDialogMod != null && this.mcCustomDialogMod.visible)
+         {
+            if(_loc3_ && (_loc2_.navEquivalent == NavigationCode.GAMEPAD_B || _loc2_.code == KeyCode.SPACE || _loc2_.code == KeyCode.ESCAPE || _loc2_.navEquivalent == NavigationCode.GAMEPAD_A || _loc2_.code == KeyCode.E))
+            {
+               if(_loc2_.code != KeyCode.SPACE || _loc2_.navEquivalent != NavigationCode.GAMEPAD_A && _loc2_.navEquivalent != NavigationCode.GAMEPAD_X)
+               {
+                  this.mcCustomDialogMod.visible = false;
+                  this.showNextPopup();
+               }
+            }
+            param1.handled = true;
+            return;
+         }
+         if(this.mcMyRewardsPanel != null && this.mcMyRewardsPanel.visible)
+         {
+            this.mcMyRewardsPanel.handleInputNavigate(param1);
+            param1.handled = true;
+            return;
+         }
+         if(this.mcCloudSavesModalDialog != null && this.mcCloudSavesModalDialog.visible)
+         {
+            if(_loc3_ && (_loc2_.navEquivalent == NavigationCode.GAMEPAD_A || _loc2_.code == KeyCode.ENTER))
+            {
+               this.mcCloudSavesModalDialog.visible = false;
+               this.mcInputFeedbackModule.setVisibility(true);
+               this.showNextPopup();
+            }
+            if(_loc3_ && (_loc2_.code == KeyCode.Q || _loc5_ && _loc2_.navEquivalent == NavigationCode.GAMEPAD_Y || !_loc5_ && _loc2_.navEquivalent == NavigationCode.GAMEPAD_X))
+            {
+               this.mcCloudSavesModalDialog.visible = false;
+               dispatchEvent(new GameEvent(GameEvent.CALL,"OnGalaxyUnlinkAccounts"));
+               this.handleNavigateBack();
+               this.mcInputFeedbackModule.setVisibility(true);
+            }
+            param1.handled = true;
+            return;
+         }
+         if(_loc2_.navEquivalent == NavigationCode.GAMEPAD_A && _loc2_.code == KeyCode.SPACE)
+         {
+            _loc2_.navEquivalent = "";
+         }
+         if(_loc3_ && !param1.handled)
+         {
+            if(_loc2_.code == KeyCode.E)
+            {
+               if(!this.inPanel)
+               {
+                  param1.handled = true;
+                  this.activateMenuListItem();
+               }
+            }
+            else
+            {
+               switch(_loc2_.navEquivalent)
+               {
+                  case NavigationCode.GAMEPAD_A:
+                     if(!this.inPanel)
+                     {
+                        param1.handled = true;
+                        this.activateMenuListItem();
+                     }
+                     break;
+                  case NavigationCode.GAMEPAD_B:
+                     if(!this.inPanel && Boolean(_loc2_.code))
+                     {
+                        if(this.handleNavigateBack())
+                        {
+                           param1.handled = true;
+                        }
+                        else if(!this._isMainMenu)
+                        {
+                           this.hideAnimation();
+                           param1.handled = true;
+                           param1.stopImmediatePropagation();
+                        }
+                     }
+                     break;
+                  case NavigationCode.GAMEPAD_Y:
+                     if(this._platform == PlatformType.PLATFORM_XBOX1 && this._isMainMenu)
+                     {
+                        dispatchEvent(new GameEvent(GameEvent.CALL,"OnProfileChange",[]));
+                     }
+               }
+            }
+         }
+         if(!this.inPanel)
+         {
+            if(Boolean(this.mcAccountButtonPanel) && Boolean(this.mcAccountButtonPanel.visible) && this.mcAccountButtonPanel.handleInputNavigate(param1))
+            {
+               this.handleAccountButtonClickOrTap();
+            }
+            this.menuListModule.mcList.handleInput(param1);
+         }
+         else
+         {
+            this.mcKeyBindModule.handleInputNavigate(param1);
+            this.mcOptionListModule.handleInputNavigate(param1);
+            this.mcSaveSlotListModule.handleInputNavigate(param1);
+            this.mcGameMappingModule.handleInputNavigate(param1);
+            this.mcGammaModule.handleInputNavigate(param1);
+            this.mcHelpModule.handleInputNavigate(param1);
+            this.mcUIRescaleModule.handleInputNavigate(param1);
+            this.mcInstalledDLCModule.handleInputNavigate(param1);
+         }
+      }
+      
+      public function updateSwitchHoldMode(param1:int) : *
+      {
+         if(this.mcSwitchHoldMode)
+         {
+            switch(param1)
+            {
+               case 1:
+                  this.mcSwitchHoldMode.htmlText = "[[menu_panel_console_playstyle_procontroller]]";
+                  this.mcSwitchHoldMode.gotoAndStop(10);
+                  break;
+               case 2:
+                  this.mcSwitchHoldMode.htmlText = "[[menu_panel_console_playstyle_handheld]]";
+                  this.mcSwitchHoldMode.gotoAndStop(1);
+                  break;
+               case 3:
+                  this.mcSwitchHoldMode.htmlText = "[[menu_panel_console_playstyle_dualgrip]]";
+                  this.mcSwitchHoldMode.gotoAndStop(5);
+                  break;
+               case 4:
+                  this.mcSwitchHoldMode.htmlText = "[[menu_panel_console_playstyle_mousesensor]]";
+                  this.mcSwitchHoldMode.gotoAndStop(15);
+            }
+         }
+      }
+      
+      protected function handleOptionsSet(param1:Array) : void
+      {
+         var _loc2_:int = 0;
+         var _loc3_:Object = null;
+         _loc2_ = 0;
+         while(_loc2_ < this.rootData.length)
+         {
+            _loc3_ = this.rootData[_loc2_];
+            if(_loc3_.type == IGMActionType_Options)
+            {
+               _loc3_.subElements = param1;
+               break;
+            }
+            _loc2_++;
+         }
+         this.refreshRootData();
+         this.inPanel = false;
+         this.previousEntries.push(this.menuListModule.mcList.dataProvider);
+         this.previousContainers.push(_loc3_);
+         this.previousSelections.push(this.menuListModule.mcList.selectedIndex);
+         if(!this.inPanel)
+         {
+            this.menuListModule.titleText = _loc3_.listTitle;
+         }
+         this.setListData(new DataProvider(_loc3_.subElements));
+         this.mcInputFeedbackModule.appendButton(ACTION_USE,NavigationCode.GAMEPAD_A,KeyCode.E,"[[panel_button_common_select]]",true);
+         this.mcInputFeedbackModule.appendButton(ACTION_CLOSE,NavigationCode.GAMEPAD_B,-1,"[[panel_mainmenu_back]]",true);
+         if(this.mcBlackBackground)
+         {
+            this.mcBlackBackground.backgroundVisible = false;
+         }
+      }
+      
+      public function forceEnterCurrentEntry() : void
+      {
+         var _loc1_:BaseListItem = this.menuListModule.mcList.getRendererAt(this.menuListModule.mcList.selectedIndex) as BaseListItem;
+         if(_loc1_)
+         {
+            if(this.inPanel)
+            {
+               this.handleNavigateBack();
+            }
+            this.storeCurrentMenuState(_loc1_.data,false);
+            if(Boolean(_loc1_.data.subElements) && Boolean(_loc1_.data.subElements.length > 0) && _loc1_.data.subElements[0].id == "mainmenu_BardsBallad")
+            {
+               this.setListData(new DataProvider(_loc1_.data.subElements),1);
+            }
+            else
+            {
+               this.setListData(new DataProvider(_loc1_.data.subElements),_loc1_.data.id == "NewGame" ? 1 : 0);
+            }
+            this.mcInputFeedbackModule.appendButton(ACTION_USE,NavigationCode.GAMEPAD_A,KeyCode.E,"[[panel_button_common_select]]",true);
+            this.mcInputFeedbackModule.appendButton(ACTION_CLOSE,NavigationCode.GAMEPAD_B,-1,"[[panel_mainmenu_back]]",true);
+            if(this.mcBlackBackground)
+            {
+               this.mcBlackBackground.backgroundVisible = false;
+            }
+         }
+      }
+      
+      protected function handleEntrySelected(param1:Object) : Boolean
+      {
+            if(lbSelect(param1))return true;
+         if(mgSelect(param1))return true;
+         if(param1.type == IGMActionType_Save)
+         {
+            dispatchEvent(new GameEvent(GameEvent.CALL,"OnShowSaveGameMenu"));
+         }
+         else if(param1.type == IGMActionType_Load)
+         {
+            dispatchEvent(new GameEvent(GameEvent.CALL,"OnShowLoadGameMenu"));
+         }
+         switch(param1.type)
+         {
+            case IGMActionType_Back:
+               this.handleNavigateBack();
+               return true;
+            case IGMActionType_Options:
+               if(this._platform == PlatformType.PLATFORM_SWITCH2)
+               {
+                  if(this.mcSwitchHoldMode)
+                  {
+                     this.mcSwitchHoldMode.visible = true;
+                  }
+               }
+               if(!param1.subElements || param1.subElements.length == 0)
+               {
+                  return false;
+               }
+               break;
+            case IGMActionType_MenuHolder:
+               this.storeCurrentMenuState(param1,false);
+               if(Boolean(param1.subElements) && Boolean(param1.subElements.length > 0) && param1.subElements[0].id == "mainmenu_BardsBallad")
+               {
+                  this.setListData(new DataProvider(param1.subElements),1);
+               }
+               else
+               {
+                  this.setListData(new DataProvider(param1.subElements),param1.id == "NewGame" ? 1 : 0);
+               }
+               this.mcInputFeedbackModule.appendButton(ACTION_USE,NavigationCode.GAMEPAD_A,KeyCode.E,"[[panel_button_common_select]]",true);
+               this.mcInputFeedbackModule.appendButton(ACTION_CLOSE,NavigationCode.GAMEPAD_B,-1,"[[panel_mainmenu_back]]",true);
+               if(this.mcBlackBackground)
+               {
+                  this.mcBlackBackground.backgroundVisible = false;
+               }
+               return false;
+            case IGMActionType_MenuLastHolder:
+               if(param1.subElements[0].type == IGMActionType_Gamma)
+               {
+                  this.storeCurrentMenuState(param1,true);
+                  if(this.mcInputBackground)
+                  {
+                     this.mcInputBackground.visible = false;
+                  }
+                  if(this.menuListModule)
+                  {
+                     this.menuListModule.visible = false;
+                  }
+                  if(this.mcBlackBackground)
+                  {
+                     this.mcBlackBackground.backgroundVisible = true;
+                  }
+                  this.mcInputFeedbackModule.removeButton(ACTION_USE);
+                  this.mcInputFeedbackModule.appendButton(ACTION_SCROLL,NavigationCode.GAMEPAD_L3,-1,"[[panel_button_common_navigation]]",true);
+                  this.mcInputFeedbackModule.appendButton(ACTION_CLOSE,NavigationCode.GAMEPAD_B,-1,"[[panel_mainmenu_back]]",true);
+                  this.mcGammaModule.showWithData(param1.subElements[0]);
+                  return false;
+               }
+               this.storeCurrentMenuState(param1,true);
+               this.showBardsBalladTooltip(param1.id == "option_accessibility");
+               dispatchEvent(new GameEvent(GameEvent.CALL,"OnItemActivated",[param1.type,param1.tag]));
+               this.mcOptionListModule.showWithData(param1.subElements);
+               this.mcInputFeedbackModule.removeButton(ACTION_USE);
+               this.mcInputFeedbackModule.appendButton(ACTION_CLOSE,NavigationCode.GAMEPAD_B,-1,"[[panel_mainmenu_back]]",true);
+               if(this.mcBlackBackground)
+               {
+                  this.mcBlackBackground.backgroundVisible = true;
+               }
+               dispatchEvent(new GameEvent(GameEvent.CALL,"OnShowOptionSubmenu",[param1.type,param1.tag,param1.id]));
+               return true;
+               break;
+            case IGMActionType_Close:
+               this.hideAnimation();
+               return false;
+            case IGMActionType_KeyBinds:
+               this.mcInputFeedbackModule.appendButton(ACTION_CLOSE,NavigationCode.GAMEPAD_B,-1,"[[panel_mainmenu_back]]",true);
+               this.storeCurrentMenuState(param1,true);
+               if(this.mcBlackBackground)
+               {
+                  this.mcBlackBackground.backgroundVisible = true;
+               }
+               return false;
+            case IGMActionType_ControllerHelp:
+               this.mcInputFeedbackModule.removeButton(ACTION_USE,true);
+               this.mcInputFeedbackModule.appendButton(ACTION_CLOSE,NavigationCode.GAMEPAD_B,-1,"[[panel_mainmenu_back]]",true);
+               this.storeCurrentMenuState(param1,true);
+               if(this.mcBlackBackground)
+               {
+                  this.mcBlackBackground.backgroundVisible = true;
+               }
+               return false;
+            case IGMActionType_Save:
+            case IGMActionType_Load:
+            case IGMActionType_Help:
+            case IGMActionType_ImportSave:
+            case IGMActionType_UIRescale:
+            case IGMActionType_NewGamePlus:
+            case IGMActionType_InstalledDLC:
+               this.storeCurrentMenuState(param1,true);
+               if(this.mcBlackBackground)
+               {
+                  this.mcBlackBackground.backgroundVisible = param1.type != IGMActionType_UIRescale;
+               }
+               return false;
+            case IGMActionType_ToggleRender:
+               return false;
+            case IGMActionType_NewGameLY:
+               dispatchEvent(new GameEvent(GameEvent.CALL,"OnNewGameLY"));
+               return false;
+         }
+         return false;
+      }
+      
+      protected function storeCurrentMenuState(param1:Object, param2:Boolean) : void
+      {
+         this.inPanel = param2;
+         this.previousEntries.push(this.menuListModule.mcList.dataProvider);
+         this.previousContainers.push(param1);
+         this.previousSelections.push(this.menuListModule.mcList.selectedIndex);
+         if(!this.inPanel)
+         {
+            this.menuListModule.titleText = param1.listTitle;
+         }
+      }
+      
+      protected function onStageClicked(param1:MouseEvent) : void
+      {
+         var _loc2_:MouseEventEx = param1 as MouseEventEx;
+         if(_loc2_.buttonIdx == MouseEventEx.RIGHT_BUTTON)
+         {
+            if(!this._isMainMenu && (this.previousContainers.length == 0 || this._panelMode))
+            {
+               this.closeMenu();
+            }
+            else if(!this.inPanel)
+            {
+               this.handleNavigateBack();
+            }
+            else
+            {
+               if(this.mcOptionListModule)
+               {
+                  this.mcOptionListModule.onRightClick(param1);
+               }
+               if(this.mcSaveSlotListModule)
+               {
+                  this.mcSaveSlotListModule.onRightClick(param1);
+               }
+               if(this.mcGameMappingModule)
+               {
+                  this.mcGameMappingModule.onRightClick(param1);
+               }
+               if(this.mcGammaModule)
+               {
+                  this.mcGammaModule.onRightClick(param1);
+               }
+               if(this.mcKeyBindModule)
+               {
+                  this.mcKeyBindModule.onRightClick(param1);
+               }
+               if(this.mcInstalledDLCModule)
+               {
+                  this.mcInstalledDLCModule.onRightClick(param1);
+               }
+               if(this.mcHelpModule)
+               {
+                  this.mcHelpModule.onRightClick(param1);
+               }
+               if(this.mcUIRescaleModule)
+               {
+                  this.mcUIRescaleModule.onRightClick(param1);
+               }
+            }
+         }
+         if(this.mcKeyBindModule)
+         {
+            this.mcKeyBindModule.onMouseClick(param1);
+         }
+      }
+      
+      protected function handleClosePressed(param1:ButtonEvent) : void
+      {
+         if(this.inPanel)
+         {
+            if(this.mcOptionListModule.visible)
+            {
+               this.mcOptionListModule.handleNavigateBack();
+            }
+            else
+            {
+               this.handleNavigateBack();
+            }
+         }
+      }
+      
+      public function handleNavigateBack() : Boolean
+      {
+         var _loc1_:DataProvider = null;
+         var _loc2_:int = 0;
+         if(Boolean(this.mcOptionListModule) && this.mcOptionListModule.visible)
+         {
+            dispatchEvent(new GameEvent(GameEvent.CALL,"OnOptionPanelNavigateBack"));
+         }
+         if(this.menuListModule)
+         {
+            this.menuListModule.visible = true;
+         }
+         if(this.mcInputBackground)
+         {
+            this.mcInputBackground.visible = true;
+         }
+         if(this.mcOptionListModule)
+         {
+            this.mcOptionListModule.hide();
+         }
+         if(this.mcSaveSlotListModule)
+         {
+            this.mcSaveSlotListModule.hide();
+         }
+         if(this.mcGameMappingModule)
+         {
+            this.mcGameMappingModule.hide();
+         }
+         if(this.mcGammaModule)
+         {
+            this.mcGammaModule.hide();
+         }
+         if(this.mcKeyBindModule)
+         {
+            this.mcKeyBindModule.hide();
+         }
+         if(this.mcInstalledDLCModule)
+         {
+            this.mcInstalledDLCModule.hide();
+         }
+         if(this.mcHelpModule)
+         {
+            this.mcHelpModule.hide();
+         }
+         if(this.mcUIRescaleModule)
+         {
+            this.mcUIRescaleModule.hide();
+         }
+         this.SetCloudSaveVisibility(false);
+         if(this._panelMode)
+         {
+            stage.visible = false;
+            this.closeMenu();
+            return true;
+         }
+         if(this.previousContainers.length > 0)
+         {
+            dispatchEvent(new GameEvent(GameEvent.CALL,"OnNavigatedBack"));
+            _loc1_ = this.previousEntries[this.previousEntries.length - 1];
+            _loc2_ = this.previousSelections[this.previousSelections.length - 1];
+            this.previousEntries.pop();
+            this.previousSelections.pop();
+            this.setListData(_loc1_,_loc2_);
+            this.mcInputFeedbackModule.removeButton(ACTION_DOWNLOAD,false);
+            this.mcInputFeedbackModule.removeButton(ACTION_X,true);
+            this.previousContainers.pop();
+            if(this.previousContainers.length > 0)
+            {
+               this.menuListModule.titleText = this.previousContainers[this.previousContainers.length - 1].listTitle;
+               this.mcInputFeedbackModule.appendButton(ACTION_CLOSE,NavigationCode.GAMEPAD_B,-1,"[[panel_mainmenu_back]]",false);
+               this.mcInputFeedbackModule.appendButton(ACTION_USE,NavigationCode.GAMEPAD_A,KeyCode.E,"[[panel_button_common_select]]",true);
+            }
+            else
+            {
+               if(this._platform == PlatformType.PLATFORM_SWITCH2 && Boolean(this.mcSwitchHoldMode))
+               {
+                  this.mcSwitchHoldMode.visible = false;
+               }
+               this.menuListModule.titleText = "";
+               if(this.mcBlackBackground)
+               {
+                  this.mcBlackBackground.backgroundVisible = false;
+               }
+               if(!this._isMainMenu)
+               {
+                  this.mcInputFeedbackModule.appendButton(ACTION_CLOSE,NavigationCode.GAMEPAD_B,-1,"[[panel_button_common_exit]]",false);
+               }
+               else
+               {
+                  this.mcInputFeedbackModule.removeButton(ACTION_CLOSE);
+               }
+               this.mcInputFeedbackModule.appendButton(ACTION_USE,NavigationCode.GAMEPAD_A,KeyCode.E,"[[panel_button_common_select]]",true);
+            }
+            this.mcInputFeedbackModule.appendButton(ACTION_SCROLL,NavigationCode.GAMEPAD_L3,-1,"[[panel_button_common_navigation]]",false);
+            this.mcInputFeedbackModule.removeButton(ACTION_X,true);
+            this.inPanel = false;
+            if(this.mcBlackBackground)
+            {
+               this.mcBlackBackground.backgroundVisible = false;
+            }
+            return true;
+         }
+         return false;
+      }
+      
+      public function updateOptionValue(param1:uint, param2:String) : void
+      {
+         var _loc4_:int = 0;
+         var _loc5_:Object = null;
+         var _loc3_:Object = null;
+         _loc5_ = this.findOptionDataRecursive(param1,this.rootData);
+         if(_loc5_ != null)
+         {
+            _loc5_.current = param2;
+            _loc5_.startingValue = param2;
+         }
+      }
+      
+      public function updateOptionLabel(param1:uint, param2:String) : void
+      {
+         var _loc4_:int = 0;
+         var _loc5_:Object = null;
+         var _loc3_:Object = null;
+         _loc5_ = this.findOptionDataRecursive(param1,this.rootData);
+         if(_loc5_ != null)
+         {
+            _loc5_.label = param2;
+            this.menuListModule.updateSelectedItemText(param2);
+         }
+      }
+      
+      private function findOptionDataRecursive(param1:uint, param2:Object) : Object
+      {
+         var _loc3_:int = 0;
+         var _loc4_:Object = null;
+         var _loc5_:Object = null;
+         var _loc6_:Array = null;
+         if(param2 is Array)
+         {
+            _loc6_ = param2 as Array;
+         }
+         else
+         {
+            if(!(param2 != null && param2.hasOwnProperty("tag")))
+            {
+               return null;
+            }
+            if(param2.tag == param1)
+            {
+               return param2;
+            }
+            _loc6_ = param2.subElements as Array;
+         }
+         if(_loc6_ != null)
+         {
+            _loc3_ = 0;
+            while(_loc3_ < _loc6_.length)
+            {
+               _loc5_ = this.findOptionDataRecursive(param1,_loc6_[_loc3_]);
+               if(_loc5_ != null)
+               {
+                  return _loc5_;
+               }
+               _loc3_++;
+            }
+         }
+         return null;
+      }
+      
+      public function setIsMainMenu(param1:Boolean) : void
+      {
+         if(this.mcAccountButtonPanel)
+         {
+            this.mcAccountButtonPanel.visible = param1;
+         }
+         if(this.mcUserNamePanel)
+         {
+            this.mcUserNamePanel.setIsMainMenu(param1);
+         }
+         this._isMainMenu = param1;
+         if(!this._isMainMenu)
+         {
+            this.mcInputFeedbackModule.appendButton(ACTION_CLOSE,NavigationCode.GAMEPAD_B,-1,"[[panel_button_common_exit]]",true);
+         }
+         else
+         {
+            if(this._platform == PlatformType.PLATFORM_XBOX1)
+            {
+               this.mcInputFeedbackModule.appendButton(ACTION_Y,NavigationCode.GAMEPAD_Y,-1,"[[panel_button_common_choose_profile]]",true);
+            }
+            this.mcInputFeedbackModule.removeButton(ACTION_CLOSE);
+         }
+      }
+      
+      protected function handlePanelClosed(param1:Event) : void
+      {
+         this.handleNavigateBack();
+      }
+      
+      protected function handleGamepadInfoRecieved(param1:Array) : void
+      {
+         if(this.mcGameMappingModule)
+         {
+            this.mcGameMappingModule.showWithData(param1,this._platform);
+         }
+         else
+         {
+            this.handleNavigateBack();
+         }
+      }
+      
+      public function getDeleteSaveString() : String
+      {
+         if(this._isPlatformPlayStation)
+         {
+            return "[[panel_mainmenu_deletesave_ps4]]";
+         }
+         if(this._isPlatformXBox)
+         {
+            return "[[panel_mainmenu_deletesave_x1]]";
+         }
+         return "[[panel_mainmenu_deletesave]]";
+      }
+      
+      protected function handleRecievedLoadSlots(param1:Array) : void
+      {
+         var _loc2_:Boolean = false;
+         if(Boolean(this.mcSaveSlotListModule) && param1.length > 0)
+         {
+            if(this.mcBlackBackground)
+            {
+               this.mcBlackBackground.backgroundVisible = true;
+            }
+            this.mcSaveSlotListModule.showWithData(param1,SaveSlotListModule.SLOT_MODE_LOAD);
+            this.mcInputFeedbackModule.appendButton(ACTION_USE,NavigationCode.GAMEPAD_A,KeyCode.E,"[[panel_mainmenu_loadgame]]",false);
+            this.mcInputFeedbackModule.appendButton(ACTION_CLOSE,NavigationCode.GAMEPAD_B,-1,"[[panel_mainmenu_back]]",true);
+            if(param1[0].id != "EMPTY" && param1[0].cloudStatus != CST_CLOUD)
+            {
+               _loc2_ = InputManager.getInstance().isSwitchPlatform();
+               this.mcInputFeedbackModule.appendButton(ACTION_X,_loc2_ ? NavigationCode.GAMEPAD_Y : NavigationCode.GAMEPAD_X,KeyCode.DELETE,this.getDeleteSaveString(),true);
+            }
+            this.SetCloudSaveVisibility(true);
+         }
+         else
+         {
+            this.handleNavigateBack();
+         }
+      }
+      
+      protected function handleRecievedSaveSlots(param1:Array) : void
+      {
+         var _loc2_:Boolean = false;
+         if(Boolean(this.mcSaveSlotListModule) && param1.length > 0)
+         {
+            if(this.mcBlackBackground)
+            {
+               this.mcBlackBackground.backgroundVisible = true;
+            }
+            this.mcSaveSlotListModule.showWithData(param1,SaveSlotListModule.SLOT_MODE_SAVES);
+            if(this._isPlatformXBox)
+            {
+               this.mcInputFeedbackModule.appendButton(ACTION_USE,NavigationCode.GAMEPAD_A,KeyCode.E,"[[panel_mainmenu_savegame_x1]]",false);
+            }
+            else if(this._isPlatformPlayStation)
+            {
+               this.mcInputFeedbackModule.appendButton(ACTION_USE,NavigationCode.GAMEPAD_A,KeyCode.E,"[[panel_mainmenu_savegame_ps4]]",false);
+            }
+            else
+            {
+               this.mcInputFeedbackModule.appendButton(ACTION_USE,NavigationCode.GAMEPAD_A,KeyCode.E,"[[panel_mainmenu_savegame]]",false);
+            }
+            this.mcInputFeedbackModule.appendButton(ACTION_CLOSE,NavigationCode.GAMEPAD_B,-1,"[[panel_mainmenu_back]]",true);
+            if(param1.length > 1 && param1[0].id != "EMPTY" && param1[0].cloudStatus != CST_CLOUD)
+            {
+               _loc2_ = InputManager.getInstance().isSwitchPlatform();
+               this.mcInputFeedbackModule.appendButton(ACTION_X,_loc2_ ? NavigationCode.GAMEPAD_Y : NavigationCode.GAMEPAD_X,KeyCode.DELETE,this.getDeleteSaveString(),true);
+            }
+            else
+            {
+               this.mcInputFeedbackModule.removeButton(ACTION_X,true);
+            }
+            this.SetCloudSaveVisibility(true);
+         }
+         else
+         {
+            this.handleNavigateBack();
+         }
+      }
+      
+      protected function handleReceivedImportSlots(param1:Array) : void
+      {
+         if(Boolean(this.mcSaveSlotListModule) && param1.length > 0)
+         {
+            if(this.mcBlackBackground)
+            {
+               this.mcBlackBackground.backgroundVisible = true;
+            }
+            this.mcSaveSlotListModule.showWithData(param1,SaveSlotListModule.SLOT_MODE_IMPORT);
+            this.mcInputFeedbackModule.appendButton(ACTION_USE,NavigationCode.GAMEPAD_A,KeyCode.E,"[[panel_button_common_select]]",false);
+            this.mcInputFeedbackModule.appendButton(ACTION_CLOSE,NavigationCode.GAMEPAD_B,-1,"[[panel_mainmenu_back]]",true);
+         }
+         else
+         {
+            this.handleNavigateBack();
+         }
+      }
+      
+      protected function handleReceivedNewGamePlusSlots(param1:Array) : void
+      {
+         if(Boolean(this.mcSaveSlotListModule) && param1.length > 0)
+         {
+            if(this.mcBlackBackground)
+            {
+               this.mcBlackBackground.backgroundVisible = true;
+            }
+            this.mcSaveSlotListModule.showWithData(param1,SaveSlotListModule.SLOT_MODE_NEWGAME_PLUS);
+            this.mcInputFeedbackModule.appendButton(ACTION_USE,NavigationCode.GAMEPAD_A,KeyCode.E,"[[panel_button_common_select]]",false);
+            this.mcInputFeedbackModule.appendButton(ACTION_CLOSE,NavigationCode.GAMEPAD_B,-1,"[[panel_mainmenu_back]]",true);
+         }
+         else
+         {
+            this.handleNavigateBack();
+         }
+      }
+      
+      protected function handleSetUIRescale(param1:Object) : void
+      {
+         if(this.mcUIRescaleModule)
+         {
+            if(this.mcBlackBackground)
+            {
+               this.mcBlackBackground.backgroundVisible = false;
+            }
+            this.mcUIRescaleModule.show(param1);
+            this.mcInputFeedbackModule.removeButton(ACTION_USE,true);
+            this.mcInputFeedbackModule.appendButton(ACTION_CLOSE,NavigationCode.GAMEPAD_B,-1,"[[panel_mainmenu_back]]",true);
+         }
+         else
+         {
+            this.handleNavigateBack();
+         }
+      }
+      
+      protected function handleKeybindValuesSet(param1:Array) : void
+      {
+         this.mcKeyBindModule.showWithData(param1);
+      }
+      
+      protected function handleInstalledDLCsSet(param1:Array) : void
+      {
+         this.mcInstalledDLCModule.showWithData(param1);
+         this.mcInputFeedbackModule.removeButton(ACTION_USE,true);
+         if(param1.length < 2)
+         {
+            this.mcInputFeedbackModule.removeButton(ACTION_SCROLL,true);
+         }
+      }
+      
+      public function showHelpPanel() : void
+      {
+         if(this.mcBlackBackground)
+         {
+            this.mcBlackBackground.backgroundVisible = true;
+         }
+         this.mcHelpModule.show();
+         this.mcInputFeedbackModule.removeButton(ACTION_USE,true);
+         this.mcInputFeedbackModule.appendButton(ACTION_CLOSE,NavigationCode.GAMEPAD_B,-1,"[[panel_mainmenu_back]]",true);
+      }
+      
+      protected function onSaveSlotSelected(param1:ListEvent) : void
+      {
+         var _loc2_:SaveSlotItemRenderer = null;
+         var _loc3_:Boolean = false;
+         if(this.mcSaveSlotListModule.slotMode != SaveSlotListModule.SLOT_MODE_IMPORT)
+         {
+            _loc2_ = this.mcSaveSlotListModule.mcScrollingList.getSelectedRenderer() as SaveSlotItemRenderer;
+            if(Boolean(_loc2_) && Boolean(_loc2_.data))
+            {
+               if(_loc2_.data.tag == -1)
+               {
+                  this.mcInputFeedbackModule.removeButton(ACTION_X,true);
+               }
+               else if(_loc2_.data.cloudStatus == CST_CLOUD)
+               {
+                  this.mcInputFeedbackModule.removeButton(ACTION_X,true);
+               }
+               else if(this.mcSaveSlotListModule.slotMode != SaveSlotListModule.SLOT_MODE_NEWGAME_PLUS)
+               {
+                  _loc3_ = InputManager.getInstance().isSwitchPlatform();
+                  this.mcInputFeedbackModule.appendButton(ACTION_X,_loc3_ ? NavigationCode.GAMEPAD_Y : NavigationCode.GAMEPAD_X,KeyCode.DELETE,this.getDeleteSaveString(),true);
+               }
+            }
+         }
+      }
+      
+      public function updateSaveSlot() : void
+      {
+         var timer:Timer = new Timer(200,1);
+         timer.addEventListener(TimerEvent.TIMER,function(param1:TimerEvent):void
+         {
+            if(mcSaveSlotListModule.enabled)
+            {
+               onSaveSlotSelected(null);
+            }
+         });
+         timer.start();
+      }
+      
+      public function onSaveScreenshotLoaded() : void
+      {
+         this.mcSaveSlotListModule.onLoadingScreenshotComplete();
+      }
+      
+      public function onSetModioBorderVisibility(param1:Boolean) : void
+      {
+         this.mcSaveSlotListModule.onSetModioBorderVisibility(param1);
+      }
+      
+      public function setGameLogoLanguage(param1:String) : void
+      {
+         var _loc2_:MovieClip = null;
+         var _loc3_:MovieClip = null;
+         if(this.menuListModule)
+         {
+            this.menuListModule.setGameLogoLanguage(param1);
+         }
+         if(this.mcCustomDialogEp1)
+         {
+            _loc2_ = this.mcCustomDialogEp1.getChildByName("HeartsOfStoneImg") as MovieClip;
+            if(_loc2_)
+            {
+               _loc2_.gotoAndStop(param1);
+            }
+         }
+         if(this.mcCustomDialogEp2)
+         {
+            _loc3_ = this.mcCustomDialogEp2.getChildByName("BloodAndWineImg") as MovieClip;
+            if(_loc3_)
+            {
+               _loc3_.gotoAndStop(param1);
+            }
+         }
+      }
+      
+      public function showApplyPresetInputFeedback(param1:Boolean) : void
+      {
+         if(this._lastSetShowPresetInputFeedback == param1)
+         {
+            return;
+         }
+         this._lastSetShowPresetInputFeedback = param1;
+         if(param1)
+         {
+            this.mcInputFeedbackModule.appendButton(ACTION_APPLY_PRESET,NavigationCode.GAMEPAD_A,KeyCode.E,"[[panel_common_apply]]",true);
+         }
+         else
+         {
+            this.mcInputFeedbackModule.removeButton(ACTION_APPLY_PRESET,true);
+         }
+      }
+      
+      protected function handleOptionPresetChanged(param1:Object) : void
+      {
+         var _loc2_:Object = null;
+         var _loc3_:Object = null;
+         var _loc4_:Object = null;
+         var _loc7_:Object = null;
+         var _loc8_:int = 0;
+         var _loc9_:int = 0;
+         var _loc11_:Object = null;
+         var _loc12_:Boolean = false;
+         var _loc5_:uint = uint(param1.presetGroupID);
+         var _loc6_:Array = param1.optionList as Array;
+         var _loc10_:int = 0;
+         while(_loc10_ < this.rootData.length)
+         {
+            _loc4_ = this.rootData[_loc10_];
+            if(_loc4_.type == IGMActionType_Options)
+            {
+               _loc2_ = _loc4_;
+               break;
+            }
+            _loc10_++;
+         }
+         if(_loc2_)
+         {
+            _loc3_ = this.searchForPresetRecursive(_loc2_,_loc5_);
+         }
+         if(_loc3_)
+         {
+            _loc8_ = 0;
+            while(_loc8_ < _loc6_.length)
+            {
+               _loc7_ = _loc6_[_loc8_];
+               _loc9_ = 0;
+               while(_loc9_ < _loc3_.subElements.length)
+               {
+                  _loc4_ = _loc3_.subElements[_loc9_];
+                  if(_loc4_.tag == _loc7_.optionName)
+                  {
+                     _loc4_.current = _loc7_.optionValue;
+                     _loc4_.startingValue = _loc7_.optionValue;
+                     _loc4_.skip = _loc7_.skip;
+                     _loc4_.lock = _loc7_.lock;
+                     _loc4_.disabled = _loc7_.disabled;
+                     break;
+                  }
+                  _loc9_++;
+               }
+               _loc8_++;
+            }
+            if(this.previousContainers.length > 0 && this.mcOptionListModule.visible)
+            {
+               _loc11_ = this.previousContainers[this.previousContainers.length - 1];
+               _loc12_ = false;
+               if(_loc11_)
+               {
+                  _loc9_ = 0;
+                  while(_loc9_ < _loc11_.subElements.length)
+                  {
+                     _loc4_ = _loc11_.subElements[_loc9_];
+                     if(_loc4_.id == "Presets" && _loc4_.GroupName == _loc5_)
+                     {
+                        _loc12_ = true;
+                        break;
+                     }
+                     _loc9_++;
+                  }
+                  if(_loc12_)
+                  {
+                     this.mcOptionListModule.updateData(_loc3_.subElements as Array);
+                  }
+               }
+            }
+            return;
+         }
+      }
+      
+      protected function searchForPresetRecursive(param1:Object, param2:uint) : Object
+      {
+         var _loc3_:Object = null;
+         var _loc4_:Object = null;
+         var _loc5_:int = 0;
+         if(Boolean(param1) && Boolean(param1.subElements))
+         {
+            _loc5_ = 0;
+            while(_loc5_ < param1.subElements.length)
+            {
+               _loc4_ = param1.subElements[_loc5_];
+               if((Boolean(_loc4_)) && Boolean(_loc4_.id == "Presets") && _loc4_.GroupName == param2)
+               {
+                  _loc3_ = param1;
+                  break;
+               }
+               if(_loc4_.id != "Presets" && !_loc4_.hasOwnProperty("startingValue") && _loc4_.hasOwnProperty("type") && (_loc4_.type == IGMActionType_MenuHolder || _loc4_.type == IGMActionType_MenuLastHolder))
+               {
+                  _loc3_ = this.searchForPresetRecursive(_loc4_,param2);
+               }
+               if(_loc3_ != null)
+               {
+                  break;
+               }
+               _loc5_++;
+            }
+         }
+         return _loc3_;
+      }
+      
+      override protected function onLastMoveStatusChanged() : *
+      {
+         if(this.menuListModule)
+         {
+            this.menuListModule.onLastMoveStatusChanged(_lastMoveWasMouse);
+         }
+         if(this.mcOptionListModule)
+         {
+            this.mcOptionListModule.lastMoveWasMouse = _lastMoveWasMouse;
+         }
+         if(this.mcKeyBindModule)
+         {
+            this.mcKeyBindModule.lastMoveWasMouse = _lastMoveWasMouse;
+         }
+         if(this.mcSaveSlotListModule)
+         {
+            this.mcSaveSlotListModule.lastMoveWasMouse = _lastMoveWasMouse;
+         }
+         if(this.mcInstalledDLCModule)
+         {
+            this.mcInstalledDLCModule.lastMoveWasMouse = _lastMoveWasMouse;
+         }
+      }
+      
+      public function NewGameLYGoodToGo() : void
+      {
+         var _loc1_:BaseListItem = this.menuListModule.mcList.getRendererAt(this.menuListModule.mcList.selectedIndex) as BaseListItem;
+         if(!_loc1_ || !_loc1_.data)
+         {
+            return;
+         }
+         var _loc2_:Object = _loc1_.data;
+         var _loc3_:int = int(_loc2_.tag);
+         var _loc4_:int = int(_loc2_.type);
+         this.storeCurrentMenuState(_loc2_,false);
+         if(Boolean(_loc2_.subElements) && Boolean(_loc2_.subElements.length > 0) && _loc2_.subElements[0].id == "mainmenu_BardsBallad")
+         {
+            this.setListData(new DataProvider(_loc2_.subElements),1);
+         }
+         else
+         {
+            this.setListData(new DataProvider(_loc2_.subElements),_loc2_.id == "NewGame" ? 1 : 0);
+         }
+         this.mcInputFeedbackModule.appendButton(ACTION_USE,NavigationCode.GAMEPAD_A,KeyCode.E,"[[panel_button_common_select]]",true);
+         this.mcInputFeedbackModule.appendButton(ACTION_CLOSE,NavigationCode.GAMEPAD_B,-1,"[[panel_mainmenu_back]]",true);
+         if(this.mcBlackBackground)
+         {
+            this.mcBlackBackground.backgroundVisible = false;
+         }
+      }
+      
+      public function UpdateAnchorsAspectRatio(param1:int, param2:int) : void
+      {
+         if(!this.mcUIRescaleModule)
+         {
+            return;
+         }
+         var _loc3_:int = AspectRatio.getCurrentAspectRatio(param1,param2);
+         switch(_loc3_)
+         {
+            case AspectRatio.ASPECT_RATIO_DEFAULT:
+            case AspectRatio.ASPECT_RATIO_21_9:
+               this.mcUIRescaleModule.mcScaleFrame.gotoAndStop(_loc3_);
+               break;
+            case AspectRatio.ASPECT_RATIO_UNDEFINED:
+         }
+      }
+      
+      public function showModdedTooltip(param1:W3MenuListItemRenderer, param2:Boolean) : *
+      {
+         if(param2)
+         {
+            this.mcModdedTooltip.visible = true;
+            this.mcModdedTooltip.x = this.menuListModule.x + param1.x + param1.width - 109;
+            this.mcModdedTooltip.y = this.menuListModule.y + param1.y + (param1.height - this.mcModdedTooltip.height) / 2 - 4;
+         }
+         else
+         {
+            this.mcModdedTooltip.visible = false;
+         }
+      }
+      
+      public function showModioLoadIndicator(param1:Boolean) : *
+      {
+         this.mcLoadIndicator.visible = param1;
+      }
+      
+      public function callLogoLoad(param1:W3UILoader, param2:String, param3:String = "original") : *
+      {
+         if(!this.logoLoadHandler)
+         {
+            this.logoLoadHandler = new ModImageLoadHandler();
+            addChild(this.logoLoadHandler);
+         }
+         this.logoLoadHandler.addLoader(param1,param2,-1,param3);
+      }
+      
+      public function handleImageLoaded(param1:String, param2:String, param3:String, param4:String, param5:int = -1) : *
+      {
+         param4 = "img://" + param4 + ".modimg";
+         if(param3 == "logo")
+         {
+            this.logoLoadHandler.onImageLoaded(param1,param2,param4);
+         }
+      }
+      
+      public function showBardsBalladTooltip(param1:Boolean) : void
+      {
+         this.cachedBalladTooltipVis = param1;
+         if(this.cachedBalladTooltipText.length == 0)
+         {
+            param1 = false;
+         }
+         this.mcOptionListModule.tooltip.visible = param1;
+      }
+      
+      public function updateBardsBalladText(param1:String) : void
+      {
+         this.cachedBalladTooltipText = param1;
+         if(CoreComponent.isArabicAligmentMode)
+         {
+            this.mcOptionListModule.tooltip.textField.htmlText = "<p align=\"right\">" + param1 + "</p>";
+         }
+         else
+         {
+            this.mcOptionListModule.tooltip.textField.htmlText = param1;
+         }
+         this.mcOptionListModule.tooltip.mcFrame.height = this.mcOptionListModule.tooltip.textField.textHeight + BALLAD_TOOLTIP_TEXT_MARGIN * 2 + BALLAD_TOOLTIP_FRAME_EXTRA;
+         this.mcOptionListModule.tooltip.textField.y = BALLAD_TOOLTIP_TEXT_MARGIN - 10;
+         this.showBardsBalladTooltip(this.cachedBalladTooltipVis);
+      }
+      
+      public function showMyRewardsPanel(param1:Array) : void
+      {
+         this.showMainMenuButtonPanel(false);
+         this.mcMyRewardsPanel.visible = true;
+         this.mcMyRewardsPanel.setData(param1);
+         this.mcMyRewardsPanel.addEventListener(MyRewardsPanel.EVENT_RESULT_CLOSE,this.handleMyRewardsResultAccept,false,0,true);
+         this.mcMyRewardsPanel.addEventListener(MyRewardsPanel.EVENT_RESULT_LOGOUT,this.handleMyRewardsResultLogOut,false,0,true);
+      }
+      
+      public function closeMyRewardsPanel() : void
+      {
+         this.mcMyRewardsPanel.removeEventListener(MyRewardsPanel.EVENT_RESULT_CLOSE,this.handleMyRewardsResultAccept,false);
+         this.mcMyRewardsPanel.removeEventListener(MyRewardsPanel.EVENT_RESULT_LOGOUT,this.handleMyRewardsResultLogOut,false);
+         this.mcMyRewardsPanel.visible = false;
+         this.showMainMenuButtonPanel(true);
+      }
+      
+      private function handleMyRewardsResultLogOut() : void
+      {
+         dispatchEvent(new GameEvent(GameEvent.CALL,"OnGalaxyUnlinkAccounts"));
+         this.closeMyRewardsPanel();
+      }
+      
+      private function handleMyRewardsResultAccept() : void
+      {
+         this.closeMyRewardsPanel();
+      }
+      
+      private function handleAccountButtonClickOrTap(param1:Event = null) : void
+      {
+         dispatchEvent(new GameEvent(GameEvent.CALL,"OnRedAccountButtonActivated"));
+      }
+      
+      public function showTelemetryDataRequestPopup(param1:String, param2:String, param3:String) : void
+      {
+         this.mcOptionListModule.showTelemetryDataRequestPopup(param1,param2,param3);
+      }
+      
+      internal function __setProp_mcCloudSaveButton_Scene1_mcCloudSaveButton_0() : *
+      {
+         try
+         {
+            this.mcCloudSaveButton["componentInspectorSetting"] = true;
+         }
+         catch(e:Error)
+         {
+         }
+         this.mcCloudSaveButton.autoRepeat = false;
+         this.mcCloudSaveButton.autoSize = "none";
+         this.mcCloudSaveButton.data = "";
+         this.mcCloudSaveButton.enabled = true;
+         this.mcCloudSaveButton.enableInitCallback = false;
+         this.mcCloudSaveButton.focusable = true;
+         this.mcCloudSaveButton.label = "Placeholder";
+         this.mcCloudSaveButton.selected = false;
+         this.mcCloudSaveButton.toggle = false;
+         this.mcCloudSaveButton.visible = true;
+         try
+         {
+            this.mcCloudSaveButton["componentInspectorSetting"] = false;
+         }
+         catch(e:Error)
+         {
+         }
+      }
+      
+      internal function __setProp_mcCloseBtn_Scene1_mcCloseBtn_0() : *
+      {
+         try
+         {
+            this.mcCloseBtn["componentInspectorSetting"] = true;
+         }
+         catch(e:Error)
+         {
+         }
+         this.mcCloseBtn.autoRepeat = false;
+         this.mcCloseBtn.autoSize = "none";
+         this.mcCloseBtn.data = "";
+         this.mcCloseBtn.enabled = true;
+         this.mcCloseBtn.enableInitCallback = false;
+         this.mcCloseBtn.focusable = false;
+         this.mcCloseBtn.label = "";
+         this.mcCloseBtn.selected = false;
+         this.mcCloseBtn.showOnGamepad = false;
+         this.mcCloseBtn.showOnMouseKeyboard = true;
+         this.mcCloseBtn.toggle = false;
+         this.mcCloseBtn.visible = true;
+         try
+         {
+            this.mcCloseBtn["componentInspectorSetting"] = false;
+         }
+         catch(e:Error)
+         {
+         }
+      }
+      
+      internal function frame1() : *
+      {
+         stop();
+      }
+   }
+}
+

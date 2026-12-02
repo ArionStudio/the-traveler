@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "identity": {
+    "pid": 28996,
+    "startedUtc": "2026-10-09T07:39:01.7268083Z",
+    "hwnd": 1251288
+  },
+  "windowRect": [
+    20,
+    40,
+    1620,
+    1040
+  ],
+  "capture": {
+    "file": "/mnt/data/user/agent-state/the-traveler/completion-20261008/cold-session-3f48043aee324f73bfe53dd870484e1f/lifecycle/b5b85279601e43848577a97623cd64d1.png",
+    "captureMode": "visible-screen-region",
+    "targetPixelsVerified": false,
+    "visualStateVerified": false,
+    "visualPending": true
+  },
+  "captureSHA256": "d8531d50b3a0f372049b9c4bc629c1af32b8991736894d64ac4bff6bc636ca86",
+  "capturedAtUtc": "2026-10-09T07:56:28.860417Z",
+  "visualVerified": false,
+  "smokeVerified": false
+}

@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "priorNativeAttemptRoot": "C:/WitcherMod/verification/footprint-resident-cook-edbfaf33a1924faaaa5296a8eae14e5b",
+  "priorNativeFixturePassed": 11,
+  "priorCookStarted": false,
+  "priorFailure": "PowerShell addition/comma precedence concatenated three directory paths into one string; actual GetFullPath rejected before reservation/tool",
+  "readOnlyDiagnosticConfirmed": true,
+  "diagnosticPin": {
+    "path": "/mnt/data/user/agent-state/the-traveler/footprint-resident-cook-native-20261009-v3/readonly-prefix-diagnostic.json",
+    "sha256": "86933a49a65c97c03566d934306c41932dc6abc69ae6d1b1ac5a67c8ebc253fc"
+  },
+  "freshPackage": "/mnt/data/user/agent-state/the-traveler/footprint-resident-cook-20261009-v4/package",
+  "freshRuntimeRoot": "C:/WitcherMod/verification/footprint-resident-cook-28d1a0b015cd4fe097a2a6087529e15e",
+  "packageManifestSHA256": "18b2c36ccf95f4b2f4cf0df6768d5b33a6aa3d8c218e41d3b86c76145ff9b02a",
+  "change": "Only parenthesize each of the three directory expressions. Resource/serializer/provenance bytes unchanged.",
+  "localActualASTHelperAssertionsPassed": 12,
+  "independentSourcePackageApproval": "ui_data_review",
+  "nativePS5FixtureVerified": false,
+  "nativeTextureParserVerified": false,
+  "nativeCookVerified": false,
+  "nativeRenderVerified": false,
+  "installedWritten": false,
+  "oldAttemptReplayed": false
+}

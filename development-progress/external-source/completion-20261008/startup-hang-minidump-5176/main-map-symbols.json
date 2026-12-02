@@ -1,0 +1,210 @@
+{
+  "schemaVersion": 1,
+  "mapTimestamp": "6abe1bcb",
+  "dumpEditorTimestamp": "0x6abe1bcb",
+  "preferredBase": "0x140000000",
+  "lines": 2189029,
+  "matchedSymbolLines": 2188942,
+  "elapsedSeconds": 5.710613716044463,
+  "nearestSymbols": [
+    {
+      "targetRva": "0x4b82da",
+      "nearestLower": {
+        "symbol": "??$ReallocateAlignedHybrid@VPoolDefault@red@@@Memory@@YAPEAXPEAX_K1W4EMemoryClass@@@Z",
+        "symbolRvaNumber": 4948368,
+        "symbolRva": "0x4b8190",
+        "object": "f i 2dArrayEditor.obj",
+        "line": 2238,
+        "distance": "0x14a"
+      }
+    },
+    {
+      "targetRva": "0x4bd7a6",
+      "nearestLower": {
+        "symbol": "?OnFree@AllocationMetricsCollector@MemoryFramework@Red@@QEAAXIIPEBXW4EAllocatorFreeResults@23@_K@Z",
+        "symbolRvaNumber": 4969904,
+        "symbolRva": "0x4bd5b0",
+        "object": "f i 2dArrayEditor.obj",
+        "line": 2478,
+        "distance": "0x1f6"
+      }
+    },
+    {
+      "targetRva": "0x17e7c26",
+      "nearestLower": {
+        "symbol": "?OnDeallocate@MetricsRegistry@memory@red@@QEAAXIAEBUBlock@23@@Z",
+        "symbolRvaNumber": 25066496,
+        "symbolRva": "0x17e7c00",
+        "object": "f   redMemory:metricsRegistry.obj",
+        "line": 68627,
+        "distance": "0x26"
+      }
+    },
+    {
+      "targetRva": "0x17e7c7a",
+      "nearestLower": {
+        "symbol": "?OnReallocate@MetricsRegistry@memory@red@@QEAAXIAEBUBlock@23@0@Z",
+        "symbolRvaNumber": 25066576,
+        "symbolRva": "0x17e7c50",
+        "object": "f   redMemory:metricsRegistry.obj",
+        "line": 68628,
+        "distance": "0x2a"
+      }
+    },
+    {
+      "targetRva": "0x17f1ccf",
+      "nearestLower": {
+        "symbol": "?PostAllocation@Hook@memory@red@@QEAAXAEAUHookPostParameter@23@I@Z",
+        "symbolRvaNumber": 25107616,
+        "symbolRva": "0x17f1ca0",
+        "object": "f   redMemory:hook.obj",
+        "line": 68868,
+        "distance": "0x2f"
+      }
+    },
+    {
+      "targetRva": "0x1801a70",
+      "nearestLower": {
+        "symbol": "??0CUnicodeToAnsi@@QEAA@PEB_W@Z",
+        "symbolRvaNumber": 25172544,
+        "symbolRva": "0x1801a40",
+        "object": "f   redContainers:stringLocale.obj",
+        "line": 69222,
+        "distance": "0x30"
+      }
+    },
+    {
+      "targetRva": "0x1801c7d",
+      "nearestLower": {
+        "symbol": "?Convert@CUnicodeToAnsi@@AEAAXPEB_WI@Z",
+        "symbolRvaNumber": 25172848,
+        "symbolRva": "0x1801b70",
+        "object": "f   redContainers:stringLocale.obj",
+        "line": 69226,
+        "distance": "0x10d"
+      }
+    },
+    {
+      "targetRva": "0x39dfed9",
+      "nearestLower": {
+        "symbol": "??1?$TString@D@@QEAA@XZ",
+        "symbolRvaNumber": 60686016,
+        "symbolRva": "0x39dfec0",
+        "object": "f i core:string.obj",
+        "line": 225836,
+        "distance": "0x19"
+      }
+    },
+    {
+      "targetRva": "0x3a185cd",
+      "nearestLower": {
+        "symbol": "?MapFileToDependencyCache@IDepot@@QEAA?BIPEAVCDiskFile@@@Z",
+        "symbolRvaNumber": 60916976,
+        "symbolRva": "0x3a184f0",
+        "object": "f   core:depot.obj",
+        "line": 227157,
+        "distance": "0xdd"
+      }
+    },
+    {
+      "targetRva": "0x3a90865",
+      "nearestLower": {
+        "symbol": "?AddFile@CDirectory@@UEAAXPEAVCDiskFile@@_N@Z",
+        "symbolRvaNumber": 61409296,
+        "symbolRva": "0x3a90810",
+        "object": "f   core:directory.obj",
+        "line": 228958,
+        "distance": "0x55"
+      }
+    },
+    {
+      "targetRva": "0x3a918c8",
+      "nearestLower": {
+        "symbol": "?RepopulateDirectory@CDirectory@@MEAAX_N0@Z",
+        "symbolRvaNumber": 61413216,
+        "symbolRva": "0x3a91760",
+        "object": "f   core:directory.obj",
+        "line": 228978,
+        "distance": "0x168"
+      }
+    },
+    {
+      "targetRva": "0x3a91d47",
+      "nearestLower": {
+        "symbol": "?RepopulateDirectory@CDirectory@@MEAAX_N0@Z",
+        "symbolRvaNumber": 61413216,
+        "symbolRva": "0x3a91760",
+        "object": "f   core:directory.obj",
+        "line": 228978,
+        "distance": "0x5e7"
+      }
+    },
+    {
+      "targetRva": "0x3aac9ab",
+      "nearestLower": {
+        "symbol": "??0CSystemFindFile@@QEAA@PEBD@Z",
+        "symbolRvaNumber": 61524096,
+        "symbolRva": "0x3aac880",
+        "object": "f   core:systemWin32.obj",
+        "line": 229359,
+        "distance": "0x12b"
+      }
+    },
+    {
+      "targetRva": "0x3aaca4d",
+      "nearestLower": {
+        "symbol": "??ECSystemFindFile@@QEAAXXZ",
+        "symbolRvaNumber": 61524528,
+        "symbolRva": "0x3aaca30",
+        "object": "f   core:systemWin32.obj",
+        "line": 229362,
+        "distance": "0x1d"
+      }
+    },
+    {
+      "targetRva": "0x3afd2e0",
+      "nearestLower": {
+        "symbol": "?MapIndexToResource@CDependencyCache@@QEBA?BVCResourceId@ResourceManagement@Core@Red@@I@Z",
+        "symbolRvaNumber": 61854400,
+        "symbolRva": "0x3afd2c0",
+        "object": "f   core:dependencyCache.obj",
+        "line": 230329,
+        "distance": "0x20"
+      }
+    },
+    {
+      "targetRva": "0x5f2cc68",
+      "nearestLower": {
+        "symbol": "??_C@_11LOCGONAA@@",
+        "symbolRvaNumber": 99798120,
+        "symbolRva": "0x5f2cc68",
+        "object": "2dArrayEditor.obj",
+        "line": 384267,
+        "distance": "0x0"
+      }
+    },
+    {
+      "targetRva": "0xb75b4b0",
+      "nearestLower": {
+        "symbol": "?s_proxy@?1??GetProxy@internal@memory@red@@YAAEAUMetricsProxy@234@XZ@4U5234@A",
+        "symbolRvaNumber": 192263344,
+        "symbolRva": "0xb75b4b0",
+        "object": "redMemory:poolUtils.obj",
+        "line": 2162960,
+        "distance": "0x0"
+      }
+    },
+    {
+      "targetRva": "0xbe22a00",
+      "nearestLower": {
+        "symbol": "?s_vault@memory@red@@3UVaultProxy@12@A",
+        "symbolRvaNumber": 199371264,
+        "symbolRva": "0xbe22a00",
+        "object": "redMemory:vault.obj",
+        "line": 2162978,
+        "distance": "0x0"
+      }
+    }
+  ],
+  "claims": "nearest lower map symbols; only editor3aaca4d has partial unwind support so far"
+}

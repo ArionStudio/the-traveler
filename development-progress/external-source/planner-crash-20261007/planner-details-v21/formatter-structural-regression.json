@@ -1,0 +1,14 @@
+{
+  "mathMinArgumentSequence": [
+    "getlex QName(PackageNamespace(\"\"),\"Math\")",
+    "getlocal 9",
+    "getproperty QName(PackageNamespace(\"\"),\"textHeight\")",
+    "pushbyte 6",
+    "add",
+    "getlocal 13",
+    "callproperty QName(PackageNamespace(\"\"),\"min\"), 2"
+  ],
+  "branchesInsideArgumentSequence": 0,
+  "branchesTargetingMathMin": 0,
+  "defaultsPreserved": true
+}

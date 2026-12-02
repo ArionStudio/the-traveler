@@ -1,0 +1,102 @@
+{
+  "session": {
+    "pid": 25824,
+    "startedUtc": "2026-10-11T12:04:00.8232482Z",
+    "project": "C:/WitcherMod/verification/desktop-runner-v1/project/traveler_automation/traveler_automation.w3edit",
+    "fixture": "C:/WitcherMod/verification/desktop-runner-v1/baseline/gamesaves/AutoSave_11eed1_7ea49800_4ee2eca.sav",
+    "state": "project_open",
+    "isolatedOperationId": "568ae3db125749a98cd6387147e5eaf9",
+    "isolatedExecutable": "C:/WitcherMod/verification/desktop-runner-v1/runtime/568ae3db125749a98cd6387147e5eaf9/bin/x64_RedKit/editor.exe",
+    "isolatedExecutableSHA256": "422cebbcefde36375908cdd78d097a4672ef26f28494b2f1dc09b66b7a72aa46",
+    "isolatedManifestSHA256": "0ecca3619fb591aaf1fdb333529c2ec0ded33bff46aa61fa52694508a9b05829",
+    "isolatedProofSHA256": "f7685bd8c66ce3af5ca2a412defb4e19dba8ed0dcdb13f58cd4a8a14f852186c",
+    "isolatedSaveRoot": "C:/Users/user/Documents/TheTraveler-Verification-568ae3db125749a98cd6387147e5eaf9/gamesaves",
+    "isolatedSaveTrialAuthorized": false,
+    "isolatedRequireProtectionHeld": true,
+    "isolatedRelaunchAttemptId": "ac5b1c77a8dd406d9a0356745c2dc294",
+    "isolatedRelaunchSpecSHA256": "559e2bf2eaabcfde59439abd625af716e8d24142bfe3ea75eabaa79c39e880e6",
+    "notAfterUtc": "2026-10-11T14:00:00Z",
+    "createdSaveLoadSHA256": "9f052332545721230d0ab2b3048cb0fce9789c99169e597fd7f1f7d379d09dc0",
+    "startupFocusAttempted": true,
+    "resumeFocusAttempted": true,
+    "beforeFixtureLoadRequired": true
+  },
+  "observed": {
+    "foreground": 658046,
+    "windows": [
+      {
+        "hwnd": 264832,
+        "pid": 25824,
+        "startedUtc": "2026-10-11T12:04:00.8232482Z",
+        "title": "",
+        "enabled": true,
+        "minimized": false,
+        "rect": [
+          726,
+          153,
+          840,
+          173
+        ]
+      },
+      {
+        "hwnd": 203762,
+        "pid": 25824,
+        "startedUtc": "2026-10-11T12:04:00.8232482Z",
+        "title": "",
+        "enabled": true,
+        "minimized": false,
+        "rect": [
+          726,
+          153,
+          845,
+          178
+        ]
+      },
+      {
+        "hwnd": 658046,
+        "pid": 25824,
+        "startedUtc": "2026-10-11T12:04:00.8232482Z",
+        "title": "traveler_automation - The Witcher 3 REDkit - Build  (D3D12) 5.0.1044630  (Oct  1 2026)",
+        "enabled": true,
+        "minimized": false,
+        "rect": [
+          20,
+          40,
+          1620,
+          1040
+        ]
+      },
+      {
+        "hwnd": 72612,
+        "pid": 25824,
+        "startedUtc": "2026-10-11T12:04:00.8232482Z",
+        "title": "Asset Browser",
+        "enabled": true,
+        "minimized": false,
+        "rect": [
+          80,
+          223,
+          949,
+          868
+        ]
+      }
+    ],
+    "id": "54f564580fbc4058868a5f87538b2af4",
+    "ok": true,
+    "elapsedMs": 214.22160000000002,
+    "workerPid": 10992,
+    "editorProcesses": [
+      {
+        "pid": 25824,
+        "startedUtc": "2026-10-11T12:04:00.8232482Z",
+        "session": 1
+      }
+    ],
+    "session": 1,
+    "clientElapsedMs": 612.7337079960853
+  },
+  "previousFocusReused": true,
+  "focusInputRepeated": false,
+  "loadClickPreviouslyStarted": false,
+  "helperEvidence": "/mnt/data/user/agent-state/the-traveler/completion-20261011/repeated-history-v16-check.json"
+}

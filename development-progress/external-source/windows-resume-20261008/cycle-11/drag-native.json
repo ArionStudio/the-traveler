@@ -1,0 +1,34 @@
+{
+  "receipt": {
+    "inputAttempted": true,
+    "id": "fec3b22849364eabbf4f544aa6b0da57",
+    "buttonOrKeyReleased": true,
+    "releaseAttempted": true,
+    "applicationEffectVerified": false,
+    "inputDispatched": true,
+    "inputOutcomeUnknown": false,
+    "completedIncrements": 8,
+    "pointerMoveAttempted": true,
+    "pointerMoved": true,
+    "partialDispatched": false,
+    "elapsedMs": 628.6809000000001,
+    "ok": true,
+    "workerPid": 5436,
+    "clientElapsedMs": 952.0136949140579
+  },
+  "clientElapsedSeconds": 1.4066254730569199,
+  "data": {
+    "x": 1200,
+    "y": 2000,
+    "endX": 1320,
+    "endY": 2080,
+    "durationMs": 400,
+    "steps": 8
+  },
+  "rect": [
+    -10,
+    -10,
+    2170,
+    3790
+  ]
+}

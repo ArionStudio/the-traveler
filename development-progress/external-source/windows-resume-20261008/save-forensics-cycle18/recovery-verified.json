@@ -1,0 +1,94 @@
+{
+  "schemaVersion": 1,
+  "reviewedAtUtc": "2026-10-08T07:11:33.016910+00:00",
+  "kind": "independent_save_recovery_reconciliation",
+  "result": "verified_exact_80_file_recovery_at_recorded_final_snapshot",
+  "reviewer": "ui_data_review",
+  "incidentNote": "Cycle18 released the owned save lock before stopping the live game. Native logs then recorded an every-X-minutes autosave. An older three-file autosave set was missing afterward. Matching SAV/PNG bytes were found in existing Windows shadowcopies; matching JSON bytes were available in the protected baseline. Root restored the original triplet after normal editor closure and archived the test-created triplet outside the live save folder. This was changed-then-restored, not uninterrupted preservation.",
+  "inputs": [
+    {
+      "path": "/mnt/data/user/agent-state/the-traveler/windows-resume-20261008/original-71-saves-manifest.json",
+      "sha256": "d7ae105976763196f5eaaf18410865a0f8580d272cc7b84e5a20f9d18fc421c0"
+    },
+    {
+      "path": "/mnt/data/user/agent-state/the-traveler/windows-resume-20261008/steam-extra-saves-manifest.json",
+      "sha256": "383405ee2d7c691660368b9431174efd07c8bd8c2486c96fd1be2efa027732c9"
+    },
+    {
+      "path": "/mnt/data/user/agent-state/the-traveler/windows-resume-20261008/restored-cycle18-save-integrity.json",
+      "sha256": "97b14c550377696b3c95a190e1be63a8513bb34ff29336c241aa351515f2d41e"
+    },
+    {
+      "path": "/mnt/data/user/agent-state/the-traveler/windows-resume-20261008/restore-autosave-cycle18/receipt.json",
+      "sha256": "200299627a784170de65eb94c77eea61255eacf44abb8c03afb6b505337794ba"
+    }
+  ],
+  "recordedFinalSnapshotUtc": "2026-10-08T06:55:09.816339+00:00",
+  "checks": {
+    "originalBaselineCount": 71,
+    "extraManifestCount": 9,
+    "manifestsDisjoint": true,
+    "expectedNamesAndActualNamesExactlyEqual": true,
+    "all80ExpectedHashesEqualActual": true,
+    "missing": [],
+    "changed": [],
+    "unexpected": [],
+    "caseInsensitiveNamesUnique": true,
+    "originalBaselineBytes": 30658869,
+    "extraManifestBytes": 3584470,
+    "restoredPrivateByteCopiesMatchManifestReceiptFinalMap": true,
+    "testCreatedTripletPrivatelyArchivedAndAbsentFromFinalMap": true
+  },
+  "restoredFiles": [
+    {
+      "name": "AutoSave_108d8d_7ea49400_14aee0b.json",
+      "privateCopy": "/mnt/data/user/agent-state/the-traveler/windows-resume-20261008/save-forensics-cycle18/recoverable-exact-AutoSave_108d8d_7ea49400_14aee0b.json",
+      "bytes": 423,
+      "sha256": "e816b1f03eaadf2723386b2b0c9f2305b6cb31117899c9f50856e3410488bbd0",
+      "exactManifestReceiptAndFinalMapMatch": true
+    },
+    {
+      "name": "AutoSave_108d8d_7ea49400_14aee0b.png",
+      "privateCopy": "/mnt/data/user/agent-state/the-traveler/windows-resume-20261008/save-forensics-cycle18/recoverable-exact-AutoSave_108d8d_7ea49400_14aee0b.png",
+      "bytes": 41819,
+      "sha256": "956b7385b711e3e9221bbe4f6cb93a95eeb1492d59ab9e288359dbcc98593107",
+      "exactManifestReceiptAndFinalMapMatch": true
+    },
+    {
+      "name": "AutoSave_108d8d_7ea49400_14aee0b.sav",
+      "privateCopy": "/mnt/data/user/agent-state/the-traveler/windows-resume-20261008/save-forensics-cycle18/recoverable-exact-AutoSave_108d8d_7ea49400_14aee0b.sav",
+      "bytes": 1146429,
+      "sha256": "3dde55e0f28c952058041b8059c9684efb1ee47a2a35204b0f16cbf337b79a42",
+      "exactManifestReceiptAndFinalMapMatch": true
+    }
+  ],
+  "testCreatedAutosaveArchive": [
+    {
+      "name": "AutoSave_11eed1_7ea49c00_21c4e19.json",
+      "privateArchive": "/mnt/data/user/agent-state/the-traveler/windows-resume-20261008/saves-before-protected-close19-v2/AutoSave_11eed1_7ea49c00_21c4e19.json",
+      "bytes": 423,
+      "sha256": "b1b5e050a80ebfb10159a7e9817b79ca2a0fed38fc9a7b8fb35e800ab07954ba",
+      "absentFromFinalLiveHashMap": true
+    },
+    {
+      "name": "AutoSave_11eed1_7ea49c00_21c4e19.png",
+      "privateArchive": "/mnt/data/user/agent-state/the-traveler/windows-resume-20261008/saves-before-protected-close19-v2/AutoSave_11eed1_7ea49c00_21c4e19.png",
+      "bytes": 61889,
+      "sha256": "589f828722b9fcb611d7cfe838c887383b16fa8132b20a93afaf37d97e2bfa2a",
+      "absentFromFinalLiveHashMap": true
+    },
+    {
+      "name": "AutoSave_11eed1_7ea49c00_21c4e19.sav",
+      "privateArchive": "/mnt/data/user/agent-state/the-traveler/windows-resume-20261008/saves-before-protected-close19-v2/AutoSave_11eed1_7ea49c00_21c4e19.sav",
+      "bytes": 847024,
+      "sha256": "25b65e7f1fb2a750f6480290ea0c9a7728165fd918ee237bcc314703617c861e",
+      "absentFromFinalLiveHashMap": true
+    }
+  ],
+  "scopeLimits": [
+    "No Windows actions or new remote reads were performed during this reconciliation.",
+    "Final live-state claim applies to the recorded06:55:09UTC hash snapshot; this review does not assert a newer unobserved live folder state.",
+    "The exact process deleting the older triplet is not directly proven by the autosave log.",
+    "Original project/resource/localization protection is outside this save-focused comparison."
+  ]
+}

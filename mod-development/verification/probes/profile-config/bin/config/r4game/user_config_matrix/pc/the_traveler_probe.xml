@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<UserConfig>
+  <Group id="the_traveler" displayName="the_traveler_planner_planner" tags="customDisplayName">
+    <VisibleVars>
+      <Var id="probe_g3_enabled" displayName="the_traveler_planner_active" displayType="TOGGLE"/>
+    </VisibleVars>
+  </Group>
+</UserConfig>

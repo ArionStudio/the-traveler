@@ -1,0 +1,628 @@
+{
+  "id": "472cc101946c497ebf65061449b8d9e8",
+  "elapsedMs": 92.452,
+  "ok": true,
+  "controls": [
+    {
+      "id": "",
+      "name": "Load a game",
+      "rect": [
+        0,
+        43,
+        1200,
+        720
+      ],
+      "isPassword": false,
+      "type": "ControlType.Window",
+      "nativeHandle": 2038604
+    },
+    {
+      "id": "",
+      "name": "",
+      "rect": [
+        8,
+        129,
+        1184,
+        545
+      ],
+      "isPassword": false,
+      "type": "ControlType.Pane",
+      "nativeHandle": 1121164
+    },
+    {
+      "id": "FolderBandModuleInner",
+      "name": "Command Module",
+      "rect": [
+        8,
+        129,
+        1184,
+        31
+      ],
+      "isPassword": false,
+      "type": "ControlType.ToolBar",
+      "nativeHandle": 0
+    },
+    {
+      "id": "HelpButton",
+      "name": "&Help",
+      "rect": [
+        1155,
+        131,
+        28,
+        26
+      ],
+      "isPassword": false,
+      "type": "ControlType.Button",
+      "nativeHandle": 0
+    },
+    {
+      "id": "PreviewButton",
+      "name": "Preview pane",
+      "rect": [
+        1119,
+        131,
+        28,
+        26
+      ],
+      "isPassword": false,
+      "type": "ControlType.CheckBox",
+      "nativeHandle": 0
+    },
+    {
+      "id": "ViewControl",
+      "name": "Details",
+      "rect": [
+        1064,
+        131,
+        55,
+        26
+      ],
+      "isPassword": false,
+      "type": "ControlType.SplitButton",
+      "nativeHandle": 0
+    },
+    {
+      "id": "SplitMenuButton",
+      "name": "View Slider",
+      "rect": [
+        1091,
+        131,
+        18,
+        26
+      ],
+      "isPassword": false,
+      "type": "ControlType.Button",
+      "nativeHandle": 0
+    },
+    {
+      "id": "{7DDC1264-7E4D-4F74-BBC0-D191987C8D0F}",
+      "name": "Organize",
+      "rect": [
+        11,
+        131,
+        91,
+        26
+      ],
+      "isPassword": false,
+      "type": "ControlType.Button",
+      "nativeHandle": 0
+    },
+    {
+      "id": "{E44616AD-6DF1-4B94-85A4-E465AE8A19DB}",
+      "name": "New folder",
+      "rect": [
+        102,
+        131,
+        88,
+        26
+      ],
+      "isPassword": false,
+      "type": "ControlType.Button",
+      "nativeHandle": 0
+    },
+    {
+      "id": "ProperTreeHost",
+      "name": "Control Host",
+      "rect": [
+        10,
+        160,
+        154,
+        514
+      ],
+      "isPassword": false,
+      "type": "ControlType.Pane",
+      "nativeHandle": 1708038
+    },
+    {
+      "id": "100",
+      "name": "Navigation Pane",
+      "rect": [
+        10,
+        160,
+        154,
+        514
+      ],
+      "isPassword": false,
+      "type": "ControlType.Pane",
+      "nativeHandle": 1643014
+    },
+    {
+      "id": "listview",
+      "name": "Shell Folder View",
+      "rect": [
+        168,
+        160,
+        1024,
+        514
+      ],
+      "isPassword": false,
+      "type": "ControlType.Pane",
+      "nativeHandle": 531388
+    },
+    {
+      "id": "",
+      "name": "Items View",
+      "rect": [
+        168,
+        160,
+        1024,
+        514
+      ],
+      "isPassword": false,
+      "type": "ControlType.List",
+      "nativeHandle": 1707298
+    },
+    {
+      "id": "",
+      "name": "Header",
+      "rect": [
+        168,
+        160,
+        1024,
+        25
+      ],
+      "isPassword": false,
+      "type": "ControlType.Header",
+      "nativeHandle": 0
+    },
+    {
+      "id": "System.ItemNameDisplay",
+      "name": "Name",
+      "rect": [
+        168,
+        160,
+        272,
+        25
+      ],
+      "isPassword": false,
+      "type": "ControlType.SplitButton",
+      "nativeHandle": 0
+    },
+    {
+      "id": "System.DateModified",
+      "name": "Date modified",
+      "rect": [
+        440,
+        160,
+        144,
+        25
+      ],
+      "isPassword": false,
+      "type": "ControlType.SplitButton",
+      "nativeHandle": 0
+    },
+    {
+      "id": "System.ItemTypeText",
+      "name": "Type",
+      "rect": [
+        584,
+        160,
+        120,
+        25
+      ],
+      "isPassword": false,
+      "type": "ControlType.SplitButton",
+      "nativeHandle": 0
+    },
+    {
+      "id": "System.Size",
+      "name": "Size",
+      "rect": [
+        704,
+        160,
+        80,
+        25
+      ],
+      "isPassword": false,
+      "type": "ControlType.SplitButton",
+      "nativeHandle": 0
+    },
+    {
+      "id": "0",
+      "name": "AutoSave_11eed1_7ea49800_4ee2eca.sav",
+      "rect": [
+        182,
+        191,
+        598,
+        24
+      ],
+      "isPassword": false,
+      "type": "ControlType.ListItem",
+      "nativeHandle": 0
+    },
+    {
+      "id": "System.ItemNameDisplay",
+      "rect": [
+        204,
+        194,
+        236,
+        19
+      ],
+      "isPassword": false,
+      "name": "Name",
+      "type": "ControlType.Edit",
+      "nativeHandle": 0,
+      "value": "AutoSave_11eed1_7ea49800_4ee2eca.sav",
+      "readOnly": false
+    },
+    {
+      "id": "System.DateModified",
+      "rect": [
+        440,
+        194,
+        144,
+        19
+      ],
+      "isPassword": false,
+      "name": "Date modified",
+      "type": "ControlType.Edit",
+      "nativeHandle": 0,
+      "value": "‎10/‎8/‎2026 ‏‎4:25 PM",
+      "readOnly": true
+    },
+    {
+      "id": "System.ItemTypeText",
+      "rect": [
+        584,
+        194,
+        120,
+        19
+      ],
+      "isPassword": false,
+      "name": "Type",
+      "type": "ControlType.Edit",
+      "nativeHandle": 0,
+      "value": "SAV File",
+      "readOnly": true
+    },
+    {
+      "id": "System.Size",
+      "rect": [
+        704,
+        194,
+        80,
+        19
+      ],
+      "isPassword": false,
+      "name": "Size",
+      "type": "ControlType.Edit",
+      "nativeHandle": 0,
+      "value": "822 KB",
+      "readOnly": true
+    },
+    {
+      "id": "AppControlsModuleInner",
+      "name": "Application Controls",
+      "rect": [
+        Infinity,
+        Infinity,
+        -Infinity,
+        -Infinity
+      ],
+      "isPassword": false,
+      "type": "ControlType.Tree",
+      "nativeHandle": 0
+    },
+    {
+      "id": "1090",
+      "name": "File name:",
+      "rect": [
+        138,
+        687,
+        54,
+        15
+      ],
+      "isPassword": false,
+      "type": "ControlType.Pane",
+      "nativeHandle": 2104050
+    },
+    {
+      "id": "1148",
+      "name": "",
+      "rect": [
+        197,
+        683,
+        778,
+        24
+      ],
+      "isPassword": false,
+      "type": "ControlType.Pane",
+      "nativeHandle": 1841602
+    },
+    {
+      "id": "1148",
+      "name": "",
+      "rect": [
+        197,
+        683,
+        778,
+        24
+      ],
+      "isPassword": false,
+      "type": "ControlType.Pane",
+      "nativeHandle": 1121176
+    },
+    {
+      "id": "1148",
+      "name": "",
+      "rect": [
+        201,
+        688,
+        754,
+        15
+      ],
+      "isPassword": false,
+      "type": "ControlType.Pane",
+      "nativeHandle": 1121186
+    },
+    {
+      "id": "1136",
+      "name": ".sav files (*.sav)",
+      "rect": [
+        987,
+        683,
+        188,
+        23
+      ],
+      "isPassword": false,
+      "type": "ControlType.Pane",
+      "nativeHandle": 1776532
+    },
+    {
+      "id": "1",
+      "name": "Open",
+      "rect": [
+        987,
+        712,
+        88,
+        26
+      ],
+      "isPassword": false,
+      "type": "ControlType.Pane",
+      "nativeHandle": 924582
+    },
+    {
+      "id": "2",
+      "name": "Cancel",
+      "rect": [
+        1087,
+        712,
+        88,
+        26
+      ],
+      "isPassword": false,
+      "type": "ControlType.Pane",
+      "nativeHandle": 1186744
+    },
+    {
+      "id": "",
+      "name": "",
+      "rect": [
+        1175,
+        738,
+        17,
+        17
+      ],
+      "isPassword": false,
+      "type": "ControlType.Pane",
+      "nativeHandle": 1514432
+    },
+    {
+      "id": "",
+      "name": "",
+      "rect": [
+        8,
+        74,
+        1184,
+        55
+      ],
+      "isPassword": false,
+      "type": "ControlType.Pane",
+      "nativeHandle": 1774264
+    },
+    {
+      "id": "40965",
+      "name": "",
+      "rect": [
+        8,
+        74,
+        1184,
+        55
+      ],
+      "isPassword": false,
+      "type": "ControlType.Pane",
+      "nativeHandle": 2493814
+    },
+    {
+      "id": "",
+      "name": "",
+      "rect": [
+        8,
+        83,
+        100,
+        34
+      ],
+      "isPassword": false,
+      "type": "ControlType.Pane",
+      "nativeHandle": 2756892
+    },
+    {
+      "id": "",
+      "name": "Navigation buttons",
+      "rect": [
+        12,
+        85,
+        96,
+        32
+      ],
+      "isPassword": false,
+      "type": "ControlType.Pane",
+      "nativeHandle": 2233356
+    },
+    {
+      "id": "",
+      "name": "",
+      "rect": [
+        108,
+        82,
+        36,
+        36
+      ],
+      "isPassword": false,
+      "type": "ControlType.Pane",
+      "nativeHandle": 2036760
+    },
+    {
+      "id": "",
+      "name": "Up band",
+      "rect": [
+        108,
+        85,
+        36,
+        36
+      ],
+      "isPassword": false,
+      "type": "ControlType.Pane",
+      "nativeHandle": 2167848
+    },
+    {
+      "id": "41477",
+      "name": "",
+      "rect": [
+        144,
+        74,
+        823,
+        52
+      ],
+      "isPassword": false,
+      "type": "ControlType.Pane",
+      "nativeHandle": 1972316
+    },
+    {
+      "id": "",
+      "name": "",
+      "rect": [
+        146,
+        84,
+        819,
+        34
+      ],
+      "isPassword": false,
+      "type": "ControlType.Pane",
+      "nativeHandle": 203736
+    },
+    {
+      "id": "",
+      "name": "",
+      "rect": [
+        146,
+        84,
+        751,
+        34
+      ],
+      "isPassword": false,
+      "type": "ControlType.Pane",
+      "nativeHandle": 14224106
+    },
+    {
+      "id": "",
+      "name": "Address band",
+      "rect": [
+        897,
+        84,
+        68,
+        34
+      ],
+      "isPassword": false,
+      "type": "ControlType.Pane",
+      "nativeHandle": 1514384
+    },
+    {
+      "id": "",
+      "name": "",
+      "rect": [
+        971,
+        99,
+        6,
+        1
+      ],
+      "isPassword": false,
+      "type": "ControlType.Pane",
+      "nativeHandle": 1970602
+    },
+    {
+      "id": "",
+      "name": "",
+      "rect": [
+        977,
+        80,
+        204,
+        40
+      ],
+      "isPassword": false,
+      "type": "ControlType.Pane",
+      "nativeHandle": 1905122
+    },
+    {
+      "id": "",
+      "name": "",
+      "rect": [
+        977,
+        83,
+        204,
+        36
+      ],
+      "isPassword": false,
+      "type": "ControlType.Pane",
+      "nativeHandle": 1380612
+    },
+    {
+      "id": "",
+      "name": "",
+      "rect": [
+        982,
+        83,
+        194,
+        36
+      ],
+      "isPassword": false,
+      "type": "ControlType.Pane",
+      "nativeHandle": 2228664
+    },
+    {
+      "id": "",
+      "name": "",
+      "rect": [
+        1185,
+        99,
+        7,
+        1
+      ],
+      "isPassword": false,
+      "type": "ControlType.Pane",
+      "nativeHandle": 2231824
+    }
+  ],
+  "workerPid": 12424,
+  "clientElapsedMs": 472.0966659951955
+}

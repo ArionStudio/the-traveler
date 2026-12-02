@@ -1,0 +1,29 @@
+{
+  "toolSHA256": "37ac28519adc8bc234653fcf973ba76935096aea50003b0f3a03af4007788f7d",
+  "toolBytes": 150681040,
+  "observedUsageSHA256": "cab4f29def6c03fdad87237d2bbe8e69dfc6ed876e85725fe94882357ab24382",
+  "observedUsagePath": "/mnt/data/user/agent-state/the-traveler/footprint-tool-usage-native-20261009-v1/stdout.json",
+  "hits": [
+    {
+      "term": "uncook",
+      "encoding": "ascii",
+      "byteOffset": 80480450,
+      "context": "Element       E:\\Main.Lava\\dev\\src\\common\\core\\hashset.h      Uncooks resources from a given bundle set.  Usage:  WCC WCC \\     uncook -indir=<dirpath> -outdir=<dirpath> [options]   WCC WCC     -indir    - Path to the bundled directory.  WCC WCC     -outdir   - Path to the unbundled directory.    WCC WCC WCC WCC \\   Options:    WCC WCC \\     -infile=<filepath>     - Path to bundle file. WCC WCC   -skiperrors            - Upon failure, skips to the next file.    WCC WCC \\     -targetdir=<dirpath>   - Relativ",
+      "contextByteOffset": 80480322
+    },
+    {
+      "term": "uncookonly",
+      "encoding": "ascii",
+      "byteOffset": 80481043,
+      "context": " inner file path to be extracted.    WCC WCC   -unbundleonly          - Unbundles data without uncooking it. WCC WCC \\         -uncookonly            - Assumes data in unbundledir is unbundled already.    WCC WCC WCC       -uncookext=<...>       - Comma delineated list of file extensions to uncook. If options missing will uncook all available. E.g., -uncookext=xbm,w2mesh    WCC   -imgfmt=<imgopt>       - Image format for XBM files. Choose one of bmp, png, jpg, or tga. Default is tga. WCC WCC       -dumpswf ",
+      "contextByteOffset": 80480915
+    },
+    {
+      "term": "uncookext",
+      "encoding": "ascii",
+      "byteOffset": 80481139,
+      "context": "ncooking it. WCC WCC \\         -uncookonly            - Assumes data in unbundledir is unbundled already.    WCC WCC WCC       -uncookext=<...>       - Comma delineated list of file extensions to uncook. If options missing will uncook all available. E.g., -uncookext=xbm,w2mesh    WCC   -imgfmt=<imgopt>       - Image format for XBM files. Choose one of bmp, png, jpg, or tga. Default is tga. WCC WCC       -dumpswf               - Dump redswf files out.   WCC WCC indir       No input directory has been specifi",
+      "contextByteOffset": 80481011
+    }
+  ]
+}

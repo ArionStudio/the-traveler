@@ -1,0 +1,2765 @@
+{
+  "id": "0dd3035d382243f3a651cea2dbc6418a",
+  "elapsedMs": 13370.2132,
+  "ok": true,
+  "controls": [
+    {
+      "id": "",
+      "name": "InGame Configuration",
+      "rect": [
+        68,
+        44,
+        1040,
+        700
+      ],
+      "isPassword": false,
+      "type": "ControlType.Window",
+      "nativeHandle": 70276
+    },
+    {
+      "id": "-29588",
+      "name": "",
+      "rect": [
+        81,
+        80,
+        1014,
+        618
+      ],
+      "isPassword": false,
+      "type": "ControlType.Pane",
+      "nativeHandle": 70280
+    },
+    {
+      "id": "1",
+      "name": "",
+      "rect": [
+        1057,
+        81,
+        38,
+        19
+      ],
+      "isPassword": false,
+      "type": "ControlType.Pane",
+      "nativeHandle": 70550
+    },
+    {
+      "id": "-29379",
+      "name": "panel",
+      "rect": [
+        85,
+        104,
+        1006,
+        590
+      ],
+      "isPassword": false,
+      "type": "ControlType.Pane",
+      "nativeHandle": 70700
+    },
+    {
+      "id": "-29378",
+      "name": "panel",
+      "rect": [
+        95,
+        114,
+        772,
+        62
+      ],
+      "isPassword": false,
+      "type": "ControlType.Pane",
+      "nativeHandle": 70702
+    },
+    {
+      "id": "-29377",
+      "name": "low",
+      "rect": [
+        101,
+        120,
+        100,
+        50
+      ],
+      "isPassword": false,
+      "type": "ControlType.Pane",
+      "nativeHandle": 70704
+    },
+    {
+      "id": "-29376",
+      "name": "medium",
+      "rect": [
+        211,
+        120,
+        100,
+        50
+      ],
+      "isPassword": false,
+      "type": "ControlType.Pane",
+      "nativeHandle": 70706
+    },
+    {
+      "id": "-29375",
+      "name": "high",
+      "rect": [
+        321,
+        120,
+        100,
+        50
+      ],
+      "isPassword": false,
+      "type": "ControlType.Pane",
+      "nativeHandle": 70708
+    },
+    {
+      "id": "-29374",
+      "name": "uber",
+      "rect": [
+        431,
+        120,
+        100,
+        50
+      ],
+      "isPassword": false,
+      "type": "ControlType.Pane",
+      "nativeHandle": 70710
+    },
+    {
+      "id": "-29373",
+      "name": "btn_rt",
+      "rect": [
+        541,
+        120,
+        100,
+        50
+      ],
+      "isPassword": false,
+      "type": "ControlType.Pane",
+      "nativeHandle": 70712
+    },
+    {
+      "id": "-29372",
+      "name": "btn_rt_ultra",
+      "rect": [
+        651,
+        120,
+        100,
+        50
+      ],
+      "isPassword": false,
+      "type": "ControlType.Pane",
+      "nativeHandle": 70714
+    },
+    {
+      "id": "-29371",
+      "name": "steamdeck",
+      "rect": [
+        761,
+        120,
+        100,
+        50
+      ],
+      "isPassword": false,
+      "type": "ControlType.Pane",
+      "nativeHandle": 70716
+    },
+    {
+      "id": "-29370",
+      "name": "preset_value_rt",
+      "rect": [
+        95,
+        196,
+        200,
+        16
+      ],
+      "isPassword": false,
+      "type": "ControlType.Pane",
+      "nativeHandle": 70718
+    },
+    {
+      "id": "-29369",
+      "name": "On",
+      "rect": [
+        305,
+        196,
+        38,
+        15
+      ],
+      "isPassword": false,
+      "type": "ControlType.Pane",
+      "nativeHandle": 70720
+    },
+    {
+      "id": "-29368",
+      "name": "option_rt_enable_path_tracer",
+      "rect": [
+        95,
+        232,
+        200,
+        16
+      ],
+      "isPassword": false,
+      "type": "ControlType.Pane",
+      "nativeHandle": 70722
+    },
+    {
+      "id": "-29367",
+      "name": "On",
+      "rect": [
+        305,
+        232,
+        38,
+        15
+      ],
+      "isPassword": false,
+      "type": "ControlType.Pane",
+      "nativeHandle": 70724
+    },
+    {
+      "id": "-29366",
+      "name": "option_rt_global_illumination",
+      "rect": [
+        95,
+        268,
+        200,
+        16
+      ],
+      "isPassword": false,
+      "type": "ControlType.Pane",
+      "nativeHandle": 70726
+    },
+    {
+      "id": "-29365",
+      "name": "panel",
+      "rect": [
+        305,
+        268,
+        193,
+        37
+      ],
+      "isPassword": false,
+      "type": "ControlType.Pane",
+      "nativeHandle": 70728
+    },
+    {
+      "id": "-29364",
+      "name": "dlss_perf",
+      "rect": [
+        316,
+        279,
+        68,
+        15
+      ],
+      "isPassword": false,
+      "type": "ControlType.Pane",
+      "nativeHandle": 70730
+    },
+    {
+      "id": "-29363",
+      "name": "dlss_quality",
+      "rect": [
+        404,
+        279,
+        83,
+        15
+      ],
+      "isPassword": false,
+      "type": "ControlType.Pane",
+      "nativeHandle": 70732
+    },
+    {
+      "id": "-29362",
+      "name": "enable_rt_radiance",
+      "rect": [
+        95,
+        325,
+        200,
+        16
+      ],
+      "isPassword": false,
+      "type": "ControlType.Pane",
+      "nativeHandle": 70734
+    },
+    {
+      "id": "-29361",
+      "name": "On",
+      "rect": [
+        305,
+        325,
+        38,
+        15
+      ],
+      "isPassword": false,
+      "type": "ControlType.Pane",
+      "nativeHandle": 70736
+    },
+    {
+      "id": "-29360",
+      "name": "enable_rt_shadows",
+      "rect": [
+        95,
+        361,
+        200,
+        16
+      ],
+      "isPassword": false,
+      "type": "ControlType.Pane",
+      "nativeHandle": 70738
+    },
+    {
+      "id": "-29359",
+      "name": "panel",
+      "rect": [
+        305,
+        361,
+        420,
+        37
+      ],
+      "isPassword": false,
+      "type": "ControlType.Pane",
+      "nativeHandle": 70740
+    },
+    {
+      "id": "-29358",
+      "name": "panel_mainmenu_option_value_off",
+      "rect": [
+        316,
+        372,
+        207,
+        15
+      ],
+      "isPassword": false,
+      "type": "ControlType.Pane",
+      "nativeHandle": 70742
+    },
+    {
+      "id": "-29357",
+      "name": "dlss_perf",
+      "rect": [
+        543,
+        372,
+        68,
+        15
+      ],
+      "isPassword": false,
+      "type": "ControlType.Pane",
+      "nativeHandle": 70744
+    },
+    {
+      "id": "-29356",
+      "name": "dlss_quality",
+      "rect": [
+        631,
+        372,
+        83,
+        15
+      ],
+      "isPassword": false,
+      "type": "ControlType.Pane",
+      "nativeHandle": 70746
+    },
+    {
+      "id": "-29355",
+      "name": "option_rt_ambient_occlusion",
+      "rect": [
+        95,
+        418,
+        200,
+        16
+      ],
+      "isPassword": false,
+      "type": "ControlType.Pane",
+      "nativeHandle": 70748
+    },
+    {
+      "id": "-29354",
+      "name": "On",
+      "rect": [
+        305,
+        418,
+        38,
+        15
+      ],
+      "isPassword": false,
+      "type": "ControlType.Pane",
+      "nativeHandle": 70750
+    },
+    {
+      "id": "-29353",
+      "name": "",
+      "rect": [
+        95,
+        454,
+        200,
+        16
+      ],
+      "isPassword": false,
+      "type": "ControlType.Pane",
+      "nativeHandle": 70752
+    },
+    {
+      "id": "-29352",
+      "name": "allow_Antialias",
+      "rect": [
+        95,
+        490,
+        200,
+        16
+      ],
+      "isPassword": false,
+      "type": "ControlType.Pane",
+      "nativeHandle": 70754
+    },
+    {
+      "id": "-29351",
+      "name": "panel",
+      "rect": [
+        305,
+        490,
+        581,
+        37
+      ],
+      "isPassword": false,
+      "type": "ControlType.Pane",
+      "nativeHandle": 70756
+    },
+    {
+      "id": "-29350",
+      "name": "panel_mainmenu_option_value_off",
+      "rect": [
+        316,
+        501,
+        207,
+        15
+      ],
+      "isPassword": false,
+      "type": "ControlType.Pane",
+      "nativeHandle": 70758
+    },
+    {
+      "id": "-29349",
+      "name": "FXAA",
+      "rect": [
+        543,
+        501,
+        51,
+        15
+      ],
+      "isPassword": false,
+      "type": "ControlType.Pane",
+      "nativeHandle": 70760
+    },
+    {
+      "id": "-29348",
+      "name": "AMD FSR Upscaling",
+      "rect": [
+        614,
+        501,
+        126,
+        15
+      ],
+      "isPassword": false,
+      "type": "ControlType.Pane",
+      "nativeHandle": 70762
+    },
+    {
+      "id": "-29347",
+      "name": "XeSS",
+      "rect": [
+        760,
+        501,
+        47,
+        15
+      ],
+      "isPassword": false,
+      "type": "ControlType.Pane",
+      "nativeHandle": 70764
+    },
+    {
+      "id": "-29346",
+      "name": "DLSS",
+      "rect": [
+        827,
+        501,
+        48,
+        15
+      ],
+      "isPassword": false,
+      "type": "ControlType.Pane",
+      "nativeHandle": 70766
+    },
+    {
+      "id": "-29345",
+      "name": "fsr_quality",
+      "rect": [
+        95,
+        547,
+        200,
+        16
+      ],
+      "isPassword": false,
+      "type": "ControlType.Pane",
+      "nativeHandle": 70768
+    },
+    {
+      "id": "-29344",
+      "name": "panel",
+      "rect": [
+        305,
+        547,
+        637,
+        37
+      ],
+      "isPassword": false,
+      "type": "ControlType.Pane",
+      "nativeHandle": 70770
+    },
+    {
+      "id": "-29343",
+      "name": "dlss_auto",
+      "rect": [
+        316,
+        558,
+        71,
+        15
+      ],
+      "isPassword": false,
+      "type": "ControlType.Pane",
+      "nativeHandle": 70772
+    },
+    {
+      "id": "-29342",
+      "name": "option_nativeaa",
+      "rect": [
+        407,
+        558,
+        106,
+        15
+      ],
+      "isPassword": false,
+      "type": "ControlType.Pane",
+      "nativeHandle": 70774
+    },
+    {
+      "id": "-29341",
+      "name": "dlss_quality",
+      "rect": [
+        533,
+        558,
+        83,
+        15
+      ],
+      "isPassword": false,
+      "type": "ControlType.Pane",
+      "nativeHandle": 70776
+    },
+    {
+      "id": "-29340",
+      "name": "dlss_balanced",
+      "rect": [
+        636,
+        558,
+        95,
+        15
+      ],
+      "isPassword": false,
+      "type": "ControlType.Pane",
+      "nativeHandle": 70778
+    },
+    {
+      "id": "-29339",
+      "name": "dlss_perf",
+      "rect": [
+        751,
+        558,
+        68,
+        15
+      ],
+      "isPassword": false,
+      "type": "ControlType.Pane",
+      "nativeHandle": 70780
+    },
+    {
+      "id": "-29338",
+      "name": "dlss_ultraperf",
+      "rect": [
+        839,
+        558,
+        92,
+        15
+      ],
+      "isPassword": false,
+      "type": "ControlType.Pane",
+      "nativeHandle": 70782
+    },
+    {
+      "id": "-29337",
+      "name": "dlss_quality",
+      "rect": [
+        95,
+        604,
+        200,
+        16
+      ],
+      "isPassword": false,
+      "type": "ControlType.Pane",
+      "nativeHandle": 70784
+    },
+    {
+      "id": "-29336",
+      "name": "panel",
+      "rect": [
+        305,
+        604,
+        640,
+        37
+      ],
+      "isPassword": false,
+      "type": "ControlType.Pane",
+      "nativeHandle": 70786
+    },
+    {
+      "id": "-29335",
+      "name": "dlss_auto",
+      "rect": [
+        316,
+        615,
+        71,
+        15
+      ],
+      "isPassword": false,
+      "type": "ControlType.Pane",
+      "nativeHandle": 70788
+    },
+    {
+      "id": "-29334",
+      "name": "dlss_quality",
+      "rect": [
+        407,
+        615,
+        83,
+        15
+      ],
+      "isPassword": false,
+      "type": "ControlType.Pane",
+      "nativeHandle": 70790
+    },
+    {
+      "id": "-29333",
+      "name": "dlss_balanced",
+      "rect": [
+        510,
+        615,
+        95,
+        15
+      ],
+      "isPassword": false,
+      "type": "ControlType.Pane",
+      "nativeHandle": 70792
+    },
+    {
+      "id": "-29332",
+      "name": "dlss_perf",
+      "rect": [
+        625,
+        615,
+        68,
+        15
+      ],
+      "isPassword": false,
+      "type": "ControlType.Pane",
+      "nativeHandle": 70794
+    },
+    {
+      "id": "-29331",
+      "name": "dlss_ultraperf",
+      "rect": [
+        713,
+        615,
+        92,
+        15
+      ],
+      "isPassword": false,
+      "type": "ControlType.Pane",
+      "nativeHandle": 70796
+    },
+    {
+      "id": "-29330",
+      "name": "option_dlss_dlaa",
+      "rect": [
+        825,
+        615,
+        109,
+        15
+      ],
+      "isPassword": false,
+      "type": "ControlType.Pane",
+      "nativeHandle": 70798
+    },
+    {
+      "id": "-29329",
+      "name": "dlss_r",
+      "rect": [
+        95,
+        661,
+        200,
+        16
+      ],
+      "isPassword": false,
+      "type": "ControlType.Pane",
+      "nativeHandle": 70800
+    },
+    {
+      "id": "-29328",
+      "name": "On",
+      "rect": [
+        305,
+        661,
+        38,
+        15
+      ],
+      "isPassword": false,
+      "type": "ControlType.Pane",
+      "nativeHandle": 70802
+    },
+    {
+      "id": "-29327",
+      "name": "xess_quality",
+      "rect": [
+        95,
+        697,
+        200,
+        16
+      ],
+      "isPassword": false,
+      "type": "ControlType.Pane",
+      "nativeHandle": 70804
+    },
+    {
+      "id": "-29326",
+      "name": "panel",
+      "rect": [
+        305,
+        697,
+        965,
+        37
+      ],
+      "isPassword": false,
+      "type": "ControlType.Pane",
+      "nativeHandle": 70806
+    },
+    {
+      "id": "-29325",
+      "name": "dlss_auto",
+      "rect": [
+        316,
+        708,
+        71,
+        15
+      ],
+      "isPassword": false,
+      "type": "ControlType.Pane",
+      "nativeHandle": 70808
+    },
+    {
+      "id": "-29324",
+      "name": "option_nativeaa",
+      "rect": [
+        407,
+        708,
+        106,
+        15
+      ],
+      "isPassword": false,
+      "type": "ControlType.Pane",
+      "nativeHandle": 70810
+    },
+    {
+      "id": "-29323",
+      "name": "option_xess_ultra_quality_plus",
+      "rect": [
+        533,
+        708,
+        180,
+        15
+      ],
+      "isPassword": false,
+      "type": "ControlType.Pane",
+      "nativeHandle": 70812
+    },
+    {
+      "id": "-29322",
+      "name": "xess_ultraquality",
+      "rect": [
+        733,
+        708,
+        108,
+        15
+      ],
+      "isPassword": false,
+      "type": "ControlType.Pane",
+      "nativeHandle": 70814
+    },
+    {
+      "id": "-29321",
+      "name": "dlss_quality",
+      "rect": [
+        861,
+        708,
+        83,
+        15
+      ],
+      "isPassword": false,
+      "type": "ControlType.Pane",
+      "nativeHandle": 70816
+    },
+    {
+      "id": "-29320",
+      "name": "dlss_balanced",
+      "rect": [
+        964,
+        708,
+        95,
+        15
+      ],
+      "isPassword": false,
+      "type": "ControlType.Pane",
+      "nativeHandle": 70818
+    },
+    {
+      "id": "-29319",
+      "name": "dlss_perf",
+      "rect": [
+        1079,
+        708,
+        68,
+        15
+      ],
+      "isPassword": false,
+      "type": "ControlType.Pane",
+      "nativeHandle": 70820
+    },
+    {
+      "id": "-29318",
+      "name": "dlss_ultraperf",
+      "rect": [
+        1167,
+        708,
+        92,
+        15
+      ],
+      "isPassword": false,
+      "type": "ControlType.Pane",
+      "nativeHandle": 70822
+    },
+    {
+      "id": "-29317",
+      "name": "DynamicResolutionScaling",
+      "rect": [
+        95,
+        754,
+        200,
+        16
+      ],
+      "isPassword": false,
+      "type": "ControlType.Pane",
+      "nativeHandle": 70824
+    },
+    {
+      "id": "-29316",
+      "name": "panel",
+      "rect": [
+        305,
+        754,
+        455,
+        37
+      ],
+      "isPassword": false,
+      "type": "ControlType.Pane",
+      "nativeHandle": 70826
+    },
+    {
+      "id": "-29315",
+      "name": "panel_mainmenu_option_value_off",
+      "rect": [
+        316,
+        765,
+        207,
+        15
+      ],
+      "isPassword": false,
+      "type": "ControlType.Pane",
+      "nativeHandle": 70828
+    },
+    {
+      "id": "-29314",
+      "name": "panel_mainmenu_option_value_on",
+      "rect": [
+        543,
+        765,
+        206,
+        15
+      ],
+      "isPassword": false,
+      "type": "ControlType.Pane",
+      "nativeHandle": 70830
+    },
+    {
+      "id": "-29313",
+      "name": "",
+      "rect": [
+        95,
+        811,
+        200,
+        16
+      ],
+      "isPassword": false,
+      "type": "ControlType.Pane",
+      "nativeHandle": 70832
+    },
+    {
+      "id": "-29312",
+      "name": "dlss_frame_generation",
+      "rect": [
+        95,
+        847,
+        200,
+        16
+      ],
+      "isPassword": false,
+      "type": "ControlType.Pane",
+      "nativeHandle": 70834
+    },
+    {
+      "id": "-29311",
+      "name": "panel",
+      "rect": [
+        305,
+        847,
+        455,
+        37
+      ],
+      "isPassword": false,
+      "type": "ControlType.Pane",
+      "nativeHandle": 70836
+    },
+    {
+      "id": "-29310",
+      "name": "panel_mainmenu_option_value_off",
+      "rect": [
+        316,
+        858,
+        207,
+        15
+      ],
+      "isPassword": false,
+      "type": "ControlType.Pane",
+      "nativeHandle": 70838
+    },
+    {
+      "id": "-29309",
+      "name": "panel_mainmenu_option_value_on",
+      "rect": [
+        543,
+        858,
+        206,
+        15
+      ],
+      "isPassword": false,
+      "type": "ControlType.Pane",
+      "nativeHandle": 70840
+    },
+    {
+      "id": "-29308",
+      "name": "dlss_frame_generation_count",
+      "rect": [
+        95,
+        904,
+        200,
+        16
+      ],
+      "isPassword": false,
+      "type": "ControlType.Pane",
+      "nativeHandle": 70842
+    },
+    {
+      "id": "-29307",
+      "name": "panel",
+      "rect": [
+        305,
+        904,
+        50,
+        37
+      ],
+      "isPassword": false,
+      "type": "ControlType.Pane",
+      "nativeHandle": 70844
+    },
+    {
+      "id": "-29306",
+      "name": "1",
+      "rect": [
+        316,
+        915,
+        28,
+        15
+      ],
+      "isPassword": false,
+      "type": "ControlType.Pane",
+      "nativeHandle": 70846
+    },
+    {
+      "id": "-29305",
+      "name": "nvidia_reflex_low_latency",
+      "rect": [
+        95,
+        961,
+        200,
+        16
+      ],
+      "isPassword": false,
+      "type": "ControlType.Pane",
+      "nativeHandle": 70848
+    },
+    {
+      "id": "-29304",
+      "name": "panel",
+      "rect": [
+        305,
+        961,
+        637,
+        37
+      ],
+      "isPassword": false,
+      "type": "ControlType.Pane",
+      "nativeHandle": 70850
+    },
+    {
+      "id": "-29303",
+      "name": "panel_mainmenu_option_value_off",
+      "rect": [
+        316,
+        972,
+        207,
+        15
+      ],
+      "isPassword": false,
+      "type": "ControlType.Pane",
+      "nativeHandle": 70852
+    },
+    {
+      "id": "-29302",
+      "name": "panel_mainmenu_option_value_on",
+      "rect": [
+        543,
+        972,
+        206,
+        15
+      ],
+      "isPassword": false,
+      "type": "ControlType.Pane",
+      "nativeHandle": 70854
+    },
+    {
+      "id": "-29301",
+      "name": "option_nvidia_reflex_boost",
+      "rect": [
+        769,
+        972,
+        162,
+        15
+      ],
+      "isPassword": false,
+      "type": "ControlType.Pane",
+      "nativeHandle": 70856
+    },
+    {
+      "id": "-29300",
+      "name": "amd_fsr_frame_generation",
+      "rect": [
+        95,
+        1018,
+        200,
+        16
+      ],
+      "isPassword": false,
+      "type": "ControlType.Pane",
+      "nativeHandle": 70858
+    },
+    {
+      "id": "-29299",
+      "name": "panel",
+      "rect": [
+        305,
+        1018,
+        455,
+        37
+      ],
+      "isPassword": false,
+      "type": "ControlType.Pane",
+      "nativeHandle": 70860
+    },
+    {
+      "id": "-29298",
+      "name": "panel_mainmenu_option_value_off",
+      "rect": [
+        316,
+        1029,
+        207,
+        15
+      ],
+      "isPassword": false,
+      "type": "ControlType.Pane",
+      "nativeHandle": 70862
+    },
+    {
+      "id": "-29297",
+      "name": "panel_mainmenu_option_value_on",
+      "rect": [
+        543,
+        1029,
+        206,
+        15
+      ],
+      "isPassword": false,
+      "type": "ControlType.Pane",
+      "nativeHandle": 70864
+    },
+    {
+      "id": "-29296",
+      "name": "amd_fsr_latency_reduction",
+      "rect": [
+        95,
+        1075,
+        200,
+        16
+      ],
+      "isPassword": false,
+      "type": "ControlType.Pane",
+      "nativeHandle": 70866
+    },
+    {
+      "id": "-29295",
+      "name": "panel",
+      "rect": [
+        305,
+        1075,
+        455,
+        37
+      ],
+      "isPassword": false,
+      "type": "ControlType.Pane",
+      "nativeHandle": 70868
+    },
+    {
+      "id": "-29294",
+      "name": "panel_mainmenu_option_value_off",
+      "rect": [
+        316,
+        1086,
+        207,
+        15
+      ],
+      "isPassword": false,
+      "type": "ControlType.Pane",
+      "nativeHandle": 70870
+    },
+    {
+      "id": "-29293",
+      "name": "panel_mainmenu_option_value_on",
+      "rect": [
+        543,
+        1086,
+        206,
+        15
+      ],
+      "isPassword": false,
+      "type": "ControlType.Pane",
+      "nativeHandle": 70872
+    },
+    {
+      "id": "-29292",
+      "name": "option_xess_frame_generation",
+      "rect": [
+        95,
+        1132,
+        200,
+        16
+      ],
+      "isPassword": false,
+      "type": "ControlType.Pane",
+      "nativeHandle": 70874
+    },
+    {
+      "id": "-29291",
+      "name": "On",
+      "rect": [
+        305,
+        1132,
+        38,
+        15
+      ],
+      "isPassword": false,
+      "type": "ControlType.Pane",
+      "nativeHandle": 70876
+    },
+    {
+      "id": "-29290",
+      "name": "option_xess_low_latency",
+      "rect": [
+        95,
+        1168,
+        200,
+        16
+      ],
+      "isPassword": false,
+      "type": "ControlType.Pane",
+      "nativeHandle": 70878
+    },
+    {
+      "id": "-29289",
+      "name": "On",
+      "rect": [
+        305,
+        1168,
+        38,
+        15
+      ],
+      "isPassword": false,
+      "type": "ControlType.Pane",
+      "nativeHandle": 70880
+    },
+    {
+      "id": "-29288",
+      "name": "",
+      "rect": [
+        95,
+        1204,
+        200,
+        16
+      ],
+      "isPassword": false,
+      "type": "ControlType.Pane",
+      "nativeHandle": 70882
+    },
+    {
+      "id": "-29287",
+      "name": "use_hair_works",
+      "rect": [
+        95,
+        1240,
+        200,
+        16
+      ],
+      "isPassword": false,
+      "type": "ControlType.Pane",
+      "nativeHandle": 70884
+    },
+    {
+      "id": "-29286",
+      "name": "panel",
+      "rect": [
+        305,
+        1240,
+        528,
+        37
+      ],
+      "isPassword": false,
+      "type": "ControlType.Pane",
+      "nativeHandle": 70886
+    },
+    {
+      "id": "-29285",
+      "name": "panel_mainmenu_option_value_off",
+      "rect": [
+        316,
+        1251,
+        207,
+        15
+      ],
+      "isPassword": false,
+      "type": "ControlType.Pane",
+      "nativeHandle": 70888
+    },
+    {
+      "id": "-29284",
+      "name": "Geralt",
+      "rect": [
+        543,
+        1251,
+        53,
+        15
+      ],
+      "isPassword": false,
+      "type": "ControlType.Pane",
+      "nativeHandle": 70890
+    },
+    {
+      "id": "-29283",
+      "name": "panel_mainmenu_option_value_on",
+      "rect": [
+        616,
+        1251,
+        206,
+        15
+      ],
+      "isPassword": false,
+      "type": "ControlType.Pane",
+      "nativeHandle": 70892
+    },
+    {
+      "id": "-29282",
+      "name": "option_rt_pt_hair",
+      "rect": [
+        95,
+        1297,
+        200,
+        16
+      ],
+      "isPassword": false,
+      "type": "ControlType.Pane",
+      "nativeHandle": 70894
+    },
+    {
+      "id": "-29281",
+      "name": "On",
+      "rect": [
+        305,
+        1297,
+        38,
+        15
+      ],
+      "isPassword": false,
+      "type": "ControlType.Pane",
+      "nativeHandle": 70896
+    },
+    {
+      "id": "-29280",
+      "name": "hair_works_aa",
+      "rect": [
+        95,
+        1333,
+        200,
+        16
+      ],
+      "isPassword": false,
+      "type": "ControlType.Pane",
+      "nativeHandle": 70898
+    },
+    {
+      "id": "-29279",
+      "name": "panel",
+      "rect": [
+        305,
+        1333,
+        194,
+        37
+      ],
+      "isPassword": false,
+      "type": "ControlType.Pane",
+      "nativeHandle": 70900
+    },
+    {
+      "id": "-29278",
+      "name": "0",
+      "rect": [
+        316,
+        1344,
+        28,
+        15
+      ],
+      "isPassword": false,
+      "type": "ControlType.Pane",
+      "nativeHandle": 70902
+    },
+    {
+      "id": "-29277",
+      "name": "2",
+      "rect": [
+        364,
+        1344,
+        28,
+        15
+      ],
+      "isPassword": false,
+      "type": "ControlType.Pane",
+      "nativeHandle": 70904
+    },
+    {
+      "id": "-29276",
+      "name": "4",
+      "rect": [
+        412,
+        1344,
+        28,
+        15
+      ],
+      "isPassword": false,
+      "type": "ControlType.Pane",
+      "nativeHandle": 70906
+    },
+    {
+      "id": "-29275",
+      "name": "8",
+      "rect": [
+        460,
+        1344,
+        28,
+        15
+      ],
+      "isPassword": false,
+      "type": "ControlType.Pane",
+      "nativeHandle": 70908
+    },
+    {
+      "id": "-29274",
+      "name": "hair_works_preset",
+      "rect": [
+        95,
+        1390,
+        200,
+        16
+      ],
+      "isPassword": false,
+      "type": "ControlType.Pane",
+      "nativeHandle": 70910
+    },
+    {
+      "id": "-29273",
+      "name": "panel",
+      "rect": [
+        305,
+        1390,
+        129,
+        37
+      ],
+      "isPassword": false,
+      "type": "ControlType.Pane",
+      "nativeHandle": 70912
+    },
+    {
+      "id": "-29272",
+      "name": "low",
+      "rect": [
+        316,
+        1401,
+        41,
+        15
+      ],
+      "isPassword": false,
+      "type": "ControlType.Pane",
+      "nativeHandle": 70914
+    },
+    {
+      "id": "-29271",
+      "name": "high",
+      "rect": [
+        377,
+        1401,
+        46,
+        15
+      ],
+      "isPassword": false,
+      "type": "ControlType.Pane",
+      "nativeHandle": 70916
+    },
+    {
+      "id": "-29270",
+      "name": "",
+      "rect": [
+        95,
+        1447,
+        200,
+        16
+      ],
+      "isPassword": false,
+      "type": "ControlType.Pane",
+      "nativeHandle": 70918
+    },
+    {
+      "id": "-29269",
+      "name": "allow_sharpen",
+      "rect": [
+        95,
+        1483,
+        200,
+        16
+      ],
+      "isPassword": false,
+      "type": "ControlType.Pane",
+      "nativeHandle": 70920
+    },
+    {
+      "id": "-29268",
+      "name": "panel",
+      "rect": [
+        305,
+        1483,
+        496,
+        37
+      ],
+      "isPassword": false,
+      "type": "ControlType.Pane",
+      "nativeHandle": 70922
+    },
+    {
+      "id": "-29267",
+      "name": "panel_mainmenu_option_value_off",
+      "rect": [
+        316,
+        1494,
+        207,
+        15
+      ],
+      "isPassword": false,
+      "type": "ControlType.Pane",
+      "nativeHandle": 70924
+    },
+    {
+      "id": "-29266",
+      "name": "preset_value_low",
+      "rect": [
+        543,
+        1494,
+        111,
+        15
+      ],
+      "isPassword": false,
+      "type": "ControlType.Pane",
+      "nativeHandle": 70926
+    },
+    {
+      "id": "-29265",
+      "name": "preset_value_high",
+      "rect": [
+        674,
+        1494,
+        116,
+        15
+      ],
+      "isPassword": false,
+      "type": "ControlType.Pane",
+      "nativeHandle": 70928
+    },
+    {
+      "id": "-29264",
+      "name": "option_ssao",
+      "rect": [
+        95,
+        1540,
+        200,
+        16
+      ],
+      "isPassword": false,
+      "type": "ControlType.Pane",
+      "nativeHandle": 70930
+    },
+    {
+      "id": "-29263",
+      "name": "panel",
+      "rect": [
+        305,
+        1540,
+        303,
+        37
+      ],
+      "isPassword": false,
+      "type": "ControlType.Pane",
+      "nativeHandle": 70932
+    },
+    {
+      "id": "-29262",
+      "name": "panel_mainmenu_option_value_off",
+      "rect": [
+        316,
+        1551,
+        207,
+        15
+      ],
+      "isPassword": false,
+      "type": "ControlType.Pane",
+      "nativeHandle": 70934
+    },
+    {
+      "id": "-29261",
+      "name": "GTAO",
+      "rect": [
+        543,
+        1551,
+        54,
+        15
+      ],
+      "isPassword": false,
+      "type": "ControlType.Pane",
+      "nativeHandle": 70936
+    },
+    {
+      "id": "-29260",
+      "name": "GTAO Quality",
+      "rect": [
+        95,
+        1597,
+        200,
+        16
+      ],
+      "isPassword": false,
+      "type": "ControlType.Pane",
+      "nativeHandle": 70938
+    },
+    {
+      "id": "-29259",
+      "name": "panel",
+      "rect": [
+        305,
+        1597,
+        282,
+        37
+      ],
+      "isPassword": false,
+      "type": "ControlType.Pane",
+      "nativeHandle": 70940
+    },
+    {
+      "id": "-29258",
+      "name": "low",
+      "rect": [
+        316,
+        1608,
+        41,
+        15
+      ],
+      "isPassword": false,
+      "type": "ControlType.Pane",
+      "nativeHandle": 70942
+    },
+    {
+      "id": "-29257",
+      "name": "medium",
+      "rect": [
+        377,
+        1608,
+        67,
+        15
+      ],
+      "isPassword": false,
+      "type": "ControlType.Pane",
+      "nativeHandle": 70944
+    },
+    {
+      "id": "-29256",
+      "name": "high",
+      "rect": [
+        464,
+        1608,
+        46,
+        15
+      ],
+      "isPassword": false,
+      "type": "ControlType.Pane",
+      "nativeHandle": 70946
+    },
+    {
+      "id": "-29255",
+      "name": "uber",
+      "rect": [
+        530,
+        1608,
+        46,
+        15
+      ],
+      "isPassword": false,
+      "type": "ControlType.Pane",
+      "nativeHandle": 70948
+    },
+    {
+      "id": "-29254",
+      "name": "option_screen_space_reflection",
+      "rect": [
+        95,
+        1654,
+        200,
+        16
+      ],
+      "isPassword": false,
+      "type": "ControlType.Pane",
+      "nativeHandle": 70950
+    },
+    {
+      "id": "-29253",
+      "name": "panel",
+      "rect": [
+        305,
+        1654,
+        129,
+        37
+      ],
+      "isPassword": false,
+      "type": "ControlType.Pane",
+      "nativeHandle": 70952
+    },
+    {
+      "id": "-29252",
+      "name": "low",
+      "rect": [
+        316,
+        1665,
+        41,
+        15
+      ],
+      "isPassword": false,
+      "type": "ControlType.Pane",
+      "nativeHandle": 70954
+    },
+    {
+      "id": "-29251",
+      "name": "high",
+      "rect": [
+        377,
+        1665,
+        46,
+        15
+      ],
+      "isPassword": false,
+      "type": "ControlType.Pane",
+      "nativeHandle": 70956
+    },
+    {
+      "id": "-29250",
+      "name": "allow_motion_blur",
+      "rect": [
+        95,
+        1711,
+        200,
+        16
+      ],
+      "isPassword": false,
+      "type": "ControlType.Pane",
+      "nativeHandle": 70958
+    },
+    {
+      "id": "-29249",
+      "name": "On",
+      "rect": [
+        305,
+        1711,
+        38,
+        15
+      ],
+      "isPassword": false,
+      "type": "ControlType.Pane",
+      "nativeHandle": 70960
+    },
+    {
+      "id": "-29248",
+      "name": "motion_blur_intensity",
+      "rect": [
+        95,
+        1747,
+        200,
+        16
+      ],
+      "isPassword": false,
+      "type": "ControlType.Pane",
+      "nativeHandle": 70962
+    },
+    {
+      "id": "-29247",
+      "name": "",
+      "rect": [
+        305,
+        1747,
+        400,
+        26
+      ],
+      "isPassword": false,
+      "type": "ControlType.Pane",
+      "nativeHandle": 70964
+    },
+    {
+      "id": "-29246",
+      "name": "allow_blur",
+      "rect": [
+        95,
+        1793,
+        200,
+        16
+      ],
+      "isPassword": false,
+      "type": "ControlType.Pane",
+      "nativeHandle": 70966
+    },
+    {
+      "id": "-29245",
+      "name": "On",
+      "rect": [
+        305,
+        1793,
+        38,
+        15
+      ],
+      "isPassword": false,
+      "type": "ControlType.Pane",
+      "nativeHandle": 70968
+    },
+    {
+      "id": "-29244",
+      "name": "allow_bloom",
+      "rect": [
+        95,
+        1829,
+        200,
+        16
+      ],
+      "isPassword": false,
+      "type": "ControlType.Pane",
+      "nativeHandle": 70970
+    },
+    {
+      "id": "-29243",
+      "name": "On",
+      "rect": [
+        305,
+        1829,
+        38,
+        15
+      ],
+      "isPassword": false,
+      "type": "ControlType.Pane",
+      "nativeHandle": 70972
+    },
+    {
+      "id": "-29242",
+      "name": "allow_dof",
+      "rect": [
+        95,
+        1865,
+        200,
+        16
+      ],
+      "isPassword": false,
+      "type": "ControlType.Pane",
+      "nativeHandle": 70974
+    },
+    {
+      "id": "-29241",
+      "name": "On",
+      "rect": [
+        305,
+        1865,
+        38,
+        15
+      ],
+      "isPassword": false,
+      "type": "ControlType.Pane",
+      "nativeHandle": 70976
+    },
+    {
+      "id": "-29240",
+      "name": "allow_chromatic_aberration",
+      "rect": [
+        95,
+        1901,
+        200,
+        16
+      ],
+      "isPassword": false,
+      "type": "ControlType.Pane",
+      "nativeHandle": 70978
+    },
+    {
+      "id": "-29239",
+      "name": "On",
+      "rect": [
+        305,
+        1901,
+        38,
+        15
+      ],
+      "isPassword": false,
+      "type": "ControlType.Pane",
+      "nativeHandle": 70980
+    },
+    {
+      "id": "-29238",
+      "name": "allow_vignette",
+      "rect": [
+        95,
+        1937,
+        200,
+        16
+      ],
+      "isPassword": false,
+      "type": "ControlType.Pane",
+      "nativeHandle": 70982
+    },
+    {
+      "id": "-29237",
+      "name": "On",
+      "rect": [
+        305,
+        1937,
+        38,
+        15
+      ],
+      "isPassword": false,
+      "type": "ControlType.Pane",
+      "nativeHandle": 70984
+    },
+    {
+      "id": "-29236",
+      "name": "allow_shafts",
+      "rect": [
+        95,
+        1973,
+        200,
+        16
+      ],
+      "isPassword": false,
+      "type": "ControlType.Pane",
+      "nativeHandle": 70986
+    },
+    {
+      "id": "-29235",
+      "name": "On",
+      "rect": [
+        305,
+        1973,
+        38,
+        15
+      ],
+      "isPassword": false,
+      "type": "ControlType.Pane",
+      "nativeHandle": 70988
+    },
+    {
+      "id": "-29234",
+      "name": "allow_lens_effects",
+      "rect": [
+        95,
+        2009,
+        200,
+        16
+      ],
+      "isPassword": false,
+      "type": "ControlType.Pane",
+      "nativeHandle": 70990
+    },
+    {
+      "id": "-29233",
+      "name": "On",
+      "rect": [
+        305,
+        2009,
+        38,
+        15
+      ],
+      "isPassword": false,
+      "type": "ControlType.Pane",
+      "nativeHandle": 70992
+    },
+    {
+      "id": "-29232",
+      "name": "",
+      "rect": [
+        95,
+        2045,
+        200,
+        16
+      ],
+      "isPassword": false,
+      "type": "ControlType.Pane",
+      "nativeHandle": 70994
+    },
+    {
+      "id": "-29231",
+      "name": "community_density_settings",
+      "rect": [
+        95,
+        2081,
+        200,
+        16
+      ],
+      "isPassword": false,
+      "type": "ControlType.Pane",
+      "nativeHandle": 70996
+    },
+    {
+      "id": "-29230",
+      "name": "panel",
+      "rect": [
+        305,
+        2081,
+        356,
+        37
+      ],
+      "isPassword": false,
+      "type": "ControlType.Pane",
+      "nativeHandle": 70998
+    },
+    {
+      "id": "-29229",
+      "name": "low",
+      "rect": [
+        316,
+        2092,
+        41,
+        15
+      ],
+      "isPassword": false,
+      "type": "ControlType.Pane",
+      "nativeHandle": 71000
+    },
+    {
+      "id": "-29228",
+      "name": "medium",
+      "rect": [
+        377,
+        2092,
+        67,
+        15
+      ],
+      "isPassword": false,
+      "type": "ControlType.Pane",
+      "nativeHandle": 71002
+    },
+    {
+      "id": "-29227",
+      "name": "high",
+      "rect": [
+        464,
+        2092,
+        46,
+        15
+      ],
+      "isPassword": false,
+      "type": "ControlType.Pane",
+      "nativeHandle": 71004
+    },
+    {
+      "id": "-29226",
+      "name": "uber",
+      "rect": [
+        530,
+        2092,
+        46,
+        15
+      ],
+      "isPassword": false,
+      "type": "ControlType.Pane",
+      "nativeHandle": 71006
+    },
+    {
+      "id": "-29225",
+      "name": "ultra+",
+      "rect": [
+        596,
+        2092,
+        54,
+        15
+      ],
+      "isPassword": false,
+      "type": "ControlType.Pane",
+      "nativeHandle": 71008
+    },
+    {
+      "id": "-29224",
+      "name": "shadows",
+      "rect": [
+        95,
+        2138,
+        200,
+        16
+      ],
+      "isPassword": false,
+      "type": "ControlType.Pane",
+      "nativeHandle": 71010
+    },
+    {
+      "id": "-29223",
+      "name": "panel",
+      "rect": [
+        305,
+        2138,
+        356,
+        37
+      ],
+      "isPassword": false,
+      "type": "ControlType.Pane",
+      "nativeHandle": 71012
+    },
+    {
+      "id": "-29222",
+      "name": "low",
+      "rect": [
+        316,
+        2149,
+        41,
+        15
+      ],
+      "isPassword": false,
+      "type": "ControlType.Pane",
+      "nativeHandle": 71014
+    },
+    {
+      "id": "-29221",
+      "name": "medium",
+      "rect": [
+        377,
+        2149,
+        67,
+        15
+      ],
+      "isPassword": false,
+      "type": "ControlType.Pane",
+      "nativeHandle": 71016
+    },
+    {
+      "id": "-29220",
+      "name": "high",
+      "rect": [
+        464,
+        2149,
+        46,
+        15
+      ],
+      "isPassword": false,
+      "type": "ControlType.Pane",
+      "nativeHandle": 71018
+    },
+    {
+      "id": "-29219",
+      "name": "uber",
+      "rect": [
+        530,
+        2149,
+        46,
+        15
+      ],
+      "isPassword": false,
+      "type": "ControlType.Pane",
+      "nativeHandle": 71020
+    },
+    {
+      "id": "-29218",
+      "name": "ultra+",
+      "rect": [
+        596,
+        2149,
+        54,
+        15
+      ],
+      "isPassword": false,
+      "type": "ControlType.Pane",
+      "nativeHandle": 71022
+    },
+    {
+      "id": "-29217",
+      "name": "screen_space_shadows",
+      "rect": [
+        95,
+        2195,
+        200,
+        16
+      ],
+      "isPassword": false,
+      "type": "ControlType.Pane",
+      "nativeHandle": 71024
+    },
+    {
+      "id": "-29216",
+      "name": "On",
+      "rect": [
+        305,
+        2195,
+        38,
+        15
+      ],
+      "isPassword": false,
+      "type": "ControlType.Pane",
+      "nativeHandle": 71026
+    },
+    {
+      "id": "-29215",
+      "name": "terrain",
+      "rect": [
+        95,
+        2231,
+        200,
+        16
+      ],
+      "isPassword": false,
+      "type": "ControlType.Pane",
+      "nativeHandle": 71028
+    },
+    {
+      "id": "-29214",
+      "name": "panel",
+      "rect": [
+        305,
+        2231,
+        356,
+        37
+      ],
+      "isPassword": false,
+      "type": "ControlType.Pane",
+      "nativeHandle": 71030
+    },
+    {
+      "id": "-29213",
+      "name": "low",
+      "rect": [
+        316,
+        2242,
+        41,
+        15
+      ],
+      "isPassword": false,
+      "type": "ControlType.Pane",
+      "nativeHandle": 71032
+    },
+    {
+      "id": "-29212",
+      "name": "medium",
+      "rect": [
+        377,
+        2242,
+        67,
+        15
+      ],
+      "isPassword": false,
+      "type": "ControlType.Pane",
+      "nativeHandle": 71034
+    },
+    {
+      "id": "-29211",
+      "name": "high",
+      "rect": [
+        464,
+        2242,
+        46,
+        15
+      ],
+      "isPassword": false,
+      "type": "ControlType.Pane",
+      "nativeHandle": 71036
+    },
+    {
+      "id": "-29210",
+      "name": "uber",
+      "rect": [
+        530,
+        2242,
+        46,
+        15
+      ],
+      "isPassword": false,
+      "type": "ControlType.Pane",
+      "nativeHandle": 71038
+    },
+    {
+      "id": "-29209",
+      "name": "ultra+",
+      "rect": [
+        596,
+        2242,
+        54,
+        15
+      ],
+      "isPassword": false,
+      "type": "ControlType.Pane",
+      "nativeHandle": 71040
+    },
+    {
+      "id": "-29208",
+      "name": "water_quality",
+      "rect": [
+        95,
+        2288,
+        200,
+        16
+      ],
+      "isPassword": false,
+      "type": "ControlType.Pane",
+      "nativeHandle": 71042
+    },
+    {
+      "id": "-29207",
+      "name": "panel",
+      "rect": [
+        305,
+        2288,
+        356,
+        37
+      ],
+      "isPassword": false,
+      "type": "ControlType.Pane",
+      "nativeHandle": 71044
+    },
+    {
+      "id": "-29206",
+      "name": "low",
+      "rect": [
+        316,
+        2299,
+        41,
+        15
+      ],
+      "isPassword": false,
+      "type": "ControlType.Pane",
+      "nativeHandle": 71046
+    },
+    {
+      "id": "-29205",
+      "name": "medium",
+      "rect": [
+        377,
+        2299,
+        67,
+        15
+      ],
+      "isPassword": false,
+      "type": "ControlType.Pane",
+      "nativeHandle": 71048
+    },
+    {
+      "id": "-29204",
+      "name": "high",
+      "rect": [
+        464,
+        2299,
+        46,
+        15
+      ],
+      "isPassword": false,
+      "type": "ControlType.Pane",
+      "nativeHandle": 71050
+    },
+    {
+      "id": "-29203",
+      "name": "uber",
+      "rect": [
+        530,
+        2299,
+        46,
+        15
+      ],
+      "isPassword": false,
+      "type": "ControlType.Pane",
+      "nativeHandle": 71052
+    },
+    {
+      "id": "-29202",
+      "name": "ultra+",
+      "rect": [
+        596,
+        2299,
+        54,
+        15
+      ],
+      "isPassword": false,
+      "type": "ControlType.Pane",
+      "nativeHandle": 71054
+    },
+    {
+      "id": "-29201",
+      "name": "foliage_visibility",
+      "rect": [
+        95,
+        2345,
+        200,
+        16
+      ],
+      "isPassword": false,
+      "type": "ControlType.Pane",
+      "nativeHandle": 71056
+    },
+    {
+      "id": "-29200",
+      "name": "panel",
+      "rect": [
+        305,
+        2345,
+        356,
+        37
+      ],
+      "isPassword": false,
+      "type": "ControlType.Pane",
+      "nativeHandle": 71058
+    },
+    {
+      "id": "-29199",
+      "name": "low",
+      "rect": [
+        316,
+        2356,
+        41,
+        15
+      ],
+      "isPassword": false,
+      "type": "ControlType.Pane",
+      "nativeHandle": 71060
+    },
+    {
+      "id": "-29198",
+      "name": "medium",
+      "rect": [
+        377,
+        2356,
+        67,
+        15
+      ],
+      "isPassword": false,
+      "type": "ControlType.Pane",
+      "nativeHandle": 71062
+    },
+    {
+      "id": "-29197",
+      "name": "high",
+      "rect": [
+        464,
+        2356,
+        46,
+        15
+      ],
+      "isPassword": false,
+      "type": "ControlType.Pane",
+      "nativeHandle": 71064
+    },
+    {
+      "id": "-29196",
+      "name": "uber",
+      "rect": [
+        530,
+        2356,
+        46,
+        15
+      ],
+      "isPassword": false,
+      "type": "ControlType.Pane",
+      "nativeHandle": 71066
+    },
+    {
+      "id": "-29195",
+      "name": "ultra+",
+      "rect": [
+        596,
+        2356,
+        54,
+        15
+      ],
+      "isPassword": false,
+      "type": "ControlType.Pane",
+      "nativeHandle": 71068
+    },
+    {
+      "id": "-29194",
+      "name": "grass",
+      "rect": [
+        95,
+        2402,
+        200,
+        16
+      ],
+      "isPassword": false,
+      "type": "ControlType.Pane",
+      "nativeHandle": 71070
+    },
+    {
+      "id": "-29193",
+      "name": "panel",
+      "rect": [
+        305,
+        2402,
+        356,
+        37
+      ],
+      "isPassword": false,
+      "type": "ControlType.Pane",
+      "nativeHandle": 71072
+    },
+    {
+      "id": "-29192",
+      "name": "low",
+      "rect": [
+        316,
+        2413,
+        41,
+        15
+      ],
+      "isPassword": false,
+      "type": "ControlType.Pane",
+      "nativeHandle": 71074
+    },
+    {
+      "id": "-29191",
+      "name": "medium",
+      "rect": [
+        377,
+        2413,
+        67,
+        15
+      ],
+      "isPassword": false,
+      "type": "ControlType.Pane",
+      "nativeHandle": 71076
+    },
+    {
+      "id": "-29190",
+      "name": "high",
+      "rect": [
+        464,
+        2413,
+        46,
+        15
+      ],
+      "isPassword": false,
+      "type": "ControlType.Pane",
+      "nativeHandle": 71078
+    },
+    {
+      "id": "-29189",
+      "name": "uber",
+      "rect": [
+        530,
+        2413,
+        46,
+        15
+      ],
+      "isPassword": false,
+      "type": "ControlType.Pane",
+      "nativeHandle": 71080
+    },
+    {
+      "id": "-29188",
+      "name": "ultra+",
+      "rect": [
+        596,
+        2413,
+        54,
+        15
+      ],
+      "isPassword": false,
+      "type": "ControlType.Pane",
+      "nativeHandle": 71082
+    },
+    {
+      "id": "-29187",
+      "name": "textures",
+      "rect": [
+        95,
+        2459,
+        200,
+        16
+      ],
+      "isPassword": false,
+      "type": "ControlType.Pane",
+      "nativeHandle": 71084
+    },
+    {
+      "id": "-29186",
+      "name": "panel",
+      "rect": [
+        305,
+        2459,
+        356,
+        37
+      ],
+      "isPassword": false,
+      "type": "ControlType.Pane",
+      "nativeHandle": 71086
+    },
+    {
+      "id": "-29185",
+      "name": "low",
+      "rect": [
+        316,
+        2470,
+        41,
+        15
+      ],
+      "isPassword": false,
+      "type": "ControlType.Pane",
+      "nativeHandle": 71088
+    },
+    {
+      "id": "-29184",
+      "name": "medium",
+      "rect": [
+        377,
+        2470,
+        67,
+        15
+      ],
+      "isPassword": false,
+      "type": "ControlType.Pane",
+      "nativeHandle": 71090
+    },
+    {
+      "id": "-29183",
+      "name": "high",
+      "rect": [
+        464,
+        2470,
+        46,
+        15
+      ],
+      "isPassword": false,
+      "type": "ControlType.Pane",
+      "nativeHandle": 71092
+    },
+    {
+      "id": "-29182",
+      "name": "uber",
+      "rect": [
+        530,
+        2470,
+        46,
+        15
+      ],
+      "isPassword": false,
+      "type": "ControlType.Pane",
+      "nativeHandle": 71094
+    },
+    {
+      "id": "-29181",
+      "name": "ultra+",
+      "rect": [
+        596,
+        2470,
+        54,
+        15
+      ],
+      "isPassword": false,
+      "type": "ControlType.Pane",
+      "nativeHandle": 71096
+    },
+    {
+      "id": "-29180",
+      "name": "level_of_detail",
+      "rect": [
+        95,
+        2516,
+        200,
+        16
+      ],
+      "isPassword": false,
+      "type": "ControlType.Pane",
+      "nativeHandle": 71098
+    },
+    {
+      "id": "-29179",
+      "name": "panel",
+      "rect": [
+        305,
+        2516,
+        356,
+        37
+      ],
+      "isPassword": false,
+      "type": "ControlType.Pane",
+      "nativeHandle": 71100
+    },
+    {
+      "id": "-29178",
+      "name": "low",
+      "rect": [
+        316,
+        2527,
+        41,
+        15
+      ],
+      "isPassword": false,
+      "type": "ControlType.Pane",
+      "nativeHandle": 71102
+    },
+    {
+      "id": "-29177",
+      "name": "medium",
+      "rect": [
+        377,
+        2527,
+        67,
+        15
+      ],
+      "isPassword": false,
+      "type": "ControlType.Pane",
+      "nativeHandle": 71104
+    },
+    {
+      "id": "-29176",
+      "name": "high",
+      "rect": [
+        464,
+        2527,
+        46,
+        15
+      ],
+      "isPassword": false,
+      "type": "ControlType.Pane",
+      "nativeHandle": 71106
+    },
+    {
+      "id": "-29175",
+      "name": "uber",
+      "rect": [
+        530,
+        2527,
+        46,
+        15
+      ],
+      "isPassword": false,
+      "type": "ControlType.Pane",
+      "nativeHandle": 71108
+    },
+    {
+      "id": "-29174",
+      "name": "ultra+",
+      "rect": [
+        596,
+        2527,
+        54,
+        15
+      ],
+      "isPassword": false,
+      "type": "ControlType.Pane",
+      "nativeHandle": 71110
+    },
+    {
+      "id": "-29587",
+      "name": "Reset To Defaults",
+      "rect": [
+        898,
+        708,
+        112,
+        23
+      ],
+      "isPassword": false,
+      "type": "ControlType.Pane",
+      "nativeHandle": 70282
+    },
+    {
+      "id": "-29586",
+      "name": "Save",
+      "rect": [
+        1020,
+        708,
+        75,
+        23
+      ],
+      "isPassword": false,
+      "type": "ControlType.Pane",
+      "nativeHandle": 70284
+    },
+    {
+      "id": "",
+      "name": "",
+      "rect": [
+        1083,
+        719,
+        17,
+        17
+      ],
+      "isPassword": false,
+      "type": "ControlType.Pane",
+      "nativeHandle": 70278
+    }
+  ],
+  "workerPid": 17748,
+  "clientElapsedMs": 13755.160694010556
+}

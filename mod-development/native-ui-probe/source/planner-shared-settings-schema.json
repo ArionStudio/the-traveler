@@ -1,0 +1,81 @@
+{
+  "schemaVersion": 1,
+  "group": "the_traveler_shared",
+  "scope": "shared_display_input_and_feature_preferences",
+  "nativeDurabilityVerified": false,
+  "fields": {
+    "map_planner_enabled": {
+      "type": "bool",
+      "default": "true"
+    },
+    "minimap_guidance_enabled": {
+      "type": "bool",
+      "default": "true"
+    },
+    "cutoff_alerts_enabled": {
+      "type": "bool",
+      "default": "true"
+    },
+    "history_tools_enabled": {
+      "type": "bool",
+      "default": "true"
+    },
+    "goal_tools_enabled": {
+      "type": "bool",
+      "default": "true"
+    },
+    "show_native_quest_direction": {
+      "type": "bool",
+      "default": "false"
+    },
+    "route_detail_view": {
+      "type": "enum",
+      "default": "automatic",
+      "values": [
+        "automatic",
+        "overview",
+        "detailed"
+      ]
+    },
+    "world_route_mode": {
+      "type": "enum",
+      "default": "witcher_senses",
+      "values": [
+        "none",
+        "witcher_senses",
+        "always"
+      ]
+    },
+    "world_route_remembered_mode": {
+      "type": "enum",
+      "default": "witcher_senses",
+      "values": [
+        "witcher_senses",
+        "always"
+      ]
+    },
+    "spoiler_protection_enabled": {
+      "type": "bool",
+      "default": "true"
+    },
+    "spoiler_knowledge_basis": {
+      "type": "enum",
+      "default": "checkpoint",
+      "values": [
+        "checkpoint",
+        "checkpoint_and_selected_archives"
+      ]
+    },
+    "minimap_lookahead_visits": {
+      "type": "integer",
+      "default": "5",
+      "min": 1,
+      "max": 20,
+      "boundRationale": "Bounded UI window; default five grouped content visits. Transport does not consume a visit."
+    },
+    "onboarding_completed": {
+      "type": "bool",
+      "default": "false"
+    }
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "scope": "Independent local validation of native-imported controller GFX; no Windows actions",
+  "candidateEvidence": "/mnt/data/user/agent-state/the-traveler/planner-controller-focus-20261008-v1/report.json",
+  "candidateSHA256": "62fb01fd685a635f6a37894023eec08fd46cbdfe772576d61a3c37ed5397df72",
+  "importedGfxSHA256": "517a5173606c036305300be5c5df61bdd9da13b21cf00c088f0493588db1ff1a",
+  "importedRedSwfSHA256": "654f27f35050873779b651ffba7dfdd3774f11d61577273f55cfb4f650a992b9",
+  "candidateExactlyMatchesFrozenReviewedBuild": true,
+  "allCookedABCBytesExactlyMatchCandidate": true,
+  "sourceFrameAndNonCodeAssetsPreserved": true,
+  "allFiveExistingSupportABCsPreserved": true,
+  "protectedBeforeAfterHashMapsExactlyEqual": true,
+  "bytecodeGate": {
+    "valid": true,
+    "methodsChecked": 286,
+    "instructionsChecked": 27701,
+    "failureCount": 0,
+    "typeVerification": false
+  },
+  "importedAssetsCheck": "/mnt/data/user/agent-state/the-traveler/completion-20261008/native-ui-v10-controller/imported-assets-check.json",
+  "importedBytecodeGate": "/mnt/data/user/agent-state/the-traveler/completion-20261008/native-ui-v10-controller/imported-bytecode-gate.json",
+  "nativeImportExitCode": 0,
+  "nativeRuntimeVerified": false,
+  "physicalControllerVerified": false,
+  "claimLimit": "Source asset preservation and exact cooked bytecode/structural validation; native rendering, controller events and font/layout fit remain pending."
+}

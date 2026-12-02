@@ -1,0 +1,57 @@
+[
+  {
+    "dll": "KERNEL32.dll",
+    "name": "GetSystemInfo",
+    "iatRVA": "0x4c47340"
+  },
+  {
+    "dll": "KERNEL32.dll",
+    "name": "SetThreadAffinityMask",
+    "iatRVA": "0x4c47348"
+  },
+  {
+    "dll": "KERNEL32.dll",
+    "name": "GetProcessAffinityMask",
+    "iatRVA": "0x4c47588"
+  },
+  {
+    "dll": "KERNEL32.dll",
+    "name": "IsProcessorFeaturePresent",
+    "iatRVA": "0x4c47630"
+  },
+  {
+    "dll": "KERNEL32.dll",
+    "name": "GetCurrentProcessorNumber",
+    "iatRVA": "0x4c476b8"
+  },
+  {
+    "dll": "KERNEL32.dll",
+    "name": "GetNativeSystemInfo",
+    "iatRVA": "0x4c47798"
+  },
+  {
+    "dll": "KERNEL32.dll",
+    "name": "GetEnvironmentVariableA",
+    "iatRVA": "0x4c47918"
+  },
+  {
+    "dll": "KERNEL32.dll",
+    "name": "SetProcessAffinityMask",
+    "iatRVA": "0x4c47a30"
+  },
+  {
+    "dll": "KERNEL32.dll",
+    "name": "GetLogicalProcessorInformationEx",
+    "iatRVA": "0x4c47a38"
+  },
+  {
+    "dll": "KERNEL32.dll",
+    "name": "SetThreadIdealProcessor",
+    "iatRVA": "0x4c47a50"
+  },
+  {
+    "dll": "PhysX3Common_x64.dll",
+    "name": "?setAffinityMask@ThreadImpl@shdfnd@physx@@QEAAII@Z",
+    "iatRVA": "0x4c47fa0"
+  }
+]

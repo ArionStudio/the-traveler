@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "files": [
+    {
+      "path": "workspace/scripts/local/witcherplanner/planner_checkpoint_library.ws",
+      "source": "/tmp/witcher-audit/native-storage-controls60-20261009-v2/source/planner_checkpoint_library.ws",
+      "sourceSHA256": "73a01a03218a75f5c2cc37f8cd4c27544a4805849e44151cff117d23b90bb123",
+      "utf8BOM": true,
+      "expectNew": false,
+      "expectedBeforeSHA256": "a526ac417a8e7cd9c2f7de089fb08676d63b72c02cffbfbd0c044c9825f83baf"
+    },
+    {
+      "path": "workspace/scripts/local/travelerprobes/traveler_registry_status.ws",
+      "source": "/tmp/witcher-audit/native-storage-controls60-20261009-v2/source/traveler_registry_status.ws",
+      "sourceSHA256": "1181a50f6842573b7a90158f08426b3e84e2e3986a8217d1ade28f865e0e5919",
+      "utf8BOM": true,
+      "expectNew": false,
+      "expectedBeforeSHA256": "28f2d308b4d3b99348ba2333503b6f4152fe0a4029808881bcfc9d16346143de"
+    }
+  ]
+}

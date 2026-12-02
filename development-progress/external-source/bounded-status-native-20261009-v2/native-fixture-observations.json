@@ -1,0 +1,21 @@
+{
+  "powershellVersion": "5.1.26100.9444",
+  "collector": {
+    "checks": 11,
+    "passed": true,
+    "nativeAPIsMocked": true
+  },
+  "identity": {
+    "checks": 12,
+    "passed": true,
+    "nativeWindowCalls": false
+  },
+  "editorAbsentBeforeUpdate": true,
+  "activeJSONRequests": 0,
+  "retainedInactiveTmp": {
+    "id": "ce0b4491b86844688e9ad53065f8beb9",
+    "action": "status",
+    "modifiedUtc": "2026-10-08T21:54:53.7111488Z"
+  },
+  "candidateSHA256": "4d3271a759d08b9a3da904be8242d4a3c953827b3241851b35e59e22c14ff68b"
+}

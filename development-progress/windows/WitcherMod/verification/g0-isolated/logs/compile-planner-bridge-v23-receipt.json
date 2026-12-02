@@ -1,0 +1,11 @@
+{
+    "Name":  "compile-planner-bridge-v23",
+    "ProcessId":  22928,
+    "Executable":  "C:\\WitcherMod\\verification\\g0-isolated\\toolkit\\bin\\x64_RedKit\\wcc_lite.exe",
+    "Arguments":  "compilescripts C:\\WitcherMod\\verification\\g0-isolated\\depot\\scripts -patch=C:\\WitcherMod\\verification\\native-map-slice-v1\\source\\planner-bridge-v23 -out=C:\\WitcherMod\\verification\\native-map-slice-v1\\outputs\\planner-bridge-v23\\ -agreetoterms -noninteractivecrash -uncookDir C:\\WitcherMod\\verification\\g0-isolated\\depot\\ -workspaceDir C:\\WitcherMod\\verification\\native-map-slice-v1\\workspace\\",
+    "StartedUtc":  "2026-10-07T13:29:38.4837216Z",
+    "EndedUtc":  "2026-10-07T13:30:04.3885583Z",
+    "Status":  "exited",
+    "ExitCode":  1,
+    "GameLaunchRequested":  false
+}

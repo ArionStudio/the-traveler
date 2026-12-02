@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "package": "/tmp/witcher-audit/footprint-resident-cook-20261009-v2",
+  "packageManifestSHA256": "51a290e7ee6b4f0dfbda95736125e33cc36eb0cab2dbcaff5574e65f5722e302",
+  "pins": 18,
+  "fixtureCommand": "powershell.exe -NoProfile -ExecutionPolicy Bypass -File C:/WitcherMod/verification/footprint-resident-cook-89c1d1d671d247fda1addad04770f097/test-owned.ps1 -Script C:/WitcherMod/verification/footprint-resident-cook-89c1d1d671d247fda1addad04770f097/cook.ps1 -ExpectedSHA256 14cf322b2dd6812abbea85bc6f67e1eecdd6745cdcfc127fc4a7960e612885de -TestRoot <new owned fixture directory>",
+  "nativeCommand": "powershell.exe -NoProfile -ExecutionPolicy Bypass -File C:/WitcherMod/verification/footprint-resident-cook-89c1d1d671d247fda1addad04770f097/cook.ps1 -Stage <left|right> -NotAfterUtc <freshUTCcutoff>",
+  "independentReview": {
+    "reviewer": "/root/ui_data_review",
+    "sourcePackageApproved": true,
+    "actualResourceCasesIndependentlyPassed": 5,
+    "all18PinsVerified": true,
+    "nativeFixtureNotExecutedByPeer": true
+  },
+  "authorVerification": {
+    "actualResourceCases": 5,
+    "actualPowerShellASTHelperAssertions": 10,
+    "localPowerShellHostExitCode": 0,
+    "nativePS51FixturePassed": false
+  },
+  "nativeTextureParserVerified": false,
+  "nativeCookVerified": false,
+  "nativeRenderVerified": false,
+  "originalUpperMipAuthorshipVerified": false,
+  "WindowsActionsPerformedByAgent": false
+}

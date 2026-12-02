@@ -1,0 +1,60 @@
+{
+  "kind": "native-ui-adaptation-notes",
+  "atUtc": "2026-10-06T20:32:32.594007+00:00",
+  "authority": "Existing accepted UI requirements remain the product specification. User requires adaptation through real Witcher native UI capabilities; no new HTML redesign.",
+  "sources": {
+    "mapMenu": {
+      "copiedSource": "/tmp/witcher-redkit-isolated/MapMenu-original.as",
+      "sha256": "38e324e14746c344b3d44aa81af182a45c0ed021e0cb54ecf909b96d52bef825",
+      "runtimeVerified": false
+    },
+    "tracker": {
+      "copiedSource": "/tmp/witcher-redkit-isolated/all-as-export/scripts/red/game/witcher3/menus/worldmap/HubMapQuestTracker.as",
+      "sha256": "32edd644ea1e1bac0fe70155d40441cb7b6be3e9eb78013a1048c9f0821f327d",
+      "runtimeVerified": false
+    },
+    "saveList": {
+      "copiedSource": "/tmp/witcher-redkit-isolated/all-as-export/scripts/red/game/witcher3/menus/mainmenu/SaveSlotListModule.as",
+      "sha256": "96d6a60f5d08412b48fc6a188559ae7db59c1550fca9e24254ba6d84f2d14344",
+      "runtimeVerified": false
+    }
+  },
+  "firstSlice": {
+    "host": "Original panel_worldmap and quest-tracker area",
+    "scope": [
+      "Small optional planner entry",
+      "Expandable list of three or four test visits, using native list/row/font components",
+      "Compact preview on highlight; map focus only on explicit confirmation",
+      "Step help and mission context with Back restoring row and scroll",
+      "Visible decision/deadline badge before opening details"
+    ],
+    "notIncluded": "Actual save import, route optimization, world guidance or full decision persistence. Test fixture data must be labelled and must not update native progress.",
+    "baseline": "Capture native unmodified map before modified UI; same resolution/UI scale/input profile.",
+    "runtimeGate": "Establish editor in-engine map testability with original game context first. If insufficient, prepare a concrete test package and scope for Steam game runtime rather than substituting HTML."
+  },
+  "nativeConstraints": [
+    {
+      "component": "HubMapQuestTracker",
+      "sourceEvidence": "MAX_QUEST_RENDERERS=9; MAX_OBJ_RENDERERS=12; W3ScrollingList; native normal/quest/objective states",
+      "implication": "Existing visible-row allocation is not an absolute engine limit. Verify reuse/scrolling with longer routes and text, rather than claiming full-world list support from source alone."
+    },
+    {
+      "component": "HubMapQuestTracker",
+      "sourceEvidence": "New-quest/new-objective index-change handlers call OnShowQuestOnMap / OnShowObjectiveOnMap under native conditions",
+      "implication": "Separate planner highlight from native location-focus calls to preserve accepted browse behaviour. Do not reuse these handlers unchanged."
+    },
+    {
+      "component": "MapMenu",
+      "sourceEvidence": "mcHubMapQuestTracker, enableQuestTracker, centerOnWorldPosition and existing input handlers",
+      "implication": "Existing host and focus mechanism are integration candidates. Native rendering, bounds, focus restoration and callback isolation remain unverified."
+    },
+    {
+      "component": "SaveSlotListModule",
+      "sourceEvidence": "OnLoadGameCalled uses native saveType/tag; filename used in screenshot path",
+      "implication": "Extend existing save row/details while preserving native load operation. Snapshot identity and archive metadata remain separate gates."
+    }
+  ],
+  "designAdaptationRule": "Retain agreed functions. When a native constraint requires a layout/input change, show the specific problem and compare the proposed adjustment in native rendering before adopting it.",
+  "toolProof": "Earlier AS compile/import/cook/pack confirms tool pipeline only, not usable modified map.",
+  "permissions": "No native mod installation, game launch, Steam/save changes or additional tool installation performed by this note."
+}

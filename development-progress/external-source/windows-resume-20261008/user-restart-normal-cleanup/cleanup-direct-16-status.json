@@ -1,0 +1,32 @@
+{
+  "foreground": 1513580,
+  "windows": [
+    {
+      "hwnd": 1513580,
+      "pid": 3564,
+      "startedUtc": "2026-10-08T05:07:25.1036987Z",
+      "title": "traveler_automation - The Witcher 3 REDkit - Build  (D3D12) 5.0.1044630  (Oct  1 2026)",
+      "enabled": true,
+      "minimized": false,
+      "rect": [
+        -10,
+        -10,
+        2170,
+        3790
+      ]
+    }
+  ],
+  "id": "29ccccd6c3a24a7bbc7becbf4837fd5e",
+  "ok": true,
+  "elapsedMs": 246.3485,
+  "workerPid": 3304,
+  "editorProcesses": [
+    {
+      "pid": 3564,
+      "startedUtc": "2026-10-08T05:07:25.1036987Z",
+      "session": 1
+    }
+  ],
+  "session": 1,
+  "clientElapsedMs": 599.5564600452781
+}

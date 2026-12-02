@@ -1,0 +1,63 @@
+{
+  "schemaVersion": 1,
+  "kind": "native_colon_head_defaults_quoted",
+  "files": [
+    {
+      "path": "bin/config/base/the_traveler_library.ini",
+      "source": "/home/user/projects/private/the-traveler/mod-development/native-ui-probe/config/checkpoint-library/bin/config/base/the_traveler_library.ini",
+      "beforeSHA256": "9e2d8ac58554f661c83206cd71eb6d66191c4eaba88cd29b9029ec69e3c9d65a",
+      "afterSHA256": "592ebb855079619a0a6e908a789d0fbd9b8c843433755daf22c23fed415c5fda",
+      "bytes": 2173,
+      "onlyChangedFields": [
+        "head",
+        "ready0"
+      ],
+      "semanticDefaultUnchanged": "1:0:0:0",
+      "nativeRuntimeVerified": false
+    },
+    {
+      "path": "bin/config/base/the_traveler_presets.ini",
+      "source": "/home/user/projects/private/the-traveler/mod-development/native-ui-probe/config/settings-presets/bin/config/base/the_traveler_presets.ini",
+      "beforeSHA256": "be2222c60c5d6dac4f36954812dff8fdb4ae7abc59d6b1514f712b7ec93ee843",
+      "afterSHA256": "1e67f2415e425d04b2bfa1ff9e2f960d1ae85b3503e4084c969685dfd9469f4a",
+      "bytes": 1145,
+      "onlyChangedFields": [
+        "head",
+        "ready0"
+      ],
+      "semanticDefaultUnchanged": "1:0:0:0",
+      "nativeRuntimeVerified": false
+    },
+    {
+      "path": "bin/config/base/the_traveler_branch_plans.ini",
+      "source": "/home/user/projects/private/the-traveler/mod-development/native-ui-probe/candidates/branch-working-plans-v1/config/bin/config/base/the_traveler_branch_plans.ini",
+      "beforeSHA256": "049ee86cba6d96a3875a1b433bb136dfb03e4d42036293241b199c7e51188453",
+      "afterSHA256": "2bc851263b229b16e1f8a3bdb7c386c060ab01a3ae7afdbc3b2601ea83e74045",
+      "bytes": 2102,
+      "onlyChangedFields": [
+        "head",
+        "ready0"
+      ],
+      "semanticDefaultUnchanged": "1:0:0:0",
+      "nativeRuntimeVerified": false
+    },
+    {
+      "path": "bin/config/base/the_traveler_run_copies.ini",
+      "source": "/home/user/projects/private/the-traveler/mod-development/native-ui-probe/candidates/run-preferences-copy-v1/config/bin/config/base/the_traveler_run_copies.ini",
+      "beforeSHA256": "c5b6f432baf5306143906ccd613ffc492d6fb2c1e0ca4d003cd5705b6edd381c",
+      "afterSHA256": "f3dabde6605a34b33431a84a938b76bc36ed595102297c65ffb7651188c52d9f",
+      "bytes": 1076,
+      "onlyChangedFields": [
+        "head",
+        "ready0"
+      ],
+      "semanticDefaultUnchanged": "1:0:0:0",
+      "nativeRuntimeVerified": false
+    }
+  ],
+  "profileFilesChanged": false,
+  "configKeyNamesChanged": false,
+  "nativeEngineCodeChanged": false,
+  "storageFormatChanged": false,
+  "WindowsOperationsPerformed": false
+}

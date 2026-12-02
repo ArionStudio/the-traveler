@@ -1,0 +1,17 @@
+{
+  "offlineCases": 11,
+  "cases": [
+    "Exact menu forensic report accepted",
+    "Reject altered menu kind",
+    "Reject altered menu allOrderedABCsExact",
+    "Reject altered menu textureReferencesComplete",
+    "Reject altered menu sourceSWFSHA256",
+    "Reject altered menu priorNativeSHA256",
+    "Reject altered menu failedImportStatus",
+    "Reject altered menu productionEligible",
+    "Full17-row diagnostic-only manifest retains both failed receipts and5 new native modules",
+    "Exact source/before hashes pass clone installer validation",
+    "Official preparer unchanged"
+  ],
+  "WindowsOperationsPerformed": false
+}

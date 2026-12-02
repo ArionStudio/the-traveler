@@ -1,0 +1,35 @@
+{
+  "device": "work",
+  "project": "the-traveler",
+  "tool": "REDkit-desktop-runner",
+  "ttl": 604800,
+  "scope": {
+    "externalTarget": "user@windows-pc",
+    "task": "TravelerPersistentDesktopV1"
+  },
+  "kind": "inference",
+  "state": "candidate",
+  "subject": "external-windows-witcher:slow-depot-scan-priority",
+  "text": "Scheduling priority likely contributed to copied REDkit slow directory enumeration. Exact owned PID 5176 CPU BelowNormal/I/O 1/memory 2 were changed to CPU Normal/I/O 2/memory 5 at 2026-10-08T22:28:02.9748215Z with successful native query/set status. Root observed project window by 22:31 UTC after process had already run for over 38 minutes. This is measured before/after temporal evidence, not proof all startup hangs or gameplay crashes are fixed; fresh-launch comparison pending.",
+  "value": {
+    "pid": 5176,
+    "startUtc": "2026-10-08T21:50:02.1249560Z",
+    "normalizedAtUtc": "2026-10-08T22:28:02.9748215Z",
+    "before": {
+      "cpu": "BelowNormal",
+      "io": 1,
+      "memory": 2
+    },
+    "after": {
+      "cpu": "Normal",
+      "io": 2,
+      "memory": 5
+    },
+    "projectWindowObservedByRootByUtc": "2026-10-08T22:31Z",
+    "timePrecision": "minute",
+    "freshLaunchComparisonVerified": false,
+    "gameplayCrashCauseEstablished": false,
+    "evidence": "/mnt/data/user/agent-state/the-traveler/completion-20261008/startup-hang-minidump-5176/priority-normalization.json"
+  },
+  "source": "Exact native priority-normalization.json locally validated; subsequent project window observation relayed by controlling root agent"
+}

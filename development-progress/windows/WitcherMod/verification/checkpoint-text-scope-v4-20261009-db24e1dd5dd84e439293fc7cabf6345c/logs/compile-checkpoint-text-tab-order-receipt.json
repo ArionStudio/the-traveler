@@ -1,0 +1,10 @@
+{
+    "Name":  "compile-checkpoint-text-tab-order",
+    "Executable":  "C:\\WitcherMod\\verification\\g0-isolated\\toolkit\\bin\\x64_RedKit\\wcc_lite.exe",
+    "GameLaunchRequested":  false,
+    "ProcessId":  12548,
+    "StartedUtc":  "2026-10-09T07:33:36.9962709Z",
+    "Status":  "exited",
+    "ExitCode":  0,
+    "Arguments":  "compilescripts C:/WitcherMod/verification/g0-isolated/depot/scripts -patch=C:/WitcherMod/verification/checkpoint-text-tab-order-20261009-36a8e6b0aa064fcd86f2809f7458436e/source -out=C:/WitcherMod/verification/checkpoint-text-tab-order-20261009-36a8e6b0aa064fcd86f2809f7458436e/outputs/v1/ -agreetoterms -noninteractivecrash -uncookDir C:/WitcherMod/verification/g0-isolated/depot/ -workspaceDir C:/WitcherMod/verification/checkpoint-text-tab-order-20261009-36a8e6b0aa064fcd86f2809f7458436e/workspace/"
+}

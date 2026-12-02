@@ -1,0 +1,7 @@
+[
+  "/opt/jdk-23.0.2+7/bin/java",
+  "-cp",
+  "/tmp/witcher-audit/ffdec/ffdec.jar:/tmp/witcher-audit/route-changes-ui-20261009-v3/gate",
+  "VerifyChangesModel",
+  "/tmp/witcher-audit/route-changes-ui-20261009-v3/panel_worldmap.candidate.swf"
+]

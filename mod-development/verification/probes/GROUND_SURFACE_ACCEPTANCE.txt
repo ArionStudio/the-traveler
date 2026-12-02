@@ -1,0 +1,42 @@
+Lokalna powierzchnia nawigacji — izolowana próba
+
+Plik: traveler_ground_surface.ws
+Polecenie bez argumentów: traveler_probe_ground_surface()
+Nie wymaga zadania ani tagu. Użytkownik sam uruchamia grę i wpisuje polecenie.
+Próba odczytuje gracza/świat. Nie rysuje trasy, nie steruje postacią ani nie
+zmienia dziennika, śledzenia, mapy, nawigacji gracza lub zapisu.
+
+Kontrola offline:
+  python3 mod-development/verification/probes/verify_ground_surface_probe.py --native-source-root /tmp/witcher-feasibility-current/ground-route-full-imports
+Weryfikator korzysta z pomocniczych klas sąsiedniego verify_authored_path_probe.py.
+Sprawdza pełne sygnatury i SHA256 dziewięciu deklaracji; wykonuje rzeczywisty
+przepływ własnego źródła przez ograniczony translator z podstawionymi metodami.
+To nie jest kompilacja REDkita ani wykonanie natywnych zapytań.
+
+Przed wczytaniem skompiluj własny plik w osobnym depot próby: wymagany kod 0
+i brak błędów tego źródła. Działający Planer i czytnik ścieżek pozostają osobnymi
+plikami. Nie podmieniaj ich tą próbą.
+
+Test ręczny po kompilacji i kontrolowanym wczytaniu:
+1. Stań w znanym otwartym miejscu. Wywołaj traveler_probe_ground_surface().
+2. Potwierdź SURFACE_POSITION: właściwy świat i oryginalne XYZ gracza.
+3. Odczytaj SURFACE_NODE 0–8: środek, cztery przesunięcia osiowe ±2 m
+   i cztery narożniki XY ±2 m. ComputeZ szuka wyłącznie w oryginalnym Z ±1 m.
+   Promień CircleTest/LineTest to 0.4 m; ignoreObstacles, noEndpointZ i filterObstacles
+   mają jawnie false. Każdy flagowany wynik pochodzi z rzeczywistego wywołania.
+4. Brak Z lub Z poza pasmem wyklucza CircleTest/LineTest tego punktu.
+   Zablokowany okrąg wyklucza linię. Błąd środka kończy próbę.
+   Pozostałe odrzucone punkty mają z_unavailable, invalid_native_z,
+   circle_blocked lub line_blocked; nie dostają zastępczego Z ani połączenia.
+5. Powtórz obok znanej ściany i na znanym moście/piętrze. Porównaj diagnostykę
+   z widocznym miejscem; nie zakładaj, że znalezione Z dowodzi właściwego piętra.
+6. Przy poprawnym ukończeniu oczekuj SURFACE status=complete. Gdy czas od startu
+   przekroczy 25 ms, oczekuj time_budget; późniejsze zapytania nie występują.
+   Limit to 9 próbek: maksymalnie 9 ComputeZ + 9 CircleTest + 8 LineTest = 26
+   wywołań natywnych. Kontrola czasu nie przerywa pojedynczego wywołania;
+   postęp EngineTime podczas pauzy wymaga potwierdzenia w natywnym środowisku.
+
+Akceptacja: komenda działa, log pokazuje powierzchnię i flagi odcinków lub
+jednoznaczny brak wyniku; błędy środka i budżet zatrzymują dalszą pracę.
+ground_verified=false pozostaje we wszystkich wynikach. To dowód lokalnych
+prymitywów nawigacji, nie wyszukiwarka trasy ani dowód przejścia Geralta/konnej jazdy.

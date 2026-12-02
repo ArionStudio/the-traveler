@@ -1,0 +1,1133 @@
+{
+  "schemaVersion": 1,
+  "kind": "independent_captured_archive_prefix_layout_review",
+  "capturePath": "/mnt/data/user/agent-state/the-traveler/world-route-bundle-headers-20261009-v2/headers.json",
+  "captureSHA256": "bb3af0a3b737d113374490e364903869f441478fd847898a8dd5ae9fcedfe71b",
+  "capturedPrefixes": 29,
+  "unobservedArchives": [
+    {
+      "archive": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3\\content\\content0\\bundles\\buffers.bundle",
+      "reason": "Cannot convert argument \"val2\", with value: \"7640468800\", for \"Min\" to type \"System.Int32\": \"Cannot convert value \"7640468800\" to type \"System.Int32\". Error: \"Value was either too large or too small for an Int32.\"\""
+    },
+    {
+      "archive": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3\\content\\content0\\bundles\\movies.bundle",
+      "reason": "Cannot convert argument \"val2\", with value: \"7680309920\", for \"Min\" to type \"System.Int32\": \"Cannot convert value \"7680309920\" to type \"System.Int32\". Error: \"Value was either too large or too small for an Int32.\"\""
+    }
+  ],
+  "all29PrefixHashesMatch": true,
+  "all29HeaderAndFirstTwoRowBoundsMatch": true,
+  "observedHeaderVersion": 5,
+  "observedEntryStride": 304,
+  "totalObservedTableBytes": 76492784,
+  "maximumObservedTableBytes": 11693360,
+  "legacy320ReaderApplicable": false,
+  "shippingLayoutInferenceOnly": true,
+  "largeArchiveOffsetSemanticsVerified": false,
+  "payloadCRCVerified": false,
+  "payloadRead": false,
+  "extraction": false,
+  "rows": [
+    {
+      "archive": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3\\content\\content0\\bundles\\blob.bundle",
+      "fileBytes": 808065136,
+      "prefixSHA256": "b88b7574691b280781ddac2cd50a732be4eb27534db8af963fc4d758819d2991",
+      "headerVersion": 5,
+      "tableBytes": 10063312,
+      "entryCountCandidate": 33103,
+      "firstTwoEntries": [
+        {
+          "rowOffset": 32,
+          "depotPathCandidate": "characters/models/crowd_npc/nml_villager/torso/model/t2_01_ma__nml_villager_a01.xbm",
+          "offsetLow": 10063344,
+          "offsetHighWord": 0,
+          "unpackedBytesCandidate": 1382,
+          "packedBytesCandidate": 1382,
+          "crcWord": 3553897806,
+          "codecWord": 0,
+          "reservedWords": [
+            0,
+            0
+          ]
+        },
+        {
+          "rowOffset": 336,
+          "depotPathCandidate": "characters/models/crowd_npc/nml_villager/torso/model/t2_01_ma__nml_villager_d01.xbm",
+          "offsetLow": 10064736,
+          "offsetHighWord": 0,
+          "unpackedBytesCandidate": 1394,
+          "packedBytesCandidate": 1394,
+          "crcWord": 146086191,
+          "codecWord": 0,
+          "reservedWords": [
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "archive": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3\\content\\content0\\bundles\\bob.bundle",
+      "fileBytes": 536802176,
+      "prefixSHA256": "3b2201ac3463e87c49292b2bb7337f555a6082646203039f563ea0684af79568",
+      "headerVersion": 5,
+      "tableBytes": 11693360,
+      "entryCountCandidate": 38465,
+      "firstTwoEntries": [
+        {
+          "rowOffset": 32,
+          "depotPathCandidate": "dlc/bob/data/environment/textures/blend_materials/textures/arrays/bob_walls_poor_02.texarray",
+          "offsetLow": 11693392,
+          "offsetHighWord": 0,
+          "unpackedBytesCandidate": 3804,
+          "packedBytesCandidate": 3804,
+          "crcWord": 2704569143,
+          "codecWord": 0,
+          "reservedWords": [
+            0,
+            0
+          ]
+        },
+        {
+          "rowOffset": 336,
+          "depotPathCandidate": "dlc/bob/data/environment/textures/blend_materials/textures/arrays/bob_walls_poor_02_n.texarray",
+          "offsetLow": 11697200,
+          "offsetHighWord": 0,
+          "unpackedBytesCandidate": 7286,
+          "packedBytesCandidate": 6748,
+          "crcWord": 1215827410,
+          "codecWord": 1,
+          "reservedWords": [
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "archive": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3\\content\\content0\\bundles\\bumpers.bundle",
+      "fileBytes": 1557921792,
+      "prefixSHA256": "a75bb9b67817347b95373ebd7994f123b06fb53872e77373dd7dd26d11cb567f",
+      "headerVersion": 5,
+      "tableBytes": 8208,
+      "entryCountCandidate": 27,
+      "firstTwoEntries": [
+        {
+          "rowOffset": 32,
+          "depotPathCandidate": "movies/cutscenes/gamestart/bumpers/disclaimers_ar.usm",
+          "offsetLow": 32768,
+          "offsetHighWord": 0,
+          "unpackedBytesCandidate": 32392256,
+          "packedBytesCandidate": 32392256,
+          "crcWord": 391177488,
+          "codecWord": 0,
+          "reservedWords": [
+            0,
+            0
+          ]
+        },
+        {
+          "rowOffset": 336,
+          "depotPathCandidate": "movies/cutscenes/gamestart/bumpers/disclaimers_br.usm",
+          "offsetLow": 32440320,
+          "offsetHighWord": 0,
+          "unpackedBytesCandidate": 32751040,
+          "packedBytesCandidate": 32751040,
+          "crcWord": 3493930476,
+          "codecWord": 0,
+          "reservedWords": [
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "archive": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3\\content\\content0\\bundles\\dlc0.bundle",
+      "fileBytes": 34810976,
+      "prefixSHA256": "6bec9db0f8b66c1a4339ce0bfd955568dd300d8ed85bfbc11253c52419566561",
+      "headerVersion": 5,
+      "tableBytes": 1777792,
+      "entryCountCandidate": 5848,
+      "firstTwoEntries": [
+        {
+          "rowOffset": 32,
+          "depotPathCandidate": "characters/models/common/man_average/heads/h_09_ma__nml_villager/h_09_ma__nml_villager_a01.xbm",
+          "offsetLow": 1777824,
+          "offsetHighWord": 0,
+          "unpackedBytesCandidate": 1377,
+          "packedBytesCandidate": 1377,
+          "crcWord": 3140656877,
+          "codecWord": 0,
+          "reservedWords": [
+            0,
+            0
+          ]
+        },
+        {
+          "rowOffset": 336,
+          "depotPathCandidate": "characters/models/common/man_average/heads/h_09_ma__nml_villager/h_09_ma__nml_villager_d02.xbm",
+          "offsetLow": 1779216,
+          "offsetHighWord": 0,
+          "unpackedBytesCandidate": 1377,
+          "packedBytesCandidate": 1377,
+          "crcWord": 1898316926,
+          "codecWord": 0,
+          "reservedWords": [
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "archive": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3\\content\\content0\\bundles\\ep1.bundle",
+      "fileBytes": 261457200,
+      "prefixSHA256": "28e4fd29d7fa99127e017be62d323691bf8c2864508249029eb3bf922b132084",
+      "headerVersion": 5,
+      "tableBytes": 5813392,
+      "entryCountCandidate": 19123,
+      "firstTwoEntries": [
+        {
+          "rowOffset": 32,
+          "depotPathCandidate": "characters/models/common/man_average/heads/h_09_ma__nml_villager/h_09_ma__nml_villager_a01.xbm",
+          "offsetLow": 5813424,
+          "offsetHighWord": 0,
+          "unpackedBytesCandidate": 1377,
+          "packedBytesCandidate": 1377,
+          "crcWord": 3140656877,
+          "codecWord": 0,
+          "reservedWords": [
+            0,
+            0
+          ]
+        },
+        {
+          "rowOffset": 336,
+          "depotPathCandidate": "characters/models/common/man_average/heads/h_09_ma__nml_villager/h_09_ma__nml_villager_d02.xbm",
+          "offsetLow": 5814816,
+          "offsetHighWord": 0,
+          "unpackedBytesCandidate": 1377,
+          "packedBytesCandidate": 1377,
+          "crcWord": 1898316926,
+          "codecWord": 0,
+          "reservedWords": [
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "archive": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3\\content\\content0\\bundles\\r4gui.bundle",
+      "fileBytes": 77460016,
+      "prefixSHA256": "181f3fbdc3e18a5544547bc38e143cf2ba239cd3f9273b8ddd35e1fea1e0bf5a",
+      "headerVersion": 5,
+      "tableBytes": 27056,
+      "entryCountCandidate": 89,
+      "firstTwoEntries": [
+        {
+          "rowOffset": 32,
+          "depotPathCandidate": "gameplay/gui_new/swf/alchemy/panel_alchemy.redswf",
+          "offsetLow": 27088,
+          "offsetHighWord": 0,
+          "unpackedBytesCandidate": 2844765,
+          "packedBytesCandidate": 882417,
+          "crcWord": 853606044,
+          "codecWord": 1,
+          "reservedWords": [
+            0,
+            0
+          ]
+        },
+        {
+          "rowOffset": 336,
+          "depotPathCandidate": "gameplay/gui_new/swf/character/panel_character.redswf",
+          "offsetLow": 909520,
+          "offsetHighWord": 0,
+          "unpackedBytesCandidate": 10762415,
+          "packedBytesCandidate": 2944856,
+          "crcWord": 3518401311,
+          "codecWord": 1,
+          "reservedWords": [
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "archive": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3\\content\\content0\\bundles\\r4items.bundle",
+      "fileBytes": 26614240,
+      "prefixSHA256": "e3d87c451044d9fe607cdfc55c7dfe8836752464d74d33a481534290baae9e09",
+      "headerVersion": 5,
+      "tableBytes": 2149584,
+      "entryCountCandidate": 7071,
+      "firstTwoEntries": [
+        {
+          "rowOffset": 32,
+          "depotPathCandidate": "characters/models/common/man_average/heads/h_09_ma__nml_villager/h_09_ma__nml_villager_a01.xbm",
+          "offsetLow": 2149616,
+          "offsetHighWord": 0,
+          "unpackedBytesCandidate": 1377,
+          "packedBytesCandidate": 1377,
+          "crcWord": 3140656877,
+          "codecWord": 0,
+          "reservedWords": [
+            0,
+            0
+          ]
+        },
+        {
+          "rowOffset": 336,
+          "depotPathCandidate": "characters/models/common/man_average/heads/h_09_ma__nml_villager/h_09_ma__nml_villager_d02.xbm",
+          "offsetLow": 2151008,
+          "offsetHighWord": 0,
+          "unpackedBytesCandidate": 1377,
+          "packedBytesCandidate": 1377,
+          "crcWord": 1898316926,
+          "codecWord": 0,
+          "reservedWords": [
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "archive": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3\\content\\content0\\bundles\\startup.bundle",
+      "fileBytes": 104316577,
+      "prefixSHA256": "e66a8cd4a772e42438aa48ed9495ff76fb5fab21928b15d1ce7bfdc39d018189",
+      "headerVersion": 5,
+      "tableBytes": 1795424,
+      "entryCountCandidate": 5906,
+      "firstTwoEntries": [
+        {
+          "rowOffset": 32,
+          "depotPathCandidate": "environment/terrain_surroundings/common/textures/cave_single_rocks.xbm",
+          "offsetLow": 1795456,
+          "offsetHighWord": 0,
+          "unpackedBytesCandidate": 1390,
+          "packedBytesCandidate": 1390,
+          "crcWord": 3901331220,
+          "codecWord": 0,
+          "reservedWords": [
+            0,
+            0
+          ]
+        },
+        {
+          "rowOffset": 336,
+          "depotPathCandidate": "fx/monsters/elemental/earth/elemental_stone/stone_mat.w2mg",
+          "offsetLow": 1796846,
+          "offsetHighWord": 0,
+          "unpackedBytesCandidate": 929,
+          "packedBytesCandidate": 929,
+          "crcWord": 1420196503,
+          "codecWord": 0,
+          "reservedWords": [
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "archive": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3\\content\\content0\\bundles\\world_bob_runtime.bundle",
+      "fileBytes": 356884000,
+      "prefixSHA256": "0ea9b2a506f944a58ecc26db01d56adcd6c2857c4f787e64de3e3d35f896a9d3",
+      "headerVersion": 5,
+      "tableBytes": 2452672,
+      "entryCountCandidate": 8068,
+      "firstTwoEntries": [
+        {
+          "rowOffset": 32,
+          "depotPathCandidate": "environment/vegetation/debris/rocks/rock_small_a.srt",
+          "offsetLow": 2452704,
+          "offsetHighWord": 0,
+          "unpackedBytesCandidate": 14833,
+          "packedBytesCandidate": 3703,
+          "crcWord": 103228437,
+          "codecWord": 1,
+          "reservedWords": [
+            0,
+            0
+          ]
+        },
+        {
+          "rowOffset": 336,
+          "depotPathCandidate": "environment/vegetation/debris/rocks/rock_small_b.srt",
+          "offsetLow": 2456416,
+          "offsetHighWord": 0,
+          "unpackedBytesCandidate": 17097,
+          "packedBytesCandidate": 4273,
+          "crcWord": 4124562512,
+          "codecWord": 1,
+          "reservedWords": [
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "archive": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3\\content\\content0\\bundles\\world_bob_startup.bundle",
+      "fileBytes": 160121305,
+      "prefixSHA256": "9adfe411fa974494de72ac2b6869d43833e7f6efaac180a5c2c15c6f5ce93466",
+      "headerVersion": 5,
+      "tableBytes": 7779968,
+      "entryCountCandidate": 25592,
+      "firstTwoEntries": [
+        {
+          "rowOffset": 32,
+          "depotPathCandidate": "dlc/bob/data/environment/textures/blend_materials/textures/arrays/bob_walls_poor_02.texarray",
+          "offsetLow": 7780000,
+          "offsetHighWord": 0,
+          "unpackedBytesCandidate": 3804,
+          "packedBytesCandidate": 3804,
+          "crcWord": 2704569143,
+          "codecWord": 0,
+          "reservedWords": [
+            0,
+            0
+          ]
+        },
+        {
+          "rowOffset": 336,
+          "depotPathCandidate": "dlc/bob/data/environment/textures/blend_materials/textures/arrays/bob_walls_poor_02_n.texarray",
+          "offsetLow": 7783804,
+          "offsetHighWord": 0,
+          "unpackedBytesCandidate": 7286,
+          "packedBytesCandidate": 6748,
+          "crcWord": 1215827410,
+          "codecWord": 1,
+          "reservedWords": [
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "archive": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3\\content\\content0\\bundles\\world_island_of_mist_runtime.bundle",
+      "fileBytes": 16854336,
+      "prefixSHA256": "bc1aa1aaa370a272570716be6407c88490c7ddc90d658346ac665fb96dac657d",
+      "headerVersion": 5,
+      "tableBytes": 83600,
+      "entryCountCandidate": 275,
+      "firstTwoEntries": [
+        {
+          "rowOffset": 32,
+          "depotPathCandidate": "environment/vegetation/debris/rocks/rock_small_a.srt",
+          "offsetLow": 83632,
+          "offsetHighWord": 0,
+          "unpackedBytesCandidate": 14833,
+          "packedBytesCandidate": 3703,
+          "crcWord": 103228437,
+          "codecWord": 1,
+          "reservedWords": [
+            0,
+            0
+          ]
+        },
+        {
+          "rowOffset": 336,
+          "depotPathCandidate": "environment/vegetation/debris/rocks/rock_small_b.srt",
+          "offsetLow": 87344,
+          "offsetHighWord": 0,
+          "unpackedBytesCandidate": 17097,
+          "packedBytesCandidate": 4273,
+          "crcWord": 4124562512,
+          "codecWord": 1,
+          "reservedWords": [
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "archive": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3\\content\\content0\\bundles\\world_island_of_mist_startup.bundle",
+      "fileBytes": 14697801,
+      "prefixSHA256": "f64753afa3905854e50becc6f2400b4106f70ed089f8a6d790f7a31321a0a7f6",
+      "headerVersion": 5,
+      "tableBytes": 701328,
+      "entryCountCandidate": 2307,
+      "firstTwoEntries": [
+        {
+          "rowOffset": 32,
+          "depotPathCandidate": "environment/decorations/brothel_furniture/brothel_lanterns/textures/brothel_lanterns_red_mask.xbm",
+          "offsetLow": 701360,
+          "offsetHighWord": 0,
+          "unpackedBytesCandidate": 1354,
+          "packedBytesCandidate": 1354,
+          "crcWord": 3095762265,
+          "codecWord": 0,
+          "reservedWords": [
+            0,
+            0
+          ]
+        },
+        {
+          "rowOffset": 336,
+          "depotPathCandidate": "environment/decorations/corpses/human_corpses/novigrad_dwarf/model/novigrad_dwarf_corpse_a01.xbm",
+          "offsetLow": 702714,
+          "offsetHighWord": 0,
+          "unpackedBytesCandidate": 1370,
+          "packedBytesCandidate": 1370,
+          "crcWord": 3520181149,
+          "codecWord": 0,
+          "reservedWords": [
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "archive": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3\\content\\content0\\bundles\\world_kaer_morhen_runtime.bundle",
+      "fileBytes": 232913552,
+      "prefixSHA256": "de562113f827e9f3d3b23849fb815838d767f2499455144a5cb8becb36e145a1",
+      "headerVersion": 5,
+      "tableBytes": 656032,
+      "entryCountCandidate": 2158,
+      "firstTwoEntries": [
+        {
+          "rowOffset": 32,
+          "depotPathCandidate": "environment/vegetation/debris/rocks/rock_small_a.srt",
+          "offsetLow": 656064,
+          "offsetHighWord": 0,
+          "unpackedBytesCandidate": 14833,
+          "packedBytesCandidate": 3703,
+          "crcWord": 103228437,
+          "codecWord": 1,
+          "reservedWords": [
+            0,
+            0
+          ]
+        },
+        {
+          "rowOffset": 336,
+          "depotPathCandidate": "environment/vegetation/debris/rocks/rock_small_b.srt",
+          "offsetLow": 659776,
+          "offsetHighWord": 0,
+          "unpackedBytesCandidate": 17097,
+          "packedBytesCandidate": 4273,
+          "crcWord": 4124562512,
+          "codecWord": 1,
+          "reservedWords": [
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "archive": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3\\content\\content0\\bundles\\world_kaer_morhen_startup.bundle",
+      "fileBytes": 25305424,
+      "prefixSHA256": "366210a3a601876cd9617ed12e736ce1acc307d017e73b4031cf3544ed36e2fa",
+      "headerVersion": 5,
+      "tableBytes": 1863520,
+      "entryCountCandidate": 6130,
+      "firstTwoEntries": [
+        {
+          "rowOffset": 32,
+          "depotPathCandidate": "characters/models/common/textures/runes/rune_noises.texarray",
+          "offsetLow": 1863552,
+          "offsetHighWord": 0,
+          "unpackedBytesCandidate": 7284,
+          "packedBytesCandidate": 6265,
+          "crcWord": 4202853643,
+          "codecWord": 1,
+          "reservedWords": [
+            0,
+            0
+          ]
+        },
+        {
+          "rowOffset": 336,
+          "depotPathCandidate": "characters/models/common/special/sword_runes/sword_final.w2mg",
+          "offsetLow": 1869817,
+          "offsetHighWord": 0,
+          "unpackedBytesCandidate": 2374,
+          "packedBytesCandidate": 2374,
+          "crcWord": 1234105509,
+          "codecWord": 0,
+          "reservedWords": [
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "archive": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3\\content\\content0\\bundles\\world_novigrad_runtime.bundle",
+      "fileBytes": 616304208,
+      "prefixSHA256": "223deddd7d7f4de8cfb6d008ff1afbf6266a9719b3435aeebae89bf5816da1d0",
+      "headerVersion": 5,
+      "tableBytes": 3769296,
+      "entryCountCandidate": 12399,
+      "firstTwoEntries": [
+        {
+          "rowOffset": 32,
+          "depotPathCandidate": "environment/vegetation/debris/rocks/rock_small_b.srt",
+          "offsetLow": 3769328,
+          "offsetHighWord": 0,
+          "unpackedBytesCandidate": 17097,
+          "packedBytesCandidate": 4273,
+          "crcWord": 4124562512,
+          "codecWord": 1,
+          "reservedWords": [
+            0,
+            0
+          ]
+        },
+        {
+          "rowOffset": 336,
+          "depotPathCandidate": "environment/vegetation/debris/rocks/rock_small_c.srt",
+          "offsetLow": 3773616,
+          "offsetHighWord": 0,
+          "unpackedBytesCandidate": 17441,
+          "packedBytesCandidate": 4440,
+          "crcWord": 3667675166,
+          "codecWord": 1,
+          "reservedWords": [
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "archive": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3\\content\\content0\\bundles\\world_novigrad_startup.bundle",
+      "fileBytes": 155644621,
+      "prefixSHA256": "0db3cf2e606347f8b99e52daf0b6ac09de7b8943bfcbc448be55115aa6ebc62c",
+      "headerVersion": 5,
+      "tableBytes": 10315632,
+      "entryCountCandidate": 33933,
+      "firstTwoEntries": [
+        {
+          "rowOffset": 32,
+          "depotPathCandidate": "characters/models/common/man_average/heads/h_09_ma__nml_villager/h_09_ma__nml_villager_a01.xbm",
+          "offsetLow": 10315664,
+          "offsetHighWord": 0,
+          "unpackedBytesCandidate": 1377,
+          "packedBytesCandidate": 1377,
+          "crcWord": 3140656877,
+          "codecWord": 0,
+          "reservedWords": [
+            0,
+            0
+          ]
+        },
+        {
+          "rowOffset": 336,
+          "depotPathCandidate": "characters/models/common/man_average/heads/h_09_ma__nml_villager/h_09_ma__nml_villager_d02.xbm",
+          "offsetLow": 10317041,
+          "offsetHighWord": 0,
+          "unpackedBytesCandidate": 1377,
+          "packedBytesCandidate": 1377,
+          "crcWord": 1898316926,
+          "codecWord": 0,
+          "reservedWords": [
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "archive": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3\\content\\content0\\bundles\\world_prolog_village_runtime.bundle",
+      "fileBytes": 59851680,
+      "prefixSHA256": "b89d334363d81099c1f80cc98a75156a22b0cb64f010ac4ec6642ab0b45e2be3",
+      "headerVersion": 5,
+      "tableBytes": 563312,
+      "entryCountCandidate": 1853,
+      "firstTwoEntries": [
+        {
+          "rowOffset": 32,
+          "depotPathCandidate": "environment/vegetation/debris/rocks/rock_small_a.srt",
+          "offsetLow": 563344,
+          "offsetHighWord": 0,
+          "unpackedBytesCandidate": 14833,
+          "packedBytesCandidate": 3703,
+          "crcWord": 103228437,
+          "codecWord": 1,
+          "reservedWords": [
+            0,
+            0
+          ]
+        },
+        {
+          "rowOffset": 336,
+          "depotPathCandidate": "environment/vegetation/debris/rocks/rock_small_b.srt",
+          "offsetLow": 567056,
+          "offsetHighWord": 0,
+          "unpackedBytesCandidate": 17097,
+          "packedBytesCandidate": 4273,
+          "crcWord": 4124562512,
+          "codecWord": 1,
+          "reservedWords": [
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "archive": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3\\content\\content0\\bundles\\world_prolog_village_startup.bundle",
+      "fileBytes": 32813402,
+      "prefixSHA256": "f97d0bd3a9f2d277722998534609cb748c0bf255ec624759a8b348a587f33556",
+      "headerVersion": 5,
+      "tableBytes": 2177856,
+      "entryCountCandidate": 7164,
+      "firstTwoEntries": [
+        {
+          "rowOffset": 32,
+          "depotPathCandidate": "characters/models/common/man_average/heads/h_09_ma__nml_villager/h_09_ma__nml_villager_a01.xbm",
+          "offsetLow": 2177888,
+          "offsetHighWord": 0,
+          "unpackedBytesCandidate": 1377,
+          "packedBytesCandidate": 1377,
+          "crcWord": 3140656877,
+          "codecWord": 0,
+          "reservedWords": [
+            0,
+            0
+          ]
+        },
+        {
+          "rowOffset": 336,
+          "depotPathCandidate": "characters/models/common/man_average/heads/h_09_ma__nml_villager/h_09_ma__nml_villager_n02.xbm",
+          "offsetLow": 2179265,
+          "offsetHighWord": 0,
+          "unpackedBytesCandidate": 1385,
+          "packedBytesCandidate": 1385,
+          "crcWord": 3219933052,
+          "codecWord": 0,
+          "reservedWords": [
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "archive": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3\\content\\content0\\bundles\\world_prolog_village_winter_runtime.bundle",
+      "fileBytes": 45957360,
+      "prefixSHA256": "26dd1d86da135d759241e5127b473b9b26d9266fa314a83137048b4c4a5ecb06",
+      "headerVersion": 5,
+      "tableBytes": 551760,
+      "entryCountCandidate": 1815,
+      "firstTwoEntries": [
+        {
+          "rowOffset": 32,
+          "depotPathCandidate": "environment/vegetation/grass/grass_common/cattail_dry.srt",
+          "offsetLow": 551792,
+          "offsetHighWord": 0,
+          "unpackedBytesCandidate": 5877,
+          "packedBytesCandidate": 2208,
+          "crcWord": 2286983638,
+          "codecWord": 1,
+          "reservedWords": [
+            0,
+            0
+          ]
+        },
+        {
+          "rowOffset": 336,
+          "depotPathCandidate": "environment/vegetation/grass/grass_common/common_lowest.srt",
+          "offsetLow": 554000,
+          "offsetHighWord": 0,
+          "unpackedBytesCandidate": 5717,
+          "packedBytesCandidate": 2105,
+          "crcWord": 3525171054,
+          "codecWord": 1,
+          "reservedWords": [
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "archive": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3\\content\\content0\\bundles\\world_prolog_village_winter_startup.bundle",
+      "fileBytes": 26093457,
+      "prefixSHA256": "738888ea92d80a3e2e142c6aef0e63ac3112bce2d0aa85ce67adffe75d1b79a2",
+      "headerVersion": 5,
+      "tableBytes": 1503280,
+      "entryCountCandidate": 4945,
+      "firstTwoEntries": [
+        {
+          "rowOffset": 32,
+          "depotPathCandidate": "characters/models/crowd_npc/skellige_villager/caps/model/c_04_ma__skellige_villager_a01.xbm",
+          "offsetLow": 1503312,
+          "offsetHighWord": 0,
+          "unpackedBytesCandidate": 1034,
+          "packedBytesCandidate": 1034,
+          "crcWord": 4112735832,
+          "codecWord": 0,
+          "reservedWords": [
+            0,
+            0
+          ]
+        },
+        {
+          "rowOffset": 336,
+          "depotPathCandidate": "characters/models/crowd_npc/skellige_villager/caps/model/c_04_ma__skellige_villager_d01.xbm",
+          "offsetLow": 1504346,
+          "offsetHighWord": 0,
+          "unpackedBytesCandidate": 1046,
+          "packedBytesCandidate": 1046,
+          "crcWord": 455762566,
+          "codecWord": 0,
+          "reservedWords": [
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "archive": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3\\content\\content0\\bundles\\world_skellige_runtime.bundle",
+      "fileBytes": 184628288,
+      "prefixSHA256": "b8d161ca5e4d43a4a682abe88d4e49f39150a3bbc6f75047129fe20f84f2c49e",
+      "headerVersion": 5,
+      "tableBytes": 2018256,
+      "entryCountCandidate": 6639,
+      "firstTwoEntries": [
+        {
+          "rowOffset": 32,
+          "depotPathCandidate": "environment/vegetation/debris/rocks/rock_small_a.srt",
+          "offsetLow": 2018288,
+          "offsetHighWord": 0,
+          "unpackedBytesCandidate": 14833,
+          "packedBytesCandidate": 3703,
+          "crcWord": 103228437,
+          "codecWord": 1,
+          "reservedWords": [
+            0,
+            0
+          ]
+        },
+        {
+          "rowOffset": 336,
+          "depotPathCandidate": "environment/vegetation/debris/rocks/rock_small_b.srt",
+          "offsetLow": 2022000,
+          "offsetHighWord": 0,
+          "unpackedBytesCandidate": 17097,
+          "packedBytesCandidate": 4273,
+          "crcWord": 4124562512,
+          "codecWord": 1,
+          "reservedWords": [
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "archive": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3\\content\\content0\\bundles\\world_skellige_startup.bundle",
+      "fileBytes": 90663867,
+      "prefixSHA256": "ee431ae4c7250092a91618cf7fbdbe784b80be6fe3d5685f4af7360ca2b147e5",
+      "headerVersion": 5,
+      "tableBytes": 5785424,
+      "entryCountCandidate": 19031,
+      "firstTwoEntries": [
+        {
+          "rowOffset": 32,
+          "depotPathCandidate": "characters/models/common/textures/detailmaps_pbr/detailmap_cloth_11.xbm",
+          "offsetLow": 5785456,
+          "offsetHighWord": 0,
+          "unpackedBytesCandidate": 2088,
+          "packedBytesCandidate": 2088,
+          "crcWord": 3201600174,
+          "codecWord": 0,
+          "reservedWords": [
+            0,
+            0
+          ]
+        },
+        {
+          "rowOffset": 336,
+          "depotPathCandidate": "characters/models/crowd_npc/skellige_villager/caps/model/c_04_ma__skellige_villager_a01.xbm",
+          "offsetLow": 5787544,
+          "offsetHighWord": 0,
+          "unpackedBytesCandidate": 1034,
+          "packedBytesCandidate": 1034,
+          "crcWord": 4112735832,
+          "codecWord": 0,
+          "reservedWords": [
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "archive": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3\\content\\content0\\bundles\\world_the_spiral_runtime.bundle",
+      "fileBytes": 286624944,
+      "prefixSHA256": "de1ff8ec4c013c7190eb0dc0dc4dccc44179f2c9e5d45cbe7bd43887996ed093",
+      "headerVersion": 5,
+      "tableBytes": 595536,
+      "entryCountCandidate": 1959,
+      "firstTwoEntries": [
+        {
+          "rowOffset": 32,
+          "depotPathCandidate": "environment/vegetation/debris/rocks/rock_small_c.srt",
+          "offsetLow": 595568,
+          "offsetHighWord": 0,
+          "unpackedBytesCandidate": 17441,
+          "packedBytesCandidate": 4440,
+          "crcWord": 3667675166,
+          "codecWord": 1,
+          "reservedWords": [
+            0,
+            0
+          ]
+        },
+        {
+          "rowOffset": 336,
+          "depotPathCandidate": "environment/vegetation/grass/grass_common/common_low_cluster.srt",
+          "offsetLow": 600016,
+          "offsetHighWord": 0,
+          "unpackedBytesCandidate": 7741,
+          "packedBytesCandidate": 3153,
+          "crcWord": 2632139853,
+          "codecWord": 1,
+          "reservedWords": [
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "archive": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3\\content\\content0\\bundles\\world_the_spiral_startup.bundle",
+      "fileBytes": 18044032,
+      "prefixSHA256": "c6fb620ad4806326eb87b3a5c2419107f1316c87071a281e9d66ae5b9c46c997",
+      "headerVersion": 5,
+      "tableBytes": 934800,
+      "entryCountCandidate": 3075,
+      "firstTwoEntries": [
+        {
+          "rowOffset": 32,
+          "depotPathCandidate": "environment/shaders/special/night_lights/interior_array.texarray",
+          "offsetLow": 934832,
+          "offsetHighWord": 0,
+          "unpackedBytesCandidate": 4500,
+          "packedBytesCandidate": 3537,
+          "crcWord": 2862862116,
+          "codecWord": 1,
+          "reservedWords": [
+            0,
+            0
+          ]
+        },
+        {
+          "rowOffset": 336,
+          "depotPathCandidate": "environment/textures_tileable/wood/nvg_rich_wood_details.xbm",
+          "offsetLow": 938369,
+          "offsetHighWord": 0,
+          "unpackedBytesCandidate": 1390,
+          "packedBytesCandidate": 1390,
+          "crcWord": 1707979848,
+          "codecWord": 0,
+          "reservedWords": [
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "archive": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3\\content\\content0\\bundles\\world_world_runtime.bundle",
+      "fileBytes": 3274128,
+      "prefixSHA256": "d58ffb4f4b79bdc8fdaffcde1ac5c5c78558771da68ff03a0e80f5d767c147ab",
+      "headerVersion": 5,
+      "tableBytes": 69920,
+      "entryCountCandidate": 230,
+      "firstTwoEntries": [
+        {
+          "rowOffset": 32,
+          "depotPathCandidate": "engine/reference_level/level_assets/vegetation/chara_big.srt",
+          "offsetLow": 69952,
+          "offsetHighWord": 0,
+          "unpackedBytesCandidate": 9273,
+          "packedBytesCandidate": 3441,
+          "crcWord": 1211716578,
+          "codecWord": 1,
+          "reservedWords": [
+            0,
+            0
+          ]
+        },
+        {
+          "rowOffset": 336,
+          "depotPathCandidate": "engine/reference_level/level_assets/vegetation/chara_low.srt",
+          "offsetLow": 73408,
+          "offsetHighWord": 0,
+          "unpackedBytesCandidate": 6249,
+          "packedBytesCandidate": 2283,
+          "crcWord": 4190412537,
+          "codecWord": 1,
+          "reservedWords": [
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "archive": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3\\content\\content0\\bundles\\world_world_startup.bundle",
+      "fileBytes": 3777206,
+      "prefixSHA256": "46121b21bb967dbdc5d41b2370d6961e62836b57dd022de461cf23d86fee4e87",
+      "headerVersion": 5,
+      "tableBytes": 503728,
+      "entryCountCandidate": 1657,
+      "firstTwoEntries": [
+        {
+          "rowOffset": 32,
+          "depotPathCandidate": "characters/models/monsters/gravehag/model/c_01__gravehag_d01.xbm",
+          "offsetLow": 503760,
+          "offsetHighWord": 0,
+          "unpackedBytesCandidate": 1354,
+          "packedBytesCandidate": 1354,
+          "crcWord": 3992455334,
+          "codecWord": 0,
+          "reservedWords": [
+            0,
+            0
+          ]
+        },
+        {
+          "rowOffset": 336,
+          "depotPathCandidate": "characters/models/monsters/gravehag/model/c_01__gravehag_n01.xbm",
+          "offsetLow": 505114,
+          "offsetHighWord": 0,
+          "unpackedBytesCandidate": 2042,
+          "packedBytesCandidate": 2042,
+          "crcWord": 1009946410,
+          "codecWord": 0,
+          "reservedWords": [
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "archive": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3\\content\\content0\\bundles\\world_wyzima_castle_runtime.bundle",
+      "fileBytes": 7252336,
+      "prefixSHA256": "66cc9ec16c71672caf1ed80175dd86388dfadf6e5f1a467c609d0008631cf2b3",
+      "headerVersion": 5,
+      "tableBytes": 80256,
+      "entryCountCandidate": 264,
+      "firstTwoEntries": [
+        {
+          "rowOffset": 32,
+          "depotPathCandidate": "environment/vegetation/grass/grass_common/common_lowest.srt",
+          "offsetLow": 80288,
+          "offsetHighWord": 0,
+          "unpackedBytesCandidate": 5717,
+          "packedBytesCandidate": 2105,
+          "crcWord": 3525171054,
+          "codecWord": 1,
+          "reservedWords": [
+            0,
+            0
+          ]
+        },
+        {
+          "rowOffset": 336,
+          "depotPathCandidate": "environment/vegetation/grass/grass_common/flowers_white_high.srt",
+          "offsetLow": 82400,
+          "offsetHighWord": 0,
+          "unpackedBytesCandidate": 5505,
+          "packedBytesCandidate": 1986,
+          "crcWord": 3748380551,
+          "codecWord": 1,
+          "reservedWords": [
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "archive": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3\\content\\content0\\bundles\\world_wyzima_castle_startup.bundle",
+      "fileBytes": 4003061,
+      "prefixSHA256": "7cf46adb7a0589f377da6223e90dbb44b3836ebf349cb09763e018e6c903fbae",
+      "headerVersion": 5,
+      "tableBytes": 691600,
+      "entryCountCandidate": 2275,
+      "firstTwoEntries": [
+        {
+          "rowOffset": 32,
+          "depotPathCandidate": "environment/textures_tileable/wood/nvg_rich_wood_details.xbm",
+          "offsetLow": 691632,
+          "offsetHighWord": 0,
+          "unpackedBytesCandidate": 1390,
+          "packedBytesCandidate": 1390,
+          "crcWord": 1707979848,
+          "codecWord": 0,
+          "reservedWords": [
+            0,
+            0
+          ]
+        },
+        {
+          "rowOffset": 336,
+          "depotPathCandidate": "environment/textures_tileable/wood/nvg_rich_wood_details_n.xbm",
+          "offsetLow": 693022,
+          "offsetHighWord": 0,
+          "unpackedBytesCandidate": 2090,
+          "packedBytesCandidate": 2090,
+          "crcWord": 3892824368,
+          "codecWord": 0,
+          "reservedWords": [
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "archive": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3\\content\\content0\\bundles\\xml.bundle",
+      "fileBytes": 850704,
+      "prefixSHA256": "329a6d1ca00a9d9a5ea7d1a5f19d90144235af5213ffe81cb3f9215f7900dfdd",
+      "headerVersion": 5,
+      "tableBytes": 66880,
+      "entryCountCandidate": 220,
+      "firstTwoEntries": [
+        {
+          "rowOffset": 32,
+          "depotPathCandidate": "engine/io/priority_table.xml",
+          "offsetLow": 66912,
+          "offsetHighWord": 0,
+          "unpackedBytesCandidate": 4300,
+          "packedBytesCandidate": 448,
+          "crcWord": 315476066,
+          "codecWord": 1,
+          "reservedWords": [
+            0,
+            0
+          ]
+        },
+        {
+          "rowOffset": 336,
+          "depotPathCandidate": "engine/physics/apexclothmaterialpresets.xml",
+          "offsetLow": 67360,
+          "offsetHighWord": 0,
+          "unpackedBytesCandidate": 2512,
+          "packedBytesCandidate": 2512,
+          "crcWord": 3664153606,
+          "codecWord": 0,
+          "reservedWords": [
+            0,
+            0
+          ]
+        }
+      ]
+    }
+  ]
+}

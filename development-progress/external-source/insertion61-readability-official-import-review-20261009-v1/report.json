@@ -1,0 +1,161 @@
+{
+  "schemaVersion": 1,
+  "kind": "independent_actual_official_imported_gfx_review",
+  "valid": true,
+  "artifacts": {
+    "map": {
+      "nativeImportEvidence": "/tmp/witcher-audit/insertion61-library-readability-official-import-v1/worldmap/native-import-evidence.json",
+      "sourceSHA256": "3f6d90cbe25316ea9c666027e74bf2f178bedf24d53d0dbbef2d6a42283ba5e7",
+      "gfxSHA256": "c4d40576314611f18f3b574e224ae9b3a13bb053a2e9c905e3cd58eb05f44550",
+      "redswfSHA256": "b1afc2e659dc935fff2dc9074ed9409eca03d7cd974b793a1087ba313fe10662",
+      "protectedFivePathsUnchanged": true,
+      "import": {
+        "frameHeaderUnchanged": true,
+        "allSerializedABCsByteIdentical": 8,
+        "nativeImportedNonABCTags": 855,
+        "nativeTagsByteIdenticalToPriorImport": 849,
+        "generatedNamespaceOnlyTags": 6,
+        "allNativeTagsEqualAfterExactNamespaceNormalization": true,
+        "nativeTexturePixelsVerified": false,
+        "nativeRenderingVerified": false
+      },
+      "structure": {
+        "schemaVersion": 1,
+        "valid": true,
+        "methodsChecked": 444,
+        "instructionsChecked": 41121,
+        "reachableInstructions": 41109,
+        "exceptionMethods": 3,
+        "exceptionHandlersSupported": true,
+        "exceptionEdgesConservative": true,
+        "typeVerification": false,
+        "nativeRuntimeVerified": false,
+        "failureCount": 0,
+        "failures": []
+      },
+      "sourcePreservation": {
+        "assetsByteIdentical": 852,
+        "unchangedABCsByteIdentical": 6,
+        "unchangedBodiesEquivalent": 5658,
+        "unchangedBodiesByteIdentical": 5470,
+        "debugSourcePositionOperandChanges": 728,
+        "serializedTypeAliases": 3,
+        "addedMethods": 12,
+        "nativeRuntimeVerified": false
+      }
+    },
+    "menu": {
+      "nativeImportEvidence": "/tmp/witcher-audit/insertion61-library-readability-official-import-v2/ingamemenu/native-import-evidence.json",
+      "sourceSHA256": "3e12eca3df166c4adc25863592734ef4f673afef71bf9cd8ca0cb26c2199887f",
+      "gfxSHA256": "9bd2e58b0db40a2babe31632f67800abd1aecc57eb8851eda0c5d688f352f6c9",
+      "redswfSHA256": "347a03f62622ffd3d4fbe242a24d527f44157f2797fe8b09eb161904bcc751ec",
+      "protectedFivePathsUnchanged": true,
+      "import": {
+        "frameHeaderUnchanged": true,
+        "allSerializedABCsByteIdentical": 1,
+        "nativeImportedNonABCTags": 1023,
+        "nativeTagsByteIdenticalToPriorImport": 998,
+        "generatedNamespaceOnlyTags": 25,
+        "allNativeTagsEqualAfterExactNamespaceNormalization": true,
+        "nativeTexturePixelsVerified": false,
+        "nativeRenderingVerified": false
+      },
+      "structure": {
+        "schemaVersion": 1,
+        "valid": true,
+        "methodsChecked": 234,
+        "instructionsChecked": 22912,
+        "reachableInstructions": 22905,
+        "exceptionMethods": 2,
+        "exceptionHandlersSupported": true,
+        "exceptionEdgesConservative": true,
+        "typeVerification": false,
+        "nativeRuntimeVerified": false,
+        "failureCount": 0,
+        "failures": []
+      },
+      "unchangedMenuMethods": {
+        "unmodifiedMenuMethodsRecursiveReferencesEquivalent": 213,
+        "addedOwnedLibraryMethods": 9,
+        "nativeRuntimeVerified": false
+      },
+      "sourceAssetsAndOtherBodies": {
+        "nativeAssetTagsByteIdentical": 1003,
+        "unownedNativeBodiesByteIdentical": 4525,
+        "unownedNativeBodiesMethodReferencesEquivalent": 4525,
+        "structuralGate": {
+          "schemaVersion": 1,
+          "valid": true,
+          "methodsChecked": 229,
+          "instructionsChecked": 22772,
+          "reachableInstructions": 22765,
+          "exceptionMethods": 2,
+          "exceptionHandlersSupported": true,
+          "exceptionEdgesConservative": true,
+          "typeVerification": false,
+          "nativeRuntimeVerified": false,
+          "failureCount": 0,
+          "failures": []
+        }
+      }
+    }
+  },
+  "methodPreservationReason": "Strict source candidate preservation plus byte-identical serialized imported ABCs preserves the checked unchanged method signatures, metadata, opcodes and recursive references. Actual imported GFX structural gates also pass.",
+  "convertedAssetsReason": "Compared actual native converted asset tags to the prior successful native60 imports. Only exact expected generated exporter/image namespace strings differ, confined to tag IDs1000/1009.",
+  "sourceGateAgainstConvertedAssetAttempt": "The raw source-asset comparator rejects the first generated namespace tag when applied directly to two GFX imports. Its retained diagnostic is superseded by the dedicated namespace-bounded imported-assets comparator and strict source preservation result; no asset drift is waived.",
+  "nativeTexturePixelsVerified": false,
+  "nativeRenderingVerified": false,
+  "nativeInputVerified": false,
+  "liveCloneInstalledByThisReview": false,
+  "originalOrProtectedFilesWrittenByThisReview": false,
+  "evidencePins": {
+    "/tmp/witcher-audit/insertion61-library-readability-official-import-v1/worldmap/panel_worldmap.candidate.swf": {
+      "sha256": "3f6d90cbe25316ea9c666027e74bf2f178bedf24d53d0dbbef2d6a42283ba5e7",
+      "bytes": 5232495
+    },
+    "/tmp/witcher-audit/insertion61-library-readability-official-import-v1/worldmap/panel_worldmap.gfx": {
+      "sha256": "c4d40576314611f18f3b574e224ae9b3a13bb053a2e9c905e3cd58eb05f44550",
+      "bytes": 683532
+    },
+    "/tmp/witcher-audit/insertion61-library-readability-official-import-v1/worldmap/panel_worldmap.redswf": {
+      "sha256": "b1afc2e659dc935fff2dc9074ed9409eca03d7cd974b793a1087ba313fe10662",
+      "bytes": 9120078
+    },
+    "/tmp/witcher-audit/insertion61-library-readability-official-import-v1/worldmap/native-import-evidence.json": {
+      "sha256": "92cc4aeb865cf2d695a22f71cb704618e1c79be2b7a98ea16bc1ced1bfa5c0b8",
+      "bytes": 5013
+    },
+    "/tmp/witcher-audit/insertion61-library-readability-official-import-v1/worldmap/protected-before.json": {
+      "sha256": "07d0b6e9e10f2111f50667052b919096caa0a932deb122fcf981e05636a1d72c",
+      "bytes": 867
+    },
+    "/tmp/witcher-audit/insertion61-library-readability-official-import-v1/worldmap/protected-after.json": {
+      "sha256": "07d0b6e9e10f2111f50667052b919096caa0a932deb122fcf981e05636a1d72c",
+      "bytes": 867
+    },
+    "/tmp/witcher-audit/insertion61-library-readability-official-import-v2/ingamemenu/panel_ingamemenu.candidate.swf": {
+      "sha256": "3e12eca3df166c4adc25863592734ef4f673afef71bf9cd8ca0cb26c2199887f",
+      "bytes": 4046442
+    },
+    "/tmp/witcher-audit/insertion61-library-readability-official-import-v2/ingamemenu/panel_ingamemenu.gfx": {
+      "sha256": "9bd2e58b0db40a2babe31632f67800abd1aecc57eb8851eda0c5d688f352f6c9",
+      "bytes": 350599
+    },
+    "/tmp/witcher-audit/insertion61-library-readability-official-import-v2/ingamemenu/panel_ingamemenu.redswf": {
+      "sha256": "347a03f62622ffd3d4fbe242a24d527f44157f2797fe8b09eb161904bcc751ec",
+      "bytes": 34412605
+    },
+    "/tmp/witcher-audit/insertion61-library-readability-official-import-v2/ingamemenu/native-import-evidence.json": {
+      "sha256": "b331b8ddaeb86dc511003b5b5c21a6d74a674857efe4c939de27b9d151bb7132",
+      "bytes": 5044
+    },
+    "/tmp/witcher-audit/insertion61-library-readability-official-import-v2/ingamemenu/protected-before.json": {
+      "sha256": "07d0b6e9e10f2111f50667052b919096caa0a932deb122fcf981e05636a1d72c",
+      "bytes": 867
+    },
+    "/tmp/witcher-audit/insertion61-library-readability-official-import-v2/ingamemenu/protected-after.json": {
+      "sha256": "07d0b6e9e10f2111f50667052b919096caa0a932deb122fcf981e05636a1d72c",
+      "bytes": 867
+    }
+  }
+}

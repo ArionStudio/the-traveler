@@ -1,0 +1,18 @@
+{
+  "device": "work",
+  "project": "the-traveler",
+  "kind": "preference",
+  "subject": "the-traveler:autonomous-native-testing",
+  "text": "User paused mod feature implementation to prioritize research and setup of fast fully autonomous REDkit development/testing. User wants only final visual review, not repeated manual game/editor launch or closure. Linux migration is an option only if it helps. This supersedes the earlier desired user-operated routine GUI workflow; current task is research, with no live editor changes performed. Diagnostics from first runtime trial remain required.",
+  "value": {
+    "externalTarget": "user@windows-pc",
+    "currentPhase": "automation research",
+    "desiredRoutineGUIOwner": "agent",
+    "manualRuntimeCyclesAcceptable": false,
+    "linuxMigrationConditional": true,
+    "featureDevelopmentPaused": true
+  },
+  "source": "Explicit user instruction in current T3 thread 2026-10-07",
+  "tool": "native-redkit-verification",
+  "ttl": 2592000
+}

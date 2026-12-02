@@ -1,0 +1,24 @@
+{
+  "state": "fixture_loaded",
+  "session": {
+    "pid": 25608,
+    "startedUtc": "2026-10-08T07:10:23.4016087Z",
+    "project": "C:/WitcherMod/verification/desktop-runner-v1/project/traveler_automation/traveler_automation.w3edit",
+    "fixture": "C:/WitcherMod/verification/desktop-runner-v1/baseline/gamesaves/AutoSave_11eed1_7ea49800_4ee2eca.sav",
+    "state": "fixture_loaded",
+    "saveSnapshot": "/mnt/data/user/agent-state/the-traveler/windows-resume-20261008/cycle21/save-snapshot-before-launch.json",
+    "notAfterUtc": "2026-10-08T08:00:00Z",
+    "startupFocusAttempted": true,
+    "resumeFocusAttempted": true
+  },
+  "nativeLoadVerified": true,
+  "readyVerified": false,
+  "smokeVerified": false,
+  "capture": {
+    "file": "/mnt/data/user/agent-state/the-traveler/windows-resume-20261008/cycle21/c4c9ed393ba943c29d0b6126706b5c58.png",
+    "captureMode": "visible-screen-region",
+    "targetPixelsVerified": false,
+    "visualStateVerified": false,
+    "visualPending": true
+  }
+}

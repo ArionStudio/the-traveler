@@ -1,0 +1,9 @@
+[
+  "java",
+  "-cp",
+  "/tmp/witcher-audit/ffdec/ffdec-cli.jar:/tmp/witcher-audit/combined-focus-choice-qr64-linux-20261010-v2/gate",
+  "MutateInsertionArtifact",
+  "/tmp/witcher-audit/combined-focus-choice-qr64-linux-20261010-v2/panel_worldmap.candidate.swf",
+  "/tmp/witcher-audit/combined-focus-choice-qr64-linux-20261010-v2/opcode.mutant.swf",
+  "opcode"
+]

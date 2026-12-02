@@ -1,0 +1,63 @@
+{
+  "schemaVersion": 1,
+  "id": "d8d4cd229f6c4bc18a1b49b044a759a5",
+  "scope": "verification-clone-only",
+  "cloneRoot": "C:/WitcherMod/verification/desktop-runner-v1/project/traveler_automation",
+  "notAfterUtc": "2026-10-08T10:30:00+00:00",
+  "startedUtc": "2026-10-08T09:32:07.172901+00:00",
+  "phase": "complete",
+  "complete": true,
+  "outcomeUncertain": false,
+  "editorAbsentVerified": true,
+  "files": [
+    {
+      "source": "/mnt/data/user/agent-state/the-traveler/completion-20261008/native-ui-v2/panel_worldmap.redswf",
+      "path": "workspace/gameplay/gui_new/swf/worldmap/panel_worldmap.redswf",
+      "sourceSHA256": "bd39d55a27c6507f79a8c39f8a9075cbf92ab660ecca798f412ab13c3383c909",
+      "expectedBeforeSHA256": "665babf27898bbf8514f981ff608c672f18e3a650164ca188c960332bb47d4da",
+      "expectNew": false,
+      "utf8BOM": false,
+      "installedSHA256": "bd39d55a27c6507f79a8c39f8a9075cbf92ab660ecca798f412ab13c3383c909",
+      "destination": "C:/WitcherMod/verification/desktop-runner-v1/project/traveler_automation/workspace/gameplay/gui_new/swf/worldmap/panel_worldmap.redswf",
+      "beforeSHA256": "665babf27898bbf8514f981ff608c672f18e3a650164ca188c960332bb47d4da",
+      "temporary": "C:/WitcherMod/verification/desktop-runner-v1/project/traveler_automation/workspace/gameplay/gui_new/swf/worldmap/panel_worldmap.redswf.traveler-deploy-d8d4cd229f6c4bc18a1b49b044a759a5.tmp",
+      "backup": "/mnt/data/user/agent-state/the-traveler/completion-20261008/deploy-v2/00-4e9f24fe081a0482.before",
+      "state": "verified",
+      "payloadBytes": 9009189,
+      "beforeBytes": 9008969
+    },
+    {
+      "source": "/home/user/projects/private/the-traveler/mod-development/native-ui-probe/source/planner_objective_endpoints.ws",
+      "path": "workspace/scripts/local/witcherplanner/planner_objective_endpoints.ws",
+      "sourceSHA256": "6c394bb5e1dcd0d52b8b5cdb9f2ca057573da7cdd28f26a4f21346c28425f686",
+      "expectedBeforeSHA256": null,
+      "expectNew": true,
+      "utf8BOM": true,
+      "installedSHA256": "e50688a6740cdeea05273139bdb775b26920f1706640b095549754ec2ae93b96",
+      "destination": "C:/WitcherMod/verification/desktop-runner-v1/project/traveler_automation/workspace/scripts/local/witcherplanner/planner_objective_endpoints.ws",
+      "beforeSHA256": null,
+      "temporary": "C:/WitcherMod/verification/desktop-runner-v1/project/traveler_automation/workspace/scripts/local/witcherplanner/planner_objective_endpoints.ws.traveler-deploy-d8d4cd229f6c4bc18a1b49b044a759a5.tmp",
+      "backup": null,
+      "state": "verified",
+      "payloadBytes": 12030,
+      "beforeBytes": null
+    },
+    {
+      "source": "/home/user/projects/private/the-traveler/mod-development/verification/probes/traveler_objective_endpoints_probe.ws",
+      "path": "workspace/scripts/local/travelerprobes/traveler_objective_endpoints_probe.ws",
+      "sourceSHA256": "764b5d9750e313ea0c9715dc88989876b82b8d96d9fc26210160973908b11b15",
+      "expectedBeforeSHA256": null,
+      "expectNew": true,
+      "utf8BOM": true,
+      "installedSHA256": "03c4432636e2a99600686c5c8a0e863e8b1d39d7533ece49a87461b6e44ac078",
+      "destination": "C:/WitcherMod/verification/desktop-runner-v1/project/traveler_automation/workspace/scripts/local/travelerprobes/traveler_objective_endpoints_probe.ws",
+      "beforeSHA256": null,
+      "temporary": "C:/WitcherMod/verification/desktop-runner-v1/project/traveler_automation/workspace/scripts/local/travelerprobes/traveler_objective_endpoints_probe.ws.traveler-deploy-d8d4cd229f6c4bc18a1b49b044a759a5.tmp",
+      "backup": null,
+      "state": "verified",
+      "payloadBytes": 6747,
+      "beforeBytes": null
+    }
+  ],
+  "finishedUtc": "2026-10-08T09:32:44.134429+00:00"
+}

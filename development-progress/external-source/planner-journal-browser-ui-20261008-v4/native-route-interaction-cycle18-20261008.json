@@ -1,0 +1,137 @@
+{
+  "kind": "immutable-independent-cycle18-route-interaction-review",
+  "recordedAtUtc": "2026-10-08T06:26:32.199317+00:00",
+  "scope": "One English Novigrad fixture, one relative pan and two wheel packets; local route prototype only.",
+  "actor": "Root Windows operations; child independently reviews four local captures and native receipts.",
+  "captures": {
+    "before": {
+      "path": "/mnt/data/user/agent-state/the-traveler/windows-resume-20261008/cycle18/27200579ed6c431db6839112018d964e.png",
+      "sha256": "c42fc5b04de69faa1cd19cb2df0e3774469e46ff309202ca6b94832bf42c31e8",
+      "bytes": 4713488
+    },
+    "afterRelativePan": {
+      "path": "/mnt/data/user/agent-state/the-traveler/windows-resume-20261008/cycle18/37783da90b4449939044463368d79ce3.png",
+      "sha256": "66b1dc78b98356f8e903cb788c2ecb86e150b1b12c8da0e38562a36e9572cb32",
+      "bytes": 4848273
+    },
+    "afterWheelPlus3": {
+      "path": "/mnt/data/user/agent-state/the-traveler/windows-resume-20261008/cycle18/5e8700689f144bc3b8cc631e7ada7d01.png",
+      "sha256": "8a3eafbf85290c24a64e83f45a2ef927ecd1f0307d622c846fd198e55429d1ec",
+      "bytes": 4845387
+    },
+    "afterWheelMinus3": {
+      "path": "/mnt/data/user/agent-state/the-traveler/windows-resume-20261008/cycle18/e257de3db5314cfb83ab6d3911c09c51.png",
+      "sha256": "24158e6f16cc16cf86f6cbdc9e03bb05c5617758901116137788258069979d8b",
+      "bytes": 4824867
+    }
+  },
+  "route": {
+    "correctCommand": "traveler_probe_map_scan()",
+    "mistypedCommand": "traveler_probe_map_route_scan()",
+    "mistypedResult": "Unknown global function; preserved in log, no successful-route claim for that attempt.",
+    "initialTypoLog": {
+      "path": "/mnt/data/user/agent-state/the-traveler/windows-resume-20261008/cycle18/route-scan.log",
+      "sha256": "eb72d018a5ba8394ed7ab1fdc3f9a85f4343e0051aa997971cf4d909c31f2d20",
+      "bytes": 13387
+    },
+    "correctCommandLog": {
+      "path": "/mnt/data/user/agent-state/the-traveler/windows-resume-20261008/cycle18/route-scan-correct-command.log",
+      "sha256": "80a226c28a316595cd17996d9cdd9085ca0c83d3eab55aba6c9552f3371668e1",
+      "bytes": 3184
+    },
+    "nativeToken": 1,
+    "generation": 2,
+    "status": "ok",
+    "pointCount": 8,
+    "nativeCalls": 122,
+    "localMilliseconds": 2,
+    "lengthMeters": 14.024821,
+    "groundVerified": false,
+    "uiReceiptStages": [
+      "request_dispatched",
+      "receive_called",
+      "received_matching",
+      "queued",
+      "frame_consumed",
+      "display_attached",
+      "draw_commands_issued"
+    ],
+    "nativeDrawingIsVisualProof": false,
+    "independentCaptureRouteVisible": true
+  },
+  "relativePan": {
+    "proof": {
+      "path": "/mnt/data/user/agent-state/the-traveler/windows-resume-20261008/cycle18/dragRelative-native.json",
+      "sha256": "e35c61a66d2705d708c1ae6e4569ece6eacd0fd439fc1ebea190098d00d6f625",
+      "bytes": 4932
+    },
+    "requestedOSRelativeUnits": [
+      24,
+      16
+    ],
+    "requestedSteps": 4,
+    "requestedDurationMilliseconds": 320,
+    "actualCursorDelta": [
+      27,
+      18
+    ],
+    "workerMilliseconds": 608.2265,
+    "receiptClientMilliseconds": 966.7997460346669,
+    "outerActionSeconds": 1.4302769490750507,
+    "buttonReleased": true,
+    "inputOutcomeUnknown": false,
+    "receiptApplicationEffectVerified": false,
+    "beforeAfterWaitPairsWithIdenticalAwarePhysicalPositions": 4,
+    "independentObserved": "Small map translation; gold route remains beside native player/Tretogor landmark. No earlier oversized absolute-pan displacement occurs in this trial.",
+    "boundedApplicationEffectVisuallyObserved": true,
+    "preciseOSPacketToMapScaleCalibrated": false,
+    "repeatabilityVerified": false
+  },
+  "wheel": {
+    "plus3": {
+      "proof": {
+        "path": "/mnt/data/user/agent-state/the-traveler/windows-resume-20261008/cycle18/wheel-native.json",
+        "sha256": "418dc23143741731bd77edd45968c6c57c51f7f6322a6224e07d6103f6b74753",
+        "bytes": 880
+      },
+      "inputDelivered": true,
+      "independentScaleChangeObserved": false,
+      "zoomInAccepted": false,
+      "interpretation": "No obvious visible scale change; maximum zoom is possible but not proved."
+    },
+    "minus3": {
+      "proof": {
+        "path": "/mnt/data/user/agent-state/the-traveler/windows-resume-20261008/cycle18/wheel-out-native.json",
+        "sha256": "3413d4829653c9c0c7c9c081911f9b18c036f6aa9319e23dcc7edda24834cf46",
+        "bytes": 881
+      },
+      "inputDelivered": true,
+      "independentZoomOutObserved": true,
+      "routeRemainsAtSameMapLocationVisually": true
+    }
+  },
+  "v5Layout": {
+    "peerIndependentReview": {
+      "path": "/mnt/data/user/agent-state/the-traveler/manual-selection-clarity-ui-20261008-v5/native-english-layout-review.json",
+      "sha256": "2e96f801f675295b8752f38692ff73c2e6be627e5939c18a72f7e7494ccb0f39",
+      "bytes": 3402
+    },
+    "result": "pass_for_observed_english_states",
+    "scope": "Three supplied English states only: empty before begin, initialized empty, two selected compact preview.",
+    "full18StepFunctionalRunOnV5Claim": false,
+    "allLocalesOrDisplaySizesClaim": false
+  },
+  "cleanup": {
+    "nativeTestEndVerified": false,
+    "normalEditorCloseVerified": false,
+    "protectedSavesReconciled": false,
+    "status": "Cycle18 still active at evidence handoff; final cleanup report separate."
+  },
+  "limits": [
+    "This single pan trial shows a bounded small translation, not guaranteed precise mapping or repeated latency acceptance.",
+    "The visible overlay/projection behavior does not verify ground-floor validity, long/world routes, dependency guidance or gameplay navigation.",
+    "Wheel+3 delivery is not a visible zoom-in success.",
+    "Raw worker applicationEffectVerifiedfalse preserved; visual observation is independent external evidence.",
+    "No Windows/remote actions or source edits by child."
+  ]
+}

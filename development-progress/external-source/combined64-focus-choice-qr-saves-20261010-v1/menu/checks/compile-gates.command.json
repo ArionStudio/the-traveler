@@ -1,0 +1,11 @@
+[
+  "javac",
+  "-cp",
+  "/tmp/witcher-audit/ffdec/ffdec-cli.jar",
+  "/tmp/witcher-audit/native-save-quest-focus-menu-linux-20261010-v1/gate/MutateLibraryUnowned.java",
+  "/tmp/witcher-audit/native-save-quest-focus-menu-linux-20261010-v1/gate/NormalizeLibraryDebug.java",
+  "/tmp/witcher-audit/native-save-quest-focus-menu-linux-20261010-v1/gate/VerifyAllMenu.java",
+  "/tmp/witcher-audit/native-save-quest-focus-menu-linux-20261010-v1/gate/VerifyLibraryOnly.java",
+  "/tmp/witcher-audit/native-save-quest-focus-menu-linux-20261010-v1/gate/VerifyManagement.java",
+  "/tmp/witcher-audit/native-save-quest-focus-menu-linux-20261010-v1/gate/VerifyOwnedBytecode.java"
+]

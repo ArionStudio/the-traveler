@@ -1,0 +1,805 @@
+{
+  "schemaVersion": 1,
+  "kind": "private-complete-library49-installation-plan",
+  "createdUtc": "2026-10-09T01:32:23.805427+00:00",
+  "projectCloneRoot": "C:/WitcherMod/verification/desktop-runner-v1/project/traveler_automation",
+  "ownedRuntimeRoot": "C:/WitcherMod/verification/desktop-runner-v1/runtime/568ae3db125749a98cd6387147e5eaf9",
+  "ownedCopyOperationId": "568ae3db125749a98cd6387147e5eaf9",
+  "nativeSourceBundle": "/tmp/witcher-audit/checkpoint-library-world-selected-native-20261009-3431ba0695b64263a3eb03852c0542b0/bundle.json",
+  "nativeSourceBundleSHA256": "0514a6d68ec8c5e32dd51e9c31a3543784f1c13fdfa6ffffaccf4261eee889a8",
+  "sources": [
+    {
+      "scope": "project_clone",
+      "name": "planner_checkpoint_library.ws",
+      "path": "workspace/scripts/local/witcherplanner/planner_checkpoint_library.ws",
+      "source": "/tmp/witcher-audit/checkpoint-library-world-selected-native-20261009-3431ba0695b64263a3eb03852c0542b0/source/planner_checkpoint_library.ws",
+      "sourceSHA256": "4baf8292b5951cede5419095e0ce7616eb9aa5fbf09f01fc7ef0aaa265dff3ad",
+      "bytes": 32236,
+      "utf8BOM": false,
+      "desiredNativeSHA256": "4baf8292b5951cede5419095e0ce7616eb9aa5fbf09f01fc7ef0aaa265dff3ad",
+      "latestArchivedObservation": null,
+      "requireFreshExactExistenceOrHashObservation": true
+    },
+    {
+      "scope": "project_clone",
+      "name": "planner_checkpoint_overview.ws",
+      "path": "workspace/scripts/local/witcherplanner/planner_checkpoint_overview.ws",
+      "source": "/tmp/witcher-audit/checkpoint-library-world-selected-native-20261009-3431ba0695b64263a3eb03852c0542b0/source/planner_checkpoint_overview.ws",
+      "sourceSHA256": "cd7f7d06d021930cfdfbd8dbae31d48e24855cc56224d98b292a122df0ac4aeb",
+      "bytes": 20923,
+      "utf8BOM": false,
+      "desiredNativeSHA256": "cd7f7d06d021930cfdfbd8dbae31d48e24855cc56224d98b292a122df0ac4aeb",
+      "latestArchivedObservation": {
+        "sha256": "cd7f7d06d021930cfdfbd8dbae31d48e24855cc56224d98b292a122df0ac4aeb",
+        "receipt": "/mnt/data/user/agent-state/the-traveler/completion-20261008/combined-install-20261009-v1/deployment/receipt.json",
+        "started": "2026-10-09T00:30:24.912972+00:00"
+      },
+      "requireFreshExactExistenceOrHashObservation": true
+    },
+    {
+      "scope": "project_clone",
+      "name": "planner_checkpoint_state.ws",
+      "path": "workspace/scripts/local/witcherplanner/planner_checkpoint_state.ws",
+      "source": "/tmp/witcher-audit/checkpoint-library-world-selected-native-20261009-3431ba0695b64263a3eb03852c0542b0/source/planner_checkpoint_state.ws",
+      "sourceSHA256": "8ef7cecbeab472ed49eaea6a984635cc594047a832f5924afd7dfee4dff58fd0",
+      "bytes": 22551,
+      "utf8BOM": false,
+      "desiredNativeSHA256": "8ef7cecbeab472ed49eaea6a984635cc594047a832f5924afd7dfee4dff58fd0",
+      "latestArchivedObservation": {
+        "sha256": "8ef7cecbeab472ed49eaea6a984635cc594047a832f5924afd7dfee4dff58fd0",
+        "receipt": "/mnt/data/user/agent-state/the-traveler/completion-20261008/deploy-v1/receipt.json",
+        "started": "2026-10-08T08:53:57.328233+00:00"
+      },
+      "requireFreshExactExistenceOrHashObservation": true
+    },
+    {
+      "scope": "project_clone",
+      "name": "planner_deferral_bridge.ws",
+      "path": "workspace/scripts/local/witcherplanner/planner_deferral_bridge.ws",
+      "source": "/tmp/witcher-audit/checkpoint-library-world-selected-native-20261009-3431ba0695b64263a3eb03852c0542b0/source/planner_deferral_bridge.ws",
+      "sourceSHA256": "de904fe09f3b01be406749c1149c1cf4898f34d060411465f107085906dec052",
+      "bytes": 13168,
+      "utf8BOM": false,
+      "desiredNativeSHA256": "de904fe09f3b01be406749c1149c1cf4898f34d060411465f107085906dec052",
+      "latestArchivedObservation": {
+        "sha256": "de904fe09f3b01be406749c1149c1cf4898f34d060411465f107085906dec052",
+        "receipt": "/mnt/data/user/agent-state/the-traveler/completion-20261008/combined-planner-install-v1/deployment/receipt.json",
+        "started": "2026-10-08T21:21:26.944936+00:00"
+      },
+      "requireFreshExactExistenceOrHashObservation": true
+    },
+    {
+      "scope": "project_clone",
+      "name": "planner_deferred_checkpoint.ws",
+      "path": "workspace/scripts/local/witcherplanner/planner_deferred_checkpoint.ws",
+      "source": "/tmp/witcher-audit/checkpoint-library-world-selected-native-20261009-3431ba0695b64263a3eb03852c0542b0/source/planner_deferred_checkpoint.ws",
+      "sourceSHA256": "90939848ced68b16f8da349e1e228f23dc1193d4eb38d9d5084bb34b728a5912",
+      "bytes": 15586,
+      "utf8BOM": false,
+      "desiredNativeSHA256": "90939848ced68b16f8da349e1e228f23dc1193d4eb38d9d5084bb34b728a5912",
+      "latestArchivedObservation": {
+        "sha256": "90939848ced68b16f8da349e1e228f23dc1193d4eb38d9d5084bb34b728a5912",
+        "receipt": "/mnt/data/user/agent-state/the-traveler/completion-20261008/combined-planner-install-v1/deployment/receipt.json",
+        "started": "2026-10-08T21:21:26.944936+00:00"
+      },
+      "requireFreshExactExistenceOrHashObservation": true
+    },
+    {
+      "scope": "project_clone",
+      "name": "planner_ground_background_step.ws",
+      "path": "workspace/scripts/local/witcherplanner/planner_ground_background_step.ws",
+      "source": "/tmp/witcher-audit/checkpoint-library-world-selected-native-20261009-3431ba0695b64263a3eb03852c0542b0/source/planner_ground_background_step.ws",
+      "sourceSHA256": "2601064df051db6d02108e3f512946cc842e35d3cb4feb364b9bd73ee90cbcc8",
+      "bytes": 8267,
+      "utf8BOM": false,
+      "desiredNativeSHA256": "2601064df051db6d02108e3f512946cc842e35d3cb4feb364b9bd73ee90cbcc8",
+      "latestArchivedObservation": {
+        "sha256": "2601064df051db6d02108e3f512946cc842e35d3cb4feb364b9bd73ee90cbcc8",
+        "receipt": "/mnt/data/user/agent-state/the-traveler/completion-20261008/combined-install-20261009-v1/deployment/receipt.json",
+        "started": "2026-10-09T00:30:24.912972+00:00"
+      },
+      "requireFreshExactExistenceOrHashObservation": true
+    },
+    {
+      "scope": "project_clone",
+      "name": "planner_ground_guidance.ws",
+      "path": "workspace/scripts/local/witcherplanner/planner_ground_guidance.ws",
+      "source": "/tmp/witcher-audit/checkpoint-library-world-selected-native-20261009-3431ba0695b64263a3eb03852c0542b0/source/planner_ground_guidance.ws",
+      "sourceSHA256": "05a67a1438fc13311f6c31c47efd561239925ff686f64eab7bc987a4da36e784",
+      "bytes": 9228,
+      "utf8BOM": false,
+      "desiredNativeSHA256": "05a67a1438fc13311f6c31c47efd561239925ff686f64eab7bc987a4da36e784",
+      "latestArchivedObservation": {
+        "sha256": "5ba9d17e9ae2dad9263664203bd327575390e1c408de9794958e403a36a9e7c1",
+        "receipt": "/mnt/data/user/agent-state/the-traveler/completion-20261008/combined-install-20261009-v1/deployment/receipt.json",
+        "started": "2026-10-09T00:30:24.912972+00:00"
+      },
+      "requireFreshExactExistenceOrHashObservation": true
+    },
+    {
+      "scope": "project_clone",
+      "name": "planner_ground_recompute.ws",
+      "path": "workspace/scripts/local/witcherplanner/planner_ground_recompute.ws",
+      "source": "/tmp/witcher-audit/checkpoint-library-world-selected-native-20261009-3431ba0695b64263a3eb03852c0542b0/source/planner_ground_recompute.ws",
+      "sourceSHA256": "0813663e3a885d89e97d43828cd8aec3b5ff78de119ff2ba406f8d868e8d237b",
+      "bytes": 9995,
+      "utf8BOM": false,
+      "desiredNativeSHA256": "0813663e3a885d89e97d43828cd8aec3b5ff78de119ff2ba406f8d868e8d237b",
+      "latestArchivedObservation": {
+        "sha256": "0813663e3a885d89e97d43828cd8aec3b5ff78de119ff2ba406f8d868e8d237b",
+        "receipt": "/mnt/data/user/agent-state/the-traveler/completion-20261008/combined-install-20261009-v1/deployment/receipt.json",
+        "started": "2026-10-09T00:30:24.912972+00:00"
+      },
+      "requireFreshExactExistenceOrHashObservation": true
+    },
+    {
+      "scope": "project_clone",
+      "name": "planner_ground_route_bridge.ws",
+      "path": "workspace/scripts/local/witcherplanner/planner_ground_route_bridge.ws",
+      "source": "/tmp/witcher-audit/checkpoint-library-world-selected-native-20261009-3431ba0695b64263a3eb03852c0542b0/source/planner_ground_route_bridge.ws",
+      "sourceSHA256": "cb8595f00c4b376af779f022cfb77a73fcf81f95d70fc78a851712419a60d00d",
+      "bytes": 15452,
+      "utf8BOM": false,
+      "desiredNativeSHA256": "cb8595f00c4b376af779f022cfb77a73fcf81f95d70fc78a851712419a60d00d",
+      "latestArchivedObservation": {
+        "sha256": "cb8595f00c4b376af779f022cfb77a73fcf81f95d70fc78a851712419a60d00d",
+        "receipt": "/mnt/data/user/agent-state/the-traveler/completion-20261008/combined-install-20261009-v1/deployment/receipt.json",
+        "started": "2026-10-09T00:30:24.912972+00:00"
+      },
+      "requireFreshExactExistenceOrHashObservation": true
+    },
+    {
+      "scope": "project_clone",
+      "name": "planner_ground_search.ws",
+      "path": "workspace/scripts/local/witcherplanner/planner_ground_search.ws",
+      "source": "/tmp/witcher-audit/checkpoint-library-world-selected-native-20261009-3431ba0695b64263a3eb03852c0542b0/source/planner_ground_search.ws",
+      "sourceSHA256": "8dcdc66e29049f283309fd1ea1320c4f957ee1d207e7a2cedd958c7cd21aecc0",
+      "bytes": 11511,
+      "utf8BOM": false,
+      "desiredNativeSHA256": "8dcdc66e29049f283309fd1ea1320c4f957ee1d207e7a2cedd958c7cd21aecc0",
+      "latestArchivedObservation": {
+        "sha256": "8dcdc66e29049f283309fd1ea1320c4f957ee1d207e7a2cedd958c7cd21aecc0",
+        "receipt": "/mnt/data/user/agent-state/the-traveler/completion-20261008/combined-install-20261009-v1/deployment/receipt.json",
+        "started": "2026-10-09T00:30:24.912972+00:00"
+      },
+      "requireFreshExactExistenceOrHashObservation": true
+    },
+    {
+      "scope": "project_clone",
+      "name": "planner_ground_selected_origin.ws",
+      "path": "workspace/scripts/local/witcherplanner/planner_ground_selected_origin.ws",
+      "source": "/tmp/witcher-audit/checkpoint-library-world-selected-native-20261009-3431ba0695b64263a3eb03852c0542b0/source/planner_ground_selected_origin.ws",
+      "sourceSHA256": "4d47b317bb792d4ae73c8815130b79da80ea4bcd87764690c63f16b4ff85161b",
+      "bytes": 16681,
+      "utf8BOM": false,
+      "desiredNativeSHA256": "4d47b317bb792d4ae73c8815130b79da80ea4bcd87764690c63f16b4ff85161b",
+      "latestArchivedObservation": null,
+      "requireFreshExactExistenceOrHashObservation": true
+    },
+    {
+      "scope": "project_clone",
+      "name": "planner_ground_successor.ws",
+      "path": "workspace/scripts/local/witcherplanner/planner_ground_successor.ws",
+      "source": "/tmp/witcher-audit/checkpoint-library-world-selected-native-20261009-3431ba0695b64263a3eb03852c0542b0/source/planner_ground_successor.ws",
+      "sourceSHA256": "096ecd623390abd3b15d0788c70c6d1eb5f608ddea4259daa6d219e7b98a1765",
+      "bytes": 17822,
+      "utf8BOM": false,
+      "desiredNativeSHA256": "096ecd623390abd3b15d0788c70c6d1eb5f608ddea4259daa6d219e7b98a1765",
+      "latestArchivedObservation": null,
+      "requireFreshExactExistenceOrHashObservation": true
+    },
+    {
+      "scope": "project_clone",
+      "name": "planner_ground_successor_search.ws",
+      "path": "workspace/scripts/local/witcherplanner/planner_ground_successor_search.ws",
+      "source": "/tmp/witcher-audit/checkpoint-library-world-selected-native-20261009-3431ba0695b64263a3eb03852c0542b0/source/planner_ground_successor_search.ws",
+      "sourceSHA256": "b5c127e74b19149e4a24a61c3d5907d0ede5dfa0d7f8e3081614aac0f64faadb",
+      "bytes": 13629,
+      "utf8BOM": false,
+      "desiredNativeSHA256": "b5c127e74b19149e4a24a61c3d5907d0ede5dfa0d7f8e3081614aac0f64faadb",
+      "latestArchivedObservation": null,
+      "requireFreshExactExistenceOrHashObservation": true
+    },
+    {
+      "scope": "project_clone",
+      "name": "planner_journal_browser_owner.ws",
+      "path": "workspace/scripts/local/witcherplanner/planner_journal_browser_owner.ws",
+      "source": "/tmp/witcher-audit/checkpoint-library-world-selected-native-20261009-3431ba0695b64263a3eb03852c0542b0/source/planner_journal_browser_owner.ws",
+      "sourceSHA256": "14f859b37ab0c084782713b73f8bf0e801647772fcee05500d7d2ee70acc94bb",
+      "bytes": 9361,
+      "utf8BOM": false,
+      "desiredNativeSHA256": "14f859b37ab0c084782713b73f8bf0e801647772fcee05500d7d2ee70acc94bb",
+      "latestArchivedObservation": {
+        "sha256": "14f859b37ab0c084782713b73f8bf0e801647772fcee05500d7d2ee70acc94bb",
+        "receipt": "/mnt/data/user/agent-state/the-traveler/completion-20261008/combined-planner-install-v1/installation.json"
+      },
+      "requireFreshExactExistenceOrHashObservation": true
+    },
+    {
+      "scope": "project_clone",
+      "name": "planner_journal_catalogue.ws",
+      "path": "workspace/scripts/local/witcherplanner/planner_journal_catalogue.ws",
+      "source": "/tmp/witcher-audit/checkpoint-library-world-selected-native-20261009-3431ba0695b64263a3eb03852c0542b0/source/planner_journal_catalogue.ws",
+      "sourceSHA256": "53b23bf3449f9d055bf27a981298735ca58bbd06896fb15500d44b7b6bf40f0f",
+      "bytes": 17330,
+      "utf8BOM": false,
+      "desiredNativeSHA256": "53b23bf3449f9d055bf27a981298735ca58bbd06896fb15500d44b7b6bf40f0f",
+      "latestArchivedObservation": {
+        "sha256": "53b23bf3449f9d055bf27a981298735ca58bbd06896fb15500d44b7b6bf40f0f",
+        "receipt": "/mnt/data/user/agent-state/the-traveler/completion-20261008/combined-planner-install-v1/installation.json"
+      },
+      "requireFreshExactExistenceOrHashObservation": true
+    },
+    {
+      "scope": "project_clone",
+      "name": "planner_management.ws",
+      "path": "workspace/scripts/local/witcherplanner/planner_management.ws",
+      "source": "/tmp/witcher-audit/checkpoint-library-world-selected-native-20261009-3431ba0695b64263a3eb03852c0542b0/source/planner_management.ws",
+      "sourceSHA256": "d2dffe7c896c754a1f30c0afb4b3b2437c0fb66d26f95c4c2a4ddfa490a956fd",
+      "bytes": 7581,
+      "utf8BOM": false,
+      "desiredNativeSHA256": "d2dffe7c896c754a1f30c0afb4b3b2437c0fb66d26f95c4c2a4ddfa490a956fd",
+      "latestArchivedObservation": {
+        "sha256": "d2dffe7c896c754a1f30c0afb4b3b2437c0fb66d26f95c4c2a4ddfa490a956fd",
+        "receipt": "/mnt/data/user/agent-state/the-traveler/completion-20261008/combined-install-20261009-v1/deployment/receipt.json",
+        "started": "2026-10-09T00:30:24.912972+00:00"
+      },
+      "requireFreshExactExistenceOrHashObservation": true
+    },
+    {
+      "scope": "project_clone",
+      "name": "planner_manual_selection.ws",
+      "path": "workspace/scripts/local/witcherplanner/planner_manual_selection.ws",
+      "source": "/tmp/witcher-audit/checkpoint-library-world-selected-native-20261009-3431ba0695b64263a3eb03852c0542b0/source/planner_manual_selection.ws",
+      "sourceSHA256": "e2687a8291cd75b89ee5910b4935e464a1238710aad20bb2f2018133d2053c06",
+      "bytes": 22794,
+      "utf8BOM": false,
+      "desiredNativeSHA256": "e2687a8291cd75b89ee5910b4935e464a1238710aad20bb2f2018133d2053c06",
+      "latestArchivedObservation": {
+        "sha256": "e2687a8291cd75b89ee5910b4935e464a1238710aad20bb2f2018133d2053c06",
+        "receipt": "/mnt/data/user/agent-state/the-traveler/windows-resume-20261008/clone-selection-bridge-v3-deploy/receipt.json",
+        "started": "2026-10-08T03:43:32.910399+00:00"
+      },
+      "requireFreshExactExistenceOrHashObservation": true
+    },
+    {
+      "scope": "project_clone",
+      "name": "planner_manual_selection_bridge.ws",
+      "path": "workspace/scripts/local/witcherplanner/planner_manual_selection_bridge.ws",
+      "source": "/tmp/witcher-audit/checkpoint-library-world-selected-native-20261009-3431ba0695b64263a3eb03852c0542b0/source/planner_manual_selection_bridge.ws",
+      "sourceSHA256": "0871ac2216ea5874ac8c2e7db0d4745906f93a9a7f6a71c84fa2573be9156e5b",
+      "bytes": 15837,
+      "utf8BOM": false,
+      "desiredNativeSHA256": "0871ac2216ea5874ac8c2e7db0d4745906f93a9a7f6a71c84fa2573be9156e5b",
+      "latestArchivedObservation": {
+        "sha256": "0871ac2216ea5874ac8c2e7db0d4745906f93a9a7f6a71c84fa2573be9156e5b",
+        "receipt": "/mnt/data/user/agent-state/the-traveler/windows-resume-20261008/clone-selection-bridge-v3-deploy/receipt.json",
+        "started": "2026-10-08T03:43:32.910399+00:00"
+      },
+      "requireFreshExactExistenceOrHashObservation": true
+    },
+    {
+      "scope": "project_clone",
+      "name": "planner_map_focus.ws",
+      "path": "workspace/scripts/local/witcherplanner/planner_map_focus.ws",
+      "source": "/tmp/witcher-audit/checkpoint-library-world-selected-native-20261009-3431ba0695b64263a3eb03852c0542b0/source/planner_map_focus.ws",
+      "sourceSHA256": "6c7760dbbec1647e45574fb066ce8ee4884a7420f603fd119ce528f4c00914ab",
+      "bytes": 7576,
+      "utf8BOM": false,
+      "desiredNativeSHA256": "6c7760dbbec1647e45574fb066ce8ee4884a7420f603fd119ce528f4c00914ab",
+      "latestArchivedObservation": {
+        "sha256": "6c7760dbbec1647e45574fb066ce8ee4884a7420f603fd119ce528f4c00914ab",
+        "receipt": "installed-extra-sources-20261009-v1/receipt.json"
+      },
+      "requireFreshExactExistenceOrHashObservation": true
+    },
+    {
+      "scope": "project_clone",
+      "name": "planner_minimap_guidance.ws",
+      "path": "workspace/scripts/local/witcherplanner/planner_minimap_guidance.ws",
+      "source": "/tmp/witcher-audit/checkpoint-library-world-selected-native-20261009-3431ba0695b64263a3eb03852c0542b0/source/planner_minimap_guidance.ws",
+      "sourceSHA256": "0a9a60cb4f421c06ad0ae5a366d8b4fd88eb74bc52a707556fa6ed6335b48528",
+      "bytes": 11867,
+      "utf8BOM": false,
+      "desiredNativeSHA256": "0a9a60cb4f421c06ad0ae5a366d8b4fd88eb74bc52a707556fa6ed6335b48528",
+      "latestArchivedObservation": {
+        "sha256": "0a9a60cb4f421c06ad0ae5a366d8b4fd88eb74bc52a707556fa6ed6335b48528",
+        "receipt": "/mnt/data/user/agent-state/the-traveler/completion-20261008/combined-install-20261009-v1/deployment/receipt.json",
+        "started": "2026-10-09T00:30:24.912972+00:00"
+      },
+      "requireFreshExactExistenceOrHashObservation": true
+    },
+    {
+      "scope": "project_clone",
+      "name": "planner_native_tab.ws",
+      "path": "workspace/scripts/local/witcherplanner/planner_native_tab.ws",
+      "source": "/tmp/witcher-audit/checkpoint-library-world-selected-native-20261009-3431ba0695b64263a3eb03852c0542b0/source/planner_native_tab.ws",
+      "sourceSHA256": "25db38252696194863fe61312f0b66191af157b9b1498a1f8640dfb7422b262d",
+      "bytes": 6530,
+      "utf8BOM": false,
+      "desiredNativeSHA256": "25db38252696194863fe61312f0b66191af157b9b1498a1f8640dfb7422b262d",
+      "latestArchivedObservation": {
+        "sha256": "25db38252696194863fe61312f0b66191af157b9b1498a1f8640dfb7422b262d",
+        "receipt": "/mnt/data/user/agent-state/the-traveler/completion-20261008/combined-planner-install-v1/deployment/receipt.json",
+        "started": "2026-10-08T21:21:26.944936+00:00"
+      },
+      "requireFreshExactExistenceOrHashObservation": true
+    },
+    {
+      "scope": "project_clone",
+      "name": "planner_objective_details.ws",
+      "path": "workspace/scripts/local/witcherplanner/planner_objective_details.ws",
+      "source": "/tmp/witcher-audit/checkpoint-library-world-selected-native-20261009-3431ba0695b64263a3eb03852c0542b0/source/planner_objective_details.ws",
+      "sourceSHA256": "3dc8bfa6b43ccab9cacd4b0451ddfa1c536d22e5d5599bc72c82aa62821ef8c5",
+      "bytes": 16763,
+      "utf8BOM": false,
+      "desiredNativeSHA256": "3dc8bfa6b43ccab9cacd4b0451ddfa1c536d22e5d5599bc72c82aa62821ef8c5",
+      "latestArchivedObservation": {
+        "sha256": "3dc8bfa6b43ccab9cacd4b0451ddfa1c536d22e5d5599bc72c82aa62821ef8c5",
+        "receipt": "/mnt/data/user/agent-state/the-traveler/completion-20261008/combined-planner-install-v1/installation.json"
+      },
+      "requireFreshExactExistenceOrHashObservation": true
+    },
+    {
+      "scope": "project_clone",
+      "name": "planner_objective_endpoint_bridge.ws",
+      "path": "workspace/scripts/local/witcherplanner/planner_objective_endpoint_bridge.ws",
+      "source": "/tmp/witcher-audit/checkpoint-library-world-selected-native-20261009-3431ba0695b64263a3eb03852c0542b0/source/planner_objective_endpoint_bridge.ws",
+      "sourceSHA256": "bf0e836c6cbaa7b31b3bae7feb36a77360c94368aef39654b5e5f9c4bc3ff338",
+      "bytes": 5666,
+      "utf8BOM": false,
+      "desiredNativeSHA256": "bf0e836c6cbaa7b31b3bae7feb36a77360c94368aef39654b5e5f9c4bc3ff338",
+      "latestArchivedObservation": {
+        "sha256": "bf0e836c6cbaa7b31b3bae7feb36a77360c94368aef39654b5e5f9c4bc3ff338",
+        "receipt": "/mnt/data/user/agent-state/the-traveler/completion-20261008/deploy-v3/receipt.json",
+        "started": "2026-10-08T10:12:39.494727+00:00"
+      },
+      "requireFreshExactExistenceOrHashObservation": true
+    },
+    {
+      "scope": "project_clone",
+      "name": "planner_objective_endpoints.ws",
+      "path": "workspace/scripts/local/witcherplanner/planner_objective_endpoints.ws",
+      "source": "/tmp/witcher-audit/checkpoint-library-world-selected-native-20261009-3431ba0695b64263a3eb03852c0542b0/source/planner_objective_endpoints.ws",
+      "sourceSHA256": "e50688a6740cdeea05273139bdb775b26920f1706640b095549754ec2ae93b96",
+      "bytes": 12030,
+      "utf8BOM": false,
+      "desiredNativeSHA256": "e50688a6740cdeea05273139bdb775b26920f1706640b095549754ec2ae93b96",
+      "latestArchivedObservation": {
+        "sha256": "e50688a6740cdeea05273139bdb775b26920f1706640b095549754ec2ae93b96",
+        "receipt": "/mnt/data/user/agent-state/the-traveler/completion-20261008/deploy-v2/receipt.json",
+        "started": "2026-10-08T09:32:07.172901+00:00"
+      },
+      "requireFreshExactExistenceOrHashObservation": true
+    },
+    {
+      "scope": "project_clone",
+      "name": "planner_objective_follow.ws",
+      "path": "workspace/scripts/local/witcherplanner/planner_objective_follow.ws",
+      "source": "/tmp/witcher-audit/checkpoint-library-world-selected-native-20261009-3431ba0695b64263a3eb03852c0542b0/source/planner_objective_follow.ws",
+      "sourceSHA256": "67c41f6f98fc4fc4a74f9bdacb6da76004d1d7d8d6ab9788425742fafac12d66",
+      "bytes": 17087,
+      "utf8BOM": false,
+      "desiredNativeSHA256": "67c41f6f98fc4fc4a74f9bdacb6da76004d1d7d8d6ab9788425742fafac12d66",
+      "latestArchivedObservation": {
+        "sha256": "67c41f6f98fc4fc4a74f9bdacb6da76004d1d7d8d6ab9788425742fafac12d66",
+        "receipt": "/mnt/data/user/agent-state/the-traveler/completion-20261008/deploy-v4/receipt.json",
+        "started": "2026-10-08T10:53:12.594618+00:00"
+      },
+      "requireFreshExactExistenceOrHashObservation": true
+    },
+    {
+      "scope": "project_clone",
+      "name": "planner_route_policy.ws",
+      "path": "workspace/scripts/local/witcherplanner/planner_route_policy.ws",
+      "source": "/tmp/witcher-audit/checkpoint-library-world-selected-native-20261009-3431ba0695b64263a3eb03852c0542b0/source/planner_route_policy.ws",
+      "sourceSHA256": "6ee38a741777279b3c9ee95b63842846d4b30ea25d177322562442eb0b72de63",
+      "bytes": 8024,
+      "utf8BOM": false,
+      "desiredNativeSHA256": "6ee38a741777279b3c9ee95b63842846d4b30ea25d177322562442eb0b72de63",
+      "latestArchivedObservation": {
+        "sha256": "6ee38a741777279b3c9ee95b63842846d4b30ea25d177322562442eb0b72de63",
+        "receipt": "/mnt/data/user/agent-state/the-traveler/completion-20261008/combined-install-20261009-v1/deployment/receipt.json",
+        "started": "2026-10-09T00:30:24.912972+00:00"
+      },
+      "requireFreshExactExistenceOrHashObservation": true
+    },
+    {
+      "scope": "project_clone",
+      "name": "planner_run_preferences_bridge.ws",
+      "path": "workspace/scripts/local/witcherplanner/planner_run_preferences_bridge.ws",
+      "source": "/tmp/witcher-audit/checkpoint-library-world-selected-native-20261009-3431ba0695b64263a3eb03852c0542b0/source/planner_run_preferences_bridge.ws",
+      "sourceSHA256": "6816046e4f51b79a25e8df08d176887e6f27806fd609fa515b37aa966f3dcc13",
+      "bytes": 12478,
+      "utf8BOM": false,
+      "desiredNativeSHA256": "6816046e4f51b79a25e8df08d176887e6f27806fd609fa515b37aa966f3dcc13",
+      "latestArchivedObservation": {
+        "sha256": "6816046e4f51b79a25e8df08d176887e6f27806fd609fa515b37aa966f3dcc13",
+        "receipt": "/mnt/data/user/agent-state/the-traveler/completion-20261008/deploy-v5/receipt.json",
+        "started": "2026-10-08T11:32:10.568439+00:00"
+      },
+      "requireFreshExactExistenceOrHashObservation": true
+    },
+    {
+      "scope": "project_clone",
+      "name": "planner_shared_preferences.ws",
+      "path": "workspace/scripts/local/witcherplanner/planner_shared_preferences.ws",
+      "source": "/tmp/witcher-audit/checkpoint-library-world-selected-native-20261009-3431ba0695b64263a3eb03852c0542b0/source/planner_shared_preferences.ws",
+      "sourceSHA256": "001d84dbde2e95874b0bbf7f87dead91b8fef2858bef43b8f7125326028acce5",
+      "bytes": 9952,
+      "utf8BOM": false,
+      "desiredNativeSHA256": "001d84dbde2e95874b0bbf7f87dead91b8fef2858bef43b8f7125326028acce5",
+      "latestArchivedObservation": {
+        "sha256": "001d84dbde2e95874b0bbf7f87dead91b8fef2858bef43b8f7125326028acce5",
+        "receipt": "/mnt/data/user/agent-state/the-traveler/completion-20261008/deploy-v3/receipt.json",
+        "started": "2026-10-08T10:12:39.494727+00:00"
+      },
+      "requireFreshExactExistenceOrHashObservation": true
+    },
+    {
+      "scope": "project_clone",
+      "name": "planner_streamed_ground_search.ws",
+      "path": "workspace/scripts/local/witcherplanner/planner_streamed_ground_search.ws",
+      "source": "/tmp/witcher-audit/checkpoint-library-world-selected-native-20261009-3431ba0695b64263a3eb03852c0542b0/source/planner_streamed_ground_search.ws",
+      "sourceSHA256": "b1961b36c79aa2918f0ca8ce285394e146a0a2eb960d41227d217dad850ad474",
+      "bytes": 12266,
+      "utf8BOM": false,
+      "desiredNativeSHA256": "b1961b36c79aa2918f0ca8ce285394e146a0a2eb960d41227d217dad850ad474",
+      "latestArchivedObservation": {
+        "sha256": "b1961b36c79aa2918f0ca8ce285394e146a0a2eb960d41227d217dad850ad474",
+        "receipt": "/mnt/data/user/agent-state/the-traveler/completion-20261008/combined-install-20261009-v1/deployment/receipt.json",
+        "started": "2026-10-09T00:30:24.912972+00:00"
+      },
+      "requireFreshExactExistenceOrHashObservation": true
+    },
+    {
+      "scope": "project_clone",
+      "name": "planner_world_route_product.ws",
+      "path": "workspace/scripts/local/witcherplanner/planner_world_route_product.ws",
+      "source": "/tmp/witcher-audit/checkpoint-library-world-selected-native-20261009-3431ba0695b64263a3eb03852c0542b0/source/planner_world_route_product.ws",
+      "sourceSHA256": "00da339add8a3546060326e6913443723f692ae9ba08df6122dc7ac18a847d48",
+      "bytes": 257,
+      "utf8BOM": false,
+      "desiredNativeSHA256": "00da339add8a3546060326e6913443723f692ae9ba08df6122dc7ac18a847d48",
+      "latestArchivedObservation": null,
+      "requireFreshExactExistenceOrHashObservation": true
+    },
+    {
+      "scope": "project_clone",
+      "name": "planner_world_route_trail.ws",
+      "path": "workspace/scripts/local/witcherplanner/planner_world_route_trail.ws",
+      "source": "/tmp/witcher-audit/checkpoint-library-world-selected-native-20261009-3431ba0695b64263a3eb03852c0542b0/source/planner_world_route_trail.ws",
+      "sourceSHA256": "7c1a028922e39a19ac07db54c8b68736e4e32aa668cdd60c22ca80ffcf9e1039",
+      "bytes": 14543,
+      "utf8BOM": false,
+      "desiredNativeSHA256": "7c1a028922e39a19ac07db54c8b68736e4e32aa668cdd60c22ca80ffcf9e1039",
+      "latestArchivedObservation": null,
+      "requireFreshExactExistenceOrHashObservation": true
+    },
+    {
+      "scope": "project_clone",
+      "name": "traveler_authored_path.ws",
+      "path": "workspace/scripts/local/travelerprobes/traveler_authored_path.ws",
+      "source": "/tmp/witcher-audit/checkpoint-library-world-selected-native-20261009-3431ba0695b64263a3eb03852c0542b0/source/traveler_authored_path.ws",
+      "sourceSHA256": "71e5c4820d22d70462ccb305af86b6da46fab6ea0da22878bd67c3b5b8529bab",
+      "bytes": 5329,
+      "utf8BOM": false,
+      "desiredNativeSHA256": "71e5c4820d22d70462ccb305af86b6da46fab6ea0da22878bd67c3b5b8529bab",
+      "latestArchivedObservation": null,
+      "requireFreshExactExistenceOrHashObservation": true
+    },
+    {
+      "scope": "project_clone",
+      "name": "traveler_checkpoint_probe.ws",
+      "path": "workspace/scripts/local/travelerprobes/traveler_checkpoint_probe.ws",
+      "source": "/tmp/witcher-audit/checkpoint-library-world-selected-native-20261009-3431ba0695b64263a3eb03852c0542b0/source/traveler_checkpoint_probe.ws",
+      "sourceSHA256": "56ffbf5d48956bde9049a8135640c8878e3a5afe093c2160e7fff4860dd7e62f",
+      "bytes": 8609,
+      "utf8BOM": false,
+      "desiredNativeSHA256": "56ffbf5d48956bde9049a8135640c8878e3a5afe093c2160e7fff4860dd7e62f",
+      "latestArchivedObservation": {
+        "sha256": "56ffbf5d48956bde9049a8135640c8878e3a5afe093c2160e7fff4860dd7e62f",
+        "receipt": "/mnt/data/user/agent-state/the-traveler/completion-20261008/deploy-v1/receipt.json",
+        "started": "2026-10-08T08:53:57.328233+00:00"
+      },
+      "requireFreshExactExistenceOrHashObservation": true
+    },
+    {
+      "scope": "project_clone",
+      "name": "traveler_ground_surface.ws",
+      "path": "workspace/scripts/local/travelerprobes/traveler_ground_surface.ws",
+      "source": "/tmp/witcher-audit/checkpoint-library-world-selected-native-20261009-3431ba0695b64263a3eb03852c0542b0/source/traveler_ground_surface.ws",
+      "sourceSHA256": "461ae8bc85be44543b0ee7e22e8e13c23487b46336c1ef1bb0a9c8dcdadf74ce",
+      "bytes": 5764,
+      "utf8BOM": false,
+      "desiredNativeSHA256": "461ae8bc85be44543b0ee7e22e8e13c23487b46336c1ef1bb0a9c8dcdadf74ce",
+      "latestArchivedObservation": null,
+      "requireFreshExactExistenceOrHashObservation": true
+    },
+    {
+      "scope": "project_clone",
+      "name": "traveler_input_state.ws",
+      "path": "workspace/scripts/local/witcherplanner/traveler_input_state.ws",
+      "source": "/tmp/witcher-audit/checkpoint-library-world-selected-native-20261009-3431ba0695b64263a3eb03852c0542b0/source/traveler_input_state.ws",
+      "sourceSHA256": "7e28880d1d324cbe70f007856973549c2a18b2d14c27fd7e325862b8bcca1797",
+      "bytes": 5653,
+      "utf8BOM": false,
+      "desiredNativeSHA256": "7e28880d1d324cbe70f007856973549c2a18b2d14c27fd7e325862b8bcca1797",
+      "latestArchivedObservation": {
+        "sha256": "7e28880d1d324cbe70f007856973549c2a18b2d14c27fd7e325862b8bcca1797",
+        "receipt": "/mnt/data/user/agent-state/the-traveler/completion-20261008/input-state-install-v1/receipt.json",
+        "started": "2026-10-08T21:23:25.606425+00:00"
+      },
+      "requireFreshExactExistenceOrHashObservation": true
+    },
+    {
+      "scope": "project_clone",
+      "name": "traveler_isolated_persistence.ws",
+      "path": "workspace/scripts/local/travelerprobes/traveler_isolated_persistence.ws",
+      "source": "/tmp/witcher-audit/checkpoint-library-world-selected-native-20261009-3431ba0695b64263a3eb03852c0542b0/source/traveler_isolated_persistence.ws",
+      "sourceSHA256": "d495fe3f8f967e8cbcfcddc45740f470d00fb05ee5335b0b35a7ed9ae2caa016",
+      "bytes": 22869,
+      "utf8BOM": false,
+      "desiredNativeSHA256": "d495fe3f8f967e8cbcfcddc45740f470d00fb05ee5335b0b35a7ed9ae2caa016",
+      "latestArchivedObservation": {
+        "sha256": "d495fe3f8f967e8cbcfcddc45740f470d00fb05ee5335b0b35a7ed9ae2caa016",
+        "receipt": "/mnt/data/user/agent-state/the-traveler/completion-20261008/combined-install-20261009-v1/deployment/receipt.json",
+        "started": "2026-10-09T00:30:24.912972+00:00"
+      },
+      "requireFreshExactExistenceOrHashObservation": true
+    },
+    {
+      "scope": "project_clone",
+      "name": "traveler_journal_catalogue_probe.ws",
+      "path": "workspace/scripts/local/travelerprobes/traveler_journal_catalogue_probe.ws",
+      "source": "/tmp/witcher-audit/checkpoint-library-world-selected-native-20261009-3431ba0695b64263a3eb03852c0542b0/source/traveler_journal_catalogue_probe.ws",
+      "sourceSHA256": "4c8abcc3012d2e52edd4c253bd241beb981a077e9a7ee10158acd98bbb83537c",
+      "bytes": 1581,
+      "utf8BOM": false,
+      "desiredNativeSHA256": "4c8abcc3012d2e52edd4c253bd241beb981a077e9a7ee10158acd98bbb83537c",
+      "latestArchivedObservation": {
+        "sha256": "4c8abcc3012d2e52edd4c253bd241beb981a077e9a7ee10158acd98bbb83537c",
+        "receipt": "installed-extra-sources-20261009-v1/receipt.json"
+      },
+      "requireFreshExactExistenceOrHashObservation": true
+    },
+    {
+      "scope": "project_clone",
+      "name": "traveler_local_route.ws",
+      "path": "workspace/scripts/local/travelerprobes/traveler_local_route.ws",
+      "source": "/tmp/witcher-audit/checkpoint-library-world-selected-native-20261009-3431ba0695b64263a3eb03852c0542b0/source/traveler_local_route.ws",
+      "sourceSHA256": "eed6a02f90f4007981dc85043e663ddf607059040cfafb1e8ff3761142c4f2f6",
+      "bytes": 12282,
+      "utf8BOM": false,
+      "desiredNativeSHA256": "eed6a02f90f4007981dc85043e663ddf607059040cfafb1e8ff3761142c4f2f6",
+      "latestArchivedObservation": null,
+      "requireFreshExactExistenceOrHashObservation": true
+    },
+    {
+      "scope": "project_clone",
+      "name": "traveler_manual_selection_probe.ws",
+      "path": "workspace/scripts/local/travelerprobes/traveler_manual_selection_probe.ws",
+      "source": "/tmp/witcher-audit/checkpoint-library-world-selected-native-20261009-3431ba0695b64263a3eb03852c0542b0/source/traveler_manual_selection_probe.ws",
+      "sourceSHA256": "cac1b8cd1c55d4e702ee4fd5014454030d47dbb1a252a2d172538fcaa72060de",
+      "bytes": 17380,
+      "utf8BOM": false,
+      "desiredNativeSHA256": "cac1b8cd1c55d4e702ee4fd5014454030d47dbb1a252a2d172538fcaa72060de",
+      "latestArchivedObservation": {
+        "sha256": "cac1b8cd1c55d4e702ee4fd5014454030d47dbb1a252a2d172538fcaa72060de",
+        "receipt": "/mnt/data/user/agent-state/the-traveler/windows-resume-20261008/clone-manual-phase-v1-deploy/receipt.json",
+        "started": "2026-10-08T02:54:49.739399+00:00"
+      },
+      "requireFreshExactExistenceOrHashObservation": true
+    },
+    {
+      "scope": "project_clone",
+      "name": "traveler_map_route_bridge.ws",
+      "path": "workspace/scripts/local/travelerprobes/traveler_map_route_bridge.ws",
+      "source": "/tmp/witcher-audit/checkpoint-library-world-selected-native-20261009-3431ba0695b64263a3eb03852c0542b0/source/traveler_map_route_bridge.ws",
+      "sourceSHA256": "4267ac3511f1f24aa7e15682fd1b3cdb6f8feb6f952ec616d5c1b54b19921512",
+      "bytes": 21312,
+      "utf8BOM": false,
+      "desiredNativeSHA256": "4267ac3511f1f24aa7e15682fd1b3cdb6f8feb6f952ec616d5c1b54b19921512",
+      "latestArchivedObservation": null,
+      "requireFreshExactExistenceOrHashObservation": true
+    },
+    {
+      "scope": "project_clone",
+      "name": "traveler_map_route_corridor_library.ws",
+      "path": "workspace/scripts/local/travelerprobes/traveler_map_route_corridor_library.ws",
+      "source": "/tmp/witcher-audit/checkpoint-library-world-selected-native-20261009-3431ba0695b64263a3eb03852c0542b0/source/traveler_map_route_corridor_library.ws",
+      "sourceSHA256": "de960065ffee6a07efa7d4f303971764067e9e345fa9209ef3c48d53badda7e4",
+      "bytes": 15866,
+      "utf8BOM": false,
+      "desiredNativeSHA256": "de960065ffee6a07efa7d4f303971764067e9e345fa9209ef3c48d53badda7e4",
+      "latestArchivedObservation": null,
+      "requireFreshExactExistenceOrHashObservation": true
+    },
+    {
+      "scope": "project_clone",
+      "name": "traveler_map_route_library.ws",
+      "path": "workspace/scripts/local/travelerprobes/traveler_map_route_library.ws",
+      "source": "/tmp/witcher-audit/checkpoint-library-world-selected-native-20261009-3431ba0695b64263a3eb03852c0542b0/source/traveler_map_route_library.ws",
+      "sourceSHA256": "b807c037dee8fc7b8385207619fc6236bf946bbe83834328a8fa4c0fa02d260d",
+      "bytes": 11103,
+      "utf8BOM": false,
+      "desiredNativeSHA256": "b807c037dee8fc7b8385207619fc6236bf946bbe83834328a8fa4c0fa02d260d",
+      "latestArchivedObservation": null,
+      "requireFreshExactExistenceOrHashObservation": true
+    },
+    {
+      "scope": "project_clone",
+      "name": "traveler_objective_endpoints_probe.ws",
+      "path": "workspace/scripts/local/travelerprobes/traveler_objective_endpoints_probe.ws",
+      "source": "/tmp/witcher-audit/checkpoint-library-world-selected-native-20261009-3431ba0695b64263a3eb03852c0542b0/source/traveler_objective_endpoints_probe.ws",
+      "sourceSHA256": "03c4432636e2a99600686c5c8a0e863e8b1d39d7533ece49a87461b6e44ac078",
+      "bytes": 6747,
+      "utf8BOM": false,
+      "desiredNativeSHA256": "03c4432636e2a99600686c5c8a0e863e8b1d39d7533ece49a87461b6e44ac078",
+      "latestArchivedObservation": {
+        "sha256": "03c4432636e2a99600686c5c8a0e863e8b1d39d7533ece49a87461b6e44ac078",
+        "receipt": "/mnt/data/user/agent-state/the-traveler/completion-20261008/deploy-v2/receipt.json",
+        "started": "2026-10-08T09:32:07.172901+00:00"
+      },
+      "requireFreshExactExistenceOrHashObservation": true
+    },
+    {
+      "scope": "project_clone",
+      "name": "traveler_objective_follow_probe.ws",
+      "path": "workspace/scripts/local/travelerprobes/traveler_objective_follow_probe.ws",
+      "source": "/tmp/witcher-audit/checkpoint-library-world-selected-native-20261009-3431ba0695b64263a3eb03852c0542b0/source/traveler_objective_follow_probe.ws",
+      "sourceSHA256": "b32347f575f776b317154ae4c4ac0fc09892aed59fe99a411c297cfd0376b52f",
+      "bytes": 3128,
+      "utf8BOM": false,
+      "desiredNativeSHA256": "b32347f575f776b317154ae4c4ac0fc09892aed59fe99a411c297cfd0376b52f",
+      "latestArchivedObservation": {
+        "sha256": "b32347f575f776b317154ae4c4ac0fc09892aed59fe99a411c297cfd0376b52f",
+        "receipt": "/mnt/data/user/agent-state/the-traveler/completion-20261008/deploy-v4/receipt.json",
+        "started": "2026-10-08T10:53:12.594618+00:00"
+      },
+      "requireFreshExactExistenceOrHashObservation": true
+    },
+    {
+      "scope": "project_clone",
+      "name": "traveler_route_policy_probe.ws",
+      "path": "workspace/scripts/local/travelerprobes/traveler_route_policy_probe.ws",
+      "source": "/tmp/witcher-audit/checkpoint-library-world-selected-native-20261009-3431ba0695b64263a3eb03852c0542b0/source/traveler_route_policy_probe.ws",
+      "sourceSHA256": "166d67d0927fd1add82b93800c016586ffa26d2c58730f6e30408d64c41657c3",
+      "bytes": 2674,
+      "utf8BOM": false,
+      "desiredNativeSHA256": "166d67d0927fd1add82b93800c016586ffa26d2c58730f6e30408d64c41657c3",
+      "latestArchivedObservation": {
+        "sha256": "166d67d0927fd1add82b93800c016586ffa26d2c58730f6e30408d64c41657c3",
+        "receipt": "/mnt/data/user/agent-state/the-traveler/completion-20261008/deploy-v1/receipt.json",
+        "started": "2026-10-08T08:53:57.328233+00:00"
+      },
+      "requireFreshExactExistenceOrHashObservation": true
+    },
+    {
+      "scope": "project_clone",
+      "name": "traveler_selected_endpoint_probe.ws",
+      "path": "workspace/scripts/local/travelerprobes/traveler_selected_endpoint_probe.ws",
+      "source": "/tmp/witcher-audit/checkpoint-library-world-selected-native-20261009-3431ba0695b64263a3eb03852c0542b0/source/traveler_selected_endpoint_probe.ws",
+      "sourceSHA256": "e28349ed7fccbcd2d02344838ebea8b3bcb0b6f34e896743ec1e19202912f3be",
+      "bytes": 2602,
+      "utf8BOM": false,
+      "desiredNativeSHA256": "e28349ed7fccbcd2d02344838ebea8b3bcb0b6f34e896743ec1e19202912f3be",
+      "latestArchivedObservation": {
+        "sha256": "e28349ed7fccbcd2d02344838ebea8b3bcb0b6f34e896743ec1e19202912f3be",
+        "receipt": "/mnt/data/user/agent-state/the-traveler/completion-20261008/deploy-v3/receipt.json",
+        "started": "2026-10-08T10:12:39.494727+00:00"
+      },
+      "requireFreshExactExistenceOrHashObservation": true
+    },
+    {
+      "scope": "project_clone",
+      "name": "traveler_test_map_lifecycle.ws",
+      "path": "workspace/scripts/local/travelerprobes/traveler_test_map_lifecycle.ws",
+      "source": "/tmp/witcher-audit/checkpoint-library-world-selected-native-20261009-3431ba0695b64263a3eb03852c0542b0/source/traveler_test_map_lifecycle.ws",
+      "sourceSHA256": "94ba7bec77b8a9d86122cb55f9da7498402d798c5cca4137f007b0635d0fec8f",
+      "bytes": 17356,
+      "utf8BOM": false,
+      "desiredNativeSHA256": "94ba7bec77b8a9d86122cb55f9da7498402d798c5cca4137f007b0635d0fec8f",
+      "latestArchivedObservation": {
+        "sha256": "94ba7bec77b8a9d86122cb55f9da7498402d798c5cca4137f007b0635d0fec8f",
+        "receipt": "/mnt/data/user/agent-state/the-traveler/windows-resume-20261008/clone-manual-ui-v3-deploy/receipt.json",
+        "started": "2026-10-08T04:33:26.315215+00:00"
+      },
+      "requireFreshExactExistenceOrHashObservation": true
+    },
+    {
+      "scope": "project_clone",
+      "name": "traveler_test_session.ws",
+      "path": "workspace/scripts/local/travelerprobes/traveler_test_session.ws",
+      "source": "/tmp/witcher-audit/checkpoint-library-world-selected-native-20261009-3431ba0695b64263a3eb03852c0542b0/source/traveler_test_session.ws",
+      "sourceSHA256": "3d1961b984474cc160da89467cfce501e07e04fcc8c7fbec0386aaa669336a43",
+      "bytes": 11473,
+      "utf8BOM": false,
+      "desiredNativeSHA256": "3d1961b984474cc160da89467cfce501e07e04fcc8c7fbec0386aaa669336a43",
+      "latestArchivedObservation": {
+        "sha256": "3d1961b984474cc160da89467cfce501e07e04fcc8c7fbec0386aaa669336a43",
+        "receipt": "/mnt/data/user/agent-state/the-traveler/windows-resume-20261008/clone-protected-close-v3-deploy/receipt.json",
+        "started": "2026-10-08T06:56:18.238484+00:00"
+      },
+      "requireFreshExactExistenceOrHashObservation": true
+    },
+    {
+      "scope": "project_clone",
+      "name": "traveler_world_trail_trial.ws",
+      "path": "workspace/scripts/local/travelerprobes/traveler_world_trail_trial.ws",
+      "source": "/tmp/witcher-audit/checkpoint-library-world-selected-native-20261009-3431ba0695b64263a3eb03852c0542b0/source/traveler_world_trail_trial.ws",
+      "sourceSHA256": "97bf5f89c9291f7f1176325e64eb239bbd9baa2bfff671dea84f4cce50e7598d",
+      "bytes": 4192,
+      "utf8BOM": false,
+      "desiredNativeSHA256": "97bf5f89c9291f7f1176325e64eb239bbd9baa2bfff671dea84f4cce50e7598d",
+      "latestArchivedObservation": null,
+      "requireFreshExactExistenceOrHashObservation": true
+    }
+  ],
+  "assets": [
+    {
+      "scope": "project_clone",
+      "path": "workspace/gameplay/gui_new/swf/worldmap/panel_worldmap.redswf",
+      "candidateSWF": "/mnt/data/user/agent-state/the-traveler/planner-action-label-width-20261009-v1/panel_worldmap.candidate.swf",
+      "candidateSWFSHA256": "714f270dc5dcdda7a0868f6114f8d2531af9e1b25f9555a2bf6e17608e698c87",
+      "nativePayloadReady": false,
+      "expectedBeforeSHA256": "e36c0e7df15f5557f88e370925ff1ac8927521e0ba4148c3392985fc1dce62b0"
+    },
+    {
+      "scope": "project_clone",
+      "path": "workspace/gameplay/gui_new/swf/mainmenu/panel_ingamemenu.redswf",
+      "candidateSWF": "/mnt/data/user/agent-state/the-traveler/checkpoint-library-20261009-v1/panel_ingamemenu.candidate.swf",
+      "candidateSWFSHA256": "189875bba54fcb2f6fd1e67df1f54712af7adaa5a731e118972f542da2e1e867",
+      "nativePayloadReady": false,
+      "expectedBeforeSHA256": "04c2b3f6dfac80ad452e4ac212178df665a7c434c305dcf740a214c844104b8e"
+    },
+    {
+      "scope": "project_clone",
+      "path": "LocalEditorStringDataBaseW3_UTF8_mod.db",
+      "source": "/mnt/data/user/agent-state/the-traveler/checkpoint-library-20261009-v1/LocalEditorStringDataBaseW3_UTF8_mod.db",
+      "sourceSHA256": "db442a2a36d696a7c3f7d9ef46cb5ad718f18c71be58b4ca92f4ee9103ec6ec1",
+      "nativePayloadReady": true,
+      "expectedBeforeSHA256": "4461df179c394ea3e998a14b94d1d2d5bdfc014932200127e8c51b278a696e9f"
+    }
+  ],
+  "registration": [
+    {
+      "scope": "owned_copied_runtime",
+      "path": "bin/config/base/the_traveler_library.ini",
+      "source": "/tmp/witcher-audit/checkpoint-library-v1/registration/bin/config/base/the_traveler_library.ini",
+      "sourceSHA256": "9e2d8ac58554f661c83206cd71eb6d66191c4eaba88cd29b9029ec69e3c9d65a",
+      "bytes": 2169,
+      "expectNew": true,
+      "expectedBeforeSHA256": null,
+      "destination": "C:/WitcherMod/verification/desktop-runner-v1/runtime/568ae3db125749a98cd6387147e5eaf9/bin/config/base/the_traveler_library.ini"
+    },
+    {
+      "scope": "owned_copied_runtime",
+      "path": "bin/config/r4game/user_config_matrix/pc/the_traveler_library.xml",
+      "source": "/tmp/witcher-audit/checkpoint-library-v1/registration/bin/config/r4game/user_config_matrix/pc/the_traveler_library.xml",
+      "sourceSHA256": "86d64419aeabca047d079d970680c83660045a3ab53b1feab7854a1d8c9c106f",
+      "bytes": 269,
+      "expectNew": true,
+      "expectedBeforeSHA256": null,
+      "destination": "C:/WitcherMod/verification/desktop-runner-v1/runtime/568ae3db125749a98cd6387147e5eaf9/bin/config/r4game/user_config_matrix/pc/the_traveler_library.xml"
+    }
+  ],
+  "desiredSourceCount": 49,
+  "wholePackageRows": 54,
+  "stage": "awaiting_native_UI_import_and_fresh_preflight",
+  "runnableDeploymentManifest": false,
+  "installed": false,
+  "editorMustBeAbsent": true,
+  "originalProjectAndOfficialRuntimeAndPersonalProfilesWritten": false,
+  "requiredGates": [
+    "exact49 official WCC success and actual compiler diagnostic review",
+    "native import of BOTH candidate SWFs + readback bytecode/assets",
+    "fresh exact54 owned-path existence/hash/ancestry observations while editor absent",
+    "guarded clone deployment only changed/new files, full49 source hashes checked before and after",
+    "CreateNew library config files only in exact copied runtime after source/hash/exe/title/ancestry checks",
+    "new cold spec declares exact shared2+library2 overlays and fresh complete config inventory",
+    "fresh exact copied Root/Base/Save/exe/title/profile proof; no reuse of old config attachment"
+  ],
+  "registryDiskDurabilityVerified": false,
+  "nativeSavedCheckpointDurabilityVerified": false
+}

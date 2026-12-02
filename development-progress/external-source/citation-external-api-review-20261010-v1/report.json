@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "createdAtUtc": "2026-10-10T01:01:49.151871+00:00",
+  "scope": "Current local official-script corpus and emitted stock URLButton, not a runtime capability probe",
+  "sources": [
+    {
+      "path": "/tmp/witcher-feasibility-current/ground-route-full-imports/scripts/game/gui/r4guimanager.ws",
+      "sha256": "5d3b3c9259364c15a071a55f2fd7d90185cba1dbe0c065ae9b9e50d307748312",
+      "declarations": [
+        {
+          "line": 228,
+          "text": "import final function VisitPage( linkType : ETermsLinkType );"
+        }
+      ]
+    },
+    {
+      "path": "/tmp/witcher-feasibility-current/ground-route-full-imports/scripts/game/systems/modHandlerSystem.ws",
+      "sha256": "b46cac1ce5ddf60a2a62d4a696e971ab82d9987f410a450b338835f41c5e2ccc",
+      "declarations": [
+        {
+          "line": 140,
+          "text": "import latent function OpenLinkInBrowserLatent( linkType : ETermsLinkType, optional timeout : float ) : bool;"
+        }
+      ]
+    },
+    {
+      "path": "/tmp/witcher-audit/onboarding-avm2-v4/readback/scripts/red/game/witcher3/menus/common/URLButton.as",
+      "sha256": "9cfb0e22396e8da16080ec5696ff1b1f462ab39589b60daebe8754af4ec9f91a",
+      "declarations": [
+        {
+          "line": 321,
+          "text": "dispatchEvent(new GameEvent(GameEvent.CALL,\"OnSignalOpenUrl\",[this._urlIndex]));"
+        }
+      ]
+    }
+  ],
+  "finding": "Available native browser calls take ETermsLinkType, not a URL string; stock Flash URLButton submits a fixed URL index. Resource URLRequest loaders are not OS browser openers. No supported arbitrary cited-URL API found in this corpus.",
+  "acceptedFallback": "sourceCitationInterface.externalOpen permits retaining readable exact address when arbitrary cited URLs are unsupported; QR remains phone access path.",
+  "externalOpenImplemented": false,
+  "unsupportedEverywhereProven": false,
+  "runtimeVerified": false,
+  "WindowsOperationsPerformed": false
+}

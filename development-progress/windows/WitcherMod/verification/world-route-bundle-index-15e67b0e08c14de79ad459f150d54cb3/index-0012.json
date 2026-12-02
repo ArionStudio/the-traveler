@@ -1,0 +1,40 @@
+{
+    "row":  {
+                "archive":  "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3\\content\\content0\\bundles\\world_bob_startup.bundle",
+                "headerSHA256":  "50fee58fd011d6ee89955b034308ec0873c58825b7d969943695e777036ddd67",
+                "tableSHA256":  "6520ae8a199ef72d0944dd98607b218d81a0a2663cdbf6cebe21793ef5dc3c8e",
+                "archiveBytes":  160121305,
+                "lastWriteUtcTicks":  639270689747985974,
+                "entryCount":  25592,
+                "tableBytes":  7779968,
+                "archiveSizeLow":  160121305,
+                "headerWord12":  0,
+                "layout":  "POTATO70_v5_304_observed",
+                "wholeArchiveHashVerified":  false,
+                "payloadRead":  false,
+                "matches":  [
+                                {
+                                    "depotPath":  "environment/textures_tileable/decals/human/human_footprint_shoe_left_mud.xbm",
+                                    "offset":  85925947,
+                                    "compressedBytes":  1354,
+                                    "bytes":  1354,
+                                    "compression":  0,
+                                    "crc32":  2799371284,
+                                    "entryIndex":  11187,
+                                    "payloadOffsetVerified":  true
+                                },
+                                {
+                                    "depotPath":  "environment/textures_tileable/decals/human/human_footprint_shoe_right_mud.xbm",
+                                    "offset":  85927301,
+                                    "compressedBytes":  1354,
+                                    "bytes":  1354,
+                                    "compression":  0,
+                                    "crc32":  2999674528,
+                                    "entryIndex":  11188,
+                                    "payloadOffsetVerified":  true
+                                }
+                            ]
+            },
+    "ok":  true,
+    "tableBytesCharged":  7779968
+}

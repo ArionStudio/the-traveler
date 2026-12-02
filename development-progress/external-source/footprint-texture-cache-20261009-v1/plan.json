@@ -1,0 +1,45 @@
+{
+  "schemaVersion": 1,
+  "operationId": "7c49e6854d8740f1a08298280ee2b51f",
+  "root": "C:/WitcherMod/verification/footprint-cache-read-7c49e6854d8740f1a08298280ee2b51f",
+  "sourceRoot": "C:/Program Files (x86)/Steam/steamapps/common/The Witcher 3/content/content0",
+  "readerSHA256": "548ba27251996e16cc3fcebc2830699e4b0d3e9470e19350c0589b497cf34715",
+  "action": "read_metadata_and_only_two_exact_texture_keys",
+  "sourcePrimaryCommit": "c3c1c2028177de37c97a2706412b499a5c04cbf4",
+  "primarySHA256": {
+    "CR2WReaderExtensions.cs": "4c0e406d305a2eb49adae5c186eadd276502a9ed3b8b0560f6b73ceca964cc4f",
+    "CommonImageTools.cs": "cec86b622109d806cd4a2832e798b62796d394450cfce816692699fa448778df",
+    "TextureManager.cs": "36c5413cc0d89d8fe632b835b07a7887de2dc11cc800ab469213b466116a3115",
+    "Texture_Cache.cs": "f249420d835dc7b39b1f1764beefd911fd8690d72c980ae94f7a3bbf7b10f9b3"
+  },
+  "supportedLayout": "HCXT version6,52-byte rows,32-bit page indices and9-byte mip headers; all other versions/layouts fail closed without selected payloads",
+  "sourceNames": [
+    "environment\\textures_tileable\\decals\\human\\human_footprint_shoe_left_mud.xbm",
+    "environment\\textures_tileable\\decals\\human\\human_footprint_shoe_right_mud.xbm"
+  ],
+  "sourceKeys": [
+    "569c9fec",
+    "4838523b"
+  ],
+  "limits": {
+    "seconds": 180,
+    "directories": 32,
+    "entries": 1024,
+    "cacheFiles": 32,
+    "nativeBytes": 134217728,
+    "selectedEntries": 2,
+    "selectedPayloadBytes": 524288
+  },
+  "command": "powershell.exe -NoProfile -ExecutionPolicy Bypass -File C:/WitcherMod/verification/footprint-cache-read-7c49e6854d8740f1a08298280ee2b51f/read-cache.ps1 -NotAfterUtc <fresh explicit UTC cutoff>",
+  "wholeCacheHashVerified": false,
+  "footerChecksumVerified": false,
+  "cacheVersionObserved": false,
+  "sourceStringOffsetConventionObserved": false,
+  "nativeTextureParserVerified": false,
+  "originalUpperMipContentVerified": false,
+  "nativeCookVerified": false,
+  "nativeRenderVerified": false,
+  "WindowsOperationsPerformed": false,
+  "wholeCacheCopyRequested": false,
+  "gameRuntimeDLLRequested": false
+}

@@ -1,0 +1,29 @@
+{
+  "version": 1,
+  "result": {
+    "id": "1e533179-0d3e-4480-84e7-63246b9972e6",
+    "record_id": "7abd961f-3244-52c4-9b8b-ac607e9e2cc5",
+    "device": "desktop-clarke",
+    "kind": "knowledge",
+    "subject": "redkit-windows:20261010-intel-override",
+    "text": "Owned REDkit PID2448 selected Microsoft Basic Render Driver and stalled during save loading; two main-thread captures had Flush16 expected,15 started,0 completed. Connected NVIDIA VEN_10DE DEV_1B82 used Microsoft Basic Display Adapter driver10.0.26100.1; Intel UHD31.0.101.3302 present, old AMD7900XTX disconnected. Next isolated process9716 launched with exact -forceshadercacheusage -useGpuByVendorId=3; fresh native log confirms Intel UHD selected and world loading passed the previous stall. Full gameplay/Planner acceptance remains pending. No global graphics changes. Initial memory write failed because local author inference was unavailable; retry uses explicit author.",
+    "source": "Native logs, exact-process thread samples, CIM/PnP inventory and exact binary analysis 2026-10-10",
+    "value": {
+      "platform": "Windows",
+      "evidence": "/mnt/data/user/agent-state/the-traveler/windows-resume-20261010/intel-native-observation.json",
+      "intelOverrideVerified": true,
+      "fullGameplayVerified": false
+    },
+    "project": null,
+    "tool": "redkit-desktop-runner",
+    "state": "verified",
+    "ttl": 86400,
+    "created": "2026-10-10T15:16:07.589574+00:00",
+    "seen": "2026-10-10T15:16:07.589574+00:00",
+    "parents": [],
+    "author": "Codex the-traveler verification",
+    "account": null,
+    "operation": null,
+    "scope": {}
+  }
+}

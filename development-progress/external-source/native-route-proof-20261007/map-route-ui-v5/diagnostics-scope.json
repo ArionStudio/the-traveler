@@ -1,0 +1,26 @@
+{
+  "nativeEnvelopeAudit": "No authored WS datatype/field mismatch found. Native nested object/array and numeric setters match working Planner and stock mapMenu. Native imported ownership implementation remains opaque.",
+  "nativeBoundarySources": [
+    "/tmp/witcher-audit/planner-real-data/mapMenu.ws",
+    "/tmp/witcher-audit/route-display-bridge-readonly/flashScriptImports.ws"
+  ],
+  "ASConsumesByCopy": true,
+  "nativeASReceiveVerified": false,
+  "traceLimitPerRequest": 16,
+  "receiptStages": [
+    "request_dispatched",
+    "receive_called",
+    "receive_ignored",
+    "received_matching",
+    "queued",
+    "frame_consumed",
+    "display_attached",
+    "draw_commands_issued",
+    "clear",
+    "rejected"
+  ],
+  "drawReceiptIsVisibilityProof": false,
+  "newGeometryInvented": false,
+  "projectionPlacementMaskBehaviorChanged": false,
+  "callbackEntryDiagnostic": "Logged before any payload getters, including pending state/native primitive type/Array check."
+}

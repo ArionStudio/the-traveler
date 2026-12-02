@@ -1,0 +1,10 @@
+{
+    "Name":  "unbundle-textures-0",
+    "Executable":  "C:\\WitcherMod\\verification\\g0-isolated\\toolkit\\bin\\x64_RedKit\\wcc_lite.exe",
+    "GameLaunchRequested":  false,
+    "ProcessId":  20944,
+    "StartedUtc":  "2026-10-09T01:19:10.1752443Z",
+    "Status":  "exited",
+    "ExitCode":  0,
+    "Arguments":  "uncook -indir=\"C:/Program Files (x86)/Steam/steamapps/common/The Witcher 3/content/\" -outdir=C:/WitcherMod/verification/world-route-native-parser-20261009-1f20ee2ddbd846f1a5c736301ff358f6/dependency-extract/0/unbundled/ -targetdir=\"environment/textures_tileable/decals/human\" -uncookext=xbm -unbundleonly -agreetoterms -noninteractivecrash -uncookDir C:/WitcherMod/verification/g0-isolated/depot/ -workspaceDir C:/WitcherMod/verification/world-route-native-parser-20261009-1f20ee2ddbd846f1a5c736301ff358f6/workspace/"
+}

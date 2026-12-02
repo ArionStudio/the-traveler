@@ -1,0 +1,114 @@
+{
+  "schemaVersion": 1,
+  "createdAtUtc": "2026-10-08T09:24:13.839428+00:00",
+  "purpose": "Defer native configured route-policy request to next owned frame and hide row details glyphs in Details mode.",
+  "baseline": "/tmp/witcher-audit/planner-manual-input-parity-v2/panel_worldmap.candidate.swf",
+  "sourceCompositionBaseline": "/tmp/witcher-audit/planner-journal-browser-route-v6-diagnostics-v4/source/ui/MapMenu.as",
+  "sources": [
+    {
+      "path": "mod-development/native-ui-probe/source/PlannerRouteCandidates.as.inc",
+      "sha256": "ea41e6eb77a2d59ef969c3baf2101f52a59b9bf8f867f7aae22bbd27f83c27fd"
+    },
+    {
+      "path": "mod-development/native-ui-probe/test-route-policy-glue.py",
+      "sha256": "40d7db1794eced110ffb7431b903047eb3b0be2637b8a7cde00e1bc0f4304247"
+    },
+    {
+      "path": "mod-development/native-ui-probe/source/PlannerManualSelection.as.inc",
+      "sha256": "0b58ebe625a4f69d1190c104c942f104225063d86451a8937efaa1f5a50e0b7a"
+    },
+    {
+      "path": "mod-development/native-ui-probe/test-manual-selection-ui.py",
+      "sha256": "b9638bc2e77aeb117c30eda70e00add8131f67e586ada1446a03e98d0c8f2bdc"
+    },
+    {
+      "path": "mod-development/native-ui-probe/compose-route-candidates.py",
+      "sha256": "d9cda8741bb76af717ccb9eadeaff2268ee8800a89955cc1e79c18ef5384bfa9"
+    },
+    {
+      "path": "mod-development/native-ui-probe/compose-manual-selection.py",
+      "sha256": "c0421bcfcf70c596dcc95c659cbab10368ed5d045a37cf39f14a79fdba03fbc5"
+    },
+    {
+      "path": "mod-development/native-ui-probe/source/planner_route_policy.ws",
+      "sha256": "11f6cf6fc9ff3bbcd348ca0e0c9d26c7c10856ef8e9bbaf6cac528c0424728f8"
+    }
+  ],
+  "tests": {
+    "actualASRouteDriverCases": 17,
+    "actualWSHandshakeProbeScenarios": 11,
+    "routeMutationControls": 8,
+    "actualASManualUICases": 49,
+    "manualMutationControls": 28,
+    "passed": true,
+    "nativeBoundaryMocked": true,
+    "queueAndDetailsRegressionRedBeforeFix": true
+  },
+  "candidate": {
+    "path": "/mnt/data/user/agent-state/the-traveler/route-candidates-20261008-v1/frame-deferred-details-v5/panel_worldmap.candidate.swf",
+    "sha256": "32cafdb8514e020d133c7b1389a63bff9f6dc8ca8680f0ae3af71ad5610440c6",
+    "privateCompileExit": 0,
+    "composedMapMenuSHA256": "8b96c1c8fbd220baabfd2e49a04dac444438dc7c03332e66aa5ae1688fa6f2ff",
+    "bytecodeGate": {
+      "schemaVersion": 1,
+      "valid": true,
+      "methodsChecked": 190,
+      "instructionsChecked": 16670,
+      "reachableInstructions": 16669,
+      "exceptionMethods": 0,
+      "exceptionHandlersSupported": true,
+      "exceptionEdgesConservative": true,
+      "typeVerification": false,
+      "nativeRuntimeVerified": false,
+      "failureCount": 0,
+      "failures": [],
+      "artifact": "/tmp/traveler-route-policy-map-v5-details/panel_worldmap.candidate.swf",
+      "artifactSHA256": "32cafdb8514e020d133c7b1389a63bff9f6dc8ca8680f0ae3af71ad5610440c6",
+      "validatorSourceSHA256": "5a6907979f5ad256c389ff8e57acfa02a49b7d4fa6a6bfc87992f9cd7ec91915",
+      "ffdecJarSHA256": "2e368522ea8ae2b5644851a5dad3ead4053d978b247af3d4a3b1ae152817592d",
+      "ownedClasses": [
+        "TravelerJournalBrowser",
+        "TravelerManualSelection",
+        "TravelerRouteEligibility",
+        "TravelerRouteCandidateAdapter"
+      ],
+      "ownedMapPrefixes": [
+        "wm",
+        "wj",
+        "wp",
+        "rp",
+        "ConfigureTraveler",
+        "RequestTravelerRouteCandidate",
+        "GetTravelerRouteCandidate"
+      ]
+    },
+    "assetAudit": {
+      "valid": true,
+      "nativeNonABCTagsByteIdentical": 852,
+      "browserManualSupportABCByteIdentical": true,
+      "oneEachOwnedFourClassesAndMapMenu": true,
+      "nativeRuntimeVerified": false
+    }
+  },
+  "independentReview": {
+    "routeQueue": "ui_data_review independently passed17AS+11WS/probe+8mutants on ea41e6eb",
+    "detailsHide": "ui_data_review independently passed49actualUI+28mutants on exact full-journal baseline; hide-only guard and formatter unchanged reviewed"
+  },
+  "priorNativeTrial": {
+    "cycle": 22,
+    "observedBy": "root",
+    "projectedCandidateCount": 8,
+    "checkpointRevision": 0,
+    "warning": "Calling multiple Flash events on same object in one stack frame Flash->WS->Flash->WS...",
+    "detailsIssue": "Two per-row Enter glyphs remained visible after opening Details",
+    "evidence": "/mnt/data/user/agent-state/the-traveler/completion-20261008/cycle22"
+  },
+  "nativeRuntimeVerified": false,
+  "nativeScriptsChanged": false,
+  "liveResourcesChanged": false,
+  "limits": [
+    "Structural ABC gate is not AVM2 type/runtime verification.",
+    "Native recursive-warning repair and glyph hiding require next native trial.",
+    "Candidate policy does not compute route geometry or establish ground traversal."
+  ]
+}

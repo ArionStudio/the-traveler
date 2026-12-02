@@ -1,0 +1,65 @@
+{
+  "kind": "private-manual-selection-candidate-v1",
+  "baseline": "/tmp/witcher-audit/planner-journal-browser-route-v6-diagnostics-v4/source/ui/MapMenu.as",
+  "baselineSHA256": "d30ec56a77621cc5d0b278f4a9e4d7237bc008c11e7e67e918ebd9a9951f9ed2",
+  "output": "/tmp/witcher-audit/planner-manual-input-parity-v3/source/ui/MapMenu.as",
+  "outputSHA256": "541de015f7b2bb2d8e7f78598ced84b901c96795ebb59c34443d2d3bdc399ed6",
+  "sourceCompileOrder": [
+    {
+      "path": "/tmp/witcher-audit/planner-manual-input-parity-v3/source/ui/TravelerJournalBrowser.as",
+      "sha256": "65bde6a4cb8fa4b3572c27dade002a1dde9d1c79a42ba0c82a9602e13eff3559"
+    },
+    {
+      "path": "/tmp/witcher-audit/planner-manual-input-parity-v3/source/ui/TravelerManualSelection.as",
+      "sha256": "04e7f221662c52518d641b433bf8fcc178227a26b7e09b45d9986e0d8c3086a7"
+    }
+  ],
+  "changedMethods": [
+    "ConfigureTravelerJournalBrowser",
+    "wjClose",
+    "wjFrame",
+    "wjInit",
+    "wjOwnFocusCurrent",
+    "wjPublishRows",
+    "wjReceiveCatalogue",
+    "wjRequestSelected",
+    "wjSelectCurrent",
+    "wpBackClick",
+    "wpDraw",
+    "wpHandleInput",
+    "wpLayoutHints",
+    "wpOpenDetailsClick",
+    "wpRowClick",
+    "wpRowOver",
+    "wpStatus"
+  ],
+  "requiredNativeKeys": [
+    "manualKnown",
+    "manualSelected",
+    "manualAdd",
+    "manualRemove",
+    "manualMoveUp",
+    "manualMoveDown",
+    "manualNewList",
+    "manualDiscardConfirm",
+    "manualOrderUnverified",
+    "manualDependenciesUnknown",
+    "manualRouteUnavailable",
+    "manualEmptySelection",
+    "manualUnresolved",
+    "manualDiscard",
+    "manualPending",
+    "manualKnownSummary",
+    "manualListRange",
+    "manualStartHelp",
+    "manualAddHelp",
+    "manualSelectedHelp",
+    "manualKnownHelp",
+    "manualMove",
+    "manualMoveTarget"
+  ],
+  "formatterUnchanged": true,
+  "routeMethodsUnchanged": true,
+  "nativeRuntimeVerified": false,
+  "liveFilesChanged": false
+}

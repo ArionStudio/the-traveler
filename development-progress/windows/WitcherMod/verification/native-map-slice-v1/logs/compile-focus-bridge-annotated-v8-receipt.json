@@ -1,0 +1,8 @@
+{
+    "Name":  "compile-focus-bridge-annotated-v8",
+    "ProcessId":  22384,
+    "StartedUtc":  "2026-10-06T20:53:20.1954708Z",
+    "Status":  "exited",
+    "ExitCode":  0,
+    "Arguments":  "compilescripts C:\\WitcherMod\\verification\\g0-isolated\\depot/scripts -patch=C:\\WitcherMod\\verification\\native-map-slice-v1/patch -out=C:\\WitcherMod\\verification\\native-map-slice-v1/outputs/script-compile-v8/ -agreetoterms -noninteractivecrash -uncookDir C:\\WitcherMod\\verification\\g0-isolated\\depot/ -workspaceDir C:\\WitcherMod\\verification\\native-map-slice-v1/workspace/"
+}

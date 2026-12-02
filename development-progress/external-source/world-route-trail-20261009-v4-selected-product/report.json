@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 1,
+  "kind": "private_selected_next_world_trail_product",
+  "createdUtc": "2026-10-09T01:13:57.648428+00:00",
+  "source": {
+    "schemaVersion": 1,
+    "sourceToken": "selected-next-world-trail-v1",
+    "files": {
+      "planner_world_route_trail.ws": "be2015f8dfd82f7fca075685327956273247cde61c85fde99dc903410971d85a",
+      "planner_world_route_product.ws": "77c97ef8dace403a9e033c5d3bdada5d963b274f96f40f18f73e05ea3ca2aa74",
+      "planner_ground_guidance.ws": "ceda04dde809c092e7f5cfcec8887361e113d6b880f0a7b0d2ffbb0e815d1485",
+      "planner_ground_selected_origin.ws": "1f6b44f0fbe327d2ae34eefe2fb79e051133312f174ce0f90dcb6820d4ea0e66"
+    },
+    "baseRendererSHA256": "2e26a1b050f6ba53d1759a71311d2b02bbec93608131dc951cd300e1c4b16517",
+    "definitionSubstitutions": [
+      "planner_world_route_trail.ws",
+      "planner_ground_guidance.ws"
+    ],
+    "definitionAdditions": [
+      "planner_ground_selected_origin.ws",
+      "planner_world_route_product.ws"
+    ],
+    "scope": "verified_local_corridor",
+    "requiresAuthenticatedSelectedNext": true,
+    "unknownDependenciesVerified": false,
+    "nativeCompileVerified": false,
+    "nativeParserVerified": false,
+    "nativeRenderVerified": false,
+    "nativeSaveSafetyVerified": false,
+    "nativeAssetPaths": [
+      "gameplay/the_traveler/world_route/traveler_route_left.w2ent",
+      "gameplay/the_traveler/world_route/traveler_route_right.w2ent"
+    ],
+    "probeCanRunWithoutNextRole": true
+  },
+  "preparationHashes": {
+    "prepare-world-route-product.py": "dc8bff38337d8866212a8e624330134aa20ecb525874480397ad4614eb77e48a",
+    "test-world-route-product.py": "ff4595495c551e3912f9a3cdd83538333824af049e98b0d8d031a99b30859c7f"
+  },
+  "sourceReviewApproved": true,
+  "actualSelectedNativeToRendererCases": 9,
+  "meaningfulMutations": 2,
+  "diagnosticBaseUnchanged": true,
+  "unknownDependenciesVerified": false,
+  "nativeCompileVerified": false,
+  "nativeAssetParserVerified": false,
+  "nativeRenderVerified": false,
+  "nativeSaveSafetyVerified": false,
+  "cookBundleManifestSHA256": "f1b1a99964cc4f9966045c249a4e637ccfc6c88f5de940d62e9b7c55451b97e9",
+  "previousCookAttemptPreserved": "world-route-native-parser-20261009-0521f4a5f3874faa8707002b46544914",
+  "previousNativeObservation": "PS/C# and resource metadata read passed; uncook exited0 but logged No unbundled files and exact requested texture was absent; dependency preparation did not complete."
+}

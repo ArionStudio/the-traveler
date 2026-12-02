@@ -1,0 +1,50 @@
+{
+  "source": "https://cdprojektred.atlassian.net/wiki/rest/api/content/6327742?expand=body.storage,version",
+  "title": "HOW-TO: Use quest nodes",
+  "version": {
+    "by": {
+      "type": "known",
+      "accountId": "626f7e246a38370069dc9482",
+      "accountType": "atlassian",
+      "email": "",
+      "publicName": "Player",
+      "profilePicture": {
+        "path": "/wiki/aa-avatar/626f7e246a38370069dc9482",
+        "width": 48,
+        "height": 48,
+        "isDefault": false
+      },
+      "displayName": "Player",
+      "isExternalCollaborator": false,
+      "isGuest": false,
+      "locale": "en_GB",
+      "accountStatus": "active",
+      "_expandable": {
+        "operations": "",
+        "personalSpace": ""
+      },
+      "_links": {
+        "self": "https://cdprojektred.atlassian.net/wiki/rest/api/user?accountId=626f7e246a38370069dc9482"
+      }
+    },
+    "when": "2026-09-28T13:25:55.861Z",
+    "friendlyWhen": "Sept 28, 2026",
+    "message": "",
+    "number": 9,
+    "minorEdit": false,
+    "ncsStepVersion": "432",
+    "ncsStepVersionSource": "ncs-ack",
+    "confRev": "confluence$content$6327742.38",
+    "contentTypeModified": false,
+    "_expandable": {
+      "collaborators": "",
+      "content": "/rest/api/content/6327742"
+    },
+    "_links": {
+      "self": "https://cdprojektred.atlassian.net/wiki/rest/api/content/6327742/version/9"
+    }
+  },
+  "retrievedTextSha256": "b87eeb3ea9c0b658bd4796549b1bf2a0d844d7ecbcdc558b3d39625d01062617",
+  "fullTextStoredPrivately": true,
+  "checkedAtUtc": "2026-10-06T11:48:34.261007+00:00"
+}

@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "kind": "world_trail_native_depot_path_repair",
+  "files": {
+    "source/planner_world_route_trail.ws": "ade6ebc728ba76f7b5fe82805910fce76af7be90b69e0a1f1d5762c9881910e2",
+    "test-world-route-trail.py": "5a9647ae29ed22bcb61777bccf032af116668133e2ea2ec9a0929a9af122d940",
+    "test-world-route-ground-pipeline.py": "3aa5d81864fcfb2a26d09d5c1cc43df8e4654d67c75ddbd05c8c40027dbf87e6",
+    "prepare-world-route-product.py": "dc8bff38337d8866212a8e624330134aa20ecb525874480397ad4614eb77e48a",
+    "test-world-route-product.py": "ff4595495c551e3912f9a3cdd83538333824af049e98b0d8d031a99b30859c7f"
+  },
+  "changes": [
+    "Both LoadResource names replaced by typed string literals with explicit isDepotPath=true"
+  ],
+  "nativeDeclaration": "core/resource.ws:6 LoadResource(resource:string,optional isDepotPath:bool):CResource",
+  "nativeStockCall": "game/journal.ws:475 LoadResource(\"gameplay\\journal\\quests\\dbgjasonmonster.journal\",true)",
+  "rawNativeNegativeRegressions": [
+    "singlequoted path literal",
+    "omitted depot-path argument"
+  ],
+  "localChecks": {
+    "renderer": 20,
+    "rendererMutants": 10,
+    "protectedTrial": 8,
+    "trialMutants": 4,
+    "actualGroundPipeline": 6,
+    "groundMutants": 2,
+    "actualSelectedProductPipeline": 9,
+    "productMutants": 2
+  },
+  "previousNative47FailureRetained": true,
+  "nativeCompileVerified": true,
+  "nativeParserVerified": false,
+  "nativeRenderVerified": false,
+  "nativeCompileEvidence": {
+    "directory": "/mnt/data/user/agent-state/the-traveler/completion-native-compile-20261009-v4",
+    "sourceCount": 49,
+    "selectedProductLogicalSHA256": "236edb7161e8dd19cade523262abc4fa27c8e959acab0ddcda655fc1d14b3e44",
+    "stagedSourceSHA256": "7c1a028922e39a19ac07db54c8b68736e4e32aa668cdd60c22ca80ffcf9e1039",
+    "bundleSHA256": "0514a6d68ec8c5e32dd51e9c31a3543784f1c13fdfa6ffffaccf4261eee889a8",
+    "sourceAndCompilerReportIndependentlyReconciled": true,
+    "warningsAndEngineAssertionsRemain": true,
+    "runtimeVerified": false
+  }
+}

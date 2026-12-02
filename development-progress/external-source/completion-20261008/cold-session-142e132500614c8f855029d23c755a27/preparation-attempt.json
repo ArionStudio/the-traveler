@@ -1,0 +1,24 @@
+{
+  "absenceEvidenceSHA256": "1b128246c7203f347b547008c4f5a4f01a50489272809ccdf62e2a604aadbb3b",
+  "attemptId": "142e132500614c8f855029d23c755a27",
+  "exclusiveDesktop": true,
+  "initialProofSHA256": "4448bb64cdd97405b7bc8cdb83050b944e0c4e564b1cfa124846e367c125d0a8",
+  "manifestSHA256": "0ecca3619fb591aaf1fdb333529c2ec0ded33bff46aa61fa52694508a9b05829",
+  "notAfterUtc": "2026-10-08T23:00:00Z",
+  "operationId": "568ae3db125749a98cd6387147e5eaf9",
+  "personalSnapshot": {
+    "actualCachedBytesVerified": true,
+    "fileCount": 80,
+    "historicalSnapshot": true,
+    "liveComparisonRequired": true,
+    "path": "/mnt/data/user/agent-state/the-traveler/completion-20261008/current-personal-save-snapshot/save-snapshot-before-launch.json",
+    "schemaVersion": 1,
+    "sha256": "5d6da2b305b59aaa5a8ec67a671168a1df717e22d44cfbbdc83eff24959b426a",
+    "totalBytes": 33369176,
+    "windowsWritesPerformed": false
+  },
+  "phase": "reserved",
+  "previousSessionSHA256": "000b2cffdd3c9efceb5a66edad2dfcd6ebe38db7a58e2d9c1975f5a6b42de4c0",
+  "priorTermination": "observed_absent",
+  "schemaVersion": 1
+}

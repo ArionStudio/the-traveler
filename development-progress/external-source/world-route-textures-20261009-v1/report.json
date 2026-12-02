@@ -1,0 +1,46 @@
+[
+  {
+    "path": "/mnt/data/user/agent-state/the-traveler/world-route-textures-20261009-v1/human_footprint_shoe_left_mud.xbm",
+    "sha256": "076216c080207732f8cdfe3e1d62bc9f1e66eed01ab0b9665601684f08ad283f",
+    "bytes": 1354,
+    "bundle": "C:/Program Files (x86)/Steam/steamapps/common/The Witcher 3/content/content0/bundles/dlc0.bundle",
+    "entry": {
+      "index": 4536,
+      "name": "environment\\textures_tileable\\decals\\human\\human_footprint_shoe_left_mud.xbm",
+      "offset": 24934576,
+      "size": 1354,
+      "compressedSize": 1354,
+      "CRC32": 2799371284,
+      "compression": 0,
+      "reserved": [
+        0,
+        0
+      ]
+    },
+    "CRC32Verified": true,
+    "cooked": true,
+    "nativeRuntimeVerified": false
+  },
+  {
+    "path": "/mnt/data/user/agent-state/the-traveler/world-route-textures-20261009-v1/human_footprint_shoe_right_mud.xbm",
+    "sha256": "0d9417893a6bd63e475a108aee599d127bae5abae43505078e490bca76200e29",
+    "bytes": 1354,
+    "bundle": "C:/Program Files (x86)/Steam/steamapps/common/The Witcher 3/content/content0/bundles/dlc0.bundle",
+    "entry": {
+      "index": 4537,
+      "name": "environment\\textures_tileable\\decals\\human\\human_footprint_shoe_right_mud.xbm",
+      "offset": 24935936,
+      "size": 1354,
+      "compressedSize": 1354,
+      "CRC32": 2999674528,
+      "compression": 0,
+      "reserved": [
+        0,
+        0
+      ]
+    },
+    "CRC32Verified": true,
+    "cooked": true,
+    "nativeRuntimeVerified": false
+  }
+]

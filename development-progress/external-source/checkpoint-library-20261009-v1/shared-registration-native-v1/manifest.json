@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "kind": "two_file_owned_copied_runtime_shared_preference_registration",
+  "operationId": "b89f4de1c9444de0ad2e3ca5b4f8bdfa",
+  "remoteRoot": "C:/WitcherMod/verification/shared-preferences-registration-native-b89f4de1c9444de0ad2e3ca5b4f8bdfa",
+  "runtimeRoot": "C:/WitcherMod/verification/desktop-runner-v1/runtime/568ae3db125749a98cd6387147e5eaf9",
+  "files": [
+    {
+      "source": "C:/WitcherMod/verification/shared-preferences-registration-native-b89f4de1c9444de0ad2e3ca5b4f8bdfa/the_traveler_shared.ini",
+      "destination": "C:/WitcherMod/verification/desktop-runner-v1/runtime/568ae3db125749a98cd6387147e5eaf9/bin/config/base/the_traveler_shared.ini",
+      "sha256": "475db674af610f019ef66e660181f6ba0cf8b65aed6f53e3b83673cc5672d278",
+      "bytes": 561
+    },
+    {
+      "source": "C:/WitcherMod/verification/shared-preferences-registration-native-b89f4de1c9444de0ad2e3ca5b4f8bdfa/the_traveler_shared.xml",
+      "destination": "C:/WitcherMod/verification/desktop-runner-v1/runtime/568ae3db125749a98cd6387147e5eaf9/bin/config/r4game/user_config_matrix/pc/the_traveler_shared.xml",
+      "sha256": "aae737c502b4b56ad27ed648f850219e7004a141b3b25058e68492a1c39cd112",
+      "bytes": 365
+    }
+  ],
+  "hashes": {
+    "the_traveler_shared.xml": "aae737c502b4b56ad27ed648f850219e7004a141b3b25058e68492a1c39cd112",
+    "install-registration.ps1": "04fba37adf01ac6707fa18a614090ee9eafd80571272a3edb29a6fe0ad9ce568",
+    "the_traveler_shared.ini": "475db674af610f019ef66e660181f6ba0cf8b65aed6f53e3b83673cc5672d278"
+  },
+  "nativeExecuted": false,
+  "personalIntegrityCollectorIncluded": false,
+  "requiresParentPersonalIntegrityBeforeAfter": true,
+  "nativeGroupRegistered": false,
+  "registryDiskDurabilityVerified": false,
+  "noReplay": true,
+  "derivedFromApprovedLibraryWriter": {
+    "path": "/tmp/witcher-audit/checkpoint-library-registration-native-20261009-b7a23ec477b74c1a8029f46f566db396/install-registration.ps1",
+    "sha256": "c1ff739b163895ea4b8845a7250a552d7caf38170bdf09ff75c519ba3f22d0e4"
+  },
+  "libraryFilesWritten": false,
+  "reconcilesPreviouslyMissingSharedPair": true
+}

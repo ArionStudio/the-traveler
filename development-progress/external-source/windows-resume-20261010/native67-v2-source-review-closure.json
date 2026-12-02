@@ -1,0 +1,13 @@
+{
+  "status": "source_review_closed_ready_for_root_native_compile",
+  "stage": "/mnt/data/user/agent-state/the-traveler/windows-resume-20261010/native67-v2",
+  "bundleSHA256": "a8b850b78e1674208fe68d19de0be2a51b5c56f7ca8f7448ee612a211dcce800",
+  "sourceManifestSHA256": "e107ce356d127b148ab597e64bf04407a0828374170f9e5e8594ece56a2bb7fa",
+  "changedSourceSHA256": "fa280eaea8191588d11c1b031206dd1c5fa99b51e6a5669e5330f803e0d83eeb",
+  "independentReview": "/mnt/data/user/agent-state/the-traveler/persistence-catalogue-identity67-independent-review-20261010-v1/review.json",
+  "independentReviewSHA256": "780ee6fbed7228d395593254b4f97d0b8d6b99f37bce40d3ced6473ba8d525a6",
+  "note": "Separate closure receipt supersedes preparation-time pending source review without modifying frozen package pins.",
+  "nativeCompileExecuted": false,
+  "nativeRuntimeVerified": false,
+  "WindowsOperationsPerformed": false
+}

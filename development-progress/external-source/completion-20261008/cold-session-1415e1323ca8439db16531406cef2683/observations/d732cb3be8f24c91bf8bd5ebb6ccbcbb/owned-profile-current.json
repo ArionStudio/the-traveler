@@ -1,0 +1,102 @@
+{
+  "ancestorsVerified": true,
+  "attemptId": "1415e1323ca8439db16531406cef2683",
+  "clientElapsedMs": 979.3810399714857,
+  "complete": true,
+  "configInventoryVerified": true,
+  "criticalRuntimeVerified": true,
+  "directories": [
+    "gamesaves"
+  ],
+  "elapsedMs": 577.6628000000001,
+  "files": [
+    {
+      "bytes": 3432,
+      "path": "dx12user.settings",
+      "regular": true,
+      "reparsePoint": false,
+      "sha256": "6b1b5f67cb66fa02ea42d784f884c383c8b81cfe999727bd9019dd4aed1dbbc7"
+    },
+    {
+      "bytes": 7536,
+      "path": "editoruser.settings",
+      "regular": true,
+      "reparsePoint": false,
+      "sha256": "601352278bdc499d0d0fe3d2f7c426535b96059a07611148a3ab9e37878c4749"
+    },
+    {
+      "bytes": 7536,
+      "path": "editoruser.settings.bak",
+      "regular": true,
+      "reparsePoint": false,
+      "sha256": "601352278bdc499d0d0fe3d2f7c426535b96059a07611148a3ab9e37878c4749"
+    },
+    {
+      "bytes": 7407,
+      "path": "editoruser.settings.before-graphics-seed-20261008",
+      "regular": true,
+      "reparsePoint": false,
+      "sha256": "949d7bb6186b9cd37e0e21d4bf5757f34ad3a1d0733147f75daa55fd5c8e5b06"
+    },
+    {
+      "bytes": 7407,
+      "path": "editoruser.settings.before-rt-experiment-20261008",
+      "regular": true,
+      "reparsePoint": false,
+      "sha256": "949d7bb6186b9cd37e0e21d4bf5757f34ad3a1d0733147f75daa55fd5c8e5b06"
+    },
+    {
+      "bytes": 841212,
+      "path": "gamesaves/AutoSave_11eed1_7ea49800_4ee2eca.sav",
+      "regular": true,
+      "reparsePoint": false,
+      "sha256": "62f9da20b321bc738afe44ea48ad9a15db2a37fb618763ac1f5f1961e1ee952c"
+    },
+    {
+      "bytes": 110989,
+      "path": "input.settings",
+      "regular": true,
+      "reparsePoint": false,
+      "sha256": "65960ac3d3d110c4d9b028b8e6ed952c61d63e2c4d66463be299d6e2f535794d"
+    },
+    {
+      "bytes": 65,
+      "path": "profile.settings",
+      "regular": true,
+      "reparsePoint": false,
+      "sha256": "07f343f056af43fedd247a02b51bff1cd416a13105d7efde18c131d99d98cd61"
+    },
+    {
+      "bytes": 65,
+      "path": "profile.settings.bak",
+      "regular": true,
+      "reparsePoint": false,
+      "sha256": "07f343f056af43fedd247a02b51bff1cd416a13105d7efde18c131d99d98cd61"
+    },
+    {
+      "bytes": 3432,
+      "path": "user.settings",
+      "regular": true,
+      "reparsePoint": false,
+      "sha256": "6b1b5f67cb66fa02ea42d784f884c383c8b81cfe999727bd9019dd4aed1dbbc7"
+    }
+  ],
+  "freshNativeSettingsReadVerified": false,
+  "gameplayAuthorized": false,
+  "id": "cbc81ed3e2994d48a4c89927ae9a14d0",
+  "observedAtUtc": "2026-10-08T20:04:28.5536402Z",
+  "ok": true,
+  "operationId": "568ae3db125749a98cd6387147e5eaf9",
+  "process": {
+    "executable": "C:/WitcherMod/verification/desktop-runner-v1/runtime/568ae3db125749a98cd6387147e5eaf9/bin/x64_RedKit/editor.exe",
+    "executableSHA256": "422cebbcefde36375908cdd78d097a4672ef26f28494b2f1dc09b66b7a72aa46",
+    "pid": 13460,
+    "startedUtc": "2026-10-08T20:04:17.8228054Z"
+  },
+  "profileRoot": "C:/Users/user/Documents/TheTraveler-Verification-568ae3db125749a98cd6387147e5eaf9",
+  "projectProbeVerified": true,
+  "relaunchSpecSHA256": "c0f4749c38bd51d89da2db1326aa039844ea0f1059bff591383655dd85f5101e",
+  "saveTrialAuthorized": false,
+  "wholeRuntimeUnchangedVerified": false,
+  "workerPid": 17748
+}

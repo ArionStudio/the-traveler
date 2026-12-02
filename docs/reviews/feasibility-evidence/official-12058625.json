@@ -1,0 +1,50 @@
+{
+  "source": "https://cdprojektred.atlassian.net/wiki/rest/api/content/12058625?expand=body.storage,version",
+  "title": "Changelog",
+  "version": {
+    "by": {
+      "type": "known",
+      "accountId": "626f7e246a38370069dc9482",
+      "accountType": "atlassian",
+      "email": "",
+      "publicName": "Player",
+      "profilePicture": {
+        "path": "/wiki/aa-avatar/626f7e246a38370069dc9482",
+        "width": 48,
+        "height": 48,
+        "isDefault": false
+      },
+      "displayName": "Player",
+      "isExternalCollaborator": false,
+      "isGuest": false,
+      "locale": "en_GB",
+      "accountStatus": "active",
+      "_expandable": {
+        "operations": "",
+        "personalSpace": ""
+      },
+      "_links": {
+        "self": "https://cdprojektred.atlassian.net/wiki/rest/api/user?accountId=626f7e246a38370069dc9482"
+      }
+    },
+    "when": "2026-10-01T14:09:59.054Z",
+    "friendlyWhen": "Oct 01, 2026",
+    "message": "",
+    "number": 25,
+    "minorEdit": false,
+    "ncsStepVersion": "256",
+    "ncsStepVersionSource": "ncs-ack",
+    "confRev": "confluence$content$12058625.88",
+    "contentTypeModified": false,
+    "_expandable": {
+      "collaborators": "",
+      "content": "/rest/api/content/12058625"
+    },
+    "_links": {
+      "self": "https://cdprojektred.atlassian.net/wiki/rest/api/content/12058625/version/25"
+    }
+  },
+  "retrievedTextSha256": "31d5dac8876da3f2b14a7733d86b66c3a65dbc07df53faab6f9076aafcb217e3",
+  "fullTextStoredPrivately": true,
+  "checkedAtUtc": "2026-10-06T11:48:34.261007+00:00"
+}

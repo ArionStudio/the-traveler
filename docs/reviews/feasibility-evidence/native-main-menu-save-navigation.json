@@ -1,0 +1,67 @@
+{
+  "atUtc": "2026-10-06T14:55:40.303032+00:00",
+  "method": "Read-only static inspection of previously copied installed 5.00c script; no runtime or native calls executed.",
+  "source": {
+    "origin": "Installed game content/content0/scripts/game/gui/main_menu/ingameMenu.ws",
+    "sha256": "7ff28bec9cea34b55364160df7f2929dcee0aa2e7a5c7530cc77449405e50516"
+  },
+  "observations": [
+    {
+      "lines": "1464-1484",
+      "finding": "LoadLastSave ultimately calls global LoadLastGameInit; no run-specific target parameter in this path."
+    },
+    {
+      "lines": "3569-3627",
+      "finding": "OnLoadGameCalled delegates to LoadSave. LoadSave enumerates ListSavedGames, indexes by saveListIndex, performs CheckModdedSave and retains native confirmation behaviour."
+    },
+    {
+      "lines": "3716-3736",
+      "finding": "LoadSaveRequested forwards a specific SSavegameInfo to LoadGameInit; native controller-disconnect/input checks remain relevant."
+    },
+    {
+      "lines": "4433-4457",
+      "finding": "SendLoadData projects native slots, returns Back when none, and publishes ingamemenu.loadSlots. Scoped-filter empty state requires own handling, not fake no-game-saves state."
+    },
+    {
+      "lines": "4524-4537",
+      "finding": "Screenshot request indexes GetRecentListSG, a distinct enumeration from load path. Shared order not demonstrated."
+    },
+    {
+      "source": "SaveSlotListModule.as",
+      "lines": "508-554",
+      "finding": "Delete and Load/Save activation consume selected renderer data.saveType and data.tag. Planner filtering/notes must preserve payload/action ownership, not rebasing tag to local row offset."
+    },
+    {
+      "source": "SaveSlotListModule.as",
+      "lines": "593-615",
+      "finding": "Selection triggers screenshot/tooltip; recycled renderer behaviour and delayed tap-listener attachment are explicitly handled."
+    },
+    {
+      "source": "SaveSlotListModule.as",
+      "lines": "649-715",
+      "finding": "Delayed image request retains filename/tag and polls readiness; cancellation and current-request guards must remain correct after filtering or Back."
+    }
+  ],
+  "designConsequences": [
+    "Map stable checkpoint identity to each native enumeration separately; filtered row offset is never a load/screenshot identifier.",
+    "Refresh invalidates row/index mapping and queued previews; re-resolve before committing native load.",
+    "Missing or replaced checkpoint cannot silently fallback to newest/different branch save.",
+    "Retain native mod compatibility checks, cloud/native load affordances and unsaved-progress confirmation.",
+    "Global last-save action is not a verified per-run Continue action.",
+    "Async screenshot must match requested save and list generation; stale results ignored."
+  ],
+  "unverified": [
+    "Immutable native save identity and external registry correlation",
+    "Native row payload/index consistency across refresh/cloud updates",
+    "Supported custom filtering/new menu build and runtime"
+  ],
+  "nativeRuntimeTested": false,
+  "windowsFilesChanged": false,
+  "updatedAtUtc": "2026-10-06T15:05:22.562041+00:00",
+  "additionalSource": {
+    "origin": "Installed REDkit r4data/gameplay/gui_new/actionscript/red/game/witcher3/menus/mainmenu/SaveSlotListModule.as",
+    "sha256": "82f33bc7ffee13b1c18ef7a73dff5b2ec130d8a43148544a969484bf94b5491e",
+    "compiledAgainstCurrentGame": false
+  },
+  "acceptedProductBehaviour": "Run-scoped native Load Game list with branch selector/Show all; explicit player save selection, no automatic load."
+}

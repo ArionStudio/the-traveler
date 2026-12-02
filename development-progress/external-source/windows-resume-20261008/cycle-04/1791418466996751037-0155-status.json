@@ -1,0 +1,32 @@
+{
+  "foreground": 460362,
+  "windows": [
+    {
+      "hwnd": 460362,
+      "pid": 16264,
+      "startedUtc": "2026-10-08T00:12:30.0200156Z",
+      "title": "Welcome",
+      "enabled": true,
+      "minimized": false,
+      "rect": [
+        643,
+        1390,
+        1518,
+        2390
+      ]
+    }
+  ],
+  "id": "9cf389a8be2143978da9d1a5ff512bdb",
+  "ok": true,
+  "elapsedMs": 75.6807,
+  "workerPid": 16848,
+  "editorProcesses": [
+    {
+      "pid": 16264,
+      "startedUtc": "2026-10-08T00:12:30.0200156Z",
+      "session": 1
+    }
+  ],
+  "session": 1,
+  "clientElapsedMs": 421.5153430122882
+}

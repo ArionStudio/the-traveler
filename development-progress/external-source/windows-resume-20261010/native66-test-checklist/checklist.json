@@ -1,0 +1,155 @@
+{
+  "schemaVersion": 1,
+  "kind": "short_native66_acceptance_sequence_not_executed",
+  "ledgerPath": "/home/user/projects/private/the-traveler/docs/reviews/accepted-requirements-status.json",
+  "ledgerSHA256": "75123c6f2362d3496364e34d568e3b491ccf9104aa1d742dcb800aa2bc3bba78",
+  "requirementCount": 68,
+  "package": "combined66-native-fix-20261010-v5 + reviewed planned-choice v3 SWFs/DB",
+  "gate": "Begin only after exact native compile/import/install and protected-file checks succeed. Timed-out forensic imports are not deployment evidence. Root owns all Windows actions.",
+  "tokens": "SESSION is the currently owned test-begin token; NEXT is a fresh strictly increasing request token. Never replay an uncertain command.",
+  "readCommands": [
+    "traveler_test_status(NEXT)",
+    "traveler_checkpoint_probe(SESSION, NEXT)",
+    "traveler_checkpoint_snapshot(SESSION, NEXT)"
+  ],
+  "snapshotRunner": "mod-development/verification/checkpoint-snapshot-v4/run-snapshot.py: export_checkpoint(life, proof, SESSION, NEXT)",
+  "offlineCompare": "python3 mod-development/verification/checkpoint-snapshot-v4/compare-snapshots.py compare --before BEFORE.snapshot.json --after AFTER.snapshot.json --output NEW-comparison.json",
+  "steps": [
+    {
+      "id": "baseline-and-input",
+      "requirements": [
+        "primaryInput",
+        "inputParity",
+        "nativeQuestTracking",
+        "markerTextSelection"
+      ],
+      "actions": [
+        "Use the existing owned native test lifecycle; record current save identity, tracked quest and ordered selected stops. Open native Map, then click the visible Planner entry.",
+        "Arrow/D-pad Up/Down selects rows; Enter/A opens detail. Left/Right enters the action row; Up/Down changes action; Enter/A activates. Esc/B returns. Release each key before the next press.",
+        "Repeated-click a marker number/text, then verify a real editable note still accepts text. Check F/L2 and G/right-trigger continue their stock map actions in the current controller layout."
+      ],
+      "expect": [
+        "No accidental route membership, quest tracking or text drag/select changes.",
+        "Detail Back restores selection and focus; no key-release fall-through closes an extra screen."
+      ],
+      "evidence": "Before/after screenshot and tracked quest/selection comparison."
+    },
+    {
+      "id": "quest-focus-and-twelve-preferences",
+      "requirements": [
+        "questFocus",
+        "routingSettingsScope",
+        "settingsOrganization",
+        "manualRecalculation"
+      ],
+      "actions": [
+        "Open the visible Run settings action. Enter the first module; its field order is respectLevels, levelMargin, informationScope, includeRevealedLocations, manualOrdering, preserveDestination, questFocusMode.",
+        "Select Quest focus; Left/Right or Enter/A changes Fit nearby activities (0) / Keep mission stages together (1). Back without Apply once; reopen and confirm original value.",
+        "Repeat, explicitly activate Apply, reopen and confirm the new mode. Capture checkpoint snapshot A, then restore the intended test mode and capture B if needed."
+      ],
+      "expect": [
+        "Cancel leaves the checkpoint unchanged; successful Apply increments its revision and stores the twelfth field questFocusMode.",
+        "Other eleven preferences and manual/completed stop order remain unchanged.",
+        "Mode help explains verified ordering limits. Native sequence producer is unavailable; do not claim verified mission-chain optimization from this run."
+      ],
+      "evidence": "Snapshot-v4 parsed preferences and actual localized UI labels."
+    },
+    {
+      "id": "planned-choices-unavailable",
+      "requirements": [
+        "conditionalChoiceRouting",
+        "consequenceDisclosure",
+        "spoilerProtection"
+      ],
+      "actions": [
+        "Open the visible Planned choices action. Use Esc/B to return; repeat via controller action focus.",
+        "Change selection or close/reopen Map while the pane reads its state."
+      ],
+      "expect": [
+        "Verified choice options are unavailable; zero fabricated decisions/options and no Apply/Clear/Story choices offered.",
+        "No route membership, actual facts, quest history or tracking mutation. Back restores the originating detail/focus.",
+        "Snapshot schema2 has plannedChoiceIntents=[] for this fresh production mapping state."
+      ],
+      "unavailable": "Positive planning, conflict and actual-choice precedence use synthetic source fixtures only until a reviewed native mapping exists."
+    },
+    {
+      "id": "revealed-acquisition",
+      "requirements": [
+        "nativeCurrentObjectives",
+        "manualRouteMembership",
+        "automaticRerouting"
+      ],
+      "actions": [
+        "After loading an owned save, open Planner once: already revealed objectives are the baseline and must not appear as newly acquired.",
+        "Conditional on an owned gameplay fixture: end the temporary pause through the existing lifecycle, reveal one real active objective through ordinary gameplay, then reacquire the test lifecycle and open Map.",
+        "Activate Review new objectives. Inspect insertion position, cancel once, then use the existing explicit insertion confirmation if this test save is disposable. Reload the pre-event owned save afterward."
+      ],
+      "expect": [
+        "One review notice for the newly revealed active identity, no silent append or reorder.",
+        "Cancellation preserves membership; confirmation adds only the selected objective.",
+        "Reload rebuilds baseline and retires previous pending acquisition."
+      ],
+      "unavailable": "Skip the positive event case if no safe real gameplay fixture is available; do not inject facts or activate a quest through probes."
+    },
+    {
+      "id": "citation-and-qr",
+      "requirements": [
+        "sourceCitationInterface",
+        "selectedStepDetails",
+        "localizationScope"
+      ],
+      "actions": [
+        "On an owned save where On Death's Bed is already revealed, open its selected objective detail and activate Source. Do not reveal the quest just for this check.",
+        "Read title, HTTPS URL, community-wiki kind and source-conflict/partial verification text; inspect the QR beside the wrapped detail.",
+        "Scan the displayed QR with a decoder/phone if available, then Back and reopen an unrelated quest detail."
+      ],
+      "expect": [
+        "Exact URL https://witcher.fandom.com/wiki/On_Death%27s_Bed; no browser opens merely by selecting Source.",
+        "QR quiet zone and URL are visible without overlap; decoded bytes equal the exact URL.",
+        "Back restores originating detail/scroll/focus and ordinary text width. Unrelated/hidden/stale details show neither that citation nor its QR."
+      ],
+      "unavailable": "A screenshot alone proves display, not successful phone decoding; no suitable revealed subject means this native case remains pending."
+    },
+    {
+      "id": "native-save-menu",
+      "requirements": [
+        "nativeSaveMenu",
+        "namedRunSaveLibrary",
+        "saveOrganization",
+        "unassignedSaves"
+      ],
+      "actions": [
+        "Open stock Save/Load menu in the owned test profile. F/L1 enters filters; Up/Down selects one of four sidebar rows; Left/Right or E/A changes its value.",
+        "Use PgUp/PgDn or R1/R2 to scroll sidebar notes. Esc/B returns focus to the native list. C/L2 must pass through to the native cloud action.",
+        "Choose a filter with no matching row if available, then change selection/filter while a screenshot is pending. Open a native confirmation popup and cancel it."
+      ],
+      "expect": [
+        "Sidebar matches native row identity/group/type/note; no overlap with stock list or tooltip.",
+        "Empty selection has no stale screenshot and cannot fall back to loading/deleting another slot.",
+        "Native popup retains input priority; sidebar neither steals cloud controls nor bypasses native load checks."
+      ],
+      "unavailable": "Immutable save-byte identity, verified newest-first chronology and before-decision previews remain outside the implemented slice."
+    },
+    {
+      "id": "save-reload-snapshot",
+      "requirements": [
+        "routingSettingsScope",
+        "namedRunSaveLibrary",
+        "conditionalChoiceRouting"
+      ],
+      "actions": [
+        "Using the existing owned save/restore workflow, snapshot immediately before the explicit save and again after loading that exact created save. Keep run/branch, note, membership and selected quest recorded.",
+        "Then cold-restart and load the same owned save; capture another snapshot using a newly acquired session token.",
+        "If a verified owned legacy11-preference save is available, repeat its read separately; do not silently equate its legacy receipt with a new12-field save."
+      ],
+      "expect": [
+        "Parsed saved content preserves all12 preferences, manual order, metadata and empty planned-choice intent tail; loadSerial changes on reload.",
+        "Use union-key comparison so missing legacy intent/focus fields remain explicit differences.",
+        "Only a successful native save + exact file selection + cold reload establishes persistence; in-memory snapshot equality alone does not."
+      ],
+      "evidence": "Owned save identity/file hashes, native save/load receipts and before/after snapshot-v4 comparison."
+    }
+  ],
+  "completionLimit": "Each passed case proves only this implemented slice. None establishes all68 requirements complete.",
+  "WindowsOperationsPerformed": false
+}

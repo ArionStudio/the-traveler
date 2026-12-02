@@ -1,0 +1,34 @@
+{
+  "schemaVersion": 1,
+  "linuxPreparedOnly": true,
+  "windowsCallsPerformed": false,
+  "helperSHA256": "446700d850e41b99e407155fb533639e1b0499e9789f7858ef76ff0cfbbb787d",
+  "validatorSHA256": "e46ab2172d9494b28918013139e83d2d1c34dbca30b5eec46b5a29f710465975",
+  "successfulAdapterManifestSHA256": "0f55d5c85b9d585d2d80826ae25299f94faba5cc8e113ac1dcffd1c4ba9eb724",
+  "lifecycle": "/mnt/data/user/agent-state/the-traveler/windows-resume-20261010/cold67-intel-7b8794aee225465d984cfc1eb3d4b97d/lifecycle",
+  "runtimeDiff": "Only LIFECYCLE path changed; operation, source save root, validator and authority checks unchanged.",
+  "tests": {
+    "freezeCases": 12,
+    "actualV12CreatedAttachmentCases": 3,
+    "remoteNativeCalls": false
+  },
+  "createdSaveAttachment": {
+    "compatible": true,
+    "checks": "CreatedSaveLifecycle uses fixture_loaded and preserves schema2 attachment; _relaunch_attachment validates required subset, accepting the extra createdSaveLoadSHA256 session field; ColdIsolatedPersistenceDriver compares complete stored/in-memory session digests. Existing created context reader rejects changed context bytes.",
+    "limits": "Fixture exercises actual v12 authority and context-reader bodies with fake OS boundaries. It does not prove native load/save, and helper does not add a new created-context validation path."
+  },
+  "load": "import importlib.util\nspec=importlib.util.spec_from_file_location('freeze67', '/mnt/data/user/agent-state/the-traveler/windows-resume-20261010/freeze-save-evidence-v2/freeze.py')\nfreeze67=importlib.util.module_from_spec(spec);spec.loader.exec_module(freeze67)",
+  "afterArmBeforeSave": "before_path=freeze67.freeze_before_save(broker,directory/'state-before-save.json')",
+  "afterAcceptedSaveBeforeLoad": "archive_id=uuid.uuid4().hex\nfrozen=freeze67.freeze_after_save(life,broker,save_result,before_save_path=before_path,output_dir=directory/('successful-save-'+archive_id),archive_id=archive_id,timeout=120)",
+  "renewal": "If supported protection renewal occurs before Save, retain the prior snapshot and freeze a fresh before_save_path after renewal, before any Save reservation.",
+  "failure": "Fresh output UUID required. No input/retry is dispatched. Preserve failed attempt residue.",
+  "files": {
+    "test-created-attachment.py": "a501ad729b03043586498ed33c785d8ceeb1aafcfbd97024940166fbb2afce3d",
+    "test-freeze.py": "d661f8504446b08ed8ae681b6ca5fc8dc47564be322138c7b4456faa5d746b84",
+    "test-freeze-results.txt": "d994924126e80cb7e6e16756f8f80bae764673b8119769093c01b3155409feeb",
+    "validate-archive.py": "e46ab2172d9494b28918013139e83d2d1c34dbca30b5eec46b5a29f710465975",
+    "freeze.py": "446700d850e41b99e407155fb533639e1b0499e9789f7858ef76ff0cfbbb787d",
+    "change.diff": "3e13695f25a806a386213677c2ac4726b05968d9427d221dd55d1fcd29e799d3",
+    "test-created-attachment-results.txt": "b42f6bc4168a9bfed49972b3f60fd35e1d9b8a1ee1b71f86fef7122e76568ce1"
+  }
+}

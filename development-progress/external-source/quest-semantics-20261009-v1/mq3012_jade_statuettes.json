@@ -1,0 +1,617 @@
+{
+  "schemaVersion": 1,
+  "kind": "authored_quest_condition_slice",
+  "source": {
+    "relative": "quests/minor_quests/novigrad/mq3012_jade_statuettes.w2phase",
+    "sha256": "729039822f7a222a77ed9637267effe8433a7bcf0023845d54f99bd5281af586",
+    "bytes": 97462,
+    "version": 162,
+    "exports": 920,
+    "CRCChecked": true,
+    "sourceMatchesCurrentGameRuntime": false
+  },
+  "guard": {
+    "index": 20,
+    "nativeClass": "CQuestPauseConditionBlock",
+    "mode": "wait",
+    "expression": {
+      "index": 826,
+      "nativeClass": "CQuestLogicOperationCondition",
+      "semanticComplete": false,
+      "kind": "or",
+      "nativeOperation": "LO_Or",
+      "children": [
+        {
+          "index": 827,
+          "nativeClass": "CQuestJournalStatusCondition",
+          "semanticComplete": false,
+          "kind": "journal_status",
+          "journalPath": [
+            {
+              "index": 828,
+              "guid": "e6b51388445d2e00c0d3348f07557648",
+              "resource": "gameplay\\journal\\quests\\questact3.journal"
+            },
+            {
+              "index": 829,
+              "guid": "3ffaca7e489a30a5824e488721a507de",
+              "resource": "gameplay\\journal\\quests\\q210preparations.journal"
+            },
+            {
+              "index": 830,
+              "guid": "cd7921794cd6244ad74565866157e310",
+              "resource": null
+            },
+            {
+              "index": 831,
+              "guid": "6adaf3fa4d1227fd25b50093b550c9c4",
+              "resource": null
+            }
+          ],
+          "expectedStatus": "JS_Active",
+          "inverted": null,
+          "missingNativeDefaults": [
+            "inverted"
+          ],
+          "schemaSource": "https://github.com/WolvenKit/WolvenKit-7/blob/c3c1c2028177de37c97a2706412b499a5c04cbf4/WolvenKit.CR2W/Types/W3/RTTIConvert/CQuestJournalStatusCondition.cs"
+        },
+        {
+          "index": 832,
+          "nativeClass": "CQuestJournalStatusCondition",
+          "semanticComplete": false,
+          "kind": "journal_status",
+          "journalPath": [
+            {
+              "index": 828,
+              "guid": "e6b51388445d2e00c0d3348f07557648",
+              "resource": "gameplay\\journal\\quests\\questact3.journal"
+            },
+            {
+              "index": 829,
+              "guid": "3ffaca7e489a30a5824e488721a507de",
+              "resource": "gameplay\\journal\\quests\\q210preparations.journal"
+            },
+            {
+              "index": 830,
+              "guid": "cd7921794cd6244ad74565866157e310",
+              "resource": null
+            },
+            {
+              "index": 831,
+              "guid": "6adaf3fa4d1227fd25b50093b550c9c4",
+              "resource": null
+            }
+          ],
+          "expectedStatus": "JS_Success",
+          "inverted": null,
+          "missingNativeDefaults": [
+            "inverted"
+          ],
+          "schemaSource": "https://github.com/WolvenKit/WolvenKit-7/blob/c3c1c2028177de37c97a2706412b499a5c04cbf4/WolvenKit.CR2W/Types/W3/RTTIConvert/CQuestJournalStatusCondition.cs"
+        }
+      ],
+      "schemaSource": "https://github.com/WolvenKit/WolvenKit-7/blob/c3c1c2028177de37c97a2706412b499a5c04cbf4/WolvenKit.CR2W/Types/W3/RTTIConvert/CQuestLogicOperationCondition.cs"
+    },
+    "semanticComplete": false
+  },
+  "phaseScope": [
+    {
+      "graph": 2,
+      "owner": 1,
+      "ownerClass": "CQuestPhase",
+      "ownerGuid": null,
+      "ownerName": null
+    }
+  ],
+  "activationPaths": [
+    {
+      "phaseInput": 28,
+      "edges": [
+        {
+          "source": 28,
+          "destination": 24,
+          "sourceSocket": 29,
+          "destinationSocket": 26,
+          "sourceName": " ",
+          "destinationName": "In",
+          "sourceSocketClass": "CQuestGraphSocket",
+          "destinationSocketClass": "CQuestGraphSocket",
+          "ordinaryFlowCandidate": true,
+          "outputDirectionExplicit": true,
+          "inputDirectionExplicit": false,
+          "serializedAliases": [
+            27,
+            823
+          ]
+        },
+        {
+          "source": 24,
+          "destination": 20,
+          "sourceSocket": 25,
+          "destinationSocket": 22,
+          "sourceName": "Out",
+          "destinationName": "In",
+          "sourceSocketClass": "CQuestGraphSocket",
+          "destinationSocketClass": "CQuestGraphSocket",
+          "ordinaryFlowCandidate": true,
+          "outputDirectionExplicit": true,
+          "inputDirectionExplicit": false,
+          "serializedAliases": [
+            23,
+            824
+          ]
+        }
+      ],
+      "barriers": [
+        {
+          "index": 24,
+          "reason": "deletion_marker_patch_semantics_unknown"
+        }
+      ],
+      "staticPathVerified": true,
+      "currentPhaseActivationVerified": false
+    }
+  ],
+  "authoredFailurePaths": [
+    {
+      "setter": 6,
+      "journalPath": [
+        {
+          "index": 915,
+          "guid": "e3afe56748c1b5cec4e5cda9847a9ca9",
+          "resource": "gameplay\\journal\\quests\\minorquests.journal"
+        },
+        {
+          "index": 916,
+          "guid": "6f0d2fff481e93d1cbfec0bc57e0ee02",
+          "resource": "gameplay\\journal\\quests\\mq3012noblestatuette.journal"
+        },
+        {
+          "index": 917,
+          "guid": "8410b44c4e20c6df397f0f96758c2406",
+          "resource": null
+        },
+        {
+          "index": 918,
+          "guid": "41f54eb1422008f9ca2ab7a897d81617",
+          "resource": null
+        }
+      ],
+      "authoredInput": "Failure",
+      "branchClauses": [
+        {
+          "output": "True",
+          "predicate": {
+            "index": 12,
+            "nativeClass": "CQuestConditionBlock",
+            "mode": "branch",
+            "expression": {
+              "index": 913,
+              "nativeClass": "CQuestFactsDBCondition",
+              "semanticComplete": false,
+              "kind": "unknown",
+              "reason": "unsupported_condition_semantics",
+              "authoredProperties": {
+                "factId": "mq3012_noble_statuette",
+                "queryFact": "QF_DoesExist",
+                "value": 1
+              }
+            },
+            "semanticComplete": false
+          }
+        }
+      ],
+      "opaqueSteps": [],
+      "edges": [
+        {
+          "source": 20,
+          "destination": 16,
+          "sourceSocket": 21,
+          "destinationSocket": 18,
+          "sourceName": null,
+          "destinationName": "In",
+          "sourceSocketClass": "CQuestGraphSocket",
+          "destinationSocketClass": "CQuestGraphSocket",
+          "ordinaryFlowCandidate": true,
+          "outputDirectionExplicit": true,
+          "inputDirectionExplicit": false,
+          "serializedAliases": [
+            19,
+            833
+          ]
+        },
+        {
+          "source": 16,
+          "destination": 12,
+          "sourceSocket": 17,
+          "destinationSocket": 14,
+          "sourceName": "Out",
+          "destinationName": "In",
+          "sourceSocketClass": "CQuestGraphSocket",
+          "destinationSocketClass": "CQuestGraphSocket",
+          "ordinaryFlowCandidate": true,
+          "outputDirectionExplicit": true,
+          "inputDirectionExplicit": false,
+          "serializedAliases": [
+            15,
+            834
+          ]
+        },
+        {
+          "source": 12,
+          "destination": 6,
+          "sourceSocket": 13,
+          "destinationSocket": 10,
+          "sourceName": "True",
+          "destinationName": "Failure",
+          "sourceSocketClass": "CQuestGraphSocket",
+          "destinationSocketClass": "CQuestGraphSocket",
+          "ordinaryFlowCandidate": true,
+          "outputDirectionExplicit": true,
+          "inputDirectionExplicit": false,
+          "serializedAliases": [
+            11,
+            914
+          ]
+        }
+      ],
+      "currentOutcomeVerified": false,
+      "preActionWarningVerified": false
+    },
+    {
+      "setter": 841,
+      "journalPath": [
+        {
+          "index": 906,
+          "guid": "e3afe56748c1b5cec4e5cda9847a9ca9",
+          "resource": "gameplay\\journal\\quests\\minorquests.journal"
+        },
+        {
+          "index": 907,
+          "guid": "dd3cf855448b37b248e1c9bf0e94a5ad",
+          "resource": "gameplay\\journal\\quests\\mq3012warriorstatuette.journal"
+        },
+        {
+          "index": 908,
+          "guid": "ceb14f2044bc8200599c4383e2107633",
+          "resource": null
+        },
+        {
+          "index": 909,
+          "guid": "cf7fb20244f77d5176ac529cac99146a",
+          "resource": null
+        }
+      ],
+      "authoredInput": "Failure",
+      "branchClauses": [
+        {
+          "output": "False",
+          "predicate": {
+            "index": 12,
+            "nativeClass": "CQuestConditionBlock",
+            "mode": "branch",
+            "expression": {
+              "index": 913,
+              "nativeClass": "CQuestFactsDBCondition",
+              "semanticComplete": false,
+              "kind": "unknown",
+              "reason": "unsupported_condition_semantics",
+              "authoredProperties": {
+                "factId": "mq3012_noble_statuette",
+                "queryFact": "QF_DoesExist",
+                "value": 1
+              }
+            },
+            "semanticComplete": false
+          }
+        },
+        {
+          "output": "True",
+          "predicate": {
+            "index": 837,
+            "nativeClass": "CQuestConditionBlock",
+            "mode": "branch",
+            "expression": {
+              "index": 911,
+              "nativeClass": "CQuestFactsDBCondition",
+              "semanticComplete": false,
+              "kind": "unknown",
+              "reason": "unsupported_condition_semantics",
+              "authoredProperties": {
+                "factId": "mq3012_soldier_statuette",
+                "queryFact": "QF_DoesExist",
+                "value": 1
+              }
+            },
+            "semanticComplete": false
+          }
+        }
+      ],
+      "opaqueSteps": [],
+      "edges": [
+        {
+          "source": 20,
+          "destination": 16,
+          "sourceSocket": 21,
+          "destinationSocket": 18,
+          "sourceName": null,
+          "destinationName": "In",
+          "sourceSocketClass": "CQuestGraphSocket",
+          "destinationSocketClass": "CQuestGraphSocket",
+          "ordinaryFlowCandidate": true,
+          "outputDirectionExplicit": true,
+          "inputDirectionExplicit": false,
+          "serializedAliases": [
+            19,
+            833
+          ]
+        },
+        {
+          "source": 16,
+          "destination": 12,
+          "sourceSocket": 17,
+          "destinationSocket": 14,
+          "sourceName": "Out",
+          "destinationName": "In",
+          "sourceSocketClass": "CQuestGraphSocket",
+          "destinationSocketClass": "CQuestGraphSocket",
+          "ordinaryFlowCandidate": true,
+          "outputDirectionExplicit": true,
+          "inputDirectionExplicit": false,
+          "serializedAliases": [
+            15,
+            834
+          ]
+        },
+        {
+          "source": 12,
+          "destination": 837,
+          "sourceSocket": 835,
+          "destinationSocket": 838,
+          "sourceName": "False",
+          "destinationName": "In",
+          "sourceSocketClass": "CQuestGraphSocket",
+          "destinationSocketClass": "CQuestGraphSocket",
+          "ordinaryFlowCandidate": true,
+          "outputDirectionExplicit": true,
+          "inputDirectionExplicit": false,
+          "serializedAliases": [
+            836,
+            912
+          ]
+        },
+        {
+          "source": 837,
+          "destination": 841,
+          "sourceSocket": 839,
+          "destinationSocket": 842,
+          "sourceName": "True",
+          "destinationName": "Failure",
+          "sourceSocketClass": "CQuestGraphSocket",
+          "destinationSocketClass": "CQuestGraphSocket",
+          "ordinaryFlowCandidate": true,
+          "outputDirectionExplicit": true,
+          "inputDirectionExplicit": false,
+          "serializedAliases": [
+            840,
+            910
+          ]
+        }
+      ],
+      "currentOutcomeVerified": false,
+      "preActionWarningVerified": false
+    },
+    {
+      "setter": 874,
+      "journalPath": [
+        {
+          "index": 892,
+          "guid": "e3afe56748c1b5cec4e5cda9847a9ca9",
+          "resource": "gameplay\\journal\\quests\\minorquests.journal"
+        },
+        {
+          "index": 893,
+          "guid": "dd3cf855448b37b248e1c9bf0e94a5ad",
+          "resource": "gameplay\\journal\\quests\\mq3012warriorstatuette.journal"
+        },
+        {
+          "index": 894,
+          "guid": "ceb14f2044bc8200599c4383e2107633",
+          "resource": null
+        },
+        {
+          "index": 895,
+          "guid": "cf7fb20244f77d5176ac529cac99146a",
+          "resource": null
+        }
+      ],
+      "authoredInput": "Failure",
+      "branchClauses": [
+        {
+          "output": "True",
+          "predicate": {
+            "index": 12,
+            "nativeClass": "CQuestConditionBlock",
+            "mode": "branch",
+            "expression": {
+              "index": 913,
+              "nativeClass": "CQuestFactsDBCondition",
+              "semanticComplete": false,
+              "kind": "unknown",
+              "reason": "unsupported_condition_semantics",
+              "authoredProperties": {
+                "factId": "mq3012_noble_statuette",
+                "queryFact": "QF_DoesExist",
+                "value": 1
+              }
+            },
+            "semanticComplete": false
+          }
+        },
+        {
+          "output": "True",
+          "predicate": {
+            "index": 860,
+            "nativeClass": "CQuestConditionBlock",
+            "mode": "branch",
+            "expression": {
+              "index": 897,
+              "nativeClass": "CQuestFactsDBCondition",
+              "semanticComplete": false,
+              "kind": "unknown",
+              "reason": "unsupported_condition_semantics",
+              "authoredProperties": {
+                "factId": "mq3012_soldier_statuette",
+                "queryFact": "QF_DoesExist",
+                "value": 1
+              }
+            },
+            "semanticComplete": false
+          }
+        }
+      ],
+      "opaqueSteps": [
+        {
+          "index": 3,
+          "reason": "opaque_execution_step"
+        },
+        {
+          "index": 864,
+          "reason": "opaque_execution_step"
+        }
+      ],
+      "edges": [
+        {
+          "source": 20,
+          "destination": 16,
+          "sourceSocket": 21,
+          "destinationSocket": 18,
+          "sourceName": null,
+          "destinationName": "In",
+          "sourceSocketClass": "CQuestGraphSocket",
+          "destinationSocketClass": "CQuestGraphSocket",
+          "ordinaryFlowCandidate": true,
+          "outputDirectionExplicit": true,
+          "inputDirectionExplicit": false,
+          "serializedAliases": [
+            19,
+            833
+          ]
+        },
+        {
+          "source": 16,
+          "destination": 12,
+          "sourceSocket": 17,
+          "destinationSocket": 14,
+          "sourceName": "Out",
+          "destinationName": "In",
+          "sourceSocketClass": "CQuestGraphSocket",
+          "destinationSocketClass": "CQuestGraphSocket",
+          "ordinaryFlowCandidate": true,
+          "outputDirectionExplicit": true,
+          "inputDirectionExplicit": false,
+          "serializedAliases": [
+            15,
+            834
+          ]
+        },
+        {
+          "source": 12,
+          "destination": 6,
+          "sourceSocket": 13,
+          "destinationSocket": 10,
+          "sourceName": "True",
+          "destinationName": "Failure",
+          "sourceSocketClass": "CQuestGraphSocket",
+          "destinationSocketClass": "CQuestGraphSocket",
+          "ordinaryFlowCandidate": true,
+          "outputDirectionExplicit": true,
+          "inputDirectionExplicit": false,
+          "serializedAliases": [
+            11,
+            914
+          ]
+        },
+        {
+          "source": 6,
+          "destination": 3,
+          "sourceSocket": 7,
+          "destinationSocket": 4,
+          "sourceName": "Out",
+          "destinationName": "In",
+          "sourceSocketClass": "CQuestGraphSocket",
+          "destinationSocketClass": "CQuestGraphSocket",
+          "ordinaryFlowCandidate": true,
+          "outputDirectionExplicit": true,
+          "inputDirectionExplicit": false,
+          "serializedAliases": [
+            5,
+            919
+          ]
+        },
+        {
+          "source": 3,
+          "destination": 864,
+          "sourceSocket": 868,
+          "destinationSocket": 866,
+          "sourceName": "Out",
+          "destinationName": "In",
+          "sourceSocketClass": "CQuestGraphSocket",
+          "destinationSocketClass": "CQuestGraphSocket",
+          "ordinaryFlowCandidate": true,
+          "outputDirectionExplicit": true,
+          "inputDirectionExplicit": false,
+          "serializedAliases": [
+            867,
+            869
+          ]
+        },
+        {
+          "source": 864,
+          "destination": 860,
+          "sourceSocket": 865,
+          "destinationSocket": 862,
+          "sourceName": "Out",
+          "destinationName": "In",
+          "sourceSocketClass": "CQuestGraphSocket",
+          "destinationSocketClass": "CQuestGraphSocket",
+          "ordinaryFlowCandidate": true,
+          "outputDirectionExplicit": true,
+          "inputDirectionExplicit": false,
+          "serializedAliases": [
+            863,
+            871
+          ]
+        },
+        {
+          "source": 860,
+          "destination": 874,
+          "sourceSocket": 872,
+          "destinationSocket": 875,
+          "sourceName": "True",
+          "destinationName": "Failure",
+          "sourceSocketClass": "CQuestGraphSocket",
+          "destinationSocketClass": "CQuestGraphSocket",
+          "ordinaryFlowCandidate": true,
+          "outputDirectionExplicit": true,
+          "inputDirectionExplicit": false,
+          "serializedAliases": [
+            873,
+            896
+          ]
+        }
+      ],
+      "currentOutcomeVerified": false,
+      "preActionWarningVerified": false
+    }
+  ],
+  "semanticsReference": "https://cdprojektred.atlassian.net/wiki/spaces/W3REDkit/pages/1189412865",
+  "activationCoverage": "partial_authored_paths",
+  "currentPhaseActivationVerified": false,
+  "nativeDefaultsInferred": false,
+  "mandatoryPrerequisites": [],
+  "certifiedCutoffRules": [],
+  "actualDecisionOutcomeRules": [],
+  "runtimeVerified": false,
+  "storyStateWritten": false
+}

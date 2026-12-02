@@ -1,0 +1,45 @@
+{
+  "command": "powershell.exe -NoProfile -NonInteractive -ExecutionPolicy Bypass -File C:/WitcherMod/verification/combined70-region-visits-2d3dd0bb16864f5889356e9d5db98627/compile.ps1",
+  "preparation": {
+    "schemaVersion": 1,
+    "operation": "combined70-region-visits-2d3dd0bb16864f5889356e9d5db98627",
+    "windowsRoot": "C:/WitcherMod/verification/combined70-region-visits-2d3dd0bb16864f5889356e9d5db98627",
+    "base": "/mnt/data/user/agent-state/the-traveler/completion-20261011/native69-next-window20-v1",
+    "mapBase": "/mnt/data/user/agent-state/the-traveler/completion-20261011/map-next-window20-v1",
+    "candidateVersion": 70,
+    "sourceCount": 68,
+    "sourceManifestSHA256": "a5b1fadb233d2e6a8612d887db06b4a418e117ec9c5bb789fd15d2748cf96651",
+    "runnerSHA256": "e7b7ce7e1c8c41cc45c15e509cc59ef278a1e6c9e0e57d61de82e64b662dc3fa",
+    "compileScriptSHA256": "11c0408b37f0fbd750dd243d3e394cb3230980b0356179a8591830de4ecefd5d",
+    "wccPath": "C:/WitcherMod/verification/g0-isolated/toolkit/bin/x64_RedKit/wcc_lite.exe",
+    "wccSHA256": "37ac28519adc8bc234653fcf973ba76935096aea50003b0f3a03af4007788f7d",
+    "changedSource": [
+      "planner_deferred_checkpoint.ws",
+      "planner_deferral_bridge.ws",
+      "planner_region_visits.ws",
+      "planner_ground_selected_origin.ws",
+      "planner_ground_successor.ws",
+      "planner_ground_lookahead.ws"
+    ],
+    "preservedSourceFiles": 62,
+    "changedMapMethods": [
+      "cfActions",
+      "cfActivate",
+      "dfApply",
+      "dfDrawControls",
+      "dfEnsureControls",
+      "dfGuide",
+      "dfInfo",
+      "dfReceive",
+      "dfRecord",
+      "dfReset",
+      "ndDrawDetails",
+      "wmDraw"
+    ],
+    "addedMapMethods": [
+      "dfRegionClick"
+    ],
+    "nativeExecuted": false
+  },
+  "desktopInput": false
+}

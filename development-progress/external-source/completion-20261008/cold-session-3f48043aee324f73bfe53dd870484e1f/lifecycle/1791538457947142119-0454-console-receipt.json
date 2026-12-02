@@ -1,0 +1,33 @@
+{
+  "receipt": {
+    "ready_schema": "2",
+    "source_token": "test-session-close-guard-v3",
+    "request_token": "105003",
+    "operation": "prepare_close",
+    "error": "0",
+    "game": "true",
+    "player": "true",
+    "world": "true",
+    "ready": "true",
+    "lock_owned": "true",
+    "lock_handle": "3",
+    "saves_locked": "true",
+    "world_path": "levels\\novigrad\\novigrad.w2w",
+    "alive": "true",
+    "player_state": "Exploration",
+    "load_status": "LOAD_NotInitialized",
+    "loading": "false",
+    "fading": "false",
+    "blackscreen": "false",
+    "blackscreen_requested": "false",
+    "game_paused": "true",
+    "game_time_paused": "true",
+    "pause_owned": "true",
+    "pause_active": "true",
+    "closing_schema": "1",
+    "close_prepared": "true"
+  },
+  "readyVerified": false,
+  "closeProtectedVerified": true,
+  "smokeVerified": false
+}

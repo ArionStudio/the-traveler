@@ -1,0 +1,210 @@
+{
+  "schemaVersion": 1,
+  "scope": "accepted native directory-enumeration snapshots, matching image/map lookup and bounded callback handle path",
+  "dumpSHA256": "e076b8f8319a88a7f1f40d49b5b06f6b5aacc70e3334b872e811606dbf167cf5",
+  "captureReceiptSHA256": "db4e32c401c618197790f78697f0bdd5d4b0548b14d80e7047b025da56df300b",
+  "captureObservedUtc": "2026-10-08T21:55:48.3971303Z",
+  "process": {
+    "startUtc": "2026-10-08T21:50:02.1249560Z",
+    "pid": 5176,
+    "executable": "C:\\WitcherMod\\verification\\desktop-runner-v1\\runtime\\568ae3db125749a98cd6387147e5eaf9\\bin\\x64_RedKit\\editor.exe"
+  },
+  "mainThread": {
+    "threadId": 24812,
+    "createTime": 134359698021249587,
+    "rip": "0x7ff938e23754",
+    "rva": "0x163754",
+    "api": "ntdll!NtQueryDirectoryFileEx+0x14",
+    "systemCallId": "0x14d",
+    "directoryHandleAtCapture": "0xb70"
+  },
+  "matchingImages": [
+    {
+      "name": "ntdll.dll",
+      "sha256": "a74f7482085eab125ccc09152ab7e0b5994bcb13e1a7b29880bdbb24179ecb8b",
+      "timeDateStamp": 1809777610,
+      "sizeOfImage": 2519040,
+      "dumpTimestampAndImageSizeMatch": true
+    },
+    {
+      "name": "KernelBase.dll",
+      "sha256": "becad014fb8efa8cb5e314931cca92778ad42c649b12a6909632cacd68af4f40",
+      "timeDateStamp": 677407521,
+      "sizeOfImage": 4202496,
+      "dumpTimestampAndImageSizeMatch": true
+    }
+  ],
+  "verifiedPartialFrames": [
+    {
+      "module": "ntdll.dll",
+      "rva": "0x163754",
+      "function": "NtQueryDirectoryFileEx",
+      "evidence": "export at0x163740 and captured leaf syscall code; return atstack+0"
+    },
+    {
+      "module": "KernelBase.dll",
+      "rva": "0x9347e",
+      "function": "FindNextFileW",
+      "evidence": "runtimefunction932d0..935be and matching unwind0x373128; allocation0x70 + five pushedregisters =>0x98"
+    },
+    {
+      "module": "editor.exe",
+      "rva": "0x3aaca4d",
+      "function": "CSystemFindFile::operator++ +0x1d",
+      "evidence": "KernelBase return atoriginalstack+0xa0; editor.map timestamp6abe1bcb matchesdump; symbolstart3aaca30"
+    }
+  ],
+  "deeperStackCandidates": [
+    "CDirectory::AddFile",
+    "CDirectory::RepopulateDirectory"
+  ],
+  "causeIdentified": false,
+  "exceptionStreamPresent": false,
+  "fullMemoryBitPresent": false,
+  "requestedDumpFlags": "0x1020",
+  "observedDumpHeaderFlags": "0x201020",
+  "limitations": [
+    "Only the first two returns have native code/unwind support; other stack values are candidates.",
+    "This identifies a directory enumeration point, not how long that specific call has remained blocked.",
+    "The directory handle query is a later observation and may refer to a changed handle.",
+    "No shader/RT/OOM/UI constructor diagnosis follows from this snapshot.",
+    "The second capture has a changed handle/stack/CPU and caller; it disproves attributing both snapshots to one permanently blocked b70 directory call.",
+    "The successful callback identifies a directory in copied r4data, not the configured uncookPath, but neither antivirus/storage latency nor a full recursive traversal duration has been measured.",
+    "Virtual-call targets at individual return sites are dynamic; the displayed chain is recovered stack metadata, not a trace of executed instructions. No total depot traversal time or cause of slow filesystem enumeration is established."
+  ],
+  "secondObservation": {
+    "observedAtUtc": "2026-10-08T22:02:20.3198524Z",
+    "dumpSHA256": "ed4baa1658616cc705ada362db921229da566084d8619d9684804b9e39bec106",
+    "threadId": 24812,
+    "api": "ntdll!NtQueryDirectoryFileEx+0x14",
+    "directoryHandleAtCapture": "0x103c",
+    "rsp": "0x1023fdf78",
+    "kernelMs": 3328.125,
+    "userMs": 1015.625,
+    "immediateEditorReturnRva": "0x3aac965",
+    "immediateEditorFunction": "CSystemFindFile constructor +0xe5"
+  },
+  "enumerationProgressObserved": true,
+  "samePermanentlyBlockedDirectoryCallEstablished": false,
+  "handleQueries": [
+    {
+      "path": "/mnt/data/user/agent-state/the-traveler/completion-20261008/startup-hang-minidump-5176/directory-handle-result.json",
+      "sha256": "9ce4a1b75e7c28ef4228096764747070b9544aa1207bfa9348249c13155c18aa",
+      "sourceHandle": "0xb70",
+      "duplicateError": 6,
+      "pathAccepted": false
+    },
+    {
+      "path": "/mnt/data/user/agent-state/the-traveler/completion-20261008/startup-hang-minidump-5176/directory-handle-second.json",
+      "sha256": "0e71c83ee74a827c340fb7839984564cf0c51fc9c4c167968401961569d57287",
+      "sourceHandle": "0xb70",
+      "duplicateError": 6,
+      "pathAccepted": false
+    }
+  ],
+  "callbackCaptures": [
+    {
+      "receiptPath": "/mnt/data/user/agent-state/the-traveler/completion-20261008/startup-hang-minidump-5176/native-receipt-directory.json",
+      "receiptSHA256": "127ea0292eec31d41c3e221ba6155b43acfc2c9f24205029f117dcedb82da5d5",
+      "sourcePath": "/mnt/data/user/agent-state/the-traveler/completion-20261008/startup-hang-minidump-5176/capture_minidump_directory_v3.ps1",
+      "sourceSHA256": "88f168045d865d19220f571d1e4fda3b1ffc4fcd330963259dee8be22d5bc04c",
+      "observedAtUtc": "2026-10-08T22:14:13.6988375Z",
+      "dumpAccepted": true,
+      "dumpSHA256": "93de14081a1e5949d49438f8482b4c751e0124dcefe88b655e36c07613766f97",
+      "result": {
+        "completed": true,
+        "success": true,
+        "observerTimedOut": false,
+        "cancelRequested": false,
+        "headerValid": true,
+        "withinSizeCap": true,
+        "lastError": 0,
+        "hresult": "00000000",
+        "error": null,
+        "bytes": 213304,
+        "elapsedMs": 386,
+        "callbackTypeOffset": 12,
+        "flags": 4132,
+        "path": "C:\\WitcherMod\\verification\\desktop-runner-v1\\isolation-diagnostics\\c2b7f288dddf493dae14854a4846d587\\editor.5176.dmp",
+        "callbackPathAttempted": false,
+        "callbackContextAccepted": false,
+        "callbackPathRead": false,
+        "callbackOwnDuplicateClosed": false,
+        "callbackPathError": 0,
+        "callbackContextBytes": 0,
+        "callbackHandle": null,
+        "callbackPath": null,
+        "callbackRIP": "0x38e2375400000000",
+        "callbackThreadId": 24812,
+        "callbackContextFlags": 0
+      }
+    },
+    {
+      "receiptPath": "/mnt/data/user/agent-state/the-traveler/completion-20261008/startup-hang-minidump-5176/native-receipt-directory-v4.json",
+      "receiptSHA256": "c43d46457190c2cace4f4b4dd6be0b5a87c2d2413dc44f48bbd17b00cb4f7e1d",
+      "sourcePath": "/mnt/data/user/agent-state/the-traveler/completion-20261008/startup-hang-minidump-5176/capture_minidump_directory.ps1",
+      "sourceSHA256": "799e6421e8d90e10879dd127352181727bd558aced143ef9278bc2b3e50985e1",
+      "observedAtUtc": "2026-10-08T22:15:22.1535006Z",
+      "dumpAccepted": true,
+      "dumpSHA256": "29e95edfa41bfe35e646ce12e8201efa984ede2de250d1b5170002738e2332fc",
+      "result": {
+        "completed": true,
+        "success": true,
+        "observerTimedOut": false,
+        "cancelRequested": false,
+        "headerValid": true,
+        "withinSizeCap": true,
+        "lastError": 0,
+        "hresult": "00000000",
+        "error": null,
+        "bytes": 215192,
+        "elapsedMs": 363,
+        "callbackTypeOffset": 12,
+        "flags": 4132,
+        "path": "C:\\WitcherMod\\verification\\desktop-runner-v1\\isolation-diagnostics\\4e4261a49684449aac6edd83d3db7208\\editor.5176.dmp",
+        "callbackPathAttempted": true,
+        "callbackContextAccepted": true,
+        "callbackPathRead": true,
+        "callbackOwnDuplicateClosed": true,
+        "callbackPathError": 0,
+        "callbackContextBytes": 1232,
+        "callbackHandle": "0xc90",
+        "callbackPath": "\\\\?\\C:\\WitcherMod\\verification\\desktop-runner-v1\\runtime\\568ae3db125749a98cd6387147e5eaf9\\r4data\\levels\\skellige\\hindarsfjall\\barrow",
+        "callbackRIP": "0x7ff938e23754",
+        "callbackThreadId": 24812,
+        "callbackContextFlags": 1048671
+      }
+    }
+  ],
+  "capturedDirectoryPathVerified": true,
+  "capturedDirectoryPath": "\\\\?\\C:\\WitcherMod\\verification\\desktop-runner-v1\\runtime\\568ae3db125749a98cd6387147e5eaf9\\r4data\\levels\\skellige\\hindarsfjall\\barrow",
+  "directoryPathScope": "One immediate duplicate-handle path observation inside main-thread dump callback, tied to exact NtQueryDirectoryFileEx register context; no full traversal duration or blocking cause established.",
+  "callbackABICorrection": {
+    "initialContextOffset": 28,
+    "correctedContextOffset": 32,
+    "initialRejected": true,
+    "evidence": "v3 read RIP four bytes early, zero flags/size and attempted no path; v4 exact flags/size/RIP match accepted path. Native context alignment must be preserved; Pack4 header alone does not determine embedded CONTEXT offset."
+  },
+  "lateHandleBatch": {
+    "receiptPath": "/mnt/data/user/agent-state/the-traveler/completion-20261008/startup-hang-minidump-5176/file-handles-batch-result.json",
+    "receiptSHA256": "82eaf22a5549077b685b1082eb6f008094a9dd0aba895099a19d241905bb38d7",
+    "queriedCount": 42,
+    "requestedCount": 42,
+    "elapsedMs": 704,
+    "directoryFromCapturedContextFound": false
+  },
+  "metadataUnwinds": [
+    {
+      "path": "/mnt/data/user/agent-state/the-traveler/completion-20261008/startup-hang-minidump-5176/main-unwound.json",
+      "sha256": "99c5590b265fd72890abb72351f82a31e5e9b61dddced3a57de3426572e72666",
+      "frameCount": 19
+    },
+    {
+      "path": "/mnt/data/user/agent-state/the-traveler/completion-20261008/startup-hang-minidump-5176/main-second-unwound.json",
+      "sha256": "440975b79998d0ff665cf1779160c8d1053b542feae30f07e36a58075b3e799d",
+      "frameCount": 17
+    }
+  ],
+  "verifiedScanEntry": "CSplitEditorDepot::Initialize+0x120 -> CDirectory::Repopulate -> CVirtualDepotDirectory::RepopulateDirectory -> recursive CDirectory::RepopulateDirectory -> CSystemFindFile -> FindNextFileW -> NtQueryDirectoryFileEx",
+  "scanEntryScope": "Two captured main-thread stacks unwound only from runtime-function/xdata metadata and exact captured return slots; stops at missing matching kernel32 image. Timestamp and size verified for supplied native module images; exact editor SHA and matching map timestamp recorded."
+}

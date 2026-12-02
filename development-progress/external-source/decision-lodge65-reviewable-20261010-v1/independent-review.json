@@ -1,0 +1,25 @@
+{
+  "status": "No supported unresolved blocker in bounded static proof and opt-in diagnostic source",
+  "sourceHashes": {
+    "diagnostic.py": "7685dbc4591091fb6d1c8650d0885996059a58d8921adf442a1abde1bbdc160d",
+    "test-diagnostic.py": "fb161e0e1f6ca30c1ba6bcb8bd9da1927088ea151d184ccfa6cb2a083cf85ba6",
+    "planner_decision_diagnostic.ws": "22c33b787ae8eebc86fb7a7ba8aaa0e9786efd749c794ea290dad9c60b019c62",
+    "test-native.py": "14dee022ca7ec431d77ee3b965f23a6437d1bd3b1543f24ada76281d699a77a0",
+    "proof.py": "867235acc52494e48075518122d1ef27667b22a7076607d8d458e1873aed2b83"
+  },
+  "staticProof": "/tmp/witcher-audit/decision-lodge-independent-proof-20261010-v1/mapping-candidate.json",
+  "staticMutationGuards": 6,
+  "offlineCases": 12,
+  "nativeBodyCases": 10,
+  "nativeMutants": 5,
+  "independentCookedJournalChecks": "Exact original bytes version164 accepted in-memory by original CRC reader;22 chunks checked, quest2 and objective17 via phase16, exact native tags/GUID chain agree",
+  "confirmedFindingClosed": "Unsupported raw offline log values now use bounded type sentinel; strict JSON/cycle/large mutable object tests pass",
+  "priorDetailedEvidence": "/tmp/witcher-audit/native-decision-independent-review-20261010-v1/static-review.json",
+  "nativeCompilerVerified": false,
+  "nativeRuntimeVerified": false,
+  "savePersistenceVerified": false,
+  "productionMappingValidated": false,
+  "routeAuthority": false,
+  "historyChanged": false,
+  "WindowsOperationsPerformed": false
+}

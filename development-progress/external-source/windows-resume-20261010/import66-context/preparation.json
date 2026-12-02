@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "operation": "import-traveler-combined66-context-worldmap-20261010-832b7b8f94c1460380a0db7e5cf46537",
+  "sourceSHA256": "befd4cd3f95e0be0f61215c211e1234032f0a0ff2052f26a378a3cff6ef63d64",
+  "helperSHA256": "ca0ca90da6f0dd7cae9e4a2ee166c32a4cd527508ed936ba1531318419ea93b4",
+  "scriptSHA256": "395c69fdaef111f8cca1e48ed8725fc3b04048a489266ec69d0b649371e2e6a0",
+  "csharpSHA256": "51b5bd713345384a49883d48fee90d1db3208cbc2da12984cadc3982f70a7872",
+  "timeoutMs": 90000,
+  "deadlineReserveSeconds": 110,
+  "contextSamplesAtSeconds": [
+    20,
+    30
+  ],
+  "threadsPerSample": 4,
+  "stackBytesPerThread": 256,
+  "processAccess": 1040,
+  "threadAccess": 74,
+  "affinityChanges": false,
+  "WindowsOperationsPerformedByPreparer": false,
+  "command": [
+    "python3",
+    "/mnt/data/user/agent-state/the-traveler/windows-resume-20261010/import66-context/worldmap/import-candidate.py",
+    "--protected-baseline",
+    "/mnt/data/user/agent-state/the-traveler/windows-resume-20261010/protected-five-before.json",
+    "--not-after",
+    "2026-10-10T21:30:00Z"
+  ],
+  "threadSelection": "top3-cpu-plus-earliest-created-if-not-already-selected"
+}

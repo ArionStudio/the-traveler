@@ -1,0 +1,20 @@
+[
+  {
+    "command": [
+      "python3",
+      "mod-development/native-ui-probe/candidates/footprint-uncook-trial-v1/test-trial.py"
+    ],
+    "exitCode": 0,
+    "stdout": "",
+    "stderr": "....\n----------------------------------------------------------------------\nRan 4 tests in 3.841s\n\nOK\n"
+  },
+  {
+    "command": [
+      "python3",
+      "mod-development/native-ui-probe/candidates/footprint-uncook-v1/test-footprint-trial.py"
+    ],
+    "exitCode": 0,
+    "stdout": "",
+    "stderr": "........\n----------------------------------------------------------------------\nRan 8 tests in 0.018s\n\nOK\n"
+  }
+]

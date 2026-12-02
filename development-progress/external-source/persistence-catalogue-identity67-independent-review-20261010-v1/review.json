@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "reviewedSourceSHA256": "fa280eaea8191588d11c1b031206dd1c5fa99b51e6a5669e5330f803e0d83eeb",
+  "reviewedReportSHA256": "b52aaff4c329bf62873b751e6adedd101ef370deeb39657d9e8987ccd0dca37c",
+  "status": "bounded_source_review_passed",
+  "supportedUnresolvedBlockers": [],
+  "coverage": [
+    "Exact frozen source and all reported input/artifact hashes",
+    "Captured request660101 raw log hash and evidence lines",
+    "Post-Save bounded unique manual catalogue, retained filename/type identities and exactly one new name",
+    "Pre-Save, BaselineCurrent and pre-Load bodies remain byte-identical",
+    "Stock Save new allocator and Load full current SSavegameInfo"
+  ],
+  "tests": {
+    "actualDelta": 12,
+    "callback": 18,
+    "legacyBodies": 38,
+    "originalBehaviorReproduced": true,
+    "safetyMutantsRejected": 4
+  },
+  "nativeCompileExecuted": false,
+  "nativeRuntimeVerified": false,
+  "WindowsCalls": false,
+  "historicalRequest660101Reclassified": false,
+  "limits": [
+    "Native APIs mocked in body execution tests.",
+    "File integrity remains externally verified; filename/type is catalogue identity only.",
+    "Official native compilation and new protected Save/cold restore remain separate gates."
+  ]
+}

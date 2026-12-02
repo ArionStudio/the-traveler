@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "createdAtUtc": "2026-10-11T03:14:33.585865+00:00",
+  "candidate": "/mnt/data/user/agent-state/the-traveler/completion-20261011/native70-region-visits-v1/MapMenu.as",
+  "candidateSHA256": "11e7f69bdf874e37c2fda460a6c07d408e893290b0d755688aa7a793508c0f49",
+  "nativeDeclarationGuard": {
+    "passed": true,
+    "sourceFiles": 68,
+    "nativeCompilationVerified": false
+  },
+  "checks": [
+    {
+      "name": "layout",
+      "exitCode": 0,
+      "stdoutSHA256": "fe39a14b7a0ba892d3ca0c55fe73dd6a543ea73d9bc453393e1fec8be75a4a79"
+    },
+    {
+      "name": "focus",
+      "exitCode": 0,
+      "stdoutSHA256": "6b7c6aa3ddfd19a43c7b84eabb2534ab00bec59b2df33bff0c0a46d89420d2f9"
+    },
+    {
+      "name": "cache",
+      "exitCode": 0,
+      "stdoutSHA256": "e92c20e3fbbf86ba4f1dc57ac3fdce6dd8759d778ba93634fdacf1ed1292386d"
+    }
+  ],
+  "nativeRenderingVerified": false,
+  "physicalControllerVerified": false,
+  "unrelatedPanelsMockedInactive": true
+}

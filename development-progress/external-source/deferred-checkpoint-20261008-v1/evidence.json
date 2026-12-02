@@ -1,0 +1,151 @@
+{
+  "schemaVersion": 1,
+  "updatedUtc": "2026-10-08T14:00:00.532362+00:00",
+  "scope": "Native checkpoint deferral metadata plus pure AS atomic restoration; no UI wiring or save/load execution",
+  "sourceSHA256": {
+    "mod-development/native-ui-probe/source/planner_deferred_checkpoint.ws": "cca3d7a0e315aec1107802b483d892879ca97db59d128a53d360dd05d63e063b",
+    "mod-development/native-ui-probe/source/TravelerDeferredStops.as": "d770839c4faa6bd34e8afdc0cb00785733921f8137251750a92c5ef8ffb3f3cf",
+    "mod-development/native-ui-probe/test-deferred-checkpoint.py": "dd47965c69074f6d8dfc6893465e43f2fbe5690cd5b04de821f576a78ce1a576",
+    "mod-development/native-ui-probe/test-deferred-stops.py": "4081afba96f33beb7a8b2a0af4babbc955ccb07f09033106da94889089f52e93"
+  },
+  "independentSourceReviewApproved": true,
+  "reviewer": "/root/preview_context",
+  "tests": {
+    "actualNativeAndASCases": 28,
+    "mutationControlsRejected": 14,
+    "existingActualASCases": 23,
+    "existingMutationControlsRejected": 10,
+    "actualNativeProgressManualPolicyDeferralSelectorPipelinePassed": true,
+    "nativeBoundaryMocksUsed": true,
+    "savedFieldFixtureNotEngineSerializationProof": true,
+    "nativeReceiverNegativeRegressionPassed": true
+  },
+  "ASCompile": {
+    "classes": 2,
+    "bodies": 29,
+    "bytes": 12099,
+    "bytecodeGate": {
+      "schemaVersion": 1,
+      "valid": true,
+      "methodsChecked": 29,
+      "instructionsChecked": 3409,
+      "reachableInstructions": 3409,
+      "exceptionMethods": 0,
+      "exceptionHandlersSupported": true,
+      "exceptionEdgesConservative": true,
+      "typeVerification": false,
+      "nativeRuntimeVerified": false,
+      "failureCount": 0,
+      "failures": [],
+      "artifact": "/tmp/witcher-audit/deferred-checkpoint-v1/deferred-stops-final-getter.swf",
+      "artifactSHA256": "e5afb9345bd6ba157821a1dfe4e8b742600cc741d40065ad6c498f8bf5090ede",
+      "validatorSourceSHA256": "5a6907979f5ad256c389ff8e57acfa02a49b7d4fa6a6bfc87992f9cd7ec91915",
+      "ffdecJarSHA256": "2e368522ea8ae2b5644851a5dad3ead4053d978b247af3d4a3b1ae152817592d",
+      "ownedClasses": [
+        "TravelerNextDestination",
+        "TravelerDeferredStops"
+      ],
+      "ownedMapPrefixes": []
+    },
+    "runtimeVerified": false
+  },
+  "integration": {
+    "nativeAPI": [
+      "TravelerPlannerReadDeferrals",
+      "TravelerPlannerChangeDeferral",
+      "TravelerPlannerResumeLevelDeferrals",
+      "TravelerPlannerCancelDeferral"
+    ],
+    "authenticatedMutation": "Map owner/generation +monotonic token +checkpoint load/revision +component revision +current native GUI/world/journal/player",
+    "savedComponent": "CR4Game schema/revision/64 exact objective rules/256 region high-water records",
+    "newGameBoundary": "One wrap of actual TravelerPlannerCheckpointResetOwned",
+    "nativeReturnConditions": "manual explicit restore and actual higher player level reconciliation",
+    "regionCreation": "Rejects verified_region_visit_required until actual native visit producer exists",
+    "ASRestore": "At most one accepted import per declared-owner instance, including empty snapshot; invalidation retains adopted latch",
+    "freshProgressRequiredBeforeGuidance": true,
+    "noProgressInference": true,
+    "dependencyCoverage": "unknown",
+    "navigationVerified": false,
+    "noSaveOrLoadRequests": true,
+    "noTrackingOrMembershipOrOrderWrites": true
+  },
+  "reviewedFixes": [
+    "Post-native-getter Begin fence rejects older request without retiring newer",
+    "Empty metadata adoption latch survives invalidation; malformed/reentrant restore remains atomic",
+    "Final AS snapshot getter reads precede last pure revision/adoption fence"
+  ],
+  "nativeCompilationVerified": true,
+  "nativeRuntimeVerified": false,
+  "diskDurabilityVerified": false,
+  "privateCompileBundle": "/tmp/witcher-audit/checkpoint-integration-20261008-v22-deferred-checkpoint-249a20e6d34e4e2c9834c14aeeb9e7a0",
+  "limitations": [
+    "Native compiler accepted saved annotations/wrapper linkage; actual save/load/NG+ serialization remains unproved",
+    "Actual save/load/new-game/NG+ durability remains untested",
+    "Native worst-case latency remains untested",
+    "No native region visit producer or grouped visit mapping",
+    "No AS/native driver/controller/menu integration; APIs are prepared for a separate accepted UI slice"
+  ],
+  "finalASGetterRepairIndependentlyApproved": true,
+  "nativeReceiverTypeRepairReviewPending": false,
+  "nativeCompileAttempts": [
+    {
+      "attempt": "v21",
+      "archive": "/mnt/data/user/agent-state/the-traveler/checkpoint-integration-20261008-v21-deferred-checkpoint-32655628a33140bcb5689234ba47ad7d",
+      "receiptSHA256": "448e66c3774696bfb28b62d74a11e216347136b4532e8a8b3006a1691242a2b1",
+      "exitCode": 1,
+      "accepted": false,
+      "compilerErrorTaggedLines": [
+        "[2026.10.08 15:47:44][Error][WCC] [192]: Could not find function 'GetLevel'",
+        "[2026.10.08 15:47:44][Error][Core] [Script]: Error [192]: Could not find function 'GetLevel'",
+        "[2026.10.08 15:47:44][Error][WCC] [209]: Could not find function 'GetLevel'",
+        "[2026.10.08 15:47:44][Error][Core] [Script]: Error [209]: Could not find function 'GetLevel'",
+        "[2026.10.08 15:47:44][Error][WCC] [227]: Could not find function 'GetLevel'",
+        "[2026.10.08 15:47:44][Error][Core] [Script]: Error [227]: Could not find function 'GetLevel'",
+        "[2026.10.08 15:47:44][Error][WCC] Could not compile patch.",
+        "[2026.10.08 15:47:44][Error][WCC] Wcc operation failed"
+      ],
+      "scriptCompiledCodeAssertions": 216,
+      "otherErrorTaggedLines": 27,
+      "failureCause": "Captured CGameplayEntity has no GetLevel; JS boundary fixture did not enforce receiver type",
+      "v22Repair": "Captured CR4Player grounded shipped signature +stock assignment; negative receiver audit added"
+    },
+    {
+      "attempt": "v22",
+      "archive": "/mnt/data/user/agent-state/the-traveler/checkpoint-integration-20261008-v22-deferred-checkpoint-249a20e6d34e4e2c9834c14aeeb9e7a0",
+      "receiptSHA256": "8bff0eafea02734083898eaac21f6fb9b1aa14b073581a5ae4d79fc4b2ef8b1e",
+      "stdoutSHA256": "095cebdc1f0365f0f8743efbff4845759bfc7c278f432212c8c63895c44afe9f",
+      "summarySHA256": "56ca78d8a47a319d047a0db18995f63e0a94234735916236e2ff8497da5159da",
+      "sourceManifestSHA256": "a266b37f42d871aa3e8de5d32f2f00df1ba541ff32fb08dde6d7bcb039701f43",
+      "stagedManifestSHA256": "50c0474bfbde70a9ee5e48bbf4fe8698123f060ade4c97272c2e445820c7d1ab",
+      "exitCode": 0,
+      "accepted": true,
+      "compilerErrorLines": [],
+      "scriptCompiledCodeAssertions": 217,
+      "otherErrorTaggedLines": 26,
+      "warnings": 362,
+      "blobSHA256": "b892abf077b7baf0656b90b1b9b2edfcd6d129ad5887537b2f9463b5216285d5",
+      "blobBytes": 163203,
+      "all25ArchivedSourceHashesVerified": true,
+      "compiledDeferredSourceSHA256": "cca3d7a0e315aec1107802b483d892879ca97db59d128a53d360dd05d63e063b",
+      "isolatedCompileExecutedBy": "/root",
+      "gameLaunchRequested": false,
+      "deployed": false,
+      "errorFreeCompileClaim": false
+    }
+  ],
+  "nativeAPIAudit": "/mnt/data/user/agent-state/the-traveler/deferred-checkpoint-20261008-v1/native-api-audit.json",
+  "nativeReceiverTypeRepairIndependentlyApproved": true,
+  "compilerDiscoveries": [
+    {
+      "finding": "Receiver declarations must be checked against the native hierarchy before JS lowering",
+      "v21Failure": "CGameplayEntity player.GetLevel is unsupported despite permissive mocks",
+      "verifiedRepair": "CR4Player captured from thePlayer, grounded stock menuBase188\u2013190 and shipped r4Player466; v22 native typecheck accepted",
+      "negativeRegression": "Raw receiver audit rejects the original CGameplayEntity declaration"
+    },
+    {
+      "finding": "New saved struct/array fields and ResetOwned wrapper coexist with exact21v15 +tab +questreader/probe",
+      "verification": "v22 isolated25-source official compilation only",
+      "doesNotProve": "Engine saved-field serialization, restored lifecycle, UI binding or gameplay runtime"
+    }
+  ]
+}

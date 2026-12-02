@@ -1,0 +1,89 @@
+{
+  "format": "witcher-native-checkpoint-extension-research-v1",
+  "atUtc": "2026-10-06T17:04:18.767467+00:00",
+  "scope": "Read-only installed SDK inventory, prior imported-script audit, primary author C++ source and primary official documentation. No binaries downloaded/executed, hooks invoked, saves copied/restored, game changes or installation.",
+  "gameExecutableVersion": "5.0.0.1044392(Build Machine)",
+  "nativeRuntimeTested": false,
+  "copyRestoreProvedOn500c": false,
+  "officialNativePluginSdkIdentified": false,
+  "sources": {
+    "nativeExampleReadme": "https://gitlab.com/pcworld/witcher3-unlimited-custom-markers/-/raw/master/README.md",
+    "nativeExampleCode": "https://gitlab.com/pcworld/witcher3-unlimited-custom-markers/-/raw/master/unlimited-custom-markers.cpp",
+    "thirdPartyLoader": "https://github.com/gamebooster/dll-plugins-loader",
+    "windowsCopyApi": "https://learn.microsoft.com/en-us/windows/win32/api/winbase/nf-winbase-copyfile",
+    "officialDlcMounters": "https://cdprojektred.atlassian.net/wiki/spaces/W3REDkit/pages/6328346/DLC%2BMods",
+    "officialCreation": "https://mod.io/g/the-witcher-3/r/creation-guidelines-cross-platform-mod-support",
+    "officialFaq": "https://mod.io/g/the-witcher-3/r/modding-faq",
+    "officialHowto": "https://mod.io/g/the-witcher-3/r/how-to-create-mods-for-cross-platform-mod-support",
+    "officialPublish": "https://mod.io/g/the-witcher-3/r/how-to-publish-a-mod-on-modio",
+    "authorDistributionGuide": "https://mod.io/g/the-witcher-3/r/what-does-the-remaster-mean-for-modding"
+  },
+  "installedSdkInventory": {
+    "method": "Read-only SSH recursive candidate inventory for C/C++ headers/libraries and names containing SDK/plugin/extension. Bounded naming/extension audit, not binary ABI analysis.",
+    "inventorySha256": "7143f03ed3713ed8b247a386783ecad982695e73ed9c9a48e98824dd8a2cc84f",
+    "roots": [
+      {
+        "scope": "The Witcher 3",
+        "candidateCount": 7
+      },
+      {
+        "scope": "The Witcher 3 REDkit",
+        "candidateCount": 28
+      }
+    ],
+    "finding": "Observed graphics/FBX dependencies, shader include files and item-extension XML. No C++ gameplay mod SDK/header/library/loader contract identified in this inventory. These graphics SDKs do not establish a mod plugin API.",
+    "limit": "Does not establish that the engine has no other native hooks or that reverse engineering cannot add them."
+  },
+  "officialScriptPath": {
+    "priorReport": "docs/reviews/feasibility-evidence/native-decision-checkpoint-copy-capability.json",
+    "finding": "No general checkpoint byte-copy/archive-restore signature identified in 1527 installed script files. Custom script logic and native wrapping do not themselves add an engine C++ implementation.",
+    "dlcMounter": "Official CSaveFileDLCMounter selects a .sav to start standalone DLC. No dynamic archive-write/copy or restoration contract described. Do not use it as evidence of checkpoint backups."
+  },
+  "customNativePath": {
+    "finding": "Public author code demonstrates third-party DLLs operating inside Witcher 3. Therefore a separate executable is not inherently required for custom native logic on Windows.",
+    "exampleCompatibility": "README claims 1.24–1.31 and 4.0.0, possibly later. Code patterns are version dependent; no 5.00c compatibility claim or current-build test.",
+    "mechanism": "Third-party dsound proxy loads plugins. Example uses DllMain, native script-function lookup, byte patterns, VirtualProtect and memory patching. Not an official REDkit plugin SDK.",
+    "operatingSystemCapability": "Windows CopyFile can copy an existing file and reject an existing destination. A loaded native Windows component can in principle use filesystem APIs.",
+    "inference": "An optional in-process Windows archive component is technically plausible. This does not prove a safe 5.00c bridge, exact successful save identity, stable bytes, asynchronous integration, restore registration or mod.io installation.",
+    "notARecommendationToInstallExample": true
+  },
+  "distribution": {
+    "officialDocsInspected": "Four current guides accessed through T3 native preview DOM; September 2026 publications. Snapshot failed; text evaluation succeeded. No alternate browser or account access.",
+    "officialFinding": "REDkit workflows include scripts and UI; mod.io submission requires review and supported formats/platform compliance. Other creation tools and separate distribution are allowed in the FAQ. None of these inspected official guides documents acceptance of injected DLLs or a C++ extension loader.",
+    "authorGuideFinding": "ArdCarraigh author guide explicitly says mod.io-installed mods cannot use injected DLL code, mod menus, custom inputs or INI configuration mods. This is a community author technical guide, not an Official-tagged policy statement.",
+    "status": "Treat DLL delivery through the game Mod Hub as unsupported for planning until primary official capability/format evidence and installation proof overturn the constraint. Do not promise that uploading ZIP assets causes DLL loader installation.",
+    "otherAgreedFeatures": "Also verify custom binding/configuration installation separately. A legacy configuration mod menu limitation does not by itself prove custom REDSWF map/main-menu views are impossible. Retain agreed in-game settings and binary shortcut scope; no silent browser/INI substitution.",
+    "decision": "No automatic split/reduction of agreed functionality, no external companion accepted. Optional standalone native component is a pending product choice."
+  },
+  "proposedNativeComponentContract": [
+    "Capability adapter stays optional; core planner never assumes DLL presence or launches an external process.",
+    "Supported build/renderer and loader coexistence verified before activation. Unknown build disables only unproved extension actions with a visible reason.",
+    "Bridge uses explicit bounded requests/results with operation ID, immutable checkpoint identity and load generation; no latest-file guessing or success-only/type-only save correlation.",
+    "Copy reads only a verified completed checkpoint, checks source coherence and destination bytes, publishes manifest after success; file I/O must not stall the game frame.",
+    "Archive is owned, local and outside native save/Steam-sync areas; path/collision checks preserve originals. No save-byte mutation or engine story edits.",
+    "Explicit restore requires native filename/index/metadata/cloud/compatibility evidence. OS file copying alone is insufficient. Native Load Game confirmation remains separate.",
+    "Manual retention, independent save/label/copy outcomes, archive-only status, reset preservation and source-aware spoiler knowledge remain unchanged.",
+    "Any loader/hook/build/runtime/save operation needs later explicit operational authorization; current user scope stays read-only."
+  ],
+  "nextVerification": [
+    "Read-only official exposed save identity/callback/path evidence, native list/save locks and supported filesystem/archive mechanisms.",
+    "Official package/UI/config/input constraints independent from custom native DLLs; preserve agreed native screens/settings scope.",
+    "After later authorization only: official REDkit compile/UI/runtime/save workflow probes. No custom DLL loader/hook development or trial."
+  ],
+  "pendingProductQuestion": null,
+  "externalCompanionAccepted": false,
+  "dllAccepted": false,
+  "windowsWrites": false,
+  "nativeToolsExecuted": false,
+  "productDisposition": {
+    "atUtc": "2026-10-06T17:07:44.182842+00:00",
+    "userAnswer": "okay czyli bez DDL",
+    "interpretedAs": "No custom DLL component for the mod. Use official REDkit mechanisms.",
+    "customModDllAllowed": false,
+    "thirdPartyDllLoaderAllowed": false,
+    "nativeCodeInjectionAllowed": false,
+    "externalCompanionAccepted": false,
+    "scope": "Product architecture decision only. Read-only verification/planning; no build/install/runtime authorization. Existing game/REDkit DLL dependencies and exposed native script APIs are not prohibited."
+  },
+  "proposedNativeComponentContractStatus": "Historical proposal only; user excludes DLL/loader/injection, no implementation or runtime trial planned."
+}

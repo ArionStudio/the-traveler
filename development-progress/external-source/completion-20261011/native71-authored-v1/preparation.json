@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 1,
+  "operation": "combined71-authored-3ce239afb4e14f80ae7b98d11460ec99",
+  "windowsRoot": "C:/WitcherMod/verification/combined71-authored-3ce239afb4e14f80ae7b98d11460ec99",
+  "base": "/mnt/data/user/agent-state/the-traveler/completion-20261011/native70-region-visits-v2",
+  "mapBase": "/mnt/data/user/agent-state/the-traveler/completion-20261011/map70-region-visits-v2",
+  "candidateVersion": 71,
+  "sourceCount": 69,
+  "sourceManifestSHA256": "628213afdc0e6132b9d335fbf74576d2a31e53b4522d7748cde7e6f864568cf7",
+  "runnerSHA256": "1b940179d756556ad80b0f9279d2a056037e21baebe0206f23002f947e226a19",
+  "compileScriptSHA256": "fbbfa9ac29a4d886ed4e45d82ffd95aa84208f384bf032586153506d7a76fd96",
+  "wccPath": "C:/WitcherMod/verification/g0-isolated/toolkit/bin/x64_RedKit/wcc_lite.exe",
+  "wccSHA256": "37ac28519adc8bc234653fcf973ba76935096aea50003b0f3a03af4007788f7d",
+  "changedSource": [
+    "planner_authored_catalogue.ws"
+  ],
+  "preservedSourceFiles": 68,
+  "changedMapMethods": [
+    "cfActions",
+    "cfActivate",
+    "wjInit",
+    "wjSelectCurrent",
+    "wpClose",
+    "wpHandleInput",
+    "wpUpdatePlacement"
+  ],
+  "addedMapMethods": [
+    "acActivate",
+    "acBack",
+    "acClick",
+    "acClose",
+    "acCurrent",
+    "acDraw",
+    "acEntryClick",
+    "acEnvelopeRows",
+    "acFrame",
+    "acHandleInput",
+    "acInit",
+    "acOpen",
+    "acOpenQuest",
+    "acReceive",
+    "acRequest",
+    "acVisibleActions"
+  ],
+  "indexSHA256": "ffbbb7e4a32e04ef3c2da64c12f6398611201b27162ae5609cbdb195fcbc7264",
+  "generatorSHA256": "8e7aaeb7e7dc31fdf3b83b9089132b866ad9add0565a3b125cdc35dd2767fe63",
+  "fragmentSHA256": "ddb0eaa33b211fe56c22577b6fcf6f1e005f9fdeee098315090f3962d75dac0a",
+  "authoredQuestRecords": 452,
+  "authoredObjectiveRecords": 2946,
+  "regionVisitFeatureIncluded": true,
+  "nativeExecuted": false
+}

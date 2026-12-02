@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "id": "1db50b64910340bd9ec8e20eb65f534e",
+  "scope": "verification-clone-only",
+  "cloneRoot": "C:/WitcherMod/verification/desktop-runner-v1/project/traveler_automation",
+  "notAfterUtc": "2026-10-08T08:00:00+00:00",
+  "startedUtc": "2026-10-08T04:55:58.541252+00:00",
+  "phase": "complete",
+  "complete": true,
+  "outcomeUncertain": false,
+  "editorAbsentVerified": true,
+  "files": [
+    {
+      "source": "/mnt/data/user/agent-state/the-traveler/manual-selection-ui-20261008-v1/support-repair-v1/panel_worldmap.redswf",
+      "path": "workspace/gameplay/gui_new/swf/worldmap/panel_worldmap.redswf",
+      "sourceSHA256": "df77be22a109478a94ebf1d6bbd72e51b2f4b64dfaeaba058c3c271154af852e",
+      "expectedBeforeSHA256": "a7bdedbff835e62975eca81d17d33c52118a4146083e3188fbcb34ba869e92d7",
+      "expectNew": false,
+      "utf8BOM": false,
+      "installedSHA256": "df77be22a109478a94ebf1d6bbd72e51b2f4b64dfaeaba058c3c271154af852e",
+      "destination": "C:/WitcherMod/verification/desktop-runner-v1/project/traveler_automation/workspace/gameplay/gui_new/swf/worldmap/panel_worldmap.redswf",
+      "beforeSHA256": "a7bdedbff835e62975eca81d17d33c52118a4146083e3188fbcb34ba869e92d7",
+      "temporary": "C:/WitcherMod/verification/desktop-runner-v1/project/traveler_automation/workspace/gameplay/gui_new/swf/worldmap/panel_worldmap.redswf.traveler-deploy-1db50b64910340bd9ec8e20eb65f534e.tmp",
+      "backup": "/mnt/data/user/agent-state/the-traveler/windows-resume-20261008/clone-manual-ui-repair-deploy/00-4e9f24fe081a0482.before",
+      "state": "verified",
+      "payloadBytes": 8993052,
+      "beforeBytes": 8993015
+    }
+  ],
+  "finishedUtc": "2026-10-08T04:56:23.422406+00:00"
+}

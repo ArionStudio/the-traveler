@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "kind": "offline_citation_qr",
+  "claimId": "lena-boundary",
+  "canonicalHttps": "https://witcher.fandom.com/wiki/On_Death%27s_Bed",
+  "evidenceSHA256": "2cf132583ce344d9bccd6713bf79b05cc74261bae301037fc3eaba947c51a4f2",
+  "matrixSHA256": "1ba4a20fdfc218644c486cdce5046c466e544f7d1e6e15d25cb64c57256b2fe5",
+  "dependencies": {
+    "qrcode": "8.2",
+    "zxing-cpp": "3.1.1",
+    "pillow": "12.3.0"
+  },
+  "independentDecoding": [
+    {
+      "modulePixels": 2,
+      "pixels": 82,
+      "decodedExactURL": true
+    },
+    {
+      "modulePixels": 3,
+      "pixels": 123,
+      "decodedExactURL": true
+    },
+    {
+      "modulePixels": 4,
+      "pixels": 164,
+      "decodedExactURL": true
+    },
+    {
+      "modulePixels": 6,
+      "pixels": 246,
+      "decodedExactURL": true
+    }
+  ],
+  "nativeRenderVerified": false,
+  "phoneScanVerified": false,
+  "integratedIntoMod": false
+}

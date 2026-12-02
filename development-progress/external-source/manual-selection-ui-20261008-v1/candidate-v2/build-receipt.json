@@ -1,0 +1,69 @@
+{
+  "kind": "private-manual-ui-ffdec-candidate-v2",
+  "hashes": {
+    "mod-development/native-ui-probe/source/PlannerManualSelection.as.inc": "eee0bd613c3a77a289b513b0692153e2755dc81c59e3f65ae09f0d328c833ce9",
+    "mod-development/native-ui-probe/compose-manual-selection.py": "1899c761495d193c7a9d2f562020d582ed94d0883ec449911cab4f84667f8943",
+    "mod-development/native-ui-probe/test-manual-selection-ui.py": "9490375c5033785f255346cfb66dec8765d18164a50e146b35d9db77665558b1",
+    "/tmp/witcher-audit/planner-manual-selection-v2/source/ui/MapMenu.as": "d37afd2c9a0fff8d62ffa686e919cfff24ecdd37cc7ae4c6577628cfc335952d",
+    "/tmp/witcher-audit/planner-manual-selection-v2/panel_worldmap.candidate.swf": "722283cbad5755fb252479cd74176cb19b8f1dd8feef9f15db324bc4370c52f7"
+  },
+  "supportTypedCompile": {
+    "classes": 2,
+    "bodies": 57,
+    "bytes": 17472
+  },
+  "mapMenuCompileExitCode": 0,
+  "readbackExitCode": 0,
+  "nativeNonABCTagsByteIdentical": 852,
+  "classCounts": {
+    "TravelerJournalBrowser": 1,
+    "TravelerManualSelection": 1,
+    "MapMenu": 1
+  },
+  "manualTraits": 48,
+  "actualOwnedControlCases": 15,
+  "behavioralMutants": 4,
+  "baseline": "/tmp/witcher-audit/planner-journal-browser-route-v6-diagnostics-v4/source/ui/MapMenu.as",
+  "formatterUnchanged": true,
+  "routeMethodsUnchanged": true,
+  "independentUIReview": "pending",
+  "nativeImportVerified": false,
+  "nativeRenderingVerified": false,
+  "nativeRuntimeVerified": false,
+  "windowsActions": false,
+  "originalProjectFilesChanged": false,
+  "buildCommands": [
+    [
+      "java",
+      "-cp",
+      "/tmp/witcher-audit/planner-manual-selection-v2:/tmp/witcher-audit/ffdec/ffdec.jar:/tmp/witcher-audit/ffdec/lib/*",
+      "ReplaceSupport",
+      "/tmp/witcher-audit/planner-journal-browser-route-v6-diagnostics-v4/panel_worldmap.candidate.swf",
+      "/mnt/data/user/agent-state/the-traveler/manual-selection-ui-20261008-v1/TravelerManualSelection.abc",
+      "/tmp/witcher-audit/planner-manual-selection-v2/with-manual.swf"
+    ],
+    [
+      "java",
+      "-jar",
+      "/tmp/witcher-audit/ffdec/ffdec-cli.jar",
+      "-onerror",
+      "abort",
+      "-importScript",
+      "/tmp/witcher-audit/planner-manual-selection-v2/with-manual.swf",
+      "/tmp/witcher-audit/planner-manual-selection-v2/panel_worldmap.candidate.swf",
+      "/tmp/witcher-audit/planner-manual-selection-v2/scripts"
+    ]
+  ],
+  "tests": [
+    "python3 mod-development/native-ui-probe/test-manual-selection-ui.py --mutations",
+    "python3 mod-development/native-ui-probe/test-manual-selection-ui.py --baseline /tmp/witcher-audit/planner-journal-browser-route-v6-diagnostics-v4/source/ui/MapMenu.as --mutations",
+    "python3 mod-development/native-ui-probe/test-manual-selection-adapter.py --mutations"
+  ],
+  "requiredLocalizationCandidate": {
+    "path": "/mnt/data/user/agent-state/the-traveler/manual-selection-localization-20261008-v1/LocalEditorStringDataBaseW3_UTF8_mod.db",
+    "sha256": "9f92a090b55fa08a3838f32509e6fe1f19d05f0035f208e9d53307742af41fdc",
+    "keys": 15,
+    "languages": 17,
+    "originalAndLiveDbChanged": false
+  }
+}

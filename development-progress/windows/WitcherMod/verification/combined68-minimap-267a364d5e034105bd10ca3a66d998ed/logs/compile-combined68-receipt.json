@@ -1,0 +1,10 @@
+{
+    "Name":  "compile-combined68",
+    "Executable":  "C:\\WitcherMod\\verification\\g0-isolated\\toolkit\\bin\\x64_RedKit\\wcc_lite.exe",
+    "GameLaunchRequested":  false,
+    "ProcessId":  4524,
+    "StartedUtc":  "2026-10-11T01:57:40.0418674Z",
+    "Status":  "exited",
+    "ExitCode":  0,
+    "Arguments":  "compilescripts C:/WitcherMod/verification/g0-isolated/depot/scripts -patch=C:/WitcherMod/verification/combined68-minimap-267a364d5e034105bd10ca3a66d998ed/source -out=C:/WitcherMod/verification/combined68-minimap-267a364d5e034105bd10ca3a66d998ed/outputs/v1/ -agreetoterms -noninteractivecrash -uncookDir C:/WitcherMod/verification/g0-isolated/depot/ -workspaceDir C:/WitcherMod/verification/combined68-minimap-267a364d5e034105bd10ca3a66d998ed/workspace/"
+}

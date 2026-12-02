@@ -1,0 +1,124 @@
+{
+  "atUtc": "2026-10-06T14:13:48.070939+00:00",
+  "method": "Read-only directory inventory and two private native resource copies; printable string scan only. No REDkit/Blender/compiler/game execution, parsing or visual preview.",
+  "nativeRuntimeTested": false,
+  "assetAppearancePreviewed": false,
+  "inventoryScope": [
+    "r4data/fx",
+    "r4data/environment",
+    "r4data/gameplay",
+    "r4data/characters",
+    "r4data/engine"
+  ],
+  "inventoryFilter": "Names matching footprint|footstep|step_decal|mist_over_water|fog_rolling|scent_clue; not a complete visual asset catalogue or DLC audit.",
+  "matchingFileCount": 8,
+  "inventory": [
+    {
+      "relative": "fx\\cutscenes\\epilogue\\cs504_piggyback_ridea\\snow_footstep.w2p",
+      "bytes": 27339
+    },
+    {
+      "relative": "fx\\cutscenes\\skellige\\cs206_ritual_of_berserkers\\cs206_bear_footstep.w2p",
+      "bytes": 8261
+    },
+    {
+      "relative": "fx\\environment\\fog\\p_fog_rolling_large_area.w2p",
+      "bytes": 3269
+    },
+    {
+      "relative": "fx\\environment\\fog\\p_fog_rolling_large_spot.w2p",
+      "bytes": 3269
+    },
+    {
+      "relative": "fx\\environment\\fog\\mist_over_water\\p_mist_over_water_area_large.w2p",
+      "bytes": 3343
+    },
+    {
+      "relative": "fx\\environment\\fog\\mist_over_water\\p_mist_over_water_area_mid.w2p",
+      "bytes": 2705
+    },
+    {
+      "relative": "fx\\environment\\fog\\mist_over_water\\p_mist_over_water_area_small.w2p",
+      "bytes": 3436
+    },
+    {
+      "relative": "gameplay\\focus_mode_clues\\generic_clues_misc\\generic_footprints_clue.w2ent",
+      "bytes": 6108
+    }
+  ],
+  "candidates": [
+    {
+      "relative": "gameplay/focus_mode_clues/generic_clues_misc/generic_footprints_clue.w2ent",
+      "bytes": 6108,
+      "sha256": "39050ef428e7f9d5920cb0d663f52dc12b601200b2529b194bce259f79f5051b",
+      "printableStringCandidates": [
+        "W3MonsterClue",
+        "W3MonsterClue",
+        "reportToScript",
+        "CDecalComponent",
+        "environment\\textures_tileable\\decals\\human\\human_footprint_shoe_left_mud.xbm",
+        "environment\\textures_tileable\\decals\\human\\human_footprint_shoe_right_mud.xbm",
+        "InteractiveClue",
+        "CDecalComponent0 ",
+        "CDecalComponent1 ",
+        "reportToScript",
+        "CDecalComponent",
+        "environment\\textures_tileable\\decals\\human\\human_footprint_shoe_left_mud.xbm",
+        "environment\\textures_tileable\\decals\\human\\human_footprint_shoe_right_mud.xbm",
+        "InteractiveClue",
+        "CDecalComponent0 ",
+        "CDecalComponent1 "
+      ]
+    },
+    {
+      "relative": "fx/environment/fog/mist_over_water/p_mist_over_water_area_small.w2p",
+      "bytes": 3436,
+      "sha256": "eeaf96b0b50b1ab314ef0e79f29e0f9d43a450b749fde7410e85e3b79fc651f9",
+      "printableStringCandidates": [
+        "CParticleSystem",
+        "array:2,0,ptr:CParticleEmitter",
+        "CParticleEmitter",
+        "array:2,0,ptr:IParticleModule",
+        "CParticleInitializerLifeTime",
+        "CParticleInitializerSize",
+        "CParticleInitializerSpawnCircle",
+        "CParticleInitializerRotation",
+        "CParticleModificatorAlphaOverLife",
+        "CParticleModificatorTextureAnimation",
+        "CParticleModificatorAcceleration",
+        "CParticleInitializerRotationRate",
+        "maxParticles",
+        "particleDrawer",
+        "ptr:IParticleDrawer",
+        "CParticleDrawerBillboard",
+        "array:2,0,SParticleEmitterLODLevel",
+        "array:2,0,ParticleBurst",
+        "fx\\environment\\chimney_smoke\\chimney_smoke_mat1.w2mi"
+      ]
+    }
+  ],
+  "observations": [
+    "generic_footprints_clue.w2ent printable string table references W3MonsterClue, InteractiveClue and CDecalComponent plus left/right shoe footprint texture paths. This is resource-reference evidence, not a deserialized class/property or runtime behaviour test.",
+    "Referenced environment/textures_tileable/decals/human/human_footprint_shoe_left_mud.xbm and human_footprint_shoe_right_mud.xbm were not found as loose files at their referenced installed REDkit r4data paths. Resolve through a prepared native depot/game resource system before relying on editable texture availability; do not claim the textures are absent from the game.",
+    "Small mist candidate p_mist_over_water_area_small.w2p string table includes particle system/emitter, lifetime/size/alpha-over-life modules, maxParticles and a chimney smoke material reference. Filename does not prove the desired subtle appearance, low cost or standalone surface alignment.",
+    "Other matches include cutscene footstep particles and rolling fog; they are candidates only, not approved route art."
+  ],
+  "acceptedVisualDirection": [
+    "Discrete ground footsteps with a very light mist and subdued tint, distinguishable from real quest clues.",
+    "Prefer existing game visual assets and native REDkit adjustment. Blender only if a necessary asset cannot be obtained/adapted through that route; current authorization remains planning/read-only."
+  ],
+  "proposedReuseContract": [
+    "Create planner-owned display template using verified visual-only decal/particle references, not the complete quest-interactive clue entity. Exclude clue class, interaction/reporting and quest discovery logic; prove no native interaction/quest effects in later tests.",
+    "Verify dependency resolution and source version in native depot first. Inspect/safely adapt opacity, footprint scale/orientation/spacing, fog density/lifetime and LOD using REDkit before considering Blender.",
+    "Keep footprint direction aligned with next planned travel leg, correct surface/floor and real route. These are navigation hints, not evidence someone walked there or a false game clue.",
+    "Light tint and minimal fog must remain readable with native senses/postprocessing in day/night and on vegetation/snow/stone, without opaque obstruction or forced through-wall rendering. Exact tint is a design proposal to check in native previews, not a chosen RGB from user.",
+    "Do not mutate base game resources or activate quest scent/clue systems. Use own resource names/ownership for derivatives and supported references. Resolve dependency packaging/cook on current 5.00c before release.",
+    "Bound effect pool/draw distance and sample work; footprint/fog visual availability does not prove arbitrary traversable geometry or owned renderer performance. Cleanup remains generation/ownership-scoped."
+  ],
+  "unverified": [
+    "Native resource dependency availability in prepared depot/current runtime.",
+    "Visual appearance, editable/decal particle properties and colour/opacity overrides.",
+    "Isolated noninteractive template import/cook, runtime spawn/destruction and save serialization behaviour.",
+    "Surface/floor alignment and performance; no new ground-path solver established."
+  ]
+}

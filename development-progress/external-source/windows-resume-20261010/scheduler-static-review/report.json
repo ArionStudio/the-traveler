@@ -1,0 +1,121 @@
+{
+  "executable": "/mnt/data/user/agent-state/the-traveler/windows-resume-20261010/wcc_lite.exe",
+  "executableSHA256": "37ac28519adc8bc234653fcf973ba76935096aea50003b0f3a03af4007788f7d",
+  "readOnlyStaticAnalysis": true,
+  "windowsCalls": false,
+  "sections": [
+    {
+      "name": ".text",
+      "rva": 4096,
+      "offset": 1536,
+      "size": 79976448,
+      "virtualSize": 79976223
+    },
+    {
+      "name": ".rdata",
+      "rva": 79982592,
+      "offset": 79977984,
+      "size": 62998528,
+      "virtualSize": 62998222
+    },
+    {
+      "name": ".data",
+      "rva": 142983168,
+      "offset": 142976512,
+      "size": 1774592,
+      "virtualSize": 39329760
+    },
+    {
+      "name": ".pdata",
+      "rva": 182312960,
+      "offset": 144751104,
+      "size": 4679168,
+      "virtualSize": 4678740
+    },
+    {
+      "name": "_RDATA",
+      "rva": 186994688,
+      "offset": 149430272,
+      "size": 79360,
+      "virtualSize": 79120
+    },
+    {
+      "name": ".rsrc",
+      "rva": 187076608,
+      "offset": 149509632,
+      "size": 1536,
+      "virtualSize": 1096
+    },
+    {
+      "name": ".reloc",
+      "rva": 187080704,
+      "offset": 149511168,
+      "size": 1155072,
+      "virtualSize": 1154936
+    }
+  ],
+  "switch": {
+    "exactArgument": "-forcedeterminism",
+    "literalRVAs": [
+      "0x5258070",
+      "0x52b4678"
+    ],
+    "references": [
+      {
+        "instructionRVA": "0x17556e6",
+        "targetRVA": "0x5258070"
+      },
+      {
+        "instructionRVA": "0x1757713",
+        "targetRVA": "0x5258070"
+      },
+      {
+        "instructionRVA": "0x189b648",
+        "targetRVA": "0x52b4678"
+      }
+    ],
+    "engineEffect": "Both engine task-manager initializer branches override task-thread count to 1 before scheduler initialization. Lowercase literal is searched as a substring of stored command line.",
+    "otherConsumer": "Test-framework argument parser exact-match branch sets byte at object+0x1c to 1 and continues. Downstream uses of that field are not exhaustively classified.",
+    "nativeWorkaroundVerified": false
+  },
+  "defaultCount": {
+    "functionRVA": "0x7081e0",
+    "expression": "min(16,max(2,hardwareTopologyFieldAtRVA0x8a32a7c - 3))",
+    "note": "Hardware topology field populated during CPU information setup; no environment/config override found in this bounded initializer trace."
+  },
+  "flush": {
+    "functionRVA": "0x2ad5880",
+    "workerFunctionRVA": "0x2ad6270",
+    "expected": "scheduler+0xbb8b0, task-thread array count",
+    "enqueuedFences": "N, each with shared started-counter pointer at +0x28, completed-counter pointer +0x30, N at +0x38",
+    "worker": "Atomic increment started; spin until started >= N; atomic increment completed; return.",
+    "main": "Spin with pause until completed >= N.",
+    "mainFrameCounters": {
+      "started": "rbp+0x78",
+      "completed": "rbp+0x70"
+    },
+    "diagnosticInterpretation": "Busy worker count alone does not prove all workers share one barrier. Compare fence counter pointers and expected values across threads."
+  },
+  "recommendedExperiment": {
+    "change": "Append exact -forcedeterminism argument to a fresh isolated official import with pinned source/executable and otherwise unchanged helper arguments.",
+    "success": "Require owned receipt exited with ExitCode0 and complete output capture, unchanged protected hashes, then structural validation and embedded source/GFX/assets comparison.",
+    "failure": "Preserve timeout/error receipt; no output promotion.",
+    "scope": "Process-local asset import only. No binary patch, global configuration, gameplay or saves."
+  },
+  "limits": [
+    "Disassembly proves switch code and barrier mechanism, not that the switch will cure this runtime hang.",
+    "Three direct RIP-relative LEA string references found; this is not an exhaustive indirect-reference or downstream-state analysis.",
+    "No broad safety claim for using test-framework determinism in gameplay.",
+    "No startup assertion diagnosis inferred; assertions also occur in previously successful imports."
+  ],
+  "artifactsSHA256": {
+    "flush.asm": "884ec16bf8df123f92fe719d966edc5f1b020877b932b8a3289b91960e00e4b7",
+    "fence-worker.asm": "33d365d24427522900e6abed0b9dff75671645484b702224ca07c54338ed7dea",
+    "scheduler-create-workers.asm": "94cf5a1aebf023c8adfed853015f202d46aadeff7a3e31b6f233dde9ea86d60d",
+    "engine-init-switch-a.asm": "b4c2ceb796afc1349d7f37b637f952ba3bf2b1f389265711428875b6ae572605",
+    "engine-init-switch-b.asm": "34fb097d282f2372aa94f8f4ef04d4e3b9a5b5acf28b1ef51af3ef3dd9cc82a2",
+    "default-worker-count.asm": "4971c832b1d1fe576cb5001d0300e6c491bbe16ad5b1703068ec36b85d5b4294",
+    "test-framework-switch.asm": "d304f0c7806bb2057120a3923c3c7aa9bf37ea064f644afa0825ae2523694604",
+    "scheduler-init-wrapper.asm": "52c0c943e5de79f4a266fa14eb6a45ce09bc818ef1468f83b2485a2b5b65a788"
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "kind": "readonly-worker-status-process-exit-race-candidate",
+  "source": {
+    "path": "mod-development/verification/desktop-runner/worker.ps1",
+    "sha256": "1b9d1194c59dc7e666afe44d6c1234835b6fb6987c2b29fa59feb64d1ec915e8",
+    "bytes": 50901
+  },
+  "test": {
+    "path": "mod-development/verification/desktop-runner/test_worker_status.ps1",
+    "sha256": "3caaad5d3d7629c86a8fba1f6778d713a53b6178301e704a77e45ad13fc03c91",
+    "bytes": 5081
+  },
+  "priorFrozenSource": {
+    "path": "/mnt/data/user/agent-state/the-traveler/worker-status-race-20261008-v1/worker-before-status-fix.ps1",
+    "sha256": "4505e2d71ae89f6660189d5c375cf82e3a4bebcd8a52da850cbcab5d5e728994",
+    "bytes": 49873
+  },
+  "nativeObservedFailure": {
+    "path": "/mnt/data/user/agent-state/the-traveler/windows-resume-20261008/cycle14/1791434215389289348-0112-status.json",
+    "sha256": "bc7023bb25ddecc5ef5fbd44a8246ec98afe91f0ef479f0d42b753a2bce5818b",
+    "bytes": 835
+  },
+  "correction": "Cache/validate process StartTime inside guarded read-only process row; skip exited/unreadable rows; filter windows against subsequent exact PID+start process snapshot. No process/window adoption or action behavior changes.",
+  "actualPowerShellCasesPrepared": 12,
+  "actualPowerShellCasesExecuted": true,
+  "existingActualCSharpTestsPassed": 50,
+  "nativePowerShellParseCompileVerified": true,
+  "nativeRuntimeVerified": false,
+  "nonStatusCodeByteIdentityProof": "Reversing only added status functions/window rows/status arm restores exact4505e2d71ae89f6660189d5c375cf82e3a4bebcd8a52da850cbcab5d5e728994 SHA.",
+  "limits": "Native PS status-only cdd96 snapshot passed12readonlycases. Latest1b9 source passed native PS/C# compile/mock without injected input. Y application was observed earlier; native COMMA/PERIOD and all-new-key acceptance remain separate. Status is a non-atomic observation; action identity guards revalidate.",
+  "nativeStatusRegressionSource": {
+    "path": "/mnt/data/user/agent-state/the-traveler/worker-status-race-20261008-v1/worker-status-candidate.ps1",
+    "sha256": "cdd96a27d8845e1764ebf1ef0d480617a069a9ba706968043e6d8a14aa019884",
+    "bytes": 50848
+  },
+  "nativeStatusRegression": {
+    "path": "/mnt/data/user/agent-state/the-traveler/worker-status-race-20261008-v1/native-regression.json",
+    "sha256": "26ddad4f00b33b8e0b3ea434401fce9f8ed08b486ddd0f4b1af65ccd1c4eb0e5",
+    "bytes": 1345
+  },
+  "actualPowerShellCasesPassed": 12,
+  "oldSourceRedNullStartTimeReproduced": true,
+  "nativePowerShellParseCompileVerifiedForStatusSnapshot": true,
+  "latestSourceContainsSingleKeyExtension": true,
+  "singleKeyExtension": {
+    "X": 88,
+    "Y": 89,
+    "PAGEUP": 33,
+    "PAGEDOWN": 34
+  },
+  "keySequenceRestrictionUnchanged": true,
+  "existingActualCSharpAndAllowlistChecksPassed": 53,
+  "tests": {
+    "path": "mod-development/verification/desktop-runner/test_worker_input.py",
+    "sha256": "d2488fe49b31e06fd1e19f958ceccfd4f3af85cebbe07bc1b1bcb9ef030a2fbd",
+    "bytes": 21927
+  },
+  "sourceCheckKinds": "Actual C# execution via syntax lowering plus single-key literal mapping/guard-seam assertions; single-key native delivery still pending.",
+  "independentStatusReview": "journal_adapter read-only review approved; snapshots non-atomic, action identity revalidation unchanged.",
+  "latestNativeCompileEvidence": {
+    "path": "/mnt/data/user/agent-state/the-traveler/windows-resume-20261008/worker-period-native-compile.json",
+    "sha256": "8103a3c30f37a6ed82d6f9232dadfe429b81e655e365ba298fb4bfe3b7ed6d46",
+    "bytes": 340
+  },
+  "nativePowerShellParseCompileSourceSHA256": "1b9d1194c59dc7e666afe44d6c1234835b6fb6987c2b29fa59feb64d1ec915e8",
+  "nativeSingleKeyYApplicationObserved": true,
+  "allNewManualKeysNativeVerified": false,
+  "singleKeyCommaPeriodExtension": {
+    "COMMA": 188,
+    "PERIOD": 190
+  },
+  "singleKeyCommaPeriodChecksPassed": 53,
+  "singleKeyCommaPeriodNativeCompileVerified": true,
+  "nativePowerShellParseCompileVerifiedForLatestSource": true
+}

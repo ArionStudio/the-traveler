@@ -1,0 +1,140 @@
+{
+  "kind": "native-cycle16-manual-partial-visual-failure",
+  "recordedAtUtc": "2026-10-08T05:38:46.967655+00:00",
+  "fullyAccepted": false,
+  "completeManualAcceptance": false,
+  "nativeScenarioFinished": true,
+  "scope": "Same-session manual list initialization/additions passed through selected2 capture; first PageDown move mutated native store but left Planner for Inventory/tutorial, so visual gate8failed and input chain stopped.",
+  "actor": "Root Windows operations and ordered capture review; child local artifact/read-only screenshot review.",
+  "editorIdentity": {
+    "pid": 23004,
+    "startedUtc": "2026-10-08T05:23:23.4040240Z",
+    "hwnd": 10094798
+  },
+  "rootVisualAcceptance": {
+    "acceptedThroughIndex": 7,
+    "failedIndex": 8,
+    "failedStep": "move_first_down",
+    "proof": {
+      "path": "/mnt/data/user/agent-state/the-traveler/windows-resume-20261008/cycle16/manual-root-visual-review.json",
+      "sha256": "920b40f2b3eb1263c4d1279bc0122995f93c9fe9ef9875b6798459233f7f6ecd",
+      "bytes": 523
+    },
+    "noNextInputReplay": true
+  },
+  "nativeMove": {
+    "request": 9,
+    "epoch": 1,
+    "revision": 5,
+    "count": 2,
+    "operation": "move_unverified",
+    "complete": true,
+    "applied": true,
+    "rows": 2,
+    "selectedEndpointsResolved": 2,
+    "dependencies": "unknown",
+    "navigation": false,
+    "proof": {
+      "path": "/mnt/data/user/agent-state/the-traveler/windows-resume-20261008/cycle16/manual-08-move_first_down.log",
+      "sha256": "cb087e1e8458fc54fe74e52f0a84f4e0c4265b14c9415de35b965da03f3f5d63",
+      "bytes": 44744
+    },
+    "rawStepReceipt": {
+      "path": "/mnt/data/user/agent-state/the-traveler/windows-resume-20261008/cycle16/manual-step-08-move_first_down.json",
+      "sha256": "7592aef503c6a8c5c9b7c34255d615518386dee3e880257badadb61f770a6457",
+      "bytes": 1111
+    },
+    "exactPairOrOrderNativeProof": false,
+    "visualAcceptance": false
+  },
+  "failedVisual": {
+    "capture": {
+      "path": "/mnt/data/user/agent-state/the-traveler/windows-resume-20261008/cycle16/e1f28ad8658b4e048c9a70ce8468616a.png",
+      "sha256": "26fea535b6048f83be5139404b2ad7364b73982205b6c6d0da5b47f7ba6ab9ec",
+      "bytes": 1754536
+    },
+    "rootReviewed": true,
+    "childReviewed": true,
+    "observed": "Inventory tab and inventory tutorial; no Selected Planner list.",
+    "rootOriginalCauseMechanismFlag": false,
+    "sourceFollowup": "Native localizedContent.ws877–878 has GUI_PC_SwitchPageLeft/Right bound to IK_PageUp/Down; UI agent identified common-menu conflict and changed only manual move keys to native COMMA/PERIOD. This source fix still requires native trial."
+  },
+  "cleanup": {
+    "endRequest": 1604,
+    "ownSaveLockReleased": true,
+    "ownPauseReleased": true,
+    "otherSaveLocksStillPresentAtEnd": true,
+    "nativePauseStillActiveAtEnd": true,
+    "endReceipt": {
+      "path": "/mnt/data/user/agent-state/the-traveler/windows-resume-20261008/cycle16/1791437634755080955-0010-console-receipt.json",
+      "sha256": "9cbd456bd13697bdabe68316cf9c1b8841380a9d700883547c87522377b43ebc",
+      "bytes": 759
+    },
+    "normalEditorCloseVerified": true,
+    "closeReceipt": {
+      "path": "/mnt/data/user/agent-state/the-traveler/windows-resume-20261008/cycle16/1791437669090914278-0040-close-complete.json",
+      "sha256": "536f230c8a3a94ad6dba05fbf56af80b55fb86b8ea94e03f3e0a3f4e3950c5ba",
+      "bytes": 79
+    },
+    "protectedSaveManifestAvailable": true,
+    "protectedSaveReconciliation": {
+      "proof": {
+        "path": "/mnt/data/user/agent-state/the-traveler/windows-resume-20261008/after-cycle16-save-integrity.json",
+        "sha256": "279a6154c0368ad35ce6af13acebc7195445dc53ab275605f95e90653ec2cb55",
+        "bytes": 9210
+      },
+      "baselineCount": 71,
+      "preservedSteamExtras": 9,
+      "all80HashesUnchanged": true,
+      "unexpectedExtras": []
+    }
+  },
+  "singleKeyWorkerCandidate": {
+    "source": {
+      "path": "mod-development/verification/desktop-runner/worker.ps1",
+      "sha256": "1b9d1194c59dc7e666afe44d6c1234835b6fb6987c2b29fa59feb64d1ec915e8",
+      "bytes": 50901
+    },
+    "newSingleKeys": {
+      "COMMA": 188,
+      "PERIOD": 190
+    },
+    "sourceChecksPassed": 53,
+    "keySequenceRestrictionsUnchanged": true,
+    "inverseAliasOnlyChangeRestores20f": true,
+    "nativeCompileVerified": true,
+    "nativeInputVerified": false,
+    "nativeCompileEvidence": {
+      "path": "/mnt/data/user/agent-state/the-traveler/windows-resume-20261008/worker-period-native-compile.json",
+      "sha256": "8103a3c30f37a6ed82d6f9232dadfe429b81e655e365ba298fb4bfe3b7ed6d46",
+      "bytes": 340
+    }
+  },
+  "clarityAndKeyFixSourceReview": {
+    "fragmentSHA256": "ea1608e0abba0953dbffcc48d5926c55f91e5df153d04ce7decb8f2c0b1226b0",
+    "actualASControlCasesPassed": 28,
+    "mutantsPassed": 14,
+    "keyOnlyInverseRestoresApprovedCe7c": true,
+    "nativeHotkeyConflictFixed": false,
+    "nativeVisualFitVerified": false
+  },
+  "localizationReview": {
+    "candidateSHA256": "c4f8ab6f7642faba584da007a94c320126135c97bd4418950e8f180d5e6a7ffa",
+    "sourceSHA256": "9f92a090b55fa08a3838f32509e6fe1f19d05f0035f208e9d53307742af41fdc",
+    "actualSQLiteChecksIndependentlyPassed": 8,
+    "existingIdsPreserved": 34,
+    "existingTextVersionsPreserved": 595,
+    "languageRegistryRowsPreserved": 18,
+    "manualKeys": 21,
+    "textLanguages": 17,
+    "appendedTextVersions": 357,
+    "nativeRenderingVerified": false
+  },
+  "caveats": [
+    "Native move receipt is not visual acceptance or dependency-safe order proof.",
+    "Raw step keeps visual_pending/renderedVerifiedfalse; external root capture review failed index8.",
+    "Own end1604 releases only test ownership; remaining native pause/save locks were still true at that moment.",
+    "No Windows actions or deployment by child."
+  ],
+  "reconciledAtUtc": "2026-10-08T05:49:35.971612+00:00"
+}

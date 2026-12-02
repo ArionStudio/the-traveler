@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "reviewedAtUtc": "2026-10-09T14:35:45.927814+00:00",
+  "reviewer": "preview_context",
+  "WindowsOperationsPerformed": false,
+  "scope": "Fresh native metadata anchor delta",
+  "sourcePins": {
+    "planner_loaded_branch.ws": "2db54f27bae390855e0f78005e26ae46f42b0c8380faf280c22e57c98947889b",
+    "planner_branch_plans.ws": "79f62a9eaedbe75c999cd0e0f389498f3315c4ba0f844542f79082417e993949"
+  },
+  "decision": "approved_bounded_source_scope",
+  "actualCasesPassed": 29,
+  "mutationControlsRejected": 10,
+  "checks": [
+    "Exact current save filename/type/opaque slot/display required via existing LibraryMatches",
+    "Target, loaded Match and Witness require fresh native anchor",
+    "Copy source witness rechecked against fresh snapshot",
+    "No new native API or save-byte identity claim"
+  ],
+  "nativeCompiledVerifiedByThisReview": false,
+  "diskDurabilityVerified": false
+}

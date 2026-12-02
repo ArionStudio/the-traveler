@@ -1,0 +1,157 @@
+{
+  "schemaVersion": 1,
+  "createdAtUtc": "2026-10-08T10:43:54.083579+00:00",
+  "scope": "Private product Next destination + explicit native Follow inside existing Planner.",
+  "sources": [
+    {
+      "path": "/home/user/projects/private/the-traveler/mod-development/native-ui-probe/source/TravelerNextDestination.as",
+      "sha256": "409e6d2ad747ecc9ff54e5043c0d6c5dfc1ab6e0c44fc98efeb4c7bf568eb7f2"
+    },
+    {
+      "path": "/home/user/projects/private/the-traveler/mod-development/native-ui-probe/source/PlannerDestination.as.inc",
+      "sha256": "3149476a12cd7e944a985ff339e698c3f0d2b2a8ce878bf809fd0533816a3a53"
+    },
+    {
+      "path": "/home/user/projects/private/the-traveler/mod-development/native-ui-probe/compose-destination.py",
+      "sha256": "1192ff252bf8fe4609f718c0232415a9e27a9f9ebb45a7fd46c46c9f28c28374"
+    },
+    {
+      "path": "/home/user/projects/private/the-traveler/mod-development/native-ui-probe/test-next-destination.py",
+      "sha256": "c58f9a51a3dbd663046508d4641e0139e3c48d84a522591f77cf03bf26464ab4"
+    },
+    {
+      "path": "/home/user/projects/private/the-traveler/mod-development/native-ui-probe/test-destination-glue.py",
+      "sha256": "0bbdf9ea6c15652257cb340da97c3c52b305ca7103761763529392127668c94e"
+    },
+    {
+      "path": "/home/user/projects/private/the-traveler/mod-development/native-ui-probe/test-destination-pipeline.py",
+      "sha256": "6ef90e09fea5e0a9ef817120a92b5f15e23321b0b93df95d4938618635db31c9"
+    },
+    {
+      "path": "/home/user/projects/private/the-traveler/mod-development/native-ui-probe/next-destination-integration.txt",
+      "sha256": "2d448537be5a973a366c2b77ff583278ce7af2187d8b3737eebf4546ea2d30b1"
+    },
+    {
+      "path": "/home/user/projects/private/the-traveler/mod-development/native-ui-probe/source/planner_objective_follow.ws",
+      "sha256": "9b398cca8d1ce9853055891ace7a7ee23b9c6c5e5c7952f569e732b15b1488a5"
+    },
+    {
+      "path": "/home/user/projects/private/the-traveler/mod-development/native-ui-probe/test-objective-follow.py",
+      "sha256": "e7e9fe1b91f118c5e201c8de7b0a2aa4b4dfd1ed72c07d2442cf0f5bbede631f"
+    },
+    {
+      "path": "/home/user/projects/private/the-traveler/mod-development/native-ui-probe/source/planner-destination-locales.json",
+      "sha256": "2440e94dd4dfe5397e6e7bb08048dcb182c4190127182daa3831699ded63103f"
+    },
+    {
+      "path": "/home/user/projects/private/the-traveler/mod-development/native-ui-probe/prepare-destination-localization.py",
+      "sha256": "0a575a29e041bdebfe852f3e04d8d0882e5cbbf85b6d35beb824ef682cc91f09"
+    },
+    {
+      "path": "/home/user/projects/private/the-traveler/mod-development/native-ui-probe/test-destination-localization.py",
+      "sha256": "5a5a504e8ff24c20901970aef7f23cef80683847d905a761a816e77dcf2ee13f"
+    }
+  ],
+  "build": {
+    "source": {
+      "path": "/mnt/data/user/agent-state/the-traveler/destination-ui-20261008-v1/MapMenu.as",
+      "sha256": "127022ff98cec8d5a0a720f0cc229464d2562bd3fc89b6908a0926509d093c85"
+    },
+    "artifact": {
+      "path": "/mnt/data/user/agent-state/the-traveler/destination-ui-20261008-v1/panel_worldmap.candidate.swf",
+      "sha256": "7057969e6eae38cb59d9c701bdf3b0be2a053d94a79c8ad5da13a2d09e62fbfd"
+    },
+    "compileExitCode": 0,
+    "gate": {
+      "schemaVersion": 1,
+      "valid": true,
+      "methodsChecked": 234,
+      "instructionsChecked": 22261,
+      "reachableInstructions": 22256,
+      "exceptionMethods": 1,
+      "exceptionHandlersSupported": true,
+      "exceptionEdgesConservative": true,
+      "typeVerification": false,
+      "nativeRuntimeVerified": false,
+      "failureCount": 0,
+      "failures": [],
+      "artifact": "/tmp/traveler-destination-map-v7-response-final/panel_worldmap.candidate.swf",
+      "artifactSHA256": "7057969e6eae38cb59d9c701bdf3b0be2a053d94a79c8ad5da13a2d09e62fbfd",
+      "validatorSourceSHA256": "5a6907979f5ad256c389ff8e57acfa02a49b7d4fa6a6bfc87992f9cd7ec91915",
+      "ffdecJarSHA256": "2e368522ea8ae2b5644851a5dad3ead4053d978b247af3d4a3b1ae152817592d",
+      "ownedClasses": [
+        "TravelerJournalBrowser",
+        "TravelerManualSelection",
+        "TravelerRouteEligibility",
+        "TravelerRouteCandidateAdapter",
+        "TravelerNextDestination"
+      ],
+      "ownedMapPrefixes": [
+        "wm",
+        "wj",
+        "wp",
+        "rp",
+        "ep",
+        "nd",
+        "ConfigureTraveler",
+        "RequestTraveler",
+        "GetTraveler"
+      ]
+    },
+    "assetAudit": {
+      "valid": true,
+      "nativeNonABCTagsByteIdentical": 852,
+      "allPreexistingSupportABCByteIdentical": true,
+      "oneEachOwnedFiveClassesAndMapMenu": true,
+      "nativeRuntimeVerified": false
+    },
+    "baseline": {
+      "path": "/tmp/traveler-objective-endpoint-map-v6-final/panel_worldmap.candidate.swf",
+      "sha256": "8c95df4fafb7b3379cf38de67f7436a55c7fd3c099abb655c17cc26c08a96896"
+    },
+    "intermediate698eNotForDeployment": true
+  },
+  "checks": {
+    "selectorActualAS": 13,
+    "actualWSCompletionToSelectorPipeline": 1,
+    "selectorMutations": 6,
+    "destinationActualAS": 17,
+    "destinationMutations": 6,
+    "actualWSFollowToProductASPipeline": 5,
+    "nativeFollowActualWS": 29,
+    "nativeFollowMutations": 9,
+    "nativeSQLiteLocalization": 6,
+    "nativeBoundariesMocked": true,
+    "passed": true
+  },
+  "contract": {
+    "next": "One explicit fresh catalogue/Selected read, current policy, exact ordered eligible qualified pair, unchanged native Details/focus, original endpoint read. No automatic tracking or list mutation.",
+    "follow": "Separate Details-only authenticated explicit native tracking/highlight, truthful independent effect flags.",
+    "order": "Native/manual ordering retained; no optimizer or geometry route.",
+    "conditional": "Stops before unresolved choice/verified hard block; unknown metadata never certified.",
+    "freshness": "Exact browser/catalogue/tab/pair/SelectedCAS/checkpoint; six-second overall product bound.",
+    "publication": "Configure dispatches later frame. Matching native Follow publication clears only own completed UI intent; no recursive native Cancel callback.",
+    "noReplay": "Held input and consumed pending cannot repeat effects; uncertain native outcomes reconcile manually.",
+    "controls": "Existing native InputFeedbackButton N/R2 Next, F/X only Details Follow.",
+    "groundVerified": false,
+    "canNavigate": false
+  },
+  "nativeFollowCompileVerified": false,
+  "nativeProductControlsRuntimeVerified": false,
+  "nativeRenderingVerified": false,
+  "remoteCloneInstalled": false,
+  "originalProjectChanged": false,
+  "independentASReviewPending": true,
+  "pending": [
+    "Independent product source review before promotion.",
+    "Official WCC combined Follow/probe source, private import/readback including new fifth support ABC and all owned prefixes.",
+    "Native N/R2 Next and F/X explicit Follow, tracked-quest preservation, held input, layout/glyph fit and no nested Flash warning.",
+    "No global routing, journey optimizer, moving-marker or ground validity claim."
+  ],
+  "superseded": true,
+  "supersededReason": "Actual older detail cancellation callback could enqueue stale refresh flags over newer Follow; fixed and source-reviewed in candidate-v2.",
+  "supersededBy": {
+    "path": "/mnt/data/user/agent-state/the-traveler/destination-ui-20261008-v1/candidate-v2/report.json",
+    "sha256": "59213203fca0b181e58a6d60db1e4083c031895d4d1867635ae6e75b75766860"
+  }
+}

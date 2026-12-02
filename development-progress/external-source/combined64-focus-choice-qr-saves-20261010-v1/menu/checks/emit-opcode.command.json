@@ -1,0 +1,9 @@
+[
+  "java",
+  "-cp",
+  "/tmp/witcher-audit/ffdec/ffdec-cli.jar:/tmp/witcher-audit/native-save-quest-focus-menu-linux-20261010-v1/gate",
+  "MutateLibraryUnowned",
+  "/tmp/witcher-audit/native-save-quest-focus-menu-linux-20261010-v1/panel_ingamemenu.candidate.swf",
+  "/tmp/witcher-audit/native-save-quest-focus-menu-linux-20261010-v1/opcode.mutant.swf",
+  "opcode"
+]

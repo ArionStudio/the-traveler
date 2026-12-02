@@ -1,0 +1,6 @@
+{
+  "status": "pending_memory_retry",
+  "failure": "devicectl record failed NoneType object is not subscriptable; retry blocked by pre-existing preview_fix_verification keyword record",
+  "knowledge": "Restarting the desktop worker can leave editor foreground but wrong child focus. Inspect and click the actual EditorViewport pane before testing input; confirmed Begin106006 after click. Health.json can be briefly absent during worker startup; inspect task and process instead of repeating task start.",
+  "evidence": "completion-20261008/cold-session-4c88f0b2fe504a9593ff75990064aae6/lifecycle"
+}

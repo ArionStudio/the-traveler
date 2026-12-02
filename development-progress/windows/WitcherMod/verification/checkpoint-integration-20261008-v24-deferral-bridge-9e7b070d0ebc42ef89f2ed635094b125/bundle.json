@@ -1,0 +1,39 @@
+{
+  "schemaVersion": 1,
+  "createdUtc": "2026-10-08T15:37:46.420519+00:00",
+  "remoteRoot": "C:/WitcherMod/verification/checkpoint-integration-20261008-v24-deferral-bridge-9e7b070d0ebc42ef89f2ed635094b125",
+  "operation": "compile-checkpoint-integration-v24-deferral-bridge",
+  "sourceCount": 26,
+  "baseBundle": "/tmp/witcher-audit/checkpoint-integration-20261008-v22-deferred-checkpoint-249a20e6d34e4e2c9834c14aeeb9e7a0",
+  "allOther24V22StagedHashesPreserved": true,
+  "changedSourceSHA256": {
+    "mod-development/native-ui-probe/source/planner_deferred_checkpoint.ws": "2002f125701517730442fb9bb55d3410cd084d5e9a8fadfbf2992865623f8a5b",
+    "mod-development/native-ui-probe/source/planner_deferral_bridge.ws": "4b25f16fb91d49d1c158c1300dcc1a3230384691e26266b6ac22db4b8755744c"
+  },
+  "localFileSHA256": {
+    "compile.ps1": "782ada67da96e6a3abce181f463684a9481f4bf27944bbda766efb49537f1c05",
+    "run-tool.ps1": "de9fcaf88c54a549b25714bd4cf02b23bd4b581ae0a489f037cd77efcc81deea",
+    "analyze-compile.py": "ff4cef4cc22dd5c1610c6c492a22a046d24808130153735d4a73b602fad4516f",
+    "compile-source-hashes.json": "50dfce9d8360bc36aacdd2d8f48f9587c8d21403fae239c0500b94000155d165",
+    "native-staged-source-hashes.json": "63272fbedfe271ecd4332f547ad1771741469967a5d30bf43c65cbf43f97aa81"
+  },
+  "nativeCompilationVerified": false,
+  "remoteExecutionPerformed": false,
+  "gameEditorLaunchRequested": false,
+  "deploymentPerformed": false,
+  "focusedTests": {
+    "bridgeCases": 25,
+    "bridgeMutations": 7,
+    "originalComponentNativeASCases": 28,
+    "originalComponentMutations": 14
+  },
+  "nativeCommand": "powershell -NoProfile -ExecutionPolicy Bypass -File C:/WitcherMod/verification/checkpoint-integration-20261008-v24-deferral-bridge-9e7b070d0ebc42ef89f2ed635094b125/compile.ps1",
+  "logAnalysisCommand": "python3 /tmp/witcher-audit/checkpoint-integration-20261008-v24-deferral-bridge-9e7b070d0ebc42ef89f2ed635094b125/analyze-compile.py <downloaded logs folder>",
+  "limitations": [
+    "Existing annotation operations require official combined WCC proof",
+    "No native UI/runtime or disk-save durability claim",
+    "No native region/visit producer",
+    "All receipts must retain compiler assertions/errors/warnings separately"
+  ],
+  "supersedesUnexecutedPreparation": "/tmp/witcher-audit/checkpoint-integration-20261008-v23-deferral-bridge-a6a656655aa64631af6874fc4e5087c5"
+}

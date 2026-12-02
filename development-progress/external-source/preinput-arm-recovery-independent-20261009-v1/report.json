@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "kind": "independent-preinput-arm-recovery-review",
+  "createdUtc": "2026-10-09T12:08:22.569394+00:00",
+  "reviewer": "/root/preview_context",
+  "approved": true,
+  "scope": "Read-only Linux source review; no Windows or source edits",
+  "files": {
+    "worker.ps1": "335f82008e8f56d0c9dfe5c71e6f4a8b39345b081876c70a86514bf6d53210c1",
+    "isolated_persistence.py": "539e68562cf2c1a8521364bfcd1c95c88ef3cfcd0417461abc17c4ac7e802d7d",
+    "test_isolated_persistence.py": "60f5b1cb8faf9df43f59a6923e3728df909071e7b258542c34dc2856891ed656",
+    "test_typekeys.py": "80614735fad8d0b1f5190be28c9650930177ac83c3de0352f24cfc3021c90ea6",
+    "test_typekeys.ps1": "f425e7087f88314cd914eae57dc265cb4474031ec933e9467f0e2f7bd29694ff"
+  },
+  "frozenPackage": "/tmp/witcher-audit/preinput-arm-recovery-v2-aca013921ae044bf95d3087f78594b81/report.json",
+  "checks": {
+    "persistenceColdTypingCasesPassed": 59,
+    "clientLifecycleSmokeCasesPassed": 136,
+    "originalLateUnknownInputCounterexampleNowRejected": true,
+    "unknownStatePreserved": true,
+    "noArchiveOnRejectedRecovery": true,
+    "completeVKPlanBeforeTargetFocusOrInput": true,
+    "legacyBoundedErrorBeforeFirstKeyVerified": true,
+    "finalHealthReservationInputEvidenceFencesReviewed": true
+  },
+  "resolvedFinding": {
+    "trigger": "Read-only inspector boundary records a later unknown typekeys request",
+    "before": "Recovery retired unknown Arm despite the later request",
+    "after": "Final event check rejects before archive/retirement"
+  },
+  "remainingNativeGates": [
+    "PowerShell5 actual extracted fake-input fixture",
+    "exact reviewed worker activation",
+    "actual root-only rejected Arm recovery",
+    "native quoted typing and Save/Load trial"
+  ],
+  "powershellExecuted": false,
+  "nativeRecoveryVerified": false,
+  "diskDurabilityVerified": false
+}

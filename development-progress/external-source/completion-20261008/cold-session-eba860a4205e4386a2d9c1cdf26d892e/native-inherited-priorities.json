@@ -1,0 +1,26 @@
+[
+    {
+        "path":  "C:\\WitcherMod\\verification\\desktop-runner-v1\\runtime\\568ae3db125749a98cd6387147e5eaf9\\bin\\x64_RedKit\\editor.exe",
+        "startUtc":  "2026-10-08T23:18:06.3931832Z",
+        "ioPriority":  2,
+        "ioQueryStatus":  0,
+        "mainWindow":  0,
+        "memoryQueryStatus":  0,
+        "memoryPriority":  5,
+        "pid":  11968,
+        "priority":  "Normal",
+        "cpu":  0.796875
+    },
+    {
+        "path":  "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe",
+        "startUtc":  "2026-10-08T22:29:03.0788378Z",
+        "ioPriority":  2,
+        "ioQueryStatus":  0,
+        "mainWindow":  0,
+        "memoryQueryStatus":  0,
+        "memoryPriority":  5,
+        "pid":  14520,
+        "priority":  "Normal",
+        "cpu":  268.28125
+    }
+]

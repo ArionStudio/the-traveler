@@ -1,0 +1,32 @@
+{
+  "state": "native_stage_observed",
+  "stage": "armed",
+  "receipt": {
+    "schema": "1",
+    "source_token": "isolated-persistence-v1",
+    "request": "208001",
+    "operation": "568ae3db125749a98cd6387147e5eaf9",
+    "stage": "armed",
+    "phase": "1",
+    "reason": "",
+    "session": "108002",
+    "slot": "-1",
+    "revision": "6",
+    "count": "2",
+    "lock_owned": "true",
+    "pause_owned": "true",
+    "external_proof": "2d37e5439f34c65099c9c096003899ec5a878bead0a87ccb0f2cb88c5228ef36",
+    "created_filename": "",
+    "deferrals_verified": "false",
+    "deferral_revision": "1",
+    "deferred_count": "1",
+    "visit_count": "0",
+    "metadata_verified": "false",
+    "native_filesystem_verified": "false"
+  },
+  "personalIntegrityVerified": true,
+  "restoredCheckpointMatched": false,
+  "diskDurabilityVerified": false,
+  "visualReviewed": false,
+  "protectedLoadContinuityVerified": false
+}

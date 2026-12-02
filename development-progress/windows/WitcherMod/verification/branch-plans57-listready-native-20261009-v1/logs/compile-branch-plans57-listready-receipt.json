@@ -1,0 +1,10 @@
+{
+    "Name":  "compile-branch-plans57-listready",
+    "Executable":  "C:\\WitcherMod\\verification\\g0-isolated\\toolkit\\bin\\x64_RedKit\\wcc_lite.exe",
+    "GameLaunchRequested":  false,
+    "ProcessId":  13536,
+    "StartedUtc":  "2026-10-09T14:20:02.7801545Z",
+    "Status":  "exited",
+    "ExitCode":  0,
+    "Arguments":  "compilescripts C:/WitcherMod/verification/g0-isolated/depot/scripts -patch=C:/WitcherMod/verification/branch-plans57-listready-native-20261009-v1/source -out=C:/WitcherMod/verification/branch-plans57-listready-native-20261009-v1/outputs/v1/ -agreetoterms -noninteractivecrash -uncookDir C:/WitcherMod/verification/g0-isolated/depot/ -workspaceDir C:/WitcherMod/verification/branch-plans57-listready-native-20261009-v1/workspace/"
+}

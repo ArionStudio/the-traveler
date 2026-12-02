@@ -1,0 +1,10 @@
+{
+  "passed": [
+    "full_pinned_worker_read",
+    "pure_read_guards_only",
+    "truncated_rejected",
+    "modified_rejected",
+    "oversized_rejected"
+  ],
+  "windowsCalls": false
+}

@@ -1,0 +1,27 @@
+{
+  "status": "PASS",
+  "kind": "Linux staging consistency verification, not native compiler execution",
+  "checks": [
+    "all79bundlepins",
+    "66exactsourcefilenames",
+    "onlypersistencechanged",
+    "allsourcepins",
+    "allperfileBOMpreserved",
+    "runnernormalizedbyteexact",
+    "compilehelpernormalizedbyteexact",
+    "sameWCCexecutable",
+    "samefiveprotectedpins",
+    "helpermanifestpins",
+    "freshoperationroot",
+    "officialargsisolated",
+    "noexecutionclaimed"
+  ],
+  "bundleSHA256": "a8b850b78e1674208fe68d19de0be2a51b5c56f7ca8f7448ee612a211dcce800",
+  "sourceManifestSHA256": "e107ce356d127b148ab597e64bf04407a0828374170f9e5e8594ece56a2bb7fa",
+  "bundleFiles": 79,
+  "sourceFiles": 66,
+  "sourceDelta": [
+    "traveler_isolated_persistence.ws"
+  ],
+  "WindowsOperationsPerformed": false
+}

@@ -1,0 +1,61 @@
+{
+  "id": "853cac8df4f94d0cb2c956045364e4f7",
+  "elapsedMs": 34.943000000000005,
+  "ok": true,
+  "controls": [
+    {
+      "id": "",
+      "name": "Are you certain you wish to proceed? The game will be closed.",
+      "rect": [
+        841,
+        1773,
+        458,
+        156
+      ],
+      "isPassword": false,
+      "type": "ControlType.Window",
+      "nativeHandle": 920582
+    },
+    {
+      "id": "ContentText",
+      "name": "Do you wish to close the current game?",
+      "rect": [
+        864,
+        1830,
+        413,
+        19
+      ],
+      "isPassword": false,
+      "type": "ControlType.Text",
+      "nativeHandle": 0
+    },
+    {
+      "id": "CommandButton_6",
+      "name": "Yes",
+      "rect": [
+        1099,
+        1879,
+        85,
+        29
+      ],
+      "isPassword": false,
+      "type": "ControlType.Pane",
+      "nativeHandle": 921552
+    },
+    {
+      "id": "CommandButton_7",
+      "name": "No",
+      "rect": [
+        1191,
+        1879,
+        85,
+        29
+      ],
+      "isPassword": false,
+      "type": "ControlType.Pane",
+      "nativeHandle": 1313784
+    }
+  ],
+  "workerPid": 5436,
+  "clientElapsedMs": 406.7990439943969
+}

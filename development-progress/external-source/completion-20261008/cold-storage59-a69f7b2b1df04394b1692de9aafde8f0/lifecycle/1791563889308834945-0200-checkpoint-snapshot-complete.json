@@ -1,0 +1,46 @@
+{
+  "request": 311001,
+  "raw": "/mnt/data/user/agent-state/the-traveler/completion-20261008/cold-storage59-a69f7b2b1df04394b1692de9aafde8f0/lifecycle/checkpoint-snapshot-311001.log",
+  "logCursor": {
+    "generation": 0,
+    "offset": 7156656,
+    "head": "286172f08023607db789a5ed031e59300f5296869a733ae5323131f3d8b57d7d",
+    "head_length": 128,
+    "partial": ""
+  },
+  "savedContent": {
+    "checkpointSchema": 0,
+    "checkpointRevision": 0,
+    "manualInitialized": false,
+    "runName": "",
+    "branchName": "",
+    "checkpointTitle": "",
+    "checkpointNote": "",
+    "preferences": {
+      "respectLevels": true,
+      "levelMargin": 5,
+      "fastTravelMode": 0,
+      "fastTravelThresholdMetres": 0,
+      "ordinaryTravelMode": 0,
+      "allowBoatShortcuts": true,
+      "preserveDestination": true,
+      "allowMeditation": true,
+      "includeRevealedLocations": false,
+      "informationScope": 0,
+      "manualOrdering": false
+    },
+    "labelSchema": 0,
+    "newGamePlus": false,
+    "loadedIdentity": {
+      "assigned": false,
+      "runId": "",
+      "branchId": "",
+      "witness": "",
+      "registryRevision": 0
+    },
+    "stops": [],
+    "deferralRevision": 0,
+    "deferrals": [],
+    "visitHistory": []
+  }
+}

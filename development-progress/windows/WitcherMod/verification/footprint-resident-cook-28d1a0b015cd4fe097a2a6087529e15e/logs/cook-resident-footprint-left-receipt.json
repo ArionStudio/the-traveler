@@ -1,0 +1,10 @@
+{
+    "Name":  "cook-resident-footprint-left",
+    "Executable":  "C:\\WitcherMod\\verification\\g0-isolated\\toolkit\\bin\\x64_RedKit\\wcc_lite.exe",
+    "GameLaunchRequested":  false,
+    "ProcessId":  30384,
+    "StartedUtc":  "2026-10-09T18:08:23.5787130Z",
+    "Status":  "exited",
+    "ExitCode":  1,
+    "Arguments":  "cook -platform=pc -file=environment/textures_tileable/decals/human/human_footprint_shoe_left_mud.xbm -outdir=C:/WitcherMod/verification/footprint-resident-cook-28d1a0b015cd4fe097a2a6087529e15e/outputs/left/ -agreetoterms -noninteractivecrash -uncookDir C:/WitcherMod/verification/g0-isolated/depot/ -workspaceDir C:/WitcherMod/verification/footprint-resident-cook-28d1a0b015cd4fe097a2a6087529e15e/workspace/"
+}

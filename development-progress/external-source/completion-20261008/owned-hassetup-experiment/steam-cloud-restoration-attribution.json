@@ -1,0 +1,156 @@
+{
+  "schemaVersion": 1,
+  "finding": "Steam Cloud restored nine existing historical autosave files into the personal game directory. These are not newly generated test-session autosaves.",
+  "attribution": {
+    "writer": "Steam Cloud sync",
+    "appId": 292030,
+    "logLocalTime": "2026-10-08T22:34:14+02:00",
+    "utcTime": "2026-10-08T20:34:14Z",
+    "result": "Download complete, result OK; Successfully synced to ChangeNumber 10",
+    "allNineExplicitDownloadOK": true
+  },
+  "personalDirectory": {
+    "originalExpectedCount": 80,
+    "observedCount": 89,
+    "extraCount": 9,
+    "changedOriginalRows": [],
+    "original80UnchangedReportedByParent": true,
+    "files": [
+      {
+        "name": "AutoSave_10034b_7ea49400_1551c4b.json",
+        "bytes": 423,
+        "sha256": "e816b1f03eaadf2723386b2b0c9f2305b6cb31117899c9f50856e3410488bbd0",
+        "createdUtc": "2026-10-08T20:34:14.7667101Z",
+        "modifiedUtc": "2026-10-06T03:21:06.0000000Z",
+        "historicalBytesAndSHA256Match": true,
+        "steamDownloadOKLine": 104
+      },
+      {
+        "name": "AutoSave_10034b_7ea49400_1551c4b.png",
+        "bytes": 32850,
+        "sha256": "f6134e18f7d818008cdcfd29908e589a85aeaabb42a684f8d6b00aeb5b5d3c0a",
+        "createdUtc": "2026-10-08T20:34:14.7677623Z",
+        "modifiedUtc": "2026-10-06T03:21:06.0000000Z",
+        "historicalBytesAndSHA256Match": true,
+        "steamDownloadOKLine": 106
+      },
+      {
+        "name": "AutoSave_10034b_7ea49400_1551c4b.sav",
+        "bytes": 1149630,
+        "sha256": "2be6c2c388aa212ab54edf0b257b16e6def94a8e37b9c0f159a0f8aa847b248f",
+        "createdUtc": "2026-10-08T20:34:14.8752237Z",
+        "modifiedUtc": "2026-10-06T03:21:06.0000000Z",
+        "historicalBytesAndSHA256Match": true,
+        "steamDownloadOKLine": 111
+      },
+      {
+        "name": "AutoSave_108d8d_7ea49400_14aee0b.json",
+        "bytes": 423,
+        "sha256": "e816b1f03eaadf2723386b2b0c9f2305b6cb31117899c9f50856e3410488bbd0",
+        "createdUtc": "2026-10-08T20:34:14.7647113Z",
+        "modifiedUtc": "2026-10-06T03:10:58.0000000Z",
+        "historicalBytesAndSHA256Match": true,
+        "steamDownloadOKLine": 105
+      },
+      {
+        "name": "AutoSave_108d8d_7ea49400_14aee0b.png",
+        "bytes": 41819,
+        "sha256": "956b7385b711e3e9221bbe4f6cb93a95eeb1492d59ab9e288359dbcc98593107",
+        "createdUtc": "2026-10-08T20:34:14.7667101Z",
+        "modifiedUtc": "2026-10-06T03:10:58.0000000Z",
+        "historicalBytesAndSHA256Match": true,
+        "steamDownloadOKLine": 107
+      },
+      {
+        "name": "AutoSave_108d8d_7ea49400_14aee0b.sav",
+        "bytes": 1146429,
+        "sha256": "3dde55e0f28c952058041b8059c9684efb1ee47a2a35204b0f16cbf337b79a42",
+        "createdUtc": "2026-10-08T20:34:14.5781247Z",
+        "modifiedUtc": "2026-10-06T03:10:59.0000000Z",
+        "historicalBytesAndSHA256Match": true,
+        "steamDownloadOKLine": 97
+      },
+      {
+        "name": "AutoSave_108d8d_7ea49400_1501846.json",
+        "bytes": 423,
+        "sha256": "e816b1f03eaadf2723386b2b0c9f2305b6cb31117899c9f50856e3410488bbd0",
+        "createdUtc": "2026-10-08T20:34:14.6050883Z",
+        "modifiedUtc": "2026-10-06T03:16:05.0000000Z",
+        "historicalBytesAndSHA256Match": true,
+        "steamDownloadOKLine": 99
+      },
+      {
+        "name": "AutoSave_108d8d_7ea49400_1501846.png",
+        "bytes": 64669,
+        "sha256": "f7525959ddfd3999f13d69ddc6c8fe337cf83f4d9719b3b328cb5aaf07f529c9",
+        "createdUtc": "2026-10-08T20:34:14.4739582Z",
+        "modifiedUtc": "2026-10-06T03:16:06.0000000Z",
+        "historicalBytesAndSHA256Match": true,
+        "steamDownloadOKLine": 95
+      },
+      {
+        "name": "AutoSave_108d8d_7ea49400_1501846.sav",
+        "bytes": 1147804,
+        "sha256": "05c3b454e59ebdef471842b39bd778bdb3ff3a49d5915920ff3f14ea3c383012",
+        "createdUtc": "2026-10-08T20:34:14.8125198Z",
+        "modifiedUtc": "2026-10-06T03:16:05.0000000Z",
+        "historicalBytesAndSHA256Match": true,
+        "steamDownloadOKLine": 109
+      }
+    ]
+  },
+  "protectionTiming": {
+    "beginRequestToken": 2802,
+    "beginLocalTime": "2026-10-08T22:31:53+02:00",
+    "beginUtcTime": "2026-10-08T20:31:53Z",
+    "receiptSavesLocked": true,
+    "restorationOccurredAfterBegin": true,
+    "saveLockDoesNotPreventExternalSteamDownloads": true
+  },
+  "nativePathEvidence": {
+    "welcomeNativeSaveRoot": "C:/Users/user/Documents/TheTraveler-Verification-568ae3db125749a98cd6387147e5eaf9/gamesaves",
+    "fixtureReadsAfterProjectUseOwnedSaveRoot": true,
+    "personalNativeSaveWriteObserved": false,
+    "wholeFilesystemIsolationProven": false
+  },
+  "action": {
+    "saveFilesModifiedByAnalysis": false,
+    "saveFilesDeletedOrRestoredByAnalysis": false,
+    "baselineAutomaticallyAccepted": false,
+    "parentPlansExplicitFreshReadOnly89FileSnapshot": true,
+    "engineIsolationChangeRequiredByThisIncident": false,
+    "futureSnapshotsMustCompareExactMembership": true
+  },
+  "evidence": [
+    {
+      "path": "/mnt/data/user/agent-state/the-traveler/completion-20261008/owned-hassetup-experiment/personal-save-difference.json",
+      "bytes": 2494,
+      "sha256": "5d896f863adabd774b8364d921947b23228fe18adc10e473534cbe12b660d29a"
+    },
+    {
+      "path": "/mnt/data/user/agent-state/the-traveler/completion-20261008/owned-hassetup-experiment/steam-cloud-save-restoration.log",
+      "bytes": 15780,
+      "sha256": "8a3f01e3b54e7f49af50a258e165e3d18b660630e4669a600458b2cfb83c0df0"
+    },
+    {
+      "path": "/mnt/data/user/agent-state/the-traveler/windows-resume-20261008/steam-extra-saves-manifest.json",
+      "bytes": 2732,
+      "sha256": "383405ee2d7c691660368b9431174efd07c8bd8c2486c96fd1be2efa027732c9"
+    },
+    {
+      "path": "/mnt/data/user/agent-state/the-traveler/completion-20261008/cold-session-142e132500614c8f855029d23c755a27/lifecycle/console-receipts.log",
+      "bytes": 3678,
+      "sha256": "1cc7c624eb7f5090fd71a40873c42df824423dcf7d81f401e4c0725978070569"
+    },
+    {
+      "path": "/mnt/data/user/agent-state/the-traveler/completion-20261008/cold-session-142e132500614c8f855029d23c755a27/lifecycle/fresh-load.log",
+      "bytes": 6262640,
+      "sha256": "0c8473177f7952b5c86e0ec67312cc16f1778a295966e6d5da1cd9d4962c5f3d"
+    }
+  ],
+  "primaryDocumentation": {
+    "url": "https://partner.steamgames.com/doc/features/cloud?l=english",
+    "scope": "Auto-Cloud uses configured root/subdirectory groups and Steam performs synchronization; native engine title and save-lock changes do not configure those groups."
+  },
+  "scope": "This exact nine-file restoration is attributed. It does not prove all future personal-directory writes are excluded, attribute the Steam sync trigger, or authorize save deletion."
+}

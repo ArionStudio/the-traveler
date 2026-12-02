@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "installedNativeSources": 59,
+  "normalCloseVerified": true,
+  "nativeRegistryObserved": {
+    "library": "invalid_head",
+    "presets": "invalid_head",
+    "branchPlans": "invalid_head",
+    "runCopies": "expected_missing"
+  },
+  "nativeCodecObserved": {
+    "strcharClamp": true,
+    "literalRoundtrip": true,
+    "legacyRoundtrip": true,
+    "lexicalBoundary": false,
+    "singleLine": true
+  },
+  "unicodeRoundtripVerified": false,
+  "notes": [
+    "Prior StrChar BMP sample truncates to ANSI, so prior result is not Unicode evidence.",
+    "Stock native INI parser selects ParseNumber for unquoted colon headers; fix quote defaults.",
+    "No traveler groups persisted in owned user/editoruser/dx12user/profile.settings."
+  ],
+  "diskDurabilityVerified": false,
+  "complete": false
+}

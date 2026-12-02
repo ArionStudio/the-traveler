@@ -1,0 +1,879 @@
+{
+  "kind": "native-ground-route-source-audit-v2",
+  "atUtc": "2026-10-07T13:47:21.206053+00:00",
+  "method": "Read-only SSH inventory/text scan of the current isolated Windows depot, in-memory ZIP transfer of full native import and scoped caller files, and local complete declaration/call-site review. No remote file writes, GUI input, compiler execution, game execution or live project changes.",
+  "sourceScope": {
+    "privateRoot": "/tmp/witcher-feasibility-current/ground-route-full-imports",
+    "windowsRoot": "C:\\WitcherMod\\verification\\g0-isolated\\depot\\scripts",
+    "collectedAtUtc": "2026-10-07T13:44:09.3385673Z",
+    "fullCurrentDepotTextScanned": true,
+    "currentDepotWSFilesScanned": 1527,
+    "currentDepotWSBytes": 12146258,
+    "fullFilesPrivatelyCollected": 333,
+    "privatelyCollectedBytes": 5207448,
+    "nativeImportDeclarationFilesCollected": 182,
+    "scopedFilenameFilesCollected": 108,
+    "uncappedApiHitFiles": 84,
+    "uncappedApiHitLines": 355,
+    "nativeFunctionDeclarationsReviewed": 2699,
+    "unparsedNativeFunctionStarts": 0,
+    "vectorArrayFunctionDeclarations": 3,
+    "broadNavigationImportMatchesReviewed": 77,
+    "manifestPrivatePath": "/tmp/witcher-feasibility-current/ground-route-full-imports/collection.json",
+    "manifestSha256": "6ac57b8c1644cf95204c3d3bf6450908f6ad80dea3ab9398f20805e17daf38cf",
+    "allCollectedFileHashesVerified": true,
+    "mismatchedHashes": 0,
+    "filenameSelection": "horse|path|movement|move|navigation|steering|waypoint|road|r4player|commonmap",
+    "apiSelection": "GetPath\\s*\\(|GetPathPointInDistance|StartRoadFollowing|GetWorldPoint|GetPointsCount|GetVolumePathManager|CPathComponent|FindPath|FindRoute|PathFind|Navigation[A-Z]|navQuery|cookedWaypoints|cookedExplorations|RoadFollowing|CAIMoveAlongPath",
+    "coverageLimit": "All 1527 current base-depot script texts were scanned and all detected native class/function declaration files copied in full. Full sources for 1194 unselected files, DLC/other depot scripts, engine native implementation, binary world/nav/road resources and authored resource graph connectivity were not examined. This does not establish global API absence.",
+    "remoteWrites": false,
+    "guiInput": false
+  },
+  "findings": [
+    {
+      "file": "scripts/game/components/movingAgentComponent.ws",
+      "sha256": "15bda53d8b781e613316a8728143a81a5af6f33e75a7bb070af2b537a9122a8f",
+      "symbols": [
+        {
+          "symbol": "GetPathPointInDistance",
+          "lines": [
+            64
+          ]
+        },
+        {
+          "symbol": "CanGoStraightToDestination",
+          "lines": [
+            50
+          ]
+        },
+        {
+          "symbol": "GetEndOfLineNavMeshPosition",
+          "lines": [
+            57
+          ]
+        },
+        {
+          "symbol": "CheckLineCollisionNavmesh",
+          "lines": [
+            117
+          ]
+        }
+      ],
+      "classification": "existing-agent-sampler-and-local-checks",
+      "finding": "GetPathPointInDistance(distance,out position) has no destination or origin argument. It samples an agent-owned path and does not return a waypoint array. The other functions are direct/local checks, not arbitrary obstacle-avoiding route constructors."
+    },
+    {
+      "file": "scripts/game/behavior_tree/tasks/movement/btTaskMove.ws",
+      "sha256": "19435920f6fcede07eb604eed19babb30245fcc60b4e48eca077e91561dfea6d",
+      "symbols": [
+        {
+          "symbol": "CBTTaskFlyPursueTarget",
+          "lines": [
+            124,
+            397
+          ]
+        },
+        {
+          "symbol": "CBTTaskUnderwaterPursueTarget",
+          "lines": [
+            418,
+            662
+          ]
+        },
+        {
+          "symbol": "GetPathPointInDistance",
+          "lines": [
+            354,
+            619
+          ]
+        }
+      ],
+      "classification": "actual-existing-agent-call-sites",
+      "finding": "Two GetPathPointInDistance(10.f,out position) calls in this file occur in flying and underwater task classes. The full import/caller collection also reveals a third call in CBTTaskFlyAround.DoTrace. These sample an NPC-owned path; no arbitrary origin/target query or waypoint array is established."
+    },
+    {
+      "file": "scripts/game/components/movingAgentComponent.ws",
+      "sha256": "15bda53d8b781e613316a8728143a81a5af6f33e75a7bb070af2b537a9122a8f",
+      "symbols": [
+        {
+          "symbol": "StartRoadFollowing",
+          "lines": [
+            118
+          ]
+        },
+        {
+          "symbol": "ResetRoadFollowing",
+          "lines": [
+            119
+          ]
+        }
+      ],
+      "classification": "movement-state-api-not-readonly-solver",
+      "finding": "StartRoadFollowing(speed,maxAngle,maxDistance,out correctedDirection) supplies a corrected direction, takes no target endpoint and returns no path geometry. Its Start/Reset API suggests agent-state control; its native body is not visible in these script copies. It is unsuitable as an independently proven read-only geometry query, and must not be invoked on the player/horse to manufacture a route.",
+      "nativeBodyAvailable": false
+    },
+    {
+      "file": "scripts/game/actor.ws",
+      "sha256": "96e7434ba8cf6ddf7426ff2cb83186be4739a1bf49dc34169d82b337faa26d3d",
+      "symbols": [
+        {
+          "symbol": "GetMovingAgentComponent",
+          "lines": [
+            622,
+            1011,
+            1116,
+            1146,
+            1162,
+            1668,
+            1682,
+            2142,
+            3352,
+            3374,
+            4040,
+            4320,
+            4329,
+            4337,
+            4421,
+            4870,
+            5969,
+            6397,
+            6403,
+            6768
+          ]
+        },
+        {
+          "symbol": "EnablePathEngineAgent",
+          "lines": [
+            1015
+          ]
+        },
+        {
+          "symbol": "OnCanFindPath",
+          "lines": [
+            3382
+          ]
+        },
+        {
+          "symbol": "OnCannotFindPath",
+          "lines": [
+            3385
+          ]
+        }
+      ],
+      "classification": "actor-engine-integration",
+      "finding": "GetMovingAgentComponent provides a component handle; EnablePathEngineAgent changes actor navigation state. Path callbacks identify an actor and contain no waypoint array. These are not separate read-only arbitrary endpoint queries."
+    },
+    {
+      "file": "scripts/game/movement/navigationReachabilityQueryInterface.ws",
+      "sha256": "76053a0a6fc3282ed6582f22547729795b6dee2364a82699bdcf0e36701c326a",
+      "symbols": [
+        {
+          "symbol": "TestActorsList",
+          "lines": [
+            16
+          ]
+        },
+        {
+          "symbol": "GetLastOutput",
+          "lines": [
+            10
+          ]
+        },
+        {
+          "symbol": "GetOutputClosestDistance",
+          "lines": [
+            12
+          ]
+        },
+        {
+          "symbol": "GetOutputClosestEntity",
+          "lines": [
+            13
+          ]
+        }
+      ],
+      "classification": "actor-reachability-without-geometry",
+      "finding": "Origin is a CActor and target input is array<CActor>. Output is async state, closest distance and entity. There is no imported vector-target/waypoint-list output in this declaration."
+    },
+    {
+      "file": "scripts/game/player/r4Player.ws",
+      "sha256": "1c5b4a33875d68f03a07e6b35a031345f68c334794ac798ab4284a99ca40c15a",
+      "symbols": [
+        {
+          "symbol": "navQuery",
+          "lines": [
+            198,
+            592,
+            6421,
+            6430,
+            6435,
+            6456,
+            6465,
+            6470,
+            8328
+          ]
+        },
+        {
+          "symbol": "CanFindPathToTarget",
+          "lines": [
+            6278,
+            6400
+          ]
+        },
+        {
+          "symbol": "SetHorseNav",
+          "lines": [
+            409
+          ]
+        }
+      ],
+      "classification": "player-owned-combat-query",
+      "finding": "The player allocates navQuery and uses it for combat target reachability. CanFindPathToTarget is private. It does not expose geometry and must remain untouched by planner queries. SetHorseNav stores a state flag and cannot solve a horse route."
+    },
+    {
+      "file": "scripts/game/ai/volumePathManager.ws",
+      "sha256": "c2d5fa7645a73305d87cd688878ca8e7c04ccadd884ee43a02f595b50dc8bd98",
+      "symbols": [
+        {
+          "symbol": "GetPath",
+          "lines": [
+            8
+          ]
+        },
+        {
+          "symbol": "GetPointAlongPath",
+          "lines": [
+            9
+          ]
+        },
+        {
+          "symbol": "IsPathfindingNeeded",
+          "lines": [
+            10
+          ]
+        }
+      ],
+      "classification": "arbitrary-vector-geometry-volumetric-domain",
+      "finding": "This is the observed arbitrary start/end vector API returning array<Vector>. Official WCC compilation of the owned probe was reported by the parent; no ground/horse runtime proof follows from compilation or this declaration."
+    },
+    {
+      "file": "scripts/engine/world.ws",
+      "sha256": "543a33b221ede62447c90d2db2a6e818dc56f7b83d3b3c77fd1d2340f9fc133c",
+      "symbols": [
+        {
+          "symbol": "NavigationLineTest",
+          "lines": [
+            43
+          ]
+        },
+        {
+          "symbol": "NavigationCircleTest",
+          "lines": [
+            47
+          ]
+        },
+        {
+          "symbol": "NavigationFindSafeSpot",
+          "lines": [
+            70
+          ]
+        },
+        {
+          "symbol": "NavigationComputeZ",
+          "lines": [
+            74
+          ]
+        },
+        {
+          "symbol": "NavigationClosestObstacleToLine",
+          "lines": [
+            55
+          ]
+        }
+      ],
+      "classification": "segment-and-nav-surface-primitives",
+      "finding": "Segment/circle tests, safe-spot search, height query and nearest obstruction do not provide an arbitrary waypoint-list solver. Surface projection cannot convert volumetric output into certified ground routing."
+    },
+    {
+      "file": "scripts/engine/pathComponent.ws",
+      "sha256": "ac73ba2bedff6ad3e47e1c2eea2de4dd625a8bc2a548342a63c82f38eea67189",
+      "symbols": [
+        {
+          "symbol": "GetPointsCount",
+          "lines": [
+            26
+          ]
+        },
+        {
+          "symbol": "GetWorldPoint",
+          "lines": [
+            27
+          ]
+        },
+        {
+          "symbol": "GetNextPointOnPath",
+          "lines": [
+            21
+          ]
+        },
+        {
+          "symbol": "GetClosestPointOnPath",
+          "lines": [
+            13
+          ]
+        }
+      ],
+      "classification": "readable-authored-path-component",
+      "finding": "An existing CPathComponent can expose authored points in world coordinates and samples along its own path. The API neither constructs a route between arbitrary endpoints nor exposes a whole-world connected road graph."
+    },
+    {
+      "file": "scripts/engine/game.ws",
+      "sha256": "bd08072a0d58b33cde9ee67d32193491989a4a4becaaa3988868e69262137af4",
+      "symbols": [
+        {
+          "symbol": "GetEntitiesByTag",
+          "lines": [
+            140
+          ]
+        }
+      ],
+      "classification": "authored-path-discovery-candidate",
+      "finding": "GetEntitiesByTag(tag,out array<CEntity>) can locate already-loaded tagged entities. A verified existing authored-path tag is required; arbitrary tags or map-pin tags are not proof of a path entity."
+    },
+    {
+      "file": "scripts/engine/entity.ws",
+      "sha256": "a94b54d5c704df86dccf08539836f83ec8de90f395b74abb036b1c2668210bf7",
+      "symbols": [
+        {
+          "symbol": "GetComponentByClassName",
+          "lines": [
+            249,
+            385
+          ]
+        },
+        {
+          "symbol": "GetComponentsByClassName",
+          "lines": [
+            252
+          ]
+        }
+      ],
+      "classification": "authored-component-read-candidate",
+      "finding": "GetComponentByClassName(CPathComponent) can inspect an existing matched entity. Read-only component access does not require spawning, actor movement, enabling map paths or quest-state changes."
+    },
+    {
+      "file": "scripts/game/behavior_tree/latent/behTreeLatentMoveAlongPath.ws",
+      "sha256": "23e19551b705f5f5f4c2d796618b151e2d8421fca8837d53bd48918e1c38987e",
+      "symbols": [
+        {
+          "symbol": "W3ActorLatentActionMoveAlongPath",
+          "lines": [
+            6,
+            46,
+            91
+          ]
+        },
+        {
+          "symbol": "pathTag",
+          "lines": [
+            10,
+            31,
+            71,
+            113
+          ]
+        },
+        {
+          "symbol": "CAIMoveAlongPathAction",
+          "lines": [
+            27,
+            28
+          ]
+        },
+        {
+          "symbol": "dontCareAboutNavigable",
+          "lines": [
+            16,
+            23,
+            37,
+            80,
+            122
+          ]
+        }
+      ],
+      "classification": "npc-follow-authored-path-action",
+      "finding": "A behavior-tree action uses a pathTag with directional/start/movement parameters. It starts NPC movement rather than returning a planner route. The optional dontCareAboutNavigable flag also prevents treating every authored path as verified traversable ground geometry."
+    },
+    {
+      "file": "scripts/engine/CEnvironmentDefinition.ws",
+      "sha256": "77e7c0f6df21f390c8ec296965a43cf9ebee51a031cc1a087f477d14045b5c69",
+      "symbols": [
+        {
+          "symbol": "CWayPointsCollectionsSet",
+          "lines": [
+            837,
+            861
+          ]
+        },
+        {
+          "symbol": "CGameWorld",
+          "lines": [
+            839
+          ]
+        },
+        {
+          "symbol": "cookedWaypoints",
+          "lines": [
+            861
+          ]
+        },
+        {
+          "symbol": "CCookedExplorations",
+          "lines": [
+            836,
+            860
+          ]
+        },
+        {
+          "symbol": "cookedExplorations",
+          "lines": [
+            860
+          ]
+        }
+      ],
+      "classification": "opaque-cooked-resource-holder",
+      "finding": "CGameWorld contains cookedWaypoints and cookedExplorations resources. The copied imported resource classes are empty; no script node/edge/portal enumeration or ground-route query method is exposed here. Existence of a resource field is not usable graph extraction."
+    },
+    {
+      "file": "scripts/engine/components.ws",
+      "sha256": "3e642229d241d50c411107627455b3a16c862a2f2a17c3080403cea0e440c598",
+      "symbols": [
+        {
+          "symbol": "GetWorldPoints",
+          "lines": [
+            453
+          ]
+        },
+        {
+          "symbol": "CAreaComponent",
+          "lines": [
+            431,
+            586
+          ]
+        },
+        {
+          "symbol": "CWayPointComponent",
+          "lines": [
+            546
+          ]
+        }
+      ],
+      "classification": "non-routing-points",
+      "finding": "GetWorldPoints belongs to CAreaComponent and represents shape geometry. CWayPointComponent is an empty imported class. Polygon points are not automatically a route/road graph."
+    },
+    {
+      "file": "scripts/game/commonMapManager.ws",
+      "sha256": "e64cabf2a1dc155fa81d7ae0207865cdb3f27d8a2fe4f4bd33e3c9243a90bb50",
+      "symbols": [
+        {
+          "symbol": "SMapPathInstance",
+          "lines": [
+            55,
+            367
+          ]
+        },
+        {
+          "symbol": "EnableMapPath",
+          "lines": [
+            139
+          ]
+        },
+        {
+          "symbol": "SetHintWaypointParameters",
+          "lines": [
+            101
+          ]
+        },
+        {
+          "symbol": "ShowHintWaypoints",
+          "lines": [
+            119
+          ]
+        },
+        {
+          "symbol": "AddMapPathToMinimap",
+          "lines": [
+            367
+          ]
+        }
+      ],
+      "classification": "native-display-adapters-no-path-readback",
+      "finding": "SMapPathInstance contains id, origin position and spline points; AddMapPathToMinimap forwards existing geometry. EnableMapPath(tag,enable,width,segmentLength,color) is display control with no geometry return. Hint waypoint APIs configure/show existing native guidance, not independent route solving."
+    },
+    {
+      "file": "scripts/game/vehicles/horse/states/exploration.ws",
+      "sha256": "824e0c91d05cd3d5027c663d7bf4d47f9124793b265374475d208f5fa17adcd3",
+      "symbols": [
+        {
+          "symbol": "ApplyCorrection",
+          "lines": [
+            756,
+            1048
+          ]
+        },
+        {
+          "symbol": "StartRoadFollowing",
+          "lines": [
+            1187
+          ]
+        },
+        {
+          "symbol": "ResetRoadFollowing",
+          "lines": [
+            766,
+            776
+          ]
+        },
+        {
+          "symbol": "IsHorseOnNavMesh",
+          "lines": [
+            3552
+          ]
+        },
+        {
+          "symbol": "PerformWaterJumpTest",
+          "lines": [
+            1654,
+            2408,
+            2460
+          ]
+        }
+      ],
+      "classification": "verified-horse-steering-caller",
+      "finding": "ApplyCorrection uses current stick input, horse heading and speed. One StartRoadFollowing call at 1187 updates isFollowingRoad and corrected direction; ResetRoadFollowing calls at 766/776 reset that state when correction/input changes. Subsequent navmesh direction correction controls steering. This is current ridden-horse road following, not an arbitrary endpoint geometry query. IsHorseOnNavMesh reads the existing component flag; the array<Vector> in PerformWaterJumpTest contains two constructed forward test positions, not a returned route.",
+      "stateControlling": true,
+      "waypointArrayReturned": false
+    },
+    {
+      "file": "scripts/game/behavior_tree/tasks/idle/btTaskFlyAround.ws",
+      "sha256": "e3f0eb075162a5293a26af59e9c79d42414f75aaaeb2dd7bcded7be473f28597",
+      "symbols": [
+        {
+          "symbol": "CBTTaskFlyAround",
+          "lines": [
+            6,
+            230,
+            247,
+            248
+          ]
+        },
+        {
+          "symbol": "DoTrace",
+          "lines": [
+            186
+          ]
+        },
+        {
+          "symbol": "GetPathPointInDistance",
+          "lines": [
+            192
+          ]
+        },
+        {
+          "symbol": "UsePathfinding",
+          "lines": [
+            169
+          ]
+        }
+      ],
+      "classification": "additional-flying-existing-agent-sampler",
+      "finding": "GetPathPointInDistance at 192 belongs to CBTTaskFlyAround.DoTrace; it samples the NPC path then performs vertical ceiling/altitude checks. UsePathfinding at 169 occurs during that active flying task. Neither establishes an isolated read-only ground route query."
+    },
+    {
+      "file": "scripts/game/behavior_tree/ai_parameters/actionParams.ws",
+      "sha256": "015f6c82315a8b187d41af59cdf3758e1e1c08a26c6ab7677615e90d7dc11b29",
+      "symbols": [
+        {
+          "symbol": "CAIMoveAlongPathAction",
+          "lines": [
+            199,
+            262,
+            297,
+            321
+          ]
+        },
+        {
+          "symbol": "CAIMoveAlongPathParams",
+          "lines": [
+            201,
+            207,
+            222,
+            273,
+            308,
+            333,
+            396
+          ]
+        },
+        {
+          "symbol": "pathTag",
+          "lines": [
+            227,
+            361,
+            398,
+            484,
+            518,
+            639,
+            670,
+            701
+          ]
+        },
+        {
+          "symbol": "steeringGraph",
+          "lines": [
+            212,
+            214,
+            234,
+            257,
+            339,
+            368,
+            391,
+            405,
+            492,
+            511,
+            526,
+            528
+          ]
+        },
+        {
+          "symbol": "dontCareAboutNavigable",
+          "lines": [
+            238,
+            250,
+            372,
+            385,
+            409,
+            495,
+            506,
+            530
+          ]
+        },
+        {
+          "symbol": "useExplorations",
+          "lines": [
+            237,
+            249,
+            371,
+            384,
+            408
+          ]
+        }
+      ],
+      "classification": "authored-path-action-resource-reference",
+      "finding": "CAIMoveAlongPathAction/Params reference the actual manual_pathfollow.w2steer steering resource and the move_along_path behavior tree. Editable pathTag selects an authored path; direction, start, margin, movement, exploration and navigability options control actor behavior. No exact world entity tag or whole-road graph connections are established by these definitions.",
+      "authoredSteeringResource": "gameplay/behaviors/npc/steering/action/manual_pathfollow/manual_pathfollow.w2steer",
+      "authoredBehaviorReference": "resdef:ai/scripted_actions/move_along_path",
+      "binaryResourcesInspected": false
+    },
+    {
+      "file": "scripts/game/behavior_tree/tasks/movement/btTaskMoveToWaypoint.ws",
+      "sha256": "76c1ce32edb070c994c615e6bb2078c84acdb93980def5f776933cb432adc9d3",
+      "symbols": [
+        {
+          "symbol": "CBTTaskMoveToWaypoint",
+          "lines": [
+            6,
+            66
+          ]
+        },
+        {
+          "symbol": "GetEntityByTag",
+          "lines": [
+            26
+          ]
+        },
+        {
+          "symbol": "ActionMoveTo",
+          "lines": [
+            34,
+            39
+          ]
+        }
+      ],
+      "classification": "ground-actor-movement-to-tagged-waypoint",
+      "finding": "Resolves a configured waypoint tag to one entity position and invokes actor.ActionMoveTo. This initiates actor movement and returns action status, not path geometry. Waypoint tag definitions and inter-waypoint connectivity are not present here."
+    },
+    {
+      "file": "scripts/game/movement/locomotionAPI.ws",
+      "sha256": "594ba240a0628f78547609ba0df22cd9614b36a8ff81ab64b218c538858fff33",
+      "symbols": [
+        {
+          "symbol": "CMoveTRGScript",
+          "lines": [
+            12
+          ]
+        },
+        {
+          "symbol": "Seek",
+          "lines": [
+            47
+          ]
+        },
+        {
+          "symbol": "Flee",
+          "lines": [
+            48
+          ]
+        },
+        {
+          "symbol": "Pursue",
+          "lines": [
+            49
+          ]
+        },
+        {
+          "symbol": "SetHeadingGoal",
+          "lines": [
+            21
+          ]
+        },
+        {
+          "symbol": "SetSpeedGoal",
+          "lines": [
+            29
+          ]
+        }
+      ],
+      "classification": "local-steering-not-global-route",
+      "finding": "Seek/Flee/Pursue return direction vectors for an agent-backed steering target; SetHeadingGoal/SetSpeedGoal change movement goals. No independent start/end waypoint array or graph enumeration is exposed."
+    },
+    {
+      "file": "scripts/game/actor.ws",
+      "sha256": "96e7434ba8cf6ddf7426ff2cb83186be4739a1bf49dc34169d82b337faa26d3d",
+      "symbols": [
+        {
+          "symbol": "ActionMoveTo",
+          "lines": [
+            775
+          ]
+        },
+        {
+          "symbol": "ActionMoveToAsync",
+          "lines": [
+            777
+          ]
+        },
+        {
+          "symbol": "GetMoveDestination",
+          "lines": [
+            989
+          ]
+        }
+      ],
+      "classification": "ground-actor-action-not-query",
+      "finding": "ActionMoveTo/Async accept a target position and initiate actor locomotion, returning bool action status. GetMoveDestination provides only current movement destination. They do not expose arbitrary route geometry without actor state changes."
+    },
+    {
+      "file": "scripts/game/quests/quest_function.ws",
+      "sha256": "11bc179ede6d6e66363ef9580905bd12dacaf818492d18a5947323af208df337",
+      "symbols": [
+        {
+          "symbol": "EnableMapPath",
+          "lines": [
+            6026,
+            6031
+          ]
+        }
+      ],
+      "classification": "native-map-path-quest-wrapper",
+      "finding": "The EnableMapPath quest function forwards its tag and display parameters to commonMapManager.EnableMapPath. It returns no geometry or connections and would change display state; no exact already-loaded path tag was verified."
+    }
+  ],
+  "conclusion": {
+    "arbitraryGroundWaypointArrayApiFoundInSearchedSubset": false,
+    "arbitraryHorseWaypointArrayApiFoundInSearchedSubset": false,
+    "nativeVolumeArrayApiAvailable": true,
+    "readOnlyAuthoredPointAccessCandidate": true,
+    "volumeRouteCertifiedForGround": false,
+    "runtimePerformed": false,
+    "globalApiAbsenceClaim": false,
+    "completeConnectedGroundGraphProven": false,
+    "currentNativeImportSurfaceReviewed": true,
+    "arbitraryGroundWaypointArrayApiFoundInCurrentScriptImports": false,
+    "arbitraryHorseWaypointArrayApiFoundInCurrentScriptImports": false,
+    "horseRoadFollowingStateControlConfirmedByCaller": true,
+    "engineNativeImplementationInspected": false,
+    "binaryAuthoredNavGraphInspected": false
+  },
+  "smallestNextProof": {
+    "purpose": "Prove read-only access to one existing authored path before evaluating graph completeness.",
+    "prerequisite": "Obtain an exact already-loaded CPathComponent entity tag from REDkit entity properties or a verified authored resource, along with current world and intended movement/floor context. No tag has been verified in these local copies.",
+    "candidateCalls": [
+      "theGame.GetEntitiesByTag(knownTag,out entities)",
+      "entity.GetComponentByClassName(CPathComponent)",
+      "path.GetPointsCount()",
+      "path.GetWorldPoint(index)"
+    ],
+    "bounds": "One explicit invocation, one verified tag, reject more than a small preset entity/point cap, log original XYZ/world, no entity creation/movement and no enabling native path display.",
+    "acceptance": "Actual existing CPathComponent found; bounded native world points logged; source tag/world and authored path match. Separately validate route direction, floor, movement restrictions, active doors/quest state and segment reachability. Passing extraction does not prove global routing.",
+    "forbidden": [
+      "StartRoadFollowing/ResetRoadFollowing on player or horse",
+      "reuse/mutate player navQuery",
+      "spawn dummy actor to query map pins",
+      "project volume path onto floor and label it ground-safe",
+      "straight-line substitute for missing geometry",
+      "automatic HUD/map/world route rendering"
+    ],
+    "parallelReadOnlyFollowUp": "Current base-depot native declaration and scoped horse/ground caller coverage is now complete for the documented selector. Next inspect the actual authored path/road/nav resource schema and world entity tags, including manual_pathfollow.w2steer and cooked waypoint/nav representations, before any graph claim. Source-only investigation cannot establish runtime walkability or complete connectivity."
+  },
+  "existingProbeStatus": {
+    "probe": "mod-development/verification/probes/traveler_path_query.ws",
+    "officialWccCompiledExitCode": 0,
+    "source": "Parent reported official isolated WCC compilation success after prior source audit; this agent did not run compiler/game.",
+    "runtimeGroundProof": false
+  },
+  "liveProjectFilesChanged": false,
+  "previousPartialScope": {
+    "privateRoot": "/tmp/witcher-feasibility-current",
+    "allCopiedWSFiles": 98,
+    "mainScriptsCopiedWSFiles": 82,
+    "fullCurrentDepotSearched": false,
+    "olderWindowsApiSearchReceipt": "docs/reviews/feasibility-evidence/windows-api-search.json",
+    "olderSearchReceiptHits": 100,
+    "olderSearchReceiptExhaustive": false,
+    "note": "98 private WS copies across several captured subsets; this is not the full 1527-script depot. Five main-menu copies arrived locally during this audit and were searched too. No API-absence claim beyond this subset."
+  },
+  "importSurfaceSummary": {
+    "nativeDeclarationsParsed": 2699,
+    "parseStartCountMatched": 2699,
+    "vectorArrayDeclarations": [
+      {
+        "file": "scripts/engine/components.ws",
+        "line": 453,
+        "symbol": "GetWorldPoints",
+        "role": "area polygon output, not routing"
+      },
+      {
+        "file": "scripts/game/ai/volumePathManager.ws",
+        "line": 8,
+        "symbol": "GetPath",
+        "role": "volume path output, ground semantics unproven"
+      },
+      {
+        "file": "scripts/game/r4Game.ws",
+        "line": 87,
+        "symbol": "SetTriggerEffect",
+        "role": "trigger effect parameter input, not routing"
+      }
+    ],
+    "groundGeometryEndpointArrayDeclarationIdentified": false,
+    "opaqueCookedWaypointClass": "CWayPointsCollectionsSet is an empty imported resource class in CEnvironmentDefinition.ws; CGameWorld.cookedWaypoints exposes its handle only. No node/edge/portal enumeration found in the collected native declaration surface.",
+    "authoredPointAPI": "CPathComponent exposes indexed points of one known authored path. No connection metadata or world road-network enumeration has been proven."
+  },
+  "checks": {
+    "selectedFileHashesVerified": 333,
+    "findingFilesChecked": 22,
+    "findingSymbolReferencesChecked": 80,
+    "jsonParsed": true,
+    "missingSourceOrSymbolReferences": 0,
+    "runtimePerformed": false
+  }
+}

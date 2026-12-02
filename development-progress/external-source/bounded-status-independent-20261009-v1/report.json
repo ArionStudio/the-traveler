@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "reviewedAtUtc": "2026-10-09T13:55:21.814091+00:00",
+  "candidate": "/tmp/witcher-audit/bounded-status-20261009-v2",
+  "candidateSHA256": "4d3271a759d08b9a3da904be8242d4a3c953827b3241851b35e59e22c14ff68b",
+  "packageManifestSHA256": "c96dee3153ceca87a5b6e214161aefa71db3ef079b58b0f4c6e9d1dfc58d0513",
+  "decision": "approved_bounded_source_scope",
+  "concreteBlockers": [],
+  "checks": {
+    "frozenPins": 16,
+    "exactBaselineComposition": true,
+    "collectorActualMockPowerShellCases": 11,
+    "existingNativeIdentityFunctionMockCases": 12,
+    "sourceScopeCases": 3,
+    "lateSnapshotAdoptionMutantRejected": true
+  },
+  "testRuntime": "Linux PowerShell SDK7.6/.NET10; actual extracted function bodies; native APIs mocked",
+  "WindowsPS51Verified": false,
+  "actualWindowsTimingVerified": false,
+  "WindowsActionsPerformed": false,
+  "inputGuardsChanged": false,
+  "limits": [
+    "deadline does not preempt runspace setup/disposal, worker IO or OS scheduling",
+    "single permanently blocked collector leaves status unavailable until worker replacement",
+    "failed status does not prove editor absence or authorize input",
+    "rebase onto exact future installed worker required before deployment"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "receiptPath": "/mnt/data/user/agent-state/the-traveler/checkpoint-integration-20261008-v16-quest-level/compile-checkpoint-integration-v16-quest-level-receipt.json",
+  "receiptSHA256": "1d3b03d3af0981c9bc596345b3f0a4f3e367e5a9cbd681d1b848b2aec0282c83",
+  "stdoutPath": "/mnt/data/user/agent-state/the-traveler/checkpoint-integration-20261008-v16-quest-level/compile-checkpoint-integration-v16-quest-level-stdout.txt",
+  "stdoutSHA256": "a2533c2eef517a73357bb64da1baa0d7e29ba13a9e12de2c44fa0ff03b2c3a32",
+  "compilerErrorLines": [
+    "[2026.10.08 15:02:17][Error][WCC] [60]: Unable to convert from '&String' to 'CName'",
+    "[2026.10.08 15:02:17][Error][Core] [Script]: Error [60]: Unable to convert from '&String' to 'CName'",
+    "[2026.10.08 15:02:17][Error][WCC] [123]: Unable to find suitable operator 'OperatorNotEqual' for given types (&String, &CName)",
+    "[2026.10.08 15:02:17][Error][Core] [Script]: Error [123]: Unable to find suitable operator 'OperatorNotEqual' for given types (&String, &CName)",
+    "[2026.10.08 15:02:17][Error][WCC] Could not compile patch.",
+    "[2026.10.08 15:02:17][Error][WCC] Wcc operation failed"
+  ],
+  "previousSemanticSourceReviewDidNotVerifyNativeTypes": true,
+  "v17RepairScope": "String baseName is captured as String; CName table key is explicitly NameToString; no guessed conversion API",
+  "nativeV17Compiled": false,
+  "runtimeDeploymentPerformed": false
+}

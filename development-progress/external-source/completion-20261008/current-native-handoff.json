@@ -1,0 +1,96 @@
+{
+  "updatedAtUtc": "2026-10-08T23:10:15.461405+00:00",
+  "inputStopped": true,
+  "reason": "Native Planner tab/list/details/action navigation verified. Focus-ring geometry defect pending repaired native render. Protected normal game/editor close completed, exact PID absent.",
+  "currentAttempt": "912dc4bc59bd4935923dd42ecfd9f6dc",
+  "pid": 5176,
+  "startedUtc": "2026-10-08T21:50:02.1249560Z",
+  "hwnd": 459568,
+  "state": "closed",
+  "gameLoaded": false,
+  "cutoff": "2026-10-08T23:00:00Z",
+  "installedCandidate": true,
+  "profile": {
+    "HasSetup": "true",
+    "AAMode": "1",
+    "postProjectSHA256": "073dce62c5feb62d252b725d3b2de7ca267af51fd1af6ff20701f63bf0486a43",
+    "nativeGraphicsClicksThisLaunch": false,
+    "retentionVerified": true
+  },
+  "priorFXAASession": {
+    "attempt": "142e132500614c8f855029d23c755a27",
+    "worldRendered": true,
+    "mapRendered": true,
+    "healthyNativePauseSaveLock": true,
+    "plannerMouseOpenVerified": false,
+    "normalCloseReconciled": true,
+    "driverCauseProven": false
+  },
+  "personalBaseline": "/mnt/data/user/agent-state/the-traveler/completion-20261008/personal-save-snapshot-after-cloud/save-snapshot-before-launch.json",
+  "personalFileCount": 89,
+  "personalDifferenceAttribution": "owned-hassetup-experiment/steam-cloud-restoration-attribution.json",
+  "next": [
+    "Install isolated imported focus-ring geometry repair and verify rendered action focus in the next native test session.",
+    "Fresh editor launch timing with corrected task priority remains unverified.",
+    "Remaining feature scope in accepted-requirements-status remains open."
+  ],
+  "repl": {
+    "session": 83864,
+    "runner": "r12",
+    "life": "life10",
+    "manifest": "m",
+    "personalSnapshot": "personal_snapshot_path"
+  },
+  "unifiedBackgroundBuildSession": 93915,
+  "inputDiagnostic": {
+    "nativeWCCExit": 0,
+    "coreScriptCompilerErrors": 0,
+    "runtimeVerified": false,
+    "installed": true,
+    "manifest": "/mnt/data/user/agent-state/the-traveler/native-input-state-20261008-v1/install-manifest.json",
+    "sourceSHA256": "7e28880d1d324cbe70f007856973549c2a18b2d14c27fd7e325862b8bcca1797",
+    "receipt": "/mnt/data/user/agent-state/the-traveler/completion-20261008/input-state-install-v1/receipt.json"
+  },
+  "durableGraphicsGate": {
+    "path": "/mnt/data/user/agent-state/the-traveler/completion-20261008/owned-graphics-seed-candidate/fxaa_hassetup_gate.py",
+    "testsPassed": 36,
+    "reviewApproved": true,
+    "replNote": "Reload low_preset_gate from updatedfile before importing wrapper; existing REPL low_preset_gate is stale and lacks returnedartifact metadata. Import sibling directory via sys.path, then importlib.reload(low_preset_gate). Pass wrapper.gate to before_fixture_load."
+  },
+  "combinedInstallationReceipt": "/mnt/data/user/agent-state/the-traveler/completion-20261008/combined-planner-install-v1/installation.json",
+  "startupHang": {
+    "screenshot": "/mnt/data/user/agent-state/the-traveler/completion-20261008/candidate-startup-window.png",
+    "log": "/mnt/data/user/agent-state/the-traveler/completion-20261008/cold-session-48d7ad5626e84b5da850db53f4a83df3/startup-hang/editor.log",
+    "normalCloseRequest": "649a05583baf4973a0bd4a69bf54f5ef",
+    "normalCloseNoExitReceipt": "216c8e33f664473d9bae111a82e8376e",
+    "cause": "priorunproven; currentprocessverifiedslowdirectoryscan",
+    "automaticProjectWaitInterruptedBeforeFixture": true
+  },
+  "forcedTermination": true,
+  "userRecoveryPreference": "User explicitly authorizes ending hung owned REDkit test processes without repeat permission; preserve unsaved user work.",
+  "pendingRestartAttempt": "912dc4bc59bd4935923dd42ecfd9f6dc",
+  "recoveryWorkerSHA256": "d07852e5405e8e3849a3ad3cb8c461ac0b7dd604a9f5290b3d0b17a6e5878bbf",
+  "nativeRecoveryGuardCases": 39,
+  "directoryScanEvidence": "startup-hang-minidump-5176/directory-enumeration-analysis.json",
+  "directoryCallbackReceipt": "startup-hang-minidump-5176/native-receipt-directory-v4.json",
+  "priorityFix": {
+    "taskPriority": 4,
+    "workerPid": 14520,
+    "receipt": "../worker-task-priority-20261009-v1/installation.json",
+    "normalization": "startup-hang-minidump-5176/priority-normalization.json",
+    "freshLaunchVerified": false
+  },
+  "protected": false,
+  "plannerTabVerified": true,
+  "plannerCapture": "cold-session-912dc4bc59bd4935923dd42ecfd9f6dc/lifecycle/f2a69ace5aae45ad9fc5ddba27312a90.png",
+  "cleanCloseVerified": true,
+  "pendingFocusGeometryRepair": {
+    "sourceSHA256": "ccbc7fc0296c6197f9d23272d814595674a437dde619fbdfc2feeead15a2fccd",
+    "redswfSHA256": "fa744e02deee415e7a54312bda9bbda99f136b22f421e5f19750b9f7cc6fe267",
+    "evidence": "/mnt/data/user/agent-state/the-traveler/planner-controller-focus-geometry-20261009-v1/native-import-v1/native-import-evidence.json",
+    "compiled": true,
+    "imported": true,
+    "installed": false,
+    "nativeRenderingVerified": false
+  }
+}

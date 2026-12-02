@@ -1,0 +1,40 @@
+{
+  "index": 0,
+  "name": "open",
+  "state": "visual_pending",
+  "identity": {
+    "pid": 26408,
+    "startedUtc": "2026-10-08T05:40:45.6517471Z",
+    "hwnd": 1317226
+  },
+  "inputIds": [
+    "30a8c01f1e5b48dcb08eb60027e137eb"
+  ],
+  "native": {
+    "journal": {
+      "owner": "journal-browser:1",
+      "generation": 1,
+      "seed": "open:1"
+    },
+    "request": 1,
+    "metadataAccepted": true,
+    "renderedVerified": false
+  },
+  "capture": {
+    "file": "/mnt/data/user/agent-state/the-traveler/windows-resume-20261008/cycle17/cb45d323fe35469b98b2e2570c6aea46.png",
+    "captureMode": "visible-screen-region",
+    "targetPixelsVerified": false,
+    "visualStateVerified": false,
+    "visualPending": true
+  },
+  "captureWindowRect": [
+    -10,
+    -10,
+    2170,
+    3790
+  ],
+  "captureSHA256": "2f733bded1f6b4d930356c62f00f9b71daf035bbf54e5f6f4b54cae1287932d2",
+  "expectedVisualState": "manual_list",
+  "finishedUtc": "2026-10-08T05:44:29.382906Z",
+  "smokeVerified": false
+}

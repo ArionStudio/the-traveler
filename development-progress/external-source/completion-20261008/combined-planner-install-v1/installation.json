@@ -1,0 +1,228 @@
+{
+  "schemaVersion": 1,
+  "scope": "verification-project-only",
+  "phase": "complete",
+  "complete": true,
+  "cloneRoot": "C:/WitcherMod/verification/desktop-runner-v1/project/traveler_automation",
+  "sourceDependencies": 21,
+  "filesToInstall": 5,
+  "noReplay": true,
+  "copiedRuntimeMutated": false,
+  "originalProjectMutated": false,
+  "dependencyBefore": [
+    {
+      "path": "workspace/scripts/local/witcherplanner/planner_journal_catalogue.ws",
+      "sha256": "53b23bf3449f9d055bf27a981298735ca58bbd06896fb15500d44b7b6bf40f0f",
+      "bytes": 17330
+    },
+    {
+      "path": "workspace/scripts/local/witcherplanner/planner_journal_browser_owner.ws",
+      "sha256": "14f859b37ab0c084782713b73f8bf0e801647772fcee05500d7d2ee70acc94bb",
+      "bytes": 9361
+    },
+    {
+      "path": "workspace/scripts/local/witcherplanner/planner_objective_details.ws",
+      "sha256": "3dc8bfa6b43ccab9cacd4b0451ddfa1c536d22e5d5599bc72c82aa62821ef8c5",
+      "bytes": 16763
+    },
+    {
+      "path": "workspace/scripts/local/witcherplanner/planner_manual_selection.ws",
+      "sha256": "e2687a8291cd75b89ee5910b4935e464a1238710aad20bb2f2018133d2053c06",
+      "bytes": 22794
+    },
+    {
+      "path": "workspace/scripts/local/witcherplanner/planner_manual_selection_bridge.ws",
+      "sha256": "0871ac2216ea5874ac8c2e7db0d4745906f93a9a7f6a71c84fa2573be9156e5b",
+      "bytes": 15837
+    },
+    {
+      "path": "workspace/scripts/local/witcherplanner/planner_checkpoint_state.ws",
+      "sha256": "8ef7cecbeab472ed49eaea6a984635cc594047a832f5924afd7dfee4dff58fd0",
+      "bytes": 22551
+    },
+    {
+      "path": "workspace/scripts/local/witcherplanner/planner_shared_preferences.ws",
+      "sha256": "001d84dbde2e95874b0bbf7f87dead91b8fef2858bef43b8f7125326028acce5",
+      "bytes": 9952
+    },
+    {
+      "path": "workspace/scripts/local/witcherplanner/planner_route_policy.ws",
+      "sha256": "8ac2aef3a513bcf2d4166a7faaea016d30b459a7729f626c2b87a69f5d529b48",
+      "bytes": 7424
+    },
+    {
+      "path": "workspace/scripts/local/witcherplanner/planner_objective_endpoints.ws",
+      "sha256": "e50688a6740cdeea05273139bdb775b26920f1706640b095549754ec2ae93b96",
+      "bytes": 12030
+    },
+    {
+      "path": "workspace/scripts/local/witcherplanner/planner_objective_endpoint_bridge.ws",
+      "sha256": "bf0e836c6cbaa7b31b3bae7feb36a77360c94368aef39654b5e5f9c4bc3ff338",
+      "bytes": 5666
+    },
+    {
+      "path": "workspace/scripts/local/witcherplanner/planner_objective_follow.ws",
+      "sha256": "67c41f6f98fc4fc4a74f9bdacb6da76004d1d7d8d6ab9788425742fafac12d66",
+      "bytes": 17087
+    },
+    {
+      "path": "workspace/scripts/local/witcherplanner/planner_run_preferences_bridge.ws",
+      "sha256": "6816046e4f51b79a25e8df08d176887e6f27806fd609fa515b37aa966f3dcc13",
+      "bytes": 12478
+    },
+    {
+      "path": "workspace/scripts/local/travelerprobes/traveler_manual_selection_probe.ws",
+      "sha256": "cac1b8cd1c55d4e702ee4fd5014454030d47dbb1a252a2d172538fcaa72060de",
+      "bytes": 17380
+    },
+    {
+      "path": "workspace/scripts/local/travelerprobes/traveler_checkpoint_probe.ws",
+      "sha256": "56ffbf5d48956bde9049a8135640c8878e3a5afe093c2160e7fff4860dd7e62f",
+      "bytes": 8609
+    },
+    {
+      "path": "workspace/scripts/local/travelerprobes/traveler_route_policy_probe.ws",
+      "sha256": "166d67d0927fd1add82b93800c016586ffa26d2c58730f6e30408d64c41657c3",
+      "bytes": 2674
+    },
+    {
+      "path": "workspace/scripts/local/travelerprobes/traveler_objective_endpoints_probe.ws",
+      "sha256": "03c4432636e2a99600686c5c8a0e863e8b1d39d7533ece49a87461b6e44ac078",
+      "bytes": 6747
+    },
+    {
+      "path": "workspace/scripts/local/travelerprobes/traveler_selected_endpoint_probe.ws",
+      "sha256": "e28349ed7fccbcd2d02344838ebea8b3bcb0b6f34e896743ec1e19202912f3be",
+      "bytes": 2602
+    },
+    {
+      "path": "workspace/scripts/local/travelerprobes/traveler_objective_follow_probe.ws",
+      "sha256": "b32347f575f776b317154ae4c4ac0fc09892aed59fe99a411c297cfd0376b52f",
+      "bytes": 3128
+    },
+    {
+      "path": "workspace/scripts/local/travelerprobes/traveler_test_session.ws",
+      "sha256": "3d1961b984474cc160da89467cfce501e07e04fcc8c7fbec0386aaa669336a43",
+      "bytes": 11473
+    },
+    {
+      "path": "workspace/scripts/local/travelerprobes/traveler_test_map_lifecycle.ws",
+      "sha256": "94ba7bec77b8a9d86122cb55f9da7498402d798c5cca4137f007b0635d0fec8f",
+      "bytes": 17356
+    },
+    {
+      "path": "workspace/scripts/local/travelerprobes/traveler_isolated_persistence.ws",
+      "sha256": "5ae203b779532d5634fb86758b5b4f07a61abea1449db899f9681544cd7ddc8e",
+      "bytes": 19056
+    }
+  ],
+  "dependencyAfter": [
+    {
+      "path": "workspace/scripts/local/witcherplanner/planner_journal_catalogue.ws",
+      "sha256": "53b23bf3449f9d055bf27a981298735ca58bbd06896fb15500d44b7b6bf40f0f",
+      "bytes": 17330
+    },
+    {
+      "path": "workspace/scripts/local/witcherplanner/planner_journal_browser_owner.ws",
+      "sha256": "14f859b37ab0c084782713b73f8bf0e801647772fcee05500d7d2ee70acc94bb",
+      "bytes": 9361
+    },
+    {
+      "path": "workspace/scripts/local/witcherplanner/planner_objective_details.ws",
+      "sha256": "3dc8bfa6b43ccab9cacd4b0451ddfa1c536d22e5d5599bc72c82aa62821ef8c5",
+      "bytes": 16763
+    },
+    {
+      "path": "workspace/scripts/local/witcherplanner/planner_manual_selection.ws",
+      "sha256": "e2687a8291cd75b89ee5910b4935e464a1238710aad20bb2f2018133d2053c06",
+      "bytes": 22794
+    },
+    {
+      "path": "workspace/scripts/local/witcherplanner/planner_manual_selection_bridge.ws",
+      "sha256": "0871ac2216ea5874ac8c2e7db0d4745906f93a9a7f6a71c84fa2573be9156e5b",
+      "bytes": 15837
+    },
+    {
+      "path": "workspace/scripts/local/witcherplanner/planner_checkpoint_state.ws",
+      "sha256": "8ef7cecbeab472ed49eaea6a984635cc594047a832f5924afd7dfee4dff58fd0",
+      "bytes": 22551
+    },
+    {
+      "path": "workspace/scripts/local/witcherplanner/planner_shared_preferences.ws",
+      "sha256": "001d84dbde2e95874b0bbf7f87dead91b8fef2858bef43b8f7125326028acce5",
+      "bytes": 9952
+    },
+    {
+      "path": "workspace/scripts/local/witcherplanner/planner_route_policy.ws",
+      "sha256": "8ac2aef3a513bcf2d4166a7faaea016d30b459a7729f626c2b87a69f5d529b48",
+      "bytes": 7424
+    },
+    {
+      "path": "workspace/scripts/local/witcherplanner/planner_objective_endpoints.ws",
+      "sha256": "e50688a6740cdeea05273139bdb775b26920f1706640b095549754ec2ae93b96",
+      "bytes": 12030
+    },
+    {
+      "path": "workspace/scripts/local/witcherplanner/planner_objective_endpoint_bridge.ws",
+      "sha256": "bf0e836c6cbaa7b31b3bae7feb36a77360c94368aef39654b5e5f9c4bc3ff338",
+      "bytes": 5666
+    },
+    {
+      "path": "workspace/scripts/local/witcherplanner/planner_objective_follow.ws",
+      "sha256": "67c41f6f98fc4fc4a74f9bdacb6da76004d1d7d8d6ab9788425742fafac12d66",
+      "bytes": 17087
+    },
+    {
+      "path": "workspace/scripts/local/witcherplanner/planner_run_preferences_bridge.ws",
+      "sha256": "6816046e4f51b79a25e8df08d176887e6f27806fd609fa515b37aa966f3dcc13",
+      "bytes": 12478
+    },
+    {
+      "path": "workspace/scripts/local/travelerprobes/traveler_manual_selection_probe.ws",
+      "sha256": "cac1b8cd1c55d4e702ee4fd5014454030d47dbb1a252a2d172538fcaa72060de",
+      "bytes": 17380
+    },
+    {
+      "path": "workspace/scripts/local/travelerprobes/traveler_checkpoint_probe.ws",
+      "sha256": "56ffbf5d48956bde9049a8135640c8878e3a5afe093c2160e7fff4860dd7e62f",
+      "bytes": 8609
+    },
+    {
+      "path": "workspace/scripts/local/travelerprobes/traveler_route_policy_probe.ws",
+      "sha256": "166d67d0927fd1add82b93800c016586ffa26d2c58730f6e30408d64c41657c3",
+      "bytes": 2674
+    },
+    {
+      "path": "workspace/scripts/local/travelerprobes/traveler_objective_endpoints_probe.ws",
+      "sha256": "03c4432636e2a99600686c5c8a0e863e8b1d39d7533ece49a87461b6e44ac078",
+      "bytes": 6747
+    },
+    {
+      "path": "workspace/scripts/local/travelerprobes/traveler_selected_endpoint_probe.ws",
+      "sha256": "e28349ed7fccbcd2d02344838ebea8b3bcb0b6f34e896743ec1e19202912f3be",
+      "bytes": 2602
+    },
+    {
+      "path": "workspace/scripts/local/travelerprobes/traveler_objective_follow_probe.ws",
+      "sha256": "b32347f575f776b317154ae4c4ac0fc09892aed59fe99a411c297cfd0376b52f",
+      "bytes": 3128
+    },
+    {
+      "path": "workspace/scripts/local/travelerprobes/traveler_test_session.ws",
+      "sha256": "3d1961b984474cc160da89467cfce501e07e04fcc8c7fbec0386aaa669336a43",
+      "bytes": 11473
+    },
+    {
+      "path": "workspace/scripts/local/travelerprobes/traveler_test_map_lifecycle.ws",
+      "sha256": "94ba7bec77b8a9d86122cb55f9da7498402d798c5cca4137f007b0635d0fec8f",
+      "bytes": 17356
+    },
+    {
+      "path": "workspace/scripts/local/travelerprobes/traveler_isolated_persistence.ws",
+      "sha256": "5ae203b779532d5634fb86758b5b4f07a61abea1449db899f9681544cd7ddc8e",
+      "bytes": 19056
+    }
+  ],
+  "deploymentReceipt": "/mnt/data/user/agent-state/the-traveler/completion-20261008/combined-planner-install-v1/deployment/receipt.json",
+  "nativeUIRuntimeVerified": false
+}

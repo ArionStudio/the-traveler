@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "kind": "independent_native_cache_payload_decode_review",
+  "nativeReceiptSHA256": "46125869d90484498c308a309881493ed825a930e2733efd4460e48302e36521",
+  "decodeReceiptSHA256": "6b83dd61d889a65f820400a84efceaaf2eb807766af6e9a6a936f284b3a4cc48",
+  "exactEightPacketsRead": true,
+  "independentBoundedZlibDecodePassed": true,
+  "bothOriginal696ByteResidentTailsMatched": true,
+  "independentAllFourBC1DDSOutputHashesMatched": true,
+  "outputs": {
+    "left.bc1": {
+      "bytes": 43704,
+      "sha256": "2ba04bee67d69592bca1e6626b567735d55c9fb479583c2ec2c4c06de48abb35"
+    },
+    "left.dds": {
+      "bytes": 43832,
+      "sha256": "a77d21e8e46236492a5627674bb82b54b06b121b42aeb08da80e4c340d59507e"
+    },
+    "right.bc1": {
+      "bytes": 43704,
+      "sha256": "2027de88a4278ee73372c43860ae87c1f8690903dd98fc5bdd442f60f3f33b30"
+    },
+    "right.dds": {
+      "bytes": 43832,
+      "sha256": "4275145b4b40b436bf6b7ddebbce62d30719d4f1b1cd649ad56a356226f7bf27"
+    }
+  },
+  "reconstructedUncookedResources": "/tmp/witcher-audit/footprint-cache-reconstructed-resources-20261009-v1/reconstruction.json",
+  "originalUpperMipAuthorshipVerified": false,
+  "footerChecksumVerified": false,
+  "nativeResourceParserVerified": false,
+  "nativeCookVerified": false,
+  "nativeRenderVerified": false,
+  "WindowsActionsPerformedByReviewer": false
+}

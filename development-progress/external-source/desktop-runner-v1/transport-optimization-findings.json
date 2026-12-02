@@ -1,0 +1,54 @@
+{
+  "scope": "read-only ping only, no GUI input or worker changes",
+  "variants": [
+    {
+      "variant": "baseline",
+      "samples": 20,
+      "clientP50Ms": 347.499108989723,
+      "clientP95Ms": 364.99888403341174,
+      "workerP50Ms": 7.631200000000001,
+      "workerP95Ms": 14.1369
+    },
+    {
+      "variant": "TCP_NODELAY only",
+      "samples": 20,
+      "clientP50Ms": 403.61523698084056,
+      "clientP95Ms": 1723.8356299931183,
+      "workerP50Ms": 6.5018,
+      "workerP95Ms": 8.3842
+    },
+    {
+      "variant": "TCP_QUICKACK + TCP_NODELAY",
+      "samples": 20,
+      "clientP50Ms": 342.24043891299516,
+      "clientP95Ms": 353.8492200896144,
+      "workerP50Ms": 7.184200000000001,
+      "workerP95Ms": 11.304300000000001
+    },
+    {
+      "variant": "pipelined result",
+      "samples": 20,
+      "clientP50Ms": 351.4629399869591,
+      "clientP95Ms": 367.46193293947726,
+      "workerP50Ms": 8.3276,
+      "workerP95Ms": 12.735700000000001
+    },
+    {
+      "variant": "pipelined result + TCP_NODELAY",
+      "samples": 20,
+      "clientP50Ms": 275.2097479533404,
+      "clientP95Ms": 374.810921959579,
+      "workerP50Ms": 7.165900000000001,
+      "workerP95Ms": 11.8332
+    }
+  ],
+  "decision": "Retain original client. No repeatable tail improvement was established. QUICKACK p95 was11ms lower in one sequential batch, while pipelining reduced median but increased p95 and requires private Paramiko API complexity. Baseline meets warm p95<500ms.",
+  "limitations": [
+    "Sequential batches, not randomized paired samples; root GUI activity may vary",
+    "Connection setup and agent/tool dispatch excluded from warm client elapsed time",
+    "One TCP_NODELAY batch has unexplained latency outliers; no causal diagnosis"
+  ],
+  "nextImprovement": "Batch an entire validated GUI scenario inside one serial worker request to avoid per-step SFTP round trips",
+  "clientSHA256": "e31c277aa5a626b1a704c667cd29623d4896f4b41ac98337ea3f31c0732ea060",
+  "tests": "18 pass"
+}

@@ -1,0 +1,18 @@
+{
+  "device": "work",
+  "kind": "knowledge",
+  "subject": "the-traveler:recovered-planner-source",
+  "text": "Original 5.00c planner and durable parsed journals remain available; hashes match recorded catalogue provenance. Earlier missing-source note is stale.",
+  "value": {
+    "project": "/home/user/Desktop/Witcher3-Velen",
+    "world": "/home/user/Desktop/Witcher3-Velen/app/src/world.json",
+    "worldSHA256": "7365473d4865067400c24ca0d403f6a8ed64507af43397bd9d0a309d13cf6ed8",
+    "journals": "/home/user/.local/share/witcher-world-sources/inputs/journals.json",
+    "journalsSHA256": "ba6ab4463dcf4e671659c1c16147308dea665df19ddb1028cd97c36c719a5228",
+    "nativeProject": "/home/user/projects/private/the-traveler",
+    "semanticValidationComplete": false
+  },
+  "source": "2026-10-11 file inspection, hashes and authored identity tests",
+  "tool": "witcher3",
+  "ttl": 604800
+}

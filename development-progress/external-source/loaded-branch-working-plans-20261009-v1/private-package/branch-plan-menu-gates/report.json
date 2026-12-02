@@ -1,0 +1,57 @@
+{
+  "same-menu": {
+    "unmodifiedMenuMethodsRecursiveReferencesEquivalent": 197,
+    "addedOwnedLibraryMethods": 6,
+    "nativeRuntimeVerified": false
+  },
+  "all-menu": {
+    "schemaVersion": 1,
+    "valid": true,
+    "methodsChecked": 217,
+    "instructionsChecked": 19698,
+    "reachableInstructions": 19691,
+    "exceptionMethods": 2,
+    "exceptionHandlersSupported": true,
+    "exceptionEdgesConservative": true,
+    "typeVerification": false,
+    "nativeRuntimeVerified": false,
+    "failureCount": 0,
+    "failures": []
+  },
+  "assets-other-methods": {
+    "nativeAssetTagsByteIdentical": 1003,
+    "unownedNativeBodiesByteIdentical": 4525,
+    "unownedNativeBodiesMethodReferencesEquivalent": 4525,
+    "structuralGate": {
+      "schemaVersion": 1,
+      "valid": true,
+      "methodsChecked": 212,
+      "instructionsChecked": 19558,
+      "reachableInstructions": 19551,
+      "exceptionMethods": 2,
+      "exceptionHandlersSupported": true,
+      "exceptionEdgesConservative": true,
+      "typeVerification": false,
+      "nativeRuntimeVerified": false,
+      "failureCount": 0,
+      "failures": []
+    }
+  },
+  "opcode-negative": {
+    "exitCode": 1,
+    "error": "Exception in thread \"main\" java.lang.Exception: Instruction shape drift NewGameLYGoodToGo/1:0",
+    "outputAbsent": true,
+    "emittedMutationSHA256": "db4783f73043f86fbe23aa3664bedde174f11f21254b1744547679c4b630db95"
+  },
+  "metadata-negative": {
+    "exitCode": 1,
+    "error": "Exception in thread \"main\" java.lang.Exception: Body metadata drift NewGameLYGoodToGo/1",
+    "outputAbsent": true,
+    "emittedMutationSHA256": "5953018fee166d6b5d602328cd6da08d7033f97d8522676d10a5022114901190"
+  },
+  "baselineSHA256": "3c63d05cabb5d2b8ce07b9e827a46ea30f3b23b53c072997d7dc9a12fdc44459",
+  "candidateSHA256": "598f39a841442b4b7b8a0f0187a45e7ae8343871c905ee4e0203a581ba8eae6f",
+  "restoredDebugAnnotations": 263,
+  "nativeRuntimeVerified": false,
+  "typeVerification": false
+}

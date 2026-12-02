@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "WindowsOperationsPerformedByPreparer": false,
+  "offlineCasesPassed": 17,
+  "nativeStage": "/mnt/data/user/agent-state/the-traveler/windows-resume-20261010/native66-v5",
+  "nativeManifestSHA256": "4b531dc4ccc01a7923351d5cc8811d1b95f6bd5000bd111f9355405e86c32cad",
+  "actualCompileValidated": true,
+  "actualBaselineValidated": true,
+  "importsRequiredBeforeManifest": true,
+  "prepareCommand": [
+    "python3",
+    "/mnt/data/user/agent-state/the-traveler/windows-resume-20261010/import66-deterministic/prepare-deployment.py",
+    "--observed",
+    "/mnt/data/user/agent-state/the-traveler/windows-resume-20261010/clone-before.json",
+    "--protected-baseline",
+    "/mnt/data/user/agent-state/the-traveler/windows-resume-20261010/protected-five-before.json",
+    "--compile-receipt",
+    "/mnt/data/user/agent-state/the-traveler/windows-resume-20261010/compile66-v5/logs/compile-combined66-receipt.json",
+    "--compile-invocation",
+    "/mnt/data/user/agent-state/the-traveler/windows-resume-20261010/compile66-v5/invocation.json",
+    "--native-stage",
+    "/mnt/data/user/agent-state/the-traveler/windows-resume-20261010/native66-v5",
+    "--native-manifest-sha256",
+    "4b531dc4ccc01a7923351d5cc8811d1b95f6bd5000bd111f9355405e86c32cad",
+    "--out",
+    "/mnt/data/user/agent-state/the-traveler/windows-resume-20261010/deployment66-deterministic-prepared-v1",
+    "--not-after",
+    "2026-10-10T21:30:00Z"
+  ],
+  "pins": {
+    "worldmap": {
+      "schemaVersion": 1,
+      "operation": "import-traveler-combined66-deterministic-worldmap-20261010-70670db5192342f59e4a3e885e849cb8",
+      "sourceSHA256": "befd4cd3f95e0be0f61215c211e1234032f0a0ff2052f26a378a3cff6ef63d64",
+      "scriptSHA256": "6cd799ef963a9c4794b1aa4e5e023b3ce5f638285e7c2812fa82472c704e99fa",
+      "timeoutMs": 60000,
+      "forcedeterminism": true,
+      "WindowsOperationsPerformedByPreparer": false
+    },
+    "ingamemenu": {
+      "schemaVersion": 1,
+      "operation": "import-traveler-combined66-deterministic-ingamemenu-20261010-81453f72701d4922b2dab7cab660e758",
+      "sourceSHA256": "84dced395b28fa30efbc279b1f780396dad8e592b6e4b40bd4d9428ec010b83e",
+      "scriptSHA256": "c6eba4eb275d1ac07ce234e1895a7b83700f29a53eae76c717215393e11e205d",
+      "timeoutMs": 60000,
+      "forcedeterminism": true,
+      "WindowsOperationsPerformedByPreparer": false
+    }
+  },
+  "offlineValidationPins": {
+    "prepare-deployment.py": "e3da2ea05bbb67c31918fac15b3885be97bfffd120772795bbdadf7cbfb4475d",
+    "test-preparation.py": "8412e2b1c39178b7df28d52e2263944ad250d07a9a65382b69664dcd56f29a27"
+  }
+}

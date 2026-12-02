@@ -1,0 +1,66 @@
+{
+  "atUtc": "2026-10-08T01:45:10.642798+00:00",
+  "status": "Isolated opaque native identity reconciliation foundation implemented and offline verified",
+  "sourceHashes": {
+    "mod-development/native-ui-probe/source/TravelerItinerary.as": "c65b28fdd95d0665eca9ddd510650e889f202fd5711ad971c17fe1b5d4d67f17",
+    "mod-development/native-ui-probe/source/TravelerJournalSession.as": "f55bb3f9bf6477f01297bb7e32a7385477672ecd6f1b41f4123d7c3f19f91c07",
+    "mod-development/native-ui-probe/test-itinerary.py": "8ed910d239741aca54bead6917f095c32a95196443bd4d18fb75e904a4b88a5d",
+    "mod-development/native-ui-probe/test-journal-session.py": "f71ae37d76709058e0dc6d1be8c0806b8edb6414ebdcd4d8a06cfc18aba0e094",
+    "mod-development/native-ui-probe/test-journal-pipeline.py": "3f53c251b89043a2b7eb069c7c3bf068a72341005bf57d1d2ce10481493adf4a"
+  },
+  "collectorDependencyHash": "23efaa3237430a9e49809d234cdd6ef306085e3185921866eb249a2d34706dcd",
+  "checks": {
+    "itineraryCases": 44,
+    "itineraryMutations": 6,
+    "sessionCases": 38,
+    "sessionMutations": 8,
+    "actualCollectorSessionCoreScenarios": 16
+  },
+  "standaloneAS3": {
+    "compiler": "existing FFDec ActionScript3Parser.compile",
+    "classes": 2,
+    "methodBodies": 47,
+    "bytes": 12367,
+    "abcPath": "/mnt/data/user/agent-state/the-traveler/opaque-itinerary-20261008-v1/TravelerJournalSession.abc",
+    "abcSHA256": "e3998a63539b4480554437f186af26833173639d31afe1c3082a97b2b43fda66",
+    "receipt": "/mnt/data/user/agent-state/the-traveler/opaque-itinerary-20261008-v1/compile-receipt.json"
+  },
+  "identityContract": {
+    "qualifiedQuestPrefix": "quest:",
+    "qualifiedObjectivePrefix": "journal:",
+    "nativeSuffixCodeUnits": 1024,
+    "coreOpaqueIdCodeUnits": 1032,
+    "snapshotAggregateCodeUnits": 262144,
+    "aggregateFormula": "sum(quest.id.length) + sum(objective.id.length + objective.questId.length)",
+    "snapshotMaxQuests": 256,
+    "snapshotMaxObjectives": 4096,
+    "selectedCatalogueMaxStops": 64,
+    "runTokenGrammarUnchanged": true,
+    "normalization": false,
+    "controlsUnicodePunctuationPreserved": true
+  },
+  "regressionEvidence": "New opaque/core1024/exactpayload tests failed against the old ASCII96/suffix88 source; implemented boundary changes pass. Actual native observed72-unit STORY quest tag crosses collector/session/core. Objective names in composed tests are explicitly synthetic fixture tags.",
+  "preservedSemantics": [
+    "route membership does not imply completion",
+    "completed route rows remain visible",
+    "older complete snapshot can reopen completion without reordering/deleting membership",
+    "new eligible rows are suggestions only",
+    "prerequisite-breaking changes require explicit stable correction acceptance",
+    "fresh request/context/revision rejects stale proposals",
+    "unknown native dependency coverage does not certify empty dependencies or next guidance",
+    "native active status and parent availability remain separate",
+    "canNavigate remains false"
+  ],
+  "limits": [
+    "Pure classes are not wired into the native MapMenu UI",
+    "Node tests translate actual source syntax and mock only engine/storage boundaries; not native VM validation",
+    "Standalone AS3 compilation is not native AVM2 execution",
+    "Manual catalogue64 must be explicitly verified; full4096 native scope is activated revealed entries, not future authored dependency graph",
+    "Caller owns playthrough/load/request identity; no durable save identity inferred",
+    "Native compiled collector tested elsewhere on6quests8objectives; no manual itinerary native runtime/persistence claimed"
+  ],
+  "nativeRuntimeVerified": false,
+  "windowsContacted": false,
+  "deployedFilesChanged": false,
+  "gitActions": false
+}

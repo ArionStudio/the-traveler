@@ -1,0 +1,202 @@
+{
+  "kind": "native-browser-v4-cycle08-partial-independent-review",
+  "recordedAtUtc": "2026-10-08T01:29:35.542435+00:00",
+  "cycleDirectory": "/mnt/data/user/agent-state/the-traveler/windows-resume-20261008/cycle-08",
+  "status": "list_details_focus_route_reopen_observed_normal_cleanup_confirmed_full_acceptance_pending",
+  "fullyAccepted": false,
+  "nativeScenarioFinished": true,
+  "proof": [
+    {
+      "path": "/mnt/data/user/agent-state/the-traveler/windows-resume-20261008/cycle-08/browser-open-native.log",
+      "sha256": "c2805a6d96e850decf13846d01dda97ad74d27e1f74d2485e50b5940d5e49ad9"
+    },
+    {
+      "path": "/mnt/data/user/agent-state/the-traveler/windows-resume-20261008/cycle-08/browser-details-native.log",
+      "sha256": "b86f03933dfba9dac7b6eb1917b0a0662621252ed54443c3ea5f015b2efa2ec3"
+    },
+    {
+      "path": "/mnt/data/user/agent-state/the-traveler/windows-resume-20261008/cycle-08/browser-triss-native.log",
+      "sha256": "37e40dba74ff0fa28e976b7d70841a0b7a718e39b2320c6daf11592d84116ec5"
+    },
+    {
+      "path": "/mnt/data/user/agent-state/the-traveler/windows-resume-20261008/cycle-08/e568262d37d5491f802f1f404f1cf1e7.png",
+      "sha256": "46138228921653885cb92bc855d51090ba2307eeb3138005b292d423ffde2462"
+    },
+    {
+      "path": "/mnt/data/user/agent-state/the-traveler/windows-resume-20261008/cycle-08/1713ebaf5e914e13a2474577bfd9f17a.png",
+      "sha256": "f7dad2a02f143c447f3100764a68072b476af2d6e2d2e225805acb7d650de0fe"
+    },
+    {
+      "path": "/mnt/data/user/agent-state/the-traveler/windows-resume-20261008/cycle-08/3bad9fce524a4b0fa85b5c32789c2d59.png",
+      "sha256": "9f4dc36de55c17163a1fec643acde71788dd199183b833e4ba7857679c78b706"
+    }
+  ],
+  "independentlyViewedScreenshots": {
+    "list": "e568262d37d5491f802f1f404f1cf1e7.png",
+    "ciriDetails": "1713ebaf5e914e13a2474577bfd9f17a.png",
+    "trissDetails": "3bad9fce524a4b0fa85b5c32789c2d59.png"
+  },
+  "observed": {
+    "fourRowNativeList": true,
+    "firstPageCiriThreeRegionsAndTriss": true,
+    "nativeTitleQuestContextAndProseVisible": true,
+    "ciriNoPinMessageVisible": true,
+    "trissDifferentParentDetailsVisible": true,
+    "trissStockObjectiveMarkerVisibleAndMapCentered": true,
+    "nativeFocusAckRequest": 7,
+    "nativeCollectQuests": 6,
+    "nativeCollectObjectives": 8,
+    "nativeCollectVisited": 104,
+    "nativeCollectLocalMilliseconds": 2
+  },
+  "limits": [
+    "Only this save/region/English fixture is covered; no full-game-scale or all-language runtime acceptance.",
+    "Screenshot targetPixelsVerified=false is worker metadata; independent image inspection confirms the visible map/details pixels, not off-screen capture guarantees.",
+    "Native draw/focus-submitted receipts are not rendering proof by themselves; visible output is evidenced by listed screenshots.",
+    "Native localizationCache assertions are present in these logs and predate this candidate; this is not an error-free native-run claim.",
+    "Native tracked-banner separation is visually verified; no native GUID comparison or save/restart durability proof. Normal shutdown/save comparison and one full map reopen were subsequently confirmed; repeated cold/reload acceptance remains incomplete."
+  ],
+  "rows5to8IndependentlyReviewed": [
+    {
+      "row": 5,
+      "detailScreenshot": "/mnt/data/user/agent-state/the-traveler/windows-resume-20261008/cycle-08/more-objectives/5-details.png",
+      "screenshotSHA256": "6b9dfc3e19bb77e8a630f05a93e57742a58948d2e871acf1993fce7a18c24e61",
+      "nativeLog": "/mnt/data/user/agent-state/the-traveler/windows-resume-20261008/cycle-08/more-objectives/5-native.log",
+      "logSHA256": "074f295937d0f0ea42bb4d41816df64821d933c2c3a93af859b48d7b423aca12",
+      "visibleObjective": "Find a boat headed to Skellige.",
+      "visibleQuest": "Destination: Skellige"
+    },
+    {
+      "row": 6,
+      "detailScreenshot": "/mnt/data/user/agent-state/the-traveler/windows-resume-20261008/cycle-08/more-objectives/6-details.png",
+      "screenshotSHA256": "429570655488a6fe533a393a70db16899b65e1c3d33042f8d2ccdea4cbd30dd7",
+      "nativeLog": "/mnt/data/user/agent-state/the-traveler/windows-resume-20261008/cycle-08/more-objectives/6-native.log",
+      "logSHA256": "b9c3f5d5009dbcd2489231a77fa7467df5425ddabd90605f9b98676a8f6ba7ac",
+      "visibleObjective": "Meet Dandelion at the Rosemary and Thyme.",
+      "visibleQuest": "Cabaret"
+    },
+    {
+      "row": 7,
+      "detailScreenshot": "/mnt/data/user/agent-state/the-traveler/windows-resume-20261008/cycle-08/more-objectives/7-details.png",
+      "screenshotSHA256": "3042c23e1defd5502802ffaafa474b1065fb7e99eff093ca0c1335e519939715",
+      "nativeLog": "/mnt/data/user/agent-state/the-traveler/windows-resume-20261008/cycle-08/more-objectives/7-native.log",
+      "logSHA256": "03173504acb561bd6bb22fb568694d2b493b0b6f4895afc130e0898efd0e00f7",
+      "visibleObjective": "Check the notice board outside the Seven Cats Inn.",
+      "visibleQuest": "Evil’s Soft First Touches"
+    },
+    {
+      "row": 8,
+      "detailScreenshot": "/mnt/data/user/agent-state/the-traveler/windows-resume-20261008/cycle-08/more-objectives/8-details.png",
+      "screenshotSHA256": "0c66ffdc8c0fcbb84a0a7a0071420d9439560fb2b526a72d258890f2268fbce6",
+      "nativeLog": "/mnt/data/user/agent-state/the-traveler/windows-resume-20261008/cycle-08/more-objectives/8-native.log",
+      "logSHA256": "16c80227ddc6dffbccba8d2cd1e90830b6f185049f60164a6c8ebe8d09729862",
+      "visibleObjective": "Look for a new contract on notice boards in Velen.",
+      "visibleQuest": "Envoys, Wineboys"
+    }
+  ],
+  "detailScrollIndependentlyObserved": {
+    "screenshot": "/mnt/data/user/agent-state/the-traveler/windows-resume-20261008/cycle-08/more-objectives/triss-bottom.png",
+    "sha256": "b003d38acd7125dc515d34abd4f1392eff9a9fa70ab4566db8ef8627199c22c2",
+    "proseBelowInitialViewportVisible": true,
+    "currentNativeScopeKeyLookupWorks": true,
+    "currentCopy": "Incomplete quest data",
+    "copyImprovementCandidate": "/mnt/data/user/agent-state/the-traveler/planner-journal-browser-ui-20261008-v4/localization-scope-v2/scope-change-evidence.json",
+    "replacementNativeVerified": false
+  },
+  "nativeTrackingSeparationVisualProof": {
+    "trackedQuestPreservedVisually": true,
+    "nativeGUIDProof": false,
+    "selectedDifferentQuest": "Cabaret",
+    "nativeTrackedBannerAfterPlannerClosed": "Envoys, Wineboys",
+    "nativeTrackedObjectiveAfterPlannerClosed": "Look for a new contract on notice boards in Velen.",
+    "cabaretBottomSelectionContextRemains": true,
+    "screenshots": [
+      {
+        "path": "/mnt/data/user/agent-state/the-traveler/windows-resume-20261008/cycle-08/3a39147f5d7f4a3297320c281f0f6ca9.png",
+        "sha256": "7449493bae856fae0dbded199d734f58a468bf70bff31747028ee14e095a3d9b"
+      },
+      {
+        "path": "/mnt/data/user/agent-state/the-traveler/windows-resume-20261008/cycle-08/7bacb0599eaa497caf255e581c0cd41f.png",
+        "sha256": "1c3510b0438b65c87ea6a4afc109cf42acf7ab5643acee68b5dd68affc01e0c3"
+      }
+    ],
+    "scope": "Native banner remains Envoys, Wineboys after inspecting/focusing Cabaret; screenshot proof does not establish GUID identity or save/restart durability."
+  },
+  "preservedRouteNativeProof": {
+    "nativeVisibleLocalDiagnosticRoute": true,
+    "independentlyReviewedScreenshot": "/mnt/data/user/agent-state/the-traveler/windows-resume-20261008/cycle-08/0161c41a4783406fb6dafdc952a23a3a.png",
+    "screenshotSHA256": "3c91a1da17a7d4b58cef55c1c093fea32d785e0ce43e713fa79a0c75eccbabf0",
+    "nativeLog": "/mnt/data/user/agent-state/the-traveler/windows-resume-20261008/cycle-08/browser-route-native.log",
+    "nativeLogSHA256": "cd5414977051ebd53e674c35231b353d0bbc891574cdbe5105b34bd3d7a1a01c",
+    "token": 1,
+    "mapGeneration": 2,
+    "originalNativePoints": 8,
+    "lengthMeters": 14.024821,
+    "nativeCalls": 122,
+    "localMilliseconds": 2,
+    "ASStages": [
+      "request_dispatched",
+      "receive_called",
+      "received_matching",
+      "queued",
+      "frame_consumed",
+      "display_attached",
+      "draw_commands_issued"
+    ],
+    "goldStrokeAndEndpointsVisible": true,
+    "groundVerified": false,
+    "floorIdentityVerified": false,
+    "fullWorldRoutingVerified": false,
+    "panZoomRetestedInThisTrial": false,
+    "scope": "Existing local diagnostic route remains visible after browser candidate integration; no route to a selected quest or full road/ground-routing claim."
+  },
+  "fullMapReopenProof": {
+    "nativeMapRecreated": true,
+    "newOwnedBrowser": "journal-browser:2",
+    "bindingGeneration": 1,
+    "catalogueRequest": 1,
+    "detailRequest": 3,
+    "knownObjectives": 8,
+    "collectorLocalMilliseconds": 1,
+    "listAndDetailsIndependentlyVisible": true,
+    "evidence": [
+      {
+        "path": "/mnt/data/user/agent-state/the-traveler/windows-resume-20261008/cycle-08/f89f5a058f9643ba949facd9debe6114.png",
+        "sha256": "2822c03282e646128837065c5ecfd6d294fd03fb04281ec45cc399275422871f"
+      },
+      {
+        "path": "/mnt/data/user/agent-state/the-traveler/windows-resume-20261008/cycle-08/6cca87b8109e4370afa9e650b749701e.png",
+        "sha256": "2f419455ec5104a5f92131a45bb07772de738fa963dd808b250b432de0f2eb9a"
+      },
+      {
+        "path": "/mnt/data/user/agent-state/the-traveler/windows-resume-20261008/cycle-08/browser-reopened-list-native.log",
+        "sha256": "6a92f0bf51c5a838fafd15d7d632a2272f4499209582b90a6e3a07236225366f"
+      },
+      {
+        "path": "/mnt/data/user/agent-state/the-traveler/windows-resume-20261008/cycle-08/browser-reopened-details-native.log",
+        "sha256": "1b4907c5b11dabd9e3854c921812f8ff1edf90fa74efd368949929eff4961ba7"
+      }
+    ],
+    "scope": "One full-map close/reopen into a new MapMenu/browser owner. Early P pressed during animation was ignored and reconciled; successful later receipts and captures prove the final reopened state, not guaranteed one-second readiness."
+  },
+  "cleanupFollowup": {
+    "editorClosedNormally": true,
+    "baselineCount": 71,
+    "saveDifferences": [],
+    "extraSaveFiles": [],
+    "evidence": [
+      {
+        "path": "/mnt/data/user/agent-state/the-traveler/windows-resume-20261008/after-cycle08-saves.json",
+        "sha256": "07a0b82297b21789914c37039205349e51ce27baa86b7864ecb7fe1bd285dad5"
+      },
+      {
+        "path": "/mnt/data/user/agent-state/the-traveler/windows-resume-20261008/cycle-08/session.json",
+        "sha256": "296d4c2157e100d809b5bccee74428faba6239dc214296217fd4d0b8a0d56aa7"
+      },
+      {
+        "path": "/mnt/data/user/agent-state/the-traveler/windows-resume-20261008/cycle-08/1791423982959984736-0043-close-complete.json",
+        "sha256": "536f230c8a3a94ad6dba05fbf56af80b55fb86b8ea94e03f3e0a3f4e3950c5ba"
+      }
+    ]
+  }
+}

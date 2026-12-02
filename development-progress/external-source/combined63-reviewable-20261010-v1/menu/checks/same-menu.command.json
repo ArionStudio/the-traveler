@@ -1,0 +1,9 @@
+[
+  "java",
+  "-cp",
+  "/tmp/witcher-audit/ffdec/ffdec-cli.jar:/tmp/witcher-audit/onboarding-avm2-v4/gate",
+  "VerifyLibraryOnly",
+  "/tmp/witcher-audit/library-readability-avm2-v3/panel_ingamemenu.candidate.swf",
+  "/tmp/witcher-audit/onboarding-avm2-v4/panel_ingamemenu.candidate.swf",
+  "mgInit,mgAppend,mgCancel,handleEntrySelected"
+]

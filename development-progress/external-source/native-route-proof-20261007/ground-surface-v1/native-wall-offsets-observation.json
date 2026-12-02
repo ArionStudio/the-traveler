@@ -1,0 +1,46 @@
+{
+  "atUtc": "2026-10-07T14:50:49.883598+00:00",
+  "screenshots": [
+    "/home/user/.t3/userdata/attachments/f376a793-9ace-4eef-a4f9-d3bda59fff28-5ef96698-80dd-4689-9222-e82a714fa3f1.png",
+    "/home/user/.t3/userdata/attachments/f376a793-9ace-4eef-a4f9-d3bda59fff28-777f1d30-d505-402e-aa42-8da492024609.png"
+  ],
+  "logEvidence": "/mnt/data/user/agent-state/the-traveler/native-route-proof-20261007/ground-surface-v1/native-wall-offsets-log.txt",
+  "trials": [
+    {
+      "originalPosition": {
+        "x": 796.76709,
+        "y": 1774.293091,
+        "z": 9.40273
+      },
+      "centerClear": true,
+      "circleBlockedIndices": [
+        7
+      ],
+      "clearLineCount": 7,
+      "blockedNodesSkippedLine": true,
+      "status": "complete"
+    },
+    {
+      "originalPosition": {
+        "x": 793.788147,
+        "y": 1773.660034,
+        "z": 9.500939
+      },
+      "centerClear": true,
+      "circleBlockedIndices": [
+        2,
+        3,
+        7
+      ],
+      "clearLineCount": 5,
+      "blockedNodesSkippedLine": true,
+      "status": "complete"
+    }
+  ],
+  "offCenterCircleRejectionVerified": true,
+  "blockedNodesSkippedLineVerified": true,
+  "remainingNodesContinuedVerified": true,
+  "lineObstacleRejectionVerified": false,
+  "floorIdentityVerified": false,
+  "groundRouteVerified": false
+}

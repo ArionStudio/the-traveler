@@ -1,0 +1,144 @@
+{
+  "kind": "native-planner-implementation-batch-v23",
+  "atUtc": "2026-10-07T13:39:08.874920+00:00",
+  "scope": [
+    "Numbered journal snapshot and focus responses reject stale callbacks",
+    "Reopen/quest-change request boundaries and current-state focus checks",
+    "Native first-group revealed description order parity",
+    "Separate explicitly invoked native path/profile probes"
+  ],
+  "nativeBaseline": "v22: deployed and user-confirmed Play/M/P/Enter",
+  "candidateNativeRuntimeVerified": false,
+  "candidateDeployed": true,
+  "panelOfflineChecksPassed": 58,
+  "adapterOfflineChecksPassed": 20,
+  "adapterNativeDescriptionComparisons": 64,
+  "adapterRegressionControlsRejected": 3,
+  "profileBehaviorChecksPassed": 29,
+  "profileConfigChecksPassed": 4,
+  "pathNativeDeclarationsMatched": 6,
+  "officialBridgeCompile": {
+    "Name": "compile-planner-bridge-v23-positive-guard",
+    "ProcessId": 23588,
+    "Executable": "C:\\WitcherMod\\verification\\g0-isolated\\toolkit\\bin\\x64_RedKit\\wcc_lite.exe",
+    "Arguments": "compilescripts C:\\WitcherMod\\verification\\g0-isolated\\depot\\scripts -patch=C:\\WitcherMod\\verification\\native-map-slice-v1\\source\\planner-bridge-v23 -out=C:\\WitcherMod\\verification\\native-map-slice-v1\\outputs\\planner-bridge-v23\\ -agreetoterms -noninteractivecrash -uncookDir C:\\WitcherMod\\verification\\g0-isolated\\depot\\ -workspaceDir C:\\WitcherMod\\verification\\native-map-slice-v1\\workspace\\",
+    "StartedUtc": "2026-10-07T13:31:32.7642927Z",
+    "EndedUtc": "2026-10-07T13:31:51.0754104Z",
+    "Status": "exited",
+    "ExitCode": 0,
+    "GameLaunchRequested": false
+  },
+  "officialProbeCompile": {
+    "Name": "compile-traveler-capability-probes-v1-handle-guard",
+    "ProcessId": 20560,
+    "Executable": "C:\\WitcherMod\\verification\\g0-isolated\\toolkit\\bin\\x64_RedKit\\wcc_lite.exe",
+    "Arguments": "compilescripts C:\\WitcherMod\\verification\\g0-isolated\\depot\\scripts -patch=C:\\WitcherMod\\verification\\native-map-slice-v1\\source\\traveler-capability-probes-v1 -out=C:\\WitcherMod\\verification\\native-map-slice-v1\\outputs\\traveler-capability-probes-v1\\ -agreetoterms -noninteractivecrash -uncookDir C:\\WitcherMod\\verification\\g0-isolated\\depot\\ -workspaceDir C:\\WitcherMod\\verification\\native-map-slice-v1\\workspace\\",
+    "StartedUtc": "2026-10-07T13:35:14.1401877Z",
+    "EndedUtc": "2026-10-07T13:35:33.0894404Z",
+    "Status": "exited",
+    "ExitCode": 0,
+    "GameLaunchRequested": false
+  },
+  "officialUiImport": {
+    "Name": "import-planner-details-v23",
+    "ProcessId": 8044,
+    "StartedUtc": "2026-10-07T13:34:13.7402992Z",
+    "Status": "exited",
+    "ExitCode": 0,
+    "Arguments": "import -depot=local -file=C:/WitcherMod/verification/native-map-slice-v1/source/panel_worldmap-details-v23.swf -out=C:/WitcherMod/verification/native-map-slice-v1/outputs/panel_worldmap-details-v23.redswf -agreetoterms -noninteractivecrash -uncookDir C:/WitcherMod/verification/g0-isolated/depot/ -workspaceDir C:/WitcherMod/verification/native-map-slice-v1/workspace/"
+  },
+  "assetEvidence": {
+    "frameHeaderUnchanged": true,
+    "tagCount": 854,
+    "changedTags": [
+      {
+        "index": 850,
+        "tag": 82
+      }
+    ],
+    "nonCodeAssetsUnchanged": true,
+    "cookedDoABCMatchesModifiedSource": true,
+    "sha256": {
+      "original": "947deef063d3abda6801fcc0633b096458a4bf77c95dfe105ef02c59d23fd42c",
+      "modified": "3689b030362e874a85c28805f6c898b4f908c03911dd024428687fc18d603df1",
+      "cookedGfx": "7b87fe2983cf96ccddbf651447f0a04b1e9cbf03f2db4d2441c70cbe5e24d5be"
+    },
+    "nativeRenderingVerified": false,
+    "claimLimit": "Binary asset and bytecode preservation only. Runtime layout/input remain untested."
+  },
+  "formatterAndDrawMethodsUnchangedFromV22": true,
+  "ownedSourceSha256": {
+    "mod-development/native-ui-probe/source/PlannerMapSlice.as.inc": "63186a4e872affa97a054ebcff1364a0212e3767d537faeeb4a0e4711d568508",
+    "mod-development/native-ui-probe/source/planner_map_focus.ws": "a7610d7b0e8b9fce06e7f54b416da8bc91f7d0b394257f0de6bb0537e5eb7802",
+    "mod-development/native-ui-probe/test-projection.py": "51deee889223aad619a1bae93b3f7f27eff6c819028a8b83a937bff5be509b95",
+    "mod-development/native-ui-probe/test-journal-adapter.py": "8da03fec45cc237724b570e54dfe7b07caed41be43136618dd90fe8071b12605",
+    "mod-development/verification/probes/traveler_path_query.ws": "59c0c0b0091ccfa116bdf1c331dff86c2b7d4c4f253b2c04b0b97f03a7eb1e17",
+    "mod-development/verification/probes/traveler_profile_preferences.ws": "aeb02e185bb93ae2e291f656028394a7b9b685d4aab729a4b496b54445510462",
+    "mod-development/verification/probes/verify_path_probe.py": "61356265f1b468d454a6cbc42cc07900405ce176292eab237f6450afec751186",
+    "mod-development/verification/probes/verify_profile_probe.py": "5abe4ba2f3fde66563220ef0ddbd9190236633af8e6870ddbec20558942777f6"
+  },
+  "artifactSha256": {
+    "MapMenu.as": "b617a0ac32142066cf146f52e2a6beeaf9fcb983736733da3d0f70eccc1da356",
+    "panel_worldmap.swf": "3689b030362e874a85c28805f6c898b4f908c03911dd024428687fc18d603df1",
+    "panel_worldmap.redswf": "81bf7a619f8d685002264a823d2fe5bef716d5159a1c6d81331617035fda6d29",
+    "planner_map_focus.ws": "6c7760dbbec1647e45574fb066ce8ee4884a7420f603fd119ce528f4c00914ab"
+  },
+  "privateEvidence": "/home/user/.local/state/the-traveler/planner-crash-20261007/planner-details-v23",
+  "windowsProjectFilesChangedInThisBatch": true,
+  "nativeBoundaries": [
+    "Real completion/load refresh and acceptance of new bridge require user native trial",
+    "Volumetric path API is not certified ground/horse solver",
+    "Raw config immediate read-back/flush does not establish cold-restart durability",
+    "Profile XML/config group discovery and distinct management menu registration not native-verified"
+  ],
+  "nextAction": "Current Planner works per user. Close/reopen sequence, real completion and older-save refresh remain separate acceptance observations. Continue native routing/profile/menu capability proof.",
+  "deployment": {
+    "Backup": "C:/WitcherMod/verification/native-map-slice-v1/backups/planner-details-v23-20261007T133820Z/",
+    "Files": 4,
+    "Verified": true,
+    "protectedFilesUnchanged": true,
+    "protectedFilesCount": 4,
+    "runtimeVerified": false,
+    "editorRestartRequired": true,
+    "resourceReloadVerified": false,
+    "coldStartRequired": true,
+    "method": "Atomic replacement of matching UI and journal bridge with backup; cold startup required; localization DB and native settings unchanged"
+  },
+  "repositoryArtifactPromotion": true,
+  "capabilitySourceFollowup": {
+    "mainMenuRegistration": {
+      "report": "mod-development/verification/probes/main-menu-registration-evidence.json",
+      "nativeRegistrationEntriesParsed": 51,
+      "verifiedChain": "menuName -> CGuiConfigResource -> CMenuResource -> menuClass + menuFlashSwf",
+      "runtimeVerified": false,
+      "nextProof": "Owned resource registration and normal fresh-process pre-load menu lifecycle; active config and packaging still need verification"
+    },
+    "groundRouting": {
+      "report": "docs/reviews/feasibility-evidence/native-ground-routing-api-audit.json",
+      "searchCoverage": "98 copied scripts, partial source search",
+      "authoredGeometryReader": "CPathComponent.GetPointsCount/GetWorldPoint",
+      "independentGroundSolverFoundInInspectedSubset": false,
+      "globalApiAbsenceEstablished": false,
+      "runtimeVerified": false
+    },
+    "catalogueAudit": {
+      "attempted": true,
+      "completed": false,
+      "reason": "Existing structural audit requires app/src/world.json and app/src/save-choice-rules.json, which are not in this native project checkout. Exported native-catalog-v1.json is present; source recovery remains necessary before regenerating or auditing the original planner data."
+    }
+  },
+  "postDeploymentHashRecheck": {
+    "atUtc": "2026-10-07T13:44:11.409231+00:00",
+    "allFourCandidateFilesMatch": true,
+    "method": "Read-only SSH Get-FileHash",
+    "runtimeVerified": false
+  },
+  "userRuntimeObservation": {
+    "atUtc": "2026-10-07T13:54:41.394510+00:00",
+    "quote": "Sory aktualnie dziala ale co zmieniles w sumie?",
+    "currentPlannerWorkingConfirmed": true,
+    "closeReopenSequenceExplicitlyConfirmed": false,
+    "completionRefreshVerified": false,
+    "olderSaveRefreshVerified": false
+  }
+}

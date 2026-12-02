@@ -1,0 +1,10 @@
+{
+    "Name":  "compile-run-preferences-copy60",
+    "Executable":  "C:\\WitcherMod\\verification\\g0-isolated\\toolkit\\bin\\x64_RedKit\\wcc_lite.exe",
+    "GameLaunchRequested":  false,
+    "ProcessId":  20768,
+    "StartedUtc":  "2026-10-09T16:51:05.4366658Z",
+    "Status":  "exited",
+    "ExitCode":  0,
+    "Arguments":  "compilescripts C:/WitcherMod/verification/g0-isolated/depot/scripts -patch=C:/WitcherMod/verification/run-preferences-copy60-20261009-3c4d13cef83244a7a1200f2f34d59575/source -out=C:/WitcherMod/verification/run-preferences-copy60-20261009-3c4d13cef83244a7a1200f2f34d59575/outputs/v1/ -agreetoterms -noninteractivecrash -uncookDir C:/WitcherMod/verification/g0-isolated/depot/ -workspaceDir C:/WitcherMod/verification/run-preferences-copy60-20261009-3c4d13cef83244a7a1200f2f34d59575/workspace/"
+}

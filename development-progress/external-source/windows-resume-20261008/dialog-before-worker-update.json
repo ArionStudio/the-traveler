@@ -1,0 +1,38 @@
+{
+  "foreground": 198060,
+  "windows": [
+    {
+      "hwnd": 7473792,
+      "pid": 17868,
+      "startedUtc": "2026-10-07T23:32:45.0746544Z",
+      "title": "Select a file",
+      "enabled": true,
+      "rect": [
+        938,
+        327,
+        2138,
+        1047
+      ]
+    },
+    {
+      "hwnd": 2163228,
+      "pid": 17868,
+      "startedUtc": "2026-10-07T23:32:45.0746544Z",
+      "title": "Welcome",
+      "enabled": false,
+      "rect": [
+        930,
+        296,
+        1630,
+        1096
+      ]
+    }
+  ],
+  "id": "d76afd36b58b4d28adff41e00663fc51",
+  "foregroundTitle": "T3 Code (Nightly)",
+  "foregroundPid": 21736,
+  "ok": true,
+  "elapsedMs": 83.30470000000001,
+  "workerPid": 23392,
+  "clientElapsedMs": 476.12265800125897
+}

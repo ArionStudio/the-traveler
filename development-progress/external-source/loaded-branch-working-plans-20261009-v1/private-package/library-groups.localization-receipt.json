@@ -1,0 +1,51 @@
+{
+  "kind": "private-native-run-branch-group-localization-v2",
+  "source": "/tmp/witcher-audit/route-changes-ui-20261009-v3/LocalEditorStringDataBaseW3_UTF8_mod.db",
+  "sourceSHA256": "47bae857a4ba950e15f3aa23e5e3d7a7247fe7fbf7127c25102a70bfd142267c",
+  "sourceUnchanged": true,
+  "candidate": "/tmp/witcher-audit/route-library-identities-20261009-v2/LocalEditorStringDataBaseW3_UTF8_mod.db",
+  "candidateSHA256": "d88a3ec94675d9b1a0ab81d3420f2f6a9479acdce4047b286412fdda146f75dd",
+  "idSpace": 10001000,
+  "keys": {
+    "the_traveler_groups_all_saves": 10001000,
+    "the_traveler_groups_create_branch": 10001001,
+    "the_traveler_groups_create_run": 10001002,
+    "the_traveler_groups_group_action": 10001003,
+    "the_traveler_groups_legacy_group": 10001004,
+    "the_traveler_groups_move_group": 10001005,
+    "the_traveler_groups_rename_group": 10001006
+  },
+  "languages": [
+    "AR",
+    "BR",
+    "CN",
+    "CZ",
+    "DE",
+    "EN",
+    "ES",
+    "ESMX",
+    "FR",
+    "HU",
+    "IT",
+    "JP",
+    "KR",
+    "PL",
+    "RU",
+    "TR",
+    "ZH"
+  ],
+  "newTextVersions": 119,
+  "existingRowsPreserved": {
+    "LANGUAGES": 18,
+    "STRING_INFO": 191,
+    "STRINGS": 3876
+  },
+  "integrityCheck": "ok",
+  "foreignKeyErrors": [],
+  "nativeLocalizationDatabaseFormat": true,
+  "nativeRenderingVerified": false,
+  "remoteCloneInstalled": false,
+  "originalProjectDatabaseChanged": false,
+  "liveFilesChanged": false,
+  "requiresColdCloneStart": true
+}

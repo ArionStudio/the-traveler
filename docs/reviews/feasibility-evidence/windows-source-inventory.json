@@ -1,0 +1,551 @@
+{
+  "atUtc": "2026-10-06T11:41:22.334003+00:00",
+  "target": "user@windows-pc",
+  "operation": "Read-only copy using in-memory ZIP; no remote files written",
+  "gameFileVersion": "5.0.0.1044392(Build Machine)",
+  "localCopies": "/tmp/witcher-feasibility-current",
+  "files": [
+    {
+      "source": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3\\content\\content0\\scripts\\engine\\animEvents.ws",
+      "relative": "scripts/engine/animEvents.ws",
+      "length": 1323,
+      "sha256": "9ac79c5970ce71ca730422627cfaebf457a565e83b6edbd57dbfc2ce701f1d16",
+      "modifiedUtc": "2026-10-05T16:22:47.0826951Z"
+    },
+    {
+      "source": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3\\content\\content0\\scripts\\engine\\appearanceComponent.ws",
+      "relative": "scripts/engine/appearanceComponent.ws",
+      "length": 920,
+      "sha256": "95b716666a0cd7e7c1d7cae607fec9983d95273fc09c5e493e4e9bc39fac09b4",
+      "modifiedUtc": "2026-10-05T16:22:21.5697795Z"
+    },
+    {
+      "source": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3\\content\\content0\\scripts\\engine\\behavior.ws",
+      "relative": "scripts/engine/behavior.ws",
+      "length": 1115,
+      "sha256": "901d68bc972727c0b1a0a12e0fd46a941a2456a60a0c374e0dff29a79be298d1",
+      "modifiedUtc": "2026-10-05T16:22:47.0816636Z"
+    },
+    {
+      "source": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3\\content\\content0\\scripts\\engine\\CActionpointComponent.ws",
+      "relative": "scripts/engine/CActionpointComponent.ws",
+      "length": 871,
+      "sha256": "d68df5d08cf3127b9152496e49d45b5e308ce7edf836627b3218c6d2a416ea87",
+      "modifiedUtc": "2026-10-05T16:23:15.0983704Z"
+    },
+    {
+      "source": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3\\content\\content0\\scripts\\engine\\camera.ws",
+      "relative": "scripts/engine/camera.ws",
+      "length": 8055,
+      "sha256": "f18e0554db2febe44d8b6e935be00b05b08f20e8f66911587236505e92286186",
+      "modifiedUtc": "2026-10-05T16:22:16.7561730Z"
+    },
+    {
+      "source": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3\\content\\content0\\scripts\\engine\\cameraDirector.ws",
+      "relative": "scripts/engine/cameraDirector.ws",
+      "length": 1607,
+      "sha256": "2926eb15c78b9f096d47e7f8aeeace7768213471abd1b835afe4efcdafde730f",
+      "modifiedUtc": "2026-10-05T16:42:53.4495575Z"
+    },
+    {
+      "source": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3\\content\\content0\\scripts\\engine\\CAnimatedComponent.ws",
+      "relative": "scripts/engine/CAnimatedComponent.ws",
+      "length": 2514,
+      "sha256": "bec3eaea8e6ef3af4a6dbf959408cc167741176fb25c91058c7471ee810aa4b9",
+      "modifiedUtc": "2026-10-05T16:22:04.8402832Z"
+    },
+    {
+      "source": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3\\content\\content0\\scripts\\engine\\CAreaEnvironmentComponent.ws",
+      "relative": "scripts/engine/CAreaEnvironmentComponent.ws",
+      "length": 1601,
+      "sha256": "260e8f2e90b6e4e72e1cda468650702ef18d33467487807c46d0d17dd8e7b3d3",
+      "modifiedUtc": "2026-10-05T16:22:47.0836939Z"
+    },
+    {
+      "source": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3\\content\\content0\\scripts\\engine\\CCameraComponent.ws",
+      "relative": "scripts/engine/CCameraComponent.ws",
+      "length": 793,
+      "sha256": "fa92bec15819df3816a46c819554c70e8bc434f87dbb02a6de53eb10a7b4b48e",
+      "modifiedUtc": "2026-10-05T16:19:18.7702778Z"
+    },
+    {
+      "source": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3\\content\\content0\\scripts\\engine\\CClothComponent.ws",
+      "relative": "scripts/engine/CClothComponent.ws",
+      "length": 1464,
+      "sha256": "04ccb419bc0eca1e07443a37e2b1b51601622eba1a81e73eb7b02e507dc678f0",
+      "modifiedUtc": "2026-10-05T16:22:04.8412878Z"
+    },
+    {
+      "source": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3\\content\\content0\\scripts\\engine\\CDestructionComponent.ws",
+      "relative": "scripts/engine/CDestructionComponent.ws",
+      "length": 6266,
+      "sha256": "59e7e8873b7e6fff80a9d8dd6e404fc2f6a09a99dfb027813cb77a87aee70101",
+      "modifiedUtc": "2026-10-05T16:23:15.0993720Z"
+    },
+    {
+      "source": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3\\content\\content0\\scripts\\engine\\CEntityTemplate.ws",
+      "relative": "scripts/engine/CEntityTemplate.ws",
+      "length": 3345,
+      "sha256": "80bbe9e1624a4548e531ba7c9644d074c9296fad4eda11711145bf16c6bc5c9f",
+      "modifiedUtc": "2026-10-05T16:22:47.0807011Z"
+    },
+    {
+      "source": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3\\content\\content0\\scripts\\engine\\CEnvironmentDefinition.ws",
+      "relative": "scripts/engine/CEnvironmentDefinition.ws",
+      "length": 35726,
+      "sha256": "77e7c0f6df21f390c8ec296965a43cf9ebee51a031cc1a087f477d14045b5c69",
+      "modifiedUtc": "2026-10-05T16:22:21.5702906Z"
+    },
+    {
+      "source": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3\\content\\content0\\scripts\\engine\\CFurComponent.ws",
+      "relative": "scripts/engine/CFurComponent.ws",
+      "length": 9796,
+      "sha256": "cbcc0a4c7555d205160e32d80e209bad8f8db6c72ccc4375556357d506f37e7d",
+      "modifiedUtc": "2026-10-05T16:22:04.9069660Z"
+    },
+    {
+      "source": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3\\content\\content0\\scripts\\engine\\CLightComponent.ws",
+      "relative": "scripts/engine/CLightComponent.ws",
+      "length": 1391,
+      "sha256": "33e2415360f42c0eb4beb6276acc17f5eb613d615928996a825634dea7cc1d8c",
+      "modifiedUtc": "2026-10-05T16:42:56.8038633Z"
+    },
+    {
+      "source": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3\\content\\content0\\scripts\\engine\\components.ws",
+      "relative": "scripts/engine/components.ws",
+      "length": 18493,
+      "sha256": "3e642229d241d50c411107627455b3a16c862a2f2a17c3080403cea0e440c598",
+      "modifiedUtc": "2026-10-05T16:22:04.9059610Z"
+    },
+    {
+      "source": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3\\content\\content0\\scripts\\engine\\CParticleComponent.ws",
+      "relative": "scripts/engine/CParticleComponent.ws",
+      "length": 1041,
+      "sha256": "2bbd58100bf646ea8bd0abc0b07eca6408fbb6f0df60663dfed8b65f00dc77df",
+      "modifiedUtc": "2026-10-05T16:43:04.3917869Z"
+    },
+    {
+      "source": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3\\content\\content0\\scripts\\engine\\CSoundAmbientAreaComponent.ws",
+      "relative": "scripts/engine/CSoundAmbientAreaComponent.ws",
+      "length": 3218,
+      "sha256": "fd1956fc8a59eec73d4337aca80c82552b5ddffea99ea7221ba3a8ffc04fd29d",
+      "modifiedUtc": "2026-10-05T16:21:49.7997898Z"
+    },
+    {
+      "source": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3\\content\\content0\\scripts\\engine\\CTriggerAreaComponents.ws",
+      "relative": "scripts/engine/CTriggerAreaComponents.ws",
+      "length": 517,
+      "sha256": "2694e524d5b6138c2275165a48d5293ffc9258df4b623c8a96d6af296bf93402",
+      "modifiedUtc": "2026-10-05T16:21:49.8002927Z"
+    },
+    {
+      "source": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3\\content\\content0\\scripts\\engine\\CWetnessComponent.ws",
+      "relative": "scripts/engine/CWetnessComponent.ws",
+      "length": 542,
+      "sha256": "5f232c76beb87c5fc932931b4c03008190440d39a528a6c5e93c061dc32d2a94",
+      "modifiedUtc": "2026-10-05T16:42:44.6405988Z"
+    },
+    {
+      "source": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3\\content\\content0\\scripts\\engine\\entity.ws",
+      "relative": "scripts/engine/entity.ws",
+      "length": 14581,
+      "sha256": "a94b54d5c704df86dccf08539836f83ec8de90f395b74abb036b1c2668210bf7",
+      "modifiedUtc": "2026-10-05T16:21:49.7987897Z"
+    },
+    {
+      "source": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3\\content\\content0\\scripts\\engine\\environment.ws",
+      "relative": "scripts/engine/environment.ws",
+      "length": 2965,
+      "sha256": "b822b5e48c4cd52e171429ba507f772cad83337886fd6f031a07db20d35b9998",
+      "modifiedUtc": "2026-10-05T16:19:18.7712811Z"
+    },
+    {
+      "source": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3\\content\\content0\\scripts\\engine\\fx.ws",
+      "relative": "scripts/engine/fx.ws",
+      "length": 1559,
+      "sha256": "3ea6a40dba2147079e2c52b879ae72a29e9315998134e4b44cc87d6199ed66ad",
+      "modifiedUtc": "2026-10-05T16:22:16.7356707Z"
+    },
+    {
+      "source": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3\\content\\content0\\scripts\\engine\\game.ws",
+      "relative": "scripts/engine/game.ws",
+      "length": 10617,
+      "sha256": "bd08072a0d58b33cde9ee67d32193491989a4a4becaaa3988868e69262137af4",
+      "modifiedUtc": "2026-10-05T16:22:16.7561730Z"
+    },
+    {
+      "source": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3\\content\\content0\\scripts\\engine\\gameplayEffectsComponent.ws",
+      "relative": "scripts/engine/gameplayEffectsComponent.ws",
+      "length": 914,
+      "sha256": "0bd6a123e48490c638aef897106945b0a67fbe5291d2c78990231838c54fc593",
+      "modifiedUtc": "2026-10-05T16:22:04.9034571Z"
+    },
+    {
+      "source": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3\\content\\content0\\scripts\\engine\\gameTime.ws",
+      "relative": "scripts/engine/gameTime.ws",
+      "length": 4303,
+      "sha256": "f9f701226fbbac5de89d105b736251ec6d2b350e711c6fb70e1df0c1248c9450",
+      "modifiedUtc": "2026-10-05T16:22:04.9059610Z"
+    },
+    {
+      "source": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3\\content\\content0\\scripts\\engine\\gameTimeInterval.ws",
+      "relative": "scripts/engine/gameTimeInterval.ws",
+      "length": 494,
+      "sha256": "177a5a5de3de20ee14f89be708b6937d9205ec6a0fa3f49e6cc10b7347a5b9dc",
+      "modifiedUtc": "2026-10-05T16:22:16.7556707Z"
+    },
+    {
+      "source": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3\\content\\content0\\scripts\\engine\\mimics.ws",
+      "relative": "scripts/engine/mimics.ws",
+      "length": 534,
+      "sha256": "5a9cf16a1d2f8e6f1c97859317dbcb5542d1af21bd59b2195b3357f5acaf7335",
+      "modifiedUtc": "2026-10-05T16:22:04.9079650Z"
+    },
+    {
+      "source": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3\\content\\content0\\scripts\\engine\\morphedMeshManagerComponent.ws",
+      "relative": "scripts/engine/morphedMeshManagerComponent.ws",
+      "length": 521,
+      "sha256": "00a4ffcd9f7efadeb32a0cde1c971a2d23a19b7258d1414f992975772b350e22",
+      "modifiedUtc": "2026-10-05T16:22:05.9542010Z"
+    },
+    {
+      "source": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3\\content\\content0\\scripts\\engine\\node.ws",
+      "relative": "scripts/engine/node.ws",
+      "length": 1611,
+      "sha256": "ff72fe14c92add35d54442caa71fd5ffe5823f92156e048b3b20c63fa153b659",
+      "modifiedUtc": "2026-10-05T16:22:16.7561730Z"
+    },
+    {
+      "source": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3\\content\\content0\\scripts\\engine\\pathComponent.ws",
+      "relative": "scripts/engine/pathComponent.ws",
+      "length": 1605,
+      "sha256": "ac73ba2bedff6ad3e47e1c2eea2de4dd625a8bc2a548342a63c82f38eea67189",
+      "modifiedUtc": "2026-10-05T16:23:15.1003944Z"
+    },
+    {
+      "source": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3\\content\\content0\\scripts\\engine\\persistentEntity.ws",
+      "relative": "scripts/engine/persistentEntity.ws",
+      "length": 513,
+      "sha256": "6666f7a7217c1fae3a7310dfb90119a279c6a468993e8996d4ef77d1a29aa86d",
+      "modifiedUtc": "2026-10-05T16:22:04.9059610Z"
+    },
+    {
+      "source": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3\\content\\content0\\scripts\\engine\\persistentReference.ws",
+      "relative": "scripts/engine/persistentReference.ws",
+      "length": 1024,
+      "sha256": "9e0cc616ac5bec11a40c33703faeba71cddcfd4ad0cb9c8843b02634716c4d31",
+      "modifiedUtc": "2026-10-05T16:42:54.1943169Z"
+    },
+    {
+      "source": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3\\content\\content0\\scripts\\engine\\phantomComponent.ws",
+      "relative": "scripts/engine/phantomComponent.ws",
+      "length": 600,
+      "sha256": "18d5b6f3a10f2006e2fb67a84b8b759fdfa1d14ac29f307d9ecc6edd8595c636",
+      "modifiedUtc": "2026-10-05T16:42:53.4495575Z"
+    },
+    {
+      "source": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3\\content\\content0\\scripts\\engine\\physicsTraceManager.ws",
+      "relative": "scripts/engine/physicsTraceManager.ws",
+      "length": 2919,
+      "sha256": "22a7587dca785556aeee0a405a717d4775dc2692e753858d4cceccd4c53dca67",
+      "modifiedUtc": "2026-10-05T16:22:21.5702906Z"
+    },
+    {
+      "source": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3\\content\\content0\\scripts\\engine\\physicsWorld.ws",
+      "relative": "scripts/engine/physicsWorld.ws",
+      "length": 923,
+      "sha256": "a757d0a4ea761bca6125a7361bd1c0158a61ae40af480fc16589702cc5f0df6e",
+      "modifiedUtc": "2026-10-05T16:22:05.9565390Z"
+    },
+    {
+      "source": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3\\content\\content0\\scripts\\engine\\showFlags.ws",
+      "relative": "scripts/engine/showFlags.ws",
+      "length": 391,
+      "sha256": "f9140026faf3cc41e3d258a701036345a6f472c16533082fb6c03ccd16a5e3d3",
+      "modifiedUtc": "2026-10-05T16:21:49.8012972Z"
+    },
+    {
+      "source": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3\\content\\content0\\scripts\\engine\\sound.ws",
+      "relative": "scripts/engine/sound.ws",
+      "length": 18830,
+      "sha256": "534e267195f17f3bddc4ddd2be3ea1f795c1bf57264b338b90b0527b03e43afc",
+      "modifiedUtc": "2026-10-05T16:22:16.7556707Z"
+    },
+    {
+      "source": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3\\content\\content0\\scripts\\engine\\staticCamera.ws",
+      "relative": "scripts/engine/staticCamera.ws",
+      "length": 2790,
+      "sha256": "54cd37147c125306b1c7d3f22acfd4e95188b9a8eea0586de671be43053c8807",
+      "modifiedUtc": "2026-10-05T16:22:21.5702906Z"
+    },
+    {
+      "source": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3\\content\\content0\\scripts\\engine\\switchableFoliageComponent.ws",
+      "relative": "scripts/engine/switchableFoliageComponent.ws",
+      "length": 687,
+      "sha256": "13da9875b095614abd4dba7cad9dd158045d85399ed7ca877f1bfbd846e370e6",
+      "modifiedUtc": "2026-10-05T16:21:49.7997898Z"
+    },
+    {
+      "source": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3\\content\\content0\\scripts\\engine\\telemetryKeyword.ws",
+      "relative": "scripts/engine/telemetryKeyword.ws",
+      "length": 1748,
+      "sha256": "babeaa0a554e49533676072ebcf9e6b8107a365133d3025a3903f96e5222866e",
+      "modifiedUtc": "2026-10-05T16:22:04.9069660Z"
+    },
+    {
+      "source": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3\\content\\content0\\scripts\\engine\\timerKeyword.ws",
+      "relative": "scripts/engine/timerKeyword.ws",
+      "length": 476,
+      "sha256": "c706a53f5e392eabc8f9a6ceabc28da8a4126e2948869ac250d86204fcfd5a2b",
+      "modifiedUtc": "2026-10-05T16:19:18.7702778Z"
+    },
+    {
+      "source": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3\\content\\content0\\scripts\\engine\\visualDebug.ws",
+      "relative": "scripts/engine/visualDebug.ws",
+      "length": 3128,
+      "sha256": "b728cff7c30fcc9bb71845eb683e928f96c756d9c2fb000945d8c4ec91a0ec6b",
+      "modifiedUtc": "2026-10-05T16:22:47.0816636Z"
+    },
+    {
+      "source": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3\\content\\content0\\scripts\\engine\\world.ws",
+      "relative": "scripts/engine/world.ws",
+      "length": 3960,
+      "sha256": "543a33b221ede62447c90d2db2a6e818dc56f7b83d3b3c77fd1d2340f9fc133c",
+      "modifiedUtc": "2026-10-05T16:43:05.0440338Z"
+    },
+    {
+      "source": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3\\content\\content0\\scripts\\game\\commonGame.ws",
+      "relative": "scripts/game/commonGame.ws",
+      "length": 11326,
+      "sha256": "38e17aa1dcba7a7c86cba504e19bbcac3014fcff425db1f2be78242c5350cffa",
+      "modifiedUtc": "2026-10-05T16:42:44.6416048Z"
+    },
+    {
+      "source": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3\\content\\content0\\scripts\\game\\commonMapManager.ws",
+      "relative": "scripts/game/commonMapManager.ws",
+      "length": 41479,
+      "sha256": "e64cabf2a1dc155fa81d7ae0207865cdb3f27d8a2fe4f4bd33e3c9243a90bb50",
+      "modifiedUtc": "2026-10-05T16:19:18.8347049Z"
+    },
+    {
+      "source": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3\\content\\content0\\scripts\\game\\facts.ws",
+      "relative": "scripts/game/facts.ws",
+      "length": 2302,
+      "sha256": "5dac2120120657b38e346612d4de48656ba107362c413c8076d3b493bfc85fe9",
+      "modifiedUtc": "2026-10-05T16:21:49.8163117Z"
+    },
+    {
+      "source": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3\\content\\content0\\scripts\\game\\gamerProfile.ws",
+      "relative": "scripts/game/gamerProfile.ws",
+      "length": 12179,
+      "sha256": "3d08076eec974bf564696f2179bd79c65604c7bb81dccdb241171cb0ad47f50b",
+      "modifiedUtc": "2026-10-05T16:19:13.0971544Z"
+    },
+    {
+      "source": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3\\content\\content0\\scripts\\game\\inGameConfigWrapper.ws",
+      "relative": "scripts/game/inGameConfigWrapper.ws",
+      "length": 7573,
+      "sha256": "7393bd3965a311789f3d57d954e7c64f1bdd7c87d3fe0d1539223438a9515202",
+      "modifiedUtc": "2026-10-05T16:22:07.3166641Z"
+    },
+    {
+      "source": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3\\content\\content0\\scripts\\game\\r4Game.ws",
+      "relative": "scripts/game/r4Game.ws",
+      "length": 66319,
+      "sha256": "d800caaf40fff71901f7c056b2fa1397b573710563a27ef766e466d5a2469431",
+      "modifiedUtc": "2026-10-05T16:22:00.2906152Z"
+    },
+    {
+      "source": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3\\content\\content0\\scripts\\game\\ai\\volumePathManager.ws",
+      "relative": "scripts/game/ai/volumePathManager.ws",
+      "length": 715,
+      "sha256": "c2d5fa7645a73305d87cd688878ca8e7c04ccadd884ee43a02f595b50dc8bd98",
+      "modifiedUtc": "2026-10-05T16:22:13.2420445Z"
+    },
+    {
+      "source": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3\\content\\content0\\scripts\\game\\behavior_tree\\latent\\behTreeLatentMoveAlongPath.ws",
+      "relative": "scripts/game/behavior_tree/latent/behTreeLatentMoveAlongPath.ws",
+      "length": 4400,
+      "sha256": "23e19551b705f5f5f4c2d796618b151e2d8421fca8837d53bd48918e1c38987e",
+      "modifiedUtc": "2026-10-05T16:23:15.1123556Z"
+    },
+    {
+      "source": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3\\content\\content0\\scripts\\game\\gameplay\\savedAppearanceEntity.ws",
+      "relative": "scripts/game/gameplay/savedAppearanceEntity.ws",
+      "length": 750,
+      "sha256": "5d197bc3265805efc377c27eb999525016a1ce88eb63512f73d5c4b332fe3a4b",
+      "modifiedUtc": "2026-10-05T16:21:44.1512808Z"
+    },
+    {
+      "source": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3\\content\\content0\\scripts\\game\\gameplay\\containers\\playerStash.ws",
+      "relative": "scripts/game/gameplay/containers/playerStash.ws",
+      "length": 784,
+      "sha256": "b86c386c38e40f2bbde5d66a6e89f61c4ed2bbf434996add592619a4c0cf6c0e",
+      "modifiedUtc": "2026-10-05T16:23:15.0973708Z"
+    },
+    {
+      "source": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3\\content\\content0\\scripts\\game\\gui\\hud\\modules\\hudModuleMinimap2.ws",
+      "relative": "scripts/game/gui/hud/modules/hudModuleMinimap2.ws",
+      "length": 25630,
+      "sha256": "d8b49731fd10b1004252d7276d02bd57db967da9b8b11cf4f6e7ece3344690ec",
+      "modifiedUtc": "2026-10-05T16:21:59.1766298Z"
+    },
+    {
+      "source": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3\\content\\content0\\scripts\\game\\gui\\menus\\journalQuestMenu.ws",
+      "relative": "scripts/game/gui/menus/journalQuestMenu.ws",
+      "length": 36767,
+      "sha256": "bd048763f2f901abc0cf988fa544b62067f4eeeb77a22ca925d4f6b324ba206b",
+      "modifiedUtc": "2026-10-05T16:22:07.2422046Z"
+    },
+    {
+      "source": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3\\content\\content0\\scripts\\game\\gui\\menus\\loadingMenu.ws",
+      "relative": "scripts/game/gui/menus/loadingMenu.ws",
+      "length": 1051,
+      "sha256": "8b4f57da82a9b3c83e00c227233f8d89fa8b5dd91bcdf2ceb8e4f82c9a9e82ea",
+      "modifiedUtc": "2026-10-05T16:22:16.6126569Z"
+    },
+    {
+      "source": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3\\content\\content0\\scripts\\game\\gui\\menus\\mapMenu.ws",
+      "relative": "scripts/game/gui/menus/mapMenu.ws",
+      "length": 66681,
+      "sha256": "5da801b6ddeee1b2f5825098fac5ca2ee6801d0da005e042da8bc6c57f48a678",
+      "modifiedUtc": "2026-10-05T16:22:16.6146556Z"
+    },
+    {
+      "source": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3\\content\\content0\\scripts\\game\\gui\\menus\\noticeBoardMenu.ws",
+      "relative": "scripts/game/gui/menus/noticeBoardMenu.ws",
+      "length": 4107,
+      "sha256": "db95be3722fc990b642630c776158ac0ffaa32904b2e5d6eafae2f74c142c513",
+      "modifiedUtc": "2026-10-05T16:22:11.7658829Z"
+    },
+    {
+      "source": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3\\content\\content0\\scripts\\game\\quests\\conditions\\questWasNoticeboardVisited.ws",
+      "relative": "scripts/game/quests/conditions/questWasNoticeboardVisited.ws",
+      "length": 713,
+      "sha256": "b37c17a7e1a2d9846a017810216b50ae02cc25d7f7b871deace649f8f19c8b66",
+      "modifiedUtc": "2026-10-05T16:22:11.8254520Z"
+    },
+    {
+      "source": "C:\\Users\\user\\Documents\\The Witcher 3\\gamesaves\\ManualSave_10034b_7ea49400_15683dd.sav",
+      "relative": "saves/ManualSave_10034b_7ea49400_15683dd.sav",
+      "length": 1146854,
+      "sha256": "ca4224a3be7703f13fc735e8dbacafc348cdc442f477cc1fa1fe8eccc932ffb9",
+      "modifiedUtc": "2026-10-06T03:22:33.0218498Z"
+    },
+    {
+      "source": "C:\\Users\\user\\Documents\\The Witcher 3\\gamesaves\\QuickSave_10034b_7ea49400_1564ee1.sav",
+      "relative": "saves/QuickSave_10034b_7ea49400_1564ee1.sav",
+      "length": 1148000,
+      "sha256": "18e88a1cb5566f4559d367b8ed88b3e7691f077da8133d5931f65b8b9f4fa61c",
+      "modifiedUtc": "2026-10-06T03:22:19.7700613Z"
+    },
+    {
+      "source": "C:\\Users\\user\\Documents\\The Witcher 3\\gamesaves\\AutoSave_10034b_7ea49400_1551c4b.sav",
+      "relative": "saves/AutoSave_10034b_7ea49400_1551c4b.sav",
+      "length": 1149630,
+      "sha256": "2be6c2c388aa212ab54edf0b257b16e6def94a8e37b9c0f159a0f8aa847b248f",
+      "modifiedUtc": "2026-10-06T03:21:07.1065004Z"
+    },
+    {
+      "source": "C:\\Users\\user\\Documents\\The Witcher 3\\gamesaves\\AutoSave_108d8d_7ea49400_1501846.sav",
+      "relative": "saves/AutoSave_108d8d_7ea49400_1501846.sav",
+      "length": 1147804,
+      "sha256": "05c3b454e59ebdef471842b39bd778bdb3ff3a49d5915920ff3f14ea3c383012",
+      "modifiedUtc": "2026-10-06T03:16:06.1009112Z"
+    }
+  ],
+  "nativeRuntimeTested": false,
+  "additionalFiles": [
+    {
+      "source": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3\\content\\content0\\scripts\\game\\journal.ws",
+      "relative": "scripts/game/journal.ws",
+      "length": 22526,
+      "sha256": "db0c9586e6ec1d83a4b8bc2652fa66cd17cbb4bb859263a1b89cc11e1034ace1",
+      "modifiedUtc": "2026-10-05T16:21:59.1766298Z"
+    },
+    {
+      "source": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3\\content\\content0\\scripts\\game\\gameplay\\board.ws",
+      "relative": "scripts/game/gameplay/board.ws",
+      "length": 18443,
+      "sha256": "c73daf9e39fc15e30cd7219752cc4c8044642825d7afc071f016c151c3bdc443",
+      "modifiedUtc": "2026-10-05T16:22:04.9079650Z"
+    },
+    {
+      "source": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3\\content\\content0\\scripts\\game\\ai\\volumePathManager.ws",
+      "relative": "scripts/game/ai/volumePathManager.ws",
+      "length": 715,
+      "sha256": "c2d5fa7645a73305d87cd688878ca8e7c04ccadd884ee43a02f595b50dc8bd98",
+      "modifiedUtc": "2026-10-05T16:22:13.2420445Z"
+    },
+    {
+      "source": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3\\content\\content0\\scripts\\game\\components\\movingAgentComponent.ws",
+      "relative": "scripts/game/components/movingAgentComponent.ws",
+      "length": 9755,
+      "sha256": "15bda53d8b781e613316a8728143a81a5af6f33e75a7bb070af2b537a9122a8f",
+      "modifiedUtc": "2026-10-05T16:22:16.7982366Z"
+    },
+    {
+      "source": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3\\content\\content0\\scripts\\game\\gui\\main_menu\\ingameMenu.ws",
+      "relative": "scripts/game/gui/main_menu/ingameMenu.ws",
+      "length": 163906,
+      "sha256": "7ff28bec9cea34b55364160df7f2929dcee0aa2e7a5c7530cc77449405e50516",
+      "modifiedUtc": "2026-10-05T16:21:44.1535279Z"
+    },
+    {
+      "source": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3\\content\\content0\\scripts\\game\\gui\\main_menu\\ingamemenu\\igmStructureCreator.ws",
+      "relative": "scripts/game/gui/main_menu/ingamemenu/igmStructureCreator.ws",
+      "length": 32393,
+      "sha256": "b4828cb254bc4fcdcf690b8487959bb7154675976e10446b08f976718ab15bc4",
+      "modifiedUtc": "2026-10-05T16:19:13.2444496Z"
+    },
+    {
+      "source": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3\\content\\content0\\scripts\\game\\gui\\menus\\photomodeMenu.ws",
+      "relative": "scripts/game/gui/menus/photomodeMenu.ws",
+      "length": 142936,
+      "sha256": "21f586891a43c40cdd2ac34a1abe7e0ab63589c862e13ca6bb30d6924f610910",
+      "modifiedUtc": "2026-10-05T16:19:13.2444496Z"
+    },
+    {
+      "source": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3\\content\\content0\\scripts\\game\\systems\\modHandlerSystem.ws",
+      "relative": "scripts/game/systems/modHandlerSystem.ws",
+      "length": 12118,
+      "sha256": "b46cac1ce5ddf60a2a62d4a696e971ab82d9987f410a450b338835f41c5e2ccc",
+      "modifiedUtc": "2026-10-05T16:21:59.2404585Z"
+    },
+    {
+      "source": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3\\content\\content0\\scripts\\game\\player\\r4Player.ws",
+      "relative": "scripts/game/player/r4Player.ws",
+      "length": 449860,
+      "sha256": "1c5b4a33875d68f03a07e6b35a031345f68c334794ac798ab4284a99ca40c15a",
+      "modifiedUtc": "2026-10-05T08:58:22.3423721Z"
+    },
+    {
+      "source": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3\\content\\content0\\scripts\\game\\gui\\menus\\questListMenu.ws",
+      "relative": "scripts/game/gui/menus/questListMenu.ws",
+      "length": 12002,
+      "sha256": "ffbb74768ec0a7f4e4ea30e958a06da7052e6eb88e71e411dcefbb00d0ea6d8e",
+      "modifiedUtc": "2026-10-05T16:22:41.5112375Z"
+    },
+    {
+      "source": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3\\content\\content0\\scripts\\game\\gui\\main_menu\\ingamemenu\\igmOptions.ws",
+      "relative": "scripts/game/gui/main_menu/ingamemenu/igmOptions.ws",
+      "length": 64194,
+      "sha256": "00e9cc8ff44bfef7f446417fbd2edae8739e4ae56f594eb6a419a48ea636524c",
+      "modifiedUtc": "2026-10-05T16:22:11.7090014Z"
+    },
+    {
+      "source": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3\\content\\content0\\scripts\\game\\gui\\main_menu\\ingamemenu\\igmUtilities.ws",
+      "relative": "scripts/game/gui/main_menu/ingamemenu/igmUtilities.ws",
+      "length": 63885,
+      "sha256": "1e61ddcf0d7c55828b104294afc15e976dbfabe9b738c6f159a552c47097b059",
+      "operation": "remote read, local copy only"
+    },
+    {
+      "source": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3\\content\\content0\\scripts\\game\\behavior_tree\\tasks\\movement\\VolumetricMove.ws",
+      "relative": "scripts/game/behavior_tree/tasks/movement/VolumetricMove.ws",
+      "length": 5808,
+      "sha256": "e9fcaf676d0db9fee7161fe15c146b9dd090465ccee615fbd8d6db7be0b1a8f4",
+      "operation": "remote read, local copy only"
+    }
+  ]
+}

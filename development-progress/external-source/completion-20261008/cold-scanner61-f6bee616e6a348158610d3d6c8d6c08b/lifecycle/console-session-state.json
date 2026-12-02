@@ -1,0 +1,45 @@
+{
+  "schemaVersion": 1,
+  "healthy": true,
+  "identity": {
+    "pid": 30620,
+    "startedUtc": "2026-10-09T18:13:25.0918731Z",
+    "hwnd": 1445472
+  },
+  "observedAtUtc": "2026-10-09T18:19:19.658604Z",
+  "receipt": {
+    "ready_schema": "2",
+    "source_token": "test-session-paused-v2",
+    "request_token": "114001",
+    "operation": "begin",
+    "error": "0",
+    "game": "true",
+    "player": "true",
+    "world": "true",
+    "ready": "true",
+    "lock_owned": "true",
+    "lock_handle": "3",
+    "saves_locked": "true",
+    "world_path": "levels\\novigrad\\novigrad.w2w",
+    "alive": "true",
+    "player_state": "Exploration",
+    "load_status": "LOAD_NotInitialized",
+    "loading": "false",
+    "fading": "false",
+    "blackscreen": "false",
+    "blackscreen_requested": "false",
+    "game_paused": "true",
+    "game_time_paused": "true",
+    "pause_owned": "true",
+    "pause_active": "true",
+    "closing_schema": "1",
+    "close_prepared": "false"
+  },
+  "logCursor": {
+    "generation": 0,
+    "offset": 7066526,
+    "head": "873acb5c45333cf724cb6dbe41b7abeb4d2e6586c1d86130ab93b53f2f1b6ad4",
+    "head_length": 128,
+    "partial": ""
+  }
+}

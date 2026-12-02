@@ -1,0 +1,9 @@
+[
+  "/opt/jdk-23.0.2+7/bin/java",
+  "-cp",
+  "/tmp/witcher-audit/ffdec/ffdec.jar:/tmp/witcher-audit/route-changes-ui-20261009-v3/gate",
+  "AddRouteChanges",
+  "/tmp/witcher-audit/journey-ground-window-deferral-persistence-20261009-v1/panel_worldmap.candidate.swf",
+  "/home/user/projects/private/the-traveler/mod-development/native-ui-probe/candidates/route-changes-ui-v1/TravelerRouteChanges.as",
+  "/tmp/witcher-audit/route-changes-ui-20261009-v3/panel_worldmap.support.swf"
+]

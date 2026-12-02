@@ -1,0 +1,99 @@
+{
+  "kind": "private-route-changes-map-ui-v1",
+  "status": "linux-compiled-native-acceptance-pending",
+  "baseline": "/tmp/witcher-audit/journey-ground-window-deferral-persistence-20261009-v1",
+  "nativeSources": 55,
+  "baseline54Preserved": true,
+  "nativeAdded": "planner_route_changes.ws",
+  "MapSHA256": "9ee4fd22537d7ce31847b260a2cea12b0ca933ca50113b9f8057893680ba5be8",
+  "SWFSHA256": "2d4980d30fc9d8506180d318e014bfdeeeb91b110d8bc61d7640ceabcaa0dc9d",
+  "DBSHA256": "47bae857a4ba950e15f3aa23e5e3d7a7247fe7fbf7127c25102a70bfd142267c",
+  "menuSHA256": "1d5d3089db6e293f49ca3f7c9537298e42f47946d35f8ea5749d55212655e5ca",
+  "changedExistingMethods": [
+    "dfInit",
+    "dfReset",
+    "dfDispose",
+    "dfDrawControls",
+    "wmInfo",
+    "wmDraw",
+    "ndDrawDetails",
+    "cfActions",
+    "cfActivate",
+    "cfCapture",
+    "cfCurrent",
+    "wmInfoHeight"
+  ],
+  "tests": {
+    "nativeAsRenderer": 27,
+    "uiMutants": 5,
+    "localization": 4
+  },
+  "localization": {
+    "keys": 19,
+    "languages": 17,
+    "textVersions": 323,
+    "humanTranslationReview": false
+  },
+  "nativeCompileVerified": false,
+  "nativeImported": false,
+  "nativeInstalled": false,
+  "runtimeVerified": false,
+  "acceptedRouteChangeRequirementComplete": false,
+  "limitations": [
+    "Latest observed selected-guidance event only; explicit refresh within unchanged checkpoint scope",
+    "No notice-board, arbitrary out-of-order quest, actual/planned choice-change or verified-cutoff cause integration",
+    "Session-only ring, not persisted route history",
+    "Native language layout, keyboard/controller traversal and story spoiler review pending"
+  ],
+  "structure": {
+    "schemaVersion": 1,
+    "valid": true,
+    "methodsChecked": 424,
+    "instructionsChecked": 39322,
+    "reachableInstructions": 39310,
+    "exceptionMethods": 3,
+    "exceptionHandlersSupported": true,
+    "exceptionEdgesConservative": true,
+    "typeVerification": false,
+    "nativeRuntimeVerified": false,
+    "failureCount": 0,
+    "failures": []
+  },
+  "model": {
+    "schemaVersion": 1,
+    "valid": true,
+    "methodsChecked": 11,
+    "instructionsChecked": 1035,
+    "reachableInstructions": 1035,
+    "exceptionMethods": 0,
+    "exceptionHandlersSupported": true,
+    "exceptionEdgesConservative": true,
+    "typeVerification": false,
+    "nativeRuntimeVerified": false,
+    "failureCount": 0,
+    "failures": []
+  },
+  "closures": {
+    "schemaVersion": 1,
+    "valid": true,
+    "methodsChecked": 2,
+    "instructionsChecked": 69,
+    "reachableInstructions": 69,
+    "exceptionMethods": 0,
+    "exceptionHandlersSupported": true,
+    "exceptionEdgesConservative": true,
+    "typeVerification": false,
+    "nativeRuntimeVerified": false,
+    "failureCount": 0,
+    "failures": []
+  },
+  "preservation": {
+    "nativeAssetTagsByteIdentical": 852,
+    "unchangedABCTagsByteIdentical": 6,
+    "unchangedNamedBodiesEquivalent": 5631,
+    "allowedChangedNamedBodyCount": 13,
+    "addedMapBodies": 15,
+    "addedModelBodies": 10,
+    "nativeRuntimeVerified": false
+  }
+}

@@ -1,0 +1,89 @@
+{
+  "schemaVersion": 1,
+  "updatedUtc": "2026-10-08T12:50:10.714973+00:00",
+  "status": "offline-activity-deferral-foundation",
+  "acceptedRequirement": "deferredStops",
+  "acceptedDefinition": {
+    "action": "Temporarily defer a route stop without completing it or marking it unavailable.",
+    "returnConditions": [
+      "next player level",
+      "next visit to the region",
+      "explicit manual restoration"
+    ],
+    "manualMode": "Keep the selected order and show the deferred state; guidance can skip it while it is deferred.",
+    "safety": "Deferral never suppresses verified loss-of-content warnings; explain prerequisite/forced-sequence conflicts.",
+    "evidence": "Deferred state is planner metadata, not a game fact.",
+    "granularity": {
+      "default": "Selected activity only.",
+      "alternative": "Separate action defers the whole location visit.",
+      "groupedVisit": "Remaining eligible actions keep the visit on the route; every deferred action retains its own completion/availability and warning status."
+    }
+  },
+  "sourceFiles": {
+    "mod-development/native-ui-probe/source/TravelerDeferredStops.as": "bf98a5a93e396107fea39b7d2f2a12d2556f888bb5daa517e9cb96c459a054c6",
+    "mod-development/native-ui-probe/test-deferred-stops.py": "9b71503574c54c10c77729775d38d30b2bc3b9b9057e83a1b1d3b36654dfc61c"
+  },
+  "verification": {
+    "actualSourceCasesPassed": 23,
+    "actualNativeSourceBoundaryPipelinePassed": true,
+    "pipeline": "Actual WS collector/store/bridge -> actual ManualSelection -> actual route-policy projection -> new deferral core -> actual NextDestination selector; native reads explicitly mocked.",
+    "mutationControlsPassed": 10,
+    "freeCompiler": {
+      "existingJar": "/tmp/witcher-audit/ffdec/ffdec-cli.jar",
+      "ownedClasses": 2,
+      "methodBodies": 26,
+      "bytes": 9505,
+      "artifactSHA256": "c0b09780f44b4c19f14defe40697864cf5b90fa45ab58958a5798e18adad5251"
+    },
+    "emittedBytecodeGate": {
+      "schemaVersion": 1,
+      "valid": true,
+      "methodsChecked": 26,
+      "instructionsChecked": 2549,
+      "reachableInstructions": 2549,
+      "exceptionMethods": 0,
+      "exceptionHandlersSupported": true,
+      "exceptionEdgesConservative": true,
+      "typeVerification": false,
+      "nativeRuntimeVerified": false,
+      "failureCount": 0,
+      "failures": [],
+      "artifact": "/tmp/witcher-audit/deferred-stops-v1/deferred-stops.swf",
+      "artifactSHA256": "c0b09780f44b4c19f14defe40697864cf5b90fa45ab58958a5798e18adad5251",
+      "validatorSourceSHA256": "5a6907979f5ad256c389ff8e57acfa02a49b7d4fa6a6bfc87992f9cd7ec91915",
+      "ffdecJarSHA256": "2e368522ea8ae2b5644851a5dad3ead4053d978b247af3d4a3b1ae152817592d",
+      "ownedClasses": [
+        "TravelerNextDestination",
+        "TravelerDeferredStops"
+      ],
+      "ownedMapPrefixes": []
+    },
+    "independentSourceReviewApproved": true,
+    "finalObjectModeDeltaReviewPending": false
+  },
+  "contract": {
+    "identity": "Exact qualified quest/objective strings,1024 suffix units; separate pair comparisons, no delimiter join.",
+    "bounds": "64 deferred activities,4096 Known rows or64 manual rows,256 verified region histories,262144 code-unit evidence payload.",
+    "ownership": "One explicit caller-declared run owner and native load serial; foreign/older snapshot rejected, no inferred run/save identity.",
+    "returnConditions": [
+      "actual known greater player level",
+      "actual verified same-region greater visit serial",
+      "explicit manual restoration"
+    ],
+    "unknownRules": "Guidance may skip deferred activity; dependency coverage stays unknown and navigation remains false. Verified forced/prerequisite conflict prevents defer and later conflict reinstates the barrier.",
+    "progress": "Membership/order/completion/availability unchanged; completed history stays in rows.",
+    "warnings": "Cutoff warning inputs are outside this filter, never suppressed.",
+    "groupedVisit": "Unsupported until verified real visit membership exists; no world/order mapping invented."
+  },
+  "remainingNativeGates": [
+    "No live UI wiring or deployed source changes.",
+    "Native player-level/region visit producer and conditional/forced metadata still require evidence.",
+    "No checkpoint serialization or restore integration; native persistence v15 remains separate.",
+    "No actual AS/native runtime/type verification or worst-case latency claim."
+  ],
+  "registeredOfflineSuite": "routes/deferred-stops",
+  "archive": "/mnt/data/user/agent-state/the-traveler/deferred-stops-20261008-v1",
+  "windowsOperationsPerformedByAuthor": false,
+  "nativeRuntimeVerified": false,
+  "persistenceVerified": false
+}

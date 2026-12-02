@@ -1,0 +1,7 @@
+[
+  "java",
+  "-cp",
+  "/tmp/witcher-audit/ffdec/ffdec-cli.jar:/mnt/data/user/agent-state/the-traveler/completion-20261011/map70-region-visits-v2/gate",
+  "VerifyAllMap",
+  "/mnt/data/user/agent-state/the-traveler/completion-20261011/map70-region-visits-v2/panel_worldmap.candidate.swf"
+]

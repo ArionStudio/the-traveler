@@ -1,0 +1,402 @@
+{
+  "kind": "native-corridor-route-probe-build-v1",
+  "atUtc": "2026-10-07T16:22:25.924834+00:00",
+  "scope": {
+    "scope": "Separate explicit14m local-navigation corridor proof",
+    "command": "traveler_probe_map_corridor(1,0)",
+    "newLibrary": "mod-development/verification/probes/traveler_map_route_corridor_library.ws",
+    "headingOptions": [
+      [
+        1,
+        0
+      ],
+      [
+        -1,
+        0
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        -1
+      ]
+    ],
+    "grid": {
+      "columns": 8,
+      "rows": 3,
+      "nodes": 24,
+      "spacingMeters": 2,
+      "sourceIndex": 8,
+      "targetIndex": 15,
+      "endpointDisplacementMeters": 14
+    },
+    "bounds": {
+      "nativeQueryMaximum": 122,
+      "existingCallBudget": 130,
+      "engineBudgetSeconds": 0.025,
+      "localBudgetMilliseconds": 25,
+      "maximumPublishedPoints": 24
+    },
+    "diagnostics": [
+      "bounded explicit request/result AS receipts retained",
+      "native successful corridor coordinates logged up to24originalXYZ points",
+      "probe mode,heading,length,sourceXY,targetXY result receipt"
+    ],
+    "nativeUIChanged": false,
+    "nativeSourceSolverChanged": false,
+    "playerMovementChanged": false,
+    "worldFloorIdentityVerified": false,
+    "nativeExecutionVerified": false,
+    "nativeVisibilityVerified": false,
+    "fullWorldRoutingVerified": false
+  },
+  "sources": [
+    "mod-development/verification/probes/traveler_map_route_corridor_library.ws",
+    "mod-development/verification/probes/traveler_map_route_bridge.ws"
+  ],
+  "tests": {
+    "unchangedShortSolverAndParity": 37,
+    "corridor": 50,
+    "deliberateRegressionControls": 5,
+    "bridge": 33,
+    "actualCorridorBridgeFixtures": 8,
+    "limits": "Actual owned source executed through restricted native mocks; these checks do not execute REDkit navigation or renderer."
+  },
+  "officialScriptCompile": {
+    "Name": "compile-traveler-map-route-v5",
+    "ProcessId": 27088,
+    "Executable": "C:\\WitcherMod\\verification\\g0-isolated\\toolkit\\bin\\x64_RedKit\\wcc_lite.exe",
+    "Arguments": "compilescripts C:\\WitcherMod\\verification\\g0-isolated\\depot\\scripts -patch=C:\\WitcherMod\\verification\\native-map-slice-v1\\source\\traveler-map-route-v5 -out=C:\\WitcherMod\\verification\\native-map-slice-v1\\outputs\\traveler-map-route-v5\\ -agreetoterms -noninteractivecrash -uncookDir C:\\WitcherMod\\verification\\g0-isolated\\depot\\ -workspaceDir C:\\WitcherMod\\verification\\native-map-slice-v1\\workspace\\",
+    "StartedUtc": "2026-10-07T16:20:44.5319398Z",
+    "EndedUtc": "2026-10-07T16:21:03.4801442Z",
+    "Status": "exited",
+    "ExitCode": 0,
+    "GameLaunchRequested": false
+  },
+  "compiledBlob": {
+    "bytes": 43064,
+    "sha256": "f8ed23de93f666e943c7ece4652104574f990f71143a6957e5383ec393441663",
+    "sourceFileCount": 7,
+    "ownedCodeNodes": 11549,
+    "nativeGameRuntimeVerified": false
+  },
+  "sourceManifest": [
+    {
+      "source": "/home/user/projects/private/the-traveler/mod-development/verification/probes/traveler_map_route_bridge.ws",
+      "sha256": "a43e294488202d11aff5f8608d763b261e225c89f41b4f89dc13ed7dc56bcbb1",
+      "stagedSHA256": "c8b26138dab57f5a64b0501e15c49b2c051897a356f1a54538c7694cdd6fa3c8",
+      "remoteSource": "C:/WitcherMod/verification/native-map-slice-v1/source/traveler-map-route-v5/traveler_map_route_bridge.ws"
+    },
+    {
+      "source": "/home/user/projects/private/the-traveler/mod-development/verification/probes/traveler_map_route_library.ws",
+      "sha256": "c0fadb2e3c0f65c5242427f45f1328219804f6d7ccffa32819eb462b85dd9752",
+      "stagedSHA256": "b807c037dee8fc7b8385207619fc6236bf946bbe83834328a8fa4c0fa02d260d",
+      "remoteSource": "C:/WitcherMod/verification/native-map-slice-v1/source/traveler-map-route-v5/traveler_map_route_library.ws"
+    },
+    {
+      "source": "/home/user/projects/private/the-traveler/workspace/scripts/local/travelerprobes/traveler_authored_path.ws",
+      "sha256": "71e5c4820d22d70462ccb305af86b6da46fab6ea0da22878bd67c3b5b8529bab",
+      "stagedSHA256": "71e5c4820d22d70462ccb305af86b6da46fab6ea0da22878bd67c3b5b8529bab",
+      "remoteSource": "C:/WitcherMod/verification/native-map-slice-v1/source/traveler-map-route-v5/traveler_authored_path.ws"
+    },
+    {
+      "source": "/home/user/projects/private/the-traveler/workspace/scripts/local/travelerprobes/traveler_ground_surface.ws",
+      "sha256": "461ae8bc85be44543b0ee7e22e8e13c23487b46336c1ef1bb0a9c8dcdadf74ce",
+      "stagedSHA256": "461ae8bc85be44543b0ee7e22e8e13c23487b46336c1ef1bb0a9c8dcdadf74ce",
+      "remoteSource": "C:/WitcherMod/verification/native-map-slice-v1/source/traveler-map-route-v5/traveler_ground_surface.ws"
+    },
+    {
+      "source": "/home/user/projects/private/the-traveler/workspace/scripts/local/travelerprobes/traveler_local_route.ws",
+      "sha256": "eed6a02f90f4007981dc85043e663ddf607059040cfafb1e8ff3761142c4f2f6",
+      "stagedSHA256": "eed6a02f90f4007981dc85043e663ddf607059040cfafb1e8ff3761142c4f2f6",
+      "remoteSource": "C:/WitcherMod/verification/native-map-slice-v1/source/traveler-map-route-v5/traveler_local_route.ws"
+    },
+    {
+      "source": "/home/user/projects/private/the-traveler/workspace/scripts/local/witcherplanner/planner_map_focus.ws",
+      "sha256": "6c7760dbbec1647e45574fb066ce8ee4884a7420f603fd119ce528f4c00914ab",
+      "stagedSHA256": "6c7760dbbec1647e45574fb066ce8ee4884a7420f603fd119ce528f4c00914ab",
+      "remoteSource": "C:/WitcherMod/verification/native-map-slice-v1/source/traveler-map-route-v5/planner_map_focus.ws"
+    },
+    {
+      "source": "/home/user/projects/private/the-traveler/mod-development/verification/probes/traveler_map_route_corridor_library.ws",
+      "sha256": "70e88642eeafab28483c6346a34db8d9eda05c7bfda4f80b18a9f97b5aa74b60",
+      "stagedSHA256": "16111cb5855b8d301b56331cdaa1bf295c4b8cddd3848aee36755a63793c55fd",
+      "remoteSource": "C:/WitcherMod/verification/native-map-slice-v1/source/traveler-map-route-v5/traveler_map_route_corridor_library.ws"
+    }
+  ],
+  "installation": {
+    "Status": "installed",
+    "AtUtc": "2026-10-07T16:21:40.5108547Z",
+    "FilesReplaced": 1,
+    "FilesAdded": 1,
+    "Rows": [
+      {
+        "relative": "workspace/scripts/local/travelerprobes/traveler_map_route_bridge.ws",
+        "local": "/mnt/data/user/agent-state/the-traveler/native-route-proof-20261007/map-route-v5/traveler_map_route_bridge.ws",
+        "source": "C:/WitcherMod/verification/native-map-slice-v1/source/traveler-corridor-package-v1/traveler_map_route_bridge.ws",
+        "old": "3d533257b23892f2f191452108472eab7dedf4f2d36a340738001397946265d6",
+        "new": "c8b26138dab57f5a64b0501e15c49b2c051897a356f1a54538c7694cdd6fa3c8"
+      },
+      {
+        "relative": "workspace/scripts/local/travelerprobes/traveler_map_route_corridor_library.ws",
+        "local": "/mnt/data/user/agent-state/the-traveler/native-route-proof-20261007/map-route-v5/traveler_map_route_corridor_library.ws",
+        "source": "C:/WitcherMod/verification/native-map-slice-v1/source/traveler-corridor-package-v1/traveler_map_route_corridor_library.ws",
+        "old": "",
+        "new": "16111cb5855b8d301b56331cdaa1bf295c4b8cddd3848aee36755a63793c55fd"
+      }
+    ],
+    "ProtectedFilesCount": 12,
+    "ProtectedFilesUnchanged": true,
+    "EditorProcessAbsent": true,
+    "Backup": "C:/WitcherMod/verification/native-map-slice-v1/backups/corridor-package-v1-20261007T162140Z",
+    "GameLaunched": false,
+    "GUIControlled": false,
+    "NativeRenderingVerified": false,
+    "RemoteReadbacksVerified": 2
+  },
+  "currentUI": "AS UI v6 visibly rendered prior4m endpoint geometry, unchanged in this script-only package",
+  "requestModeOwnership": "UnsavedGUI bool set only after new corridor nonce; short begin resetsfalse; matchingfinish resetsmode; exactmap/world/heading/token before andafter native solve; postsolve modechange yields emptygeometry. Fresh reentrant request cannot be cleared by oldfinish.",
+  "publication": "Only complete2..24finiteoriginalXYZ corridor points. Directed native edges retain endpointZ/collision flags. SameASdriver2secdeadline and originalprojection/mask.",
+  "diagnostics": "Explicit result logs probe mode,path length,sourceXY,targetXY,heading. Successful corridor logs no more than24actualXYZrows. Existing boundedAS16receipts preserved.",
+  "nativeExecutionVerified": true,
+  "nativeVisibilityVerified": true,
+  "nativePrecisePanZoomAlignmentVerified": true,
+  "fullWorldRoutingVerified": false,
+  "groundFloorIdentityVerified": false,
+  "limitations": [
+    "Local14m forward corridor is only4m wide; blocked or unavailable navigation returns no route.",
+    "Original±1m heightband and.6mneighborheightlimit can reject stairs/slopes.",
+    "Synchronous native calls cannot be interrupted; existing pre/post clock guards limit owned work.",
+    "Official compiler logs retain existing bootstrap warnings and sourceFile.Empty assertions; own7script patch successfully loaded11549nodes and savedblob."
+  ],
+  "next": "Feature work paused at user request; establish autonomous native development and runtime testing first.",
+  "firstNativeTrial": {
+    "atUtc": "2026-10-07T16:29:35.234499+00:00",
+    "log": "/mnt/data/user/agent-state/the-traveler/native-route-proof-20261007/map-route-v5/native-first-corridor-log.txt",
+    "logSHA256": "4fa90d67024430a8002d6d50cf51dac7c95a1b5d2d9fd2a2c459b29641e19c5a",
+    "tokens": [
+      1,
+      2,
+      3
+    ],
+    "heading": [
+      1,
+      0
+    ],
+    "status": "target_unavailable",
+    "pointCount": 0,
+    "nativeCalls": 35,
+    "nativeASResponseConsumed": true,
+    "nativeASClearReason": "response_metadata_or_count",
+    "userObservedGeometry": false,
+    "conclusion": "Solver rejected fixed east endpoint, then UI consumed empty failure response and cleared own overlay. Height-query failure versus circle rejection is not distinguished by current receipt. This trial does not show a renderer regression.",
+    "nextCommand": "traveler_probe_map_corridor(0,1)",
+    "restartRequired": false
+  },
+  "nativeSuccessfulCorridorVerified": true,
+  "northNativeTrial": {
+    "log": "/mnt/data/user/agent-state/the-traveler/native-route-proof-20261007/map-route-v5/native-north-corridor-log.txt",
+    "logSHA256": "c1b4edbd030bfb16ce6e807997ee6d124008d63d1a50914ecdac24ebf6b49e62",
+    "heading": [
+      0,
+      1
+    ],
+    "status": "target_unavailable",
+    "pointCount": 0,
+    "nativeCalls": 44,
+    "localMilliseconds": 1,
+    "responseConsumed": true,
+    "visualRouteExpected": false,
+    "exactHeightOrClearanceRejectionKnown": false
+  },
+  "combinedScanPackage": {
+    "version": 2,
+    "scriptVersion": 6,
+    "command": "traveler_probe_map_scan()",
+    "headings": [
+      [
+        1,
+        0
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        -1,
+        0
+      ],
+      [
+        0,
+        -1
+      ]
+    ],
+    "behavior": "Check up to four 14m diagnostic corridors and publish only the first complete route. Empty geometry on failure.",
+    "limits": {
+      "sharedLocalMilliseconds": 25,
+      "sharedEngineSeconds": 0.025,
+      "maximumNativeQueries": 488,
+      "maximumPoints": 24
+    },
+    "diagnostics": [
+      "Exact center/target height-query, nonfinite-height, height-band or circle rejection",
+      "Per-heading candidate status and aggregate query count",
+      "Selected original XYZ geometry and native UI lifecycle receipts"
+    ],
+    "tests": {
+      "unchangedShortSolverAndParity": 37,
+      "corridor": 50,
+      "scanAndDiagnostics": 32,
+      "bridge": 45,
+      "deliberateRegressionControls": 9,
+      "allPassed": true,
+      "scope": "Offline execution of owned source against native mocks; independent review passed."
+    },
+    "officialScriptCompile": {
+      "Name": "compile-traveler-map-route-v6",
+      "ProcessId": 23516,
+      "Executable": "C:\\WitcherMod\\verification\\g0-isolated\\toolkit\\bin\\x64_RedKit\\wcc_lite.exe",
+      "Arguments": "compilescripts C:\\WitcherMod\\verification\\g0-isolated\\depot\\scripts -patch=C:\\WitcherMod\\verification\\native-map-slice-v1\\source\\traveler-map-route-v6 -out=C:\\WitcherMod\\verification\\native-map-slice-v1\\outputs\\traveler-map-route-v6\\ -agreetoterms -noninteractivecrash -uncookDir C:\\WitcherMod\\verification\\g0-isolated\\depot\\ -workspaceDir C:\\WitcherMod\\verification\\native-map-slice-v1\\workspace\\",
+      "StartedUtc": "2026-10-07T16:41:51.3337092Z",
+      "EndedUtc": "2026-10-07T16:42:10.3005414Z",
+      "Status": "exited",
+      "ExitCode": 0,
+      "GameLaunchRequested": false
+    },
+    "compiledBlob": {
+      "bytes": 48312,
+      "sha256": "cb4bee8114004f8bc3968c6085f4edee04a7b582e1886c16cad6f79f0c77848e"
+    },
+    "sourceManifest": [
+      {
+        "source": "/home/user/projects/private/the-traveler/mod-development/verification/probes/traveler_map_route_bridge.ws",
+        "sha256": "de7c76d8b8958a4e81b1552384a35972aff0d4029f1d5d01859a5872d4c63756",
+        "stagedSHA256": "4267ac3511f1f24aa7e15682fd1b3cdb6f8feb6f952ec616d5c1b54b19921512",
+        "remoteSource": "C:/WitcherMod/verification/native-map-slice-v1/source/traveler-map-route-v6/traveler_map_route_bridge.ws"
+      },
+      {
+        "source": "/home/user/projects/private/the-traveler/mod-development/verification/probes/traveler_map_route_library.ws",
+        "sha256": "c0fadb2e3c0f65c5242427f45f1328219804f6d7ccffa32819eb462b85dd9752",
+        "stagedSHA256": "b807c037dee8fc7b8385207619fc6236bf946bbe83834328a8fa4c0fa02d260d",
+        "remoteSource": "C:/WitcherMod/verification/native-map-slice-v1/source/traveler-map-route-v6/traveler_map_route_library.ws"
+      },
+      {
+        "source": "/home/user/projects/private/the-traveler/workspace/scripts/local/travelerprobes/traveler_authored_path.ws",
+        "sha256": "71e5c4820d22d70462ccb305af86b6da46fab6ea0da22878bd67c3b5b8529bab",
+        "stagedSHA256": "71e5c4820d22d70462ccb305af86b6da46fab6ea0da22878bd67c3b5b8529bab",
+        "remoteSource": "C:/WitcherMod/verification/native-map-slice-v1/source/traveler-map-route-v6/traveler_authored_path.ws"
+      },
+      {
+        "source": "/home/user/projects/private/the-traveler/workspace/scripts/local/travelerprobes/traveler_ground_surface.ws",
+        "sha256": "461ae8bc85be44543b0ee7e22e8e13c23487b46336c1ef1bb0a9c8dcdadf74ce",
+        "stagedSHA256": "461ae8bc85be44543b0ee7e22e8e13c23487b46336c1ef1bb0a9c8dcdadf74ce",
+        "remoteSource": "C:/WitcherMod/verification/native-map-slice-v1/source/traveler-map-route-v6/traveler_ground_surface.ws"
+      },
+      {
+        "source": "/home/user/projects/private/the-traveler/workspace/scripts/local/travelerprobes/traveler_local_route.ws",
+        "sha256": "eed6a02f90f4007981dc85043e663ddf607059040cfafb1e8ff3761142c4f2f6",
+        "stagedSHA256": "eed6a02f90f4007981dc85043e663ddf607059040cfafb1e8ff3761142c4f2f6",
+        "remoteSource": "C:/WitcherMod/verification/native-map-slice-v1/source/traveler-map-route-v6/traveler_local_route.ws"
+      },
+      {
+        "source": "/home/user/projects/private/the-traveler/workspace/scripts/local/witcherplanner/planner_map_focus.ws",
+        "sha256": "6c7760dbbec1647e45574fb066ce8ee4884a7420f603fd119ce528f4c00914ab",
+        "stagedSHA256": "6c7760dbbec1647e45574fb066ce8ee4884a7420f603fd119ce528f4c00914ab",
+        "remoteSource": "C:/WitcherMod/verification/native-map-slice-v1/source/traveler-map-route-v6/planner_map_focus.ws"
+      },
+      {
+        "source": "/home/user/projects/private/the-traveler/mod-development/verification/probes/traveler_map_route_corridor_library.ws",
+        "sha256": "266db435fc015aa49f996cb0df53ef2052387622e10fd4d7ae1d7a5b3203ecc2",
+        "stagedSHA256": "de960065ffee6a07efa7d4f303971764067e9e345fa9209ef3c48d53badda7e4",
+        "remoteSource": "C:/WitcherMod/verification/native-map-slice-v1/source/traveler-map-route-v6/traveler_map_route_corridor_library.ws"
+      }
+    ],
+    "installation": {
+      "Status": "installed",
+      "AtUtc": "2026-10-07T16:46:27.2690767Z",
+      "FilesReplaced": 2,
+      "FilesAdded": 0,
+      "Rows": [
+        {
+          "relative": "workspace/scripts/local/travelerprobes/traveler_map_route_bridge.ws",
+          "local": "/mnt/data/user/agent-state/the-traveler/native-route-proof-20261007/map-route-v6/traveler_map_route_bridge.ws",
+          "source": "C:/WitcherMod/verification/native-map-slice-v1/source/traveler-corridor-package-v2/traveler_map_route_bridge.ws",
+          "old": "c8b26138dab57f5a64b0501e15c49b2c051897a356f1a54538c7694cdd6fa3c8",
+          "new": "4267ac3511f1f24aa7e15682fd1b3cdb6f8feb6f952ec616d5c1b54b19921512"
+        },
+        {
+          "relative": "workspace/scripts/local/travelerprobes/traveler_map_route_corridor_library.ws",
+          "local": "/mnt/data/user/agent-state/the-traveler/native-route-proof-20261007/map-route-v6/traveler_map_route_corridor_library.ws",
+          "source": "C:/WitcherMod/verification/native-map-slice-v1/source/traveler-corridor-package-v2/traveler_map_route_corridor_library.ws",
+          "old": "16111cb5855b8d301b56331cdaa1bf295c4b8cddd3848aee36755a63793c55fd",
+          "new": "de960065ffee6a07efa7d4f303971764067e9e345fa9209ef3c48d53badda7e4"
+        }
+      ],
+      "ProtectedFilesCount": 12,
+      "ProtectedFilesUnchanged": true,
+      "EditorProcessAbsent": true,
+      "Backup": "C:/WitcherMod/verification/native-map-slice-v1/backups/corridor-package-v2-20261007T164627Z",
+      "GameLaunched": false,
+      "GUIControlled": false,
+      "NativeRenderingVerified": false,
+      "RemoteReadbacksVerified": 2
+    },
+    "compilerLogLimitation": "Existing bootstrap warnings and sourceFile.Empty assertions remain in isolated compiler log; seven-script patch successfully loaded 12885 code nodes and saved blob.",
+    "nativeScanExecutionVerified": true,
+    "nativeScanRenderingVerified": true,
+    "limitations": [
+      "Diagnostic local corridor selection, not quest or full-world routing.",
+      "Original height band and adjacent-height restrictions retained.",
+      "Single native call cannot be preempted by the shared deadline.",
+      "Ground/floor identity and precise map alignment remain unverified."
+    ],
+    "nativeTrial": {
+      "recordedAtUtc": "2026-10-07T17:17:58.333910+00:00",
+      "log": "/mnt/data/user/agent-state/the-traveler/native-route-proof-20261007/map-route-v6/native-scan-visible-log.txt",
+      "logSHA256": "f5b314ccc5691a453105db7487a92347d7bb77ad36532431a0b25df4306ecba8",
+      "userQuote": "Yep it worked route appeared",
+      "userConfirmedVisible": true,
+      "trials": [
+        {
+          "token": 1,
+          "heading": [
+            0,
+            1
+          ],
+          "pointCount": 8,
+          "lengthMeters": 14.08803,
+          "nativeCalls": 141,
+          "localMilliseconds": 1,
+          "eastRejection": "compute_z_false within requested height band; CircleTest not attempted",
+          "nativeUIReceivedAndDrewAllPoints": true,
+          "closeCleanupLogged": true
+        },
+        {
+          "token": 2,
+          "heading": [
+            1,
+            0
+          ],
+          "pointCount": 8,
+          "lengthMeters": 14.012194,
+          "nativeCalls": 122,
+          "localMilliseconds": 1,
+          "nativeUIReceivedAndDrewAllPoints": true
+        }
+      ],
+      "conclusion": "Native scan returned complete local geometry in two positions; first trial rejected east height query and selected north. User confirmed visible route. Prior east/north trial rejection causes remain unknown because old logs did not distinguish them.",
+      "precisePanZoomAlignmentVerified": true,
+      "groundFloorIdentityVerified": false,
+      "fullWorldRoutingVerified": false
+    }
+  },
+  "panZoomAcceptance": {
+    "atUtc": "2026-10-07T17:28:54.951137+00:00",
+    "source": "User visual confirmation",
+    "quote": "Yes it works as intended",
+    "scope": "Visible longer diagnostic route remains attached during map pan and zoom",
+    "automatedMeasurement": false
+  }
+}

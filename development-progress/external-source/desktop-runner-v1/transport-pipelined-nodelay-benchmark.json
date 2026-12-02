@@ -1,0 +1,129 @@
+{
+  "optimization": "pipelined result read + async close + TCP_NODELAY",
+  "rows": [
+    {
+      "id": "7ce610d0ab99498fbe7f484b1c32cbff",
+      "ok": true,
+      "elapsedMs": 46.685300000000005,
+      "clientElapsedMs": 4173.2400570763275
+    },
+    {
+      "id": "5d2fabe5fbc64695a3d8d62e8c34b93b",
+      "ok": true,
+      "elapsedMs": 8.9693,
+      "clientElapsedMs": 330.43148496653885
+    },
+    {
+      "id": "c0e3f90aec13461e800e8253679a4906",
+      "ok": true,
+      "elapsedMs": 6.5265,
+      "clientElapsedMs": 329.375943983905
+    },
+    {
+      "id": "a4b7c7f64cd64ce6a6779b71bbb8b944",
+      "ok": true,
+      "elapsedMs": 7.947100000000001,
+      "clientElapsedMs": 374.810921959579
+    },
+    {
+      "id": "1adb641a17474a66b6b7278d491196c3",
+      "ok": true,
+      "elapsedMs": 7.208,
+      "clientElapsedMs": 275.2097479533404
+    },
+    {
+      "id": "a5bc9674acb043a9899687c18ef34d24",
+      "ok": true,
+      "elapsedMs": 11.8332,
+      "clientElapsedMs": 270.4284870997071
+    },
+    {
+      "id": "39ee812be4d041d89814265a7490c694",
+      "ok": true,
+      "elapsedMs": 3.8773,
+      "clientElapsedMs": 281.0399130685255
+    },
+    {
+      "id": "982c577d59f94e91aee95d51932bfa14",
+      "ok": true,
+      "elapsedMs": 7.1437,
+      "clientElapsedMs": 264.9599190335721
+    },
+    {
+      "id": "e67a3042a668474a8623bdfccec76e74",
+      "ok": true,
+      "elapsedMs": 9.937800000000001,
+      "clientElapsedMs": 267.24025304429233
+    },
+    {
+      "id": "7d7f864ce81c4d5cb3a8cf1a2250fdf2",
+      "ok": true,
+      "elapsedMs": 7.165900000000001,
+      "clientElapsedMs": 290.93621496576816
+    },
+    {
+      "id": "49722a6fe2874633909bce3948cd1911",
+      "ok": true,
+      "elapsedMs": 10.5611,
+      "clientElapsedMs": 278.04920298513025
+    },
+    {
+      "id": "e56e62b83a204ba08d81f38695a4a696",
+      "ok": true,
+      "elapsedMs": 5.9387,
+      "clientElapsedMs": 275.379134924151
+    },
+    {
+      "id": "138b4d85d8c64bc09eb3ed4791060b22",
+      "ok": true,
+      "elapsedMs": 8.1819,
+      "clientElapsedMs": 304.0854569990188
+    },
+    {
+      "id": "fe0d225fa7834177995d035818d01f7c",
+      "ok": true,
+      "elapsedMs": 7.069100000000001,
+      "clientElapsedMs": 270.78674198128283
+    },
+    {
+      "id": "ba121c72a05f4bfbb0c2aecde682bfbf",
+      "ok": true,
+      "elapsedMs": 4.6308,
+      "clientElapsedMs": 281.43485891632736
+    },
+    {
+      "id": "7e2b3b4aba934ff494112100ca72deb8",
+      "ok": true,
+      "elapsedMs": 3.2065,
+      "clientElapsedMs": 270.29099501669407
+    },
+    {
+      "id": "3c2300d9c8bc4cb6b2aa2b78472b77c3",
+      "ok": true,
+      "elapsedMs": 6.7743,
+      "clientElapsedMs": 267.30265200603753
+    },
+    {
+      "id": "e7d15e196b4949b3a4962d397dd9c6dc",
+      "ok": true,
+      "elapsedMs": 6.8048,
+      "clientElapsedMs": 273.9407089538872
+    },
+    {
+      "id": "0bbdbf756e074a19b83465ac6db68b7b",
+      "ok": true,
+      "elapsedMs": 9.0083,
+      "clientElapsedMs": 274.615925969556
+    },
+    {
+      "id": "336354a1270b4c5aa2ce62effcdea06b",
+      "ok": true,
+      "elapsedMs": 9.4771,
+      "clientElapsedMs": 263.9666780596599
+    }
+  ],
+  "clientP50Ms": 275.2097479533404,
+  "clientP95Ms": 374.810921959579,
+  "workerP50Ms": 7.165900000000001,
+  "workerP95Ms": 11.8332
+}

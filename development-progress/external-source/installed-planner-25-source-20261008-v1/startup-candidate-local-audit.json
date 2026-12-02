@@ -1,0 +1,156 @@
+{
+  "schemaVersion": 1,
+  "scope": "local startup-candidate integrity and source audit",
+  "installationReceipt": "/mnt/data/user/agent-state/the-traveler/completion-20261008/combined-planner-install-v1/deployment/receipt.json",
+  "payloadsVerified": [
+    {
+      "path": "workspace/scripts/local/witcherplanner/planner_native_tab.ws",
+      "sha256": "25db38252696194863fe61312f0b66191af157b9b1498a1f8640dfb7422b262d",
+      "bytes": 6530,
+      "sourceAndInstalledReadbackEqual": true
+    },
+    {
+      "path": "workspace/scripts/local/witcherplanner/planner_deferred_checkpoint.ws",
+      "sha256": "90939848ced68b16f8da349e1e228f23dc1193d4eb38d9d5084bb34b728a5912",
+      "bytes": 15586,
+      "sourceAndInstalledReadbackEqual": true
+    },
+    {
+      "path": "workspace/scripts/local/witcherplanner/planner_deferral_bridge.ws",
+      "sha256": "de904fe09f3b01be406749c1149c1cf4898f34d060411465f107085906dec052",
+      "bytes": 13168,
+      "sourceAndInstalledReadbackEqual": true
+    },
+    {
+      "path": "workspace/gameplay/gui_new/swf/worldmap/panel_worldmap.redswf",
+      "sha256": "2e7e0c265e5541d80fea66d833ac8898a817165123cc7d828b80173c76a55e96",
+      "bytes": 9057330,
+      "sourceAndInstalledReadbackEqual": true
+    },
+    {
+      "path": "LocalEditorStringDataBaseW3_UTF8_mod.db",
+      "sha256": "67ca552bc824b0d8d07853a0334010d7cc680acc91010e249000b15c83217cbd",
+      "bytes": 245760,
+      "sourceAndInstalledReadbackEqual": true
+    }
+  ],
+  "database": {
+    "sourceBeforeSHA256": "d64740e615be2bdc03cdbd444826c947809de457e9c88a86743f28b3a651c43d",
+    "installedSHA256": "67ca552bc824b0d8d07853a0334010d7cc680acc91010e249000b15c83217cbd",
+    "integrityChecks": [
+      [
+        [
+          "ok"
+        ]
+      ],
+      [
+        [
+          "ok"
+        ]
+      ]
+    ],
+    "foreignKeyChecks": [
+      [],
+      []
+    ],
+    "sqliteSchemaAndIndexesUnchanged": true,
+    "rowComparison": {
+      "LANGUAGES": {
+        "beforeRows": 18,
+        "afterRows": 18,
+        "removedRows": 0,
+        "addedRows": 0
+      },
+      "STRING_INFO": {
+        "beforeRows": 86,
+        "afterRows": 98,
+        "removedRows": 0,
+        "addedRows": 12
+      },
+      "STRINGS": {
+        "beforeRows": 2091,
+        "afterRows": 2295,
+        "removedRows": 0,
+        "addedRows": 204
+      }
+    },
+    "languageRegistryUnchanged": true,
+    "idSequenceBefore": [
+      [
+        "STRING_INFO",
+        10000085
+      ]
+    ],
+    "idSequenceAfter": [
+      [
+        "STRING_INFO",
+        10000097
+      ]
+    ]
+  },
+  "nativeSourceStartupFootprint": [
+    {
+      "path": "workspace/scripts/local/witcherplanner/planner_native_tab.ws",
+      "sha256": "25db38252696194863fe61312f0b66191af157b9b1498a1f8640dfb7422b262d",
+      "wrappers": [
+        [
+          "CR4CommonMenu",
+          "DefineMenuStructure"
+        ],
+        [
+          "CR4CommonMenu",
+          "OnRequestMenu"
+        ]
+      ],
+      "explicitDefaultInitializerLines": [],
+      "savedFields": [],
+      "structs": []
+    },
+    {
+      "path": "workspace/scripts/local/witcherplanner/planner_deferred_checkpoint.ws",
+      "sha256": "90939848ced68b16f8da349e1e228f23dc1193d4eb38d9d5084bb34b728a5912",
+      "wrappers": [
+        [
+          "CR4Game",
+          "TravelerPlannerCheckpointResetOwned"
+        ]
+      ],
+      "explicitDefaultInitializerLines": [],
+      "savedFields": [
+        "questId, objectiveId, condition, regionId : string",
+        "level, visitSerial : int",
+        "regionId : string",
+        "visitSerial : int",
+        "travelerPlannerDeferredSchema : int",
+        "travelerPlannerDeferredRevision : int",
+        "travelerPlannerDeferredRecords : array<TravelerPlannerDeferredRecord>",
+        "travelerPlannerDeferredVisits : array<TravelerPlannerDeferredVisit>"
+      ],
+      "structs": [
+        "TravelerPlannerDeferredRecord",
+        "TravelerPlannerDeferredVisit",
+        "TravelerPlannerDeferredSnapshot"
+      ]
+    },
+    {
+      "path": "workspace/scripts/local/witcherplanner/planner_deferral_bridge.ws",
+      "sha256": "de904fe09f3b01be406749c1149c1cf4898f34d060411465f107085906dec052",
+      "wrappers": [],
+      "explicitDefaultInitializerLines": [],
+      "savedFields": [],
+      "structs": []
+    }
+  ],
+  "sourceConclusions": [
+    "No payload corruption, unexpected old-row removal, language-registry or SQL-schema mutation was found.",
+    "Native tab wrappers run when CommonMenu structure/menu requests are invoked; bridge functions require explicit UI events.",
+    "The new deferral component adds CR4Game saved arrays and three struct types, so native RTTI shape changes even though source has no explicit global constructor/default initializer.",
+    "The only added deferral lifecycle wrapper resets primitives/clears arrays inside the preexisting checkpoint ResetOwned path; it adds no startup loop.",
+    "The new input diagnostic adds methods/exec only, with no fields, hooks or implicit calls.",
+    "Full25 native WCC exit0 proves compiler acceptance; it does not validate native editor RTTI startup."
+  ],
+  "startupHangCauseEstablished": false,
+  "driverCauseInferred": false,
+  "nativeIsolationExperimentExecuted": false,
+  "nextEvidence": "Use root minidump/wait stack to identify actual blocked initialization owner. Any rollback/isolation must be exact hash-guarded and archive originals; no Windows changes performed by this review."
+}

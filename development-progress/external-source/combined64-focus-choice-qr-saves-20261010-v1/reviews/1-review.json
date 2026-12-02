@@ -1,0 +1,37 @@
+{
+  "review": "independent bounded native save menu source and emitted review",
+  "artifact": "/tmp/witcher-audit/native-save-quest-focus-menu-linux-20261010-v1",
+  "manifestSHA256": "a177081375fc9a3a7745dde6d7c8facfb080270e9ed6e0453f88d0606472bc41",
+  "verifiedPackageEntries": 593,
+  "reviewedSourceHashes": {
+    "PlannerNativeSaves.as.inc": "9e4ff1bed03be3c5749e1e7abe377b5a19930da8830cf94c08522675b9b3817b",
+    "compose.py": "b5b97c991aeef3bf66a841e5d2b17c5090825233078e082c1df551065c3d0faa",
+    "locales.json": "063a2d44cb26e7c752b0e1f1701b689407a204ac0db86d25cb3dfaea3bd40f8c"
+  },
+  "sourceCases": 24,
+  "emittedCases": 24,
+  "sourceMutants": 5,
+  "contractChecks": 4,
+  "confirmedFinding": {
+    "old": "Sidebar L2 scrolling and C consumption stole stock cloud-save action",
+    "repair": "C/L2 restore native focus and pass through before sidebar input; R1/R2 scroll",
+    "status": "closed in frozen artifact"
+  },
+  "reviewedBoundaries": [
+    "Original native save objects, tags and ordering survive filters; unavailable history never enters load rows",
+    "Stock popup returns precede owned input; blocked sidebar rejects clicks",
+    "W3ScrollingList setter defers clear but CoreList draw commits selected invalidation before data refresh; validateNow completes clear before nsApply returns",
+    "Stock getSelectedRenderer returns null for index -1; native gesture cached index follows INDEX_CHANGE; footer input feedback is nonclickable",
+    "Stock screenshot completion runs first and stops timers; owned mask hides preview when filter removes selection",
+    "Read token, generation, witness identity and final ownership guards reject stale metadata",
+    "Observed native layout bounds keep sidebar clear of rows and footer",
+    "All 17 control translations use R1/R2"
+  ],
+  "unresolvedSupportedSourceFindings": [],
+  "remainingLimits": [
+    "Native engine rendering/controller behavior unverified on Windows",
+    "Save bytes identity, chronology, before-decision and choice previews remain unavailable",
+    "Native screenshot callbacks remain stock uncorrelated API when a new explicit save selection exists"
+  ],
+  "WindowsOperationsPerformed": false
+}

@@ -1,0 +1,63 @@
+{
+  "schemaVersion": 1,
+  "id": "8bfd3080f89341fdad63a8eb8be5c8f6",
+  "scope": "verification-clone-only",
+  "cloneRoot": "C:/WitcherMod/verification/desktop-runner-v1/project/traveler_automation",
+  "notAfterUtc": "2026-10-10T21:30:00+00:00",
+  "startedUtc": "2026-10-10T16:26:26.664253+00:00",
+  "phase": "complete",
+  "complete": true,
+  "outcomeUncertain": false,
+  "editorAbsentVerified": true,
+  "files": [
+    {
+      "source": "/mnt/data/user/agent-state/the-traveler/windows-resume-20261010/import66-intel-map-two-fixes/worldmap/panel_worldmap.redswf",
+      "path": "workspace/gameplay/gui_new/swf/worldmap/panel_worldmap.redswf",
+      "sourceSHA256": "62aca9b9531b5868d1c7b54b167a4a9fa1170acb400bfb39f5538a5e7d24ee66",
+      "expectedBeforeSHA256": "1122c1a55b90a6d1a9449f952faa0cdfb5b4f613044c0b1bbd09cc6c94c6a8cb",
+      "expectNew": false,
+      "utf8BOM": false,
+      "installedSHA256": "62aca9b9531b5868d1c7b54b167a4a9fa1170acb400bfb39f5538a5e7d24ee66",
+      "destination": "C:/WitcherMod/verification/desktop-runner-v1/project/traveler_automation/workspace/gameplay/gui_new/swf/worldmap/panel_worldmap.redswf",
+      "beforeSHA256": "1122c1a55b90a6d1a9449f952faa0cdfb5b4f613044c0b1bbd09cc6c94c6a8cb",
+      "temporary": "C:/WitcherMod/verification/desktop-runner-v1/project/traveler_automation/workspace/gameplay/gui_new/swf/worldmap/panel_worldmap.redswf.traveler-deploy-8bfd3080f89341fdad63a8eb8be5c8f6.tmp",
+      "backup": "/mnt/data/user/agent-state/the-traveler/windows-resume-20261010/package67-install-v1/00-4e9f24fe081a0482.before",
+      "state": "verified",
+      "payloadBytes": 9150640,
+      "beforeBytes": 9150515
+    },
+    {
+      "source": "/mnt/data/user/agent-state/the-traveler/windows-resume-20261010/import66-intel/ingamemenu/panel_ingamemenu.redswf",
+      "path": "workspace/gameplay/gui_new/swf/mainmenu/panel_ingamemenu.redswf",
+      "sourceSHA256": "5687c15486d7c215ae57612811216126ca9e524cecabca36c98b3ef85321b9cf",
+      "expectedBeforeSHA256": "a5e2e5bef37b1a25a679f42ffc0b894588a048f94a193129fd6f236403034ec6",
+      "expectNew": false,
+      "utf8BOM": false,
+      "installedSHA256": "5687c15486d7c215ae57612811216126ca9e524cecabca36c98b3ef85321b9cf",
+      "destination": "C:/WitcherMod/verification/desktop-runner-v1/project/traveler_automation/workspace/gameplay/gui_new/swf/mainmenu/panel_ingamemenu.redswf",
+      "beforeSHA256": "a5e2e5bef37b1a25a679f42ffc0b894588a048f94a193129fd6f236403034ec6",
+      "temporary": "C:/WitcherMod/verification/desktop-runner-v1/project/traveler_automation/workspace/gameplay/gui_new/swf/mainmenu/panel_ingamemenu.redswf.traveler-deploy-8bfd3080f89341fdad63a8eb8be5c8f6.tmp",
+      "backup": "/mnt/data/user/agent-state/the-traveler/windows-resume-20261010/package67-install-v1/01-6583d9a9d4963143.before",
+      "state": "verified",
+      "payloadBytes": 34429672,
+      "beforeBytes": 34429673
+    },
+    {
+      "source": "/mnt/data/user/agent-state/the-traveler/windows-resume-20261010/native67-v2/source/traveler_isolated_persistence.ws",
+      "path": "workspace/scripts/local/travelerprobes/traveler_isolated_persistence.ws",
+      "sourceSHA256": "fa280eaea8191588d11c1b031206dd1c5fa99b51e6a5669e5330f803e0d83eeb",
+      "expectedBeforeSHA256": "f08cec987a62692d1e306aa3388d07fda1f4f21e55286ed8d59f2170da12b2e8",
+      "expectNew": false,
+      "utf8BOM": true,
+      "installedSHA256": "fa280eaea8191588d11c1b031206dd1c5fa99b51e6a5669e5330f803e0d83eeb",
+      "destination": "C:/WitcherMod/verification/desktop-runner-v1/project/traveler_automation/workspace/scripts/local/travelerprobes/traveler_isolated_persistence.ws",
+      "beforeSHA256": "f08cec987a62692d1e306aa3388d07fda1f4f21e55286ed8d59f2170da12b2e8",
+      "temporary": "C:/WitcherMod/verification/desktop-runner-v1/project/traveler_automation/workspace/scripts/local/travelerprobes/traveler_isolated_persistence.ws.traveler-deploy-8bfd3080f89341fdad63a8eb8be5c8f6.tmp",
+      "backup": "/mnt/data/user/agent-state/the-traveler/windows-resume-20261010/package67-install-v1/02-7d46710fb653aee3.before",
+      "state": "verified",
+      "payloadBytes": 33600,
+      "beforeBytes": 32848
+    }
+  ],
+  "finishedUtc": "2026-10-10T16:28:56.774287+00:00"
+}

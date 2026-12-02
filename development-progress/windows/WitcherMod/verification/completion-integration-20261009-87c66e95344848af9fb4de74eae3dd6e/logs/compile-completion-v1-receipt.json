@@ -1,0 +1,10 @@
+{
+    "Name":  "compile-completion-v1",
+    "Executable":  "C:\\WitcherMod\\verification\\g0-isolated\\toolkit\\bin\\x64_RedKit\\wcc_lite.exe",
+    "GameLaunchRequested":  false,
+    "ProcessId":  9832,
+    "StartedUtc":  "2026-10-08T23:55:14.4925360Z",
+    "Status":  "exited",
+    "ExitCode":  1,
+    "Arguments":  "compilescripts C:/WitcherMod/verification/g0-isolated/depot/scripts -patch=C:/WitcherMod/verification/completion-integration-20261009-87c66e95344848af9fb4de74eae3dd6e/source -out=C:/WitcherMod/verification/completion-integration-20261009-87c66e95344848af9fb4de74eae3dd6e/outputs/v1/ -agreetoterms -noninteractivecrash -uncookDir C:/WitcherMod/verification/g0-isolated/depot/ -workspaceDir C:/WitcherMod/verification/completion-integration-20261009-87c66e95344848af9fb4de74eae3dd6e/workspace/"
+}

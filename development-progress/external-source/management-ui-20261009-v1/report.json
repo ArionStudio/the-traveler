@@ -1,0 +1,41 @@
+{
+  "schemaVersion": 1,
+  "nativeMainPauseSettingsImplemented": true,
+  "independentSaveLibraryImplemented": false,
+  "nativeMenuRuntimeVerified": false,
+  "configurationDiskDurabilityVerified": false,
+  "ownedMethodAndAssetGate": {
+    "nativeAssetTagsByteIdentical": 1003,
+    "unownedNativeBodiesByteIdentical": 4523,
+    "unownedNativeBodiesMethodReferencesEquivalent": 4525,
+    "structuralGate": {
+      "schemaVersion": 1,
+      "valid": true,
+      "methodsChecked": 147,
+      "instructionsChecked": 9266,
+      "reachableInstructions": 9260,
+      "exceptionMethods": 2,
+      "exceptionHandlersSupported": true,
+      "exceptionEdgesConservative": true,
+      "typeVerification": false,
+      "nativeRuntimeVerified": false,
+      "failureCount": 0,
+      "failures": []
+    }
+  },
+  "constantPoolPrefixPreserved": true,
+  "officialImport": "/mnt/data/user/agent-state/the-traveler/management-native-import-20261009-v1/native-import-evidence.json",
+  "sourceAndEvidenceHashes": {
+    "panel_ingamemenu.candidate.swf": "9442ab566b2ed5381824313ae004127c5874c13a406ee838d512bdfc7f7ba623",
+    "test-management-ui.py": "1d50c48c81255f9686f5b452711895eb41d70f296b0cb9228f46ef07a7f6ab01",
+    "planner_management.ws": "54e741fe487a60097d82881e5b512a581810259cc72b444ab701fb29e2c74483",
+    "gate.json": "112c7fb32b99c44224db929ae5f597978820ba0d27ee398ca4c8d138f8da2fa2",
+    "independent-gate-assets.json": "112c7fb32b99c44224db929ae5f597978820ba0d27ee398ca4c8d138f8da2fa2",
+    "VerifyManagement.java": "950f21511efd4a4f434926bfcfea4efc9c8c258b53cf918304cba9b00a2dc333",
+    "independent-emitted-tests.log": "ffe332a61b8a6b70986aa4c2f85c6880d9c1ae72510e3491ae315a4ab170b7be",
+    "IngameMenu.as": "3cd1906a2d7f9f406b82bf292697e9de0c2074fd3cb8886541068c06d3d63494",
+    "test-management.py": "68abbcf78b2f6472b4446fd4ad170315d8374947f2567a9a7ce028e6bb83de6a",
+    "PlannerManagement.as.inc": "160536084c09e96598566c1b1b9a8ae0c2f01ff350a98a1d617898961c2eff26",
+    "compose-management.py": "7f6d6a3170a6949ade50683f3cf81632726b8752291113feecfb0f104f4c84fe"
+  }
+}

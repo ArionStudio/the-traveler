@@ -1,0 +1,29 @@
+{
+    "Status":  "installed",
+    "AtUtc":  "2026-10-07T16:21:40.5108547Z",
+    "FilesReplaced":  1,
+    "FilesAdded":  1,
+    "Rows":  [
+                 {
+                     "relative":  "workspace/scripts/local/travelerprobes/traveler_map_route_bridge.ws",
+                     "local":  "/mnt/data/user/agent-state/the-traveler/native-route-proof-20261007/map-route-v5/traveler_map_route_bridge.ws",
+                     "source":  "C:/WitcherMod/verification/native-map-slice-v1/source/traveler-corridor-package-v1/traveler_map_route_bridge.ws",
+                     "old":  "3d533257b23892f2f191452108472eab7dedf4f2d36a340738001397946265d6",
+                     "new":  "c8b26138dab57f5a64b0501e15c49b2c051897a356f1a54538c7694cdd6fa3c8"
+                 },
+                 {
+                     "relative":  "workspace/scripts/local/travelerprobes/traveler_map_route_corridor_library.ws",
+                     "local":  "/mnt/data/user/agent-state/the-traveler/native-route-proof-20261007/map-route-v5/traveler_map_route_corridor_library.ws",
+                     "source":  "C:/WitcherMod/verification/native-map-slice-v1/source/traveler-corridor-package-v1/traveler_map_route_corridor_library.ws",
+                     "old":  "",
+                     "new":  "16111cb5855b8d301b56331cdaa1bf295c4b8cddd3848aee36755a63793c55fd"
+                 }
+             ],
+    "ProtectedFilesCount":  12,
+    "ProtectedFilesUnchanged":  true,
+    "EditorProcessAbsent":  true,
+    "Backup":  "C:/WitcherMod/verification/native-map-slice-v1/backups/corridor-package-v1-20261007T162140Z",
+    "GameLaunched":  false,
+    "GUIControlled":  false,
+    "NativeRenderingVerified":  false
+}

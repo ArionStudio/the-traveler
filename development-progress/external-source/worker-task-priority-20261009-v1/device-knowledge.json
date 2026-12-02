@@ -1,0 +1,25 @@
+{
+  "device": "work",
+  "project": "the-traveler",
+  "tool": "REDkit-desktop-runner",
+  "ttl": 604800,
+  "scope": {
+    "externalTarget": "user@windows-pc",
+    "task": "TravelerPersistentDesktopV1"
+  },
+  "kind": "knowledge",
+  "subject": "external-windows-witcher:interactive-task-priority",
+  "text": "TravelerPersistentDesktopV1 must use Task Scheduler Priority 4 (Normal). Old installer omitted Priority and inherited scheduler default 7 (BelowNormal). Updated install.py changes only existing Settings.Priority or creates Priority 4, verifies readback before start. Root native 9-check fixture and actual task installation passed; installed worker PID 14520 reported Normal. Future fresh REDkit launch priority and load-time checks remain required. This record does not claim gameplay crash resolution.",
+  "value": {
+    "taskPriority": 4,
+    "oldDefault": 7,
+    "normalPriorityMappingVerified": true,
+    "installerSHA256": "2692c9f27794b1f57b0a8625c891815ec9a82b995b3007074fbd56be5e29c999",
+    "nativeFixtureChecks": 9,
+    "actualTaskPriorityVerified": true,
+    "freshLaunchVerified": false,
+    "evidenceReport": "/mnt/data/user/agent-state/the-traveler/worker-task-priority-20261009-v1/report.json",
+    "documentation": "https://learn.microsoft.com/en-us/windows/win32/taskschd/tasksettings-priority"
+  },
+  "source": "Root native-regression-result.json and installation.json, locally read and validated2026-10-09; Microsoft TaskSettings.Priority documentation"
+}

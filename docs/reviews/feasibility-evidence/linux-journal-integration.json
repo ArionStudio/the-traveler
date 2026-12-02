@@ -1,0 +1,78 @@
+{
+  "atUtc": "2026-10-07T21:18:41.773530+00:00",
+  "status": "Offline journal collection and itinerary reconciliation implemented; later isolated collector/probe WCC compilation passed; native wiring and acceptance pending",
+  "report": "/mnt/data/user/agent-state/the-traveler/offline-journal-20261007-accepted/report.json",
+  "checks": {
+    "catalogueCases": 39,
+    "catalogueMutations": 5,
+    "sessionCases": 33,
+    "sessionMutations": 6,
+    "composedPipelineScenarios": 11
+  },
+  "sourceHashes": {
+    "mod-development/native-ui-probe/source/planner_journal_catalogue.ws": "27596073d6406c7bab849cae444a8b6c69fee261556d8bdd2f6a4724724ef479",
+    "mod-development/native-ui-probe/source/TravelerJournalSession.as": "dd79d622fc0e0ffc93eee19527027b473e6cea6b6093e9ff39b6f04166346950",
+    "mod-development/native-ui-probe/source/TravelerItinerary.as": "48dbe69b54d9c4844624ac0dcd9829abf3af0ced54c9b171bc3b6c60a8f4644e",
+    "mod-development/native-ui-probe/test-journal-catalogue.py": "e031a3c5630bcde08edcd7219ab7b64e0c1495b7a4cd13320cfd6dd16275b05b",
+    "mod-development/native-ui-probe/test-journal-session.py": "6b62cc5396156fd69411e5112695f14fd820bfa6f0ea10dd8a3a48762421000e",
+    "mod-development/native-ui-probe/test-journal-pipeline.py": "2954598576405edfae73b32548e744af2f518ecb41cac5b68d6ed0d457d5ba92",
+    "mod-development/native-ui-probe/CompileItinerary.java": "803b0467c31e401da4c8f1fe1d094d103a077bd209301d60787e2d4d4242a630"
+  },
+  "standaloneAS3Compilation": {
+    "tool": "Existing FFDec 26.3.0 ActionScript3Parser.compile",
+    "classes": 2,
+    "methodBodies": 46,
+    "abcBytes": 11987,
+    "abcPath": "/mnt/data/user/agent-state/the-traveler/offline-journal-20261007-accepted/TravelerJournalSession.abc",
+    "abcSHA256": "7adb531618e393ae546cc3cc443bdc7e1ae5bfb27cab8d673b0581da2dc4467f",
+    "nativeRuntimeVerified": false
+  },
+  "nativeAPIReferences": {
+    "journal.ws": "GetNumberOfActivatedOfType/GetActivatedOfType, GetEntryStatus, GetEntryByTag, GUID comparison, quest/objective hierarchy",
+    "journalQuestMenu.ws": "Native activated quests enumeration and objective status/localized title reading",
+    "mapMenu.ws": "NameToString, native objective counters, primitive-array Contains"
+  },
+  "implemented": [
+    "Read all activated quests and revealed objectives, including untracked quests",
+    "Bounded native tag identity validation with GUID lookup and parent ownership checks",
+    "Complete-or-failed native snapshots, with status/session drift detection and no journal mutation",
+    "Project authoritative snapshots onto selected catalogue without erasing manual order",
+    "Gate stale actions during refresh; reject delayed, partial, malformed and superseded responses",
+    "Reopen progress on older-load snapshots; preserve failed and unrevealed objective states",
+    "Require explicit known mandatory dependency policy and keep unknown coverage visible",
+    "Combine actual collector, controller and itinerary source in offline scenarios"
+  ],
+  "limits": [
+    "Collector and explicit diagnostic probe later passed official isolated WCC compilation; neither is runtime loaded, subscribed or deployed according to that receipt",
+    "AS3 classes compiled standalone; not injected into native map UI or executed in AVM2",
+    "Complete scope is activated quests and revealed objectives, not future authored quest graph",
+    "Collector bounds: 256 activated quests, 4096 revealed objectives, 8192 hierarchy visits; over-limit rejects rather than truncates",
+    "Controller bounded to explicitly configured 64-stop catalogue; extra native records are counted and not silently merged",
+    "Verified mandatory AND edges must come from caller evidence; OR dependencies unsupported",
+    "Caller supplies unique runtime ownership token and load/request generations; durable playthrough identity not derived from engine",
+    "Collector assumes synchronous stable native hierarchy; same-count hierarchy replacement not transactionally certified",
+    "Native timing, physical route geometry, navigation, UI integration and save persistence remain unverified"
+  ],
+  "windowsContacted": false,
+  "deployedFilesChanged": false,
+  "passedSuites": 13,
+  "offlineElapsedSeconds": 5.991,
+  "regressionEvidence": "Old cross-configuration proposal acceptance reproduced by composed pipeline test; epoch added to core snapshot context; old approval rejected while current approval succeeds.",
+  "historicalScope": "The original atUtc, sourceHashes, checks, standalone AS3 build, report and windowsContacted=false describe the Linux batch. The following later build has its own sources and Windows compiler receipt.",
+  "laterNativeWitcherScriptCompilation": {
+    "report": "docs/reviews/feasibility-evidence/native-journal-catalogue-probe-build.json",
+    "startedUtc": "2026-10-07T23:38:16.6599957Z",
+    "officialCompilerExitCode": 0,
+    "blobBytes": 8872,
+    "blobSHA256": "f0d274cafa40a28aa5771f8606f28c3bc71beb994106dc3b88e965c7a77dc1e9",
+    "scriptErrors": 0,
+    "bootstrapErrors": 26,
+    "metadataAsserts": 5,
+    "collectorCases": 45,
+    "probeCases": 4,
+    "mutationControls": 5,
+    "runtimeLoaded": false,
+    "deployed": false,
+    "nativeRuntimeVerified": false
+  }
+}

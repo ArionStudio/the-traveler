@@ -1,0 +1,16 @@
+{
+  "sourceOnly": true,
+  "nativeExecuted": false,
+  "installed": false,
+  "focusedContractTests": 7,
+  "existingBootstrapObservationTests": 7,
+  "existingBootstrapObservationPassed": true,
+  "workerSHA256": "467339425a4112f91faefea2da30b81e7a8b105775c59100aee9b989461a7f4a",
+  "manifestSHA256": "2c7e7ddb348cd15220fbc7f6410f779bdc184b4d287a81f11a0ee44d3b8ca2d4",
+  "bootstrapSHA256": "8ee275822bdc8be2680d56b219aea76fd509e5af1ed434cfb72a65054abc7e22",
+  "privateProfileSHA256": "1ab4be1f0be138bd9b25a722018771d5f71945d241ba2d90a8708208f1274e33",
+  "readBrokerSHA256": "410fa0259a5785de3219deeef51d5d45af450a952bf15f2b453799eefd4d7eba",
+  "testSHA256": "2b2aaed9c506d53316ad12c85e3536cddab396eaf531d284f5a9163f3d5353b5",
+  "diffSHA256": "a1c029b7909f827952fa78f8b5ef94e5905aaaa37348e1ad35fcc5ecb29908e8",
+  "initialTestFixtureCorrection": "Consumer alias is profile, not p; corrected test alias, production unchanged."
+}

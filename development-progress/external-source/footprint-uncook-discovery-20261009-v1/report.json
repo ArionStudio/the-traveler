@@ -1,0 +1,45 @@
+{
+  "schemaVersion": 1,
+  "kind": "private_exact_two_footprint_help_discovery",
+  "package": "/tmp/witcher-audit/footprint-uncook-discovery-20261009-v2",
+  "packageManifestSHA256": "8319242a5df1f5bcfb832385e9799410c095a4c5f1f7cb5c123e332422e4dd2b",
+  "operationId": "15925bab273e482eb93926636e7ec2e2",
+  "remoteRoot": "C:/WitcherMod/verification/footprint-uncook-discovery-15925bab273e482eb93926636e7ec2e2",
+  "independentSourceReview": "ui_data_review",
+  "focusedTestsPassed": 8,
+  "helpReady": true,
+  "uncookTrialReady": false,
+  "actualInstalledFlagsApproved": false,
+  "toolHelperSubstitution": "root only, exact7b6aa6 baseline otherwise",
+  "cutoffFence": "explicit UTC, before reads/launch and after evidence flush; tool wait min180s/remaining budget",
+  "inputs": [
+    {
+      "path": "environment/textures_tileable/decals/human/human_footprint_shoe_left_mud.xbm",
+      "bytes": 1354,
+      "sha256": "076216c080207732f8cdfe3e1d62bc9f1e66eed01ab0b9665601684f08ad283f"
+    },
+    {
+      "path": "environment/textures_tileable/decals/human/human_footprint_shoe_right_mud.xbm",
+      "bytes": 1354,
+      "sha256": "0d9417893a6bd63e475a108aee599d127bae5abae43505078e490bca76200e29"
+    }
+  ],
+  "validatorScope": [
+    "Bounded no-import single CBitmapTexture159..164 metadata/header/table/chunkCRC and nameFNV",
+    "Exact256x256 DXTNoAlpha footprint dimensions/mip pitches, cooked resident696 accepted only as resident bytes",
+    "Full mode requires nine complete serialized mip payloads AND complete256x256 TGA pixels",
+    "Strict two-side output membership, no symlinks, bounded BFS and final per-file byte readback"
+  ],
+  "limitations": [
+    "Complete serialized mip arrays do not prove original upper-mip authenticity; cache/original-pixel provenance remains unavailable.",
+    "Inherited tool helper buffers stdout/stderr with ReadToEndAsync before post-exit8MiB readback bound; output memory is not capped during execution.",
+    "Synchronous Windows filesystem/process calls are not preemptible; no hard deadline claim for individual native calls."
+  ],
+  "WindowsOperationsPerformed": false,
+  "nativePowerShellExecuted": false,
+  "nativeResourceParserVerified": false,
+  "nativeCookVerified": false,
+  "nativeRenderVerified": false,
+  "command": "powershell.exe -NoProfile -ExecutionPolicy Bypass -File C:/WitcherMod/verification/footprint-uncook-discovery-15925bab273e482eb93926636e7ec2e2/discover-help.ps1 -NotAfterUtc <fresh explicit UTC cutoff>",
+  "next": "Root runs help-only candidate; actual stdout/tool hash must be reviewed before a separate fresh uncook trial is prepared."
+}

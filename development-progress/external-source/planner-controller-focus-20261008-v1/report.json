@@ -1,0 +1,138 @@
+{
+  "schemaVersion": 1,
+  "scope": "private controller action focus candidate; no deployment",
+  "artifactSHA256": "62fb01fd685a635f6a37894023eec08fd46cbdfe772576d61a3c37ed5397df72",
+  "baseline": {
+    "source": "/tmp/witcher-audit/planner-native-tab-v1/MapMenu.as",
+    "sourceSHA256": "48acb15eb06dc2e4d81cc42d88767abb38c00a34a276931e91d0abcd6be64b84",
+    "swfSHA256": "6529fd7c747c530f2185f2812591cbad42f68466b0ed58a4e1f684c1b0592565"
+  },
+  "changedExistingMethods": [
+    "wpHandleInput",
+    "wmHandleInput",
+    "wpClose",
+    "wmBind",
+    "wpDraw",
+    "wpLayoutHints"
+  ],
+  "behavior": {
+    "entry": "Existing native CommonMenu Planner destination; no new occupied bindings",
+    "insideOwnedPane": "Directions, A/Enter and B/Escape navigate visible actions, rows, settings and staged manual move",
+    "nativeReservedControls": "Early propagation retained; no global keyboard, shoulder, trigger or thumb action allocation",
+    "mouse": "Existing controls unchanged; confirmation hint is visual-only during controller action focus",
+    "holdAndStaleSafety": "Confirm release required; exact owner/generation/catalogue/CAS identity checked; cancellation reentry fenced",
+    "settingsBack": "Matching retained Settings Back release consumed without closing outer Planner"
+  },
+  "verification": {
+    "ffdecCompileExitCode": 0,
+    "sourceCases": 26,
+    "mutationControlsRejected": 11,
+    "independentSourceReviewer": "/root/preview_context",
+    "bytecodeGate": {
+      "schemaVersion": 1,
+      "valid": true,
+      "methodsChecked": 286,
+      "instructionsChecked": 27701,
+      "reachableInstructions": 27696,
+      "exceptionMethods": 1,
+      "exceptionHandlersSupported": true,
+      "exceptionEdgesConservative": true,
+      "typeVerification": false,
+      "nativeRuntimeVerified": false,
+      "failureCount": 0,
+      "failures": [],
+      "artifact": "/tmp/witcher-audit/planner-controller-focus-v1/panel_worldmap.focus-final.swf",
+      "artifactSHA256": "62fb01fd685a635f6a37894023eec08fd46cbdfe772576d61a3c37ed5397df72",
+      "validatorSourceSHA256": "5a6907979f5ad256c389ff8e57acfa02a49b7d4fa6a6bfc87992f9cd7ec91915",
+      "ffdecJarSHA256": "2e368522ea8ae2b5644851a5dad3ead4053d978b247af3d4a3b1ae152817592d",
+      "ownedClasses": [
+        "TravelerJournalBrowser",
+        "TravelerManualSelection",
+        "TravelerRouteEligibility",
+        "TravelerRouteCandidateAdapter",
+        "TravelerNextDestination"
+      ],
+      "ownedMapPrefixes": [
+        "wm",
+        "wj",
+        "wp",
+        "rp",
+        "ep",
+        "nd",
+        "rs",
+        "pt",
+        "cf",
+        "Configure",
+        "Request",
+        "Get",
+        "Open",
+        "ApplyTraveler"
+      ]
+    },
+    "assetAudit": {
+      "valid": true,
+      "nativeNonABCTagsByteIdentical": 852,
+      "allPreexistingSupportABCByteIdentical": true,
+      "oneEachOwnedFiveClassesAndMapMenu": true,
+      "nativeRuntimeVerified": false
+    }
+  },
+  "nativeRuntimeVerified": false,
+  "physicalControllerVerified": false,
+  "pending": [
+    "Native directional/A/B event delivery and action activation",
+    "Selected native frame and footer fit, long localized labels",
+    "Mouse hit testing and action-focus reset",
+    "Native tab transition, Back and asynchronous callback order"
+  ],
+  "files": {
+    "PlannerControllerFocus.as.inc": {
+      "sha256": "9f6a543411333a9386000854dd73f2ca342844c3574c97054c27f10af1a0a412",
+      "bytes": 14169
+    },
+    "MapMenu.as": {
+      "sha256": "d87b3b36b0c13cff52e430d0131e841507873df6764d34f5ef8b823611a0f4af",
+      "bytes": 253064
+    },
+    "compose.py": {
+      "sha256": "d745ba1ca698de5cac5e3d6c338b745c1784537ea9e0cfa96b67d1181cafcc56",
+      "bytes": 2557
+    },
+    "compose.json": {
+      "sha256": "5bfe3763a10e21a267480f692e9218cf072f9d9532f7e2765dec73bb4ee213dc",
+      "bytes": 513
+    },
+    "test_focus.py": {
+      "sha256": "bb49ef8881b34b841383075d3e42826cee94c1c66f3398352ecc4cc73a6a31d6",
+      "bytes": 17256
+    },
+    "tests.json": {
+      "sha256": "d2c689ce94c5ef5454ee48c86aefdc43acd08f3e183bad20b03b2e31e7b1deb6",
+      "bytes": 260
+    },
+    "test_settings_back_release.py": {
+      "sha256": "fa8c276dbfbe4ae2dc15706bfe9d5cbba0bc50aa8bbce14ae60753a46c0f99de",
+      "bytes": 1934
+    },
+    "settings-back-release.json": {
+      "sha256": "0074cb9e5b54579dd9742649a5538ddef8e79a6d0063a7ce0844ad75ac107c4a",
+      "bytes": 1211
+    },
+    "panel_worldmap.focus-final.swf": {
+      "sha256": "62fb01fd685a635f6a37894023eec08fd46cbdfe772576d61a3c37ed5397df72",
+      "bytes": 5192660
+    },
+    "compile-final.log": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    "asset-audit.json": {
+      "sha256": "4ae3c6aa74f14f83f9ae03fee07c2f8628daf380fa92c8f15e0d10337c7c8d24",
+      "bytes": 167
+    },
+    "bytecode-gate.json": {
+      "sha256": "488cba58f3b495c1f39729d89500ca41a12f992fac1c2f139609a9712ad9e3d5",
+      "bytes": 959
+    }
+  }
+}

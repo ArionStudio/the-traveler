@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "scope": "Explicit copied-runtime schema2 Save/Load trial broker; local source validation only",
+  "sources": [
+    {
+      "path": "/home/user/projects/private/the-traveler/mod-development/verification/desktop-runner/isolated_persistence.py",
+      "sha256": "6aecbbaeda411ad8fa28cf176795c4730281916a959d9d9c77f822a3b48110cc"
+    },
+    {
+      "path": "/home/user/projects/private/the-traveler/mod-development/verification/desktop-runner/test_isolated_cold_persistence.py",
+      "sha256": "8f2ceb6d4277e4534152aa0e182fe775e664f75031c2c89e32956d9fbe62e5a5"
+    }
+  ],
+  "tests": [
+    {
+      "test": "mod-development/verification/desktop-runner/test_isolated_cold_persistence.py",
+      "expectedChecks": 22,
+      "exitCode": 0
+    },
+    {
+      "test": "mod-development/verification/desktop-runner/test_isolated_persistence.py",
+      "expectedChecks": 26,
+      "exitCode": 0
+    },
+    {
+      "test": "mod-development/verification/desktop-runner/test_isolated_relaunch.py",
+      "expectedChecks": 50,
+      "exitCode": 0
+    },
+    {
+      "test": "mod-development/verification/desktop-runner/test_isolated_lease.py",
+      "expectedChecks": 13,
+      "exitCode": 0
+    }
+  ],
+  "localChecks": 111,
+  "independentReview": {
+    "approved": true,
+    "reviewer": "/root/ui_data_review",
+    "sourceSHA256": "6aecbbaeda411ad8fa28cf176795c4730281916a959d9d9c77f822a3b48110cc",
+    "checks": 48
+  },
+  "nativeCollectorCompiled": false,
+  "nativeCollectorExecuted": false,
+  "nativeSaveExecuted": false,
+  "diskDurabilityVerified": false,
+  "retainedLimits": [
+    "Current native probe does not compare deferred records/history or new checkpoint labels.",
+    "Historical settings paths are retained; fresh native settings reads remain unverified.",
+    "Original schema1 CLI unchanged; schema2 uses explicit ColdIsolatedPersistenceDriver with existing load_attached_relaunched Lifecycle.",
+    "No implicit session renewal/replay; separate session commands invalidate the held-health interval."
+  ],
+  "fixes": [
+    "Schema2 exact historical attachment/current session/lease validation, optional pinned same-process renewal.",
+    "Fresh bounded read-only copied profile/config/title/ancestry/native paths/log hash and both save memberships.",
+    "Fatal/foreign/duplicate/session callback rejection through full observed post-input and post-inspection intervals."
+  ],
+  "readOnlyCollector": "cold_profile_script(life, manifest, relaunch_spec, owner): 10 unchanged allowlisted native worker guards, fixed hash-pinned remote spec; sole PID/start/exe before/after; no UI/input/save/load/launch."
+}

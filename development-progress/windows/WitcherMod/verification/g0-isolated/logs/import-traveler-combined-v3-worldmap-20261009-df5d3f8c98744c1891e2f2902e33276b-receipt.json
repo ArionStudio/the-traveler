@@ -1,0 +1,11 @@
+{
+    "Name":  "import-traveler-combined-v3-worldmap-20261009-df5d3f8c98744c1891e2f2902e33276b",
+    "ProcessId":  7216,
+    "Executable":  "C:\\WitcherMod\\verification\\g0-isolated\\toolkit\\bin\\x64_RedKit\\wcc_lite.exe",
+    "Arguments":  "import -depot=local -file=C:/WitcherMod/verification/native-map-slice-v1/manual-candidates/import-traveler-combined-v3-worldmap-20261009-df5d3f8c98744c1891e2f2902e33276b/source/panel_worldmap.swf -out=C:/WitcherMod/verification/native-map-slice-v1/manual-candidates/import-traveler-combined-v3-worldmap-20261009-df5d3f8c98744c1891e2f2902e33276b/outputs/panel_worldmap.redswf -agreetoterms -noninteractivecrash -uncookDir C:/WitcherMod/verification/g0-isolated/depot/ -workspaceDir C:/WitcherMod/verification/native-map-slice-v1/manual-candidates/import-traveler-combined-v3-worldmap-20261009-df5d3f8c98744c1891e2f2902e33276b/workspace/",
+    "StartedUtc":  "2026-10-09T12:27:05.6188262Z",
+    "EndedUtc":  "2026-10-09T12:27:17.7510830Z",
+    "Status":  "exited",
+    "ExitCode":  0,
+    "GameLaunchRequested":  false
+}

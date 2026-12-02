@@ -1,0 +1,51 @@
+{
+  "kind": "private-route55-library-identities-v2",
+  "baseline": "/tmp/witcher-audit/route-changes-ui-20261009-v3",
+  "nativeSources": 55,
+  "nativeSourceSubstitutions": [
+    "planner_checkpoint_library.ws"
+  ],
+  "other54NativeSourcesByteIdentical": true,
+  "routeMapByteIdentical": true,
+  "menuSourceSHA256": "0f2191a18c278f7c335dc86ced7c0a71fa880509e6a3455d1e66b03236f798fd",
+  "menuSWFSHA256": "3c63d05cabb5d2b8ce07b9e827a46ea30f3b23b53c072997d7dc9a12fdc44459",
+  "DBSourceSHA256": "47bae857a4ba950e15f3aa23e5e3d7a7247fe7fbf7127c25102a70bfd142267c",
+  "DBSHA256": "d88a3ec94675d9b1a0ab81d3420f2f6a9479acdce4047b286412fdda146f75dd",
+  "groupsLocalization": {
+    "newKeys": 7,
+    "languages": 17,
+    "newTextVersions": 119,
+    "allPriorRowsPreserved": true,
+    "lookupVerified": true
+  },
+  "libraryMenuGate": {
+    "schemaVersion": 1,
+    "valid": true,
+    "methodsChecked": 211,
+    "instructionsChecked": 17987,
+    "reachableInstructions": 17980,
+    "exceptionMethods": 2,
+    "exceptionHandlersSupported": true,
+    "exceptionEdgesConservative": true,
+    "typeVerification": false,
+    "nativeRuntimeVerified": false,
+    "failureCount": 0,
+    "failures": []
+  },
+  "libraryMenuPreservation": {
+    "unmodifiedMenuMethodsRecursiveReferencesEquivalent": 187,
+    "addedOwnedLibraryMethods": 7,
+    "nativeRuntimeVerified": false
+  },
+  "nativeWSCompiled": false,
+  "nativeImported": false,
+  "nativeInstalled": false,
+  "nativeRuntimeVerified": false,
+  "diskDurabilityVerified": false,
+  "limitations": [
+    "Explicit planner metadata group IDs, not native save byte identity or verified decision ancestry",
+    "Loaded-checkpoint association remains separate names-only metadata",
+    "Actual divergence detection and branch plan cloning not implemented",
+    "Official WCC, native import/readback and controls/config durability pending"
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "kind": "bounded-native-functional-and-defect-observation",
+  "rootReportedActions": [
+    "native Planner tab opened",
+    "Enter opened details",
+    "Escape returned to list",
+    "Right entered action focus"
+  ],
+  "independentlyReviewedImages": [
+    {
+      "image": "/mnt/data/user/agent-state/the-traveler/completion-20261008/cold-session-912dc4bc59bd4935923dd42ecfd9f6dc/lifecycle/33e18ed0287d45459ff8caa722e95d60.png",
+      "imageSHA256": "1145050b03afa87c5e13ee00c6d04d9e01091895a1b8f51477bcfee79a516530",
+      "captureReceipt": "/mnt/data/user/agent-state/the-traveler/completion-20261008/cold-session-912dc4bc59bd4935923dd42ecfd9f6dc/lifecycle/1791500144781194311-0527-capture.json",
+      "captureReceiptSHA256": "17cc94c578a4ae6f21e2d3a9eb4d15a8514d6ab65c5a198f92776df7bfad9f72",
+      "observation": "Known objectives action footer is correct; white action focus frame appears to its left"
+    },
+    {
+      "image": "/mnt/data/user/agent-state/the-traveler/completion-20261008/cold-session-912dc4bc59bd4935923dd42ecfd9f6dc/lifecycle/d32b530255554756b7113168d55f667d.png",
+      "imageSHA256": "ad159a15d0eeffefe0471e52ec9635565b0135fcfb012ff7b414949741af1411",
+      "captureReceipt": "/mnt/data/user/agent-state/the-traveler/completion-20261008/cold-session-912dc4bc59bd4935923dd42ecfd9f6dc/lifecycle/1791500039779551638-0513-capture.json",
+      "captureReceiptSHA256": "451089713194a5e41b6fa419293468981a65b742cbeb6efa9296d48dd13791cc",
+      "observation": "Native Planner tab selected; Ciri Velen details, native prose and no-map-marker status visible"
+    },
+    {
+      "image": "/mnt/data/user/agent-state/the-traveler/completion-20261008/cold-session-912dc4bc59bd4935923dd42ecfd9f6dc/lifecycle/a9a9756e4e9340c1a6551e04f1d72a67.png",
+      "imageSHA256": "b14f95b19fc9672a49138ffeb97d5710c2a5fc050661801244c2d9453f908741",
+      "captureReceipt": "/mnt/data/user/agent-state/the-traveler/completion-20261008/cold-session-912dc4bc59bd4935923dd42ecfd9f6dc/lifecycle/1791500099841362914-0520-capture.json",
+      "captureReceiptSHA256": "3844c15dee90d802618d488d8b4b5213cea224acd61d8c2053e61a1a0f4eedf3",
+      "observation": "Native Planner tab selected; 8 objectives/6 quests and range1\u20134/8 visible; first objective selected"
+    },
+    {
+      "image": "/mnt/data/user/agent-state/the-traveler/completion-20261008/cold-session-912dc4bc59bd4935923dd42ecfd9f6dc/lifecycle/1e521c72979d4db1bfbcafac9f34ff9b.png",
+      "imageSHA256": "fe0c35a4563fdb79c529a85e754209180232cf6f0d9ba615ff066a9a49a03327",
+      "captureReceipt": "/mnt/data/user/agent-state/the-traveler/completion-20261008/cold-session-912dc4bc59bd4935923dd42ecfd9f6dc/lifecycle/1791500304064426448-0541-capture.json",
+      "captureReceiptSHA256": "e5b5906fc83767063a6440bdda4b3dfdc0aae8645aabae8f578fed568079ac9e",
+      "observation": "Your list view visible with zero of64 and truthful manual/prerequisite/navigation warnings"
+    }
+  ],
+  "repairNativeVerified": false,
+  "physicalGamepadAcceptanceVerified": false,
+  "scope": "These images predate repair; they establish observed UI states and defect, not repaired rendering or full functional acceptance."
+}

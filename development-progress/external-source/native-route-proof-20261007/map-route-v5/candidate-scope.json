@@ -1,0 +1,51 @@
+{
+  "scope": "Separate explicit14m local-navigation corridor proof",
+  "command": "traveler_probe_map_corridor(1,0)",
+  "newLibrary": "mod-development/verification/probes/traveler_map_route_corridor_library.ws",
+  "headingOptions": [
+    [
+      1,
+      0
+    ],
+    [
+      -1,
+      0
+    ],
+    [
+      0,
+      1
+    ],
+    [
+      0,
+      -1
+    ]
+  ],
+  "grid": {
+    "columns": 8,
+    "rows": 3,
+    "nodes": 24,
+    "spacingMeters": 2,
+    "sourceIndex": 8,
+    "targetIndex": 15,
+    "endpointDisplacementMeters": 14
+  },
+  "bounds": {
+    "nativeQueryMaximum": 122,
+    "existingCallBudget": 130,
+    "engineBudgetSeconds": 0.025,
+    "localBudgetMilliseconds": 25,
+    "maximumPublishedPoints": 24
+  },
+  "diagnostics": [
+    "bounded explicit request/result AS receipts retained",
+    "native successful corridor coordinates logged up to24originalXYZ points",
+    "probe mode,heading,length,sourceXY,targetXY result receipt"
+  ],
+  "nativeUIChanged": false,
+  "nativeSourceSolverChanged": false,
+  "playerMovementChanged": false,
+  "worldFloorIdentityVerified": false,
+  "nativeExecutionVerified": false,
+  "nativeVisibilityVerified": false,
+  "fullWorldRoutingVerified": false
+}

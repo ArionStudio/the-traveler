@@ -1,0 +1,11 @@
+{
+    "Name":  "ui-pin-probe-swfimport-resolved-gfx",
+    "ProcessId":  15964,
+    "Executable":  "C:\\Users\\user\\Documents\\WitcherPlanner-Verification\\20261006-g0-isolated\\toolkit\\bin\\x64_RedKit\\wcc_lite.exe",
+    "Arguments":  "swfimport -fromAbsPath=C:\\Users\\user\\Documents\\WitcherPlanner-Verification\\20261006-g0-isolated/ui-source/worldmap/ -toDepotPath=gameplay/gui_new/swf/worldmap/ -agreetoterms -noasserts -noerrors -noninteractivecrash -uncookDir C:\\Users\\user\\Documents\\WitcherPlanner-Verification\\20261006-g0-isolated/depot/ -workspaceDir C:\\Users\\user\\Documents\\WitcherPlanner-Verification\\20261006-g0-isolated/workspace/",
+    "StartedUtc":  "2026-10-06T19:29:08.0799655Z",
+    "EndedUtc":  "2026-10-06T19:29:23.7914182Z",
+    "Status":  "exited",
+    "ExitCode":  -1073741819,
+    "GameLaunchRequested":  false
+}

@@ -1,0 +1,49 @@
+{
+  "attachmentSHA256": "32643847be8c7aeae9552119db39201b5ee3c40812ffcf271deef7aaa067c984",
+  "cause": "unverified",
+  "cleanCloseVerified": false,
+  "editorAbsentObserved": true,
+  "forcedTermination": false,
+  "manifestSHA256": "0ecca3619fb591aaf1fdb333529c2ec0ded33bff46aa61fa52694508a9b05829",
+  "nativeCrashVerified": false,
+  "observedAtUtc": "2026-10-08T20:04:06.263792Z",
+  "operationId": "568ae3db125749a98cd6387147e5eaf9",
+  "previousProcess": {
+    "executable": "C:/WitcherMod/verification/desktop-runner-v1/runtime/568ae3db125749a98cd6387147e5eaf9/bin/x64_RedKit/editor.exe",
+    "executableSHA256": "422cebbcefde36375908cdd78d097a4672ef26f28494b2f1dc09b66b7a72aa46",
+    "pid": 22448,
+    "startedUtc": "2026-10-08T17:10:25.8378143Z"
+  },
+  "previousSessionSHA256": "91045339bfe035bf7a4833c13b8f9d58c277ca717c2efd574396cf12a500d1ab",
+  "priorAttachment": {
+    "createdUtc": "2026-10-08T17:10:35.226220Z",
+    "initialProofSHA256": "4448bb64cdd97405b7bc8cdb83050b944e0c4e564b1cfa124846e367c125d0a8",
+    "manifestSHA256": "0ecca3619fb591aaf1fdb333529c2ec0ded33bff46aa61fa52694508a9b05829",
+    "owner": {
+      "executable": "C:/WitcherMod/verification/desktop-runner-v1/runtime/568ae3db125749a98cd6387147e5eaf9/bin/x64_RedKit/editor.exe",
+      "executableSHA256": "422cebbcefde36375908cdd78d097a4672ef26f28494b2f1dc09b66b7a72aa46",
+      "gameplayAuthorized": false,
+      "manifestSHA256": "0ecca3619fb591aaf1fdb333529c2ec0ded33bff46aa61fa52694508a9b05829",
+      "nativePathsVerified": false,
+      "operationId": "568ae3db125749a98cd6387147e5eaf9",
+      "phase": "launched_welcome_pending",
+      "pid": 22448,
+      "relaunchAttemptId": "78935117fe1f4371bbfd895e664b5ab9",
+      "requestId": "6ef771f432fe418f824ad4aff420b586",
+      "saveTrialAuthorized": false,
+      "schemaVersion": 1,
+      "startedUtc": "2026-10-08T17:10:25.8378143Z",
+      "welcomeObserved": false
+    },
+    "profileReceiptSHA256": "d1e021e7472ffba113018c21480c207d570b9bfad3a9c0960c7e3d13828bfe7e",
+    "proofSHA256": "05862107d7f43eea10bbdeafd57c08751891c19afb7b2b5127d4e0c86f1c672c",
+    "relaunchSpecSHA256": "76767b7ceb71c38b2faec424048f7fd001805a69962a912dbfcbf3a0c846c4c3",
+    "requireProtectionHeld": true,
+    "saveTrialAuthorized": false,
+    "schemaVersion": 2,
+    "settingsEvidencePolicy": "initial_native_paths_plus_exact_current_title_and_profile_ancestry"
+  },
+  "schemaVersion": 1,
+  "state": "observed_absent",
+  "terminationKind": "observed_absent"
+}

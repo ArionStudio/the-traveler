@@ -1,0 +1,172 @@
+{
+  "EN": {
+    "destinationNext": "Next destination",
+    "destinationFollow": "Follow",
+    "destinationNone": "No remaining destination.",
+    "destinationChoice": "Choose an option before continuing.",
+    "destinationBlocked": "This destination is currently blocked.",
+    "destinationPending": "Reading the next destination…",
+    "destinationFollowed": "Quest followed.",
+    "destinationFollowFailed": "Following could not be confirmed."
+  },
+  "PL": {
+    "destinationNext": "Następny cel",
+    "destinationFollow": "Śledź",
+    "destinationNone": "Brak kolejnego celu.",
+    "destinationChoice": "Wybierz opcję, aby kontynuować.",
+    "destinationBlocked": "Ten cel jest obecnie zablokowany.",
+    "destinationPending": "Odczytywanie następnego celu…",
+    "destinationFollowed": "Zadanie jest śledzone.",
+    "destinationFollowFailed": "Nie udało się potwierdzić śledzenia."
+  },
+  "DE": {
+    "destinationNext": "Nächstes Ziel",
+    "destinationFollow": "Verfolgen",
+    "destinationNone": "Kein weiteres Ziel.",
+    "destinationChoice": "Wähle eine Option, um fortzufahren.",
+    "destinationBlocked": "Dieses Ziel ist derzeit gesperrt.",
+    "destinationPending": "Nächstes Ziel wird gelesen…",
+    "destinationFollowed": "Quest wird verfolgt.",
+    "destinationFollowFailed": "Verfolgung konnte nicht bestätigt werden."
+  },
+  "IT": {
+    "destinationNext": "Prossima destinazione",
+    "destinationFollow": "Segui",
+    "destinationNone": "Nessuna destinazione rimanente.",
+    "destinationChoice": "Scegli un’opzione prima di continuare.",
+    "destinationBlocked": "Questa destinazione è attualmente bloccata.",
+    "destinationPending": "Lettura della prossima destinazione…",
+    "destinationFollowed": "Missione seguita.",
+    "destinationFollowFailed": "Impossibile confermare il monitoraggio."
+  },
+  "FR": {
+    "destinationNext": "Prochaine destination",
+    "destinationFollow": "Suivre",
+    "destinationNone": "Aucune destination restante.",
+    "destinationChoice": "Choisissez une option avant de continuer.",
+    "destinationBlocked": "Cette destination est actuellement bloquée.",
+    "destinationPending": "Lecture de la prochaine destination…",
+    "destinationFollowed": "Quête suivie.",
+    "destinationFollowFailed": "Le suivi n’a pas pu être confirmé."
+  },
+  "CZ": {
+    "destinationNext": "Další cíl",
+    "destinationFollow": "Sledovat",
+    "destinationNone": "Žádný další cíl.",
+    "destinationChoice": "Před pokračováním vyber možnost.",
+    "destinationBlocked": "Tento cíl je nyní zablokovaný.",
+    "destinationPending": "Načítání dalšího cíle…",
+    "destinationFollowed": "Úkol je sledován.",
+    "destinationFollowFailed": "Sledování se nepodařilo potvrdit."
+  },
+  "ES": {
+    "destinationNext": "Próximo destino",
+    "destinationFollow": "Seguir",
+    "destinationNone": "No quedan destinos.",
+    "destinationChoice": "Elige una opción antes de continuar.",
+    "destinationBlocked": "Este destino está bloqueado actualmente.",
+    "destinationPending": "Leyendo el próximo destino…",
+    "destinationFollowed": "Misión seguida.",
+    "destinationFollowFailed": "No se pudo confirmar el seguimiento."
+  },
+  "ZH": {
+    "destinationNext": "下一個目的地",
+    "destinationFollow": "追蹤",
+    "destinationNone": "沒有剩餘目的地。",
+    "destinationChoice": "請先選擇選項再繼續。",
+    "destinationBlocked": "此目的地目前受阻。",
+    "destinationPending": "正在讀取下一個目的地…",
+    "destinationFollowed": "已追蹤任務。",
+    "destinationFollowFailed": "無法確認追蹤結果。"
+  },
+  "RU": {
+    "destinationNext": "Следующая цель",
+    "destinationFollow": "Отслеживать",
+    "destinationNone": "Больше целей нет.",
+    "destinationChoice": "Выберите вариант, прежде чем продолжить.",
+    "destinationBlocked": "Эта цель сейчас заблокирована.",
+    "destinationPending": "Чтение следующей цели…",
+    "destinationFollowed": "Задание отслеживается.",
+    "destinationFollowFailed": "Не удалось подтвердить отслеживание."
+  },
+  "HU": {
+    "destinationNext": "Következő cél",
+    "destinationFollow": "Követés",
+    "destinationNone": "Nincs több cél.",
+    "destinationChoice": "A folytatás előtt válassz egy lehetőséget.",
+    "destinationBlocked": "Ez a cél jelenleg blokkolva van.",
+    "destinationPending": "Következő cél beolvasása…",
+    "destinationFollowed": "Küldetés követve.",
+    "destinationFollowFailed": "A követést nem sikerült megerősíteni."
+  },
+  "JP": {
+    "destinationNext": "次の目的地",
+    "destinationFollow": "追跡",
+    "destinationNone": "残りの目的地はありません。",
+    "destinationChoice": "続行する前に選択肢を選んでください。",
+    "destinationBlocked": "この目的地は現在ブロックされています。",
+    "destinationPending": "次の目的地を読み込み中…",
+    "destinationFollowed": "クエストを追跡しました。",
+    "destinationFollowFailed": "追跡を確認できませんでした。"
+  },
+  "TR": {
+    "destinationNext": "Sonraki hedef",
+    "destinationFollow": "Takip et",
+    "destinationNone": "Kalan hedef yok.",
+    "destinationChoice": "Devam etmeden önce bir seçenek seç.",
+    "destinationBlocked": "Bu hedef şu anda engellenmiş.",
+    "destinationPending": "Sonraki hedef okunuyor…",
+    "destinationFollowed": "Görev takip ediliyor.",
+    "destinationFollowFailed": "Takip doğrulanamadı."
+  },
+  "KR": {
+    "destinationNext": "다음 목적지",
+    "destinationFollow": "추적",
+    "destinationNone": "남은 목적지가 없습니다.",
+    "destinationChoice": "계속하기 전에 선택지를 고르세요.",
+    "destinationBlocked": "이 목적지는 현재 차단되어 있습니다.",
+    "destinationPending": "다음 목적지 읽는 중…",
+    "destinationFollowed": "퀘스트를 추적했습니다.",
+    "destinationFollowFailed": "추적 여부를 확인할 수 없습니다."
+  },
+  "BR": {
+    "destinationNext": "Próximo destino",
+    "destinationFollow": "Acompanhar",
+    "destinationNone": "Não há destinos restantes.",
+    "destinationChoice": "Escolha uma opção antes de continuar.",
+    "destinationBlocked": "Este destino está bloqueado no momento.",
+    "destinationPending": "Lendo o próximo destino…",
+    "destinationFollowed": "Missão acompanhada.",
+    "destinationFollowFailed": "Não foi possível confirmar o acompanhamento."
+  },
+  "ESMX": {
+    "destinationNext": "Siguiente destino",
+    "destinationFollow": "Seguir",
+    "destinationNone": "No quedan destinos.",
+    "destinationChoice": "Elige una opción antes de continuar.",
+    "destinationBlocked": "Este destino está bloqueado por ahora.",
+    "destinationPending": "Leyendo el siguiente destino…",
+    "destinationFollowed": "Misión seguida.",
+    "destinationFollowFailed": "No se pudo confirmar el seguimiento."
+  },
+  "CN": {
+    "destinationNext": "下一个目的地",
+    "destinationFollow": "追踪",
+    "destinationNone": "没有剩余目的地。",
+    "destinationChoice": "请先选择选项再继续。",
+    "destinationBlocked": "此目的地目前受阻。",
+    "destinationPending": "正在读取下一个目的地…",
+    "destinationFollowed": "已追踪任务。",
+    "destinationFollowFailed": "无法确认追踪结果。"
+  },
+  "AR": {
+    "destinationNext": "الوجهة التالية",
+    "destinationFollow": "تتبّع",
+    "destinationNone": "لا توجد وجهات متبقية.",
+    "destinationChoice": "اختر خيارًا قبل المتابعة.",
+    "destinationBlocked": "هذه الوجهة محظورة حاليًا.",
+    "destinationPending": "جارٍ قراءة الوجهة التالية…",
+    "destinationFollowed": "تم تتبّع المهمة.",
+    "destinationFollowFailed": "تعذر تأكيد التتبّع."
+  }
+}

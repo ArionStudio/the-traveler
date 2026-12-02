@@ -1,0 +1,37 @@
+{
+  "schemaVersion": 1,
+  "base": "/mnt/data/user/agent-state/the-traveler/native-ui-two-fixes66-linux-20261010-v1",
+  "inputSWFSHA256": "88d0a70f6e3a1550b1ee068d27bdd1518355b27bf85765cadec74573d579d249",
+  "sourceSHA256": "ab114ee1cadd829f53320b82ddd6dfa5fd0ccb35ea2d03a153c5ae21669783e6",
+  "candidateSHA256": "efdcbcf405a2dee529cd6799da587c1eaff64491c4f1f2ddd84cade9101c3011",
+  "changedMethods": [
+    "ndRefreshCurrent",
+    "wjFrame"
+  ],
+  "preservation": {
+    "assetsByteIdentical": 852,
+    "unchangedABCsByteIdentical": 7,
+    "unchangedBodiesEquivalent": 5751,
+    "unchangedBodiesByteIdentical": 5749,
+    "debugSourcePositionOperandChanges": 0,
+    "serializedTypeAliases": 3,
+    "addedMethods": 0,
+    "nativeRuntimeVerified": false
+  },
+  "structure": {
+    "schemaVersion": 1,
+    "valid": true,
+    "methodsChecked": 502,
+    "instructionsChecked": 49312,
+    "reachableInstructions": 49300,
+    "exceptionMethods": 3,
+    "exceptionHandlersSupported": true,
+    "exceptionEdgesConservative": true,
+    "typeVerification": false,
+    "nativeRuntimeVerified": false,
+    "failureCount": 0,
+    "failures": []
+  },
+  "nativeRuntimeVerified": false,
+  "validationRecovery": "Corrected textual assertion to match preserved strict inequality; no compilation replay"
+}

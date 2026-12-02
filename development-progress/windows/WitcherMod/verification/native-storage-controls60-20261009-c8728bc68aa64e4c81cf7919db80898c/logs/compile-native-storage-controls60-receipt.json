@@ -1,0 +1,10 @@
+{
+    "Name":  "compile-native-storage-controls60",
+    "Executable":  "C:\\WitcherMod\\verification\\g0-isolated\\toolkit\\bin\\x64_RedKit\\wcc_lite.exe",
+    "GameLaunchRequested":  false,
+    "ProcessId":  20048,
+    "StartedUtc":  "2026-10-09T17:28:05.4610478Z",
+    "Status":  "exited",
+    "ExitCode":  0,
+    "Arguments":  "compilescripts C:/WitcherMod/verification/g0-isolated/depot/scripts -patch=C:/WitcherMod/verification/native-storage-controls60-20261009-c8728bc68aa64e4c81cf7919db80898c/source -out=C:/WitcherMod/verification/native-storage-controls60-20261009-c8728bc68aa64e4c81cf7919db80898c/outputs/v1/ -agreetoterms -noninteractivecrash -uncookDir C:/WitcherMod/verification/g0-isolated/depot/ -workspaceDir C:/WitcherMod/verification/native-storage-controls60-20261009-c8728bc68aa64e4c81cf7919db80898c/workspace/"
+}

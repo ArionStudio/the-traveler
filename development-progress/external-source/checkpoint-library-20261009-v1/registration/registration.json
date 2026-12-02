@@ -1,0 +1,37 @@
+{
+  "schemaVersion": 1,
+  "sourceToken": "checkpoint-library-registration-v1",
+  "phase": "staged",
+  "group": "the_traveler_library",
+  "fields": 131,
+  "registryRecordsBound": 64,
+  "registryBanks": 2,
+  "discovery": {
+    "mode": "observed_directory_candidate",
+    "observationSHA256": "f51dfce9af4fa774e5d97d1f9789835dd105754b34fef4ecd7635b8fa7895364",
+    "completeListingDeclared": true,
+    "observedFiles": 76,
+    "matrixPath": "r4game/user_config_matrix/",
+    "nativeAutomaticXMLDiscoveryVerified": false,
+    "filelistsCreated": false
+  },
+  "files": [
+    {
+      "path": "bin/config/base/the_traveler_library.ini",
+      "sha256": "9e2d8ac58554f661c83206cd71eb6d66191c4eaba88cd29b9029ec69e3c9d65a",
+      "bytes": 2169
+    },
+    {
+      "path": "bin/config/r4game/user_config_matrix/pc/the_traveler_library.xml",
+      "sha256": "86d64419aeabca047d079d970680c83660045a3ab53b1feab7854a1d8c9c106f",
+      "bytes": 269
+    }
+  ],
+  "nativeSaveBytesWritten": false,
+  "originalSaveMembershipWritten": false,
+  "registryColdDurabilityVerified": false,
+  "nativeGroupRegistered": false,
+  "nativeEffectiveConfigRootVerified": false,
+  "profileFilesWritten": false,
+  "coldRestartRequired": true
+}

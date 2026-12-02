@@ -1,0 +1,231 @@
+{
+  "schemaVersion": 1,
+  "baseCompileSourceManifest": "/mnt/data/user/agent-state/the-traveler/checkpoint-integration-20261008-v15-persistence/compile-source-hashes.json",
+  "baseSourceCount": 21,
+  "candidateSourceCount": 26,
+  "all21ExistingSourcesUnchanged": true,
+  "dependencies": [
+    {
+      "path": "workspace/scripts/local/witcherplanner/planner_journal_catalogue.ws",
+      "sourcePath": "mod-development/native-ui-probe/source/planner_journal_catalogue.ws",
+      "sourceSHA256": "23efaa3237430a9e49809d234cdd6ef306085e3185921866eb249a2d34706dcd",
+      "expectedInstalledSHA256": "53b23bf3449f9d055bf27a981298735ca58bbd06896fb15500d44b7b6bf40f0f",
+      "candidateStagedSHA256": "53b23bf3449f9d055bf27a981298735ca58bbd06896fb15500d44b7b6bf40f0f",
+      "matchingInstalledReceipts": [
+        "/mnt/data/user/agent-state/the-traveler/windows-resume-20261008/clone-opaque-identity-deploy/receipt.json"
+      ]
+    },
+    {
+      "path": "workspace/scripts/local/witcherplanner/planner_journal_browser_owner.ws",
+      "sourcePath": "mod-development/native-ui-probe/source/planner_journal_browser_owner.ws",
+      "sourceSHA256": "5b4511dbf87db507121fca8a2ecadd59249f48907f48f4e6ac3e6fd8f6bbf9e8",
+      "expectedInstalledSHA256": "14f859b37ab0c084782713b73f8bf0e801647772fcee05500d7d2ee70acc94bb",
+      "candidateStagedSHA256": "14f859b37ab0c084782713b73f8bf0e801647772fcee05500d7d2ee70acc94bb",
+      "matchingInstalledReceipts": [
+        "/mnt/data/user/agent-state/the-traveler/windows-resume-20261008/clone-browser-v4-deploy/receipt.json"
+      ]
+    },
+    {
+      "path": "workspace/scripts/local/witcherplanner/planner_objective_details.ws",
+      "sourcePath": "mod-development/native-ui-probe/source/planner_objective_details.ws",
+      "sourceSHA256": "859e1601a0dae1662bcba626c5934c5a1522aca438fb8b8f20c3df771417b566",
+      "expectedInstalledSHA256": "3dc8bfa6b43ccab9cacd4b0451ddfa1c536d22e5d5599bc72c82aa62821ef8c5",
+      "candidateStagedSHA256": "3dc8bfa6b43ccab9cacd4b0451ddfa1c536d22e5d5599bc72c82aa62821ef8c5",
+      "matchingInstalledReceipts": [
+        "/mnt/data/user/agent-state/the-traveler/windows-resume-20261008/clone-browser-v4-deploy/receipt.json"
+      ]
+    },
+    {
+      "path": "workspace/scripts/local/witcherplanner/planner_manual_selection.ws",
+      "sourcePath": "mod-development/native-ui-probe/source/planner_manual_selection.ws",
+      "sourceSHA256": "fe9dafe0b84e60293ff4e90520b3b93f04bfacd2c3b5dba56203d933eeb5fc87",
+      "expectedInstalledSHA256": "e2687a8291cd75b89ee5910b4935e464a1238710aad20bb2f2018133d2053c06",
+      "candidateStagedSHA256": "e2687a8291cd75b89ee5910b4935e464a1238710aad20bb2f2018133d2053c06",
+      "matchingInstalledReceipts": [
+        "/mnt/data/user/agent-state/the-traveler/windows-resume-20261008/clone-selection-bridge-v3-deploy/receipt.json"
+      ]
+    },
+    {
+      "path": "workspace/scripts/local/witcherplanner/planner_manual_selection_bridge.ws",
+      "sourcePath": "mod-development/native-ui-probe/source/planner_manual_selection_bridge.ws",
+      "sourceSHA256": "66d436404771cdfa1853270d8d50901f7a59d8c24af92ab30ed6a4f33fcc4021",
+      "expectedInstalledSHA256": "0871ac2216ea5874ac8c2e7db0d4745906f93a9a7f6a71c84fa2573be9156e5b",
+      "candidateStagedSHA256": "0871ac2216ea5874ac8c2e7db0d4745906f93a9a7f6a71c84fa2573be9156e5b",
+      "matchingInstalledReceipts": [
+        "/mnt/data/user/agent-state/the-traveler/windows-resume-20261008/clone-selection-bridge-v3-deploy/receipt.json"
+      ]
+    },
+    {
+      "path": "workspace/scripts/local/witcherplanner/planner_checkpoint_state.ws",
+      "sourcePath": "mod-development/native-ui-probe/source/planner_checkpoint_state.ws",
+      "sourceSHA256": "ce5238137bdda6d657f6fb210ed25063e333ae778b8147c5d814ba852be81606",
+      "expectedInstalledSHA256": "8ef7cecbeab472ed49eaea6a984635cc594047a832f5924afd7dfee4dff58fd0",
+      "candidateStagedSHA256": "8ef7cecbeab472ed49eaea6a984635cc594047a832f5924afd7dfee4dff58fd0",
+      "matchingInstalledReceipts": [
+        "/mnt/data/user/agent-state/the-traveler/completion-20261008/deploy-v1/receipt.json"
+      ]
+    },
+    {
+      "path": "workspace/scripts/local/witcherplanner/planner_shared_preferences.ws",
+      "sourcePath": "mod-development/native-ui-probe/source/planner_shared_preferences.ws",
+      "sourceSHA256": "772ce056637cc8afb67557cbebbd336c19c54d8c09fb6b499e646854860a69ff",
+      "expectedInstalledSHA256": "001d84dbde2e95874b0bbf7f87dead91b8fef2858bef43b8f7125326028acce5",
+      "candidateStagedSHA256": "001d84dbde2e95874b0bbf7f87dead91b8fef2858bef43b8f7125326028acce5",
+      "matchingInstalledReceipts": [
+        "/mnt/data/user/agent-state/the-traveler/completion-20261008/deploy-v3/receipt.json"
+      ]
+    },
+    {
+      "path": "workspace/scripts/local/witcherplanner/planner_route_policy.ws",
+      "sourcePath": "mod-development/native-ui-probe/source/planner_route_policy.ws",
+      "sourceSHA256": "11f6cf6fc9ff3bbcd348ca0e0c9d26c7c10856ef8e9bbaf6cac528c0424728f8",
+      "expectedInstalledSHA256": "8ac2aef3a513bcf2d4166a7faaea016d30b459a7729f626c2b87a69f5d529b48",
+      "candidateStagedSHA256": "8ac2aef3a513bcf2d4166a7faaea016d30b459a7729f626c2b87a69f5d529b48",
+      "matchingInstalledReceipts": [
+        "/mnt/data/user/agent-state/the-traveler/completion-20261008/deploy-v1/receipt.json"
+      ]
+    },
+    {
+      "path": "workspace/scripts/local/witcherplanner/planner_objective_endpoints.ws",
+      "sourcePath": "mod-development/native-ui-probe/source/planner_objective_endpoints.ws",
+      "sourceSHA256": "6c394bb5e1dcd0d52b8b5cdb9f2ca057573da7cdd28f26a4f21346c28425f686",
+      "expectedInstalledSHA256": "e50688a6740cdeea05273139bdb775b26920f1706640b095549754ec2ae93b96",
+      "candidateStagedSHA256": "e50688a6740cdeea05273139bdb775b26920f1706640b095549754ec2ae93b96",
+      "matchingInstalledReceipts": [
+        "/mnt/data/user/agent-state/the-traveler/completion-20261008/deploy-v2/receipt.json"
+      ]
+    },
+    {
+      "path": "workspace/scripts/local/witcherplanner/planner_objective_endpoint_bridge.ws",
+      "sourcePath": "mod-development/native-ui-probe/source/planner_objective_endpoint_bridge.ws",
+      "sourceSHA256": "ebec1ed7abb64ee2cd8049d078f5186f981058d5893e14e5213f592f2b4e50cd",
+      "expectedInstalledSHA256": "bf0e836c6cbaa7b31b3bae7feb36a77360c94368aef39654b5e5f9c4bc3ff338",
+      "candidateStagedSHA256": "bf0e836c6cbaa7b31b3bae7feb36a77360c94368aef39654b5e5f9c4bc3ff338",
+      "matchingInstalledReceipts": [
+        "/mnt/data/user/agent-state/the-traveler/completion-20261008/deploy-v3/receipt.json"
+      ]
+    },
+    {
+      "path": "workspace/scripts/local/witcherplanner/planner_objective_follow.ws",
+      "sourcePath": "mod-development/native-ui-probe/source/planner_objective_follow.ws",
+      "sourceSHA256": "d57509249f42d7470a80be3769556e597d7e6ba8b9dee707aa89b7ee390cbf0a",
+      "expectedInstalledSHA256": "67c41f6f98fc4fc4a74f9bdacb6da76004d1d7d8d6ab9788425742fafac12d66",
+      "candidateStagedSHA256": "67c41f6f98fc4fc4a74f9bdacb6da76004d1d7d8d6ab9788425742fafac12d66",
+      "matchingInstalledReceipts": [
+        "/mnt/data/user/agent-state/the-traveler/completion-20261008/deploy-v4/receipt.json"
+      ]
+    },
+    {
+      "path": "workspace/scripts/local/witcherplanner/planner_run_preferences_bridge.ws",
+      "sourcePath": "mod-development/native-ui-probe/source/planner_run_preferences_bridge.ws",
+      "sourceSHA256": "d214b1157509ac2a4c541d325db1bd2ff91b5a1a163d21436db3e5695bc4c568",
+      "expectedInstalledSHA256": "6816046e4f51b79a25e8df08d176887e6f27806fd609fa515b37aa966f3dcc13",
+      "candidateStagedSHA256": "6816046e4f51b79a25e8df08d176887e6f27806fd609fa515b37aa966f3dcc13",
+      "matchingInstalledReceipts": [
+        "/mnt/data/user/agent-state/the-traveler/completion-20261008/deploy-v5/receipt.json"
+      ]
+    },
+    {
+      "path": "workspace/scripts/local/travelerprobes/traveler_manual_selection_probe.ws",
+      "sourcePath": "mod-development/verification/probes/traveler_manual_selection_probe.ws",
+      "sourceSHA256": "7e29317ca65f3a8bd7bd34a46730143b6b4872c0287ee2c05beba4ba3e1efc7a",
+      "expectedInstalledSHA256": "cac1b8cd1c55d4e702ee4fd5014454030d47dbb1a252a2d172538fcaa72060de",
+      "candidateStagedSHA256": "cac1b8cd1c55d4e702ee4fd5014454030d47dbb1a252a2d172538fcaa72060de",
+      "matchingInstalledReceipts": [
+        "/mnt/data/user/agent-state/the-traveler/windows-resume-20261008/clone-manual-phase-v1-deploy/receipt.json"
+      ]
+    },
+    {
+      "path": "workspace/scripts/local/travelerprobes/traveler_checkpoint_probe.ws",
+      "sourcePath": "mod-development/verification/probes/traveler_checkpoint_probe.ws",
+      "sourceSHA256": "d886c81ad6182fec7a24c10346e058adea17ea356ff4d841c80564288c23f46f",
+      "expectedInstalledSHA256": "56ffbf5d48956bde9049a8135640c8878e3a5afe093c2160e7fff4860dd7e62f",
+      "candidateStagedSHA256": "56ffbf5d48956bde9049a8135640c8878e3a5afe093c2160e7fff4860dd7e62f",
+      "matchingInstalledReceipts": [
+        "/mnt/data/user/agent-state/the-traveler/completion-20261008/deploy-v1/receipt.json"
+      ]
+    },
+    {
+      "path": "workspace/scripts/local/travelerprobes/traveler_route_policy_probe.ws",
+      "sourcePath": "mod-development/verification/probes/traveler_route_policy_probe.ws",
+      "sourceSHA256": "70fc10401ad3f6e91054aa48181020f9ac88b597586c80800008a40c7afd3461",
+      "expectedInstalledSHA256": "166d67d0927fd1add82b93800c016586ffa26d2c58730f6e30408d64c41657c3",
+      "candidateStagedSHA256": "166d67d0927fd1add82b93800c016586ffa26d2c58730f6e30408d64c41657c3",
+      "matchingInstalledReceipts": [
+        "/mnt/data/user/agent-state/the-traveler/completion-20261008/deploy-v1/receipt.json"
+      ]
+    },
+    {
+      "path": "workspace/scripts/local/travelerprobes/traveler_objective_endpoints_probe.ws",
+      "sourcePath": "mod-development/verification/probes/traveler_objective_endpoints_probe.ws",
+      "sourceSHA256": "764b5d9750e313ea0c9715dc88989876b82b8d96d9fc26210160973908b11b15",
+      "expectedInstalledSHA256": "03c4432636e2a99600686c5c8a0e863e8b1d39d7533ece49a87461b6e44ac078",
+      "candidateStagedSHA256": "03c4432636e2a99600686c5c8a0e863e8b1d39d7533ece49a87461b6e44ac078",
+      "matchingInstalledReceipts": [
+        "/mnt/data/user/agent-state/the-traveler/completion-20261008/deploy-v2/receipt.json"
+      ]
+    },
+    {
+      "path": "workspace/scripts/local/travelerprobes/traveler_selected_endpoint_probe.ws",
+      "sourcePath": "mod-development/verification/probes/traveler_selected_endpoint_probe.ws",
+      "sourceSHA256": "69cc1c990660651d8c6c670556cd9731e71c2634a5cdae80455edccc9306f71d",
+      "expectedInstalledSHA256": "e28349ed7fccbcd2d02344838ebea8b3bcb0b6f34e896743ec1e19202912f3be",
+      "candidateStagedSHA256": "e28349ed7fccbcd2d02344838ebea8b3bcb0b6f34e896743ec1e19202912f3be",
+      "matchingInstalledReceipts": [
+        "/mnt/data/user/agent-state/the-traveler/completion-20261008/deploy-v3/receipt.json"
+      ]
+    },
+    {
+      "path": "workspace/scripts/local/travelerprobes/traveler_objective_follow_probe.ws",
+      "sourcePath": "mod-development/verification/probes/traveler_objective_follow_probe.ws",
+      "sourceSHA256": "a6b893a417c76f6e338e77e6a9e4e96596af9f0b911b43e7f333aebd87a79446",
+      "expectedInstalledSHA256": "b32347f575f776b317154ae4c4ac0fc09892aed59fe99a411c297cfd0376b52f",
+      "candidateStagedSHA256": "b32347f575f776b317154ae4c4ac0fc09892aed59fe99a411c297cfd0376b52f",
+      "matchingInstalledReceipts": [
+        "/mnt/data/user/agent-state/the-traveler/completion-20261008/deploy-v4/receipt.json"
+      ]
+    },
+    {
+      "path": "workspace/scripts/local/travelerprobes/traveler_test_session.ws",
+      "sourcePath": "mod-development/verification/desktop-runner/traveler_test_session.ws",
+      "sourceSHA256": "d350e8d96b1cdaa6e1227142e2d864864bb376c370b7ef57a7e2db91c0ab7b44",
+      "expectedInstalledSHA256": "3d1961b984474cc160da89467cfce501e07e04fcc8c7fbec0386aaa669336a43",
+      "candidateStagedSHA256": "3d1961b984474cc160da89467cfce501e07e04fcc8c7fbec0386aaa669336a43",
+      "matchingInstalledReceipts": [
+        "/mnt/data/user/agent-state/the-traveler/windows-resume-20261008/clone-protected-close-v3-deploy/receipt.json"
+      ]
+    },
+    {
+      "path": "workspace/scripts/local/travelerprobes/traveler_test_map_lifecycle.ws",
+      "sourcePath": "mod-development/verification/desktop-runner/traveler_test_map_lifecycle.ws",
+      "sourceSHA256": "372c9d860835493c0987cb3cf6b0b74e4589d3488d0354d9ef966bbfcc1e4a15",
+      "expectedInstalledSHA256": "94ba7bec77b8a9d86122cb55f9da7498402d798c5cca4137f007b0635d0fec8f",
+      "candidateStagedSHA256": "94ba7bec77b8a9d86122cb55f9da7498402d798c5cca4137f007b0635d0fec8f",
+      "matchingInstalledReceipts": [
+        "/mnt/data/user/agent-state/the-traveler/windows-resume-20261008/clone-manual-ui-v3-deploy/receipt.json"
+      ]
+    },
+    {
+      "path": "workspace/scripts/local/travelerprobes/traveler_isolated_persistence.ws",
+      "sourcePath": "mod-development/verification/desktop-runner/traveler_isolated_persistence.ws",
+      "sourceSHA256": "af9ee1bd23fe418452cc57277683d2a0e3bf0521db0a8e19f131260d53d7937f",
+      "expectedInstalledSHA256": "5ae203b779532d5634fb86758b5b4f07a61abea1449db899f9681544cd7ddc8e",
+      "candidateStagedSHA256": "5ae203b779532d5634fb86758b5b4f07a61abea1449db899f9681544cd7ddc8e",
+      "matchingInstalledReceipts": [
+        "/mnt/data/user/agent-state/the-traveler/completion-20261008/deploy-v5/receipt.json"
+      ]
+    }
+  ],
+  "omitted": [
+    {
+      "path": "mod-development/native-ui-probe/source/planner_quest_recommendation.ws",
+      "sha256": "c6779f7dbea6c9fe4ad54ccbc9fd4d91d8092ec81dacea1a947fae8b3ee961f2",
+      "reason": "Standalone parent-quest-level diagnostic reader/probe; unreferenced by this native-tab/deferral UI package"
+    },
+    {
+      "path": "mod-development/verification/probes/traveler_quest_recommendation_probe.ws",
+      "sha256": "70ffb7bcce190c0c86d6b7669bcaf4658d062cb128e47490ac6f02095f167656",
+      "reason": "Standalone parent-quest-level diagnostic reader/probe; unreferenced by this native-tab/deferral UI package"
+    }
+  ]
+}

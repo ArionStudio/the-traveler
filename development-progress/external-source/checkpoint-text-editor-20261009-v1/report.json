@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "defect": "Virtual keyboard returned no dialog in REDkit; state exit targeted state rather than parent",
+  "nativeRuntimeVerified": false,
+  "originalProjectsWritten": false,
+  "personalSavesWritten": false,
+  "nativeScriptCount": 49,
+  "nativeCompileExitCode": 0,
+  "nativeScriptErrors": 0,
+  "localModalCases": 12,
+  "checkpointUICases": 15,
+  "checkpointPipelineCases": 3,
+  "libraryUICases": 16,
+  "libraryPipelineCases": 1,
+  "mapCandidate": "/tmp/witcher-audit/text-editor-v2/map/panel_worldmap.candidate.swf",
+  "menuCandidate": "/tmp/witcher-audit/text-editor-v1/menu/panel_ingamemenu.candidate.swf",
+  "installReceipts": [
+    "/mnt/data/user/agent-state/the-traveler/checkpoint-text-editor-20261009-v1/deployment/receipt.json",
+    "/mnt/data/user/agent-state/the-traveler/checkpoint-text-editor-20261009-v1/complete-deployment/receipt.json"
+  ],
+  "deploymentInterruption": "First deployment stopped safely when owned welcome process started before final menu write. Welcome was normally closed; missing menu and updated map installed in a new receipt.",
+  "acceptancePending": [
+    "native physical typing",
+    "reserved letters remain text",
+    "metadata apply and native save/load",
+    "library edit and cold settings persistence"
+  ],
+  "finalDeploymentComplete": true,
+  "nativeAssetPreservation": {
+    "map": {
+      "nativeAssetTagsByteIdentical": 852,
+      "unchangedABCTagsByteIdentical": 5,
+      "unchangedNamedBodiesEquivalent": 5600,
+      "exactSerializedTypeNameAliasOperandChanges": 3,
+      "debugSourcePositionOperandChanges": 650,
+      "unchangedNamedBodiesByteIdentical": 5424,
+      "changedNamedBodies": [
+        "MapMenu/iinit",
+        "MapMenu/coClose",
+        "MapMenu/coQueue",
+        "MapMenu/handleInput"
+      ],
+      "addedNamedBodyCount": 12,
+      "nativeRuntimeVerified": false
+    },
+    "menu": {
+      "nativeAssetTagsByteIdentical": 1003,
+      "unownedNativeBodiesByteIdentical": 4525,
+      "unownedNativeBodiesMethodReferencesEquivalent": 4525,
+      "structuralGate": {
+        "schemaVersion": 1,
+        "valid": true,
+        "methodsChecked": 179,
+        "instructionsChecked": 13421,
+        "reachableInstructions": 13415,
+        "exceptionMethods": 2,
+        "exceptionHandlersSupported": true,
+        "exceptionEdgesConservative": true,
+        "typeVerification": false,
+        "nativeRuntimeVerified": false,
+        "failureCount": 0,
+        "failures": []
+      }
+    }
+  },
+  "keyboardSource": "mod-development/native-ui-probe/source/PlannerTextEditor.as.inc",
+  "currentTestProcess": {
+    "pid": 28360,
+    "startedUtc": "2026-10-09T05:40:42.3785525Z",
+    "fixtureLoaded": true,
+    "sessionDirectory": "/mnt/data/user/agent-state/the-traveler/completion-20261008/cold-session-5e581e7e7b4345c6ba7a55c1565cfabc"
+  }
+}

@@ -1,0 +1,76 @@
+{
+  "kind": "native-route-display-isolated-build-v1",
+  "atUtc": "2026-10-07T14:06:12.325651+00:00",
+  "source": "mod-development/native-ui-probe/source/PlannerRouteDisplayProbe.as.inc",
+  "fragmentSHA256": "e9b218c8c0119d6ecf88a0f6e2a06f127947b2525a50f8d29532ece528cc3a5a",
+  "baseline": "Live v23 UI preserved",
+  "existingPlannerMethodsUnchanged": 35,
+  "offlineDisplayChecksPassed": 16,
+  "as3Compile": {
+    "exitCode": 0,
+    "command": [
+      "java",
+      "-jar",
+      "/tmp/witcher-audit/ffdec/ffdec-cli.jar",
+      "-onerror",
+      "abort",
+      "-importScript",
+      "/tmp/witcher-audit/planner-details-v10/backup/panel_worldmap.swf",
+      "/tmp/witcher-audit/traveler-route-display-v1/panel_worldmap.swf",
+      "/tmp/witcher-audit/traveler-route-display-v1/scripts"
+    ],
+    "sha256": "2fbc581d0d617fbfd1c87811f03364fd3dc038f7680d9e3f3ef77a50e069eef1",
+    "bytes": 5149776
+  },
+  "officialResourceImport": {
+    "Name": "import-traveler-route-display-v1",
+    "ProcessId": 3452,
+    "Executable": "C:\\WitcherMod\\verification\\g0-isolated\\toolkit\\bin\\x64_RedKit\\wcc_lite.exe",
+    "Arguments": "import -depot=local -file=C:/WitcherMod/verification/native-map-slice-v1/source/panel_worldmap-route-display-v1.swf -out=C:/WitcherMod/verification/native-map-slice-v1/outputs/panel_worldmap-route-display-v1.redswf -agreetoterms -noninteractivecrash -uncookDir C:/WitcherMod/verification/g0-isolated/depot/ -workspaceDir C:/WitcherMod/verification/native-map-slice-v1/workspace/",
+    "StartedUtc": "2026-10-07T14:04:17.3818595Z",
+    "EndedUtc": "2026-10-07T14:04:29.3747021Z",
+    "Status": "exited",
+    "ExitCode": 0,
+    "GameLaunchRequested": false
+  },
+  "assetEvidence": {
+    "frameHeaderUnchanged": true,
+    "tagCount": 854,
+    "changedTags": [
+      {
+        "index": 850,
+        "tag": 82
+      }
+    ],
+    "nonCodeAssetsUnchanged": true,
+    "cookedDoABCMatchesModifiedSource": true,
+    "sha256": {
+      "original": "3689b030362e874a85c28805f6c898b4f908c03911dd024428687fc18d603df1",
+      "modified": "2fbc581d0d617fbfd1c87811f03364fd3dc038f7680d9e3f3ef77a50e069eef1",
+      "cookedGfx": "20fa8917877c3b28982833af172c5e8dea9331b23404afd2d9352f5da4fc36e5"
+    },
+    "nativeRenderingVerified": false,
+    "claimLimit": "Binary asset and bytecode preservation only. Runtime layout/input remain untested."
+  },
+  "composition": {
+    "baselineSha256": "b617a0ac32142066cf146f52e2a6beeaf9fcb983736733da3d0f70eccc1da356",
+    "fragmentSha256": "e9b218c8c0119d6ecf88a0f6e2a06f127947b2525a50f8d29532ece528cc3a5a",
+    "candidateSha256": "a2334c31301d4c550e703eab65c4c3bbd0ffad40ee96b1bf8346e4743eb8782e",
+    "seams": 4,
+    "liveFilesChanged": false,
+    "nativeRuntimeVerified": false
+  },
+  "privateEvidence": "/home/user/.local/state/the-traveler/native-route-proof-20261007/route-display-v1",
+  "liveProjectChanged": false,
+  "installed": false,
+  "nativeRenderingVerified": false,
+  "groundRoutingVerified": false,
+  "nativeFixtureAvailable": "Source component proven, live lookup/world point transform not yet verified",
+  "nextNativeBoundary": "Explicit read-only native authored-path extraction first. Only after native XYZ/map-key provenance is captured, exercise isolated owned display layer with a compiled private driver. This fragment has no driver or automatic route.",
+  "scopeLimits": [
+    "No arbitrary endpoint or connected ground route solver implemented.",
+    "No minimap adapter ownership/ID allocation verified.",
+    "No player navigation, native quest tracking, discovery or save writes.",
+    "Offline graphics calls and asset preservation do not certify native timeline or mask rendering."
+  ]
+}

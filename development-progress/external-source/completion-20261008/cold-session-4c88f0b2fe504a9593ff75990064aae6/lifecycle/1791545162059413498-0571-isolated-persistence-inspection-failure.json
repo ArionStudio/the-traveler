@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "sourceToken": "isolated-persistence-v1",
+  "scriptSHA256": "5e5f6a7f7ab1bf6183329de2201d0f2f4251280da826c5dbb79559230ad7c12c",
+  "exitCode": 1,
+  "stdout": "",
+  "stderr": "The term 'RelaunchOverlays' is not recognized as the name of a cmdlet, function, script file, or operable program. Check the spelling of the name, or if a path was included, verify that the path is correct and try again.\r\n",
+  "stdoutObservedBytes": 0,
+  "stderrObservedBytes": 222,
+  "error": "Read-only persistence inspection failed/bounded output exceeded",
+  "completeOutputClaimed": false
+}

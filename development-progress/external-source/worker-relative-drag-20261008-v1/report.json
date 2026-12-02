@@ -1,0 +1,101 @@
+{
+  "schemaVersion": 1,
+  "createdUtc": "2026-10-08T04:29:04.356102+00:00",
+  "scope": "verification-only relative-drag experiment",
+  "files": [
+    {
+      "source": "/home/user/projects/private/the-traveler/mod-development/verification/desktop-runner/worker.ps1",
+      "privateCopy": "/mnt/data/user/agent-state/the-traveler/worker-relative-drag-20261008-v1/worker.ps1",
+      "sha256": "4505e2d71ae89f6660189d5c375cf82e3a4bebcd8a52da850cbcab5d5e728994"
+    },
+    {
+      "source": "/home/user/projects/private/the-traveler/mod-development/verification/desktop-runner/test_worker_input.py",
+      "privateCopy": "/mnt/data/user/agent-state/the-traveler/worker-relative-drag-20261008-v1/test_worker_input.py",
+      "sha256": "850966e0bc57cad654827230905fe6315ae9c0993190f9c494b1fcaeb2223f24"
+    },
+    {
+      "source": "/home/user/projects/private/the-traveler/mod-development/verification/desktop-runner/test_worker_relative.py",
+      "privateCopy": "/mnt/data/user/agent-state/the-traveler/worker-relative-drag-20261008-v1/test_worker_relative.py",
+      "sha256": "5ad5a8f25c126456e9ac74336a9428ab4b3a3c69b069bfd37d6d4737c7261d95"
+    },
+    {
+      "source": "/tmp/traveler-relative-drag-v1/compile-candidate.ps1",
+      "privateCopy": "/mnt/data/user/agent-state/the-traveler/worker-relative-drag-20261008-v1/compile-candidate.ps1",
+      "sha256": "2f3d073381eb401033786de07748bc37226e4572039943e31445d457811f029f"
+    }
+  ],
+  "tests": {
+    "actualInputSourceCases": 50,
+    "relativeCases": 20,
+    "relativeMutationControls": 2,
+    "allDesktopCases": 284,
+    "passed": true
+  },
+  "originalDragByteUnchanged": true,
+  "relativeProtocol": {
+    "action": "dragRelative",
+    "fields": [
+      "dx",
+      "dy",
+      "durationMs",
+      "steps"
+    ],
+    "totalManhattanPacketUnits": 256,
+    "maxStepManhattanPacketUnits": 32,
+    "steps": [
+      2,
+      32
+    ],
+    "durationMs": [
+      100,
+      2000
+    ],
+    "initialAbsoluteWarp": false,
+    "settingsChanges": false
+  },
+  "cursorGuard": {
+    "maxObservations": 66,
+    "movingAxisOwnedReachMargin": 129,
+    "stationaryAxisOwnedReachMargin": 1,
+    "maxDuringWaitDrift": 1,
+    "units": "relative OS packet units; measured DPI-aware and physical cursor positions separately",
+    "boundIsExperimentLimitNotOSFactor": true
+  },
+  "nativePowerShellOrCSharpCompiled": true,
+  "nativeInputInjected": false,
+  "windowsOperationsByThisAgent": false,
+  "mapEffectVerified": false,
+  "independentReview": {
+    "reviewer": "preview_context",
+    "sourceSHA256": "4505e2d71ae89f6660189d5c375cf82e3a4bebcd8a52da850cbcab5d5e728994",
+    "actualInputCasesPassed": 50,
+    "concreteBlocker": false,
+    "scope": "source guard/release/no-warp/packet bounds; native effect still pending"
+  },
+  "nativeGateRecipe": "/mnt/data/user/agent-state/the-traveler/worker-relative-drag-20261008-v1/compile-candidate.ps1",
+  "nativeCompilation": {
+    "receipt": "/mnt/data/user/agent-state/the-traveler/windows-resume-20261008/worker-relative-native-compile.json",
+    "sha256": "adbba650f1774aed21b5b18f0e92e5b52286f8b70fd301d81917f8a3693fb138",
+    "details": {
+      "originalDragChanged": false,
+      "finiteIntegerBoundaryVerified": true,
+      "win32CallsPerformed": false,
+      "powerShellParsed": true,
+      "relativeExecutorMockVerified": true,
+      "inputInjected": false,
+      "nativeCSharpCompiled": true,
+      "sourceSHA256": "4505e2d71ae89f6660189d5c375cf82e3a4bebcd8a52da850cbcab5d5e728994",
+      "workerLoopExecuted": false,
+      "cursorDtoSerialized": true
+    }
+  },
+  "scopeLimits": [
+    "Relative packet units are not screen pixels or map distances.",
+    "Four reach-envelope corners do not prove exhaustive interior occlusion coverage.",
+    "Native renderer and map effect remain unverified."
+  ],
+  "documentation": {
+    "path": "/home/user/projects/private/the-traveler/mod-development/verification/desktop-runner/README.md",
+    "sha256": "c4898f75934aa765993eb4e03dc729227f9fcf42101f843537324e7976b17079"
+  }
+}

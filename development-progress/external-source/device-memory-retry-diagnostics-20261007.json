@@ -1,0 +1,19 @@
+{
+  "status": "queued_retry",
+  "error": "devicectl: 'NoneType' object is not subscriptable",
+  "request": {
+    "device": "work",
+    "kind": "preference",
+    "subject": "the-traveler:diagnostics-from-first-runtime-trial",
+    "text": "For The Traveler REDkit development in this thread, include bounded useful diagnostics with new functionality from the first native trial, to avoid a second user runtime cycle just to install diagnostics. User controls Windows GUI.",
+    "value": {
+      "project": "the-traveler",
+      "scope": "current thread native REDkit development",
+      "includeFromFirstTrial": true,
+      "boundedLogging": true
+    },
+    "source": "Explicit user instruction 2026-10-07",
+    "tool": "native-redkit-verification",
+    "author": "codex:/root"
+  }
+}

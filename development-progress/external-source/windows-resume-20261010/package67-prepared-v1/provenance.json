@@ -1,0 +1,19 @@
+{
+  "compileReceipt": "/mnt/data/user/agent-state/the-traveler/windows-resume-20261010/compile67-v2/logs/compile-combined67-receipt.json",
+  "compileSHA256": "a32e3aaaaf0d69f8cf53e6a6a115bf3da1a50d4891f0efd3b3bf596902cf993a",
+  "officialImports": [
+    {
+      "path": "/mnt/data/user/agent-state/the-traveler/windows-resume-20261010/import66-intel-map-two-fixes/worldmap/native-import-evidence.json",
+      "sha256": "baf1d750aa742d69babd5732d78db14e46d350f0cc780a9606734d16a01e25ae"
+    },
+    {
+      "path": "/mnt/data/user/agent-state/the-traveler/windows-resume-20261010/import66-intel/ingamemenu/native-import-evidence.json",
+      "sha256": "993b7ac9132390e11c267d2472165ed015bb2a5d6fbe0ed153adbdac0e0bcf63"
+    }
+  ],
+  "expectedUnchanged65Sources": true,
+  "compiled": true,
+  "nativeRuntimeVerified": false,
+  "files": 3,
+  "manifestSHA256": "6c4555b63d2544218437ec22e469e8524c8938b49540ce2241a8227a9a796276"
+}

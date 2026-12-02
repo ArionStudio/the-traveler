@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "id": "e4f2261b32b047bebe3e57a9c3ae7116",
+  "scope": "verification-clone-only",
+  "cloneRoot": "C:/WitcherMod/verification/desktop-runner-v1/project/traveler_automation",
+  "notAfterUtc": "2026-10-09T22:00:00+00:00",
+  "startedUtc": "2026-10-09T14:53:21.124658+00:00",
+  "phase": "complete",
+  "complete": true,
+  "outcomeUncertain": false,
+  "editorAbsentVerified": true,
+  "files": [
+    {
+      "source": "/tmp/witcher-audit/branch-plans58-snapshot-native-20261009-v1/source/traveler_checkpoint_snapshot.ws",
+      "path": "workspace/scripts/local/travelerprobes/traveler_checkpoint_snapshot.ws",
+      "sourceSHA256": "644caedb152cbeb35242995dbec9369f691228cf19bc7bc6164e05ec9ca7cca9",
+      "expectedBeforeSHA256": null,
+      "expectNew": true,
+      "utf8BOM": true,
+      "installedSHA256": "644caedb152cbeb35242995dbec9369f691228cf19bc7bc6164e05ec9ca7cca9",
+      "destination": "C:/WitcherMod/verification/desktop-runner-v1/project/traveler_automation/workspace/scripts/local/travelerprobes/traveler_checkpoint_snapshot.ws",
+      "beforeSHA256": null,
+      "temporary": "C:/WitcherMod/verification/desktop-runner-v1/project/traveler_automation/workspace/scripts/local/travelerprobes/traveler_checkpoint_snapshot.ws.traveler-deploy-e4f2261b32b047bebe3e57a9c3ae7116.tmp",
+      "backup": null,
+      "state": "verified",
+      "payloadBytes": 7910,
+      "beforeBytes": null
+    }
+  ],
+  "finishedUtc": "2026-10-09T14:53:27.764477+00:00"
+}

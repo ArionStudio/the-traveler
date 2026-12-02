@@ -1,0 +1,11 @@
+[
+  "java",
+  "-jar",
+  "/tmp/witcher-audit/ffdec/ffdec-cli.jar",
+  "-onerror",
+  "abort",
+  "-export",
+  "script",
+  "/tmp/witcher-audit/onboarding-avm2-v4/readback",
+  "/tmp/witcher-audit/onboarding-avm2-v4/panel_ingamemenu.candidate.swf"
+]

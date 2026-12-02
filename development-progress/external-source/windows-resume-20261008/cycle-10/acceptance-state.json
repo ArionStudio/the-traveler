@@ -1,0 +1,187 @@
+{
+  "schemaVersion": 1,
+  "nextIndex": 5,
+  "steps": [
+    {
+      "index": 0,
+      "name": "planner_list",
+      "state": "visual_pending",
+      "identity": {
+        "pid": 25888,
+        "startedUtc": "2026-10-08T02:27:32.7411986Z",
+        "hwnd": 531084
+      },
+      "proofId": "24aaa32028874daa813a9cf08deff0f5",
+      "inputIds": [
+        "51ff8390d9d849a2869f8f6b2d3e879d"
+      ],
+      "native": {
+        "owner": "journal-browser:1",
+        "generation": 2,
+        "seed": "open:2",
+        "request": 5,
+        "rowCount": 8,
+        "nativeDrawCommandsIssued": true
+      },
+      "capture": {
+        "file": "/mnt/data/user/agent-state/the-traveler/windows-resume-20261008/cycle-10/1e7a735ae6ae4772b37017e262a8f88a.png",
+        "captureMode": "visible-screen-region",
+        "targetPixelsVerified": false,
+        "visualStateVerified": false,
+        "visualPending": true
+      },
+      "captureSHA256": "87802e17fb44353b8d49a518f5aa760ba1976e2e9d597f8dfe19df30dd3235db",
+      "expectedVisualState": "planner_list",
+      "finishedUtc": "2026-10-08T02:42:06.236174Z",
+      "smokeVerified": false
+    },
+    {
+      "index": 1,
+      "name": "planner_details",
+      "state": "visual_pending",
+      "identity": {
+        "pid": 25888,
+        "startedUtc": "2026-10-08T02:27:32.7411986Z",
+        "hwnd": 531084
+      },
+      "proofId": "9a25a30ad5a149aa9d5f21d233219e82",
+      "inputIds": [
+        "e5fe72b28b4143ac8cafa66152ca29b5"
+      ],
+      "native": {
+        "owner": "journal-browser:1",
+        "generation": 2,
+        "request": 7,
+        "nativeDetailsAccepted": true,
+        "nativeFocusAcknowledged": false
+      },
+      "capture": {
+        "file": "/mnt/data/user/agent-state/the-traveler/windows-resume-20261008/cycle-10/4960c11d9e2f4afa927637b41a1718aa.png",
+        "captureMode": "visible-screen-region",
+        "targetPixelsVerified": false,
+        "visualStateVerified": false,
+        "visualPending": true
+      },
+      "captureSHA256": "4d95cfd127de19d3ec703a311efa7a29b645919035713dfc2b1273940fe82723",
+      "expectedVisualState": "planner_details",
+      "finishedUtc": "2026-10-08T02:42:39.768465Z",
+      "smokeVerified": false
+    },
+    {
+      "index": 2,
+      "name": "planner_return",
+      "state": "visual_pending",
+      "identity": {
+        "pid": 25888,
+        "startedUtc": "2026-10-08T02:27:32.7411986Z",
+        "hwnd": 531084
+      },
+      "proofId": "7d8db467bd394d69af9efaf977468c76",
+      "inputIds": [
+        "7feb61489908466c9153457f3a169880"
+      ],
+      "native": {
+        "nativeStateUnproven": true
+      },
+      "capture": {
+        "file": "/mnt/data/user/agent-state/the-traveler/windows-resume-20261008/cycle-10/e4dc982130d54eaab661b4a5dd717263.png",
+        "captureMode": "visible-screen-region",
+        "targetPixelsVerified": false,
+        "visualStateVerified": false,
+        "visualPending": true
+      },
+      "captureSHA256": "b830572d008389e57990b771e0285d8255918ba23ed2906b4fdb35a839bb0adf",
+      "expectedVisualState": "planner_list",
+      "finishedUtc": "2026-10-08T02:43:07.658375Z",
+      "smokeVerified": false
+    },
+    {
+      "index": 3,
+      "name": "planner_close",
+      "state": "visual_pending",
+      "identity": {
+        "pid": 25888,
+        "startedUtc": "2026-10-08T02:27:32.7411986Z",
+        "hwnd": 531084
+      },
+      "proofId": "3ebc5aac59634593a03350e1b8515b94",
+      "inputIds": [
+        "951d63d6a1d54975a1c3ca92c7332f8e"
+      ],
+      "native": {
+        "owner": "journal-browser:1",
+        "generation": 2,
+        "seed": "open:2",
+        "nativeOwnerClosed": true
+      },
+      "capture": {
+        "file": "/mnt/data/user/agent-state/the-traveler/windows-resume-20261008/cycle-10/f39657a5ffa4467993daf40ecf742e07.png",
+        "captureMode": "visible-screen-region",
+        "targetPixelsVerified": false,
+        "visualStateVerified": false,
+        "visualPending": true
+      },
+      "captureSHA256": "9d08bb5f23a6053b1f24e12f4b9c4e9c60e968d4ea6d579d3f56e2bdfa74fd4d",
+      "expectedVisualState": "map",
+      "finishedUtc": "2026-10-08T02:43:28.327549Z",
+      "smokeVerified": false
+    },
+    {
+      "index": 4,
+      "name": "map_close",
+      "state": "visual_pending",
+      "identity": {
+        "pid": 25888,
+        "startedUtc": "2026-10-08T02:27:32.7411986Z",
+        "hwnd": 531084
+      },
+      "proofId": "f281351209034d8da05057de685257d2",
+      "inputIds": [
+        "8d392381bd604febaabf47e00eb0e43e"
+      ],
+      "native": {
+        "nativeStateUnproven": true
+      },
+      "capture": {
+        "file": "/mnt/data/user/agent-state/the-traveler/windows-resume-20261008/cycle-10/6357e90761644d779c0b3adf1738c149.png",
+        "captureMode": "visible-screen-region",
+        "targetPixelsVerified": false,
+        "visualStateVerified": false,
+        "visualPending": true
+      },
+      "captureSHA256": "5223dd5c4a149073d7a2a88999774606175fb3a1b65ada231f24a3db346d17da",
+      "expectedVisualState": "gameplay",
+      "finishedUtc": "2026-10-08T02:43:48.607074Z",
+      "smokeVerified": false
+    },
+    {
+      "index": 5,
+      "name": "map_open",
+      "state": "failed_or_unknown",
+      "identity": {
+        "pid": 25888,
+        "startedUtc": "2026-10-08T02:27:32.7411986Z",
+        "hwnd": 531084
+      },
+      "proofId": "69013839710f4c8a9a9c7fd551700726",
+      "inputIds": [
+        "38efa94ef1c24ae2bad64716c264283d"
+      ],
+      "error": "Request outcome unknown; recover ID d4e154f203764616a0220b6fdc8e682b",
+      "smokeVerified": false
+    }
+  ],
+  "journal": null,
+  "identity": {
+    "pid": 25888,
+    "startedUtc": "2026-10-08T02:27:32.7411986Z",
+    "hwnd": 531084
+  },
+  "logCursor": {
+    "generation": 0,
+    "offset": 7371235,
+    "head": "83fb5fe0d4d957fb1ac0023c064d2676cf682f3afc5e6497bae125e748091f3b",
+    "head_length": 128,
+    "partial": ""
+  }
+}

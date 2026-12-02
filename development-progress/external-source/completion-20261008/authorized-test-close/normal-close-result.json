@@ -1,0 +1,14 @@
+{
+  "userAuthorizedNormalClose": true,
+  "pid": 25656,
+  "startedUtc": "2026-10-08T11:34:26.2066100Z",
+  "closeRequestId": "499d4d69adaf483181c2b9e86b244342",
+  "normalCloseRequested": true,
+  "forcedTermination": false,
+  "observedEditorAbsentBeforeDeployment": true,
+  "deploymentEvidence": "/mnt/data/user/agent-state/the-traveler/completion-20261008/deploy-v8/receipt.json",
+  "currentSaveBaseline": "/mnt/data/user/agent-state/the-traveler/completion-20261008/current-personal-save-snapshot/save-snapshot-before-launch.json",
+  "historicalBaselineUnchanged": false,
+  "historicalDifferencesEvidence": "/mnt/data/user/agent-state/the-traveler/windows-resume-20261008/post-manual-test-close-20261008-save-integrity.json",
+  "oldFilesRestored": false
+}

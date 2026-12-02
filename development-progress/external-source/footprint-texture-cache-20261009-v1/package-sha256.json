@@ -1,0 +1,90 @@
+{
+  "README.md": {
+    "bytes": 4594,
+    "sha256": "1a6aa1b2b730da4f14f515b9380bc8eece790674a2fff1d846b350f4cd8685bd"
+  },
+  "TextureCacheReader.cs": {
+    "bytes": 10723,
+    "sha256": "548ba27251996e16cc3fcebc2830699e4b0d3e9470e19350c0589b497cf34715"
+  },
+  "decode.py": {
+    "bytes": 6875,
+    "sha256": "c1c411dba3479dce6cb7b7d9a9c045059cfcff897215348e99a6ec69db923493"
+  },
+  "inputs/human_footprint_shoe_left_mud.xbm": {
+    "bytes": 1354,
+    "sha256": "076216c080207732f8cdfe3e1d62bc9f1e66eed01ab0b9665601684f08ad283f"
+  },
+  "inputs/human_footprint_shoe_right_mud.xbm": {
+    "bytes": 1354,
+    "sha256": "0d9417893a6bd63e475a108aee599d127bae5abae43505078e490bca76200e29"
+  },
+  "native-uncook-observation.json": {
+    "bytes": 1905,
+    "sha256": "2cbd49b28177fbf88f27b49b63e000045845b5e2c6aad134f5c1e381c725d5b1"
+  },
+  "plan.json": {
+    "bytes": 2117,
+    "sha256": "a31a4ea3f20b37d6d2e327546efee25fccebda1aae71b399c1374868a431e4ed"
+  },
+  "preparation-tests.stdout": {
+    "bytes": 100,
+    "sha256": "d4fb571a1fbb8b07c07b4303d1a4226c4e64f2ce4f9fea0fc2f26c7e440e6ca2"
+  },
+  "prepare.py": {
+    "bytes": 11077,
+    "sha256": "4eb12a2c400bccc346e4aa1b170920b5a35c31c0e739eba6b1e3daebcad7a940"
+  },
+  "primary/CR2WReaderExtensions.cs": {
+    "bytes": 2202,
+    "sha256": "4c0e406d305a2eb49adae5c186eadd276502a9ed3b8b0560f6b73ceca964cc4f"
+  },
+  "primary/CommonImageTools.cs": {
+    "bytes": 2800,
+    "sha256": "cec86b622109d806cd4a2832e798b62796d394450cfce816692699fa448778df"
+  },
+  "primary/TextureManager.cs": {
+    "bytes": 6080,
+    "sha256": "36c5413cc0d89d8fe632b835b07a7887de2dc11cc800ab469213b466116a3115"
+  },
+  "primary/Texture_Cache.cs": {
+    "bytes": 31433,
+    "sha256": "f249420d835dc7b39b1f1764beefd911fd8690d72c980ae94f7a3bbf7b10f9b3"
+  },
+  "read-cache.ps1": {
+    "bytes": 6915,
+    "sha256": "8b7e1ce0379622a7b56153af6fb3131d35671550750b42145d0118f85b0d4e32"
+  },
+  "report.json": {
+    "bytes": 4325,
+    "sha256": "b76e35613b6b0702220b812666350392faddba5e906ed9e8ceefc450563e59fa"
+  },
+  "sha256-manifest.json": {
+    "bytes": 1704,
+    "sha256": "201c9e81bd9bc64f79f1e24d10d42459c7fee1121575a4814772af7e25f55d31"
+  },
+  "source-tests.stdout": {
+    "bytes": 107,
+    "sha256": "227a6cd2d10e976c3cd60b2a14debd7bc8a607a12fc60dd5182afcb19a50f7d0"
+  },
+  "synthetic.cache": {
+    "bytes": 8507,
+    "sha256": "bfd038e4862b9954ae1aabf7f04f60c8d70eea7c1727ff0667bdcfdfd39f6dc7"
+  },
+  "test-cache.py": {
+    "bytes": 8065,
+    "sha256": "06add8e8fff5dc9cbf42c5cb017cd9496b8172fb9de3411dbf5c5e622e2b5281"
+  },
+  "test-native.ps1": {
+    "bytes": 3705,
+    "sha256": "ad077db1bd9c70cff2653070b039c994e73ee60824fb32405c315693044b5ed1"
+  },
+  "test-prepare.py": {
+    "bytes": 2890,
+    "sha256": "b1a7dc197dd556d60c047946d468808460fdb7bef1d6a76e1b812dd28a1f2bb3"
+  },
+  "texture_validation.py": {
+    "bytes": 11323,
+    "sha256": "af1a7cbdf441ccb4f2a27d14795a58fe274adb401528b7d4bd51a4c5ee69c03b"
+  }
+}

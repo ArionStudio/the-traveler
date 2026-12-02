@@ -1,0 +1,45 @@
+{
+  "schemaVersion": 1,
+  "kind": "private_citation_qr_candidate",
+  "baselineSWFSHA256": "269c46b54d2e5fa29a149ab00169b4e6aeed9e3c4eff716521a0c55707bb5d67",
+  "candidateSWFSHA256": "f68e60691509f80fea7fc5754bff19591aa3c95796ac5ad3b5bb591f50706c9e",
+  "changedMapMethods": [
+    "scReset",
+    "wpDraw",
+    "wpSetText"
+  ],
+  "preservation": {
+    "assetsByteIdentical": 852,
+    "unchangedABCsByteIdentical": 6,
+    "unchangedBodiesEquivalent": 5704,
+    "unchangedBodiesByteIdentical": 5494,
+    "debugSourcePositionOperandChanges": 824,
+    "serializedTypeAliases": 3,
+    "addedMethods": 3,
+    "nativeRuntimeVerified": false
+  },
+  "structure": {
+    "schemaVersion": 1,
+    "valid": true,
+    "methodsChecked": 464,
+    "instructionsChecked": 43633,
+    "reachableInstructions": 43621,
+    "exceptionMethods": 3,
+    "exceptionHandlersSupported": true,
+    "exceptionEdgesConservative": true,
+    "typeVerification": false,
+    "nativeRuntimeVerified": false,
+    "failureCount": 0,
+    "failures": []
+  },
+  "nativeSourceCount": 64,
+  "nativeSourcesUnchanged": true,
+  "localizationDatabaseUnchanged": true,
+  "coveredSubject": "quest-42 / lena-boundary only",
+  "qrModuleCount": 41,
+  "qrModulePixels": 3,
+  "quietZoneModules": 4,
+  "phoneScanVerified": false,
+  "nativeRuntimeVerified": false,
+  "WindowsOperationsPerformed": false
+}

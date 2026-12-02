@@ -1,0 +1,16 @@
+{
+  "exitCode": 0,
+  "command": [
+    "java",
+    "-jar",
+    "/tmp/witcher-audit/ffdec/ffdec-cli.jar",
+    "-onerror",
+    "abort",
+    "-importScript",
+    "/tmp/witcher-audit/planner-details-v10/backup/panel_worldmap.swf",
+    "/tmp/witcher-audit/traveler-route-display-v1/panel_worldmap.swf",
+    "/tmp/witcher-audit/traveler-route-display-v1/scripts"
+  ],
+  "sha256": "2fbc581d0d617fbfd1c87811f03364fd3dc038f7680d9e3f3ef77a50e069eef1",
+  "bytes": 5149776
+}

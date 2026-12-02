@@ -1,0 +1,35 @@
+{
+  "atUtc": "2026-10-06T17:18:54.810487+00:00",
+  "method": "Read-only local world dataset and quest-description/QuestStory inspection; no application changes.",
+  "sources": [
+    {
+      "file": "app/src/world.json",
+      "sha256": "7365473d4865067400c24ca0d403f6a8ed64507af43397bd9d0a309d13cf6ed8"
+    },
+    {
+      "file": "app/src/lib/quest-description.ts",
+      "sha256": "dabd6071b5e2afc756f7e5e4078221fb5e0f5bb14a09cfd0c748a31166e61619"
+    },
+    {
+      "file": "app/src/quest-story.tsx",
+      "sha256": "e5281adcd9ef163199fd68e9a24fd5947620d0699cbfe896e538051cca902aeb"
+    }
+  ],
+  "counts": {
+    "catalogQuestRecords": 452,
+    "sourceFieldGame": 246,
+    "sourceFieldExternalUrl": 173,
+    "sourceFieldAbsent": 33,
+    "recordsWithStoryEntries": 400
+  },
+  "limits": "Counts are source tags/serialized quest records, not independently verified distinct missions or full correctness/completeness. Supplemental guidance/choice effects are not all native journal text.",
+  "observations": [
+    "Current web contains extracted game journal descriptions/storyEntries and official/native checkpoint titles, mixed with external-guide sourced and untagged records.",
+    "QuestStory displays intro; marks story entries confirmed when imported progress.journal carries JS_Active/JS_Success, and places other story entries behind possible-events disclosure.",
+    "This is pre-extracted static data plus imported snapshot evidence, not live journal reads during play.",
+    "Planned native mod will use currently available native journal text as source and separately audited walkthrough/choice/deadline rules. No native mod implemented/tested.",
+    "Missing full mission mapping may concern dependencies, choices or deadlines despite a journal description existing."
+  ],
+  "nativeRuntimeTested": false,
+  "applicationChanged": false
+}

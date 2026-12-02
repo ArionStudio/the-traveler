@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "operation": "import-traveler-combined66-affinity-worldmap-20261010-4456dccfa89040a3a64442b032fe54c2",
+  "sourceSHA256": "befd4cd3f95e0be0f61215c211e1234032f0a0ff2052f26a378a3cff6ef63d64",
+  "helperSHA256": "d30d1bcb70fbbbd2fdd7b6dbc849e467ae3698c234c64dd0ad259b17797d5b4a",
+  "scriptSHA256": "1c6fd8db584c93e02d54a0fa10611cc995341c3c6aa62aa4e2ec3fdcdad6a1a9",
+  "timeoutMs": 90000,
+  "deadlineReserveSeconds": 110,
+  "WindowsOperationsPerformedByPreparer": false,
+  "processLocalAffinityAtSeconds": 30,
+  "samplesAtSeconds": [
+    20,
+    30,
+    40,
+    60,
+    90
+  ],
+  "command": [
+    "python3",
+    "/mnt/data/user/agent-state/the-traveler/windows-resume-20261010/import66-affinity/worldmap/import-candidate.py",
+    "--protected-baseline",
+    "/mnt/data/user/agent-state/the-traveler/windows-resume-20261010/protected-five-before.json",
+    "--not-after",
+    "2026-10-10T21:30:00Z"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "atUtc": "2026-10-07T14:26:12.966941+00:00",
+  "source": "mod-development/verification/probes/traveler_ground_surface.ws",
+  "sourceSHA256": "cc29cc04f2dbee5eb575ff37197df12ca214b6499e831142de8169f7c7a1211e",
+  "target": "C:/WitcherMod/project/the_traveler/workspace/scripts/local/travelerprobes/traveler_ground_surface.ws",
+  "filesToAdd": 1,
+  "protectedFilesCount": 9,
+  "uiReplacement": false,
+  "automaticExecution": false,
+  "freshEditorRequired": true,
+  "normalCloseStatusRequired": true,
+  "nativeRuntimeVerified": false,
+  "isolatedCompileReceipt": "docs/reviews/feasibility-evidence/native-ground-surface-probe-build.json"
+}

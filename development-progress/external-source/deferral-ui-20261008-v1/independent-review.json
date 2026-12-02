@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "kind": "independent-private-deferral-source-review",
+  "createdUtc": "2026-10-08T15:55:21.500846+00:00",
+  "reviewer": "/root/ui_data_review",
+  "sourceSHA256": "2a1c68fc604b5a3f2beaff621734c938d540500839406307c85ef8aa9e6297f1",
+  "sourceApproved": true,
+  "reviewed": {
+    "actualASCases": 25,
+    "ASMutationControls": 10,
+    "actualWSCollectorStoreToASNextPipelines": 3,
+    "actualComposedLayoutStates": 4,
+    "layoutMutationControls": 1,
+    "nativeSQLiteChecks": 6
+  },
+  "lateCancellationDelta": "Later-frame rpCancel/epCancel followed by exact pending/current fences before native Apply. No native dispatch from receive.",
+  "packagingCaveat": "This v9-based deferral DB assigns deferralApplied ID10000086. Separate private native-tab DB assigns planner_desc the same ID. Rebase by exact localization keys through the generator onto the final chosen DB; do not stage the private DBs interchangeably.",
+  "pending": [
+    "native import/readback",
+    "actual native font/layout/mouse/controller acceptance",
+    "disk durability",
+    "combined native-tab/controller composition"
+  ],
+  "noWindowsActions": true
+}

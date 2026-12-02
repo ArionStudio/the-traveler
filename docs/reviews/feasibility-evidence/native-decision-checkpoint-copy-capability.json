@@ -1,0 +1,335 @@
+{
+  "atUtc": "2026-10-06T16:47:12.352244+00:00",
+  "operation": "Read-only SSH Select-String across installed content0 scripts; inspect previously read-only-copied source signatures/callers and verify three hashes against acquisition inventory. No game/mod/editor process started and no Windows files written.",
+  "nativeRuntimeTested": false,
+  "windowsFilesChanged": false,
+  "files": [
+    {
+      "relative": "scripts/game/commonGame.ws",
+      "sha256": "38e17aa1dcba7a7c86cba504e19bbcac3014fcff425db1f2be78242c5350cffa",
+      "length": 11326,
+      "priorReadOnlyInventoryShaMatches": true
+    },
+    {
+      "relative": "scripts/game/gui/main_menu/ingameMenu.ws",
+      "sha256": "7ff28bec9cea34b55364160df7f2929dcee0aa2e7a5c7530cc77449405e50516",
+      "length": 163906,
+      "priorReadOnlyInventoryShaMatches": true
+    },
+    {
+      "relative": "scripts/game/inGameConfigWrapper.ws",
+      "sha256": "7393bd3965a311789f3d57d954e7c64f1bdd7c87d3fe0d1539223438a9515202",
+      "length": 7573,
+      "priorReadOnlyInventoryShaMatches": true
+    }
+  ],
+  "scans": [
+    {
+      "scope": "installed game content0 scripts",
+      "filesScanned": 1527,
+      "matchingLines": 13,
+      "regex": "CopyFile|ReadFile|WriteFile|FileExists|CreateDirectory|GetSave\\w*Path|BackupSave|RestoreSave|SaveToFile|GetFileManager|FileSystem|ImportSave",
+      "resultsNotTruncated": true,
+      "matches": [
+        {
+          "relative": "game\\commonGame.ws",
+          "lineNumber": 254,
+          "symbol": "ImportSave"
+        },
+        {
+          "relative": "game\\r4Game.ws",
+          "lineNumber": 295,
+          "symbol": "DisplayUserProfileSystemDialog"
+        },
+        {
+          "relative": "game\\gui\\main_menu\\ingameMenu.ws",
+          "lineNumber": 31,
+          "symbol": "call-site or unrelated identifier match"
+        },
+        {
+          "relative": "game\\gui\\main_menu\\ingameMenu.ws",
+          "lineNumber": 913,
+          "symbol": "call-site or unrelated identifier match"
+        },
+        {
+          "relative": "game\\gui\\main_menu\\ingameMenu.ws",
+          "lineNumber": 916,
+          "symbol": "call-site or unrelated identifier match"
+        },
+        {
+          "relative": "game\\gui\\main_menu\\ingameMenu.ws",
+          "lineNumber": 3765,
+          "symbol": "call-site or unrelated identifier match"
+        },
+        {
+          "relative": "game\\gui\\main_menu\\ingameMenu.ws",
+          "lineNumber": 4301,
+          "symbol": "SendImportSaveData"
+        },
+        {
+          "relative": "game\\gui\\main_menu\\ingameMenu.ws",
+          "lineNumber": 4307,
+          "symbol": "call-site or unrelated identifier match"
+        },
+        {
+          "relative": "game\\gui\\main_menu\\ingamemenu\\igmStructureCreator.ws",
+          "lineNumber": 658,
+          "symbol": "call-site or unrelated identifier match"
+        },
+        {
+          "relative": "game\\gui\\main_menu\\ingamemenu\\igmStructureCreator.ws",
+          "lineNumber": 662,
+          "symbol": "call-site or unrelated identifier match"
+        },
+        {
+          "relative": "game\\gui\\main_menu\\ingamemenu\\igmStructureCreator.ws",
+          "lineNumber": 668,
+          "symbol": "call-site or unrelated identifier match"
+        },
+        {
+          "relative": "game\\gui\\main_menu\\ingamemenu\\igmUtilities.ws",
+          "lineNumber": 96,
+          "symbol": "IngameMenu_PopulateImportSaveData"
+        },
+        {
+          "relative": "game\\gui\\menus\\inventoryMenu.ws",
+          "lineNumber": 598,
+          "symbol": "RestoreSaved"
+        }
+      ],
+      "readOnly": true
+    },
+    {
+      "scope": "installed game content0 scripts",
+      "filesScanned": 1527,
+      "matchingLines": 34,
+      "regex": "import.*(function|class).*(File|Directory|Backup|Archive|SaveTo|LoadFrom|Export|Writer|Reader)",
+      "resultsNotTruncated": true,
+      "matches": [
+        {
+          "relative": "core\\2DArray.ws",
+          "lineNumber": 39,
+          "symbol": "LoadCSV"
+        },
+        {
+          "relative": "core\\2DArray.ws",
+          "lineNumber": 42,
+          "symbol": "LoadCSVDirect"
+        },
+        {
+          "relative": "engine\\CAnimatedComponent.ws",
+          "lineNumber": 60,
+          "symbol": "CExtAnimEventsFile"
+        },
+        {
+          "relative": "engine\\CAnimatedComponent.ws",
+          "lineNumber": 64,
+          "symbol": "CSkeletalAnimationSet"
+        },
+        {
+          "relative": "engine\\game.ws",
+          "lineNumber": 229,
+          "symbol": "ToggleUserProfileManagerInputProcessing"
+        },
+        {
+          "relative": "game\\commonGame.ws",
+          "lineNumber": 106,
+          "symbol": "ListSavedGames"
+        },
+        {
+          "relative": "game\\commonGame.ws",
+          "lineNumber": 107,
+          "symbol": "GetRecentListSG"
+        },
+        {
+          "relative": "game\\commonGame.ws",
+          "lineNumber": 136,
+          "symbol": "RequestNewGame"
+        },
+        {
+          "relative": "game\\commonMapManager.ws",
+          "lineNumber": 132,
+          "symbol": "ExportGlobalMapPins"
+        },
+        {
+          "relative": "game\\commonMapManager.ws",
+          "lineNumber": 133,
+          "symbol": "ExportEntityMapPins"
+        },
+        {
+          "relative": "game\\inGameConfigWrapper.ws",
+          "lineNumber": 45,
+          "symbol": "WriteIniFile"
+        },
+        {
+          "relative": "game\\journal.ws",
+          "lineNumber": 93,
+          "symbol": "GetEntityTemplateFilename"
+        },
+        {
+          "relative": "game\\journal.ws",
+          "lineNumber": 136,
+          "symbol": "GetEntityTemplateFilename"
+        },
+        {
+          "relative": "game\\journal.ws",
+          "lineNumber": 187,
+          "symbol": "GetVideoFilename"
+        },
+        {
+          "relative": "game\\journal.ws",
+          "lineNumber": 410,
+          "symbol": "GetCreatureParams"
+        },
+        {
+          "relative": "game\\profiler.ws",
+          "lineNumber": 6,
+          "symbol": "PROFILER_Init"
+        },
+        {
+          "relative": "game\\profiler.ws",
+          "lineNumber": 7,
+          "symbol": "PROFILER_InitEx"
+        },
+        {
+          "relative": "game\\profiler.ws",
+          "lineNumber": 8,
+          "symbol": "PROFILER_ScriptEnable"
+        },
+        {
+          "relative": "game\\profiler.ws",
+          "lineNumber": 9,
+          "symbol": "PROFILER_ScriptDisable"
+        },
+        {
+          "relative": "game\\profiler.ws",
+          "lineNumber": 10,
+          "symbol": "PROFILER_Start"
+        },
+        {
+          "relative": "game\\profiler.ws",
+          "lineNumber": 11,
+          "symbol": "PROFILER_Stop"
+        },
+        {
+          "relative": "game\\profiler.ws",
+          "lineNumber": 12,
+          "symbol": "PROFILER_Store"
+        },
+        {
+          "relative": "game\\profiler.ws",
+          "lineNumber": 13,
+          "symbol": "PROFILER_StoreDef"
+        },
+        {
+          "relative": "game\\profiler.ws",
+          "lineNumber": 14,
+          "symbol": "PROFILER_StoreInstrFuncList"
+        },
+        {
+          "relative": "game\\profiler.ws",
+          "lineNumber": 15,
+          "symbol": "PROFILER_StartCatchBreakpoint"
+        },
+        {
+          "relative": "game\\profiler.ws",
+          "lineNumber": 16,
+          "symbol": "PROFILER_StopCatchBreakpoint"
+        },
+        {
+          "relative": "game\\profiler.ws",
+          "lineNumber": 17,
+          "symbol": "PROFILER_SetTimeBreakpoint"
+        },
+        {
+          "relative": "game\\profiler.ws",
+          "lineNumber": 18,
+          "symbol": "PROFILER_SetHitCountBreakpoint"
+        },
+        {
+          "relative": "game\\profiler.ws",
+          "lineNumber": 19,
+          "symbol": "PROFILER_DisableTimeBreakpoint"
+        },
+        {
+          "relative": "game\\profiler.ws",
+          "lineNumber": 20,
+          "symbol": "PROFILER_DisableHitCountBreakpoint"
+        },
+        {
+          "relative": "game\\r4Game.ws",
+          "lineNumber": 295,
+          "symbol": "DisplayUserProfileSystemDialog"
+        },
+        {
+          "relative": "game\\behavior_tree\\behTreeParams.ws",
+          "lineNumber": 8,
+          "symbol": "LoadSteeringGraph"
+        },
+        {
+          "relative": "game\\gui\\r4guimanager.ws",
+          "lineNumber": 234,
+          "symbol": "GetGalaxyRewardsList"
+        },
+        {
+          "relative": "game\\gui\\r4guimanager.ws",
+          "lineNumber": 1085,
+          "symbol": "PlayFlashbackVideoAsync"
+        }
+      ],
+      "readOnly": true
+    }
+  ],
+  "findings": [
+    {
+      "source": "scripts/game/commonGame.ws",
+      "lines": [
+        106,
+        134
+      ],
+      "observation": "Native API declarations expose save enumeration, current-state save, slot access and deletion. They do not expose a byte-copy/archive-restore operation in this inspected section.",
+      "limit": "SaveGame creates a save from current gameplay state. A second SaveGame call is not proof of copying the already selected immutable checkpoint; no byte equality or prior snapshot recovery inferred."
+    },
+    {
+      "source": "scripts/game/gui/main_menu/ingameMenu.ws",
+      "lines": [
+        3740,
+        3778
+      ],
+      "observation": "Observed ImportSave caller enumerates ListW2SavedGames, then imports the selected W2 entry and enters New Game configuration.",
+      "limit": "Not evidence of arbitrary Witcher 3 archive restore. No claim about every unobserved engine-internal ImportSave use."
+    },
+    {
+      "source": "scripts/game/inGameConfigWrapper.ws",
+      "lines": [
+        45,
+        45
+      ],
+      "observation": "WriteIniFile is a configuration name/key/string API. Broad search also finds CSV readers, map pin exports and profile diagnostics.",
+      "limit": "None of these signatures establishes generic binary save access, safe archive copying or arbitrary native load registration. Do not serialize .sav bytes into INI keys or treat map exports/CSV parsing as supported backups."
+    },
+    {
+      "source": "installed game content0 scripts",
+      "observation": "Two bounded regex searches cover 1527 .ws files and return 13 and 34 matching lines. No matching general save byte-copy/archive-restore signature identified. Search results include unrelated substring and diagnostic/resource matches.",
+      "limit": "Negative signature search is scoped, not proof that every possible engine/plugin/DLC/native mechanism is impossible. No native binary export/behavior or mod.io sandbox capability inspected/tested."
+    }
+  ],
+  "publicResearch": {
+    "queries": [
+      "site:cdprojektred.atlassian.net/wiki REDkit CopyFile",
+      "site:cdprojektred.atlassian.net/wiki REDkit ImportSave",
+      "site:cdprojektred.atlassian.net/wiki REDkit savegame",
+      "site:cdprojektred.atlassian.net/wiki REDkit file WitcherScript write"
+    ],
+    "result": "No relevant official checkpoint byte-copy/restore documentation found in these targeted searches. Search absence is not an API contract."
+  },
+  "conclusion": "Optional Before decision archive is accepted product scope, but official native/mod.io byte-copy and restore path remains unproved. Do not claim protected status until actual verified copy exists. Separate PC helper or manual export are alternatives requiring a concrete proposal and user decision, not implicit dependencies.",
+  "plannedProof": [
+    "Supported original-save identity and byte access; before/after coherent-read check, not filename/date/latest guessing.",
+    "Copy storage independent of original slot and native sync area, complete-write verification and persistent archive manifest.",
+    "Exact selected checkpoint restoration into noncolliding native location, enumeration refresh, native mod/content compatibility and explicit LoadConfirm.",
+    "Save/label/copy failures, source overwrite, interruption, changed cloud list and permission/capacity failures preserve original gameplay/save data.",
+    "Distribution-specific capability for official mod.io versus standalone, no covert process launching or assumed external helper.",
+    "Retention policy and explicit deletion/reset behavior require accepted product contract before any operational test."
+  ]
+}

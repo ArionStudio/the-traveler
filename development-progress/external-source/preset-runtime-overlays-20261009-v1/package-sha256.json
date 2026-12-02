@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 1,
+  "files": {
+    "README.md": {
+      "sha256": "88a156ea7fd6fb03bba1afc08b1f06be0f4211dbbc87b3825b06b9ef93767020",
+      "bytes": 1015
+    },
+    "baseline/isolated_cold_prepare.py": {
+      "sha256": "282ae0e359acc121fd5d1c0b4e7bfa354f634e3ec8ff50b517d4205f186380b5",
+      "bytes": 20947
+    },
+    "baseline/isolated_relaunch.py": {
+      "sha256": "4ebb1fb7df3b0f4bbce1b77f0f40b39857516a4e7b91dc4a85c2ccb35d5a9f51",
+      "bytes": 46298
+    },
+    "baseline/worker.ps1": {
+      "sha256": "335f82008e8f56d0c9dfe5c71e6f4a8b39345b081876c70a86514bf6d53210c1",
+      "bytes": 96292
+    },
+    "isolated_cold_prepare.py": {
+      "sha256": "44220b771d7633cdd38eec20d0a6b4ac33175f65493432cfe1c2f264c755af23",
+      "bytes": 20954
+    },
+    "isolated_relaunch.py": {
+      "sha256": "403ca807d649c2f137d137fa0719bcba881d8c114cc505c0caf0fc2c5da2c32b",
+      "bytes": 46516
+    },
+    "original-frozen-report.json": {
+      "sha256": "76b11f812cc66808b6f644a20240e8848168ff20c38090e095ce98fac3a4e8f2",
+      "bytes": 3132
+    },
+    "registration/bin/config/base/the_traveler_presets.ini": {
+      "sha256": "be2222c60c5d6dac4f36954812dff8fdb4ae7abc59d6b1514f712b7ec93ee843",
+      "bytes": 1141
+    },
+    "registration/bin/config/r4game/user_config_matrix/pc/the_traveler_presets.xml": {
+      "sha256": "b3febadec044e60ee801de6cc8a794afb3c23aa917562d593bb4ac6ff0eda3b1",
+      "bytes": 198
+    },
+    "report.json": {
+      "sha256": "27efcc32dadfbc8be03ae35901af99b366ea8eae2f36a25eb72b6892117bffa6",
+      "bytes": 3528
+    },
+    "test_isolated_cold_prepare.py": {
+      "sha256": "aa54ef7e66878399d63fbe82e1bc0e9e2e0be56eceabcef768d1a72c4925fba7",
+      "bytes": 27458
+    },
+    "test_library_runtime_overlays.py": {
+      "sha256": "a8e88bf8d93542be8a2aed358c986ab6849d959ec7bfea0332d4baff834bda4f",
+      "bytes": 3534
+    },
+    "test_preset_runtime_overlays.py": {
+      "sha256": "39ae469f3824c9b65ee2f4a8df2ebd2288e502afa939f677d37047a37f0f275a",
+      "bytes": 5603
+    },
+    "test_relaunch_preset_overlays.ps1": {
+      "sha256": "5c3cb9027094d6884246cd58047b2d839c806d8c696e3fdf0f4a94112442df49",
+      "bytes": 4354
+    },
+    "worker.ps1": {
+      "sha256": "12264f5a7a41be24c3fe7c37e35dde1c6cba38e73e144ecefc3ca3818ead9132",
+      "bytes": 96490
+    }
+  }
+}

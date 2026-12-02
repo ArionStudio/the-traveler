@@ -1,0 +1,120 @@
+{
+  "kind": "explicit-native-objective-follow-source-v1",
+  "sourceHashes": {
+    "mod-development/native-ui-probe/source/planner_objective_follow.ws": "d57509249f42d7470a80be3769556e597d7e6ba8b9dee707aa89b7ee390cbf0a",
+    "mod-development/verification/probes/traveler_objective_follow_probe.ws": "a6b893a417c76f6e338e77e6a9e4e96596af9f0b911b43e7f333aebd87a79446",
+    "mod-development/native-ui-probe/test-objective-follow.py": "220d7742a92f2d359c76082bfbc28ed96a372acd07bb2338b15dc5dadb047ed8",
+    "mod-development/native-ui-probe/source/planner-destination-locales.json": "2440e94dd4dfe5397e6e7bb08048dcb182c4190127182daa3831699ded63103f",
+    "mod-development/native-ui-probe/prepare-destination-localization.py": "0a575a29e041bdebfe852f3e04d8d0882e5cbbf85b6d35beb824ef682cc91f09",
+    "mod-development/native-ui-probe/test-destination-localization.py": "5a5a504e8ff24c20901970aef7f23cef80683847d905a761a816e77dcf2ee13f"
+  },
+  "protocol": {
+    "begin": "OnPlannerBeginObjectiveFollow(requestId,questId,objectiveId,owner,generation,catalogueRequestId,catalogueContext)",
+    "configure": "ConfigureTravelerObjectiveFollow(requestId,loadSerial,revision)",
+    "request": "OnPlannerRequestObjectiveFollow(requestId,context,owner,generation,loadSerial,revision)",
+    "cancel": "OnPlannerCancelObjectiveFollow(requestId,context)",
+    "context": "owner + :g: + generation + :follow",
+    "binding": "map.planner.objective.follow"
+  },
+  "nativeApis": {
+    "source": "/tmp/witcher-audit/planner-real-data/journal.ws",
+    "sourceSHA256": "db0c9586e6ec1d83a4b8bc2652fa66cd17cbb4bb859263a1b89cc11e1034ace1",
+    "lines": {
+      "objectiveGetParentQuest": 46,
+      "SetTrackedQuest": 387,
+      "GetTrackedQuest": 388,
+      "GetHighlightedObjective": 390,
+      "SetHighlightedObjective": 391
+    }
+  },
+  "tests": {
+    "actualSourceCases": 29,
+    "mutationControls": 9,
+    "nativeSQLiteChecks": 6
+  },
+  "independentReviewPending": false,
+  "nativeCompilationVerified": true,
+  "nativeRuntimeVerified": false,
+  "trackingWrites": "Only explicit matching second-stage Follow request; no rollback or retry. Partial effects retained in structural receipt even if callback invalidated.",
+  "catalogueCoverage": "Wrapper binds current correlation; independently resolving current native pair remains mandatory. Wrapper does not certify query completeness.",
+  "probe": "traveler_objective_follow_status(protectedSessionToken,requestToken), read-only; never saves/loads/unlocks or changes tracking.",
+  "localizationCandidate": {
+    "kind": "private-native-destination-localization-v1",
+    "source": "/mnt/data/user/agent-state/the-traveler/completion-20261008/deploy-v1/01.installed-readback",
+    "sourceSHA256": "519199f70a26663ae78e72a5cbc5f5161b1432cb63b4f5225c83f1376e760599",
+    "sourceUnchanged": true,
+    "candidate": "/tmp/witcher-audit/destination-localization-v1/LocalEditorStringDataBaseW3_UTF8_mod.db",
+    "candidateSHA256": "bc0a33a8b8deb6a0d50df2412916a6ca394da5bb95b5582ca8468102fca5fbd8",
+    "idSpace": 10000000,
+    "keys": {
+      "the_traveler_planner_destinationBlocked": 10000042,
+      "the_traveler_planner_destinationChoice": 10000043,
+      "the_traveler_planner_destinationFollow": 10000044,
+      "the_traveler_planner_destinationFollowFailed": 10000045,
+      "the_traveler_planner_destinationFollowed": 10000046,
+      "the_traveler_planner_destinationNext": 10000047,
+      "the_traveler_planner_destinationNone": 10000048,
+      "the_traveler_planner_destinationPending": 10000049
+    },
+    "languages": [
+      "AR",
+      "BR",
+      "CN",
+      "CZ",
+      "DE",
+      "EN",
+      "ES",
+      "ESMX",
+      "FR",
+      "HU",
+      "IT",
+      "JP",
+      "KR",
+      "PL",
+      "RU",
+      "TR",
+      "ZH"
+    ],
+    "newTextVersions": 136,
+    "existingRowsPreserved": {
+      "LANGUAGES": 18,
+      "STRING_INFO": 42,
+      "STRINGS": 1343
+    },
+    "integrityCheck": "ok",
+    "foreignKeyErrors": [],
+    "nativeLocalizationDatabaseFormat": true,
+    "nativeRenderingVerified": false,
+    "remoteCloneInstalled": true,
+    "originalProjectDatabaseChanged": false,
+    "liveFilesChanged": true,
+    "requiresColdCloneStart": true
+  },
+  "reviewFixes": [
+    "Same-token in-flight request claimed before native getters; second entry cannot replay setters.",
+    "Native Flash value storage captured before final checks; no getter after final publication fence."
+  ],
+  "partialEffects": "Getter observation is independent of the bool setter return. Existing highlighted target + returnedfalse reports highlightObserved=true, highlightAccepted=false, success=false, highlight_not_accepted; never retry/rollback.",
+  "nativeCompilation": {
+    "archive": "/mnt/data/user/agent-state/the-traveler/checkpoint-integration-20261008-v11",
+    "summary": {
+      "sourceFiles": 19,
+      "sourceHashesUnchanged": true,
+      "wccErrors": [],
+      "nativeRuntimeVerified": false,
+      "assertionCount": 158
+    },
+    "summarySHA256": "a1c8bdbb2d981d650e0323c3af9b84483f5343451f35846ff354a27a9f13aa30",
+    "scriptCompiledCodeAssertions": 158,
+    "sameAssertionTypePriorV8": 145,
+    "errorFreeNativeInitializationClaimed": false
+  },
+  "nativeDeployment": {
+    "scope": "verification clone only, parent performed",
+    "receipt": "/mnt/data/user/agent-state/the-traveler/completion-20261008/deploy-v4/receipt.json",
+    "receiptSHA256": "a7344479a998408c1f08a69af07fa9a2f3aacd6dcdb30bcb28b100aa8dbd9622",
+    "runtimeFollowVerified": false,
+    "originalProjectChanged": false
+  },
+  "updatedAtUtc": "2026-10-08T11:05:27.882351+00:00"
+}

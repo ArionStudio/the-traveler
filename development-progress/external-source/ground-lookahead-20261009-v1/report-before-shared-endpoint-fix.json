@@ -1,0 +1,96 @@
+{
+  "schemaVersion": 1,
+  "createdUtc": "2026-10-09T01:35:16.882229+00:00",
+  "scope": "Read-only current-world adjacent saved Selected stop FOOT-corridor coverage and directed geometric length. Five-stop window, not full itinerary cost.",
+  "sources": [
+    {
+      "path": "/home/user/projects/private/the-traveler/mod-development/native-ui-probe/candidates/ground-lookahead-v1/planner_ground_lookahead.ws",
+      "sha256": "7b39c603c533f23a7aaf76fa73fba7454eb63dc1cab05c7265739ae109521ccc",
+      "bytes": 17679
+    },
+    {
+      "path": "/home/user/projects/private/the-traveler/mod-development/native-ui-probe/candidates/ground-lookahead-v1/planner_ground_lookahead_search.ws",
+      "sha256": "3ecfe17878daf8ab0cfe5baa8290b1f413f9ed606d6e518aa7fa34a425ebaab7",
+      "bytes": 12528
+    },
+    {
+      "path": "/home/user/projects/private/the-traveler/mod-development/native-ui-probe/generate-ground-lookahead.py",
+      "sha256": "abb9a72f5cdea8f9618c2ba527442b238c1afde037a3d13b767d56c801f43ade",
+      "bytes": 1900
+    },
+    {
+      "path": "/home/user/projects/private/the-traveler/mod-development/native-ui-probe/test-ground-lookahead.py",
+      "sha256": "ec0e46390734724df1841c538c3844f17c02e8094917bb308b861a732e170e65",
+      "bytes": 15278
+    }
+  ],
+  "invocation": [
+    "Existing gameplay HUD invokes CR4Game.TravelerGroundGuidanceRead. New wrapped consumer starts only from the actually accepted native Selected-origin role.",
+    "First accepted native geometry becomes the first window leg. Up to four later adjacent remaining Selected stops retain exact saved ordinals, with choice barriers and actual deferral/completion rules.",
+    "Exact unique native point endpoints feed the actual streamed search, spending at most two added queries beside the current guidance reader. No traveler guidance acceptance or native order/progress/tracking/save setters are called.",
+    "Game.TravelerGroundLookaheadRead returns a fresh typed snapshot only after native queue, endpoint, world/player/checkpoint/deferral checks. UI/minimap publication of multi-leg coverage is a later integration, not claimed here."
+  ],
+  "contract": {
+    "windowOnly": true,
+    "maxLegs": 5,
+    "firstLegOrigin": "Original current accepted geometry start; not a fresh straight line from current player.",
+    "futureLegOrigin": "Previous original native activity point.",
+    "lengthUnit": "metres along verified directed corridor geometry",
+    "knownDistanceMetres": "Subtotal of known legs only; not total journey distance when any leg is unknown.",
+    "completeCoverage": "Every emitted leg in this bounded window verified and no window barrier. Never full authored/world coverage.",
+    "travelTimeVerified": false,
+    "globalRouteVerified": false,
+    "missingTraversalBehavior": "Retain unknown per-leg coverage/reason with empty points and no positive distance. No nearest/substituted/free edge.",
+    "supportedEndpoints": "Unique current-world native point marker only; search-area/multiple/missing/foreign/unavailable markers remain unknown.",
+    "mutatesNativeGuidance": false,
+    "mutatesManualOrder": false,
+    "mutatesNativeProgress": false,
+    "mutatesTracking": false,
+    "mutatesPersistence": false
+  },
+  "bounds": {
+    "selectedStops": 64,
+    "legs": 5,
+    "publishedGeometryPoints": 256,
+    "pointsPerLeg": 64,
+    "extraNavReadsPerPoll": 2,
+    "totalNavReadsPerPoll": 4,
+    "stepIntervalMs": 16,
+    "jobMs": 120000,
+    "snapshotLeaseMs": 15000,
+    "streamedForwardMetres": 2048,
+    "streamedLateralMetres": 6,
+    "nodesPerLeg": 3591,
+    "stepsPerLeg": 8192,
+    "navReadsPerLeg": 24000,
+    "pureOpsPerStep": 512,
+    "nativeCallsUnpreemptible": true,
+    "nativeLatencyVerified": false
+  },
+  "sourceChecks": {
+    "actualPipelineCases": 19,
+    "readerWrapperOrders": 24,
+    "mutationControls": 5,
+    "generatedOwnershipEndpointAndBudgetReverseParity": true,
+    "actualCatalogueCheckpointDeferredSelectedEndpointStreamedPipeline": true,
+    "nativePlayerReceiverAndWrapperHeaderAudit": true,
+    "fixtureSemantics": "Native array/value copies preserve single numeric array entries and captured Vector values; native getters/navigation remain mocks.",
+    "log": "/mnt/data/user/agent-state/the-traveler/ground-lookahead-20261009-v1/offline-test.log"
+  },
+  "independentReview": {
+    "approved": false,
+    "requestedFrom": "/root/preview_context"
+  },
+  "nativeCompileVerified": false,
+  "nativeRuntimeVerified": false,
+  "deployed": false,
+  "frozen49InputsModified": false,
+  "limitations": [
+    "This is an invoked production producer plus typed read API. No new multi-leg Map/HUD view, content-visit grouping or itinerary geometry publication is asserted.",
+    "Fresh endpoint/status/cache checks do not atomically freeze dynamic navigation obstacles. Each later leg is native-observed corridor evidence at construction with a short bounded lease, not a global traversability certificate.",
+    "The first accepted geometry lease may renew/restart this window; long searches can remain unknown rather than become successful with stale authority. Native latency and completion rates need runtime measurement.",
+    "No native whole prerequisite graph has been acquired. Manual order stays unverified against unknown authored dependencies/forced sequences.",
+    "No predicted foot/horse/boat/fast-travel durations, switching/access costs or cross-region/world transport data is fabricated. Whole-journey fastest routing and activity/wait scheduling remain unsupported.",
+    "Requires exact Selected-origin/successor dependencies from the current49-source candidate. These two new WS files are private and excluded from that native compile."
+  ]
+}

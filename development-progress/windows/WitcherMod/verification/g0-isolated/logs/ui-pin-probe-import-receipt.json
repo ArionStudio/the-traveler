@@ -1,0 +1,11 @@
+{
+    "Name":  "ui-pin-probe-import",
+    "ProcessId":  24996,
+    "Executable":  "C:\\Users\\user\\Documents\\WitcherPlanner-Verification\\20261006-g0-isolated\\toolkit\\bin\\x64_RedKit\\wcc_lite.exe",
+    "Arguments":  "import -depot=C:\\Users\\user\\Documents\\WitcherPlanner-Verification\\20261006-g0-isolated/depot -file=C:\\Users\\user\\Documents\\WitcherPlanner-Verification\\20261006-g0-isolated/fixtures/panel_worldmap-pin-probe.swf -out=gameplay/gui_new/swf/worldmap/planner_verification.redswf -agreetoterms -noasserts -noerrors -noninteractivecrash -uncookDir C:\\Users\\user\\Documents\\WitcherPlanner-Verification\\20261006-g0-isolated/depot/ -workspaceDir C:\\Users\\user\\Documents\\WitcherPlanner-Verification\\20261006-g0-isolated/workspace/",
+    "StartedUtc":  "2026-10-06T19:26:20.8315567Z",
+    "EndedUtc":  "2026-10-06T19:26:31.7591303Z",
+    "Status":  "exited",
+    "ExitCode":  -2147483645,
+    "GameLaunchRequested":  false
+}

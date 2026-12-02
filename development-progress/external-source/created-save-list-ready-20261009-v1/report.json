@@ -1,0 +1,93 @@
+{
+  "schemaVersion": 1,
+  "scope": "local_source_and_exact_Save210001_provenance",
+  "package": "/tmp/witcher-audit/created-save-list-ready-v5",
+  "manifestSHA256": "48449ad63747a9f64ffb9ed6121361c6842edf315bd022a258cebe184f255fd6",
+  "files": {
+    "bootstrap_chain.py": "4de4788a035705f3283d3290b3e32d557218e3a7c48cb6ee75ce4ecbf9e59079",
+    "created_save_chain.py": "d0a6c541988d7d57051ab0e6f5e2af37540a134820d1ec595cdbfbf1a6a728d2",
+    "created_save_load.py": "38f233a3ed856cbf730d3e8fcbea0a6eebaea748df28a82d9010f3eb34e87102",
+    "created_save_loader.py": "37a6f1df92108ef5b7cae2471758a9524f7a25d9861b460213f74646ff4ebc50",
+    "created_save_operation.py": "b0a9e3b6b2ee850fd9d358b1e9f04144f489f04e2559d4cfa47273099f0392d8",
+    "isolated_cold_prepare.py": "63d5e9343f7dafd707943375f82c4272b96a014d74c5070d9c9d2239173fa3bc",
+    "isolated_relaunch.py": "a63b9e5fe999f241353d5a2c98486c3f9ab5a788e703c9fa9c04a0ece0a1fd38",
+    "lifecycle.py": "76e37de1c534e56337f97b93e526b15c2e329f09e40995dc42afd71dab6ea939",
+    "created_save_intermediary.py": "146457cdf73f6314bacbf83aff8219788542e1d74d97a21838c27f7b27c69fd8"
+  },
+  "selection": {
+    "path": "/tmp/witcher-audit/created-save-list-ready-v5/save210001-selection.json",
+    "sha256": "ea037a97b66f2e33aab437e0fe787f81ddfd7b5f480f974a2326da60f48c8046",
+    "originalPid": 28620,
+    "createdSave": "ManualSave_11eed1_7ea4a000_4883023.sav",
+    "bytes": 852100,
+    "sha256Save": "c1cfcaf0e43afced70a80cc576422d11c628d301345eb3f5a0ab37175dbf7b58"
+  },
+  "localChecks": {
+    "newActualCodeCases": 15,
+    "retainedOperationCacheCases": 10,
+    "pyCompile": true,
+    "exactPackage": "v5"
+  },
+  "intermediaryHistory": {
+    "kind": "intermediary_normal_close",
+    "evidencePins": 9,
+    "bytesPerPinMaximum": 4194304,
+    "initialSaveOwnerRetained": true,
+    "baselineLoadDoesNotClaimSelectedSaveLoad": true,
+    "allPinnedFilesRehashedEveryUse": true,
+    "actual59CloseAvailable": true,
+    "testCloseFixtureExplicitlyOfflineOnly": true,
+    "actualHistoryValidatedWithoutMocks": true,
+    "selection": {
+      "path": "/tmp/witcher-audit/created-save-list-ready-v5/save210001-intermediary-selection.json",
+      "sha256": "63058093099794bc93123f3b20c21a2aa019f9c7fe3f67da3f4e6bbf28b0cbcd",
+      "originalSavePid": 28620,
+      "intermediaryClosedPid": 28860
+    }
+  },
+  "unchanged": [
+    "native_phase9_unknown_record",
+    "originalSaveProvenance",
+    "existingNativeLoader",
+    "liveProcessProfilePersonalCutoffChecks",
+    "oneShotLoadReservations"
+  ],
+  "peerReview": "approved",
+  "nativeSaveResubmitted": false,
+  "nativeLoadedSave210001": false,
+  "checkpointRestorationVerified": false,
+  "diskDurabilityVerified": false,
+  "nativeExecutedByThisAgent": false,
+  "remaining": [
+    "Fresh cold attachment and exact current inventory before one selected load",
+    "Native named/selected/checkpoint snapshot comparison after cold load"
+  ],
+  "sourceFiles": {
+    "compose.py": "36010d4bb5f3a3aff545644975d591d9e5a5aba308138b2cb378c495d2957e70",
+    "created_save_intermediary.py": "146457cdf73f6314bacbf83aff8219788542e1d74d97a21838c27f7b27c69fd8",
+    "test-created-save-ready.py": "c376877b114b5d15c85106f9f0ae43ccce1065047918f240f78564941d9c3c87"
+  },
+  "supersededPrivateCandidates": [
+    "v1",
+    "v2",
+    "v3",
+    "v4"
+  ],
+  "peer": "preview_context",
+  "archivePackage": "/mnt/data/user/agent-state/the-traveler/created-save-list-ready-20261009-v1/package",
+  "archiveFiles": {
+    "isolated_cold_prepare.py": "63d5e9343f7dafd707943375f82c4272b96a014d74c5070d9c9d2239173fa3bc",
+    "bootstrap_chain.py": "4de4788a035705f3283d3290b3e32d557218e3a7c48cb6ee75ce4ecbf9e59079",
+    "save210001-intermediary-selection.json": "63058093099794bc93123f3b20c21a2aa019f9c7fe3f67da3f4e6bbf28b0cbcd",
+    "created_save_loader.py": "37a6f1df92108ef5b7cae2471758a9524f7a25d9861b460213f74646ff4ebc50",
+    "isolated_relaunch.py": "a63b9e5fe999f241353d5a2c98486c3f9ab5a788e703c9fa9c04a0ece0a1fd38",
+    "created_save_operation.py": "b0a9e3b6b2ee850fd9d358b1e9f04144f489f04e2559d4cfa47273099f0392d8",
+    "created_save_load.py": "38f233a3ed856cbf730d3e8fcbea0a6eebaea748df28a82d9010f3eb34e87102",
+    "created_save_chain.py": "d0a6c541988d7d57051ab0e6f5e2af37540a134820d1ec595cdbfbf1a6a728d2",
+    "save210001-selection.json": "ea037a97b66f2e33aab437e0fe787f81ddfd7b5f480f974a2326da60f48c8046",
+    "created_save_intermediary.py": "146457cdf73f6314bacbf83aff8219788542e1d74d97a21838c27f7b27c69fd8",
+    "lifecycle.py": "76e37de1c534e56337f97b93e526b15c2e329f09e40995dc42afd71dab6ea939",
+    "manifest.json": "48449ad63747a9f64ffb9ed6121361c6842edf315bd022a258cebe184f255fd6"
+  },
+  "sourceRecompositionVerifiedByPeer": true
+}

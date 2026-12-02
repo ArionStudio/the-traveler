@@ -1,0 +1,9 @@
+{
+  "atUtc": "2026-10-08T02:16:36.700619+00:00",
+  "script": "if(Get-Process wcc_lite -ErrorAction SilentlyContinue){throw 'Another WCC is active'};[void][IO.Directory]::CreateDirectory('C:/WitcherMod/verification/manual-selection-20261008-v1/outputs/v4'); & 'C:/WitcherMod/verification/manual-selection-20261008-v1/run-tool.ps1' -Name 'compile-manual-selection-v4' -Arguments 'compilescripts C:/WitcherMod/verification/g0-isolated/depot/scripts -patch=C:/WitcherMod/verification/manual-selection-20261008-v1/source -out=C:/WitcherMod/verification/manual-selection-20261008-v1/outputs/v4/ -agreetoterms -noninteractivecrash -uncookDir C:/WitcherMod/verification/g0-isolated/depot/ -workspaceDir C:/WitcherMod/verification/manual-selection-20261008-v1/workspace/' -TimeoutMs 60000",
+  "sources": {
+    "mod-development/native-ui-probe/source/planner_manual_selection.ws": "dff3dae3fa5e69215f675d3a126740feb13f7e01e5b6138e200a12c8dd3c7426",
+    "mod-development/verification/probes/traveler_manual_selection_probe.ws": "ce91a184275595a231b55748e425b2906c33eacda4b76dadb4a6107567572ec5"
+  },
+  "argumentPreparationFailure": "initial invocation used wrong wrapper parameter names; no WCC launched/no receipt"
+}

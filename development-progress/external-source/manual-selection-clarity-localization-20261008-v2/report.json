@@ -1,0 +1,39 @@
+{
+  "atUtc": "2026-10-08T05:35:19.471692+00:00",
+  "sourceSHA256": "9f92a090b55fa08a3838f32509e6fe1f19d05f0035f208e9d53307742af41fdc",
+  "candidateSHA256": "c4f8ab6f7642faba584da007a94c320126135c97bd4418950e8f180d5e6a7ffa",
+  "counts": {
+    "STRING_INFO": 40,
+    "STRINGS": 952,
+    "LANGUAGES": 18
+  },
+  "existingIdsRowsPreserved": {
+    "STRING_INFO": 34,
+    "STRINGS": 595,
+    "LANGUAGES": 18
+  },
+  "nativeLanguages": 17,
+  "manualKeys": 21,
+  "newKeys": 6,
+  "newTextVersions": 357,
+  "testsPassed": 8,
+  "sources": {
+    "mod-development/native-ui-probe/prepare-manual-localization.py": "9ee387f68d42b146540dc5e4152b2abc0cb4333f07d6654dbc36376029ff8242",
+    "mod-development/native-ui-probe/test-manual-localization.py": "6afdf74aa1e1691ad3d1aa7119a9a2823fc0d16f2b5e7ff6a012e0e4840ac3cd",
+    "mod-development/native-ui-probe/source/planner-manual-locales.json": "7d4d4c704a6846688d5e29be321d188d4978b13caf53cdc576b92181c2afadf9"
+  },
+  "nativeRenderingVerified": false,
+  "windowsOperationsPerformed": false,
+  "liveDatabaseChanged": false,
+  "requiresColdCloneStart": true,
+  "independentReview": {
+    "reviewer": "preview_context",
+    "actualSQLiteChecksPassed": 8,
+    "sourceHashUnchangedVerified": true,
+    "candidateHashVerified": true,
+    "allOldRowsAndIdsPreservedVerified": true,
+    "all17LatestLookupsAndPlaceholderSetsVerified": true,
+    "englishPolishScopeCopyVerified": true,
+    "nativeTypographyAndRuntimeVerified": false
+  }
+}

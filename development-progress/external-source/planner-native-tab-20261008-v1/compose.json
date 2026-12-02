@@ -1,0 +1,16 @@
+{
+  "baselineSHA256": "8130c8f0877ad2e9028a1a0a391feafd9615d76254a036492c620a6769afaf6e",
+  "candidateSHA256": "84fbe3dd68acb7444789c2aa338e135564a5cbdf6220431106999b53110df1d8",
+  "changedMethods": [
+    "configUI",
+    "closeMenu"
+  ],
+  "addedMethods": [
+    "ptInit",
+    "ptReceive",
+    "ptFrame",
+    "ptDispose"
+  ],
+  "nativeInputAndFormatterUnchanged": true,
+  "nativeRuntime": false
+}

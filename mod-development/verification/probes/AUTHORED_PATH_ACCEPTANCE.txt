@@ -1,0 +1,47 @@
+Odczyt jednej istniejącej ścieżki — izolowana próba
+
+Plik: traveler_authored_path.ws
+Polecenie: traveler_probe_authored_path(tag : name, targetWorld : string)
+Uruchamia się wyłącznie na żądanie. Odczytuje załadowane encje z podanym tagiem
+i ich CPathComponent. Nie zmienia postaci, dziennika, śledzenia, zapisu ani UI.
+
+Kontrola offline:
+  python3 mod-development/verification/probes/verify_authored_path_probe.py --native-source-root /tmp/witcher-feasibility-current/ground-route-full-imports
+Sprawdza 14 pełnych sygnatur, SHA256 źródeł i faktyczny przepływ własnego kodu
+przez ograniczony translator z podstawionymi uchwytami. To nie jest kompilator
+REDkita ani dowód działania natywnych metod. Wynik nie publikuje plików gry.
+
+Przed próbą ręczną:
+1. Skompiluj wyłącznie własny plik w osobnym pełnym depot próby. Kod 0 i log
+   bez błędu tego pliku są wymagane przed kontrolowanym wczytaniem.
+   Nie podmieniaj głównego adaptera ani działającego Planera na potrzeby próby.
+2. W REDkicie sprawdź rzeczywistą, już załadowaną encję z CPathComponent.
+   Zapisz jej dokładny tag, świat i liczbę punktów. Tag ma mieć 1–128 znaków:
+   litery ASCII, cyfry, podkreślenie, kropka, dwukropek lub myślnik.
+   Nie ma domyślnego ani wymyślonego tagu do testowania.
+3. Wybierz małą ścieżkę blisko gracza: 2–64 punkty, każdy do 256 m od gracza
+   i 128 m od pierwszego punktu, łączna długość do 512 m.
+   Tag może wskazywać do 8 unikalnych encji i komponentów; każda musi spełnić
+   te warunki. Odczyt nie tworzy połączeń między osobnymi ścieżkami.
+
+Test ręczny po kompilacji; użytkownik uruchamia grę i wpisuje polecenia:
+1. Ustal pełną nazwę bieżącego świata, np. z istniejącego traveler_probe_position().
+2. Wywołaj traveler_probe_authored_path('<ZWERYFIKOWANY_TAG>', "<DOKŁADNY_ŚWIAT>").
+   Nawiasy ostre oznaczają własne wartości, nie tekst do wpisania dosłownie.
+   Składnię name/string i kanał TheTravelerProbe potwierdź w natywnej konsoli;
+   brak logu nie potwierdza pustego wyniku.
+3. Oczekuj AUTHORED status=validated z właściwym tagiem i światem, pełnej listy
+   AUTHORED_POINT w kolejności indeksów oraz status=complete.
+   Porównaj oryginalne XYZ, w tym Z, z punktami tej encji w REDkicie.
+4. Podaj inny świat i pusty tag. Oczekuj world_mismatch / invalid_tag.
+   Podaj sprawdzony nieistniejący tag: entity_count_rejected.
+   Żaden błąd nie może wypisać validated, complete ani AUTHORED_POINT.
+5. Potwierdź, że postać, śledzone zadanie, dziennik i mapa pozostały w tym
+   samym stanie. Próba niczego nie rysuje i nie zapisuje gry.
+
+Akceptacja: istniejący komponent zwraca kompletną, ograniczoną geometrię
+zgodną z właściwym tagiem i światem; błędy nie emitują częściowych punktów.
+ground_verified=false pozostaje prawidłowym wynikiem nawet po sukcesie.
+Odczyt punktów nie dowodzi przechodniości, sieci dróg, działania drzwi,
+zgodności piętra ani możliwości jazdy konnej. Wewnętrzny czas/alokacja
+GetEntitiesByTag nie mają udowodnionego limitu w natywnej sygnaturze.

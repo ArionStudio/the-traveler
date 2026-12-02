@@ -1,0 +1,62 @@
+{
+  "Job": "click-befae180",
+  "AtUtc": "2026-10-06T22:31:05.7446440Z",
+  "Success": true,
+  "ProcessId": 25484,
+  "Screenshot": "C:\\WitcherMod\\verification\\desktop-map-test-20261007\\click-befae180.png",
+  "WindowTitle": "",
+  "Rect": [
+    980,
+    439,
+    1580,
+    953
+  ],
+  "Controls": [
+    {
+      "Name": "",
+      "Type": "ControlType.Pane",
+      "Id": "",
+      "X": 980,
+      "Y": 439,
+      "Width": 600,
+      "Height": 514
+    },
+    {
+      "Name": "",
+      "Type": "ControlType.Pane",
+      "Id": "1020",
+      "X": 980,
+      "Y": 439,
+      "Width": 600,
+      "Height": 514
+    },
+    {
+      "Name": "Initializing render device...",
+      "Type": "ControlType.Pane",
+      "Id": "1015",
+      "X": 992,
+      "Y": 905,
+      "Width": 390,
+      "Height": 13
+    },
+    {
+      "Name": "\u00a9 2026 CD PROJEKT S.A. All rights reserved.",
+      "Type": "ControlType.Pane",
+      "Id": "1021",
+      "X": 992,
+      "Y": 927,
+      "Width": 240,
+      "Height": 13
+    },
+    {
+      "Name": "BUILD 5.0.1044630 ( Oct  1 2026 )",
+      "Type": "ControlType.Pane",
+      "Id": "1018",
+      "X": 1328,
+      "Y": 927,
+      "Width": 240,
+      "Height": 13
+    }
+  ],
+  "ForegroundPid": 25484
+}

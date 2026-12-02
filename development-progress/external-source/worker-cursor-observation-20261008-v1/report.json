@@ -1,0 +1,24 @@
+{
+  "stage": "source_frozen_offline_passed",
+  "timestampUtc": "2026-10-08T04:09:09.414883+00:00",
+  "sourceHashes": {
+    "mod-development/verification/desktop-runner/worker.ps1": "26a73ea99dd6a6d5149fb6cff9e5e63a0c6ce1533e0d64eb30971fb049bcaf96",
+    "mod-development/verification/desktop-runner/test_worker_input.py": "bc1c4c93f5ffebd2d8512ad0a05e0e741ec9e4fb534f7a20cee2cb064a61e6b1",
+    "/tmp/traveler-worker-cursor-observation-v1/compile-candidate.ps1": "85f271f956deda7d41a0d50b0a55bd3ad9eb6507f87ee32d19a852cc79d9e1b1"
+  },
+  "tests": {
+    "workerInputActualSource": 30,
+    "desktopRunnerTotal": 249
+  },
+  "historyBound": 66,
+  "observationSchema": 1,
+  "transportChanged": false,
+  "settingsChanged": false,
+  "windowsOperationsPerformed": false,
+  "nativeCompilationVerified": false,
+  "runtimeGestureVerified": false,
+  "deployed": false,
+  "scope": "Read-only OS screen/physical cursor samples around existing drag Wait calls. Does not observe engine/Scaleform virtual cursor. API failure is explicitly unavailable; same-space drift is separate from physical values.",
+  "nativeCompileRecipe": "powershell.exe -NoProfile -File compile-candidate.ps1 -CandidateWorker <private-source-copy> -ExpectedSHA256 26a73ea99dd6a6d5149fb6cff9e5e63a0c6ce1533e0d64eb30971fb049bcaf96",
+  "recipeScope": "Extract/compile declarations only and synthetic DTO JSON serialization; never invoke worker loop or Win32 calls."
+}

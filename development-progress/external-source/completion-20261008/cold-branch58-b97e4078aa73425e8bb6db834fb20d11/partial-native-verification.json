@@ -1,0 +1,41 @@
+{
+  "scope": "Native58 current session, partial runtime findings",
+  "recordedAtUtc": "2026-10-09T15:37:17.652183+00:00",
+  "pid": 28620,
+  "loadedSave": "ManualSave_11eed1_7ea4a000_3f37cba.sav",
+  "library": {
+    "opened": true,
+    "readSucceeded": false,
+    "message": "Settings are unavailable.",
+    "reason": "not yet logged by shipped diagnostic",
+    "capture": "/mnt/data/user/agent-state/the-traveler/completion-20261008/cold-branch58-b97e4078aa73425e8bb6db834fb20d11/lifecycle/4785be2015c04816804b79c0262c17e0.png",
+    "log": "/mnt/data/user/agent-state/the-traveler/completion-20261008/cold-branch58-b97e4078aa73425e8bb6db834fb20d11/library-first-open-native.log"
+  },
+  "sharedSettings": {
+    "rendered": true,
+    "nativeRead": "group_index=17,effective_valid=13,missing=0,invalid=0",
+    "log": "/mnt/data/user/agent-state/the-traveler/completion-20261008/cold-branch58-b97e4078aa73425e8bb6db834fb20d11/lifecycle/shared-registration-320001.log"
+  },
+  "snapshot": {
+    "raw": "/mnt/data/user/agent-state/the-traveler/completion-20261008/cold-branch58-b97e4078aa73425e8bb6db834fb20d11/lifecycle/checkpoint-snapshot-310001.log",
+    "parsed": "/mnt/data/user/agent-state/the-traveler/completion-20261008/cold-branch58-b97e4078aa73425e8bb6db834fb20d11/lifecycle/checkpoint-snapshot-310001.recovered.json",
+    "nativeEncodingMismatchIdentified": true,
+    "codec": "native_strchar_clamped_legacy_v1",
+    "diskDurabilityVerified": false
+  },
+  "productComplete": false,
+  "save210001": {
+    "nativeSaveSucceeded": true,
+    "nativeListAccepted": false,
+    "reason": "created_save_delta",
+    "newFiles": [
+      "ManualSave_11eed1_7ea4a000_4883023.sav",
+      "ManualSave_11eed1_7ea4a000_4883023.json",
+      "ManualSave_11eed1_7ea4a000_4883023.png"
+    ],
+    "nativeLog": "/mnt/data/user/agent-state/the-traveler/completion-20261008/cold-branch58-b97e4078aa73425e8bb6db834fb20d11/save210001-native.log",
+    "inspection": "/mnt/data/user/agent-state/the-traveler/completion-20261008/cold-branch58-b97e4078aa73425e8bb6db834fb20d11/save210001-post-inspection.json",
+    "saveRetried": false,
+    "loadPerformed": false
+  }
+}

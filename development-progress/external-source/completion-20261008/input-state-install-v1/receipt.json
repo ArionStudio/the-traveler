@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "id": "fde583d377af498c8a849ab9a98877ba",
+  "scope": "verification-clone-only",
+  "cloneRoot": "C:/WitcherMod/verification/desktop-runner-v1/project/traveler_automation",
+  "notAfterUtc": "2026-10-08T23:00:00+00:00",
+  "startedUtc": "2026-10-08T21:23:25.606425+00:00",
+  "phase": "complete",
+  "complete": true,
+  "outcomeUncertain": false,
+  "editorAbsentVerified": true,
+  "files": [
+    {
+      "source": "/mnt/data/user/agent-state/the-traveler/native-input-state-20261008-v1/traveler_input_state.native.ws",
+      "path": "workspace/scripts/local/witcherplanner/traveler_input_state.ws",
+      "sourceSHA256": "7e28880d1d324cbe70f007856973549c2a18b2d14c27fd7e325862b8bcca1797",
+      "expectedBeforeSHA256": null,
+      "expectNew": true,
+      "utf8BOM": false,
+      "installedSHA256": "7e28880d1d324cbe70f007856973549c2a18b2d14c27fd7e325862b8bcca1797",
+      "destination": "C:/WitcherMod/verification/desktop-runner-v1/project/traveler_automation/workspace/scripts/local/witcherplanner/traveler_input_state.ws",
+      "beforeSHA256": null,
+      "temporary": "C:/WitcherMod/verification/desktop-runner-v1/project/traveler_automation/workspace/scripts/local/witcherplanner/traveler_input_state.ws.traveler-deploy-fde583d377af498c8a849ab9a98877ba.tmp",
+      "backup": null,
+      "state": "verified",
+      "payloadBytes": 5653,
+      "beforeBytes": null
+    }
+  ],
+  "finishedUtc": "2026-10-08T21:23:34.664777+00:00"
+}

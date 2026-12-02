@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "files": [
+    {
+      "source": "/mnt/data/user/agent-state/the-traveler/manual-selection-ui-20261008-v1/candidate-v3/panel_worldmap.redswf",
+      "path": "workspace/gameplay/gui_new/swf/worldmap/panel_worldmap.redswf",
+      "sourceSHA256": "a7bdedbff835e62975eca81d17d33c52118a4146083e3188fbcb34ba869e92d7",
+      "expectedBeforeSHA256": "3a8ae44b5d0cbcb9b72f21aabe94b1be4b3426ffda6cd59bf75737597f8bb785",
+      "expectNew": false,
+      "utf8BOM": false
+    },
+    {
+      "source": "/mnt/data/user/agent-state/the-traveler/manual-selection-localization-20261008-v1/LocalEditorStringDataBaseW3_UTF8_mod.db",
+      "path": "LocalEditorStringDataBaseW3_UTF8_mod.db",
+      "sourceSHA256": "9f92a090b55fa08a3838f32509e6fe1f19d05f0035f208e9d53307742af41fdc",
+      "expectedBeforeSHA256": "18afd873fee48427cb911f102205e9474fb624e5523e5f8a76042dc9a9b1922a",
+      "expectNew": false,
+      "utf8BOM": false
+    },
+    {
+      "source": "/home/user/projects/private/the-traveler/mod-development/verification/desktop-runner/traveler_test_map_lifecycle.ws",
+      "path": "workspace/scripts/local/travelerprobes/traveler_test_map_lifecycle.ws",
+      "sourceSHA256": "372c9d860835493c0987cb3cf6b0b74e4589d3488d0354d9ef966bbfcc1e4a15",
+      "expectedBeforeSHA256": "25cb645fe9bac3c0d59fb6bb441729a504e234f9ddfcd74ae43466e67f0e1e7b",
+      "expectNew": false,
+      "utf8BOM": true
+    }
+  ]
+}

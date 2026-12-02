@@ -1,0 +1,34 @@
+{
+  "candidate_only": true,
+  "no_gui_or_project_deployment": true,
+  "source_hashes": {
+    "planner_journal_catalogue.ws": "5bcae8dd17998538307597240ec393248b6618ca12c89042bf1b51f34628ca89",
+    "planner_objective_details.ws": "5095dece0b921f641fbd49fecfd1ae880ea75682c786ee6dba7ce903cd36bc90",
+    "planner_journal_browser_owner.ws": "83d009605494b90a264684fc86f17ae03e5d12e3ff3cd422dfe2193be3855aae"
+  },
+  "tests_sha256": "131a8fd4738687a9331df04d86c04fe27d3b1a7771a42f436acc951d2a60fc95",
+  "actual_source_tests": 34,
+  "mutation_controls": 8,
+  "receipt": {
+    "Name": "compile-objective-browser-bound-v1",
+    "Executable": "C:\\WitcherMod\\verification\\g0-isolated\\toolkit\\bin\\x64_RedKit\\wcc_lite.exe",
+    "GameLaunchRequested": false,
+    "ProcessId": 9400,
+    "StartedUtc": "2026-10-08T00:28:39.9387125Z",
+    "Status": "exited",
+    "ExitCode": 0,
+    "Arguments": "compilescripts C:\\WitcherMod\\verification\\g0-isolated\\depot\\scripts -patch=C:\\WitcherMod\\verification\\objective-browser-bound-20261008-v1\\source -out=C:\\WitcherMod\\verification\\objective-browser-bound-20261008-v1\\outputs\\v1\\ -agreetoterms -noninteractivecrash -uncookDir C:\\WitcherMod\\verification\\g0-isolated\\depot\\ -workspaceDir C:\\WitcherMod\\verification\\objective-browser-bound-20261008-v1\\workspace\\"
+  },
+  "bootstrap_error_lines_before_first_parse": 26,
+  "script_error_lines": 0,
+  "metadata_assert_lines": 17,
+  "generated_code_nodes": [
+    "1366489",
+    "5062"
+  ],
+  "blob_bytes": 19705,
+  "blob_sha256": "cda14c6e27f965207f8f5736d7c8de377749b8a49f7594b3d6e271d0fdb86432",
+  "native_gui_lifetime_only": true,
+  "actual_binding_or_focus_runtime_verified": false,
+  "actual_save_identity_detected": false
+}

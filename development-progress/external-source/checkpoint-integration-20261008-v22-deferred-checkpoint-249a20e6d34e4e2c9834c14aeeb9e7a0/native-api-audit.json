@@ -1,0 +1,138 @@
+{
+  "schemaVersion": 1,
+  "scope": "Manual audit of every newly used direct native API in deferred checkpoint; not a full typechecker",
+  "receiverRepair": "CGameplayEntity has no GetLevel; captured CR4Player is grounded by stock menuBase assignment and shipped method declaration",
+  "bindings": [
+    {
+      "api": "player.GetLevel",
+      "receiverType": "CR4Player",
+      "nativePath": "/tmp/witcher-feasibility-current/ground-route-full-imports/scripts/game/player/r4Player.ws",
+      "nativeSourceSHA256": "1c5b4a33875d68f03a07e6b35a031345f68c334794ac798ab4284a99ca40c15a",
+      "line": 466,
+      "signatureOrStockUsage": "public function GetLevel() : int"
+    },
+    {
+      "api": "thePlayer assignment to CR4Player",
+      "receiverType": "CR4Player",
+      "nativePath": "/tmp/witcher-audit/planner-real-data/menuBase.ws",
+      "nativeSourceSHA256": "e930a1173dce0b9acc9c9c9867547ffa61dc943834eb461c6c8d14a01662d11d",
+      "line": 188,
+      "signatureOrStockUsage": "var player : CR4Player; then player = thePlayer"
+    },
+    {
+      "api": "actual Geralt override",
+      "receiverType": "W3PlayerWitcher extends CR4Player",
+      "nativePath": "/tmp/witcher-feasibility-current/level-risk-source/game/player/playerWitcher.ws",
+      "nativeSourceSHA256": "12d089b69c5abe3a6f930acf3f5e963c5d4aa0c60b397dce0ce3d68705f3b0aa",
+      "line": 9335,
+      "signatureOrStockUsage": "public function GetLevel() : int {return levelManager.GetLevel();}"
+    },
+    {
+      "api": "GetGuiManager",
+      "receiverType": "CR4Game",
+      "nativePath": "/tmp/witcher-feasibility-current/ground-route-full-imports/scripts/game/r4Game.ws",
+      "nativeSourceSHA256": "d800caaf40fff71901f7c056b2fa1397b573710563a27ef766e466d5a2469431",
+      "line": 234,
+      "signatureOrStockUsage": "import final function GetGuiManager() : CR4GuiManager;"
+    },
+    {
+      "api": "GetJournalManager",
+      "receiverType": "CR4Game",
+      "nativePath": "/tmp/witcher-feasibility-current/ground-route-full-imports/scripts/game/r4Game.ws",
+      "nativeSourceSHA256": "d800caaf40fff71901f7c056b2fa1397b573710563a27ef766e466d5a2469431",
+      "line": 224,
+      "signatureOrStockUsage": "import final function GetJournalManager() : CWitcherJournalManager;"
+    },
+    {
+      "api": "GetWorld",
+      "receiverType": "CGame inherited by CCommonGame/CR4Game",
+      "nativePath": "/tmp/witcher-feasibility-current/ground-route-full-imports/scripts/engine/game.ws",
+      "nativeSourceSHA256": "bd08072a0d58b33cde9ee67d32193491989a4a4becaaa3988868e69262137af4",
+      "line": 155,
+      "signatureOrStockUsage": "import final function GetWorld() : CWorld;"
+    },
+    {
+      "api": "FactsQuerySum",
+      "receiverType": "global",
+      "nativePath": "/tmp/witcher-feasibility-current/ground-route-full-imports/scripts/game/facts.ws",
+      "nativeSourceSHA256": "5dac2120120657b38e346612d4de48656ba107362c413c8076d3b493bfc85fe9",
+      "line": 17,
+      "signatureOrStockUsage": "import function FactsQuerySum( ID : string ) : int;"
+    },
+    {
+      "api": "StrLen",
+      "receiverType": "global",
+      "nativePath": "/tmp/witcher-feasibility-current/ground-route-full-imports/scripts/core/string.ws",
+      "nativeSourceSHA256": "8175102ffa4930e2454c1d108a1cd81cfee1d2dbc585cea1befb7f9ed8c27d52",
+      "line": 6,
+      "signatureOrStockUsage": "import function StrLen( str : string ) : int;"
+    },
+    {
+      "api": "LogChannel",
+      "receiverType": "global",
+      "nativePath": "/tmp/witcher-feasibility-current/ground-route-full-imports/scripts/core/misc.ws",
+      "nativeSourceSHA256": "60273aebc25f572f26318102e146cdd80cc086504d2e16a9c66d5d04b71d82f3",
+      "line": 9,
+      "signatureOrStockUsage": "import function LogChannel( channel : name, text : string );"
+    },
+    {
+      "api": "GetUniqueScriptTag and guid",
+      "receiverType": "CJournalBase",
+      "nativePath": "/tmp/witcher-audit/planner-real-data/journal.ws",
+      "nativeSourceSHA256": "db0c9586e6ec1d83a4b8bc2652fa66cd17cbb4bb859263a1b89cc11e1034ace1",
+      "line": 8,
+      "signatureOrStockUsage": "guid : CGUID; GetUniqueScriptTag() : name;"
+    },
+    {
+      "api": "IsMutuallyExclusive and GetParentQuest",
+      "receiverType": "CJournalQuestObjective",
+      "nativePath": "/tmp/witcher-audit/planner-real-data/journal.ws",
+      "nativeSourceSHA256": "db0c9586e6ec1d83a4b8bc2652fa66cd17cbb4bb859263a1b89cc11e1034ace1",
+      "line": 41,
+      "signatureOrStockUsage": "IsMutuallyExclusive() : bool; GetParentQuest() : CJournalQuest;"
+    },
+    {
+      "api": "GetEntryStatus",
+      "receiverType": "CJournalManager inherited by CWitcherJournalManager",
+      "nativePath": "/tmp/witcher-audit/planner-real-data/journal.ws",
+      "nativeSourceSHA256": "db0c9586e6ec1d83a4b8bc2652fa66cd17cbb4bb859263a1b89cc11e1034ace1",
+      "line": 214,
+      "signatureOrStockUsage": "GetEntryStatus(journalEntry : CJournalBase) : EJournalStatus;"
+    },
+    {
+      "api": "GetEntryByTag",
+      "receiverType": "CJournalManager",
+      "nativePath": "/tmp/witcher-audit/planner-real-data/journal.ws",
+      "nativeSourceSHA256": "db0c9586e6ec1d83a4b8bc2652fa66cd17cbb4bb859263a1b89cc11e1034ace1",
+      "line": 230,
+      "signatureOrStockUsage": "GetEntryByTag(tag : name) : CJournalBase;"
+    },
+    {
+      "api": "Array Insert",
+      "receiverType": "array<name> stock generic use",
+      "nativePath": "/tmp/witcher-feasibility-current/ground-route-full-imports/scripts/core/array.ws",
+      "nativeSourceSHA256": "cbfb2a77f6deeaec12b10ec014d6039437cca8829f3e09f94ca67fa8e965aeca",
+      "line": 185,
+      "signatureOrStockUsage": "ret.Insert(j, names[i]);"
+    },
+    {
+      "api": "Array PushBack/Size",
+      "receiverType": "array<name> stock generic use",
+      "nativePath": "/tmp/witcher-feasibility-current/ground-route-full-imports/scripts/core/array.ws",
+      "nativeSourceSHA256": "cbfb2a77f6deeaec12b10ec014d6039437cca8829f3e09f94ca67fa8e965aeca",
+      "line": 176,
+      "signatureOrStockUsage": "ret.PushBack(names[0]); names.Size();"
+    },
+    {
+      "api": "Array Clear",
+      "receiverType": "array stock generic use",
+      "nativePath": "/tmp/witcher-audit/planner-real-data/journalQuestMenu.ws",
+      "nativeSourceSHA256": "bd048763f2f901abc0cf988fa544b62067f4eeeb77a22ca925d4f6b324ba206b",
+      "line": 207,
+      "signatureOrStockUsage": "stock journal arrays Clear();"
+    }
+  ],
+  "existingOwnedHelperDependencies": "Methods and fields from exact native-compiled v15 checkpoint/manual/browser baseline, unchanged",
+  "nativeGenericArrayInstantiationPending": "Struct insertion must still pass v22 official compile",
+  "behaviorTestsDoNotProveNativeTypes": true
+}

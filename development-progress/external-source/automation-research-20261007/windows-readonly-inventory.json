@@ -1,0 +1,44 @@
+{
+  "OS": "Microsoft Windows 11 Pro",
+  "Version": "10.0.26300",
+  "GPU": [
+    {
+      "Name": "Intel(R) UHD Graphics",
+      "DriverVersion": "31.0.101.3302"
+    },
+    {
+      "Name": "AMD Radeon RX 7900 XTX",
+      "DriverVersion": "32.0.32015.2008"
+    }
+  ],
+  "SSHSession": 0,
+  "DesktopProcesses": [
+    {
+      "ProcessName": "editor",
+      "Id": 23724,
+      "SessionId": 1
+    },
+    {
+      "ProcessName": "explorer",
+      "Id": 10604,
+      "SessionId": 1
+    }
+  ],
+  "Tasks": [
+    {
+      "Name": "TravelerDesktopMapTest-20261007",
+      "State": "Ready",
+      "LogonType": "Interactive",
+      "RunLevel": "Limited",
+      "TriggerCount": 1
+    }
+  ],
+  "Commands": {
+    "winget": "C:\\Users\\user\\AppData\\Local\\Microsoft\\WindowsApps\\winget.exe",
+    "py": null,
+    "winapp": null,
+    "dotnet": null,
+    "python": "C:\\Users\\user\\AppData\\Local\\Microsoft\\WindowsApps\\python.exe"
+  },
+  "Sessions": " USERNAME              SESSIONNAME        ID  STATE   IDLE TIME  LOGON TIME\n user                 console             1  Active      none   10/7/2026 1:41 PM"
+}

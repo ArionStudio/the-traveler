@@ -1,0 +1,58 @@
+[
+  {
+    "name": ".text",
+    "virtualAddress": 4096,
+    "virtualSize": 99515791,
+    "rawSize": 99515904,
+    "rawAddress": 1536
+  },
+  {
+    "name": ".rdata",
+    "virtualAddress": 99520512,
+    "virtualSize": 83912216,
+    "rawSize": 83912704,
+    "rawAddress": 99517440
+  },
+  {
+    "name": ".data",
+    "virtualAddress": 183435264,
+    "virtualSize": 47709512,
+    "rawSize": 6952448,
+    "rawAddress": 183430144
+  },
+  {
+    "name": ".pdata",
+    "virtualAddress": 231145472,
+    "virtualSize": 5668320,
+    "rawSize": 5668352,
+    "rawAddress": 190382592
+  },
+  {
+    "name": "_RDATA",
+    "virtualAddress": 236814336,
+    "virtualSize": 79120,
+    "rawSize": 79360,
+    "rawAddress": 196050944
+  },
+  {
+    "name": ".fptable",
+    "virtualAddress": 236896256,
+    "virtualSize": 256,
+    "rawSize": 512,
+    "rawAddress": 196130304
+  },
+  {
+    "name": ".rsrc",
+    "virtualAddress": 236900352,
+    "virtualSize": 398216,
+    "rawSize": 398336,
+    "rawAddress": 196130816
+  },
+  {
+    "name": ".reloc",
+    "virtualAddress": 237301760,
+    "virtualSize": 1658140,
+    "rawSize": 1658368,
+    "rawAddress": 196529152
+  }
+]

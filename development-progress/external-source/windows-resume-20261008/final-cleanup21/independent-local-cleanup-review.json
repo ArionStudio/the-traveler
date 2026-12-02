@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "reviewedAtUtc": "2026-10-08T07:34:43.344501+00:00",
+  "result": "completed_receipt_consistent_with_expected_baselines_and_local_evidence",
+  "receipt": "/mnt/data/user/agent-state/the-traveler/windows-resume-20261008/final-cleanup21/receipt.json",
+  "receiptSHA256": "07c8fc811d0e136c8f825767324fcd04c7e263c55bab5bd0854fb0411564d0cd",
+  "recordedCompletedUtc": "2026-10-08T07:32:15.059681+00:00",
+  "checks": {
+    "receiptComplete": true,
+    "recordedEditorAbsent": true,
+    "recordedWorkerAbsentTaskReady": true,
+    "recordedOriginal3HashesMatchExpected": true,
+    "localEditorLogHashMatchesReceipt": true,
+    "nativeTimedAutosaveOrSaveWriteMarkerCount": 0,
+    "localPreRestoreIniHashMatchesReceiptBefore": true,
+    "localChosenIniSnapshotHashMatchesRecordedRestore": true,
+    "remoteBaselineIniArchiveHashMatchesReceipt": true,
+    "iniRestoreNativeReadbackVerifiedInReceipt": true
+  },
+  "iniReconciliation": "Two archived INI snapshots differ. The recorded chosen snapshot is the local before-automation copy (feae35bf\u2026), not the older remote baseline (5994c0ff\u2026). Archived live.ini is the pre-restore file (ce14a24e\u2026), which matches receipt.beforeSHA256.",
+  "limits": [
+    "Local-only review; no Windows actions or independent new process/status/filesystem reads.",
+    "Original-file preservation/process absence/INI target readback rely on recorded root receipt; local logs and archivedINIbytes were independently hashed.",
+    "No post-restoration liveINIbytes were downloaded by this reviewer.",
+    "The final native log has zero matches for the four specified save-write/autosave markers; absence of arbitrary unlogged writes is not claimed."
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "frameHeaderUnchanged": true,
+  "allCookedABCBytesExactlyMatchCandidate": true,
+  "ABCTagsByteIdentical": 5,
+  "nativeImportedNonABCTags": 855,
+  "nativeTagsByteIdenticalToPriorImport": 849,
+  "generatedNamespaceOnlyTags": 6,
+  "allNativeTagsEqualAfterExactNamespaceNormalization": true,
+  "ownedClassesExactlyOnce": 7,
+  "nativeTexturePixelsVerified": false,
+  "nativeRenderingVerified": false,
+  "comparisonBaseline": "/mnt/data/user/agent-state/the-traveler/completion-20261008/native-ui-v10-controller/panel_worldmap.gfx",
+  "comparisonBaselineSHA256": "517a5173606c036305300be5c5df61bdd9da13b21cf00c088f0493588db1ff1a",
+  "candidateSHA256": "b1cf15c7def67e537e18b7d5bf848b3be90e7f6f783447ec623d7d49567956c7",
+  "importedGfxSHA256": "83491d89b49e49208f2f21bf7d84dba9ff8b020a688dfa7a6e68d312455f1f98",
+  "validatorSourceSHA256": "29d7aec873b650b88319b4284de55cdbb01c209c2c58e8970945e79b61398072",
+  "claimLimit": "Exact cooked ABC and native asset structure/reference equality after narrowly replacing the generated exporter namespace. Native texture pixels, rendering and inputs unverified."
+}

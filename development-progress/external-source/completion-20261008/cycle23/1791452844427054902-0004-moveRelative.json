@@ -1,0 +1,30 @@
+{
+  "requireButtonsUp": true,
+  "completedIncrements": 0,
+  "id": "f7ff8c9d3dd44ea6a4d77b4fed7e99b6",
+  "relativePacketUnits": "OS-relative-motion",
+  "nativeCursorVerified": false,
+  "buttonDownInjected": false,
+  "inputAttempted": false,
+  "applicationEffectVerified": false,
+  "inputDispatched": false,
+  "cursorObservations": [],
+  "inputOutcomeUnknown": false,
+  "cursorObservationSchema": 1,
+  "cursorObservationTruncated": false,
+  "buttonOrKeyReleased": false,
+  "pointerMoveAttempted": false,
+  "pointerMoved": false,
+  "error": "Exception calling \"MoveRelative\" with \"6\" argument(s): \"Relative move bounds rejected\"",
+  "partialDispatched": false,
+  "elapsedMs": 19.7669,
+  "releaseAttempted": false,
+  "requestedDelta": [
+    224,
+    -44
+  ],
+  "cursorCoordinateSpace": "dpi-aware-screen-drift;physical-cursor-also-recorded",
+  "ok": false,
+  "workerPid": 2356,
+  "clientElapsedMs": 1084.0905120130628
+}

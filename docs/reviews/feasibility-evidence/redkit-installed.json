@@ -1,0 +1,54 @@
+{
+  "format": "witcher-installed-redkit-v1",
+  "atUtc": "2026-10-06T12:37:42.660143+00:00",
+  "method": "Read-only SSH directory, file version and Steam manifest inspection; no executable invoked.",
+  "steamAppId": 2684660,
+  "steamBuildId": "25651183",
+  "sourceFolders": [
+    "r4data/scripts",
+    "r4data/gameplay/gui_new/actionscript",
+    "r4data/gameplay/gui_new/fla"
+  ],
+  "tools": [
+    {
+      "directory": false,
+      "name": "bundlebuilder.exe",
+      "bytes": 156766160,
+      "version": null
+    },
+    {
+      "directory": false,
+      "name": "editor.exe",
+      "bytes": 198202320,
+      "version": "5.0.0.1044630(Build Machine)"
+    },
+    {
+      "directory": false,
+      "name": "r4Launcher.exe",
+      "bytes": 163703248,
+      "version": "5.0.0.1044630(Build Machine)"
+    },
+    {
+      "directory": false,
+      "name": "scriptStudio.exe",
+      "bytes": 13487568,
+      "version": null
+    },
+    {
+      "directory": false,
+      "name": "wcc_lite.exe",
+      "bytes": 150681040,
+      "version": null
+    },
+    {
+      "directory": false,
+      "name": "witcher3Release.exe",
+      "bytes": 160962512,
+      "version": "5.0.0.1040524(Build Machine)"
+    }
+  ],
+  "gameExecutableUsed": "Original game through Steam for eventual authorized native tests, not editor witcher3Release.exe.",
+  "nativeRuntimeTested": false,
+  "modInstalled": false,
+  "gameOrEditorFilesChanged": false
+}

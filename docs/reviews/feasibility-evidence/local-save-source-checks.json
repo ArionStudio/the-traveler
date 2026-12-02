@@ -1,0 +1,525 @@
+{
+  "format": "witcher-mod-local-feasibility-evidence-v1",
+  "atUtc": "2026-10-06T11:39:23.637298+00:00",
+  "status": "copied-fixture checks passed; native feasibility partial",
+  "sources": [
+    {
+      "path": "/tmp/witcher-audit/commonMapManager.ws",
+      "sha256": "e64cabf2a1dc155fa81d7ae0207865cdb3f27d8a2fe4f4bd33e3c9243a90bb50"
+    },
+    {
+      "path": "/home/user/Desktop/Witcher3-Velen/windows-sync/WitcherSaveReader.cs",
+      "sha256": "4aa2c028da8f1ec02f5da74f3ee35fed173354ba9a1314546b7d66314673b878"
+    },
+    {
+      "path": "/home/user/Desktop/Witcher3-Velen/app/src/save-choice-rules.json",
+      "sha256": "c0c3131dae67c2ac047f014eb2c50f345edf658d27963573303f1a70daaca2b9"
+    },
+    {
+      "path": "/tmp/witcher-world/Witcher3SaveFile.cs",
+      "sha256": "a3e2f774f54446c3bab4ac8bcfaf161a190129315f70766c9a58db124dc87e81"
+    },
+    {
+      "path": "/tmp/witcher-audit/game_hub_pins_prolog_village.w2em",
+      "sha256": "c11337270dfbaccdffe9713b782407520a8afc7576456becff97f7be6abce871"
+    }
+  ],
+  "fixtures": [
+    {
+      "fixture": "/tmp/witcher-audit/latest.sav",
+      "saveSha256": "fcbc11d540c4e795cebc18380129396e0c7bb4f7f396f5bc7a9c8d67282f0bfd",
+      "saveVersion": 66,
+      "copiedSaveUnchanged": true,
+      "playthroughId": "6ac1755400000308",
+      "activeGameOrNewestSaveProven": false,
+      "journal": {
+        "entries": 691,
+        "states": {
+          "JS_Active": 354,
+          "JS_Inactive": 145,
+          "JS_Success": 190,
+          "JS_Failed": 2
+        }
+      },
+      "facts": {
+        "names": 2649,
+        "events": 2123,
+        "permanentEvents": 1766,
+        "otherExpiryEvents": 357,
+        "nonPermanentOnlyNames": 189,
+        "expiryInterpretation": "Raw values preserved. Non-permanent events are not automatically evidence of historical choices."
+      },
+      "mapTags": {
+        "KnownMapPinTags": 66,
+        "DiscoveredMapPinTags": 55,
+        "DisabledMapPinTags": 30
+      },
+      "whiteOrchardServices": [
+        {
+          "nativeName": "woesong_bridge",
+          "type": "RoadSign",
+          "known": false,
+          "discovered": true,
+          "disabled": false
+        },
+        {
+          "nativeName": "woodcutters_lodge",
+          "type": "RoadSign",
+          "known": false,
+          "discovered": true,
+          "disabled": false
+        },
+        {
+          "nativeName": "Nilfgaard_camp",
+          "type": "RoadSign",
+          "known": false,
+          "discovered": true,
+          "disabled": false
+        },
+        {
+          "nativeName": "Windmill",
+          "type": "RoadSign",
+          "known": false,
+          "discovered": true,
+          "disabled": false
+        },
+        {
+          "nativeName": "River_crossing",
+          "type": "RoadSign",
+          "known": false,
+          "discovered": true,
+          "disabled": false
+        },
+        {
+          "nativeName": "Crossroads",
+          "type": "RoadSign",
+          "known": false,
+          "discovered": true,
+          "disabled": false
+        },
+        {
+          "nativeName": "Broken_bridge",
+          "type": "RoadSign",
+          "known": false,
+          "discovered": true,
+          "disabled": false
+        },
+        {
+          "nativeName": "ransacked_village",
+          "type": "RoadSign",
+          "known": false,
+          "discovered": true,
+          "disabled": false
+        },
+        {
+          "nativeName": "bridge_gate",
+          "type": "RoadSign",
+          "known": false,
+          "discovered": true,
+          "disabled": false
+        },
+        {
+          "nativeName": "well_village",
+          "type": "RoadSign",
+          "known": false,
+          "discovered": true,
+          "disabled": false
+        },
+        {
+          "nativeName": "graves_whetstone",
+          "type": "Whetstone",
+          "known": false,
+          "discovered": true,
+          "disabled": false
+        },
+        {
+          "nativeName": "prologue_village_noticeboard",
+          "type": "NoticeBoard",
+          "known": false,
+          "discovered": true,
+          "disabled": false
+        },
+        {
+          "nativeName": "prolog_player_stash",
+          "type": "PlayerStash",
+          "known": false,
+          "discovered": false,
+          "disabled": false
+        },
+        {
+          "nativeName": "nilf_whetstone",
+          "type": "Whetstone",
+          "known": false,
+          "discovered": true,
+          "disabled": false
+        },
+        {
+          "nativeName": "nilf_armorbench",
+          "type": "ArmorRepairTable",
+          "known": false,
+          "discovered": true,
+          "disabled": false
+        },
+        {
+          "nativeName": "whale_whetstone",
+          "type": "Whetstone",
+          "known": false,
+          "discovered": false,
+          "disabled": false
+        }
+      ],
+      "existingChoiceRules": {
+        "total": 83,
+        "fields": {
+          "journalAny": 81,
+          "journalAll": 1,
+          "successAny": 5,
+          "factsAll": 0
+        },
+        "catalogueDecisions": 60,
+        "catalogueOptions": 132,
+        "ruleCoveredDecisions": 47,
+        "ruleCoveredOptions": 83,
+        "positiveCandidateRulesInFixture": [
+          {
+            "decisionId": "arsonist",
+            "optionId": "escort",
+            "sourceGUIDs": [
+              "86d534274ede7f1bb99ad28f7a31bf98",
+              "eb19307548cfb3a74a0b3fae3c7872f4"
+            ]
+          },
+          {
+            "decisionId": "rhosyn",
+            "optionId": "help",
+            "sourceGUIDs": [
+              "9e9a6fa2463ea0d3c2bf5db143632523"
+            ]
+          }
+        ],
+        "singleCandidateDecisions": {
+          "arsonist": "escort",
+          "rhosyn": "help"
+        },
+        "ambiguousCandidates": {},
+        "oppositeOptionFixturesValidated": false
+      },
+      "playerLevelCandidate": {
+        "status": "unique structurally parsed player-level-manager candidate",
+        "level": 3,
+        "offset": 3121986,
+        "ownerType": "handle:W3PlayerWitcher",
+        "nativeJournalOrScreenshotCompared": false
+      },
+      "gwent": {
+        "collections": [
+          {
+            "collection": "SBCollectionCardSize",
+            "entries": 32
+          },
+          {
+            "collection": "SBLeaderCollectionCardSize",
+            "entries": 7
+          }
+        ],
+        "uniqueCardIndices": 39,
+        "totalCopies": 48,
+        "cards": {
+          "3": 2,
+          "114": 1,
+          "111": 1,
+          "115": 1,
+          "116": 1,
+          "120": 1,
+          "121": 1,
+          "125": 2,
+          "135": 1,
+          "145": 1,
+          "146": 1,
+          "150": 3,
+          "107": 1,
+          "246": 1,
+          "160": 3,
+          "175": 1,
+          "106": 1,
+          "108": 1,
+          "136": 1,
+          "130": 1,
+          "251": 1,
+          "140": 1,
+          "4": 2,
+          "255": 1,
+          "0": 1,
+          "13": 1,
+          "1": 1,
+          "28": 1,
+          "6": 2,
+          "112": 1,
+          "5": 2,
+          "113": 1,
+          "2002": 1,
+          "2001": 1,
+          "3001": 1,
+          "1001": 1,
+          "4001": 1,
+          "1002": 1,
+          "1003": 1
+        },
+        "cardIdentityAndAcquisitionNotYetAudited": true
+      },
+      "matchingExistingExportComparisons": [],
+      "safety": "Only read copied input saves/resources; outputs outside game. No native runtime, save creation, installation or current-state modification."
+    },
+    {
+      "fixture": "/tmp/witcher-world/latest.sav",
+      "saveSha256": "1fa56931d21f2d53fe3e3170bb44a8bdfef74d6a0eea0ca12c972685181fee82",
+      "saveVersion": 66,
+      "copiedSaveUnchanged": true,
+      "playthroughId": "6ac1755400000308",
+      "activeGameOrNewestSaveProven": false,
+      "journal": {
+        "entries": 692,
+        "states": {
+          "JS_Active": 354,
+          "JS_Inactive": 145,
+          "JS_Success": 191,
+          "JS_Failed": 2
+        }
+      },
+      "facts": {
+        "names": 2662,
+        "events": 2260,
+        "permanentEvents": 1780,
+        "otherExpiryEvents": 480,
+        "nonPermanentOnlyNames": 233,
+        "expiryInterpretation": "Raw values preserved. Non-permanent events are not automatically evidence of historical choices."
+      },
+      "mapTags": {
+        "KnownMapPinTags": 66,
+        "DiscoveredMapPinTags": 57,
+        "DisabledMapPinTags": 31
+      },
+      "whiteOrchardServices": [
+        {
+          "nativeName": "woesong_bridge",
+          "type": "RoadSign",
+          "known": false,
+          "discovered": true,
+          "disabled": false
+        },
+        {
+          "nativeName": "woodcutters_lodge",
+          "type": "RoadSign",
+          "known": false,
+          "discovered": true,
+          "disabled": false
+        },
+        {
+          "nativeName": "Nilfgaard_camp",
+          "type": "RoadSign",
+          "known": false,
+          "discovered": true,
+          "disabled": false
+        },
+        {
+          "nativeName": "Windmill",
+          "type": "RoadSign",
+          "known": false,
+          "discovered": true,
+          "disabled": false
+        },
+        {
+          "nativeName": "River_crossing",
+          "type": "RoadSign",
+          "known": false,
+          "discovered": true,
+          "disabled": false
+        },
+        {
+          "nativeName": "Crossroads",
+          "type": "RoadSign",
+          "known": false,
+          "discovered": true,
+          "disabled": false
+        },
+        {
+          "nativeName": "Broken_bridge",
+          "type": "RoadSign",
+          "known": false,
+          "discovered": true,
+          "disabled": false
+        },
+        {
+          "nativeName": "ransacked_village",
+          "type": "RoadSign",
+          "known": false,
+          "discovered": true,
+          "disabled": false
+        },
+        {
+          "nativeName": "bridge_gate",
+          "type": "RoadSign",
+          "known": false,
+          "discovered": true,
+          "disabled": false
+        },
+        {
+          "nativeName": "well_village",
+          "type": "RoadSign",
+          "known": false,
+          "discovered": true,
+          "disabled": false
+        },
+        {
+          "nativeName": "graves_whetstone",
+          "type": "Whetstone",
+          "known": false,
+          "discovered": true,
+          "disabled": false
+        },
+        {
+          "nativeName": "prologue_village_noticeboard",
+          "type": "NoticeBoard",
+          "known": false,
+          "discovered": true,
+          "disabled": false
+        },
+        {
+          "nativeName": "prolog_player_stash",
+          "type": "PlayerStash",
+          "known": false,
+          "discovered": false,
+          "disabled": false
+        },
+        {
+          "nativeName": "nilf_whetstone",
+          "type": "Whetstone",
+          "known": false,
+          "discovered": true,
+          "disabled": false
+        },
+        {
+          "nativeName": "nilf_armorbench",
+          "type": "ArmorRepairTable",
+          "known": false,
+          "discovered": true,
+          "disabled": false
+        },
+        {
+          "nativeName": "whale_whetstone",
+          "type": "Whetstone",
+          "known": false,
+          "discovered": false,
+          "disabled": false
+        }
+      ],
+      "existingChoiceRules": {
+        "total": 83,
+        "fields": {
+          "journalAny": 81,
+          "journalAll": 1,
+          "successAny": 5,
+          "factsAll": 0
+        },
+        "catalogueDecisions": 60,
+        "catalogueOptions": 132,
+        "ruleCoveredDecisions": 47,
+        "ruleCoveredOptions": 83,
+        "positiveCandidateRulesInFixture": [
+          {
+            "decisionId": "arsonist",
+            "optionId": "escort",
+            "sourceGUIDs": [
+              "86d534274ede7f1bb99ad28f7a31bf98",
+              "eb19307548cfb3a74a0b3fae3c7872f4"
+            ]
+          },
+          {
+            "decisionId": "rhosyn",
+            "optionId": "help",
+            "sourceGUIDs": [
+              "9e9a6fa2463ea0d3c2bf5db143632523"
+            ]
+          }
+        ],
+        "singleCandidateDecisions": {
+          "arsonist": "escort",
+          "rhosyn": "help"
+        },
+        "ambiguousCandidates": {},
+        "oppositeOptionFixturesValidated": false
+      },
+      "playerLevelCandidate": {
+        "status": "unique structurally parsed player-level-manager candidate",
+        "level": 3,
+        "offset": 3138327,
+        "ownerType": "handle:W3PlayerWitcher",
+        "nativeJournalOrScreenshotCompared": false
+      },
+      "gwent": {
+        "collections": [
+          {
+            "collection": "SBCollectionCardSize",
+            "entries": 37
+          },
+          {
+            "collection": "SBLeaderCollectionCardSize",
+            "entries": 7
+          }
+        ],
+        "uniqueCardIndices": 44,
+        "totalCopies": 53,
+        "cards": {
+          "3": 2,
+          "114": 1,
+          "111": 1,
+          "115": 1,
+          "116": 1,
+          "120": 1,
+          "121": 1,
+          "401": 1,
+          "125": 2,
+          "135": 1,
+          "145": 1,
+          "146": 1,
+          "241": 1,
+          "150": 3,
+          "245": 1,
+          "107": 1,
+          "246": 1,
+          "160": 3,
+          "175": 1,
+          "106": 1,
+          "108": 1,
+          "136": 1,
+          "130": 1,
+          "251": 1,
+          "252": 1,
+          "140": 1,
+          "4": 2,
+          "255": 1,
+          "0": 1,
+          "13": 1,
+          "205": 1,
+          "1": 1,
+          "28": 1,
+          "6": 2,
+          "112": 1,
+          "5": 2,
+          "113": 1,
+          "2002": 1,
+          "2001": 1,
+          "3001": 1,
+          "1001": 1,
+          "4001": 1,
+          "1002": 1,
+          "1003": 1
+        },
+        "cardIdentityAndAcquisitionNotYetAudited": true
+      },
+      "matchingExistingExportComparisons": [],
+      "safety": "Only read copied input saves/resources; outputs outside game. No native runtime, save creation, installation or current-state modification."
+    }
+  ],
+  "lineage": "Matching playthrough IDs are not proof of checkpoint ancestry. These are not intentionally opposite-choice fixtures."
+}

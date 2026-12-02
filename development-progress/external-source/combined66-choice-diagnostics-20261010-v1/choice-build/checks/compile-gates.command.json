@@ -1,0 +1,10 @@
+[
+  "javac",
+  "-cp",
+  "/tmp/witcher-audit/ffdec/ffdec-cli.jar",
+  "/tmp/witcher-audit/planned-choice65-linux-20261010-v3/gate/MutateInsertionArtifact.java",
+  "/tmp/witcher-audit/planned-choice65-linux-20261010-v3/gate/VerifyAllMap.java",
+  "/tmp/witcher-audit/planned-choice65-linux-20261010-v3/gate/VerifyChoicePlansAssets.java",
+  "/tmp/witcher-audit/planned-choice65-linux-20261010-v3/gate/VerifyManagement.java",
+  "/tmp/witcher-audit/planned-choice65-linux-20261010-v3/gate/VerifyOwnedBytecode.java"
+]

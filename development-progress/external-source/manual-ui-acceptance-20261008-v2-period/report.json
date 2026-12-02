@@ -1,0 +1,13 @@
+{
+  "atUtc": "2026-10-08T05:36:33.984492+00:00",
+  "sources": {
+    "manual_acceptance.py": "93d408bbbecadad137175f62498301e7eb10659e235ba18a855dbeba26f8d440",
+    "test_manual_acceptance.py": "9a3f141220473de993d5a645eadee3370d13aeebb8dd99a33feb33e901e551cf"
+  },
+  "focusedCasesPassed": 23,
+  "change": "Only move_first_down key changed PAGEDOWN to PERIOD; actual sequence assertions prohibit PageUp/PageDown. Reservations and no replay remain unchanged.",
+  "nativeFindingFromParent": "Cycle16 native membership move applied, but PageDown also opened CommonMenu Inventory; native full acceptance failed.",
+  "nativeNewKeyTrialVerified": false,
+  "windowsOperationsPerformed": false,
+  "requiresFreshOwnedCycle": true
+}

@@ -1,0 +1,105 @@
+{
+  "schemaVersion": 1,
+  "kind": "native-complete60-compile-evidence",
+  "inputSourceRoot": "/tmp/witcher-audit/run-preferences-copy60-20261009-v6",
+  "sourceCount": 60,
+  "inputSourceManifestSHA256": "53719b37b5dae6a1afaf771d7310e72353adb1101c90e3bb480b3b224a62e190",
+  "inputSourceHashMapVerified": true,
+  "receipt": {
+    "Name": "compile-run-preferences-copy60",
+    "Executable": "C:\\WitcherMod\\verification\\g0-isolated\\toolkit\\bin\\x64_RedKit\\wcc_lite.exe",
+    "GameLaunchRequested": false,
+    "ProcessId": 20768,
+    "StartedUtc": "2026-10-09T16:51:05.4366658Z",
+    "Status": "exited",
+    "ExitCode": 0,
+    "Arguments": "compilescripts C:/WitcherMod/verification/g0-isolated/depot/scripts -patch=C:/WitcherMod/verification/run-preferences-copy60-20261009-3c4d13cef83244a7a1200f2f34d59575/source -out=C:/WitcherMod/verification/run-preferences-copy60-20261009-3c4d13cef83244a7a1200f2f34d59575/outputs/v1/ -agreetoterms -noninteractivecrash -uncookDir C:/WitcherMod/verification/g0-isolated/depot/ -workspaceDir C:/WitcherMod/verification/run-preferences-copy60-20261009-3c4d13cef83244a7a1200f2f34d59575/workspace/"
+  },
+  "generatedPatchCodeNodes": 116888,
+  "scriptCompiledCodeAssertions": 520,
+  "errorTaggedLines": 546,
+  "warningTaggedLines": 362,
+  "compilerErrorLines": [],
+  "errorCategories": {
+    "Core": 15,
+    "Engine": 2,
+    "Assertion": 4,
+    "RedIO": 1,
+    "Wwise_Global": 3,
+    "SoundFileLoader": 1,
+    "Assert": 520
+  },
+  "nonScriptCompiledErrorLines": [
+    "[2026.10.09 18:51:05][Error][Core] CreateFile failed to open 'c:\\users\\user\\documents\\witcherplanner-verification\\base\\mods.settings' for reading. GetLastError() returned 0x3",
+    "[2026.10.09 18:51:05][Error][Core] CreateFile failed to open 'C:\\Users\\user\\Documents\\WitcherPlanner-Verification\\mods.settings' for reading. GetLastError() returned 0x2",
+    "[2026.10.09 18:51:05][Error][Core] CreateFile failed to open 'C:\\Users\\user\\Documents\\WitcherPlanner-Verification\\\\editoruser.settings' for reading. GetLastError() returned 0x2",
+    "[2026.10.09 18:51:05][Error][Core] CreateFile failed to open 'C:\\Users\\user\\Documents\\WitcherPlanner-Verification\\\\editoruser.settings.bak' for reading. GetLastError() returned 0x2",
+    "[2026.10.09 18:51:05][Error][Core] CreateFile failed to open 'C:\\Users\\user\\Documents\\WitcherPlanner-Verification\\\\profile.settings' for reading. GetLastError() returned 0x2",
+    "[2026.10.09 18:51:05][Error][Core] CreateFile failed to open 'C:\\Users\\user\\Documents\\WitcherPlanner-Verification\\\\profile.settings.bak' for reading. GetLastError() returned 0x2",
+    "[2026.10.09 18:51:05][Error][Engine] Connection to local sqlite string database failed.",
+    "[2026.10.09 18:51:05][Error][Engine] Unable to open lang file(s)",
+    "[2026.10.09 18:51:05][Error][Assertion] Assertion Failed: Fatal: fileDesc.iFileSize > 0",
+    "[2026.10.09 18:51:05][Error][Assertion] Assertion Failed: Fatal: handle != Red::IO::CAsyncFileHandleCache::INVALID_FILE_HANDLE",
+    "[2026.10.09 18:51:05][Error][Assertion] Assertion Failed: Fatal: fileDesc.iFileSize > 0",
+    "[2026.10.09 18:51:05][Error][Assertion] Assertion Failed: Fatal: handle != Red::IO::CAsyncFileHandleCache::INVALID_FILE_HANDLE",
+    "[2026.10.09 18:51:05][Error][RedIO] CAsyncFileHandleCache::FindCacheEntryByHandle_NoSync: Stale or invalid file handle '0' used",
+    "[2026.10.09 18:51:05][Error][Wwise_Global] Cannot open file Init.bnk in path(s): ",
+    "[2026.10.09 18:51:05][Error][Wwise_Global] Bank Load Failed Name: 1355168291",
+    "[2026.10.09 18:51:05][Error][SoundFileLoader] Depot path soundbanks\\pc\\ does not exist. Aborting CSoundFileLoader::Init()",
+    "[2026.10.09 18:51:14][Error][Core] CreateFile failed to open 'C:\\WitcherMod\\verification\\g0-isolated\\toolkit\\bin\\config\\r4game\\legacy\\user.ini' for reading. GetLastError() returned 0x2",
+    "[2026.10.09 18:51:14][Error][Core] CreateFile failed to open 'C:\\WitcherMod\\verification\\g0-isolated\\toolkit\\bin\\config\\r4game\\legacy\\gameplay.ini' for reading. GetLastError() returned 0x2",
+    "[2026.10.09 18:51:14][Error][Core] CreateFile failed to open 'C:\\WitcherMod\\verification\\g0-isolated\\toolkit\\bin\\config\\r4game\\legacy\\explorations.ini' for reading. GetLastError() returned 0x2",
+    "[2026.10.09 18:51:14][Error][Core] CreateFile failed to open 'c:\\witchermod\\verification\\g0-isolated\\toolkit\\bin\\config\\r4game\\legacy\\base\\lod.ini' for reading. GetLastError() returned 0x2",
+    "[2026.10.09 18:51:14][Error][Core] CreateFile failed to open 'C:\\WitcherMod\\verification\\g0-isolated\\toolkit\\bin\\config\\r4game\\legacy\\lod.ini' for reading. GetLastError() returned 0x2",
+    "[2026.10.09 18:51:15][Error][Wwise_Global] SoundEngine is not initialized yet or Init bank has not been loaded. Function: AK::SoundEngine::AddOutput.",
+    "[2026.10.09 18:51:15][Error][Core] CreateFile failed to open 'C:\\WitcherMod\\verification\\g0-isolated\\toolkit\\bin\\config\\r4game\\legacy\\input_qwerty.ini' for reading. GetLastError() returned 0x2",
+    "[2026.10.09 18:51:15][Error][Core] CreateFile failed to open 'C:\\WitcherMod\\verification\\g0-isolated\\toolkit\\bin\\config\\r4game\\legacy\\community.ini' for reading. GetLastError() returned 0x2",
+    "[2026.10.09 18:51:15][Error][Core] CreateFile failed to open 'c:\\witchermod\\verification\\g0-isolated\\toolkit\\bin\\config\\r4game\\legacy\\base\\debug.ini' for reading. GetLastError() returned 0x2",
+    "[2026.10.09 18:51:15][Error][Core] CreateFile failed to open 'C:\\WitcherMod\\verification\\g0-isolated\\toolkit\\bin\\config\\r4game\\legacy\\debug.ini' for reading. GetLastError() returned 0x2"
+  ],
+  "otherDiagnosticsMatch59cSignature": false,
+  "compileAccepted": true,
+  "successBlob": {
+    "bytes": 445665,
+    "sha256": "b67a122e9e5589cbb2f53284c0e9a39d82ce0f0a254b50a3399dda672669f750"
+  },
+  "artifactPins": {
+    "compile-run-preferences-copy60-receipt.json": {
+      "bytes": 831,
+      "sha256": "11171823ff9ded6034db44e767c08708268dc53c43ed3ae2b432a0bd335aac56"
+    },
+    "compile-run-preferences-copy60-stderr.txt": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "compile-run-preferences-copy60-stdout.txt": {
+      "bytes": 131156,
+      "sha256": "0ae4be62c5ec8fa085cca10c381ab3ee4c64cd96d0bb3be31449c0e05ee3b7c2"
+    },
+    "blob.rsblob": {
+      "bytes": 445665,
+      "sha256": "b67a122e9e5589cbb2f53284c0e9a39d82ce0f0a254b50a3399dda672669f750"
+    },
+    "compile-run-preferences-copy60-reserved.json": {
+      "bytes": 39,
+      "sha256": "90e4f304b5c530a63b9591d7cd75de981d8a176d5fdec36cad7a9616de44fcc6"
+    },
+    "stderr.txt": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "stdout.json": {
+      "bytes": 767,
+      "sha256": "bb45089dd70fb927b639620825dd634c3ec452e5727a8c1b9b19709b0d5fdcbf"
+    }
+  },
+  "interpretation": "Exit0, exact60-source staged input and explicit patch blob. No Script/CoreScript/WCC compiler errors; repeated scriptCompiledCode assertions and other isolated-tool startup Error-tag diagnostics retained. Does not prove native product/runtime/config durability.",
+  "nativeRuntimeVerified": false,
+  "errorFreeCompileClaim": false,
+  "WindowsActionsByReviewer": false,
+  "otherDiagnosticsAreSubsetOf59cSignatures": true,
+  "prior59cDiagnosticsNotRepeated": [
+    "[Error][Net] Failed to bind on port 37000 (Error code: 10048)",
+    "[Error][Core] Failed to initialize service handler at port 37010"
+  ]
+}

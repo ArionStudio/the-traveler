@@ -1,0 +1,26 @@
+{
+    "pid":  5176,
+    "startUtc":  "2026-10-08T21:50:02.1249560Z",
+    "setMemoryStatus":  0,
+    "after":  {
+                  "ioQueryStatus":  0,
+                  "mainWindow":  0,
+                  "ioPriority":  2,
+                  "priority":  "Normal",
+                  "memoryPriority":  5,
+                  "memoryQueryStatus":  0,
+                  "cpu":  11.53125
+              },
+    "before":  {
+                   "ioQueryStatus":  0,
+                   "mainWindow":  0,
+                   "ioPriority":  1,
+                   "priority":  "BelowNormal",
+                   "memoryPriority":  2,
+                   "memoryQueryStatus":  0,
+                   "cpu":  11.53125
+               },
+    "setIoStatus":  0,
+    "observedAt":  "2026-10-08T22:28:02.9748215Z",
+    "path":  "C:\\WitcherMod\\verification\\desktop-runner-v1\\runtime\\568ae3db125749a98cd6387147e5eaf9\\bin\\x64_RedKit\\editor.exe"
+}

@@ -1,0 +1,75 @@
+{
+  "atUtc": "2026-10-07T20:32:52.119171+00:00",
+  "phase": "Linux batch complete; native integration pending",
+  "offlineCheckCommand": "python3 mod-development/verification/verify-offline.py",
+  "offlineReport": "/mnt/data/user/agent-state/the-traveler/offline-linux-20261007-verified/report.json",
+  "passedSuites": [
+    "desktop-runner",
+    "offline-runner",
+    "planner-ui-state",
+    "journal-adapter",
+    "localization",
+    "manual-itinerary",
+    "route-display",
+    "route-request",
+    "route-corridor",
+    "route-bridge"
+  ],
+  "offlineElapsedSeconds": 6.915,
+  "sourceHashes": {
+    "mod-development/native-ui-probe/source/TravelerItinerary.as": "48dbe69b54d9c4844624ac0dcd9829abf3af0ced54c9b171bc3b6c60a8f4644e",
+    "mod-development/native-ui-probe/test-itinerary.py": "cfeb033e54b973eaf3b4b21cc79b74f13a99bbf8adf82e8afb792fcb905b9108",
+    "mod-development/native-ui-probe/CompileItinerary.java": "9a54be47d22c3234af21f09dd70e8d102a07a6ffed945e4f3c75b7bfd5f668e0"
+  },
+  "manualItinerary": {
+    "behavioralTests": 42,
+    "behavioralMutationsRejected": 6,
+    "implemented": [
+      "Separate route membership/order from authoritative completion",
+      "Keep completed rows and skip them for next-stop guidance",
+      "Reconcile completion from fresh older-load snapshots without reordering",
+      "Suggest newly eligible stops without insertion",
+      "Reject dependency-breaking moves/removals without mutation",
+      "Offer dependency corrections and apply only explicit current-proposal acceptance"
+    ],
+    "limits": [
+      "64-stop isolated prototype",
+      "Verified mandatory AND dependencies only; requiresAny rejected",
+      "One instance per run; context is snapshot/load generation",
+      "Caller must supply fresh full reconciled catalogue snapshot",
+      "Partial tracked-quest snapshot cannot feed this core directly",
+      "No persistence, native adapter or UI integration"
+    ]
+  },
+  "automation": {
+    "localTests": 48,
+    "localCheckerTests": 4,
+    "fixes": [
+      "Bound submission by request budget and preserve IDs on uncertain outcomes",
+      "Validate recorded lifecycle resource ownership",
+      "Discard pre-rotation load evidence",
+      "Reject late load verification",
+      "Portable route-request test uses actual repository sources",
+      "Offline checker records hashes/logs/deadlines and stops leaked owned process groups"
+    ]
+  },
+  "standaloneAS3Compilation": {
+    "tool": "Existing FFDec 26.3.0 ActionScript3Parser.compile",
+    "javaHelper": "mod-development/native-ui-probe/CompileItinerary.java",
+    "classes": 1,
+    "methodBodies": 23,
+    "abcBytes": 5203,
+    "abcPath": "/mnt/data/user/agent-state/the-traveler/offline-linux-20261007-final/TravelerItinerary.abc",
+    "abcSHA256": "2494cbce5f5a1ceeda97d4c2c0ac1d64f8fa385f975d590100390c91f08603b8",
+    "nativeRuntimeVerified": false
+  },
+  "windowsContacted": false,
+  "deployedFilesChanged": false,
+  "nativeAcceptancePending": [
+    "Complete cold/warm lifecycle repetitions",
+    "Reconcile worker/editor after OS switch",
+    "Compare original save/project files and restore personal editor configuration",
+    "Design full-catalogue native snapshot adapter before wiring itinerary core",
+    "Native AS3 integration, rendering, input and persistence validation"
+  ]
+}

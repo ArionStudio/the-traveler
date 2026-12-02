@@ -1,0 +1,20 @@
+{
+  "originalMethodsPreserved": 104,
+  "addedMethods": [
+    "wpClose",
+    "wpConfirm",
+    "wpDraw",
+    "wpHandleInput",
+    "wpInit",
+    "wpMakeRow",
+    "wpRebuildData",
+    "wpRowClick",
+    "wpRowOver",
+    "wpSetText",
+    "wpShow",
+    "wpStopMouse",
+    "wpToggleClick",
+    "wpUpdatePlacement"
+  ],
+  "scope": "Compiler source check, not native rendering or input verification"
+}

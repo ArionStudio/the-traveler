@@ -1,0 +1,53 @@
+{
+  "request": 671101,
+  "raw": "/mnt/data/user/agent-state/the-traveler/windows-resume-20261010/cold67-intel-wait-744df9c25c92435b865d1198ec6f3f68/lifecycle/checkpoint-snapshot-671101.log",
+  "logCursor": {
+    "generation": 0,
+    "offset": 8734306,
+    "head": "6fe279b8941ef3f143c64f711b0bea66ce29600e058ae7cd0fa8b5f9244cedda",
+    "head_length": 128,
+    "partial": ""
+  },
+  "savedContent": {
+    "checkpointSchema": 1,
+    "checkpointRevision": 3,
+    "manualInitialized": true,
+    "runName": "",
+    "branchName": "",
+    "checkpointTitle": "",
+    "checkpointNote": "",
+    "preferences": {
+      "respectLevels": true,
+      "levelMargin": 5,
+      "fastTravelMode": 0,
+      "fastTravelThresholdMetres": 0,
+      "ordinaryTravelMode": 0,
+      "allowBoatShortcuts": true,
+      "preserveDestination": true,
+      "allowMeditation": true,
+      "includeRevealedLocations": false,
+      "informationScope": 0,
+      "manualOrdering": false,
+      "questFocusMode": 1
+    },
+    "labelSchema": 0,
+    "newGamePlus": false,
+    "loadedIdentity": {
+      "assigned": false,
+      "runId": "",
+      "branchId": "",
+      "witness": "",
+      "registryRevision": 0
+    },
+    "stops": [
+      {
+        "questId": "quest:Q301 Dreamer A7EA902C-4021DB99-121C2E86-77E6923D",
+        "objectiveId": "journal:Visit Triss in her house 9C36F625-4B7C7972-133DA5A9-671C84FE"
+      }
+    ],
+    "deferralRevision": 0,
+    "deferrals": [],
+    "visitHistory": [],
+    "plannedChoiceIntents": []
+  }
+}

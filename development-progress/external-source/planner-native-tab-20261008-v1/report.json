@@ -1,0 +1,141 @@
+{
+  "schemaVersion": 1,
+  "kind": "private-native-CommonMenu-Planner-destination-prototype",
+  "status": "source-tested-AS3-compiled; native-WS-compile-and-runtime-pending",
+  "baseline": "/tmp/traveler-click-only-ui-v9/panel_worldmap.candidate.swf",
+  "registeredEngineMenu": "MapMenu",
+  "newEngineMenuOrAssetRequired": false,
+  "privateTabDiscriminator": "TravelerPlanner",
+  "nativeMenuState": "GlobalMap",
+  "nativeTabOrder": "all original entries unchanged, private entry appended",
+  "nativeBindingsChanged": false,
+  "originalInlineMouseEntryPreserved": true,
+  "receiver": "map.planner.destination schema1/requestId/intentSerial/active",
+  "ownedRuntimeGuards": "exact Game/GUI/CommonMenu root/MapMenu submenu and monotonically increasing root intent; current read request fenced before binding publication",
+  "PIDProtection": "No native PID API used or claimed. External native trial must bind runner PID/start/executable/resource hashes and exclusive lease.",
+  "sourceChecks": {
+    "result": {
+      "checks": 42,
+      "nativeCompilation": false,
+      "nativeRuntime": false
+    },
+    "mutantsRejected": 6,
+    "wsSHA256": "d30d7f48a2edf321999ed6620ca9c2328a56a4446d5b8c951ee5d63c9f6494fd",
+    "asSHA256": "d605875628f03d4ecb99262be937d9cec63ff48b18c8da1e4e66416a12c51610"
+  },
+  "structuralGate": {
+    "schemaVersion": 1,
+    "valid": true,
+    "methodsChecked": 270,
+    "instructionsChecked": 25858,
+    "reachableInstructions": 25853,
+    "exceptionMethods": 1,
+    "exceptionHandlersSupported": true,
+    "exceptionEdgesConservative": true,
+    "typeVerification": false,
+    "nativeRuntimeVerified": false,
+    "failureCount": 0,
+    "failures": [],
+    "artifactSHA256": "62feb05f36d802d54a303473214a1f0f986de086be230c445a6b3f7953a489c4",
+    "validatorSourceSHA256": "5a6907979f5ad256c389ff8e57acfa02a49b7d4fa6a6bfc87992f9cd7ec91915",
+    "ffdecJarSHA256": "2e368522ea8ae2b5644851a5dad3ead4053d978b247af3d4a3b1ae152817592d",
+    "ownedClasses": [
+      "TravelerJournalBrowser",
+      "TravelerManualSelection",
+      "TravelerRouteEligibility",
+      "TravelerRouteCandidateAdapter",
+      "TravelerNextDestination"
+    ],
+    "ownedMapPrefixes": [
+      "wm",
+      "wj",
+      "wp",
+      "rp",
+      "ep",
+      "nd",
+      "rs",
+      "pt",
+      "Configure",
+      "Request",
+      "Get",
+      "Open",
+      "ApplyTraveler"
+    ]
+  },
+  "assets": {
+    "valid": true,
+    "nativeNonABCTagsByteIdentical": 852,
+    "allPreexistingSupportABCByteIdentical": true,
+    "oneEachOwnedFiveClassesAndMapMenu": true,
+    "nativeRuntimeVerified": false
+  },
+  "existingMethodChange": {
+    "baselineSHA256": "8130c8f0877ad2e9028a1a0a391feafd9615d76254a036492c620a6769afaf6e",
+    "candidateSHA256": "84fbe3dd68acb7444789c2aa338e135564a5cbdf6220431106999b53110df1d8",
+    "changedMethods": [
+      "configUI",
+      "closeMenu"
+    ],
+    "addedMethods": [
+      "ptInit",
+      "ptReceive",
+      "ptFrame",
+      "ptDispose"
+    ],
+    "nativeInputAndFormatterUnchanged": true,
+    "nativeRuntime": false
+  },
+  "pending": [
+    "Official WCC annotation/private-field/event signature compilation.",
+    "Physical pad native tab traversal, cold map initialization, explicit original-map return and mouse inline entry coexistence.",
+    "Native label uses existing the_traveler_planner_planner; stock GetGFxMenuItem also asks the_traveler_planner_planner_desc, requiring17-language authored key before native use.",
+    "Controller action focus inside the opened Planner for Next/Follow/Settings remains a separate task; this prototype supplies entry only.",
+    "Reentrant native menu initialization and binding cache behavior require actual runtime proof."
+  ],
+  "protection": "No saved custom state, quest tracking/progress edit, save/load call, user binding change, Windows action, original source/resource modification or deployment.",
+  "files": [
+    {
+      "name": "planner_native_tab.ws",
+      "sha256": "d30d7f48a2edf321999ed6620ca9c2328a56a4446d5b8c951ee5d63c9f6494fd"
+    },
+    {
+      "name": "PlannerNativeTab.as.inc",
+      "sha256": "d605875628f03d4ecb99262be937d9cec63ff48b18c8da1e4e66416a12c51610"
+    },
+    {
+      "name": "test_native_tab.py",
+      "sha256": "b9d7b833d7415b50b64cd61f03040f681920c980222b70fdaeba21940dbffb26"
+    },
+    {
+      "name": "MapMenu.as",
+      "sha256": "84fbe3dd68acb7444789c2aa338e135564a5cbdf6220431106999b53110df1d8"
+    },
+    {
+      "name": "compose.json",
+      "sha256": "5a10666ea8a06a1f539c1afcc22641194d5960f9d4c2572e1f57ff60cd63a228"
+    },
+    {
+      "name": "tests.json",
+      "sha256": "949b8241c58a109d004505cb315d5f402353d35c48e0d85eef3804d29f839bc5"
+    },
+    {
+      "name": "compile.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "bytecode-gate.json",
+      "sha256": "c91714901c3b536ced9f59009c4349a87a7b24bae30be596f09304f6dad6824c"
+    },
+    {
+      "name": "asset-audit.json",
+      "sha256": "4ae3c6aa74f14f83f9ae03fee07c2f8628daf380fa92c8f15e0d10337c7c8d24"
+    },
+    {
+      "name": "panel_worldmap.candidate.swf",
+      "sha256": "62feb05f36d802d54a303473214a1f0f986de086be230c445a6b3f7953a489c4"
+    }
+  ],
+  "ownedTabDiscriminatorPassedToNativeWhitelist": false,
+  "foreignUnknownRequestArgumentsPreserved": true,
+  "asyncEntry": "A newly allocated MapMenu performs the private display-state correction at its fenced configured publication/read seam; native engine state remains GlobalMap. Stock selection is simulated in tests and actual native TopBar methods execute."
+}

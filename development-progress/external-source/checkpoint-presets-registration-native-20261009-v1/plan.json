@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "operationId": "1659808c637d48cc9af83f43cdbf718a",
+  "localRoot": "/tmp/witcher-audit/checkpoint-presets-registration-native-20261009-1659808c637d48cc9af83f43cdbf718a",
+  "remoteRoot": "C:/WitcherMod/verification/checkpoint-presets-registration-native-1659808c637d48cc9af83f43cdbf718a",
+  "runtimeRoot": "C:/WitcherMod/verification/desktop-runner-v1/runtime/568ae3db125749a98cd6387147e5eaf9",
+  "template": "/tmp/witcher-audit/checkpoint-library-registration-native-20261009-b7a23ec477b74c1a8029f46f566db396/install-registration.ps1",
+  "templateSHA256": "c1ff739b163895ea4b8845a7250a552d7caf38170bdf09ff75c519ba3f22d0e4",
+  "files": [
+    {
+      "source": "/tmp/witcher-audit/checkpoint-settings-presets-20261009-6bd437e575a64d2bada73cd5a4c97ef5/integration/bin/config/base/the_traveler_presets.ini",
+      "path": "bin/config/base/the_traveler_presets.ini",
+      "sha256": "be2222c60c5d6dac4f36954812dff8fdb4ae7abc59d6b1514f712b7ec93ee843",
+      "expectNew": true,
+      "absenceObserved": false,
+      "localSource": "/tmp/witcher-audit/checkpoint-presets-registration-native-20261009-1659808c637d48cc9af83f43cdbf718a/the_traveler_presets.ini",
+      "remoteSource": "C:/WitcherMod/verification/checkpoint-presets-registration-native-1659808c637d48cc9af83f43cdbf718a/the_traveler_presets.ini",
+      "bytes": 1141
+    },
+    {
+      "source": "/tmp/witcher-audit/checkpoint-settings-presets-20261009-6bd437e575a64d2bada73cd5a4c97ef5/integration/bin/config/r4game/user_config_matrix/pc/the_traveler_presets.xml",
+      "path": "bin/config/r4game/user_config_matrix/pc/the_traveler_presets.xml",
+      "sha256": "b3febadec044e60ee801de6cc8a794afb3c23aa917562d593bb4ac6ff0eda3b1",
+      "expectNew": true,
+      "absenceObserved": false,
+      "localSource": "/tmp/witcher-audit/checkpoint-presets-registration-native-20261009-1659808c637d48cc9af83f43cdbf718a/the_traveler_presets.xml",
+      "remoteSource": "C:/WitcherMod/verification/checkpoint-presets-registration-native-1659808c637d48cc9af83f43cdbf718a/the_traveler_presets.xml",
+      "bytes": 198
+    }
+  ],
+  "command": [
+    "powershell.exe",
+    "-NoProfile",
+    "-ExecutionPolicy",
+    "Bypass",
+    "-File",
+    "C:/WitcherMod/verification/checkpoint-presets-registration-native-1659808c637d48cc9af83f43cdbf718a/install-registration.ps1",
+    "-NotAfterUtc",
+    "<explicit-future-UTC-cutoff>"
+  ],
+  "writes": "Exactly two absent preset registration files in owned copied runtime, plus operation-owned started/receipt files. Never overwrite or replay.",
+  "nativeExecuted": false,
+  "nativeGroupRegistered": false,
+  "coldSpecMustBeRebuilt": true,
+  "freshPersonalIntegrityObserved": false
+}

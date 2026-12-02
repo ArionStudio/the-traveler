@@ -1,0 +1,76 @@
+{
+  "diagnosticOnly": true,
+  "productionEligible": false,
+  "WindowsOperationsPerformedByPreparer": false,
+  "nativeCompileExitCode": 0,
+  "nativeManifestSHA256": "4b531dc4ccc01a7923351d5cc8811d1b95f6bd5000bd111f9355405e86c32cad",
+  "forensicReport": "/mnt/data/user/agent-state/the-traveler/import-forensic-independent-review-20261010-v1/report.json",
+  "forensicReportSHA256": "9bce1923e0ba9cacbe64a7582e6bbb5d24647c5396cd2ca210cdc2f5d75b076e",
+  "timeoutReceipt": "/mnt/data/user/agent-state/the-traveler/windows-resume-20261010/import66-v2/worldmap/import-traveler-combined66-v2-worldmap-20261010-e56768365ffd4d1d81cd2de20f521c07-receipt.json",
+  "timeoutReceiptSHA256": "fdf1bfde7c3d3652514c01c35a90d831498f62c87d68ce5691e570ae77e0f97b",
+  "timeoutReceiptStatus": "timeout-owned-process-stopped",
+  "timeoutReceiptExitCode": -1,
+  "databaseCompatibility": {
+    "LANGUAGES": {
+      "oldRows": 18,
+      "newRows": 18,
+      "priorRowsRetained": true
+    },
+    "STRING_INFO": {
+      "oldRows": 232,
+      "newRows": 304,
+      "priorRowsRetained": true
+    },
+    "STRINGS": {
+      "oldRows": 4573,
+      "newRows": 6001,
+      "priorRowsRetained": true
+    }
+  },
+  "limitations": [
+    "Both official import operations timed out; their original failed receipts remain unchanged.",
+    "Map and Menu GFX suffixes beyond declared movie length remain opaque, as documented in forensic reports.",
+    "Native loading, rendering and gameplay behavior remain unverified; this is an isolated diagnostic installation."
+  ],
+  "menuBeforeSHA256": "347a03f62622ffd3d4fbe242a24d527f44157f2797fe8b09eb161904bcc751ec",
+  "menuAfterSHA256": "a5e2e5bef37b1a25a679f42ffc0b894588a048f94a193129fd6f236403034ec6",
+  "menuForensicReport": "/mnt/data/user/agent-state/the-traveler/windows-resume-20261010/forensic-resource-verifier/menu-report.json",
+  "menuForensicReportSHA256": "a9e48ea568d9ab6eef93fca37288e6e46cad4e8fb90aad6c75b01bf622725cc9",
+  "failedImportReceipts": [
+    {
+      "asset": "worldmap",
+      "path": "/mnt/data/user/agent-state/the-traveler/windows-resume-20261010/import66-v2/worldmap/import-traveler-combined66-v2-worldmap-20261010-e56768365ffd4d1d81cd2de20f521c07-receipt.json",
+      "sha256": "fdf1bfde7c3d3652514c01c35a90d831498f62c87d68ce5691e570ae77e0f97b",
+      "status": "timeout-owned-process-stopped",
+      "exitCode": -1
+    },
+    {
+      "asset": "ingamemenu",
+      "path": "/mnt/data/user/agent-state/the-traveler/windows-resume-20261010/import66-deterministic/ingamemenu/import-traveler-combined66-deterministic-ingamemenu-20261010-81453f72701d4922b2dab7cab660e758-receipt.json",
+      "sha256": "9641c8d310b267d4104b60303ce41c9cd5f303b3ac0c3ef58775176521d38b87",
+      "status": "timeout-owned-process-stopped",
+      "exitCode": -1
+    }
+  ],
+  "files": 17,
+  "manifestSHA256": "6c543e34a0c3e79681004fcfccf98181a4b3fb26b3d73e5b7cbfd79f5f9a9c12",
+  "installedHashes": {
+    "workspace/scripts/local/witcherplanner/planner_branch_plans.ws": "8a51285c904eb7c9b0f675a6787021acecd4eb79e7894f42519c46fbf0cb24ee",
+    "workspace/scripts/local/witcherplanner/planner_checkpoint_state.ws": "620c6912854a18b553908a47b63c011f66cf1e22acc564320fd3b1c0b10fb353",
+    "workspace/scripts/local/witcherplanner/planner_choice_intents.ws": "35cf0eca2d921618c9a91e3a3429dde6b73526d5cd77d8899fc2492d7d4a02e3",
+    "workspace/scripts/local/witcherplanner/planner_decision_diagnostic.ws": "c67df20a53bf8a48920a448f75ad67e4610cc0a2a6b2078175fcb14a02c53a24",
+    "workspace/scripts/local/witcherplanner/planner_journal_acquisition.ws": "951a064353fdafe0453f56e54f51c54680aa8a8017e7015232b6c6b68125bdbb",
+    "workspace/scripts/local/witcherplanner/planner_journal_catalogue.ws": "1897b686be2fbadb9623e0d0dac0f754706c37a501dd657ffaf42f2d92b7b1ce",
+    "workspace/scripts/local/witcherplanner/planner_objective_details.ws": "a5b7fedc3d8caae6357df62e2f926c6d59abef014c39a183d8a996f0226dba49",
+    "workspace/scripts/local/witcherplanner/planner_onboarding.ws": "7cd4325c6a0ebf97ab4c6842a6afe020d6eb66e9224d6e2cb39826fbe2d8a4bf",
+    "workspace/scripts/local/witcherplanner/planner_route_policy.ws": "b84bf92f1e443dbd0c00d340beba3c5ebf1c1a807d35ddb9b0237eb6e48ee7d3",
+    "workspace/scripts/local/witcherplanner/planner_run_preferences_bridge.ws": "d8da3eebd8b69e675c41ed5fdd52e5bf546bc2e33625bce4e1c8cf2f283485c6",
+    "workspace/scripts/local/witcherplanner/planner_settings_presets.ws": "40ee031a54d811478d8f012247c54aa341cbf5a203d7aac83875411200575f49",
+    "workspace/scripts/local/witcherplanner/planner_source_citation.ws": "f8acc10fb8cd2f06039fd9037f366d734d54aabf0f87506958eddb0e78ff681d",
+    "workspace/scripts/local/travelerprobes/traveler_checkpoint_snapshot.ws": "f2e415484cef1d1db3f33d8efca9d5455e54d93547ac0332ca6009d5f4cc08bc",
+    "workspace/scripts/local/travelerprobes/traveler_isolated_persistence.ws": "f08cec987a62692d1e306aa3388d07fda1f4f21e55286ed8d59f2170da12b2e8",
+    "workspace/gameplay/gui_new/swf/worldmap/panel_worldmap.redswf": "1122c1a55b90a6d1a9449f952faa0cdfb5b4f613044c0b1bbd09cc6c94c6a8cb",
+    "LocalEditorStringDataBaseW3_UTF8_mod.db": "cbe51bf942838a2534c0d67061b39e4fcf0ca5e3b59c278dd6aadc64d5c2b1b8",
+    "workspace/gameplay/gui_new/swf/mainmenu/panel_ingamemenu.redswf": "a5e2e5bef37b1a25a679f42ffc0b894588a048f94a193129fd6f236403034ec6"
+  }
+}

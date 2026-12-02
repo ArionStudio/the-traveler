@@ -1,0 +1,14 @@
+[
+  "/opt/jdk-23.0.2+7/bin/javac",
+  "-cp",
+  "/tmp/witcher-audit/ffdec/ffdec.jar",
+  "-d",
+  "/tmp/witcher-audit/route-changes-ui-20261009-v3/gate",
+  "/tmp/witcher-audit/route-changes-ui-20261009-v3/gate/AddRouteChanges.java",
+  "/tmp/witcher-audit/route-changes-ui-20261009-v3/gate/VerifyAllMap.java",
+  "/tmp/witcher-audit/route-changes-ui-20261009-v3/gate/VerifyChangesModel.java",
+  "/tmp/witcher-audit/route-changes-ui-20261009-v3/gate/VerifyEditorClosures.java",
+  "/tmp/witcher-audit/route-changes-ui-20261009-v3/gate/VerifyManagement.java",
+  "/tmp/witcher-audit/route-changes-ui-20261009-v3/gate/VerifyOwnedBytecode.java",
+  "/tmp/witcher-audit/route-changes-ui-20261009-v3/gate/VerifyRouteChangesAssets.java"
+]

@@ -1,0 +1,1285 @@
+{
+  "schemaVersion": 1,
+  "dumpSHA256": "7acc810293043590269ffa68998fe6236d3bc5a8667fe4ad5bdbc14d8d9d5d1d",
+  "threadId": 24812,
+  "frames": [
+    {
+      "index": 0,
+      "module": "ntdll.dll",
+      "rva": "0x161864",
+      "rip": "0x7ff938e21864",
+      "rsp": "0x1023fa538",
+      "stackOffset": "0x0",
+      "imageSHA256": "a74f7482085eab125ccc09152ab7e0b5994bcb13e1a7b29880bdbb24179ecb8b",
+      "instructionBytes": "c3cd2ec30f1f8400",
+      "unwind": {
+        "instructionRet": true
+      },
+      "operations": [],
+      "returnSlot": "0x1023fa538",
+      "returnAddress": "0x7ff936016217"
+    },
+    {
+      "index": 1,
+      "module": "KERNELBASE.dll",
+      "rva": "0x26217",
+      "rip": "0x7ff936016217",
+      "rsp": "0x1023fa540",
+      "stackOffset": "0x8",
+      "imageSHA256": "becad014fb8efa8cb5e314931cca92778ad42c649b12a6909632cacd68af4f40",
+      "instructionBytes": "0f1f4400008bd83d",
+      "unwind": {
+        "begin": "0x25ea4",
+        "end": "0x2668d",
+        "unwindRva": "0x36bc1c",
+        "version": 1,
+        "flags": 3,
+        "prologBytes": 42,
+        "frameRegister": 0
+      },
+      "operations": [
+        {
+          "op": 4,
+          "info": 3,
+          "codeOffset": 28,
+          "extraValue": 51,
+          "rspAfter": "0x1023fa540"
+        },
+        {
+          "op": 1,
+          "info": 0,
+          "codeOffset": 28,
+          "extraValue": 40,
+          "rspAfter": "0x1023fa680"
+        },
+        {
+          "op": 0,
+          "info": 15,
+          "codeOffset": 16,
+          "extraValue": 0,
+          "rspAfter": "0x1023fa688"
+        },
+        {
+          "op": 0,
+          "info": 14,
+          "codeOffset": 14,
+          "extraValue": 0,
+          "rspAfter": "0x1023fa690"
+        },
+        {
+          "op": 0,
+          "info": 13,
+          "codeOffset": 12,
+          "extraValue": 0,
+          "rspAfter": "0x1023fa698"
+        },
+        {
+          "op": 0,
+          "info": 12,
+          "codeOffset": 10,
+          "extraValue": 0,
+          "rspAfter": "0x1023fa6a0"
+        },
+        {
+          "op": 0,
+          "info": 7,
+          "codeOffset": 8,
+          "extraValue": 0,
+          "rspAfter": "0x1023fa6a8"
+        },
+        {
+          "op": 0,
+          "info": 6,
+          "codeOffset": 7,
+          "extraValue": 0,
+          "rspAfter": "0x1023fa6b0"
+        },
+        {
+          "op": 0,
+          "info": 5,
+          "codeOffset": 6,
+          "extraValue": 0,
+          "rspAfter": "0x1023fa6b8"
+        }
+      ],
+      "returnSlot": "0x1023fa6b8",
+      "returnAddress": "0x7ff936017887"
+    },
+    {
+      "index": 2,
+      "module": "KERNELBASE.dll",
+      "rva": "0x27887",
+      "rip": "0x7ff936017887",
+      "rsp": "0x1023fa6c0",
+      "stackOffset": "0x188",
+      "imageSHA256": "becad014fb8efa8cb5e314931cca92778ad42c649b12a6909632cacd68af4f40",
+      "instructionBytes": "488bd84883f8ff74",
+      "unwind": {
+        "begin": "0x277f0",
+        "end": "0x278c2",
+        "unwindRva": "0x36bde8",
+        "version": 1,
+        "flags": 0,
+        "prologBytes": 25,
+        "frameRegister": 0
+      },
+      "operations": [
+        {
+          "op": 4,
+          "info": 7,
+          "codeOffset": 25,
+          "extraValue": 15,
+          "rspAfter": "0x1023fa6c0"
+        },
+        {
+          "op": 4,
+          "info": 6,
+          "codeOffset": 25,
+          "extraValue": 14,
+          "rspAfter": "0x1023fa6c0"
+        },
+        {
+          "op": 4,
+          "info": 5,
+          "codeOffset": 25,
+          "extraValue": 13,
+          "rspAfter": "0x1023fa6c0"
+        },
+        {
+          "op": 4,
+          "info": 3,
+          "codeOffset": 25,
+          "extraValue": 12,
+          "rspAfter": "0x1023fa6c0"
+        },
+        {
+          "op": 2,
+          "info": 9,
+          "codeOffset": 25,
+          "extraValue": 0,
+          "rspAfter": "0x1023fa710"
+        },
+        {
+          "op": 0,
+          "info": 14,
+          "codeOffset": 21,
+          "extraValue": 0,
+          "rspAfter": "0x1023fa718"
+        }
+      ],
+      "returnSlot": "0x1023fa718",
+      "returnAddress": "0x7ff7f4a1c391"
+    },
+    {
+      "index": 3,
+      "module": "editor.exe",
+      "rva": "0x3aac391",
+      "rip": "0x7ff7f4a1c391",
+      "rsp": "0x1023fa720",
+      "stackOffset": "0x1e8",
+      "imageSHA256": "422cebbcefde36375908cdd78d097a4672ef26f28494b2f1dc09b66b7a72aa46",
+      "instructionBytes": "488d4c2440488943",
+      "unwind": {
+        "begin": "0x3aac340",
+        "end": "0x3aac401",
+        "unwindRva": "0xaaf14d0",
+        "version": 1,
+        "flags": 0,
+        "prologBytes": 13,
+        "frameRegister": 0
+      },
+      "operations": [
+        {
+          "op": 4,
+          "info": 3,
+          "codeOffset": 13,
+          "extraValue": 76,
+          "rspAfter": "0x1023fa720"
+        },
+        {
+          "op": 1,
+          "info": 0,
+          "codeOffset": 13,
+          "extraValue": 74,
+          "rspAfter": "0x1023fa970"
+        },
+        {
+          "op": 0,
+          "info": 7,
+          "codeOffset": 6,
+          "extraValue": 0,
+          "rspAfter": "0x1023fa978"
+        }
+      ],
+      "returnSlot": "0x1023fa978",
+      "returnAddress": "0x7ff7f497acd0",
+      "symbol": "?CreateReader@CSystemFile@@QEAA_NPEBD@Z",
+      "symbolOffset": "0x51",
+      "symbolObject": "f   core:systemWin32.obj"
+    },
+    {
+      "index": 4,
+      "module": "editor.exe",
+      "rva": "0x3a0acd0",
+      "rip": "0x7ff7f497acd0",
+      "rsp": "0x1023fa980",
+      "stackOffset": "0x448",
+      "imageSHA256": "422cebbcefde36375908cdd78d097a4672ef26f28494b2f1dc09b66b7a72aa46",
+      "instructionBytes": "84c0740e488bc348",
+      "unwind": {
+        "begin": "0x3a0ac80",
+        "end": "0x3a0ad01",
+        "unwindRva": "0xaadd164",
+        "version": 1,
+        "flags": 0,
+        "prologBytes": 10,
+        "frameRegister": 0
+      },
+      "operations": [
+        {
+          "op": 4,
+          "info": 3,
+          "codeOffset": 10,
+          "extraValue": 6,
+          "rspAfter": "0x1023fa980"
+        },
+        {
+          "op": 2,
+          "info": 3,
+          "codeOffset": 10,
+          "extraValue": 0,
+          "rspAfter": "0x1023fa9a0"
+        },
+        {
+          "op": 0,
+          "info": 7,
+          "codeOffset": 6,
+          "extraValue": 0,
+          "rspAfter": "0x1023fa9a8"
+        }
+      ],
+      "returnSlot": "0x1023fa9a8",
+      "returnAddress": "0x7ff7f49781f5",
+      "symbol": "?Create@CRawFileReader@@SAPEAV1@PEBD@Z",
+      "symbolOffset": "0x50",
+      "symbolObject": "f i core:fileSys.obj"
+    },
+    {
+      "index": 5,
+      "module": "editor.exe",
+      "rva": "0x3a081f5",
+      "rip": "0x7ff7f49781f5",
+      "rsp": "0x1023fa9b0",
+      "stackOffset": "0x478",
+      "imageSHA256": "422cebbcefde36375908cdd78d097a4672ef26f28494b2f1dc09b66b7a72aa46",
+      "instructionBytes": "488bf84885c00f84",
+      "unwind": {
+        "begin": "0x3a08130",
+        "end": "0x3a08227",
+        "unwindRva": "0xaadcdc4",
+        "version": 1,
+        "flags": 0,
+        "prologBytes": 18,
+        "frameRegister": 0
+      },
+      "operations": [
+        {
+          "op": 4,
+          "info": 5,
+          "codeOffset": 18,
+          "extraValue": 18,
+          "rspAfter": "0x1023fa9b0"
+        },
+        {
+          "op": 4,
+          "info": 3,
+          "codeOffset": 18,
+          "extraValue": 17,
+          "rspAfter": "0x1023fa9b0"
+        },
+        {
+          "op": 2,
+          "info": 11,
+          "codeOffset": 18,
+          "extraValue": 0,
+          "rspAfter": "0x1023faa10"
+        },
+        {
+          "op": 0,
+          "info": 15,
+          "codeOffset": 14,
+          "extraValue": 0,
+          "rspAfter": "0x1023faa18"
+        },
+        {
+          "op": 0,
+          "info": 7,
+          "codeOffset": 12,
+          "extraValue": 0,
+          "rspAfter": "0x1023faa20"
+        },
+        {
+          "op": 0,
+          "info": 6,
+          "codeOffset": 11,
+          "extraValue": 0,
+          "rspAfter": "0x1023faa28"
+        }
+      ],
+      "returnSlot": "0x1023faa28",
+      "returnAddress": "0x7ff7f49a791e",
+      "symbol": "?CreateFileReader@CFileManager@@QEBAPEAVIFile@@AEBV?$TString@D@@II@Z",
+      "symbolOffset": "0xc5",
+      "symbolObject": "f   core:fileSys.obj"
+    },
+    {
+      "index": 6,
+      "module": "editor.exe",
+      "rva": "0x3a3791e",
+      "rip": "0x7ff7f49a791e",
+      "rsp": "0x1023faa30",
+      "stackOffset": "0x4f8",
+      "imageSHA256": "422cebbcefde36375908cdd78d097a4672ef26f28494b2f1dc09b66b7a72aa46",
+      "instructionBytes": "488d4c2430488bd8",
+      "unwind": {
+        "begin": "0x3a37870",
+        "end": "0x3a37985",
+        "unwindRva": "0xaae302c",
+        "version": 1,
+        "flags": 0,
+        "prologBytes": 10,
+        "frameRegister": 0
+      },
+      "operations": [
+        {
+          "op": 4,
+          "info": 3,
+          "codeOffset": 10,
+          "extraValue": 10,
+          "rspAfter": "0x1023faa30"
+        },
+        {
+          "op": 2,
+          "info": 7,
+          "codeOffset": 10,
+          "extraValue": 0,
+          "rspAfter": "0x1023faa70"
+        },
+        {
+          "op": 0,
+          "info": 7,
+          "codeOffset": 6,
+          "extraValue": 0,
+          "rspAfter": "0x1023faa78"
+        }
+      ],
+      "returnSlot": "0x1023faa78",
+      "returnAddress": "0x7ff7f49af343",
+      "symbol": "?CreateReader@CDiskFile@@UEBAPEAVIFile@@XZ",
+      "symbolOffset": "0xae",
+      "symbolObject": "f   core:diskFile.obj"
+    },
+    {
+      "index": 7,
+      "module": "editor.exe",
+      "rva": "0x3a3f343",
+      "rip": "0x7ff7f49af343",
+      "rsp": "0x1023faa80",
+      "stackOffset": "0x548",
+      "imageSHA256": "422cebbcefde36375908cdd78d097a4672ef26f28494b2f1dc09b66b7a72aa46",
+      "instructionBytes": "4885c0750bb80100",
+      "unwind": {
+        "begin": "0x3a3f330",
+        "end": "0x3a3f35e",
+        "unwindRva": "0xaae420c",
+        "version": 1,
+        "flags": 0,
+        "prologBytes": 6,
+        "frameRegister": 0
+      },
+      "operations": [
+        {
+          "op": 2,
+          "info": 3,
+          "codeOffset": 6,
+          "extraValue": 0,
+          "rspAfter": "0x1023faaa0"
+        },
+        {
+          "op": 0,
+          "info": 3,
+          "codeOffset": 2,
+          "extraValue": 0,
+          "rspAfter": "0x1023faaa8"
+        }
+      ],
+      "returnSlot": "0x1023faaa8",
+      "returnAddress": "0x7ff7f49f4af1",
+      "symbol": "?GetReader@CAsyncFile_Fallback@@UEBA?BW4EResult@IAsyncFile@@AEAPEAVIFile@@@Z",
+      "symbolOffset": "0x13",
+      "symbolObject": "f i core:diskFile.obj"
+    },
+    {
+      "index": 8,
+      "module": "editor.exe",
+      "rva": "0x3a84af1",
+      "rip": "0x7ff7f49f4af1",
+      "rsp": "0x1023faab0",
+      "stackOffset": "0x578",
+      "imageSHA256": "422cebbcefde36375908cdd78d097a4672ef26f28494b2f1dc09b66b7a72aa46",
+      "instructionBytes": "83f8010f85cb0000",
+      "unwind": {
+        "begin": "0x3a84708",
+        "end": "0x3a84e6b",
+        "unwindRva": "0xaaec200",
+        "version": 1,
+        "flags": 4,
+        "prologBytes": 30,
+        "frameRegister": 0
+      },
+      "operations": [
+        {
+          "op": 4,
+          "info": 15,
+          "codeOffset": 30,
+          "extraValue": 21,
+          "rspAfter": "0x1023faab0"
+        },
+        {
+          "op": 4,
+          "info": 13,
+          "codeOffset": 8,
+          "extraValue": 22,
+          "rspAfter": "0x1023faab0"
+        },
+        {
+          "op": 4,
+          "info": 6,
+          "codeOffset": 4,
+          "extraValue": 23,
+          "rspAfter": "0x1023faab0"
+        },
+        {
+          "op": 1,
+          "info": 0,
+          "codeOffset": 33,
+          "extraValue": 24,
+          "rspAfter": "0x1023fab70"
+        },
+        {
+          "op": 0,
+          "info": 14,
+          "codeOffset": 22,
+          "extraValue": 0,
+          "rspAfter": "0x1023fab78"
+        },
+        {
+          "op": 0,
+          "info": 12,
+          "codeOffset": 20,
+          "extraValue": 0,
+          "rspAfter": "0x1023fab80"
+        },
+        {
+          "op": 0,
+          "info": 7,
+          "codeOffset": 18,
+          "extraValue": 0,
+          "rspAfter": "0x1023fab88"
+        },
+        {
+          "op": 0,
+          "info": 3,
+          "codeOffset": 17,
+          "extraValue": 0,
+          "rspAfter": "0x1023fab90"
+        },
+        {
+          "op": 0,
+          "info": 5,
+          "codeOffset": 16,
+          "extraValue": 0,
+          "rspAfter": "0x1023fab98"
+        }
+      ],
+      "returnSlot": "0x1023fab98",
+      "returnAddress": "0x7ff7f49f42f4",
+      "symbol": "?LoadManyAsync@CResourceLoader@@AEAAXPEAVCDiskFile@@W4EResourceLoadingPriority@@PEAPEAV2@IPEAVIDependencyImportLoader@@@Z",
+      "symbolOffset": "0x411",
+      "symbolObject": "f   core:resourceLoading.obj"
+    },
+    {
+      "index": 9,
+      "module": "editor.exe",
+      "rva": "0x3a842f4",
+      "rip": "0x7ff7f49f42f4",
+      "rsp": "0x1023faba0",
+      "stackOffset": "0x668",
+      "imageSHA256": "422cebbcefde36375908cdd78d097a4672ef26f28494b2f1dc09b66b7a72aa46",
+      "instructionBytes": "837c243801480f47",
+      "unwind": {
+        "begin": "0x3a841d0",
+        "end": "0x3a843ce",
+        "unwindRva": "0xaaec174",
+        "version": 1,
+        "flags": 0,
+        "prologBytes": 22,
+        "frameRegister": 0
+      },
+      "operations": [
+        {
+          "op": 4,
+          "info": 5,
+          "codeOffset": 22,
+          "extraValue": 20,
+          "rspAfter": "0x1023faba0"
+        },
+        {
+          "op": 4,
+          "info": 3,
+          "codeOffset": 22,
+          "extraValue": 18,
+          "rspAfter": "0x1023faba0"
+        },
+        {
+          "op": 2,
+          "info": 11,
+          "codeOffset": 22,
+          "extraValue": 0,
+          "rspAfter": "0x1023fac00"
+        },
+        {
+          "op": 0,
+          "info": 15,
+          "codeOffset": 18,
+          "extraValue": 0,
+          "rspAfter": "0x1023fac08"
+        },
+        {
+          "op": 0,
+          "info": 14,
+          "codeOffset": 16,
+          "extraValue": 0,
+          "rspAfter": "0x1023fac10"
+        },
+        {
+          "op": 0,
+          "info": 12,
+          "codeOffset": 14,
+          "extraValue": 0,
+          "rspAfter": "0x1023fac18"
+        },
+        {
+          "op": 0,
+          "info": 7,
+          "codeOffset": 12,
+          "extraValue": 0,
+          "rspAfter": "0x1023fac20"
+        },
+        {
+          "op": 0,
+          "info": 6,
+          "codeOffset": 11,
+          "extraValue": 0,
+          "rspAfter": "0x1023fac28"
+        }
+      ],
+      "returnSlot": "0x1023fac28",
+      "returnAddress": "0x7ff7f49a7550",
+      "symbol": "?Load@CResourceLoader@@UEAAXPEAVCDiskFile@@PEAPEAV2@IW4EResourceLoadingPriority@@PEAVIDependencyImportLoader@@@Z",
+      "symbolOffset": "0x124",
+      "symbolObject": "f   core:resourceLoading.obj"
+    },
+    {
+      "index": 10,
+      "module": "editor.exe",
+      "rva": "0x3a37550",
+      "rip": "0x7ff7f49a7550",
+      "rsp": "0x1023fac30",
+      "stackOffset": "0x6f8",
+      "imageSHA256": "422cebbcefde36375908cdd78d097a4672ef26f28494b2f1dc09b66b7a72aa46",
+      "instructionBytes": "90f0830c2400488b",
+      "unwind": {
+        "begin": "0x3a374f0",
+        "end": "0x3a376d8",
+        "unwindRva": "0xaae2fd8",
+        "version": 1,
+        "flags": 0,
+        "prologBytes": 15,
+        "frameRegister": 0
+      },
+      "operations": [
+        {
+          "op": 4,
+          "info": 6,
+          "codeOffset": 15,
+          "extraValue": 11,
+          "rspAfter": "0x1023fac30"
+        },
+        {
+          "op": 4,
+          "info": 3,
+          "codeOffset": 15,
+          "extraValue": 10,
+          "rspAfter": "0x1023fac30"
+        },
+        {
+          "op": 2,
+          "info": 7,
+          "codeOffset": 15,
+          "extraValue": 0,
+          "rspAfter": "0x1023fac70"
+        },
+        {
+          "op": 0,
+          "info": 7,
+          "codeOffset": 11,
+          "extraValue": 0,
+          "rspAfter": "0x1023fac78"
+        }
+      ],
+      "returnSlot": "0x1023fac78",
+      "returnAddress": "0x7ff7f49bc9bc",
+      "symbol": "?Load@CDiskFile@@QEAA?AV?$THandle@VCResource@@@@AEBVResourceLoadingContext@@@Z",
+      "symbolOffset": "0x60",
+      "symbolObject": "f   core:diskFile.obj"
+    },
+    {
+      "index": 11,
+      "module": "editor.exe",
+      "rva": "0x3a4c9bc",
+      "rip": "0x7ff7f49bc9bc",
+      "rsp": "0x1023fac80",
+      "stackOffset": "0x748",
+      "imageSHA256": "422cebbcefde36375908cdd78d097a4672ef26f28494b2f1dc09b66b7a72aa46",
+      "instructionBytes": "488b4424304885c0",
+      "unwind": {
+        "begin": "0x3a4c710",
+        "end": "0x3a4ca4e",
+        "unwindRva": "0xaae6690",
+        "version": 1,
+        "flags": 0,
+        "prologBytes": 27,
+        "frameRegister": 0
+      },
+      "operations": [
+        {
+          "op": 4,
+          "info": 6,
+          "codeOffset": 27,
+          "extraValue": 22,
+          "rspAfter": "0x1023fac80"
+        },
+        {
+          "op": 4,
+          "info": 5,
+          "codeOffset": 27,
+          "extraValue": 21,
+          "rspAfter": "0x1023fac80"
+        },
+        {
+          "op": 4,
+          "info": 3,
+          "codeOffset": 27,
+          "extraValue": 20,
+          "rspAfter": "0x1023fac80"
+        },
+        {
+          "op": 2,
+          "info": 15,
+          "codeOffset": 27,
+          "extraValue": 0,
+          "rspAfter": "0x1023fad00"
+        },
+        {
+          "op": 0,
+          "info": 15,
+          "codeOffset": 20,
+          "extraValue": 0,
+          "rspAfter": "0x1023fad08"
+        },
+        {
+          "op": 0,
+          "info": 14,
+          "codeOffset": 18,
+          "extraValue": 0,
+          "rspAfter": "0x1023fad10"
+        },
+        {
+          "op": 0,
+          "info": 7,
+          "codeOffset": 16,
+          "extraValue": 0,
+          "rspAfter": "0x1023fad18"
+        }
+      ],
+      "returnSlot": "0x1023fad18",
+      "returnAddress": "0x7ff7f49c1827",
+      "symbol": "?LoadDependency@CDependencyImportLoaderDepot@@UEAA?AVBaseSafeHandle@@PEBVCClass@@PEBDAEBUImport@CDependencyFileData@@_N@Z",
+      "symbolOffset": "0x2ac",
+      "symbolObject": "f i core:dependencyLoader.obj"
+    },
+    {
+      "index": 12,
+      "module": "editor.exe",
+      "rva": "0x3a51827",
+      "rip": "0x7ff7f49c1827",
+      "rsp": "0x1023fad20",
+      "stackOffset": "0x7e8",
+      "imageSHA256": "422cebbcefde36375908cdd78d097a4672ef26f28494b2f1dc09b66b7a72aa46",
+      "instructionBytes": "488bd0498d4f10e8",
+      "unwind": {
+        "begin": "0x3a5161a",
+        "end": "0x3a5196e",
+        "unwindRva": "0xaae620c",
+        "version": 1,
+        "flags": 4,
+        "prologBytes": 24,
+        "frameRegister": 0
+      },
+      "operations": [
+        {
+          "op": 4,
+          "info": 13,
+          "codeOffset": 24,
+          "extraValue": 11,
+          "rspAfter": "0x1023fad20"
+        },
+        {
+          "op": 4,
+          "info": 12,
+          "codeOffset": 19,
+          "extraValue": 12,
+          "rspAfter": "0x1023fad20"
+        },
+        {
+          "op": 4,
+          "info": 15,
+          "codeOffset": 14,
+          "extraValue": 10,
+          "rspAfter": "0x1023fad20"
+        },
+        {
+          "op": 4,
+          "info": 6,
+          "codeOffset": 5,
+          "extraValue": 14,
+          "rspAfter": "0x1023fad20"
+        },
+        {
+          "op": 4,
+          "info": 7,
+          "codeOffset": 13,
+          "extraValue": 13,
+          "rspAfter": "0x1023fad20"
+        },
+        {
+          "op": 4,
+          "info": 5,
+          "codeOffset": 8,
+          "extraValue": 21,
+          "rspAfter": "0x1023fad20"
+        },
+        {
+          "op": 2,
+          "info": 14,
+          "codeOffset": 8,
+          "extraValue": 0,
+          "rspAfter": "0x1023fad98"
+        },
+        {
+          "op": 0,
+          "info": 14,
+          "codeOffset": 4,
+          "extraValue": 0,
+          "rspAfter": "0x1023fada0"
+        },
+        {
+          "op": 0,
+          "info": 3,
+          "codeOffset": 2,
+          "extraValue": 0,
+          "rspAfter": "0x1023fada8"
+        }
+      ],
+      "returnSlot": "0x1023fada8",
+      "returnAddress": "0x7ff7f49bdaba",
+      "symbol": "?CreateImports@CDependencyLoader@@AEAA_NXZ",
+      "symbolOffset": "0x2b7",
+      "symbolObject": "f   core:dependencyLoader.obj"
+    },
+    {
+      "index": 13,
+      "module": "editor.exe",
+      "rva": "0x3a4daba",
+      "rip": "0x7ff7f49bdaba",
+      "rsp": "0x1023fadb0",
+      "stackOffset": "0x878",
+      "imageSHA256": "422cebbcefde36375908cdd78d097a4672ef26f28494b2f1dc09b66b7a72aa46",
+      "instructionBytes": "84c07427488bcbe8",
+      "unwind": {
+        "begin": "0x3a4da20",
+        "end": "0x3a4daf2",
+        "unwindRva": "0xaae5d54",
+        "version": 1,
+        "flags": 0,
+        "prologBytes": 10,
+        "frameRegister": 0
+      },
+      "operations": [
+        {
+          "op": 4,
+          "info": 3,
+          "codeOffset": 10,
+          "extraValue": 6,
+          "rspAfter": "0x1023fadb0"
+        },
+        {
+          "op": 2,
+          "info": 3,
+          "codeOffset": 10,
+          "extraValue": 0,
+          "rspAfter": "0x1023fadd0"
+        },
+        {
+          "op": 0,
+          "info": 7,
+          "codeOffset": 6,
+          "extraValue": 0,
+          "rspAfter": "0x1023fadd8"
+        }
+      ],
+      "returnSlot": "0x1023fadd8",
+      "returnAddress": "0x7ff7f49abbef",
+      "symbol": "?LoadObjects@CDependencyLoader@@UEAA_NAEAVDependencyLoadingContext@@@Z",
+      "symbolOffset": "0x9a",
+      "symbolObject": "f   core:dependencyLoader.obj"
+    },
+    {
+      "index": 14,
+      "module": "editor.exe",
+      "rva": "0x3a3bbef",
+      "rip": "0x7ff7f49abbef",
+      "rsp": "0x1023fade0",
+      "stackOffset": "0x8a8",
+      "imageSHA256": "422cebbcefde36375908cdd78d097a4672ef26f28494b2f1dc09b66b7a72aa46",
+      "instructionBytes": "84c0753d488b0648",
+      "unwind": {
+        "begin": "0x3a3ba90",
+        "end": "0x3a3bf23",
+        "unwindRva": "0xaae37b4",
+        "version": 1,
+        "flags": 0,
+        "prologBytes": 51,
+        "frameRegister": 0
+      },
+      "operations": [
+        {
+          "op": 8,
+          "info": 6,
+          "codeOffset": 51,
+          "extraValue": 11,
+          "rspAfter": "0x1023fade0"
+        },
+        {
+          "op": 4,
+          "info": 3,
+          "codeOffset": 33,
+          "extraValue": 33,
+          "rspAfter": "0x1023fade0"
+        },
+        {
+          "op": 1,
+          "info": 0,
+          "codeOffset": 33,
+          "extraValue": 24,
+          "rspAfter": "0x1023faea0"
+        },
+        {
+          "op": 0,
+          "info": 15,
+          "codeOffset": 22,
+          "extraValue": 0,
+          "rspAfter": "0x1023faea8"
+        },
+        {
+          "op": 0,
+          "info": 14,
+          "codeOffset": 20,
+          "extraValue": 0,
+          "rspAfter": "0x1023faeb0"
+        },
+        {
+          "op": 0,
+          "info": 13,
+          "codeOffset": 18,
+          "extraValue": 0,
+          "rspAfter": "0x1023faeb8"
+        },
+        {
+          "op": 0,
+          "info": 12,
+          "codeOffset": 16,
+          "extraValue": 0,
+          "rspAfter": "0x1023faec0"
+        },
+        {
+          "op": 0,
+          "info": 7,
+          "codeOffset": 14,
+          "extraValue": 0,
+          "rspAfter": "0x1023faec8"
+        },
+        {
+          "op": 0,
+          "info": 6,
+          "codeOffset": 13,
+          "extraValue": 0,
+          "rspAfter": "0x1023faed0"
+        },
+        {
+          "op": 0,
+          "info": 5,
+          "codeOffset": 12,
+          "extraValue": 0,
+          "rspAfter": "0x1023faed8"
+        }
+      ],
+      "returnSlot": "0x1023faed8",
+      "returnAddress": "0x7ff7f49f4c77",
+      "symbol": "?InternalDeserialize@CDiskFile@@AEAAXPEAVIFile@@PEAVIDependencyImportLoader@@AEAVSDiskFilePostLoadList@@@Z",
+      "symbolOffset": "0x15f",
+      "symbolObject": "f   core:diskFile.obj"
+    },
+    {
+      "index": 15,
+      "module": "editor.exe",
+      "rva": "0x3a84c77",
+      "rip": "0x7ff7f49f4c77",
+      "rsp": "0x1023faee0",
+      "stackOffset": "0x9a8",
+      "imageSHA256": "422cebbcefde36375908cdd78d097a4672ef26f28494b2f1dc09b66b7a72aa46",
+      "instructionBytes": "f6433408750c488d",
+      "unwind": {
+        "begin": "0x3a84708",
+        "end": "0x3a84e6b",
+        "unwindRva": "0xaaec200",
+        "version": 1,
+        "flags": 4,
+        "prologBytes": 30,
+        "frameRegister": 0
+      },
+      "operations": [
+        {
+          "op": 4,
+          "info": 15,
+          "codeOffset": 30,
+          "extraValue": 21,
+          "rspAfter": "0x1023faee0"
+        },
+        {
+          "op": 4,
+          "info": 13,
+          "codeOffset": 8,
+          "extraValue": 22,
+          "rspAfter": "0x1023faee0"
+        },
+        {
+          "op": 4,
+          "info": 6,
+          "codeOffset": 4,
+          "extraValue": 23,
+          "rspAfter": "0x1023faee0"
+        },
+        {
+          "op": 1,
+          "info": 0,
+          "codeOffset": 33,
+          "extraValue": 24,
+          "rspAfter": "0x1023fafa0"
+        },
+        {
+          "op": 0,
+          "info": 14,
+          "codeOffset": 22,
+          "extraValue": 0,
+          "rspAfter": "0x1023fafa8"
+        },
+        {
+          "op": 0,
+          "info": 12,
+          "codeOffset": 20,
+          "extraValue": 0,
+          "rspAfter": "0x1023fafb0"
+        },
+        {
+          "op": 0,
+          "info": 7,
+          "codeOffset": 18,
+          "extraValue": 0,
+          "rspAfter": "0x1023fafb8"
+        },
+        {
+          "op": 0,
+          "info": 3,
+          "codeOffset": 17,
+          "extraValue": 0,
+          "rspAfter": "0x1023fafc0"
+        },
+        {
+          "op": 0,
+          "info": 5,
+          "codeOffset": 16,
+          "extraValue": 0,
+          "rspAfter": "0x1023fafc8"
+        }
+      ],
+      "returnSlot": "0x1023fafc8",
+      "returnAddress": "0x7ff7f49f42f4",
+      "symbol": "?LoadManyAsync@CResourceLoader@@AEAAXPEAVCDiskFile@@W4EResourceLoadingPriority@@PEAPEAV2@IPEAVIDependencyImportLoader@@@Z",
+      "symbolOffset": "0x597",
+      "symbolObject": "f   core:resourceLoading.obj"
+    },
+    {
+      "index": 16,
+      "module": "editor.exe",
+      "rva": "0x3a842f4",
+      "rip": "0x7ff7f49f42f4",
+      "rsp": "0x1023fafd0",
+      "stackOffset": "0xa98",
+      "imageSHA256": "422cebbcefde36375908cdd78d097a4672ef26f28494b2f1dc09b66b7a72aa46",
+      "instructionBytes": "837c243801480f47",
+      "unwind": {
+        "begin": "0x3a841d0",
+        "end": "0x3a843ce",
+        "unwindRva": "0xaaec174",
+        "version": 1,
+        "flags": 0,
+        "prologBytes": 22,
+        "frameRegister": 0
+      },
+      "operations": [
+        {
+          "op": 4,
+          "info": 5,
+          "codeOffset": 22,
+          "extraValue": 20,
+          "rspAfter": "0x1023fafd0"
+        },
+        {
+          "op": 4,
+          "info": 3,
+          "codeOffset": 22,
+          "extraValue": 18,
+          "rspAfter": "0x1023fafd0"
+        },
+        {
+          "op": 2,
+          "info": 11,
+          "codeOffset": 22,
+          "extraValue": 0,
+          "rspAfter": "0x1023fb030"
+        },
+        {
+          "op": 0,
+          "info": 15,
+          "codeOffset": 18,
+          "extraValue": 0,
+          "rspAfter": "0x1023fb038"
+        },
+        {
+          "op": 0,
+          "info": 14,
+          "codeOffset": 16,
+          "extraValue": 0,
+          "rspAfter": "0x1023fb040"
+        },
+        {
+          "op": 0,
+          "info": 12,
+          "codeOffset": 14,
+          "extraValue": 0,
+          "rspAfter": "0x1023fb048"
+        },
+        {
+          "op": 0,
+          "info": 7,
+          "codeOffset": 12,
+          "extraValue": 0,
+          "rspAfter": "0x1023fb050"
+        },
+        {
+          "op": 0,
+          "info": 6,
+          "codeOffset": 11,
+          "extraValue": 0,
+          "rspAfter": "0x1023fb058"
+        }
+      ],
+      "returnSlot": "0x1023fb058",
+      "returnAddress": "0x7ff7f3cdbed3",
+      "symbol": "?Load@CResourceLoader@@UEAAXPEAVCDiskFile@@PEAPEAV2@IW4EResourceLoadingPriority@@PEAVIDependencyImportLoader@@@Z",
+      "symbolOffset": "0x124",
+      "symbolObject": "f   core:resourceLoading.obj"
+    },
+    {
+      "index": 17,
+      "module": "editor.exe",
+      "rva": "0x2d6bed3",
+      "rip": "0x7ff7f3cdbed3",
+      "rsp": "0x1023fb060",
+      "stackOffset": "0xb28",
+      "imageSHA256": "422cebbcefde36375908cdd78d097a4672ef26f28494b2f1dc09b66b7a72aa46",
+      "instructionBytes": "4c8b7424604885f6",
+      "unwind": {
+        "begin": "0x2d6bea8",
+        "end": "0x2d6bedd",
+        "unwindRva": "0xa9d3758",
+        "version": 1,
+        "flags": 4,
+        "prologBytes": 0,
+        "frameRegister": 0
+      },
+      "operations": [
+        {
+          "op": 4,
+          "info": 14,
+          "codeOffset": 5,
+          "extraValue": 12,
+          "rspAfter": "0x1023fb060"
+        },
+        {
+          "op": 2,
+          "info": 5,
+          "codeOffset": 8,
+          "extraValue": 0,
+          "rspAfter": "0x1023fb090"
+        },
+        {
+          "op": 0,
+          "info": 7,
+          "codeOffset": 4,
+          "extraValue": 0,
+          "rspAfter": "0x1023fb098"
+        },
+        {
+          "op": 0,
+          "info": 6,
+          "codeOffset": 3,
+          "extraValue": 0,
+          "rspAfter": "0x1023fb0a0"
+        },
+        {
+          "op": 0,
+          "info": 3,
+          "codeOffset": 2,
+          "extraValue": 0,
+          "rspAfter": "0x1023fb0a8"
+        }
+      ],
+      "returnSlot": "0x1023fb0a8",
+      "returnAddress": "0x7ff7f3cdabed",
+      "symbol": "?LoadAllLayers@helper@@YAXAEBV?$TDynArray@V?$TString@D@@$01VPoolDefault@red@@@@@Z",
+      "symbolOffset": "0x183",
+      "symbolObject": "f   engine:worldStreaming.obj"
+    },
+    {
+      "index": 18,
+      "module": "editor.exe",
+      "rva": "0x2d6abed",
+      "rip": "0x7ff7f3cdabed",
+      "rsp": "0x1023fb0b0",
+      "stackOffset": "0xb78",
+      "imageSHA256": "422cebbcefde36375908cdd78d097a4672ef26f28494b2f1dc09b66b7a72aa46",
+      "instructionBytes": "4885db7420488d7b",
+      "unwind": {
+        "begin": "0x2d6abe4",
+        "end": "0x2d6ac83",
+        "unwindRva": "0xa9d35d8",
+        "version": 1,
+        "flags": 4,
+        "prologBytes": 0,
+        "frameRegister": 0
+      },
+      "operations": [
+        {
+          "op": 4,
+          "info": 14,
+          "codeOffset": 4,
+          "extraValue": 13,
+          "rspAfter": "0x1023fb0b0"
+        },
+        {
+          "op": 4,
+          "info": 12,
+          "codeOffset": 19,
+          "extraValue": 21,
+          "rspAfter": "0x1023fb0b0"
+        },
+        {
+          "op": 4,
+          "info": 7,
+          "codeOffset": 13,
+          "extraValue": 20,
+          "rspAfter": "0x1023fb0b0"
+        },
+        {
+          "op": 4,
+          "info": 6,
+          "codeOffset": 4,
+          "extraValue": 19,
+          "rspAfter": "0x1023fb0b0"
+        },
+        {
+          "op": 2,
+          "info": 14,
+          "codeOffset": 12,
+          "extraValue": 0,
+          "rspAfter": "0x1023fb128"
+        },
+        {
+          "op": 0,
+          "info": 3,
+          "codeOffset": 5,
+          "extraValue": 0,
+          "rspAfter": "0x1023fb130"
+        },
+        {
+          "op": 0,
+          "info": 5,
+          "codeOffset": 4,
+          "extraValue": 0,
+          "rspAfter": "0x1023fb138"
+        }
+      ],
+      "returnSlot": "0x1023fb138",
+      "returnAddress": "0x7ff7f3c01200",
+      "symbol": "?LoadStaticData@CWorld@@QEAAXXZ",
+      "symbolOffset": "0x21d",
+      "symbolObject": "f   engine:worldStreaming.obj"
+    },
+    {
+      "index": 19,
+      "module": "editor.exe",
+      "rva": "0x2c91200",
+      "rip": "0x7ff7f3c01200",
+      "rsp": "0x1023fb140",
+      "stackOffset": "0xc08",
+      "imageSHA256": "422cebbcefde36375908cdd78d097a4672ef26f28494b2f1dc09b66b7a72aa46",
+      "instructionBytes": "e99b02000049837e",
+      "unwindStopped": "Epilog requires instruction simulation; stop",
+      "symbol": "?StartGame@CGame@@IEAA_NAEBVCGameInfo@@@Z",
+      "symbolOffset": "0x760",
+      "symbolObject": "f   engine:gameStartStop.obj"
+    }
+  ],
+  "stopReason": "Epilog requires instruction simulation; stop",
+  "mapTimestamp": "Timestamp is 6abe1bcb (Thu Oct  1 10:37:31 2026)",
+  "stackScanUsed": false,
+  "exceptionHandlersExecuted": false,
+  "limitations": [
+    "Metadata unwind supports version1 listed GPR/stack and XMM span operations and bounded chain entries; unsupported/epilog cases stop.",
+    "Symbols are nearest lower public symbols from timestamp-matched map.",
+    "No diagnosis of traversal duration or hang cause follows solely from frames."
+  ]
+}

@@ -1,0 +1,4436 @@
+{
+  "format": "witcher-decision-recovery-audit-v1",
+  "atUtc": "2026-10-06T11:48:55.577501+00:00",
+  "scope": "All options in the current website catalogue, not proof of all consequential choices in the entire game",
+  "decisionCount": 60,
+  "optionCount": 132,
+  "existingRuleCount": 83,
+  "optionsWithCandidateRules": 83,
+  "validatedOptions": 0,
+  "remainingRequirement": "Inspect game quest graphs/facts and paired opposite-choice saves per option; audit missing catalogue choices as well. Unknown remains unknown.",
+  "options": [
+    {
+      "decisionId": "rhosyn",
+      "optionId": "help",
+      "questId": "quest-19",
+      "existingRules": [
+        {
+          "decisionId": "rhosyn",
+          "optionId": "help",
+          "journalAny": [
+            "9e9a6fa2463ea0d3c2bf5db143632523"
+          ]
+        }
+      ],
+      "status": "predicate-candidate-not-validated",
+      "matchedInCopiedSave": true,
+      "pairedOppositeOptionTest": false,
+      "nativeJournalFactsComparison": false,
+      "questGraphEvidence": null,
+      "recoveryCompletenessProven": false,
+      "journalReferences": [
+        {
+          "guid": "9e9a6fa2463ea0d3c2bf5db143632523",
+          "field": "journalAny",
+          "class": "CJournalQuestDescriptionEntry",
+          "file": "gameplay\\journal\\quests\\mq0001battlefieldmother.journal",
+          "entry": "MQ0001 Ending Brought Nilfgaardian",
+          "nativeIndex": 9
+        }
+      ],
+      "nativeGuidReferencesResolvedInCachedIndex": true,
+      "requiresQuestActivationTest": false,
+      "hasDescribedRouteEffects": false,
+      "routeEffectSemanticsValidated": false,
+      "evidenceScope": "Cached native journal index only; quest graph and native runtime tests remain pending."
+    },
+    {
+      "decisionId": "rhosyn",
+      "optionId": "refuse",
+      "questId": "quest-19",
+      "existingRules": [
+        {
+          "decisionId": "rhosyn",
+          "optionId": "refuse",
+          "journalAny": [
+            "5da52006433f244df5babfb7e952c053"
+          ]
+        }
+      ],
+      "status": "predicate-candidate-not-validated",
+      "matchedInCopiedSave": false,
+      "pairedOppositeOptionTest": false,
+      "nativeJournalFactsComparison": false,
+      "questGraphEvidence": null,
+      "recoveryCompletenessProven": false,
+      "journalReferences": [
+        {
+          "guid": "5da52006433f244df5babfb7e952c053",
+          "field": "journalAny",
+          "class": "CJournalQuestDescriptionEntry",
+          "file": "gameplay\\journal\\quests\\mq0001battlefieldmother.journal",
+          "entry": "MQ0001 Ending Left Nilfgaardian",
+          "nativeIndex": 8
+        }
+      ],
+      "nativeGuidReferencesResolvedInCachedIndex": true,
+      "requiresQuestActivationTest": false,
+      "hasDescribedRouteEffects": false,
+      "routeEffectSemanticsValidated": false,
+      "evidenceScope": "Cached native journal index only; quest graph and native runtime tests remain pending."
+    },
+    {
+      "decisionId": "cargo-truth",
+      "optionId": "return",
+      "questId": "quest-36",
+      "existingRules": [
+        {
+          "decisionId": "cargo-truth",
+          "optionId": "return",
+          "journalAny": [
+            "389494824a0cd3e74a1be1ad6ac05f4d"
+          ]
+        }
+      ],
+      "status": "predicate-candidate-not-validated",
+      "matchedInCopiedSave": false,
+      "pairedOppositeOptionTest": false,
+      "nativeJournalFactsComparison": false,
+      "questGraphEvidence": null,
+      "recoveryCompletenessProven": false,
+      "journalReferences": [
+        {
+          "guid": "389494824a0cd3e74a1be1ad6ac05f4d",
+          "field": "journalAny",
+          "class": "CJournalQuestDescriptionEntry",
+          "file": "gameplay\\journal\\quests\\mq0002thefield.journal",
+          "entry": "MQ0002 Scam Succeeded",
+          "nativeIndex": 5
+        }
+      ],
+      "nativeGuidReferencesResolvedInCachedIndex": true,
+      "requiresQuestActivationTest": false,
+      "hasDescribedRouteEffects": true,
+      "routeEffectSemanticsValidated": false,
+      "evidenceScope": "Cached native journal index only; quest graph and native runtime tests remain pending."
+    },
+    {
+      "decisionId": "cargo-truth",
+      "optionId": "accuse",
+      "questId": "quest-36",
+      "existingRules": [
+        {
+          "decisionId": "cargo-truth",
+          "optionId": "accuse",
+          "journalAny": [
+            "04731a43492fc270a6fa8b8f40a3d52d"
+          ],
+          "successAny": [
+            "0a817f114a9e85b0f64c7e9a3ba4cc1f"
+          ]
+        }
+      ],
+      "status": "predicate-candidate-not-validated",
+      "matchedInCopiedSave": true,
+      "pairedOppositeOptionTest": false,
+      "nativeJournalFactsComparison": false,
+      "questGraphEvidence": null,
+      "recoveryCompletenessProven": false,
+      "journalReferences": [
+        {
+          "guid": "04731a43492fc270a6fa8b8f40a3d52d",
+          "field": "journalAny",
+          "class": "CJournalQuestDescriptionEntry",
+          "file": "gameplay\\journal\\quests\\mq0002thefield.journal",
+          "entry": "MQ0002 Scam Failed",
+          "nativeIndex": 6
+        },
+        {
+          "guid": "0a817f114a9e85b0f64c7e9a3ba4cc1f",
+          "field": "successAny",
+          "class": "CJournalQuestObjective",
+          "file": "gameplay\\journal\\quests\\mq0002thefield.journal",
+          "entry": "Chase down the merchant",
+          "nativeIndex": 26
+        }
+      ],
+      "nativeGuidReferencesResolvedInCachedIndex": true,
+      "requiresQuestActivationTest": true,
+      "hasDescribedRouteEffects": false,
+      "routeEffectSemanticsValidated": false,
+      "evidenceScope": "Cached native journal index only; quest graph and native runtime tests remain pending."
+    },
+    {
+      "decisionId": "cargo-captive",
+      "optionId": "hand-over",
+      "questId": "quest-36",
+      "existingRules": [
+        {
+          "decisionId": "cargo-captive",
+          "optionId": "hand-over",
+          "journalAny": [
+            "8612e605400492c75eedd280de4e9a9c"
+          ]
+        }
+      ],
+      "status": "predicate-candidate-not-validated",
+      "matchedInCopiedSave": false,
+      "pairedOppositeOptionTest": false,
+      "nativeJournalFactsComparison": false,
+      "questGraphEvidence": null,
+      "recoveryCompletenessProven": false,
+      "journalReferences": [
+        {
+          "guid": "8612e605400492c75eedd280de4e9a9c",
+          "field": "journalAny",
+          "class": "CJournalQuestDescriptionEntry",
+          "file": "gameplay\\journal\\quests\\mq0002thefield.journal",
+          "entry": "MQ0002 Ending To Nilfgaardians",
+          "nativeIndex": 9
+        }
+      ],
+      "nativeGuidReferencesResolvedInCachedIndex": true,
+      "requiresQuestActivationTest": false,
+      "hasDescribedRouteEffects": false,
+      "routeEffectSemanticsValidated": false,
+      "evidenceScope": "Cached native journal index only; quest graph and native runtime tests remain pending."
+    },
+    {
+      "decisionId": "cargo-captive",
+      "optionId": "free",
+      "questId": "quest-36",
+      "existingRules": [
+        {
+          "decisionId": "cargo-captive",
+          "optionId": "free",
+          "journalAny": [
+            "defa795048a156ed8d11c0a07a283ab8"
+          ]
+        }
+      ],
+      "status": "predicate-candidate-not-validated",
+      "matchedInCopiedSave": true,
+      "pairedOppositeOptionTest": false,
+      "nativeJournalFactsComparison": false,
+      "questGraphEvidence": null,
+      "recoveryCompletenessProven": false,
+      "journalReferences": [
+        {
+          "guid": "defa795048a156ed8d11c0a07a283ab8",
+          "field": "journalAny",
+          "class": "CJournalQuestDescriptionEntry",
+          "file": "gameplay\\journal\\quests\\mq0002thefield.journal",
+          "entry": "MQ0002 Ending Struck a Deal",
+          "nativeIndex": 7
+        }
+      ],
+      "nativeGuidReferencesResolvedInCachedIndex": true,
+      "requiresQuestActivationTest": false,
+      "hasDescribedRouteEffects": false,
+      "routeEffectSemanticsValidated": false,
+      "evidenceScope": "Cached native journal index only; quest graph and native runtime tests remain pending."
+    },
+    {
+      "decisionId": "cargo-captive",
+      "optionId": "keep-herbs",
+      "questId": "quest-36",
+      "existingRules": [
+        {
+          "decisionId": "cargo-captive",
+          "optionId": "keep-herbs",
+          "journalAny": [
+            "70b5a98646d43f0e9a302dbfff47269f"
+          ]
+        }
+      ],
+      "status": "predicate-candidate-not-validated",
+      "matchedInCopiedSave": false,
+      "pairedOppositeOptionTest": false,
+      "nativeJournalFactsComparison": false,
+      "questGraphEvidence": null,
+      "recoveryCompletenessProven": false,
+      "journalReferences": [
+        {
+          "guid": "70b5a98646d43f0e9a302dbfff47269f",
+          "field": "journalAny",
+          "class": "CJournalQuestDescriptionEntry",
+          "file": "gameplay\\journal\\quests\\mq0002thefield.journal",
+          "entry": "MQ0002 Ending Took All",
+          "nativeIndex": 8
+        }
+      ],
+      "nativeGuidReferencesResolvedInCachedIndex": true,
+      "requiresQuestActivationTest": false,
+      "hasDescribedRouteEffects": false,
+      "routeEffectSemanticsValidated": false,
+      "evidenceScope": "Cached native journal index only; quest graph and native runtime tests remain pending."
+    },
+    {
+      "decisionId": "arsonist",
+      "optionId": "bribe",
+      "questId": "quest-37",
+      "existingRules": [],
+      "status": "no-existing-predicate",
+      "matchedInCopiedSave": false,
+      "pairedOppositeOptionTest": false,
+      "nativeJournalFactsComparison": false,
+      "questGraphEvidence": null,
+      "recoveryCompletenessProven": false,
+      "journalReferences": [],
+      "nativeGuidReferencesResolvedInCachedIndex": false,
+      "requiresQuestActivationTest": false,
+      "hasDescribedRouteEffects": true,
+      "routeEffectSemanticsValidated": false,
+      "evidenceScope": "Cached native journal index only; quest graph and native runtime tests remain pending."
+    },
+    {
+      "decisionId": "arsonist",
+      "optionId": "escort",
+      "questId": "quest-37",
+      "existingRules": [
+        {
+          "decisionId": "arsonist",
+          "optionId": "escort",
+          "journalAny": [
+            "86d534274ede7f1bb99ad28f7a31bf98"
+          ],
+          "successAny": [
+            "eb19307548cfb3a74a0b3fae3c7872f4"
+          ]
+        }
+      ],
+      "status": "predicate-candidate-not-validated",
+      "matchedInCopiedSave": true,
+      "pairedOppositeOptionTest": false,
+      "nativeJournalFactsComparison": false,
+      "questGraphEvidence": null,
+      "recoveryCompletenessProven": false,
+      "journalReferences": [
+        {
+          "guid": "86d534274ede7f1bb99ad28f7a31bf98",
+          "field": "journalAny",
+          "class": "CJournalQuestDescriptionEntry",
+          "file": "gameplay\\journal\\quests\\mq0005dwarfsmith.journal",
+          "entry": "MQ0005 Ending Brought Arsonist",
+          "nativeIndex": 7
+        },
+        {
+          "guid": "eb19307548cfb3a74a0b3fae3c7872f4",
+          "field": "successAny",
+          "class": "CJournalQuestObjective",
+          "file": "gameplay\\journal\\quests\\mq0005dwarfsmith.journal",
+          "entry": "Escort arsonist to dwarf",
+          "nativeIndex": 36
+        }
+      ],
+      "nativeGuidReferencesResolvedInCachedIndex": true,
+      "requiresQuestActivationTest": true,
+      "hasDescribedRouteEffects": false,
+      "routeEffectSemanticsValidated": false,
+      "evidenceScope": "Cached native journal index only; quest graph and native runtime tests remain pending."
+    },
+    {
+      "decisionId": "priest",
+      "optionId": "bribe",
+      "questId": "quest-45",
+      "existingRules": [],
+      "status": "no-existing-predicate",
+      "matchedInCopiedSave": false,
+      "pairedOppositeOptionTest": false,
+      "nativeJournalFactsComparison": false,
+      "questGraphEvidence": null,
+      "recoveryCompletenessProven": false,
+      "journalReferences": [],
+      "nativeGuidReferencesResolvedInCachedIndex": false,
+      "requiresQuestActivationTest": false,
+      "hasDescribedRouteEffects": false,
+      "routeEffectSemanticsValidated": false,
+      "evidenceScope": "Cached native journal index only; quest graph and native runtime tests remain pending."
+    },
+    {
+      "decisionId": "priest",
+      "optionId": "fight",
+      "questId": "quest-45",
+      "existingRules": [],
+      "status": "no-existing-predicate",
+      "matchedInCopiedSave": false,
+      "pairedOppositeOptionTest": false,
+      "nativeJournalFactsComparison": false,
+      "questGraphEvidence": null,
+      "recoveryCompletenessProven": false,
+      "journalReferences": [],
+      "nativeGuidReferencesResolvedInCachedIndex": false,
+      "requiresQuestActivationTest": false,
+      "hasDescribedRouteEffects": false,
+      "routeEffectSemanticsValidated": false,
+      "evidenceScope": "Cached native journal index only; quest graph and native runtime tests remain pending."
+    },
+    {
+      "decisionId": "letho-ruse",
+      "optionId": "wait",
+      "questId": "quest-83",
+      "existingRules": [
+        {
+          "decisionId": "letho-ruse",
+          "optionId": "wait",
+          "journalAny": [
+            "7b79984b4cb87b8b41ba1b8928716c2d"
+          ],
+          "evidence": {
+            "gameVersion": "5.00c",
+            "entries": [
+              {
+                "guid": "7b79984b4cb87b8b41ba1b8928716c2d",
+                "file": "gameplay\\journal\\quests\\sq102letho.journal",
+                "entry": "SQ102 L Ending Assassins Left"
+              }
+            ]
+          }
+        }
+      ],
+      "status": "predicate-candidate-not-validated",
+      "matchedInCopiedSave": false,
+      "pairedOppositeOptionTest": false,
+      "nativeJournalFactsComparison": false,
+      "questGraphEvidence": null,
+      "recoveryCompletenessProven": false,
+      "journalReferences": [
+        {
+          "guid": "7b79984b4cb87b8b41ba1b8928716c2d",
+          "field": "journalAny",
+          "class": "CJournalQuestDescriptionEntry",
+          "file": "gameplay\\journal\\quests\\sq102letho.journal",
+          "entry": "SQ102 L Ending Assassins Left",
+          "nativeIndex": 5
+        }
+      ],
+      "nativeGuidReferencesResolvedInCachedIndex": true,
+      "requiresQuestActivationTest": false,
+      "hasDescribedRouteEffects": false,
+      "routeEffectSemanticsValidated": false,
+      "evidenceScope": "Cached native journal index only; quest graph and native runtime tests remain pending."
+    },
+    {
+      "decisionId": "letho-ruse",
+      "optionId": "attack",
+      "questId": "quest-83",
+      "existingRules": [
+        {
+          "decisionId": "letho-ruse",
+          "optionId": "attack",
+          "journalAny": [
+            "771ac76745cda275291927b895708fd7"
+          ],
+          "evidence": {
+            "gameVersion": "5.00c",
+            "entries": [
+              {
+                "guid": "771ac76745cda275291927b895708fd7",
+                "file": "gameplay\\journal\\quests\\sq102letho.journal",
+                "entry": "SQ102 L Ending Assassins Dead"
+              }
+            ]
+          }
+        }
+      ],
+      "status": "predicate-candidate-not-validated",
+      "matchedInCopiedSave": false,
+      "pairedOppositeOptionTest": false,
+      "nativeJournalFactsComparison": false,
+      "questGraphEvidence": null,
+      "recoveryCompletenessProven": false,
+      "journalReferences": [
+        {
+          "guid": "771ac76745cda275291927b895708fd7",
+          "field": "journalAny",
+          "class": "CJournalQuestDescriptionEntry",
+          "file": "gameplay\\journal\\quests\\sq102letho.journal",
+          "entry": "SQ102 L Ending Assassins Dead",
+          "nativeIndex": 6
+        }
+      ],
+      "nativeGuidReferencesResolvedInCachedIndex": true,
+      "requiresQuestActivationTest": false,
+      "hasDescribedRouteEffects": false,
+      "routeEffectSemanticsValidated": false,
+      "evidenceScope": "Cached native journal index only; quest graph and native runtime tests remain pending."
+    },
+    {
+      "decisionId": "letho-ally",
+      "optionId": "invite",
+      "questId": "quest-83",
+      "existingRules": [
+        {
+          "decisionId": "letho-ally",
+          "optionId": "invite",
+          "journalAny": [
+            "52b7ddb1482a04b865fbc4b0b35ba56f"
+          ],
+          "evidence": {
+            "gameVersion": "5.00c",
+            "entries": [
+              {
+                "guid": "52b7ddb1482a04b865fbc4b0b35ba56f",
+                "file": "gameplay\\journal\\quests\\sq102letho.journal",
+                "entry": "SQ102 L To Kaer Morhen"
+              }
+            ]
+          }
+        }
+      ],
+      "status": "predicate-candidate-not-validated",
+      "matchedInCopiedSave": false,
+      "pairedOppositeOptionTest": false,
+      "nativeJournalFactsComparison": false,
+      "questGraphEvidence": null,
+      "recoveryCompletenessProven": false,
+      "journalReferences": [
+        {
+          "guid": "52b7ddb1482a04b865fbc4b0b35ba56f",
+          "field": "journalAny",
+          "class": "CJournalQuestDescriptionEntry",
+          "file": "gameplay\\journal\\quests\\sq102letho.journal",
+          "entry": "SQ102 L To Kaer Morhen",
+          "nativeIndex": 7
+        }
+      ],
+      "nativeGuidReferencesResolvedInCachedIndex": true,
+      "requiresQuestActivationTest": false,
+      "hasDescribedRouteEffects": false,
+      "routeEffectSemanticsValidated": false,
+      "evidenceScope": "Cached native journal index only; quest graph and native runtime tests remain pending."
+    },
+    {
+      "decisionId": "letho-ally",
+      "optionId": "leave",
+      "questId": "quest-83",
+      "existingRules": [],
+      "status": "no-existing-predicate",
+      "matchedInCopiedSave": false,
+      "pairedOppositeOptionTest": false,
+      "nativeJournalFactsComparison": false,
+      "questGraphEvidence": null,
+      "recoveryCompletenessProven": false,
+      "journalReferences": [],
+      "nativeGuidReferencesResolvedInCachedIndex": false,
+      "requiresQuestActivationTest": false,
+      "hasDescribedRouteEffects": false,
+      "routeEffectSemanticsValidated": false,
+      "evidenceScope": "Cached native journal index only; quest graph and native runtime tests remain pending."
+    },
+    {
+      "decisionId": "allgod",
+      "optionId": "reduce",
+      "questId": "quest-89",
+      "existingRules": [
+        {
+          "decisionId": "allgod",
+          "optionId": "reduce",
+          "journalAny": [
+            "5b41a11b4ad0c019422dfbb67eac243f"
+          ],
+          "evidence": {
+            "gameVersion": "5.00c",
+            "entries": [
+              {
+                "guid": "5b41a11b4ad0c019422dfbb67eac243f",
+                "file": "gameplay\\journal\\quests\\mq1057fugas.journal",
+                "entry": "Fugas Convinced"
+              }
+            ]
+          }
+        }
+      ],
+      "status": "predicate-candidate-not-validated",
+      "matchedInCopiedSave": false,
+      "pairedOppositeOptionTest": false,
+      "nativeJournalFactsComparison": false,
+      "questGraphEvidence": null,
+      "recoveryCompletenessProven": false,
+      "journalReferences": [
+        {
+          "guid": "5b41a11b4ad0c019422dfbb67eac243f",
+          "field": "journalAny",
+          "class": "CJournalQuestDescriptionEntry",
+          "file": "gameplay\\journal\\quests\\mq1057fugas.journal",
+          "entry": "Fugas Convinced",
+          "nativeIndex": 7
+        }
+      ],
+      "nativeGuidReferencesResolvedInCachedIndex": true,
+      "requiresQuestActivationTest": false,
+      "hasDescribedRouteEffects": false,
+      "routeEffectSemanticsValidated": false,
+      "evidenceScope": "Cached native journal index only; quest graph and native runtime tests remain pending."
+    },
+    {
+      "decisionId": "allgod",
+      "optionId": "leave",
+      "questId": "quest-89",
+      "existingRules": [
+        {
+          "decisionId": "allgod",
+          "optionId": "leave",
+          "journalAny": [
+            "93c00a00445e6615fa8dc1a3313b0179"
+          ],
+          "evidence": {
+            "gameVersion": "5.00c",
+            "entries": [
+              {
+                "guid": "93c00a00445e6615fa8dc1a3313b0179",
+                "file": "gameplay\\journal\\quests\\mq1057fugas.journal",
+                "entry": "Fugas Not Convinced"
+              }
+            ]
+          }
+        }
+      ],
+      "status": "predicate-candidate-not-validated",
+      "matchedInCopiedSave": false,
+      "pairedOppositeOptionTest": false,
+      "nativeJournalFactsComparison": false,
+      "questGraphEvidence": null,
+      "recoveryCompletenessProven": false,
+      "journalReferences": [
+        {
+          "guid": "93c00a00445e6615fa8dc1a3313b0179",
+          "field": "journalAny",
+          "class": "CJournalQuestDescriptionEntry",
+          "file": "gameplay\\journal\\quests\\mq1057fugas.journal",
+          "entry": "Fugas Not Convinced",
+          "nativeIndex": 8
+        }
+      ],
+      "nativeGuidReferencesResolvedInCachedIndex": true,
+      "requiresQuestActivationTest": false,
+      "hasDescribedRouteEffects": false,
+      "routeEffectSemanticsValidated": false,
+      "evidenceScope": "Cached native journal index only; quest graph and native runtime tests remain pending."
+    },
+    {
+      "decisionId": "allgod",
+      "optionId": "kill",
+      "questId": "quest-89",
+      "existingRules": [
+        {
+          "decisionId": "allgod",
+          "optionId": "kill",
+          "journalAny": [
+            "844e108b4142c0888c9dddacf3febd49"
+          ],
+          "evidence": {
+            "gameVersion": "5.00c",
+            "entries": [
+              {
+                "guid": "844e108b4142c0888c9dddacf3febd49",
+                "file": "gameplay\\journal\\quests\\mq1057fugas.journal",
+                "entry": "Fugas Killed"
+              }
+            ]
+          }
+        }
+      ],
+      "status": "predicate-candidate-not-validated",
+      "matchedInCopiedSave": false,
+      "pairedOppositeOptionTest": false,
+      "nativeJournalFactsComparison": false,
+      "questGraphEvidence": null,
+      "recoveryCompletenessProven": false,
+      "journalReferences": [
+        {
+          "guid": "844e108b4142c0888c9dddacf3febd49",
+          "field": "journalAny",
+          "class": "CJournalQuestDescriptionEntry",
+          "file": "gameplay\\journal\\quests\\mq1057fugas.journal",
+          "entry": "Fugas Killed",
+          "nativeIndex": 6
+        }
+      ],
+      "nativeGuidReferencesResolvedInCachedIndex": true,
+      "requiresQuestActivationTest": false,
+      "hasDescribedRouteEffects": false,
+      "routeEffectSemanticsValidated": false,
+      "evidenceScope": "Cached native journal index only; quest graph and native runtime tests remain pending."
+    },
+    {
+      "decisionId": "niellen",
+      "optionId": "protect",
+      "questId": "quest-93",
+      "existingRules": [],
+      "status": "no-existing-predicate",
+      "matchedInCopiedSave": false,
+      "pairedOppositeOptionTest": false,
+      "nativeJournalFactsComparison": false,
+      "questGraphEvidence": null,
+      "recoveryCompletenessProven": false,
+      "journalReferences": [],
+      "nativeGuidReferencesResolvedInCachedIndex": false,
+      "requiresQuestActivationTest": false,
+      "hasDescribedRouteEffects": false,
+      "routeEffectSemanticsValidated": false,
+      "evidenceScope": "Cached native journal index only; quest graph and native runtime tests remain pending."
+    },
+    {
+      "decisionId": "niellen",
+      "optionId": "revenge",
+      "questId": "quest-93",
+      "existingRules": [],
+      "status": "no-existing-predicate",
+      "matchedInCopiedSave": false,
+      "pairedOppositeOptionTest": false,
+      "nativeJournalFactsComparison": false,
+      "questGraphEvidence": null,
+      "recoveryCompletenessProven": false,
+      "journalReferences": [],
+      "nativeGuidReferencesResolvedInCachedIndex": false,
+      "requiresQuestActivationTest": false,
+      "hasDescribedRouteEffects": false,
+      "routeEffectSemanticsValidated": false,
+      "evidenceScope": "Cached native journal index only; quest graph and native runtime tests remain pending."
+    },
+    {
+      "decisionId": "gaetan",
+      "optionId": "spare",
+      "questId": "guide-jakkotzwilkiem",
+      "existingRules": [
+        {
+          "decisionId": "gaetan",
+          "optionId": "spare",
+          "journalAny": [
+            "177114874c77a949fa6499965b974ee4"
+          ],
+          "evidence": {
+            "gameVersion": "5.00c",
+            "entries": [
+              {
+                "guid": "177114874c77a949fa6499965b974ee4",
+                "file": "dlc\\dlc15\\journal\\quests\\dlcmq1058lynxwitcher.journal",
+                "entry": "End Cat Lives"
+              }
+            ]
+          }
+        }
+      ],
+      "status": "predicate-candidate-not-validated",
+      "matchedInCopiedSave": false,
+      "pairedOppositeOptionTest": false,
+      "nativeJournalFactsComparison": false,
+      "questGraphEvidence": null,
+      "recoveryCompletenessProven": false,
+      "journalReferences": [
+        {
+          "guid": "177114874c77a949fa6499965b974ee4",
+          "field": "journalAny",
+          "class": "CJournalQuestDescriptionEntry",
+          "file": "dlc\\dlc15\\journal\\quests\\dlcmq1058lynxwitcher.journal",
+          "entry": "End Cat Lives",
+          "nativeIndex": 8
+        }
+      ],
+      "nativeGuidReferencesResolvedInCachedIndex": true,
+      "requiresQuestActivationTest": false,
+      "hasDescribedRouteEffects": true,
+      "routeEffectSemanticsValidated": false,
+      "evidenceScope": "Cached native journal index only; quest graph and native runtime tests remain pending."
+    },
+    {
+      "decisionId": "gaetan",
+      "optionId": "kill",
+      "questId": "guide-jakkotzwilkiem",
+      "existingRules": [
+        {
+          "decisionId": "gaetan",
+          "optionId": "kill",
+          "journalAny": [
+            "3d38a3bb43644405d5d870837731411c"
+          ],
+          "evidence": {
+            "gameVersion": "5.00c",
+            "entries": [
+              {
+                "guid": "3d38a3bb43644405d5d870837731411c",
+                "file": "dlc\\dlc15\\journal\\quests\\dlcmq1058lynxwitcher.journal",
+                "entry": "End Killed"
+              }
+            ]
+          }
+        }
+      ],
+      "status": "predicate-candidate-not-validated",
+      "matchedInCopiedSave": false,
+      "pairedOppositeOptionTest": false,
+      "nativeJournalFactsComparison": false,
+      "questGraphEvidence": null,
+      "recoveryCompletenessProven": false,
+      "journalReferences": [
+        {
+          "guid": "3d38a3bb43644405d5d870837731411c",
+          "field": "journalAny",
+          "class": "CJournalQuestDescriptionEntry",
+          "file": "dlc\\dlc15\\journal\\quests\\dlcmq1058lynxwitcher.journal",
+          "entry": "End Killed",
+          "nativeIndex": 7
+        }
+      ],
+      "nativeGuidReferencesResolvedInCachedIndex": true,
+      "requiresQuestActivationTest": false,
+      "hasDescribedRouteEffects": true,
+      "routeEffectSemanticsValidated": false,
+      "evidenceScope": "Cached native journal index only; quest graph and native runtime tests remain pending."
+    },
+    {
+      "decisionId": "anabelle",
+      "optionId": "bones",
+      "questId": "quest-80",
+      "existingRules": [
+        {
+          "decisionId": "anabelle",
+          "optionId": "bones",
+          "journalAny": [
+            "8f16b3ff4537fa02e8f5a995ede307bc"
+          ]
+        }
+      ],
+      "status": "predicate-candidate-not-validated",
+      "matchedInCopiedSave": false,
+      "pairedOppositeOptionTest": false,
+      "nativeJournalFactsComparison": false,
+      "questGraphEvidence": null,
+      "recoveryCompletenessProven": false,
+      "journalReferences": [
+        {
+          "guid": "8f16b3ff4537fa02e8f5a995ede307bc",
+          "field": "journalAny",
+          "class": "CJournalQuestDescriptionEntry",
+          "file": "gameplay\\journal\\quests\\q106tower.journal",
+          "entry": "Q106 Ending Morowa Free",
+          "nativeIndex": 49
+        }
+      ],
+      "nativeGuidReferencesResolvedInCachedIndex": true,
+      "requiresQuestActivationTest": false,
+      "hasDescribedRouteEffects": false,
+      "routeEffectSemanticsValidated": false,
+      "evidenceScope": "Cached native journal index only; quest graph and native runtime tests remain pending."
+    },
+    {
+      "decisionId": "anabelle",
+      "optionId": "doubt",
+      "questId": "quest-80",
+      "existingRules": [
+        {
+          "decisionId": "anabelle",
+          "optionId": "doubt",
+          "journalAny": [
+            "32f48b89425eb27a6142488842200afc"
+          ]
+        }
+      ],
+      "status": "predicate-candidate-not-validated",
+      "matchedInCopiedSave": false,
+      "pairedOppositeOptionTest": false,
+      "nativeJournalFactsComparison": false,
+      "questGraphEvidence": null,
+      "recoveryCompletenessProven": false,
+      "journalReferences": [
+        {
+          "guid": "32f48b89425eb27a6142488842200afc",
+          "field": "journalAny",
+          "class": "CJournalQuestDescriptionEntry",
+          "file": "gameplay\\journal\\quests\\q106tower.journal",
+          "entry": "Q106 Ending Lovers Together",
+          "nativeIndex": 50
+        }
+      ],
+      "nativeGuidReferencesResolvedInCachedIndex": true,
+      "requiresQuestActivationTest": false,
+      "hasDescribedRouteEffects": false,
+      "routeEffectSemanticsValidated": false,
+      "evidenceScope": "Cached native journal index only; quest graph and native runtime tests remain pending."
+    },
+    {
+      "decisionId": "keira",
+      "optionId": "kaer-morhen",
+      "questId": "quest-99",
+      "existingRules": [
+        {
+          "decisionId": "keira",
+          "optionId": "kaer-morhen",
+          "journalAny": [
+            "37de0178436aab7ab7e5fe8133076913"
+          ]
+        }
+      ],
+      "status": "predicate-candidate-not-validated",
+      "matchedInCopiedSave": false,
+      "pairedOppositeOptionTest": false,
+      "nativeJournalFactsComparison": false,
+      "questGraphEvidence": null,
+      "recoveryCompletenessProven": false,
+      "journalReferences": [
+        {
+          "guid": "37de0178436aab7ab7e5fe8133076913",
+          "field": "journalAny",
+          "class": "CJournalQuestDescriptionEntry",
+          "file": "gameplay\\journal\\quests\\q109wrapup.journal",
+          "entry": "Q109 Ending Keira Left for Kaer Morhen",
+          "nativeIndex": 15
+        }
+      ],
+      "nativeGuidReferencesResolvedInCachedIndex": true,
+      "requiresQuestActivationTest": false,
+      "hasDescribedRouteEffects": true,
+      "routeEffectSemanticsValidated": false,
+      "evidenceScope": "Cached native journal index only; quest graph and native runtime tests remain pending."
+    },
+    {
+      "decisionId": "keira",
+      "optionId": "radovid",
+      "questId": "quest-99",
+      "existingRules": [
+        {
+          "decisionId": "keira",
+          "optionId": "radovid",
+          "journalAny": [
+            "16a96683461c87a81f50288795a295b0"
+          ]
+        }
+      ],
+      "status": "predicate-candidate-not-validated",
+      "matchedInCopiedSave": false,
+      "pairedOppositeOptionTest": false,
+      "nativeJournalFactsComparison": false,
+      "questGraphEvidence": null,
+      "recoveryCompletenessProven": false,
+      "journalReferences": [
+        {
+          "guid": "16a96683461c87a81f50288795a295b0",
+          "field": "journalAny",
+          "class": "CJournalQuestDescriptionEntry",
+          "file": "gameplay\\journal\\quests\\q109wrapup.journal",
+          "entry": "Q109 Ending Keira Left | Outcome",
+          "nativeIndex": 14
+        }
+      ],
+      "nativeGuidReferencesResolvedInCachedIndex": true,
+      "requiresQuestActivationTest": false,
+      "hasDescribedRouteEffects": true,
+      "routeEffectSemanticsValidated": false,
+      "evidenceScope": "Cached native journal index only; quest graph and native runtime tests remain pending."
+    },
+    {
+      "decisionId": "keira",
+      "optionId": "fight",
+      "questId": "quest-99",
+      "existingRules": [
+        {
+          "decisionId": "keira",
+          "optionId": "fight",
+          "journalAny": [
+            "9547127446f19021e77356af0ed9d2b6"
+          ]
+        }
+      ],
+      "status": "predicate-candidate-not-validated",
+      "matchedInCopiedSave": false,
+      "pairedOppositeOptionTest": false,
+      "nativeJournalFactsComparison": false,
+      "questGraphEvidence": null,
+      "recoveryCompletenessProven": false,
+      "journalReferences": [
+        {
+          "guid": "9547127446f19021e77356af0ed9d2b6",
+          "field": "journalAny",
+          "class": "CJournalQuestDescriptionEntry",
+          "file": "gameplay\\journal\\quests\\q109wrapup.journal",
+          "entry": "Q109 Ending Keira Died",
+          "nativeIndex": 12
+        }
+      ],
+      "nativeGuidReferencesResolvedInCachedIndex": true,
+      "requiresQuestActivationTest": false,
+      "hasDescribedRouteEffects": true,
+      "routeEffectSemanticsValidated": false,
+      "evidenceScope": "Cached native journal index only; quest graph and native runtime tests remain pending."
+    },
+    {
+      "decisionId": "botchling",
+      "optionId": "lubberkin",
+      "questId": "guide-sprawyrodzinne",
+      "existingRules": [
+        {
+          "decisionId": "botchling",
+          "optionId": "lubberkin",
+          "journalAny": [
+            "b156cef1451771d93bbf328e157e22e7"
+          ]
+        }
+      ],
+      "status": "predicate-candidate-not-validated",
+      "matchedInCopiedSave": false,
+      "pairedOppositeOptionTest": false,
+      "nativeJournalFactsComparison": false,
+      "questGraphEvidence": null,
+      "recoveryCompletenessProven": false,
+      "journalReferences": [
+        {
+          "guid": "b156cef1451771d93bbf328e157e22e7",
+          "field": "journalAny",
+          "class": "CJournalQuestDescriptionEntry",
+          "file": "gameplay\\journal\\quests\\family.journal",
+          "entry": "Q103 After buring poroniec",
+          "nativeIndex": 97
+        }
+      ],
+      "nativeGuidReferencesResolvedInCachedIndex": true,
+      "requiresQuestActivationTest": false,
+      "hasDescribedRouteEffects": false,
+      "routeEffectSemanticsValidated": false,
+      "evidenceScope": "Cached native journal index only; quest graph and native runtime tests remain pending."
+    },
+    {
+      "decisionId": "botchling",
+      "optionId": "kill",
+      "questId": "guide-sprawyrodzinne",
+      "existingRules": [
+        {
+          "decisionId": "botchling",
+          "optionId": "kill",
+          "journalAny": [
+            "2faf12614e400307daf65f972eaa8b11"
+          ]
+        }
+      ],
+      "status": "predicate-candidate-not-validated",
+      "matchedInCopiedSave": false,
+      "pairedOppositeOptionTest": false,
+      "nativeJournalFactsComparison": false,
+      "questGraphEvidence": null,
+      "recoveryCompletenessProven": false,
+      "journalReferences": [
+        {
+          "guid": "2faf12614e400307daf65f972eaa8b11",
+          "field": "journalAny",
+          "class": "CJournalQuestDescriptionEntry",
+          "file": "gameplay\\journal\\quests\\family.journal",
+          "entry": "Q103 After kiling poroniec",
+          "nativeIndex": 98
+        }
+      ],
+      "nativeGuidReferencesResolvedInCachedIndex": true,
+      "requiresQuestActivationTest": false,
+      "hasDescribedRouteEffects": false,
+      "routeEffectSemanticsValidated": false,
+      "evidenceScope": "Cached native journal index only; quest graph and native runtime tests remain pending."
+    },
+    {
+      "decisionId": "tree-spirit",
+      "optionId": "free",
+      "questId": "guide-szepczacewzgorze",
+      "existingRules": [
+        {
+          "decisionId": "tree-spirit",
+          "optionId": "free",
+          "journalAny": [
+            "dc64407a44efad7ca3e5c9bd3b841395"
+          ],
+          "evidence": {
+            "gameVersion": "5.00c",
+            "entries": [
+              {
+                "guid": "dc64407a44efad7ca3e5c9bd3b841395",
+                "file": "gameplay\\journal\\quests\\q105evilspirit.journal",
+                "entry": "Q105 End free spirit"
+              }
+            ]
+          }
+        }
+      ],
+      "status": "predicate-candidate-not-validated",
+      "matchedInCopiedSave": false,
+      "pairedOppositeOptionTest": false,
+      "nativeJournalFactsComparison": false,
+      "questGraphEvidence": null,
+      "recoveryCompletenessProven": false,
+      "journalReferences": [
+        {
+          "guid": "dc64407a44efad7ca3e5c9bd3b841395",
+          "field": "journalAny",
+          "class": "CJournalQuestDescriptionEntry",
+          "file": "gameplay\\journal\\quests\\q105evilspirit.journal",
+          "entry": "Q105 End free spirit",
+          "nativeIndex": 5
+        }
+      ],
+      "nativeGuidReferencesResolvedInCachedIndex": true,
+      "requiresQuestActivationTest": false,
+      "hasDescribedRouteEffects": true,
+      "routeEffectSemanticsValidated": false,
+      "evidenceScope": "Cached native journal index only; quest graph and native runtime tests remain pending."
+    },
+    {
+      "decisionId": "tree-spirit",
+      "optionId": "kill",
+      "questId": "guide-szepczacewzgorze",
+      "existingRules": [],
+      "status": "no-existing-predicate",
+      "matchedInCopiedSave": false,
+      "pairedOppositeOptionTest": false,
+      "nativeJournalFactsComparison": false,
+      "questGraphEvidence": null,
+      "recoveryCompletenessProven": false,
+      "journalReferences": [],
+      "nativeGuidReferencesResolvedInCachedIndex": false,
+      "requiresQuestActivationTest": false,
+      "hasDescribedRouteEffects": true,
+      "routeEffectSemanticsValidated": false,
+      "evidenceScope": "Cached native journal index only; quest graph and native runtime tests remain pending."
+    },
+    {
+      "decisionId": "tree-spirit",
+      "optionId": "trick",
+      "questId": "guide-szepczacewzgorze",
+      "existingRules": [],
+      "status": "no-existing-predicate",
+      "matchedInCopiedSave": false,
+      "pairedOppositeOptionTest": false,
+      "nativeJournalFactsComparison": false,
+      "questGraphEvidence": null,
+      "recoveryCompletenessProven": false,
+      "journalReferences": [],
+      "nativeGuidReferencesResolvedInCachedIndex": false,
+      "requiresQuestActivationTest": false,
+      "hasDescribedRouteEffects": true,
+      "routeEffectSemanticsValidated": false,
+      "evidenceScope": "Cached native journal index only; quest graph and native runtime tests remain pending."
+    },
+    {
+      "decisionId": "anna-doll",
+      "optionId": "flower",
+      "questId": "quest-107",
+      "existingRules": [
+        {
+          "decisionId": "anna-doll",
+          "optionId": "flower",
+          "journalAny": [
+            "bc2b37d548bb6e867fadc9b1ca0154ff"
+          ]
+        }
+      ],
+      "status": "predicate-candidate-not-validated",
+      "matchedInCopiedSave": false,
+      "pairedOppositeOptionTest": false,
+      "nativeJournalFactsComparison": false,
+      "questGraphEvidence": null,
+      "recoveryCompletenessProven": false,
+      "journalReferences": [
+        {
+          "guid": "bc2b37d548bb6e867fadc9b1ca0154ff",
+          "field": "journalAny",
+          "class": "CJournalQuestDescriptionEntry",
+          "file": "gameplay\\journal\\quests\\q107swamps.journal",
+          "entry": "Q107 Uncurse success",
+          "nativeIndex": 8
+        }
+      ],
+      "nativeGuidReferencesResolvedInCachedIndex": true,
+      "requiresQuestActivationTest": false,
+      "hasDescribedRouteEffects": false,
+      "routeEffectSemanticsValidated": false,
+      "evidenceScope": "Cached native journal index only; quest graph and native runtime tests remain pending."
+    },
+    {
+      "decisionId": "anna-doll",
+      "optionId": "wrong",
+      "questId": "quest-107",
+      "existingRules": [
+        {
+          "decisionId": "anna-doll",
+          "optionId": "wrong",
+          "journalAny": [
+            "54ce13014308c6f431b33c95c6ed7e3a"
+          ]
+        }
+      ],
+      "status": "predicate-candidate-not-validated",
+      "matchedInCopiedSave": false,
+      "pairedOppositeOptionTest": false,
+      "nativeJournalFactsComparison": false,
+      "questGraphEvidence": null,
+      "recoveryCompletenessProven": false,
+      "journalReferences": [
+        {
+          "guid": "54ce13014308c6f431b33c95c6ed7e3a",
+          "field": "journalAny",
+          "class": "CJournalQuestDescriptionEntry",
+          "file": "gameplay\\journal\\quests\\q107swamps.journal",
+          "entry": "Q107 Uncurse failed",
+          "nativeIndex": 7
+        }
+      ],
+      "nativeGuidReferencesResolvedInCachedIndex": true,
+      "requiresQuestActivationTest": false,
+      "hasDescribedRouteEffects": false,
+      "routeEffectSemanticsValidated": false,
+      "evidenceScope": "Cached native journal index only; quest graph and native runtime tests remain pending."
+    },
+    {
+      "decisionId": "zoltan-reward",
+      "optionId": "cards",
+      "questId": "quest-147",
+      "existingRules": [],
+      "status": "no-existing-predicate",
+      "matchedInCopiedSave": false,
+      "pairedOppositeOptionTest": false,
+      "nativeJournalFactsComparison": false,
+      "questGraphEvidence": null,
+      "recoveryCompletenessProven": false,
+      "journalReferences": [],
+      "nativeGuidReferencesResolvedInCachedIndex": false,
+      "requiresQuestActivationTest": false,
+      "hasDescribedRouteEffects": false,
+      "routeEffectSemanticsValidated": false,
+      "evidenceScope": "Cached native journal index only; quest graph and native runtime tests remain pending."
+    },
+    {
+      "decisionId": "zoltan-reward",
+      "optionId": "money",
+      "questId": "quest-147",
+      "existingRules": [],
+      "status": "no-existing-predicate",
+      "matchedInCopiedSave": false,
+      "pairedOppositeOptionTest": false,
+      "nativeJournalFactsComparison": false,
+      "questGraphEvidence": null,
+      "recoveryCompletenessProven": false,
+      "journalReferences": [],
+      "nativeGuidReferencesResolvedInCachedIndex": false,
+      "requiresQuestActivationTest": false,
+      "hasDescribedRouteEffects": false,
+      "routeEffectSemanticsValidated": false,
+      "evidenceScope": "Cached native journal index only; quest graph and native runtime tests remain pending."
+    },
+    {
+      "decisionId": "junior",
+      "optionId": "kill",
+      "questId": "guide-dorwacjuniora",
+      "existingRules": [
+        {
+          "decisionId": "junior",
+          "optionId": "kill",
+          "journalAny": [
+            "65d4580048660d2fb0f853bcbaa18cb0"
+          ],
+          "evidence": {
+            "gameVersion": "5.00c",
+            "entries": [
+              {
+                "guid": "65d4580048660d2fb0f853bcbaa18cb0",
+                "file": "gameplay\\journal\\quests\\q302mafia.journal",
+                "entry": "q302 - Whoreson Dead"
+              }
+            ]
+          }
+        }
+      ],
+      "status": "predicate-candidate-not-validated",
+      "matchedInCopiedSave": false,
+      "pairedOppositeOptionTest": false,
+      "nativeJournalFactsComparison": false,
+      "questGraphEvidence": null,
+      "recoveryCompletenessProven": false,
+      "journalReferences": [
+        {
+          "guid": "65d4580048660d2fb0f853bcbaa18cb0",
+          "field": "journalAny",
+          "class": "CJournalQuestDescriptionEntry",
+          "file": "gameplay\\journal\\quests\\q302mafia.journal",
+          "entry": "q302 - Whoreson Dead",
+          "nativeIndex": 72
+        }
+      ],
+      "nativeGuidReferencesResolvedInCachedIndex": true,
+      "requiresQuestActivationTest": false,
+      "hasDescribedRouteEffects": false,
+      "routeEffectSemanticsValidated": false,
+      "evidenceScope": "Cached native journal index only; quest graph and native runtime tests remain pending."
+    },
+    {
+      "decisionId": "junior",
+      "optionId": "spare",
+      "questId": "guide-dorwacjuniora",
+      "existingRules": [
+        {
+          "decisionId": "junior",
+          "optionId": "spare",
+          "journalAny": [
+            "1d6bc757440193facb47d3b601fc66ba"
+          ],
+          "evidence": {
+            "gameVersion": "5.00c",
+            "entries": [
+              {
+                "guid": "1d6bc757440193facb47d3b601fc66ba",
+                "file": "gameplay\\journal\\quests\\q302mafia.journal",
+                "entry": "q302 - Whoreson Spared"
+              }
+            ]
+          }
+        }
+      ],
+      "status": "predicate-candidate-not-validated",
+      "matchedInCopiedSave": false,
+      "pairedOppositeOptionTest": false,
+      "nativeJournalFactsComparison": false,
+      "questGraphEvidence": null,
+      "recoveryCompletenessProven": false,
+      "journalReferences": [
+        {
+          "guid": "1d6bc757440193facb47d3b601fc66ba",
+          "field": "journalAny",
+          "class": "CJournalQuestDescriptionEntry",
+          "file": "gameplay\\journal\\quests\\q302mafia.journal",
+          "entry": "q302 - Whoreson Spared",
+          "nativeIndex": 73
+        }
+      ],
+      "nativeGuidReferencesResolvedInCachedIndex": true,
+      "requiresQuestActivationTest": false,
+      "hasDescribedRouteEffects": false,
+      "routeEffectSemanticsValidated": false,
+      "evidenceScope": "Cached native journal index only; quest graph and native runtime tests remain pending."
+    },
+    {
+      "decisionId": "menge",
+      "optionId": "keep-cover",
+      "questId": "guide-skarbhrabiegoreuvena",
+      "existingRules": [],
+      "status": "no-existing-predicate",
+      "matchedInCopiedSave": false,
+      "pairedOppositeOptionTest": false,
+      "nativeJournalFactsComparison": false,
+      "questGraphEvidence": null,
+      "recoveryCompletenessProven": false,
+      "journalReferences": [],
+      "nativeGuidReferencesResolvedInCachedIndex": false,
+      "requiresQuestActivationTest": false,
+      "hasDescribedRouteEffects": false,
+      "routeEffectSemanticsValidated": false,
+      "evidenceScope": "Cached native journal index only; quest graph and native runtime tests remain pending."
+    },
+    {
+      "decisionId": "menge",
+      "optionId": "intervene",
+      "questId": "guide-skarbhrabiegoreuvena",
+      "existingRules": [],
+      "status": "no-existing-predicate",
+      "matchedInCopiedSave": false,
+      "pairedOppositeOptionTest": false,
+      "nativeJournalFactsComparison": false,
+      "questGraphEvidence": null,
+      "recoveryCompletenessProven": false,
+      "journalReferences": [],
+      "nativeGuidReferencesResolvedInCachedIndex": false,
+      "requiresQuestActivationTest": false,
+      "hasDescribedRouteEffects": false,
+      "routeEffectSemanticsValidated": false,
+      "evidenceScope": "Cached native journal index only; quest graph and native runtime tests remain pending."
+    },
+    {
+      "decisionId": "triss-kiss",
+      "optionId": "kiss",
+      "questId": "quest-145",
+      "existingRules": [],
+      "status": "no-existing-predicate",
+      "matchedInCopiedSave": false,
+      "pairedOppositeOptionTest": false,
+      "nativeJournalFactsComparison": false,
+      "questGraphEvidence": null,
+      "recoveryCompletenessProven": false,
+      "journalReferences": [],
+      "nativeGuidReferencesResolvedInCachedIndex": false,
+      "requiresQuestActivationTest": false,
+      "hasDescribedRouteEffects": false,
+      "routeEffectSemanticsValidated": false,
+      "evidenceScope": "Cached native journal index only; quest graph and native runtime tests remain pending."
+    },
+    {
+      "decisionId": "triss-kiss",
+      "optionId": "wait",
+      "questId": "quest-145",
+      "existingRules": [],
+      "status": "no-existing-predicate",
+      "matchedInCopiedSave": false,
+      "pairedOppositeOptionTest": false,
+      "nativeJournalFactsComparison": false,
+      "questGraphEvidence": null,
+      "recoveryCompletenessProven": false,
+      "journalReferences": [],
+      "nativeGuidReferencesResolvedInCachedIndex": false,
+      "requiresQuestActivationTest": false,
+      "hasDescribedRouteEffects": true,
+      "routeEffectSemanticsValidated": false,
+      "evidenceScope": "Cached native journal index only; quest graph and native runtime tests remain pending."
+    },
+    {
+      "decisionId": "ves",
+      "optionId": "save",
+      "questId": "quest-148",
+      "existingRules": [
+        {
+          "decisionId": "ves",
+          "optionId": "save",
+          "journalAny": [
+            "3e9b1fe14091527e22471a85b1b90c45",
+            "4fcf0f984e4f7a59e02f3d82351e9fb2"
+          ],
+          "evidence": {
+            "gameVersion": "5.00c",
+            "entries": [
+              {
+                "guid": "3e9b1fe14091527e22471a85b1b90c45",
+                "file": "gameplay\\journal\\quests\\sq312vincentves.journal",
+                "entry": "Ves Saved Nilfgaardian Dead"
+              },
+              {
+                "guid": "4fcf0f984e4f7a59e02f3d82351e9fb2",
+                "file": "gameplay\\journal\\quests\\sq312vincentves.journal",
+                "entry": "Ves Saved Nilfgaardian Lives"
+              }
+            ]
+          }
+        }
+      ],
+      "status": "predicate-candidate-not-validated",
+      "matchedInCopiedSave": false,
+      "pairedOppositeOptionTest": false,
+      "nativeJournalFactsComparison": false,
+      "questGraphEvidence": null,
+      "recoveryCompletenessProven": false,
+      "journalReferences": [
+        {
+          "guid": "3e9b1fe14091527e22471a85b1b90c45",
+          "field": "journalAny",
+          "class": "CJournalQuestDescriptionEntry",
+          "file": "gameplay\\journal\\quests\\sq312vincentves.journal",
+          "entry": "Ves Saved Nilfgaardian Dead",
+          "nativeIndex": 5
+        },
+        {
+          "guid": "4fcf0f984e4f7a59e02f3d82351e9fb2",
+          "field": "journalAny",
+          "class": "CJournalQuestDescriptionEntry",
+          "file": "gameplay\\journal\\quests\\sq312vincentves.journal",
+          "entry": "Ves Saved Nilfgaardian Lives",
+          "nativeIndex": 6
+        }
+      ],
+      "nativeGuidReferencesResolvedInCachedIndex": true,
+      "requiresQuestActivationTest": false,
+      "hasDescribedRouteEffects": true,
+      "routeEffectSemanticsValidated": false,
+      "evidenceScope": "Cached native journal index only; quest graph and native runtime tests remain pending."
+    },
+    {
+      "decisionId": "ves",
+      "optionId": "lose",
+      "questId": "quest-148",
+      "existingRules": [
+        {
+          "decisionId": "ves",
+          "optionId": "lose",
+          "journalAny": [
+            "afcfca4d414ca29fa9bd2da26dda9413"
+          ],
+          "evidence": {
+            "gameVersion": "5.00c",
+            "entries": [
+              {
+                "guid": "afcfca4d414ca29fa9bd2da26dda9413",
+                "file": "gameplay\\journal\\quests\\sq312vincentves.journal",
+                "entry": "Ves Dead"
+              }
+            ]
+          }
+        }
+      ],
+      "status": "predicate-candidate-not-validated",
+      "matchedInCopiedSave": false,
+      "pairedOppositeOptionTest": false,
+      "nativeJournalFactsComparison": false,
+      "questGraphEvidence": null,
+      "recoveryCompletenessProven": false,
+      "journalReferences": [
+        {
+          "guid": "afcfca4d414ca29fa9bd2da26dda9413",
+          "field": "journalAny",
+          "class": "CJournalQuestDescriptionEntry",
+          "file": "gameplay\\journal\\quests\\sq312vincentves.journal",
+          "entry": "Ves Dead",
+          "nativeIndex": 7
+        }
+      ],
+      "nativeGuidReferencesResolvedInCachedIndex": true,
+      "requiresQuestActivationTest": false,
+      "hasDescribedRouteEffects": true,
+      "routeEffectSemanticsValidated": false,
+      "evidenceScope": "Cached native journal index only; quest graph and native runtime tests remain pending."
+    },
+    {
+      "decisionId": "mages-pair",
+      "optionId": "rescue",
+      "questId": "quest-182",
+      "existingRules": [
+        {
+          "decisionId": "mages-pair",
+          "optionId": "rescue",
+          "journalAny": [
+            "a47ef20948648dfc0ddd40800f4acc51"
+          ],
+          "evidence": {
+            "gameVersion": "5.00c",
+            "entries": [
+              {
+                "guid": "a47ef20948648dfc0ddd40800f4acc51",
+                "file": "gameplay\\journal\\quests\\q309mages.journal",
+                "entry": "To the rescue"
+              }
+            ]
+          }
+        }
+      ],
+      "status": "predicate-candidate-not-validated",
+      "matchedInCopiedSave": false,
+      "pairedOppositeOptionTest": false,
+      "nativeJournalFactsComparison": false,
+      "questGraphEvidence": null,
+      "recoveryCompletenessProven": false,
+      "journalReferences": [
+        {
+          "guid": "a47ef20948648dfc0ddd40800f4acc51",
+          "field": "journalAny",
+          "class": "CJournalQuestObjective",
+          "file": "gameplay\\journal\\quests\\q309mages.journal",
+          "entry": "To the rescue",
+          "nativeIndex": 63
+        }
+      ],
+      "nativeGuidReferencesResolvedInCachedIndex": true,
+      "requiresQuestActivationTest": true,
+      "hasDescribedRouteEffects": false,
+      "routeEffectSemanticsValidated": false,
+      "evidenceScope": "Cached native journal index only; quest graph and native runtime tests remain pending."
+    },
+    {
+      "decisionId": "mages-pair",
+      "optionId": "straight",
+      "questId": "quest-182",
+      "existingRules": [],
+      "status": "no-existing-predicate",
+      "matchedInCopiedSave": false,
+      "pairedOppositeOptionTest": false,
+      "nativeJournalFactsComparison": false,
+      "questGraphEvidence": null,
+      "recoveryCompletenessProven": false,
+      "journalReferences": [],
+      "nativeGuidReferencesResolvedInCachedIndex": false,
+      "requiresQuestActivationTest": false,
+      "hasDescribedRouteEffects": false,
+      "routeEffectSemanticsValidated": false,
+      "evidenceScope": "Cached native journal index only; quest graph and native runtime tests remain pending."
+    },
+    {
+      "decisionId": "triss-romance",
+      "optionId": "love",
+      "questId": "quest-182",
+      "existingRules": [
+        {
+          "decisionId": "triss-romance",
+          "optionId": "love",
+          "journalAny": [
+            "65f21aea4fa8809d70bbac8d91042be3"
+          ]
+        }
+      ],
+      "status": "predicate-candidate-not-validated",
+      "matchedInCopiedSave": false,
+      "pairedOppositeOptionTest": false,
+      "nativeJournalFactsComparison": false,
+      "questGraphEvidence": null,
+      "recoveryCompletenessProven": false,
+      "journalReferences": [
+        {
+          "guid": "65f21aea4fa8809d70bbac8d91042be3",
+          "field": "journalAny",
+          "class": "CJournalQuestDescriptionEntry",
+          "file": "gameplay\\journal\\quests\\q309mages.journal",
+          "entry": "Q309 Ending Triss Stayed",
+          "nativeIndex": 7
+        }
+      ],
+      "nativeGuidReferencesResolvedInCachedIndex": true,
+      "requiresQuestActivationTest": false,
+      "hasDescribedRouteEffects": true,
+      "routeEffectSemanticsValidated": false,
+      "evidenceScope": "Cached native journal index only; quest graph and native runtime tests remain pending."
+    },
+    {
+      "decisionId": "triss-romance",
+      "optionId": "goodbye",
+      "questId": "quest-182",
+      "existingRules": [],
+      "status": "no-existing-predicate",
+      "matchedInCopiedSave": false,
+      "pairedOppositeOptionTest": false,
+      "nativeJournalFactsComparison": false,
+      "questGraphEvidence": null,
+      "recoveryCompletenessProven": false,
+      "journalReferences": [],
+      "nativeGuidReferencesResolvedInCachedIndex": false,
+      "requiresQuestActivationTest": false,
+      "hasDescribedRouteEffects": true,
+      "routeEffectSemanticsValidated": false,
+      "evidenceScope": "Cached native journal index only; quest graph and native runtime tests remain pending."
+    },
+    {
+      "decisionId": "nathaniel",
+      "optionId": "question",
+      "questId": "quest-208",
+      "existingRules": [
+        {
+          "decisionId": "nathaniel",
+          "optionId": "question",
+          "journalAny": [
+            "cfc1f7db4edf214c7f1b1b9588b45bf8",
+            "fd0fbea1433479119bbfea9f5c47f53e"
+          ],
+          "evidence": {
+            "gameVersion": "5.00c",
+            "entries": [
+              {
+                "guid": "cfc1f7db4edf214c7f1b1b9588b45bf8",
+                "file": "gameplay\\journal\\quests\\q308psycho.journal",
+                "entry": "Quest turn - we killed Nathanel but know hes no psycho"
+              },
+              {
+                "guid": "fd0fbea1433479119bbfea9f5c47f53e",
+                "file": "gameplay\\journal\\quests\\q308psycho.journal",
+                "entry": "Quest turn - we let Nathanel live and know hes no psycho"
+              }
+            ]
+          }
+        }
+      ],
+      "status": "predicate-candidate-not-validated",
+      "matchedInCopiedSave": false,
+      "pairedOppositeOptionTest": false,
+      "nativeJournalFactsComparison": false,
+      "questGraphEvidence": null,
+      "recoveryCompletenessProven": false,
+      "journalReferences": [
+        {
+          "guid": "cfc1f7db4edf214c7f1b1b9588b45bf8",
+          "field": "journalAny",
+          "class": "CJournalQuestDescriptionEntry",
+          "file": "gameplay\\journal\\quests\\q308psycho.journal",
+          "entry": "Quest turn - we killed Nathanel but know hes no psycho",
+          "nativeIndex": 57
+        },
+        {
+          "guid": "fd0fbea1433479119bbfea9f5c47f53e",
+          "field": "journalAny",
+          "class": "CJournalQuestDescriptionEntry",
+          "file": "gameplay\\journal\\quests\\q308psycho.journal",
+          "entry": "Quest turn - we let Nathanel live and know hes no psycho",
+          "nativeIndex": 58
+        }
+      ],
+      "nativeGuidReferencesResolvedInCachedIndex": true,
+      "requiresQuestActivationTest": false,
+      "hasDescribedRouteEffects": false,
+      "routeEffectSemanticsValidated": false,
+      "evidenceScope": "Cached native journal index only; quest graph and native runtime tests remain pending."
+    },
+    {
+      "decisionId": "nathaniel",
+      "optionId": "kill-now",
+      "questId": "quest-208",
+      "existingRules": [
+        {
+          "decisionId": "nathaniel",
+          "optionId": "kill-now",
+          "journalAny": [
+            "aeccb8ce4ae9a24608750d965d9a1c18"
+          ],
+          "evidence": {
+            "gameVersion": "5.00c",
+            "entries": [
+              {
+                "guid": "aeccb8ce4ae9a24608750d965d9a1c18",
+                "file": "gameplay\\journal\\quests\\q308psycho.journal",
+                "entry": "Quest End - nathanel killed"
+              }
+            ]
+          }
+        }
+      ],
+      "status": "predicate-candidate-not-validated",
+      "matchedInCopiedSave": false,
+      "pairedOppositeOptionTest": false,
+      "nativeJournalFactsComparison": false,
+      "questGraphEvidence": null,
+      "recoveryCompletenessProven": false,
+      "journalReferences": [
+        {
+          "guid": "aeccb8ce4ae9a24608750d965d9a1c18",
+          "field": "journalAny",
+          "class": "CJournalQuestDescriptionEntry",
+          "file": "gameplay\\journal\\quests\\q308psycho.journal",
+          "entry": "Quest End - nathanel killed",
+          "nativeIndex": 56
+        }
+      ],
+      "nativeGuidReferencesResolvedInCachedIndex": true,
+      "requiresQuestActivationTest": false,
+      "hasDescribedRouteEffects": true,
+      "routeEffectSemanticsValidated": false,
+      "evidenceScope": "Cached native journal index only; quest graph and native runtime tests remain pending."
+    },
+    {
+      "decisionId": "borsodi",
+      "optionId": "ewald",
+      "questId": "quest-320",
+      "existingRules": [
+        {
+          "decisionId": "borsodi",
+          "optionId": "ewald",
+          "journalAny": [
+            "2d517f2147a9b5bc11fc05bfdadfbc70"
+          ],
+          "evidence": {
+            "gameVersion": "5.00c",
+            "entries": [
+              {
+                "guid": "2d517f2147a9b5bc11fc05bfdadfbc70",
+                "file": "dlc\\ep1\\journal\\quests\\q603bank.journal",
+                "entry": "Pro Ewald"
+              }
+            ]
+          }
+        }
+      ],
+      "status": "predicate-candidate-not-validated",
+      "matchedInCopiedSave": false,
+      "pairedOppositeOptionTest": false,
+      "nativeJournalFactsComparison": false,
+      "questGraphEvidence": null,
+      "recoveryCompletenessProven": false,
+      "journalReferences": [
+        {
+          "guid": "2d517f2147a9b5bc11fc05bfdadfbc70",
+          "field": "journalAny",
+          "class": "CJournalQuestDescriptionEntry",
+          "file": "dlc\\ep1\\journal\\quests\\q603bank.journal",
+          "entry": "Pro Ewald",
+          "nativeIndex": 8
+        }
+      ],
+      "nativeGuidReferencesResolvedInCachedIndex": true,
+      "requiresQuestActivationTest": false,
+      "hasDescribedRouteEffects": false,
+      "routeEffectSemanticsValidated": false,
+      "evidenceScope": "Cached native journal index only; quest graph and native runtime tests remain pending."
+    },
+    {
+      "decisionId": "borsodi",
+      "optionId": "horst",
+      "questId": "quest-320",
+      "existingRules": [
+        {
+          "decisionId": "borsodi",
+          "optionId": "horst",
+          "journalAny": [
+            "2722d24a4abedaebf6f6b6a605676def"
+          ],
+          "evidence": {
+            "gameVersion": "5.00c",
+            "entries": [
+              {
+                "guid": "2722d24a4abedaebf6f6b6a605676def",
+                "file": "dlc\\ep1\\journal\\quests\\q603bank.journal",
+                "entry": "Pro Horst"
+              }
+            ]
+          }
+        }
+      ],
+      "status": "predicate-candidate-not-validated",
+      "matchedInCopiedSave": false,
+      "pairedOppositeOptionTest": false,
+      "nativeJournalFactsComparison": false,
+      "questGraphEvidence": null,
+      "recoveryCompletenessProven": false,
+      "journalReferences": [
+        {
+          "guid": "2722d24a4abedaebf6f6b6a605676def",
+          "field": "journalAny",
+          "class": "CJournalQuestDescriptionEntry",
+          "file": "dlc\\ep1\\journal\\quests\\q603bank.journal",
+          "entry": "Pro Horst",
+          "nativeIndex": 9
+        }
+      ],
+      "nativeGuidReferencesResolvedInCachedIndex": true,
+      "requiresQuestActivationTest": false,
+      "hasDescribedRouteEffects": false,
+      "routeEffectSemanticsValidated": false,
+      "evidenceScope": "Cached native journal index only; quest graph and native runtime tests remain pending."
+    },
+    {
+      "decisionId": "borsodi-box",
+      "optionId": "empty",
+      "questId": "quest-320",
+      "existingRules": [
+        {
+          "decisionId": "borsodi-box",
+          "optionId": "empty",
+          "journalAny": [
+            "498d7ac54dbcc83e8ac740b0b417808b",
+            "7de107ca445e5582b6632ca7f0eb985c"
+          ],
+          "evidence": {
+            "gameVersion": "5.00c",
+            "entries": [
+              {
+                "guid": "498d7ac54dbcc83e8ac740b0b417808b",
+                "file": "dlc\\ep1\\journal\\quests\\q603bank.journal",
+                "entry": "Ending Horst Wins"
+              },
+              {
+                "guid": "7de107ca445e5582b6632ca7f0eb985c",
+                "file": "dlc\\ep1\\journal\\quests\\q603bank.journal",
+                "entry": "Ending Ewald Wins"
+              }
+            ]
+          }
+        }
+      ],
+      "status": "predicate-candidate-not-validated",
+      "matchedInCopiedSave": false,
+      "pairedOppositeOptionTest": false,
+      "nativeJournalFactsComparison": false,
+      "questGraphEvidence": null,
+      "recoveryCompletenessProven": false,
+      "journalReferences": [
+        {
+          "guid": "498d7ac54dbcc83e8ac740b0b417808b",
+          "field": "journalAny",
+          "class": "CJournalQuestDescriptionEntry",
+          "file": "dlc\\ep1\\journal\\quests\\q603bank.journal",
+          "entry": "Ending Horst Wins",
+          "nativeIndex": 10
+        },
+        {
+          "guid": "7de107ca445e5582b6632ca7f0eb985c",
+          "field": "journalAny",
+          "class": "CJournalQuestDescriptionEntry",
+          "file": "dlc\\ep1\\journal\\quests\\q603bank.journal",
+          "entry": "Ending Ewald Wins",
+          "nativeIndex": 11
+        }
+      ],
+      "nativeGuidReferencesResolvedInCachedIndex": true,
+      "requiresQuestActivationTest": false,
+      "hasDescribedRouteEffects": false,
+      "routeEffectSemanticsValidated": false,
+      "evidenceScope": "Cached native journal index only; quest graph and native runtime tests remain pending."
+    },
+    {
+      "decisionId": "borsodi-box",
+      "optionId": "all",
+      "questId": "quest-320",
+      "existingRules": [
+        {
+          "decisionId": "borsodi-box",
+          "optionId": "all",
+          "journalAny": [
+            "55e45f9b455ba2e9774ca9bd2e27e0e4"
+          ],
+          "evidence": {
+            "gameVersion": "5.00c",
+            "entries": [
+              {
+                "guid": "55e45f9b455ba2e9774ca9bd2e27e0e4",
+                "file": "dlc\\ep1\\journal\\quests\\q603bank.journal",
+                "entry": "Ending Borsodys Dead"
+              }
+            ]
+          }
+        }
+      ],
+      "status": "predicate-candidate-not-validated",
+      "matchedInCopiedSave": false,
+      "pairedOppositeOptionTest": false,
+      "nativeJournalFactsComparison": false,
+      "questGraphEvidence": null,
+      "recoveryCompletenessProven": false,
+      "journalReferences": [
+        {
+          "guid": "55e45f9b455ba2e9774ca9bd2e27e0e4",
+          "field": "journalAny",
+          "class": "CJournalQuestDescriptionEntry",
+          "file": "dlc\\ep1\\journal\\quests\\q603bank.journal",
+          "entry": "Ending Borsodys Dead",
+          "nativeIndex": 12
+        }
+      ],
+      "nativeGuidReferencesResolvedInCachedIndex": true,
+      "requiresQuestActivationTest": false,
+      "hasDescribedRouteEffects": false,
+      "routeEffectSemanticsValidated": false,
+      "evidenceScope": "Cached native journal index only; quest graph and native runtime tests remain pending."
+    },
+    {
+      "decisionId": "safecracker",
+      "optionId": "quinto",
+      "questId": "quest-323",
+      "existingRules": [
+        {
+          "decisionId": "safecracker",
+          "optionId": "quinto",
+          "journalAny": [
+            "5c23ef1f4c6bcb1b6dcdab80e8c46e2d"
+          ],
+          "evidence": {
+            "gameVersion": "5.00c",
+            "entries": [
+              {
+                "guid": "5c23ef1f4c6bcb1b6dcdab80e8c46e2d",
+                "file": "dlc\\ep1\\journal\\quests\\q603vaultspecialist.journal",
+                "entry": "Safecracker recruited"
+              }
+            ]
+          }
+        }
+      ],
+      "status": "predicate-candidate-not-validated",
+      "matchedInCopiedSave": false,
+      "pairedOppositeOptionTest": false,
+      "nativeJournalFactsComparison": false,
+      "questGraphEvidence": null,
+      "recoveryCompletenessProven": false,
+      "journalReferences": [
+        {
+          "guid": "5c23ef1f4c6bcb1b6dcdab80e8c46e2d",
+          "field": "journalAny",
+          "class": "CJournalQuestDescriptionEntry",
+          "file": "dlc\\ep1\\journal\\quests\\q603vaultspecialist.journal",
+          "entry": "Safecracker recruited",
+          "nativeIndex": 6
+        }
+      ],
+      "nativeGuidReferencesResolvedInCachedIndex": true,
+      "requiresQuestActivationTest": false,
+      "hasDescribedRouteEffects": false,
+      "routeEffectSemanticsValidated": false,
+      "evidenceScope": "Cached native journal index only; quest graph and native runtime tests remain pending."
+    },
+    {
+      "decisionId": "safecracker",
+      "optionId": "casimir",
+      "questId": "quest-323",
+      "existingRules": [
+        {
+          "decisionId": "safecracker",
+          "optionId": "casimir",
+          "journalAny": [
+            "b3f4e2ae418a81d2bc4cae91618acd0d"
+          ],
+          "evidence": {
+            "gameVersion": "5.00c",
+            "entries": [
+              {
+                "guid": "b3f4e2ae418a81d2bc4cae91618acd0d",
+                "file": "dlc\\ep1\\journal\\quests\\q603vaultspecialist.journal",
+                "entry": "Demo Dwarf recruited"
+              }
+            ]
+          }
+        }
+      ],
+      "status": "predicate-candidate-not-validated",
+      "matchedInCopiedSave": false,
+      "pairedOppositeOptionTest": false,
+      "nativeJournalFactsComparison": false,
+      "questGraphEvidence": null,
+      "recoveryCompletenessProven": false,
+      "journalReferences": [
+        {
+          "guid": "b3f4e2ae418a81d2bc4cae91618acd0d",
+          "field": "journalAny",
+          "class": "CJournalQuestDescriptionEntry",
+          "file": "dlc\\ep1\\journal\\quests\\q603vaultspecialist.journal",
+          "entry": "Demo Dwarf recruited",
+          "nativeIndex": 5
+        }
+      ],
+      "nativeGuidReferencesResolvedInCachedIndex": true,
+      "requiresQuestActivationTest": false,
+      "hasDescribedRouteEffects": false,
+      "routeEffectSemanticsValidated": false,
+      "evidenceScope": "Cached native journal index only; quest graph and native runtime tests remain pending."
+    },
+    {
+      "decisionId": "iris-rose",
+      "optionId": "take",
+      "questId": "quest-332",
+      "existingRules": [
+        {
+          "decisionId": "iris-rose",
+          "optionId": "take",
+          "journalAny": [
+            "ab6692044bb8f6efd5fa9cbc7e125bae"
+          ]
+        }
+      ],
+      "status": "predicate-candidate-not-validated",
+      "matchedInCopiedSave": false,
+      "pairedOppositeOptionTest": false,
+      "nativeJournalFactsComparison": false,
+      "questGraphEvidence": null,
+      "recoveryCompletenessProven": false,
+      "journalReferences": [
+        {
+          "guid": "ab6692044bb8f6efd5fa9cbc7e125bae",
+          "field": "journalAny",
+          "class": "CJournalQuestDescriptionEntry",
+          "file": "dlc\\ep1\\journal\\quests\\q604mansion.journal",
+          "entry": "End flower",
+          "nativeIndex": 5
+        }
+      ],
+      "nativeGuidReferencesResolvedInCachedIndex": true,
+      "requiresQuestActivationTest": false,
+      "hasDescribedRouteEffects": false,
+      "routeEffectSemanticsValidated": false,
+      "evidenceScope": "Cached native journal index only; quest graph and native runtime tests remain pending."
+    },
+    {
+      "decisionId": "iris-rose",
+      "optionId": "leave",
+      "questId": "quest-332",
+      "existingRules": [
+        {
+          "decisionId": "iris-rose",
+          "optionId": "leave",
+          "journalAny": [
+            "47b2403a461eec5c69cb548a940b206e"
+          ]
+        }
+      ],
+      "status": "predicate-candidate-not-validated",
+      "matchedInCopiedSave": false,
+      "pairedOppositeOptionTest": false,
+      "nativeJournalFactsComparison": false,
+      "questGraphEvidence": null,
+      "recoveryCompletenessProven": false,
+      "journalReferences": [
+        {
+          "guid": "47b2403a461eec5c69cb548a940b206e",
+          "field": "journalAny",
+          "class": "CJournalQuestDescriptionEntry",
+          "file": "dlc\\ep1\\journal\\quests\\q604mansion.journal",
+          "entry": "End painting",
+          "nativeIndex": 6
+        }
+      ],
+      "nativeGuidReferencesResolvedInCachedIndex": true,
+      "requiresQuestActivationTest": false,
+      "hasDescribedRouteEffects": false,
+      "routeEffectSemanticsValidated": false,
+      "evidenceScope": "Cached native journal index only; quest graph and native runtime tests remain pending."
+    },
+    {
+      "decisionId": "olgierd",
+      "optionId": "save",
+      "questId": "quest-361",
+      "existingRules": [
+        {
+          "decisionId": "olgierd",
+          "optionId": "save",
+          "journalAny": [
+            "e6faef834941c681b37144b1bd65ec0e"
+          ]
+        }
+      ],
+      "status": "predicate-candidate-not-validated",
+      "matchedInCopiedSave": false,
+      "pairedOppositeOptionTest": false,
+      "nativeJournalFactsComparison": false,
+      "questGraphEvidence": null,
+      "recoveryCompletenessProven": false,
+      "journalReferences": [
+        {
+          "guid": "e6faef834941c681b37144b1bd65ec0e",
+          "field": "journalAny",
+          "class": "CJournalQuestDescriptionEntry",
+          "file": "dlc\\ep1\\journal\\quests\\q605finale.journal",
+          "entry": "quest ended - Olgierd saved",
+          "nativeIndex": 6
+        }
+      ],
+      "nativeGuidReferencesResolvedInCachedIndex": true,
+      "requiresQuestActivationTest": false,
+      "hasDescribedRouteEffects": false,
+      "routeEffectSemanticsValidated": false,
+      "evidenceScope": "Cached native journal index only; quest graph and native runtime tests remain pending."
+    },
+    {
+      "decisionId": "olgierd",
+      "optionId": "claim",
+      "questId": "quest-361",
+      "existingRules": [
+        {
+          "decisionId": "olgierd",
+          "optionId": "claim",
+          "journalAny": [
+            "11e6b6394e86c22906beba9ced3255a8"
+          ]
+        }
+      ],
+      "status": "predicate-candidate-not-validated",
+      "matchedInCopiedSave": false,
+      "pairedOppositeOptionTest": false,
+      "nativeJournalFactsComparison": false,
+      "questGraphEvidence": null,
+      "recoveryCompletenessProven": false,
+      "journalReferences": [
+        {
+          "guid": "11e6b6394e86c22906beba9ced3255a8",
+          "field": "journalAny",
+          "class": "CJournalQuestDescriptionEntry",
+          "file": "dlc\\ep1\\journal\\quests\\q605finale.journal",
+          "entry": "quest ended - Olgierd dead",
+          "nativeIndex": 7
+        }
+      ],
+      "nativeGuidReferencesResolvedInCachedIndex": true,
+      "requiresQuestActivationTest": false,
+      "hasDescribedRouteEffects": true,
+      "routeEffectSemanticsValidated": false,
+      "evidenceScope": "Cached native journal index only; quest graph and native runtime tests remain pending."
+    },
+    {
+      "decisionId": "odimm-reward",
+      "optionId": "horse",
+      "questId": "quest-361",
+      "existingRules": [],
+      "status": "no-existing-predicate",
+      "matchedInCopiedSave": false,
+      "pairedOppositeOptionTest": false,
+      "nativeJournalFactsComparison": false,
+      "questGraphEvidence": null,
+      "recoveryCompletenessProven": false,
+      "journalReferences": [],
+      "nativeGuidReferencesResolvedInCachedIndex": false,
+      "requiresQuestActivationTest": false,
+      "hasDescribedRouteEffects": false,
+      "routeEffectSemanticsValidated": false,
+      "evidenceScope": "Cached native journal index only; quest graph and native runtime tests remain pending."
+    },
+    {
+      "decisionId": "odimm-reward",
+      "optionId": "food",
+      "questId": "quest-361",
+      "existingRules": [],
+      "status": "no-existing-predicate",
+      "matchedInCopiedSave": false,
+      "pairedOppositeOptionTest": false,
+      "nativeJournalFactsComparison": false,
+      "questGraphEvidence": null,
+      "recoveryCompletenessProven": false,
+      "journalReferences": [],
+      "nativeGuidReferencesResolvedInCachedIndex": false,
+      "requiresQuestActivationTest": false,
+      "hasDescribedRouteEffects": false,
+      "routeEffectSemanticsValidated": false,
+      "evidenceScope": "Cached native journal index only; quest graph and native runtime tests remain pending."
+    },
+    {
+      "decisionId": "odimm-reward",
+      "optionId": "drink",
+      "questId": "quest-361",
+      "existingRules": [],
+      "status": "no-existing-predicate",
+      "matchedInCopiedSave": false,
+      "pairedOppositeOptionTest": false,
+      "nativeJournalFactsComparison": false,
+      "questGraphEvidence": null,
+      "recoveryCompletenessProven": false,
+      "journalReferences": [],
+      "nativeGuidReferencesResolvedInCachedIndex": false,
+      "requiresQuestActivationTest": false,
+      "hasDescribedRouteEffects": false,
+      "routeEffectSemanticsValidated": false,
+      "evidenceScope": "Cached native journal index only; quest graph and native runtime tests remain pending."
+    },
+    {
+      "decisionId": "odimm-reward",
+      "optionId": "money",
+      "questId": "quest-361",
+      "existingRules": [],
+      "status": "no-existing-predicate",
+      "matchedInCopiedSave": false,
+      "pairedOppositeOptionTest": false,
+      "nativeJournalFactsComparison": false,
+      "questGraphEvidence": null,
+      "recoveryCompletenessProven": false,
+      "journalReferences": [],
+      "nativeGuidReferencesResolvedInCachedIndex": false,
+      "requiresQuestActivationTest": false,
+      "hasDescribedRouteEffects": false,
+      "routeEffectSemanticsValidated": false,
+      "evidenceScope": "Cached native journal index only; quest graph and native runtime tests remain pending."
+    },
+    {
+      "decisionId": "odimm-reward",
+      "optionId": "ciri",
+      "questId": "quest-361",
+      "existingRules": [],
+      "status": "no-existing-predicate",
+      "matchedInCopiedSave": false,
+      "pairedOppositeOptionTest": false,
+      "nativeJournalFactsComparison": false,
+      "questGraphEvidence": null,
+      "recoveryCompletenessProven": false,
+      "journalReferences": [],
+      "nativeGuidReferencesResolvedInCachedIndex": false,
+      "requiresQuestActivationTest": false,
+      "hasDescribedRouteEffects": false,
+      "routeEffectSemanticsValidated": false,
+      "evidenceScope": "Cached native journal index only; quest graph and native runtime tests remain pending."
+    },
+    {
+      "decisionId": "odimm-reward",
+      "optionId": "nothing",
+      "questId": "quest-361",
+      "existingRules": [],
+      "status": "no-existing-predicate",
+      "matchedInCopiedSave": false,
+      "pairedOppositeOptionTest": false,
+      "nativeJournalFactsComparison": false,
+      "questGraphEvidence": null,
+      "recoveryCompletenessProven": false,
+      "journalReferences": [],
+      "nativeGuidReferencesResolvedInCachedIndex": false,
+      "requiresQuestActivationTest": false,
+      "hasDescribedRouteEffects": false,
+      "routeEffectSemanticsValidated": false,
+      "evidenceScope": "Cached native journal index only; quest graph and native runtime tests remain pending."
+    },
+    {
+      "decisionId": "karadin",
+      "optionId": "kill",
+      "questId": "quest-141",
+      "existingRules": [
+        {
+          "decisionId": "karadin",
+          "optionId": "kill",
+          "journalAny": [
+            "bfbc33d34e790bcb7101d4b17fac61d3"
+          ],
+          "evidence": {
+            "gameVersion": "5.00c",
+            "entries": [
+              {
+                "guid": "bfbc33d34e790bcb7101d4b17fac61d3",
+                "file": "gameplay\\journal\\quests\\sq106killbill.journal",
+                "entry": "Quest End Kill"
+              }
+            ]
+          }
+        }
+      ],
+      "status": "predicate-candidate-not-validated",
+      "matchedInCopiedSave": false,
+      "pairedOppositeOptionTest": false,
+      "nativeJournalFactsComparison": false,
+      "questGraphEvidence": null,
+      "recoveryCompletenessProven": false,
+      "journalReferences": [
+        {
+          "guid": "bfbc33d34e790bcb7101d4b17fac61d3",
+          "field": "journalAny",
+          "class": "CJournalQuestDescriptionEntry",
+          "file": "gameplay\\journal\\quests\\sq106killbill.journal",
+          "entry": "Quest End Kill",
+          "nativeIndex": 6
+        }
+      ],
+      "nativeGuidReferencesResolvedInCachedIndex": true,
+      "requiresQuestActivationTest": false,
+      "hasDescribedRouteEffects": false,
+      "routeEffectSemanticsValidated": false,
+      "evidenceScope": "Cached native journal index only; quest graph and native runtime tests remain pending."
+    },
+    {
+      "decisionId": "karadin",
+      "optionId": "spare",
+      "questId": "quest-141",
+      "existingRules": [
+        {
+          "decisionId": "karadin",
+          "optionId": "spare",
+          "journalAny": [
+            "1e01ecd74d1c0c8efe6ba4addb3491bb"
+          ],
+          "evidence": {
+            "gameVersion": "5.00c",
+            "entries": [
+              {
+                "guid": "1e01ecd74d1c0c8efe6ba4addb3491bb",
+                "file": "gameplay\\journal\\quests\\sq106killbill.journal",
+                "entry": "Quest End Live"
+              }
+            ]
+          }
+        }
+      ],
+      "status": "predicate-candidate-not-validated",
+      "matchedInCopiedSave": false,
+      "pairedOppositeOptionTest": false,
+      "nativeJournalFactsComparison": false,
+      "questGraphEvidence": null,
+      "recoveryCompletenessProven": false,
+      "journalReferences": [
+        {
+          "guid": "1e01ecd74d1c0c8efe6ba4addb3491bb",
+          "field": "journalAny",
+          "class": "CJournalQuestDescriptionEntry",
+          "file": "gameplay\\journal\\quests\\sq106killbill.journal",
+          "entry": "Quest End Live",
+          "nativeIndex": 7
+        }
+      ],
+      "nativeGuidReferencesResolvedInCachedIndex": true,
+      "requiresQuestActivationTest": false,
+      "hasDescribedRouteEffects": false,
+      "routeEffectSemanticsValidated": false,
+      "evidenceScope": "Cached native journal index only; quest graph and native runtime tests remain pending."
+    },
+    {
+      "decisionId": "nithing",
+      "optionId": "reflect",
+      "questId": "quest-177",
+      "existingRules": [
+        {
+          "decisionId": "nithing",
+          "optionId": "reflect",
+          "journalAny": [
+            "7fd9f8c4407a8271ee2bd3828d9b2457"
+          ],
+          "evidence": {
+            "gameVersion": "5.00c",
+            "entries": [
+              {
+                "guid": "7fd9f8c4407a8271ee2bd3828d9b2457",
+                "file": "gameplay\\journal\\quests\\mq2030nithing.journal",
+                "entry": "Quest end curse reversed"
+              }
+            ]
+          }
+        }
+      ],
+      "status": "predicate-candidate-not-validated",
+      "matchedInCopiedSave": false,
+      "pairedOppositeOptionTest": false,
+      "nativeJournalFactsComparison": false,
+      "questGraphEvidence": null,
+      "recoveryCompletenessProven": false,
+      "journalReferences": [
+        {
+          "guid": "7fd9f8c4407a8271ee2bd3828d9b2457",
+          "field": "journalAny",
+          "class": "CJournalQuestDescriptionEntry",
+          "file": "gameplay\\journal\\quests\\mq2030nithing.journal",
+          "entry": "Quest end curse reversed",
+          "nativeIndex": 5
+        }
+      ],
+      "nativeGuidReferencesResolvedInCachedIndex": true,
+      "requiresQuestActivationTest": false,
+      "hasDescribedRouteEffects": false,
+      "routeEffectSemanticsValidated": false,
+      "evidenceScope": "Cached native journal index only; quest graph and native runtime tests remain pending."
+    },
+    {
+      "decisionId": "nithing",
+      "optionId": "return",
+      "questId": "quest-177",
+      "existingRules": [
+        {
+          "decisionId": "nithing",
+          "optionId": "return",
+          "journalAny": [
+            "b3aedb004a5d322237d3bda5cf3063b5"
+          ],
+          "evidence": {
+            "gameVersion": "5.00c",
+            "entries": [
+              {
+                "guid": "b3aedb004a5d322237d3bda5cf3063b5",
+                "file": "gameplay\\journal\\quests\\mq2030nithing.journal",
+                "entry": "Quest end curse lifted"
+              }
+            ]
+          }
+        }
+      ],
+      "status": "predicate-candidate-not-validated",
+      "matchedInCopiedSave": false,
+      "pairedOppositeOptionTest": false,
+      "nativeJournalFactsComparison": false,
+      "questGraphEvidence": null,
+      "recoveryCompletenessProven": false,
+      "journalReferences": [
+        {
+          "guid": "b3aedb004a5d322237d3bda5cf3063b5",
+          "field": "journalAny",
+          "class": "CJournalQuestDescriptionEntry",
+          "file": "gameplay\\journal\\quests\\mq2030nithing.journal",
+          "entry": "Quest end curse lifted",
+          "nativeIndex": 6
+        }
+      ],
+      "nativeGuidReferencesResolvedInCachedIndex": true,
+      "requiresQuestActivationTest": false,
+      "hasDescribedRouteEffects": false,
+      "routeEffectSemanticsValidated": false,
+      "evidenceScope": "Cached native journal index only; quest graph and native runtime tests remain pending."
+    },
+    {
+      "decisionId": "simun-prison",
+      "optionId": "help",
+      "questId": "quest-184",
+      "existingRules": [
+        {
+          "decisionId": "simun-prison",
+          "optionId": "help",
+          "journalAny": [
+            "f6f7da814bb1ca70184d33bb91b73fed",
+            "ee2acb454c52a699085ece956283c648"
+          ]
+        }
+      ],
+      "status": "predicate-candidate-not-validated",
+      "matchedInCopiedSave": false,
+      "pairedOppositeOptionTest": false,
+      "nativeJournalFactsComparison": false,
+      "questGraphEvidence": null,
+      "recoveryCompletenessProven": false,
+      "journalReferences": [
+        {
+          "guid": "f6f7da814bb1ca70184d33bb91b73fed",
+          "field": "journalAny",
+          "class": "CJournalQuestDescriptionEntry",
+          "file": "gameplay\\journal\\quests\\mq2051unfinishedbusiness.journal",
+          "entry": "Start",
+          "nativeIndex": 4
+        },
+        {
+          "guid": "ee2acb454c52a699085ece956283c648",
+          "field": "journalAny",
+          "class": "CJournalQuest",
+          "file": "gameplay\\journal\\quests\\mq2051unfinishedbusiness.journal",
+          "entry": "MQ2051 Unfinished Business",
+          "nativeIndex": 2
+        }
+      ],
+      "nativeGuidReferencesResolvedInCachedIndex": true,
+      "requiresQuestActivationTest": true,
+      "hasDescribedRouteEffects": false,
+      "routeEffectSemanticsValidated": false,
+      "evidenceScope": "Cached native journal index only; quest graph and native runtime tests remain pending."
+    },
+    {
+      "decisionId": "simun-prison",
+      "optionId": "axii",
+      "questId": "quest-184",
+      "existingRules": [],
+      "status": "no-existing-predicate",
+      "matchedInCopiedSave": false,
+      "pairedOppositeOptionTest": false,
+      "nativeJournalFactsComparison": false,
+      "questGraphEvidence": null,
+      "recoveryCompletenessProven": false,
+      "journalReferences": [],
+      "nativeGuidReferencesResolvedInCachedIndex": false,
+      "requiresQuestActivationTest": false,
+      "hasDescribedRouteEffects": true,
+      "routeEffectSemanticsValidated": false,
+      "evidenceScope": "Cached native journal index only; quest graph and native runtime tests remain pending."
+    },
+    {
+      "decisionId": "simun-prison",
+      "optionId": "fight",
+      "questId": "quest-184",
+      "existingRules": [],
+      "status": "no-existing-predicate",
+      "matchedInCopiedSave": false,
+      "pairedOppositeOptionTest": false,
+      "nativeJournalFactsComparison": false,
+      "questGraphEvidence": null,
+      "recoveryCompletenessProven": false,
+      "journalReferences": [],
+      "nativeGuidReferencesResolvedInCachedIndex": false,
+      "requiresQuestActivationTest": false,
+      "hasDescribedRouteEffects": true,
+      "routeEffectSemanticsValidated": false,
+      "evidenceScope": "Cached native journal index only; quest graph and native runtime tests remain pending."
+    },
+    {
+      "decisionId": "simun-debt",
+      "optionId": "accept",
+      "questId": "quest-197",
+      "existingRules": [
+        {
+          "decisionId": "simun-debt",
+          "optionId": "accept",
+          "journalAny": [
+            "ee2acb454c52a699085ece956283c648"
+          ]
+        }
+      ],
+      "status": "predicate-candidate-not-validated",
+      "matchedInCopiedSave": false,
+      "pairedOppositeOptionTest": false,
+      "nativeJournalFactsComparison": false,
+      "questGraphEvidence": null,
+      "recoveryCompletenessProven": false,
+      "journalReferences": [
+        {
+          "guid": "ee2acb454c52a699085ece956283c648",
+          "field": "journalAny",
+          "class": "CJournalQuest",
+          "file": "gameplay\\journal\\quests\\mq2051unfinishedbusiness.journal",
+          "entry": "MQ2051 Unfinished Business",
+          "nativeIndex": 2
+        }
+      ],
+      "nativeGuidReferencesResolvedInCachedIndex": true,
+      "requiresQuestActivationTest": true,
+      "hasDescribedRouteEffects": false,
+      "routeEffectSemanticsValidated": false,
+      "evidenceScope": "Cached native journal index only; quest graph and native runtime tests remain pending."
+    },
+    {
+      "decisionId": "simun-debt",
+      "optionId": "refuse",
+      "questId": "quest-197",
+      "existingRules": [],
+      "status": "no-existing-predicate",
+      "matchedInCopiedSave": false,
+      "pairedOppositeOptionTest": false,
+      "nativeJournalFactsComparison": false,
+      "questGraphEvidence": null,
+      "recoveryCompletenessProven": false,
+      "journalReferences": [],
+      "nativeGuidReferencesResolvedInCachedIndex": false,
+      "requiresQuestActivationTest": false,
+      "hasDescribedRouteEffects": true,
+      "routeEffectSemanticsValidated": false,
+      "evidenceScope": "Cached native journal index only; quest graph and native runtime tests remain pending."
+    },
+    {
+      "decisionId": "simun-lake",
+      "optionId": "volund",
+      "questId": "quest-197",
+      "existingRules": [
+        {
+          "decisionId": "simun-lake",
+          "optionId": "volund",
+          "journalAny": [
+            "4fc8d36d4b396f926d78cd9da9610595"
+          ],
+          "successAny": [
+            "bc17a72a4638900a5560c3bef11aa956"
+          ]
+        }
+      ],
+      "status": "predicate-candidate-not-validated",
+      "matchedInCopiedSave": false,
+      "pairedOppositeOptionTest": false,
+      "nativeJournalFactsComparison": false,
+      "questGraphEvidence": null,
+      "recoveryCompletenessProven": false,
+      "journalReferences": [
+        {
+          "guid": "4fc8d36d4b396f926d78cd9da9610595",
+          "field": "journalAny",
+          "class": "CJournalQuestDescriptionEntry",
+          "file": "gameplay\\journal\\quests\\mq2051unfinishedbusiness.journal",
+          "entry": "EndProWarrior",
+          "nativeIndex": 5
+        },
+        {
+          "guid": "bc17a72a4638900a5560c3bef11aa956",
+          "field": "successAny",
+          "class": "CJournalQuestObjective",
+          "file": "gameplay\\journal\\quests\\mq2051unfinishedbusiness.journal",
+          "entry": "Kill Simun",
+          "nativeIndex": 12
+        }
+      ],
+      "nativeGuidReferencesResolvedInCachedIndex": true,
+      "requiresQuestActivationTest": true,
+      "hasDescribedRouteEffects": true,
+      "routeEffectSemanticsValidated": false,
+      "evidenceScope": "Cached native journal index only; quest graph and native runtime tests remain pending."
+    },
+    {
+      "decisionId": "simun-lake",
+      "optionId": "simun",
+      "questId": "quest-197",
+      "existingRules": [
+        {
+          "decisionId": "simun-lake",
+          "optionId": "simun",
+          "journalAny": [
+            "0e7fca774c29e11120320e8beb997b62"
+          ],
+          "successAny": [
+            "be011d86449ca740e26adfbce49258f2"
+          ]
+        }
+      ],
+      "status": "predicate-candidate-not-validated",
+      "matchedInCopiedSave": false,
+      "pairedOppositeOptionTest": false,
+      "nativeJournalFactsComparison": false,
+      "questGraphEvidence": null,
+      "recoveryCompletenessProven": false,
+      "journalReferences": [
+        {
+          "guid": "0e7fca774c29e11120320e8beb997b62",
+          "field": "journalAny",
+          "class": "CJournalQuestDescriptionEntry",
+          "file": "gameplay\\journal\\quests\\mq2051unfinishedbusiness.journal",
+          "entry": "EndProSimun",
+          "nativeIndex": 6
+        },
+        {
+          "guid": "be011d86449ca740e26adfbce49258f2",
+          "field": "successAny",
+          "class": "CJournalQuestObjective",
+          "file": "gameplay\\journal\\quests\\mq2051unfinishedbusiness.journal",
+          "entry": "Kill Simun's enemy",
+          "nativeIndex": 10
+        }
+      ],
+      "nativeGuidReferencesResolvedInCachedIndex": true,
+      "requiresQuestActivationTest": true,
+      "hasDescribedRouteEffects": true,
+      "routeEffectSemanticsValidated": false,
+      "evidenceScope": "Cached native journal index only; quest graph and native runtime tests remain pending."
+    },
+    {
+      "decisionId": "yen-romance",
+      "optionId": "love",
+      "questId": "quest-200",
+      "existingRules": [
+        {
+          "decisionId": "yen-romance",
+          "optionId": "love",
+          "journalAny": [
+            "80cf3d9a4fe5b6258bd859970f9c2424"
+          ],
+          "evidence": {
+            "gameVersion": "5.00c",
+            "entries": [
+              {
+                "guid": "80cf3d9a4fe5b6258bd859970f9c2424",
+                "file": "gameplay\\journal\\quests\\sq202yen.journal",
+                "entry": "SQ202 End - In Love"
+              }
+            ]
+          }
+        }
+      ],
+      "status": "predicate-candidate-not-validated",
+      "matchedInCopiedSave": false,
+      "pairedOppositeOptionTest": false,
+      "nativeJournalFactsComparison": false,
+      "questGraphEvidence": null,
+      "recoveryCompletenessProven": false,
+      "journalReferences": [
+        {
+          "guid": "80cf3d9a4fe5b6258bd859970f9c2424",
+          "field": "journalAny",
+          "class": "CJournalQuestDescriptionEntry",
+          "file": "gameplay\\journal\\quests\\sq202yen.journal",
+          "entry": "SQ202 End - In Love",
+          "nativeIndex": 7
+        }
+      ],
+      "nativeGuidReferencesResolvedInCachedIndex": true,
+      "requiresQuestActivationTest": false,
+      "hasDescribedRouteEffects": true,
+      "routeEffectSemanticsValidated": false,
+      "evidenceScope": "Cached native journal index only; quest graph and native runtime tests remain pending."
+    },
+    {
+      "decisionId": "yen-romance",
+      "optionId": "end",
+      "questId": "quest-200",
+      "existingRules": [
+        {
+          "decisionId": "yen-romance",
+          "optionId": "end",
+          "journalAny": [
+            "b2fc33394b2cd2c529990cad034b4f6b"
+          ],
+          "evidence": {
+            "gameVersion": "5.00c",
+            "entries": [
+              {
+                "guid": "b2fc33394b2cd2c529990cad034b4f6b",
+                "file": "gameplay\\journal\\quests\\sq202yen.journal",
+                "entry": "Q202 End - Not So In Love"
+              }
+            ]
+          }
+        }
+      ],
+      "status": "predicate-candidate-not-validated",
+      "matchedInCopiedSave": false,
+      "pairedOppositeOptionTest": false,
+      "nativeJournalFactsComparison": false,
+      "questGraphEvidence": null,
+      "recoveryCompletenessProven": false,
+      "journalReferences": [
+        {
+          "guid": "b2fc33394b2cd2c529990cad034b4f6b",
+          "field": "journalAny",
+          "class": "CJournalQuestDescriptionEntry",
+          "file": "gameplay\\journal\\quests\\sq202yen.journal",
+          "entry": "Q202 End - Not So In Love",
+          "nativeIndex": 8
+        }
+      ],
+      "nativeGuidReferencesResolvedInCachedIndex": true,
+      "requiresQuestActivationTest": false,
+      "hasDescribedRouteEffects": true,
+      "routeEffectSemanticsValidated": false,
+      "evidenceScope": "Cached native journal index only; quest graph and native runtime tests remain pending."
+    },
+    {
+      "decisionId": "morkvarg",
+      "optionId": "meat",
+      "questId": "quest-199",
+      "existingRules": [
+        {
+          "decisionId": "morkvarg",
+          "optionId": "meat",
+          "journalAny": [
+            "84a6a7ec4088872d08104197e39b620c"
+          ],
+          "evidence": {
+            "gameVersion": "5.00c",
+            "entries": [
+              {
+                "guid": "84a6a7ec4088872d08104197e39b620c",
+                "file": "gameplay\\journal\\quests\\sq201curse.journal",
+                "entry": "Quest Finished - werewolf killed"
+              }
+            ]
+          }
+        }
+      ],
+      "status": "predicate-candidate-not-validated",
+      "matchedInCopiedSave": false,
+      "pairedOppositeOptionTest": false,
+      "nativeJournalFactsComparison": false,
+      "questGraphEvidence": null,
+      "recoveryCompletenessProven": false,
+      "journalReferences": [
+        {
+          "guid": "84a6a7ec4088872d08104197e39b620c",
+          "field": "journalAny",
+          "class": "CJournalQuestDescriptionEntry",
+          "file": "gameplay\\journal\\quests\\sq201curse.journal",
+          "entry": "Quest Finished - werewolf killed",
+          "nativeIndex": 7
+        }
+      ],
+      "nativeGuidReferencesResolvedInCachedIndex": true,
+      "requiresQuestActivationTest": false,
+      "hasDescribedRouteEffects": true,
+      "routeEffectSemanticsValidated": false,
+      "evidenceScope": "Cached native journal index only; quest graph and native runtime tests remain pending."
+    },
+    {
+      "decisionId": "morkvarg",
+      "optionId": "fang",
+      "questId": "quest-199",
+      "existingRules": [],
+      "status": "no-existing-predicate",
+      "matchedInCopiedSave": false,
+      "pairedOppositeOptionTest": false,
+      "nativeJournalFactsComparison": false,
+      "questGraphEvidence": null,
+      "recoveryCompletenessProven": false,
+      "journalReferences": [],
+      "nativeGuidReferencesResolvedInCachedIndex": false,
+      "requiresQuestActivationTest": false,
+      "hasDescribedRouteEffects": true,
+      "routeEffectSemanticsValidated": false,
+      "evidenceScope": "Cached native journal index only; quest graph and native runtime tests remain pending."
+    },
+    {
+      "decisionId": "vigi",
+      "optionId": "rescue",
+      "questId": "quest-213",
+      "existingRules": [
+        {
+          "decisionId": "vigi",
+          "optionId": "rescue",
+          "successAny": [
+            "2dd2ccd546c3b0d4515d1385bb09115a"
+          ],
+          "evidence": {
+            "gameVersion": "5.00c",
+            "entries": [
+              {
+                "guid": "2dd2ccd546c3b0d4515d1385bb09115a",
+                "file": "gameplay\\journal\\quests\\giant.journal",
+                "entry": "Free Hjalmar - in ice giant lair"
+              }
+            ]
+          }
+        }
+      ],
+      "status": "predicate-candidate-not-validated",
+      "matchedInCopiedSave": false,
+      "pairedOppositeOptionTest": false,
+      "nativeJournalFactsComparison": false,
+      "questGraphEvidence": null,
+      "recoveryCompletenessProven": false,
+      "journalReferences": [
+        {
+          "guid": "2dd2ccd546c3b0d4515d1385bb09115a",
+          "field": "successAny",
+          "class": "CJournalQuestObjective",
+          "file": "gameplay\\journal\\quests\\giant.journal",
+          "entry": "Free Hjalmar - in ice giant lair",
+          "nativeIndex": 106
+        }
+      ],
+      "nativeGuidReferencesResolvedInCachedIndex": true,
+      "requiresQuestActivationTest": true,
+      "hasDescribedRouteEffects": false,
+      "routeEffectSemanticsValidated": false,
+      "evidenceScope": "Cached native journal index only; quest graph and native runtime tests remain pending."
+    },
+    {
+      "decisionId": "vigi",
+      "optionId": "leave",
+      "questId": "quest-213",
+      "existingRules": [],
+      "status": "no-existing-predicate",
+      "matchedInCopiedSave": false,
+      "pairedOppositeOptionTest": false,
+      "nativeJournalFactsComparison": false,
+      "questGraphEvidence": null,
+      "recoveryCompletenessProven": false,
+      "journalReferences": [],
+      "nativeGuidReferencesResolvedInCachedIndex": false,
+      "requiresQuestActivationTest": false,
+      "hasDescribedRouteEffects": false,
+      "routeEffectSemanticsValidated": false,
+      "evidenceScope": "Cached native journal index only; quest graph and native runtime tests remain pending."
+    },
+    {
+      "decisionId": "hym",
+      "optionId": "trust",
+      "questId": "quest-214",
+      "existingRules": [
+        {
+          "decisionId": "hym",
+          "optionId": "trust",
+          "journalAny": [
+            "1999651c474c1a3205892c8ddf993b99"
+          ],
+          "evidence": {
+            "gameVersion": "5.00c",
+            "entries": [
+              {
+                "guid": "1999651c474c1a3205892c8ddf993b99",
+                "file": "gameplay\\journal\\quests\\q203him.journal",
+                "entry": "Q203 Ending Cerys way"
+              }
+            ]
+          }
+        }
+      ],
+      "status": "predicate-candidate-not-validated",
+      "matchedInCopiedSave": false,
+      "pairedOppositeOptionTest": false,
+      "nativeJournalFactsComparison": false,
+      "questGraphEvidence": null,
+      "recoveryCompletenessProven": false,
+      "journalReferences": [
+        {
+          "guid": "1999651c474c1a3205892c8ddf993b99",
+          "field": "journalAny",
+          "class": "CJournalQuestDescriptionEntry",
+          "file": "gameplay\\journal\\quests\\q203him.journal",
+          "entry": "Q203 Ending Cerys way",
+          "nativeIndex": 79
+        }
+      ],
+      "nativeGuidReferencesResolvedInCachedIndex": true,
+      "requiresQuestActivationTest": false,
+      "hasDescribedRouteEffects": false,
+      "routeEffectSemanticsValidated": false,
+      "evidenceScope": "Cached native journal index only; quest graph and native runtime tests remain pending."
+    },
+    {
+      "decisionId": "hym",
+      "optionId": "refuse",
+      "questId": "quest-214",
+      "existingRules": [
+        {
+          "decisionId": "hym",
+          "optionId": "refuse",
+          "journalAny": [
+            "733d818940bbef5caf84ae98cdaeac12"
+          ],
+          "evidence": {
+            "gameVersion": "5.00c",
+            "entries": [
+              {
+                "guid": "733d818940bbef5caf84ae98cdaeac12",
+                "file": "gameplay\\journal\\quests\\q203him.journal",
+                "entry": "Q203 Ending Witcher way"
+              }
+            ]
+          }
+        }
+      ],
+      "status": "predicate-candidate-not-validated",
+      "matchedInCopiedSave": false,
+      "pairedOppositeOptionTest": false,
+      "nativeJournalFactsComparison": false,
+      "questGraphEvidence": null,
+      "recoveryCompletenessProven": false,
+      "journalReferences": [
+        {
+          "guid": "733d818940bbef5caf84ae98cdaeac12",
+          "field": "journalAny",
+          "class": "CJournalQuestDescriptionEntry",
+          "file": "gameplay\\journal\\quests\\q203him.journal",
+          "entry": "Q203 Ending Witcher way",
+          "nativeIndex": 80
+        }
+      ],
+      "nativeGuidReferencesResolvedInCachedIndex": true,
+      "requiresQuestActivationTest": false,
+      "hasDescribedRouteEffects": false,
+      "routeEffectSemanticsValidated": false,
+      "evidenceScope": "Cached native journal index only; quest graph and native runtime tests remain pending."
+    },
+    {
+      "decisionId": "skellige-ruler",
+      "optionId": "cerys",
+      "questId": "quest-219",
+      "existingRules": [
+        {
+          "decisionId": "skellige-ruler",
+          "optionId": "cerys",
+          "journalAny": [
+            "e829b08048a282388de34aa00201604b"
+          ]
+        }
+      ],
+      "status": "predicate-candidate-not-validated",
+      "matchedInCopiedSave": false,
+      "pairedOppositeOptionTest": false,
+      "nativeJournalFactsComparison": false,
+      "questGraphEvidence": null,
+      "recoveryCompletenessProven": false,
+      "journalReferences": [
+        {
+          "guid": "e829b08048a282388de34aa00201604b",
+          "field": "journalAny",
+          "class": "CJournalQuestDescriptionEntry",
+          "file": "gameplay\\journal\\quests\\q206berserkers.journal",
+          "entry": "Q206 Ending - Bran Killed",
+          "nativeIndex": 35
+        }
+      ],
+      "nativeGuidReferencesResolvedInCachedIndex": true,
+      "requiresQuestActivationTest": false,
+      "hasDescribedRouteEffects": true,
+      "routeEffectSemanticsValidated": false,
+      "evidenceScope": "Cached native journal index only; quest graph and native runtime tests remain pending."
+    },
+    {
+      "decisionId": "skellige-ruler",
+      "optionId": "hjalmar",
+      "questId": "quest-219",
+      "existingRules": [
+        {
+          "decisionId": "skellige-ruler",
+          "optionId": "hjalmar",
+          "journalAny": [
+            "830e2ab34a6a637202a89b97ccd470a9"
+          ]
+        }
+      ],
+      "status": "predicate-candidate-not-validated",
+      "matchedInCopiedSave": false,
+      "pairedOppositeOptionTest": false,
+      "nativeJournalFactsComparison": false,
+      "questGraphEvidence": null,
+      "recoveryCompletenessProven": false,
+      "journalReferences": [
+        {
+          "guid": "830e2ab34a6a637202a89b97ccd470a9",
+          "field": "journalAny",
+          "class": "CJournalQuestDescriptionEntry",
+          "file": "gameplay\\journal\\quests\\q206berserkers.journal",
+          "entry": "Q206 Ending - Vildkaarls Defeated",
+          "nativeIndex": 36
+        }
+      ],
+      "nativeGuidReferencesResolvedInCachedIndex": true,
+      "requiresQuestActivationTest": false,
+      "hasDescribedRouteEffects": true,
+      "routeEffectSemanticsValidated": false,
+      "evidenceScope": "Cached native journal index only; quest graph and native runtime tests remain pending."
+    },
+    {
+      "decisionId": "skellige-ruler",
+      "optionId": "neither",
+      "questId": "quest-219",
+      "existingRules": [
+        {
+          "decisionId": "skellige-ruler",
+          "optionId": "neither",
+          "journalAny": [
+            "088c46b04a58907160e66bbafb53f5ae"
+          ]
+        }
+      ],
+      "status": "predicate-candidate-not-validated",
+      "matchedInCopiedSave": false,
+      "pairedOppositeOptionTest": false,
+      "nativeJournalFactsComparison": false,
+      "questGraphEvidence": null,
+      "recoveryCompletenessProven": false,
+      "journalReferences": [
+        {
+          "guid": "088c46b04a58907160e66bbafb53f5ae",
+          "field": "journalAny",
+          "class": "CJournalQuestDescriptionEntry",
+          "file": "gameplay\\journal\\quests\\q206berserkers.journal",
+          "entry": "Q206 Fail - Geralt left after massacre",
+          "nativeIndex": 38
+        }
+      ],
+      "nativeGuidReferencesResolvedInCachedIndex": true,
+      "requiresQuestActivationTest": false,
+      "hasDescribedRouteEffects": true,
+      "routeEffectSemanticsValidated": false,
+      "evidenceScope": "Cached native journal index only; quest graph and native runtime tests remain pending."
+    },
+    {
+      "decisionId": "ciri-snowball",
+      "optionId": "snowball",
+      "questId": "quest-235",
+      "existingRules": [
+        {
+          "decisionId": "ciri-snowball",
+          "optionId": "snowball",
+          "journalAny": [
+            "681908d24ba862084c42148de5940dfa"
+          ],
+          "evidence": {
+            "gameVersion": "5.00c",
+            "entries": [
+              {
+                "guid": "681908d24ba862084c42148de5940dfa",
+                "file": "gameplay\\journal\\quests\\q110postbattle.journal",
+                "entry": "Q110 Calming Ciri - Snowballs"
+              }
+            ]
+          }
+        }
+      ],
+      "status": "predicate-candidate-not-validated",
+      "matchedInCopiedSave": false,
+      "pairedOppositeOptionTest": false,
+      "nativeJournalFactsComparison": false,
+      "questGraphEvidence": null,
+      "recoveryCompletenessProven": false,
+      "journalReferences": [
+        {
+          "guid": "681908d24ba862084c42148de5940dfa",
+          "field": "journalAny",
+          "class": "CJournalQuestDescriptionEntry",
+          "file": "gameplay\\journal\\quests\\q110postbattle.journal",
+          "entry": "Q110 Calming Ciri - Snowballs",
+          "nativeIndex": 5
+        }
+      ],
+      "nativeGuidReferencesResolvedInCachedIndex": true,
+      "requiresQuestActivationTest": false,
+      "hasDescribedRouteEffects": false,
+      "routeEffectSemanticsValidated": false,
+      "evidenceScope": "Cached native journal index only; quest graph and native runtime tests remain pending."
+    },
+    {
+      "decisionId": "ciri-snowball",
+      "optionId": "drink",
+      "questId": "quest-235",
+      "existingRules": [
+        {
+          "decisionId": "ciri-snowball",
+          "optionId": "drink",
+          "journalAny": [
+            "fbfd996e4de88db933c093a7bdf73f5f"
+          ],
+          "evidence": {
+            "gameVersion": "5.00c",
+            "entries": [
+              {
+                "guid": "fbfd996e4de88db933c093a7bdf73f5f",
+                "file": "gameplay\\journal\\quests\\q110postbattle.journal",
+                "entry": "Q110 Calming Ciri - Drinking"
+              }
+            ]
+          }
+        }
+      ],
+      "status": "predicate-candidate-not-validated",
+      "matchedInCopiedSave": false,
+      "pairedOppositeOptionTest": false,
+      "nativeJournalFactsComparison": false,
+      "questGraphEvidence": null,
+      "recoveryCompletenessProven": false,
+      "journalReferences": [
+        {
+          "guid": "fbfd996e4de88db933c093a7bdf73f5f",
+          "field": "journalAny",
+          "class": "CJournalQuestDescriptionEntry",
+          "file": "gameplay\\journal\\quests\\q110postbattle.journal",
+          "entry": "Q110 Calming Ciri - Drinking",
+          "nativeIndex": 6
+        }
+      ],
+      "nativeGuidReferencesResolvedInCachedIndex": true,
+      "requiresQuestActivationTest": false,
+      "hasDescribedRouteEffects": true,
+      "routeEffectSemanticsValidated": false,
+      "evidenceScope": "Cached native journal index only; quest graph and native runtime tests remain pending."
+    },
+    {
+      "decisionId": "ciri-emhyr",
+      "optionId": "emhyr",
+      "questId": "quest-235",
+      "existingRules": [
+        {
+          "decisionId": "ciri-emhyr",
+          "optionId": "emhyr",
+          "journalAny": [
+            "c38371b4430b2e1de6efdba0a55e2231",
+            "cac8c46941cfb7f2b40eb6a143754dcd",
+            "0908bd7147e36cd43ac04c8f0955d466"
+          ],
+          "evidence": {
+            "gameVersion": "5.00c",
+            "entries": [
+              {
+                "guid": "c38371b4430b2e1de6efdba0a55e2231",
+                "file": "gameplay\\journal\\quests\\q110postbattle.journal",
+                "entry": "Q110 Vizima"
+              },
+              {
+                "guid": "cac8c46941cfb7f2b40eb6a143754dcd",
+                "file": "gameplay\\journal\\quests\\q110postbattle.journal",
+                "entry": "Q110 Emhyr's Reward - Refused"
+              },
+              {
+                "guid": "0908bd7147e36cd43ac04c8f0955d466",
+                "file": "gameplay\\journal\\quests\\q110postbattle.journal",
+                "entry": "Q110 Emhyr's Reward - Accepted"
+              }
+            ]
+          }
+        }
+      ],
+      "status": "predicate-candidate-not-validated",
+      "matchedInCopiedSave": false,
+      "pairedOppositeOptionTest": false,
+      "nativeJournalFactsComparison": false,
+      "questGraphEvidence": null,
+      "recoveryCompletenessProven": false,
+      "journalReferences": [
+        {
+          "guid": "c38371b4430b2e1de6efdba0a55e2231",
+          "field": "journalAny",
+          "class": "CJournalQuestDescriptionEntry",
+          "file": "gameplay\\journal\\quests\\q110postbattle.journal",
+          "entry": "Q110 Vizima",
+          "nativeIndex": 9
+        },
+        {
+          "guid": "cac8c46941cfb7f2b40eb6a143754dcd",
+          "field": "journalAny",
+          "class": "CJournalQuestDescriptionEntry",
+          "file": "gameplay\\journal\\quests\\q110postbattle.journal",
+          "entry": "Q110 Emhyr's Reward - Refused",
+          "nativeIndex": 7
+        },
+        {
+          "guid": "0908bd7147e36cd43ac04c8f0955d466",
+          "field": "journalAny",
+          "class": "CJournalQuestDescriptionEntry",
+          "file": "gameplay\\journal\\quests\\q110postbattle.journal",
+          "entry": "Q110 Emhyr's Reward - Accepted",
+          "nativeIndex": 8
+        }
+      ],
+      "nativeGuidReferencesResolvedInCachedIndex": true,
+      "requiresQuestActivationTest": false,
+      "hasDescribedRouteEffects": false,
+      "routeEffectSemanticsValidated": false,
+      "evidenceScope": "Cached native journal index only; quest graph and native runtime tests remain pending."
+    },
+    {
+      "decisionId": "ciri-emhyr",
+      "optionId": "mountain",
+      "questId": "quest-235",
+      "existingRules": [],
+      "status": "no-existing-predicate",
+      "matchedInCopiedSave": false,
+      "pairedOppositeOptionTest": false,
+      "nativeJournalFactsComparison": false,
+      "questGraphEvidence": null,
+      "recoveryCompletenessProven": false,
+      "journalReferences": [],
+      "nativeGuidReferencesResolvedInCachedIndex": false,
+      "requiresQuestActivationTest": false,
+      "hasDescribedRouteEffects": true,
+      "routeEffectSemanticsValidated": false,
+      "evidenceScope": "Cached native journal index only; quest graph and native runtime tests remain pending."
+    },
+    {
+      "decisionId": "ciri-payment",
+      "optionId": "refuse",
+      "questId": "quest-235",
+      "existingRules": [
+        {
+          "decisionId": "ciri-payment",
+          "optionId": "refuse",
+          "journalAny": [
+            "cac8c46941cfb7f2b40eb6a143754dcd"
+          ],
+          "evidence": {
+            "gameVersion": "5.00c",
+            "entries": [
+              {
+                "guid": "cac8c46941cfb7f2b40eb6a143754dcd",
+                "file": "gameplay\\journal\\quests\\q110postbattle.journal",
+                "entry": "Q110 Emhyr's Reward - Refused"
+              }
+            ]
+          }
+        }
+      ],
+      "status": "predicate-candidate-not-validated",
+      "matchedInCopiedSave": false,
+      "pairedOppositeOptionTest": false,
+      "nativeJournalFactsComparison": false,
+      "questGraphEvidence": null,
+      "recoveryCompletenessProven": false,
+      "journalReferences": [
+        {
+          "guid": "cac8c46941cfb7f2b40eb6a143754dcd",
+          "field": "journalAny",
+          "class": "CJournalQuestDescriptionEntry",
+          "file": "gameplay\\journal\\quests\\q110postbattle.journal",
+          "entry": "Q110 Emhyr's Reward - Refused",
+          "nativeIndex": 7
+        }
+      ],
+      "nativeGuidReferencesResolvedInCachedIndex": true,
+      "requiresQuestActivationTest": false,
+      "hasDescribedRouteEffects": false,
+      "routeEffectSemanticsValidated": false,
+      "evidenceScope": "Cached native journal index only; quest graph and native runtime tests remain pending."
+    },
+    {
+      "decisionId": "ciri-payment",
+      "optionId": "accept",
+      "questId": "quest-235",
+      "existingRules": [
+        {
+          "decisionId": "ciri-payment",
+          "optionId": "accept",
+          "journalAny": [
+            "0908bd7147e36cd43ac04c8f0955d466"
+          ],
+          "evidence": {
+            "gameVersion": "5.00c",
+            "entries": [
+              {
+                "guid": "0908bd7147e36cd43ac04c8f0955d466",
+                "file": "gameplay\\journal\\quests\\q110postbattle.journal",
+                "entry": "Q110 Emhyr's Reward - Accepted"
+              }
+            ]
+          }
+        }
+      ],
+      "status": "predicate-candidate-not-validated",
+      "matchedInCopiedSave": false,
+      "pairedOppositeOptionTest": false,
+      "nativeJournalFactsComparison": false,
+      "questGraphEvidence": null,
+      "recoveryCompletenessProven": false,
+      "journalReferences": [
+        {
+          "guid": "0908bd7147e36cd43ac04c8f0955d466",
+          "field": "journalAny",
+          "class": "CJournalQuestDescriptionEntry",
+          "file": "gameplay\\journal\\quests\\q110postbattle.journal",
+          "entry": "Q110 Emhyr's Reward - Accepted",
+          "nativeIndex": 8
+        }
+      ],
+      "nativeGuidReferencesResolvedInCachedIndex": true,
+      "requiresQuestActivationTest": false,
+      "hasDescribedRouteEffects": false,
+      "routeEffectSemanticsValidated": false,
+      "evidenceScope": "Cached native journal index only; quest graph and native runtime tests remain pending."
+    },
+    {
+      "decisionId": "ciri-lodge",
+      "optionId": "alone",
+      "questId": "guide-ostatnieprzygotowania",
+      "existingRules": [],
+      "status": "no-existing-predicate",
+      "matchedInCopiedSave": false,
+      "pairedOppositeOptionTest": false,
+      "nativeJournalFactsComparison": false,
+      "questGraphEvidence": null,
+      "recoveryCompletenessProven": false,
+      "journalReferences": [],
+      "nativeGuidReferencesResolvedInCachedIndex": false,
+      "requiresQuestActivationTest": false,
+      "hasDescribedRouteEffects": false,
+      "routeEffectSemanticsValidated": false,
+      "evidenceScope": "Cached native journal index only; quest graph and native runtime tests remain pending."
+    },
+    {
+      "decisionId": "ciri-lodge",
+      "optionId": "together",
+      "questId": "guide-ostatnieprzygotowania",
+      "existingRules": [],
+      "status": "no-existing-predicate",
+      "matchedInCopiedSave": false,
+      "pairedOppositeOptionTest": false,
+      "nativeJournalFactsComparison": false,
+      "questGraphEvidence": null,
+      "recoveryCompletenessProven": false,
+      "journalReferences": [],
+      "nativeGuidReferencesResolvedInCachedIndex": false,
+      "requiresQuestActivationTest": false,
+      "hasDescribedRouteEffects": false,
+      "routeEffectSemanticsValidated": false,
+      "evidenceScope": "Cached native journal index only; quest graph and native runtime tests remain pending."
+    },
+    {
+      "decisionId": "dijkstra-diplomacy",
+      "optionId": "talk",
+      "questId": "guide-najciemniejjestpodlatarnia",
+      "existingRules": [],
+      "status": "no-existing-predicate",
+      "matchedInCopiedSave": false,
+      "pairedOppositeOptionTest": false,
+      "nativeJournalFactsComparison": false,
+      "questGraphEvidence": null,
+      "recoveryCompletenessProven": false,
+      "journalReferences": [],
+      "nativeGuidReferencesResolvedInCachedIndex": false,
+      "requiresQuestActivationTest": false,
+      "hasDescribedRouteEffects": true,
+      "routeEffectSemanticsValidated": false,
+      "evidenceScope": "Cached native journal index only; quest graph and native runtime tests remain pending."
+    },
+    {
+      "decisionId": "dijkstra-diplomacy",
+      "optionId": "force",
+      "questId": "guide-najciemniejjestpodlatarnia",
+      "existingRules": [],
+      "status": "no-existing-predicate",
+      "matchedInCopiedSave": false,
+      "pairedOppositeOptionTest": false,
+      "nativeJournalFactsComparison": false,
+      "questGraphEvidence": null,
+      "recoveryCompletenessProven": false,
+      "journalReferences": [],
+      "nativeGuidReferencesResolvedInCachedIndex": false,
+      "requiresQuestActivationTest": false,
+      "hasDescribedRouteEffects": true,
+      "routeEffectSemanticsValidated": false,
+      "evidenceScope": "Cached native journal index only; quest graph and native runtime tests remain pending."
+    },
+    {
+      "decisionId": "north-ruler",
+      "optionId": "defend",
+      "questId": "quest-301",
+      "existingRules": [
+        {
+          "decisionId": "north-ruler",
+          "optionId": "defend",
+          "journalAny": [
+            "b12cd3584b83eb963f00b29eb1a2a781"
+          ]
+        }
+      ],
+      "status": "predicate-candidate-not-validated",
+      "matchedInCopiedSave": false,
+      "pairedOppositeOptionTest": false,
+      "nativeJournalFactsComparison": false,
+      "questGraphEvidence": null,
+      "recoveryCompletenessProven": false,
+      "journalReferences": [
+        {
+          "guid": "b12cd3584b83eb963f00b29eb1a2a781",
+          "field": "journalAny",
+          "class": "CJournalQuestDescriptionEntry",
+          "file": "gameplay\\journal\\quests\\mq3035_emhyr.journal",
+          "entry": "mq3035_roche_alive",
+          "nativeIndex": 6
+        }
+      ],
+      "nativeGuidReferencesResolvedInCachedIndex": true,
+      "requiresQuestActivationTest": false,
+      "hasDescribedRouteEffects": false,
+      "routeEffectSemanticsValidated": false,
+      "evidenceScope": "Cached native journal index only; quest graph and native runtime tests remain pending."
+    },
+    {
+      "decisionId": "north-ruler",
+      "optionId": "leave",
+      "questId": "quest-301",
+      "existingRules": [
+        {
+          "decisionId": "north-ruler",
+          "optionId": "leave",
+          "journalAny": [
+            "266ad7ca44bfb61989dab7b31ed7308a"
+          ]
+        }
+      ],
+      "status": "predicate-candidate-not-validated",
+      "matchedInCopiedSave": false,
+      "pairedOppositeOptionTest": false,
+      "nativeJournalFactsComparison": false,
+      "questGraphEvidence": null,
+      "recoveryCompletenessProven": false,
+      "journalReferences": [
+        {
+          "guid": "266ad7ca44bfb61989dab7b31ed7308a",
+          "field": "journalAny",
+          "class": "CJournalQuestDescriptionEntry",
+          "file": "gameplay\\journal\\quests\\mq3035_emhyr.journal",
+          "entry": "mq3035_roche_dead",
+          "nativeIndex": 5
+        }
+      ],
+      "nativeGuidReferencesResolvedInCachedIndex": true,
+      "requiresQuestActivationTest": false,
+      "hasDescribedRouteEffects": true,
+      "routeEffectSemanticsValidated": false,
+      "evidenceScope": "Cached native journal index only; quest graph and native runtime tests remain pending."
+    },
+    {
+      "decisionId": "ciri-lab",
+      "optionId": "vent",
+      "questId": "quest-306",
+      "existingRules": [],
+      "status": "no-existing-predicate",
+      "matchedInCopiedSave": false,
+      "pairedOppositeOptionTest": false,
+      "nativeJournalFactsComparison": false,
+      "questGraphEvidence": null,
+      "recoveryCompletenessProven": false,
+      "journalReferences": [],
+      "nativeGuidReferencesResolvedInCachedIndex": false,
+      "requiresQuestActivationTest": false,
+      "hasDescribedRouteEffects": false,
+      "routeEffectSemanticsValidated": false,
+      "evidenceScope": "Cached native journal index only; quest graph and native runtime tests remain pending."
+    },
+    {
+      "decisionId": "ciri-lab",
+      "optionId": "calm",
+      "questId": "quest-306",
+      "existingRules": [],
+      "status": "no-existing-predicate",
+      "matchedInCopiedSave": false,
+      "pairedOppositeOptionTest": false,
+      "nativeJournalFactsComparison": false,
+      "questGraphEvidence": null,
+      "recoveryCompletenessProven": false,
+      "journalReferences": [],
+      "nativeGuidReferencesResolvedInCachedIndex": false,
+      "requiresQuestActivationTest": false,
+      "hasDescribedRouteEffects": false,
+      "routeEffectSemanticsValidated": false,
+      "evidenceScope": "Cached native journal index only; quest graph and native runtime tests remain pending."
+    },
+    {
+      "decisionId": "ciri-skjall",
+      "optionId": "visit",
+      "questId": "quest-306",
+      "existingRules": [
+        {
+          "decisionId": "ciri-skjall",
+          "optionId": "visit",
+          "journalAny": [
+            "3f0842124393456a3defd5bc7d72b12c",
+            "6bb2166343d794b92416809bb5d2e87c"
+          ],
+          "evidence": {
+            "gameVersion": "5.00c",
+            "entries": [
+              {
+                "guid": "3f0842124393456a3defd5bc7d72b12c",
+                "file": "gameplay\\journal\\quests\\q210skjallgrave.journal",
+                "entry": "Q210 Beggning"
+              },
+              {
+                "guid": "6bb2166343d794b92416809bb5d2e87c",
+                "file": "gameplay\\journal\\quests\\q210skjallgrave.journal",
+                "entry": "Q210 Ending"
+              }
+            ]
+          }
+        }
+      ],
+      "status": "predicate-candidate-not-validated",
+      "matchedInCopiedSave": false,
+      "pairedOppositeOptionTest": false,
+      "nativeJournalFactsComparison": false,
+      "questGraphEvidence": null,
+      "recoveryCompletenessProven": false,
+      "journalReferences": [
+        {
+          "guid": "3f0842124393456a3defd5bc7d72b12c",
+          "field": "journalAny",
+          "class": "CJournalQuestDescriptionEntry",
+          "file": "gameplay\\journal\\quests\\q210skjallgrave.journal",
+          "entry": "Q210 Beggning",
+          "nativeIndex": 4
+        },
+        {
+          "guid": "6bb2166343d794b92416809bb5d2e87c",
+          "field": "journalAny",
+          "class": "CJournalQuestDescriptionEntry",
+          "file": "gameplay\\journal\\quests\\q210skjallgrave.journal",
+          "entry": "Q210 Ending",
+          "nativeIndex": 5
+        }
+      ],
+      "nativeGuidReferencesResolvedInCachedIndex": true,
+      "requiresQuestActivationTest": false,
+      "hasDescribedRouteEffects": true,
+      "routeEffectSemanticsValidated": false,
+      "evidenceScope": "Cached native journal index only; quest graph and native runtime tests remain pending."
+    },
+    {
+      "decisionId": "ciri-skjall",
+      "optionId": "refuse",
+      "questId": "quest-306",
+      "existingRules": [],
+      "status": "no-existing-predicate",
+      "matchedInCopiedSave": false,
+      "pairedOppositeOptionTest": false,
+      "nativeJournalFactsComparison": false,
+      "questGraphEvidence": null,
+      "recoveryCompletenessProven": false,
+      "journalReferences": [],
+      "nativeGuidReferencesResolvedInCachedIndex": false,
+      "requiresQuestActivationTest": false,
+      "hasDescribedRouteEffects": true,
+      "routeEffectSemanticsValidated": false,
+      "evidenceScope": "Cached native journal index only; quest graph and native runtime tests remain pending."
+    },
+    {
+      "decisionId": "wight",
+      "optionId": "lift",
+      "questId": "quest-366",
+      "existingRules": [
+        {
+          "decisionId": "wight",
+          "optionId": "lift",
+          "journalAny": [
+            "3a2029104281f9bfdf5ba3af4e40e598"
+          ]
+        }
+      ],
+      "status": "predicate-candidate-not-validated",
+      "matchedInCopiedSave": false,
+      "pairedOppositeOptionTest": false,
+      "nativeJournalFactsComparison": false,
+      "questGraphEvidence": null,
+      "recoveryCompletenessProven": false,
+      "journalReferences": [
+        {
+          "guid": "3a2029104281f9bfdf5ba3af4e40e598",
+          "field": "journalAny",
+          "class": "CJournalQuestDescriptionEntry",
+          "file": "dlc\\bob\\journal\\quests\\q702hunt.journal",
+          "entry": "Q702 Wight curse lifted",
+          "nativeIndex": 8
+        }
+      ],
+      "nativeGuidReferencesResolvedInCachedIndex": true,
+      "requiresQuestActivationTest": false,
+      "hasDescribedRouteEffects": false,
+      "routeEffectSemanticsValidated": false,
+      "evidenceScope": "Cached native journal index only; quest graph and native runtime tests remain pending."
+    },
+    {
+      "decisionId": "wight",
+      "optionId": "kill",
+      "questId": "quest-366",
+      "existingRules": [],
+      "status": "no-existing-predicate",
+      "matchedInCopiedSave": false,
+      "pairedOppositeOptionTest": false,
+      "nativeJournalFactsComparison": false,
+      "questGraphEvidence": null,
+      "recoveryCompletenessProven": false,
+      "journalReferences": [],
+      "nativeGuidReferencesResolvedInCachedIndex": false,
+      "requiresQuestActivationTest": false,
+      "hasDescribedRouteEffects": true,
+      "routeEffectSemanticsValidated": false,
+      "evidenceScope": "Cached native journal index only; quest graph and native runtime tests remain pending."
+    },
+    {
+      "decisionId": "wight-spoons",
+      "optionId": "no-spoons",
+      "questId": "quest-366",
+      "existingRules": [
+        {
+          "decisionId": "wight-spoons",
+          "optionId": "no-spoons",
+          "journalAny": [
+            "3a2029104281f9bfdf5ba3af4e40e598"
+          ]
+        }
+      ],
+      "status": "predicate-candidate-not-validated",
+      "matchedInCopiedSave": false,
+      "pairedOppositeOptionTest": false,
+      "nativeJournalFactsComparison": false,
+      "questGraphEvidence": null,
+      "recoveryCompletenessProven": false,
+      "journalReferences": [
+        {
+          "guid": "3a2029104281f9bfdf5ba3af4e40e598",
+          "field": "journalAny",
+          "class": "CJournalQuestDescriptionEntry",
+          "file": "dlc\\bob\\journal\\quests\\q702hunt.journal",
+          "entry": "Q702 Wight curse lifted",
+          "nativeIndex": 8
+        }
+      ],
+      "nativeGuidReferencesResolvedInCachedIndex": true,
+      "requiresQuestActivationTest": false,
+      "hasDescribedRouteEffects": true,
+      "routeEffectSemanticsValidated": false,
+      "evidenceScope": "Cached native journal index only; quest graph and native runtime tests remain pending."
+    },
+    {
+      "decisionId": "wight-spoons",
+      "optionId": "spoons",
+      "questId": "quest-366",
+      "existingRules": [],
+      "status": "no-existing-predicate",
+      "matchedInCopiedSave": false,
+      "pairedOppositeOptionTest": false,
+      "nativeJournalFactsComparison": false,
+      "questGraphEvidence": null,
+      "recoveryCompletenessProven": false,
+      "journalReferences": [],
+      "nativeGuidReferencesResolvedInCachedIndex": false,
+      "requiresQuestActivationTest": false,
+      "hasDescribedRouteEffects": false,
+      "routeEffectSemanticsValidated": false,
+      "evidenceScope": "Cached native journal index only; quest graph and native runtime tests remain pending."
+    },
+    {
+      "decisionId": "blood-wine-path",
+      "optionId": "syanna",
+      "questId": "quest-405",
+      "existingRules": [
+        {
+          "decisionId": "blood-wine-path",
+          "optionId": "syanna",
+          "journalAny": [
+            "e458aac74c80112b0c1e6694113e60b1"
+          ],
+          "evidence": {
+            "gameVersion": "5.00c",
+            "entries": [
+              {
+                "guid": "e458aac74c80112b0c1e6694113e60b1",
+                "file": "dlc\\bob\\journal\\quests\\q704bfairyland.journal",
+                "entry": "Q704B Fairy Land"
+              }
+            ]
+          }
+        }
+      ],
+      "status": "predicate-candidate-not-validated",
+      "matchedInCopiedSave": false,
+      "pairedOppositeOptionTest": false,
+      "nativeJournalFactsComparison": false,
+      "questGraphEvidence": null,
+      "recoveryCompletenessProven": false,
+      "journalReferences": [
+        {
+          "guid": "e458aac74c80112b0c1e6694113e60b1",
+          "field": "journalAny",
+          "class": "CJournalQuest",
+          "file": "dlc\\bob\\journal\\quests\\q704bfairyland.journal",
+          "entry": "Q704B Fairy Land",
+          "nativeIndex": 2
+        }
+      ],
+      "nativeGuidReferencesResolvedInCachedIndex": true,
+      "requiresQuestActivationTest": true,
+      "hasDescribedRouteEffects": true,
+      "routeEffectSemanticsValidated": false,
+      "evidenceScope": "Cached native journal index only; quest graph and native runtime tests remain pending."
+    },
+    {
+      "decisionId": "blood-wine-path",
+      "optionId": "elder",
+      "questId": "quest-405",
+      "existingRules": [
+        {
+          "decisionId": "blood-wine-path",
+          "optionId": "elder",
+          "journalAny": [
+            "6893de9946fce9aacc0df087e2aa1046",
+            "090be9e64c8382e5e59e60a078f279ec"
+          ],
+          "evidence": {
+            "gameVersion": "5.00c",
+            "entries": [
+              {
+                "guid": "6893de9946fce9aacc0df087e2aa1046",
+                "file": "dlc\\bob\\journal\\quests\\q704vampires.journal",
+                "entry": "Elder vampire done"
+              },
+              {
+                "guid": "090be9e64c8382e5e59e60a078f279ec",
+                "file": "dlc\\bob\\journal\\quests\\q704adettlaff.journal",
+                "entry": "Syanna not found, Dettlaff dies"
+              }
+            ]
+          }
+        }
+      ],
+      "status": "predicate-candidate-not-validated",
+      "matchedInCopiedSave": false,
+      "pairedOppositeOptionTest": false,
+      "nativeJournalFactsComparison": false,
+      "questGraphEvidence": null,
+      "recoveryCompletenessProven": false,
+      "journalReferences": [
+        {
+          "guid": "6893de9946fce9aacc0df087e2aa1046",
+          "field": "journalAny",
+          "class": "CJournalQuestDescriptionEntry",
+          "file": "dlc\\bob\\journal\\quests\\q704vampires.journal",
+          "entry": "Elder vampire done",
+          "nativeIndex": 34
+        },
+        {
+          "guid": "090be9e64c8382e5e59e60a078f279ec",
+          "field": "journalAny",
+          "class": "CJournalQuestDescriptionEntry",
+          "file": "dlc\\bob\\journal\\quests\\q704adettlaff.journal",
+          "entry": "Syanna not found, Dettlaff dies",
+          "nativeIndex": 8
+        }
+      ],
+      "nativeGuidReferencesResolvedInCachedIndex": true,
+      "requiresQuestActivationTest": false,
+      "hasDescribedRouteEffects": true,
+      "routeEffectSemanticsValidated": false,
+      "evidenceScope": "Cached native journal index only; quest graph and native runtime tests remain pending."
+    },
+    {
+      "decisionId": "syanna-journal",
+      "optionId": "read",
+      "questId": "quest-407",
+      "existingRules": [],
+      "status": "no-existing-predicate",
+      "matchedInCopiedSave": false,
+      "pairedOppositeOptionTest": false,
+      "nativeJournalFactsComparison": false,
+      "questGraphEvidence": null,
+      "recoveryCompletenessProven": false,
+      "journalReferences": [],
+      "nativeGuidReferencesResolvedInCachedIndex": false,
+      "requiresQuestActivationTest": false,
+      "hasDescribedRouteEffects": false,
+      "routeEffectSemanticsValidated": false,
+      "evidenceScope": "Cached native journal index only; quest graph and native runtime tests remain pending."
+    },
+    {
+      "decisionId": "syanna-journal",
+      "optionId": "skip",
+      "questId": "quest-407",
+      "existingRules": [],
+      "status": "no-existing-predicate",
+      "matchedInCopiedSave": false,
+      "pairedOppositeOptionTest": false,
+      "nativeJournalFactsComparison": false,
+      "questGraphEvidence": null,
+      "recoveryCompletenessProven": false,
+      "journalReferences": [],
+      "nativeGuidReferencesResolvedInCachedIndex": false,
+      "requiresQuestActivationTest": false,
+      "hasDescribedRouteEffects": false,
+      "routeEffectSemanticsValidated": false,
+      "evidenceScope": "Cached native journal index only; quest graph and native runtime tests remain pending."
+    },
+    {
+      "decisionId": "syanna-story",
+      "optionId": "listen",
+      "questId": "quest-407",
+      "existingRules": [],
+      "status": "no-existing-predicate",
+      "matchedInCopiedSave": false,
+      "pairedOppositeOptionTest": false,
+      "nativeJournalFactsComparison": false,
+      "questGraphEvidence": null,
+      "recoveryCompletenessProven": false,
+      "journalReferences": [],
+      "nativeGuidReferencesResolvedInCachedIndex": false,
+      "requiresQuestActivationTest": false,
+      "hasDescribedRouteEffects": false,
+      "routeEffectSemanticsValidated": false,
+      "evidenceScope": "Cached native journal index only; quest graph and native runtime tests remain pending."
+    },
+    {
+      "decisionId": "syanna-story",
+      "optionId": "dismiss",
+      "questId": "quest-407",
+      "existingRules": [],
+      "status": "no-existing-predicate",
+      "matchedInCopiedSave": false,
+      "pairedOppositeOptionTest": false,
+      "nativeJournalFactsComparison": false,
+      "questGraphEvidence": null,
+      "recoveryCompletenessProven": false,
+      "journalReferences": [],
+      "nativeGuidReferencesResolvedInCachedIndex": false,
+      "requiresQuestActivationTest": false,
+      "hasDescribedRouteEffects": false,
+      "routeEffectSemanticsValidated": false,
+      "evidenceScope": "Cached native journal index only; quest graph and native runtime tests remain pending."
+    },
+    {
+      "decisionId": "syanna-ribbon",
+      "optionId": "gwent",
+      "questId": "quest-407",
+      "existingRules": [],
+      "status": "no-existing-predicate",
+      "matchedInCopiedSave": false,
+      "pairedOppositeOptionTest": false,
+      "nativeJournalFactsComparison": false,
+      "questGraphEvidence": null,
+      "recoveryCompletenessProven": false,
+      "journalReferences": [],
+      "nativeGuidReferencesResolvedInCachedIndex": false,
+      "requiresQuestActivationTest": false,
+      "hasDescribedRouteEffects": true,
+      "routeEffectSemanticsValidated": false,
+      "evidenceScope": "Cached native journal index only; quest graph and native runtime tests remain pending."
+    },
+    {
+      "decisionId": "syanna-ribbon",
+      "optionId": "buy",
+      "questId": "quest-407",
+      "existingRules": [],
+      "status": "no-existing-predicate",
+      "matchedInCopiedSave": false,
+      "pairedOppositeOptionTest": false,
+      "nativeJournalFactsComparison": false,
+      "questGraphEvidence": null,
+      "recoveryCompletenessProven": false,
+      "journalReferences": [],
+      "nativeGuidReferencesResolvedInCachedIndex": false,
+      "requiresQuestActivationTest": false,
+      "hasDescribedRouteEffects": true,
+      "routeEffectSemanticsValidated": false,
+      "evidenceScope": "Cached native journal index only; quest graph and native runtime tests remain pending."
+    },
+    {
+      "decisionId": "syanna-ribbon",
+      "optionId": "skip",
+      "questId": "quest-407",
+      "existingRules": [],
+      "status": "no-existing-predicate",
+      "matchedInCopiedSave": false,
+      "pairedOppositeOptionTest": false,
+      "nativeJournalFactsComparison": false,
+      "questGraphEvidence": null,
+      "recoveryCompletenessProven": false,
+      "journalReferences": [],
+      "nativeGuidReferencesResolvedInCachedIndex": false,
+      "requiresQuestActivationTest": false,
+      "hasDescribedRouteEffects": true,
+      "routeEffectSemanticsValidated": false,
+      "evidenceScope": "Cached native journal index only; quest graph and native runtime tests remain pending."
+    },
+    {
+      "decisionId": "dettlaff",
+      "optionId": "spare",
+      "questId": "quest-415",
+      "existingRules": [
+        {
+          "decisionId": "dettlaff",
+          "optionId": "spare",
+          "journalAny": [
+            "a476a9dc443ef44df92944999a9bf946"
+          ],
+          "evidence": {
+            "gameVersion": "5.00c",
+            "entries": [
+              {
+                "guid": "a476a9dc443ef44df92944999a9bf946",
+                "file": "dlc\\bob\\journal\\quests\\q704adettlaff.journal",
+                "entry": "Syanna dies, Dettlaff lives"
+              }
+            ]
+          }
+        }
+      ],
+      "status": "predicate-candidate-not-validated",
+      "matchedInCopiedSave": false,
+      "pairedOppositeOptionTest": false,
+      "nativeJournalFactsComparison": false,
+      "questGraphEvidence": null,
+      "recoveryCompletenessProven": false,
+      "journalReferences": [
+        {
+          "guid": "a476a9dc443ef44df92944999a9bf946",
+          "field": "journalAny",
+          "class": "CJournalQuestDescriptionEntry",
+          "file": "dlc\\bob\\journal\\quests\\q704adettlaff.journal",
+          "entry": "Syanna dies, Dettlaff lives",
+          "nativeIndex": 6
+        }
+      ],
+      "nativeGuidReferencesResolvedInCachedIndex": true,
+      "requiresQuestActivationTest": false,
+      "hasDescribedRouteEffects": true,
+      "routeEffectSemanticsValidated": false,
+      "evidenceScope": "Cached native journal index only; quest graph and native runtime tests remain pending."
+    },
+    {
+      "decisionId": "dettlaff",
+      "optionId": "fight",
+      "questId": "quest-415",
+      "existingRules": [
+        {
+          "decisionId": "dettlaff",
+          "optionId": "fight",
+          "journalAny": [
+            "684135194ca60b82578487a052d22612"
+          ],
+          "evidence": {
+            "gameVersion": "5.00c",
+            "entries": [
+              {
+                "guid": "684135194ca60b82578487a052d22612",
+                "file": "dlc\\bob\\journal\\quests\\q704adettlaff.journal",
+                "entry": "Syanna dies, Dettlaff dies"
+              }
+            ]
+          }
+        }
+      ],
+      "status": "predicate-candidate-not-validated",
+      "matchedInCopiedSave": false,
+      "pairedOppositeOptionTest": false,
+      "nativeJournalFactsComparison": false,
+      "questGraphEvidence": null,
+      "recoveryCompletenessProven": false,
+      "journalReferences": [
+        {
+          "guid": "684135194ca60b82578487a052d22612",
+          "field": "journalAny",
+          "class": "CJournalQuestDescriptionEntry",
+          "file": "dlc\\bob\\journal\\quests\\q704adettlaff.journal",
+          "entry": "Syanna dies, Dettlaff dies",
+          "nativeIndex": 5
+        }
+      ],
+      "nativeGuidReferencesResolvedInCachedIndex": true,
+      "requiresQuestActivationTest": false,
+      "hasDescribedRouteEffects": false,
+      "routeEffectSemanticsValidated": false,
+      "evidenceScope": "Cached native journal index only; quest graph and native runtime tests remain pending."
+    },
+    {
+      "decisionId": "fifth-victim",
+      "optionId": "investigate",
+      "questId": "quest-416",
+      "existingRules": [
+        {
+          "decisionId": "fifth-victim",
+          "optionId": "investigate",
+          "journalAll": [
+            "34821961439031e8361a0799210c21a9",
+            "83cae86747ba5399a389779e9d0543ff"
+          ],
+          "evidence": {
+            "gameVersion": "5.00c",
+            "entries": [
+              {
+                "guid": "34821961439031e8361a0799210c21a9",
+                "file": "dlc\\bob\\journal\\quests\\q705ceremony.journal",
+                "entry": "found letter"
+              },
+              {
+                "guid": "83cae86747ba5399a389779e9d0543ff",
+                "file": "dlc\\bob\\journal\\quests\\q705ceremony.journal",
+                "entry": "syanna talked"
+              }
+            ]
+          }
+        }
+      ],
+      "status": "predicate-candidate-not-validated",
+      "matchedInCopiedSave": false,
+      "pairedOppositeOptionTest": false,
+      "nativeJournalFactsComparison": false,
+      "questGraphEvidence": null,
+      "recoveryCompletenessProven": false,
+      "journalReferences": [
+        {
+          "guid": "34821961439031e8361a0799210c21a9",
+          "field": "journalAll",
+          "class": "CJournalQuestDescriptionEntry",
+          "file": "dlc\\bob\\journal\\quests\\q705ceremony.journal",
+          "entry": "found letter",
+          "nativeIndex": 5
+        },
+        {
+          "guid": "83cae86747ba5399a389779e9d0543ff",
+          "field": "journalAll",
+          "class": "CJournalQuestDescriptionEntry",
+          "file": "dlc\\bob\\journal\\quests\\q705ceremony.journal",
+          "entry": "syanna talked",
+          "nativeIndex": 6
+        }
+      ],
+      "nativeGuidReferencesResolvedInCachedIndex": true,
+      "requiresQuestActivationTest": false,
+      "hasDescribedRouteEffects": false,
+      "routeEffectSemanticsValidated": false,
+      "evidenceScope": "Cached native journal index only; quest graph and native runtime tests remain pending."
+    },
+    {
+      "decisionId": "fifth-victim",
+      "optionId": "skip",
+      "questId": "quest-416",
+      "existingRules": [],
+      "status": "no-existing-predicate",
+      "matchedInCopiedSave": false,
+      "pairedOppositeOptionTest": false,
+      "nativeJournalFactsComparison": false,
+      "questGraphEvidence": null,
+      "recoveryCompletenessProven": false,
+      "journalReferences": [],
+      "nativeGuidReferencesResolvedInCachedIndex": false,
+      "requiresQuestActivationTest": false,
+      "hasDescribedRouteEffects": true,
+      "routeEffectSemanticsValidated": false,
+      "evidenceScope": "Cached native journal index only; quest graph and native runtime tests remain pending."
+    },
+    {
+      "decisionId": "sisters",
+      "optionId": "forgive",
+      "questId": "quest-416",
+      "existingRules": [
+        {
+          "decisionId": "sisters",
+          "optionId": "forgive",
+          "journalAny": [
+            "a5e03154439999e9ef153bb33548c6a1"
+          ],
+          "evidence": {
+            "gameVersion": "5.00c",
+            "entries": [
+              {
+                "guid": "a5e03154439999e9ef153bb33548c6a1",
+                "file": "dlc\\bob\\journal\\quests\\q705ceremony.journal",
+                "entry": "henrietta lives"
+              }
+            ]
+          }
+        }
+      ],
+      "status": "predicate-candidate-not-validated",
+      "matchedInCopiedSave": false,
+      "pairedOppositeOptionTest": false,
+      "nativeJournalFactsComparison": false,
+      "questGraphEvidence": null,
+      "recoveryCompletenessProven": false,
+      "journalReferences": [
+        {
+          "guid": "a5e03154439999e9ef153bb33548c6a1",
+          "field": "journalAny",
+          "class": "CJournalQuestDescriptionEntry",
+          "file": "dlc\\bob\\journal\\quests\\q705ceremony.journal",
+          "entry": "henrietta lives",
+          "nativeIndex": 9
+        }
+      ],
+      "nativeGuidReferencesResolvedInCachedIndex": true,
+      "requiresQuestActivationTest": false,
+      "hasDescribedRouteEffects": true,
+      "routeEffectSemanticsValidated": false,
+      "evidenceScope": "Cached native journal index only; quest graph and native runtime tests remain pending."
+    },
+    {
+      "decisionId": "sisters",
+      "optionId": "blame",
+      "questId": "quest-416",
+      "existingRules": [],
+      "status": "no-existing-predicate",
+      "matchedInCopiedSave": false,
+      "pairedOppositeOptionTest": false,
+      "nativeJournalFactsComparison": false,
+      "questGraphEvidence": null,
+      "recoveryCompletenessProven": false,
+      "journalReferences": [],
+      "nativeGuidReferencesResolvedInCachedIndex": false,
+      "requiresQuestActivationTest": false,
+      "hasDescribedRouteEffects": false,
+      "routeEffectSemanticsValidated": false,
+      "evidenceScope": "Cached native journal index only; quest graph and native runtime tests remain pending."
+    },
+    {
+      "decisionId": "vivienne-secret",
+      "optionId": "tell",
+      "questId": "quest-335",
+      "existingRules": [],
+      "status": "no-existing-predicate",
+      "matchedInCopiedSave": false,
+      "pairedOppositeOptionTest": false,
+      "nativeJournalFactsComparison": false,
+      "questGraphEvidence": null,
+      "recoveryCompletenessProven": false,
+      "journalReferences": [],
+      "nativeGuidReferencesResolvedInCachedIndex": false,
+      "requiresQuestActivationTest": false,
+      "hasDescribedRouteEffects": false,
+      "routeEffectSemanticsValidated": false,
+      "evidenceScope": "Cached native journal index only; quest graph and native runtime tests remain pending."
+    },
+    {
+      "decisionId": "vivienne-secret",
+      "optionId": "keep",
+      "questId": "quest-335",
+      "existingRules": [],
+      "status": "no-existing-predicate",
+      "matchedInCopiedSave": false,
+      "pairedOppositeOptionTest": false,
+      "nativeJournalFactsComparison": false,
+      "questGraphEvidence": null,
+      "recoveryCompletenessProven": false,
+      "journalReferences": [],
+      "nativeGuidReferencesResolvedInCachedIndex": false,
+      "requiresQuestActivationTest": false,
+      "hasDescribedRouteEffects": false,
+      "routeEffectSemanticsValidated": false,
+      "evidenceScope": "Cached native journal index only; quest graph and native runtime tests remain pending."
+    },
+    {
+      "decisionId": "vivienne-cure",
+      "optionId": "transfer",
+      "questId": "quest-335",
+      "existingRules": [
+        {
+          "decisionId": "vivienne-cure",
+          "optionId": "transfer",
+          "journalAny": [
+            "15c3555f4c823924bc537b84a820a6aa",
+            "13f609574ea94cde1e9be682da0d9503"
+          ]
+        }
+      ],
+      "status": "predicate-candidate-not-validated",
+      "matchedInCopiedSave": false,
+      "pairedOppositeOptionTest": false,
+      "nativeJournalFactsComparison": false,
+      "questGraphEvidence": null,
+      "recoveryCompletenessProven": false,
+      "journalReferences": [
+        {
+          "guid": "15c3555f4c823924bc537b84a820a6aa",
+          "field": "journalAny",
+          "class": "CJournalQuestDescriptionEntry",
+          "file": "dlc\\bob\\journal\\quests\\sq701tournament.journal",
+          "entry": "Mirror",
+          "nativeIndex": 148
+        },
+        {
+          "guid": "13f609574ea94cde1e9be682da0d9503",
+          "field": "journalAny",
+          "class": "CJournalQuestDescriptionEntry",
+          "file": "dlc\\bob\\journal\\quests\\sq701tournament.journal",
+          "entry": "Mirror Epilogue",
+          "nativeIndex": 150
+        }
+      ],
+      "nativeGuidReferencesResolvedInCachedIndex": true,
+      "requiresQuestActivationTest": false,
+      "hasDescribedRouteEffects": true,
+      "routeEffectSemanticsValidated": false,
+      "evidenceScope": "Cached native journal index only; quest graph and native runtime tests remain pending."
+    },
+    {
+      "decisionId": "vivienne-cure",
+      "optionId": "egg",
+      "questId": "quest-335",
+      "existingRules": [
+        {
+          "decisionId": "vivienne-cure",
+          "optionId": "egg",
+          "journalAny": [
+            "e7a15f544029248bceddc6b009cace78"
+          ]
+        }
+      ],
+      "status": "predicate-candidate-not-validated",
+      "matchedInCopiedSave": false,
+      "pairedOppositeOptionTest": false,
+      "nativeJournalFactsComparison": false,
+      "questGraphEvidence": null,
+      "recoveryCompletenessProven": false,
+      "journalReferences": [
+        {
+          "guid": "e7a15f544029248bceddc6b009cace78",
+          "field": "journalAny",
+          "class": "CJournalQuestDescriptionEntry",
+          "file": "dlc\\bob\\journal\\quests\\sq701tournament.journal",
+          "entry": "Egg",
+          "nativeIndex": 149
+        }
+      ],
+      "nativeGuidReferencesResolvedInCachedIndex": true,
+      "requiresQuestActivationTest": false,
+      "hasDescribedRouteEffects": true,
+      "routeEffectSemanticsValidated": false,
+      "evidenceScope": "Cached native journal index only; quest graph and native runtime tests remain pending."
+    },
+    {
+      "decisionId": "reginald-stones",
+      "optionId": "return",
+      "questId": "quest-340",
+      "existingRules": [],
+      "status": "no-existing-predicate",
+      "matchedInCopiedSave": false,
+      "pairedOppositeOptionTest": false,
+      "nativeJournalFactsComparison": false,
+      "questGraphEvidence": null,
+      "recoveryCompletenessProven": false,
+      "journalReferences": [],
+      "nativeGuidReferencesResolvedInCachedIndex": false,
+      "requiresQuestActivationTest": false,
+      "hasDescribedRouteEffects": true,
+      "routeEffectSemanticsValidated": false,
+      "evidenceScope": "Cached native journal index only; quest graph and native runtime tests remain pending."
+    },
+    {
+      "decisionId": "reginald-stones",
+      "optionId": "borrow",
+      "questId": "quest-340",
+      "existingRules": [
+        {
+          "decisionId": "reginald-stones",
+          "optionId": "borrow",
+          "journalAny": [
+            "47ab3c7e4cd9152395710993e81f5356"
+          ]
+        }
+      ],
+      "status": "predicate-candidate-not-validated",
+      "matchedInCopiedSave": false,
+      "pairedOppositeOptionTest": false,
+      "nativeJournalFactsComparison": false,
+      "questGraphEvidence": null,
+      "recoveryCompletenessProven": false,
+      "journalReferences": [
+        {
+          "guid": "47ab3c7e4cd9152395710993e81f5356",
+          "field": "journalAny",
+          "class": "CJournalQuestObjective",
+          "file": "dlc\\bob\\journal\\quests\\mq7015souvenir.journal",
+          "entry": "Wait for 1 day",
+          "nativeIndex": 37
+        }
+      ],
+      "nativeGuidReferencesResolvedInCachedIndex": true,
+      "requiresQuestActivationTest": true,
+      "hasDescribedRouteEffects": true,
+      "routeEffectSemanticsValidated": false,
+      "evidenceScope": "Cached native journal index only; quest graph and native runtime tests remain pending."
+    },
+    {
+      "decisionId": "reginald-stones",
+      "optionId": "keep",
+      "questId": "quest-340",
+      "existingRules": [
+        {
+          "decisionId": "reginald-stones",
+          "optionId": "keep",
+          "journalAny": [
+            "2d67c65a480f2d434cbc89b279d62b10"
+          ]
+        }
+      ],
+      "status": "predicate-candidate-not-validated",
+      "matchedInCopiedSave": false,
+      "pairedOppositeOptionTest": false,
+      "nativeJournalFactsComparison": false,
+      "questGraphEvidence": null,
+      "recoveryCompletenessProven": false,
+      "journalReferences": [
+        {
+          "guid": "2d67c65a480f2d434cbc89b279d62b10",
+          "field": "journalAny",
+          "class": "CJournalQuestObjective",
+          "file": "dlc\\bob\\journal\\quests\\mq7015souvenir.journal",
+          "entry": "Wait 7 days untill Monsieur Hugues has the rest of your reward",
+          "nativeIndex": 42
+        }
+      ],
+      "nativeGuidReferencesResolvedInCachedIndex": true,
+      "requiresQuestActivationTest": true,
+      "hasDescribedRouteEffects": true,
+      "routeEffectSemanticsValidated": false,
+      "evidenceScope": "Cached native journal index only; quest graph and native runtime tests remain pending."
+    },
+    {
+      "decisionId": "silver-basilisk",
+      "optionId": "spare",
+      "questId": "quest-401",
+      "existingRules": [
+        {
+          "decisionId": "silver-basilisk",
+          "optionId": "spare",
+          "journalAny": [
+            "653350484123c21fa377bcb5a096f692"
+          ],
+          "evidence": {
+            "gameVersion": "5.00c",
+            "entries": [
+              {
+                "guid": "653350484123c21fa377bcb5a096f692",
+                "file": "dlc\\bob\\journal\\quests\\mq7018lastone.journal",
+                "entry": "Count's Side"
+              }
+            ]
+          }
+        }
+      ],
+      "status": "predicate-candidate-not-validated",
+      "matchedInCopiedSave": false,
+      "pairedOppositeOptionTest": false,
+      "nativeJournalFactsComparison": false,
+      "questGraphEvidence": null,
+      "recoveryCompletenessProven": false,
+      "journalReferences": [
+        {
+          "guid": "653350484123c21fa377bcb5a096f692",
+          "field": "journalAny",
+          "class": "CJournalQuestDescriptionEntry",
+          "file": "dlc\\bob\\journal\\quests\\mq7018lastone.journal",
+          "entry": "Count's Side",
+          "nativeIndex": 6
+        }
+      ],
+      "nativeGuidReferencesResolvedInCachedIndex": true,
+      "requiresQuestActivationTest": false,
+      "hasDescribedRouteEffects": false,
+      "routeEffectSemanticsValidated": false,
+      "evidenceScope": "Cached native journal index only; quest graph and native runtime tests remain pending."
+    },
+    {
+      "decisionId": "silver-basilisk",
+      "optionId": "kill",
+      "questId": "quest-401",
+      "existingRules": [
+        {
+          "decisionId": "silver-basilisk",
+          "optionId": "kill",
+          "journalAny": [
+            "2585ab5e4403b8a2399998897234dc19"
+          ],
+          "evidence": {
+            "gameVersion": "5.00c",
+            "entries": [
+              {
+                "guid": "2585ab5e4403b8a2399998897234dc19",
+                "file": "dlc\\bob\\journal\\quests\\mq7018lastone.journal",
+                "entry": "Hunter's side"
+              }
+            ]
+          }
+        }
+      ],
+      "status": "predicate-candidate-not-validated",
+      "matchedInCopiedSave": false,
+      "pairedOppositeOptionTest": false,
+      "nativeJournalFactsComparison": false,
+      "questGraphEvidence": null,
+      "recoveryCompletenessProven": false,
+      "journalReferences": [
+        {
+          "guid": "2585ab5e4403b8a2399998897234dc19",
+          "field": "journalAny",
+          "class": "CJournalQuestDescriptionEntry",
+          "file": "dlc\\bob\\journal\\quests\\mq7018lastone.journal",
+          "entry": "Hunter's side",
+          "nativeIndex": 7
+        }
+      ],
+      "nativeGuidReferencesResolvedInCachedIndex": true,
+      "requiresQuestActivationTest": false,
+      "hasDescribedRouteEffects": false,
+      "routeEffectSemanticsValidated": false,
+      "evidenceScope": "Cached native journal index only; quest graph and native runtime tests remain pending."
+    }
+  ],
+  "structuralAuditReport": "docs/reviews/feasibility-evidence/planner-structural-audit.json",
+  "structuralAuditAtUtc": "2026-10-06T11:59:05.397355+00:00"
+}

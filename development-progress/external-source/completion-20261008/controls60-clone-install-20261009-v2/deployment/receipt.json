@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "id": "a8aabc80ed0946cea8c41d447ac68af4",
+  "scope": "verification-clone-only",
+  "cloneRoot": "C:/WitcherMod/verification/desktop-runner-v1/project/traveler_automation",
+  "notAfterUtc": "2026-10-09T22:00:00+00:00",
+  "startedUtc": "2026-10-09T17:31:20.994225+00:00",
+  "phase": "complete",
+  "complete": true,
+  "outcomeUncertain": false,
+  "editorAbsentVerified": true,
+  "files": [
+    {
+      "source": "/tmp/witcher-audit/native-storage-controls60-20261009-v2/source/planner_checkpoint_library.ws",
+      "path": "workspace/scripts/local/witcherplanner/planner_checkpoint_library.ws",
+      "sourceSHA256": "73a01a03218a75f5c2cc37f8cd4c27544a4805849e44151cff117d23b90bb123",
+      "expectedBeforeSHA256": "a526ac417a8e7cd9c2f7de089fb08676d63b72c02cffbfbd0c044c9825f83baf",
+      "expectNew": false,
+      "utf8BOM": true,
+      "installedSHA256": "73a01a03218a75f5c2cc37f8cd4c27544a4805849e44151cff117d23b90bb123",
+      "destination": "C:/WitcherMod/verification/desktop-runner-v1/project/traveler_automation/workspace/scripts/local/witcherplanner/planner_checkpoint_library.ws",
+      "beforeSHA256": "a526ac417a8e7cd9c2f7de089fb08676d63b72c02cffbfbd0c044c9825f83baf",
+      "temporary": "C:/WitcherMod/verification/desktop-runner-v1/project/traveler_automation/workspace/scripts/local/witcherplanner/planner_checkpoint_library.ws.traveler-deploy-a8aabc80ed0946cea8c41d447ac68af4.tmp",
+      "backup": "/mnt/data/user/agent-state/the-traveler/completion-20261008/controls60-clone-install-20261009-v2/deployment/00-94fb42a2aef09c33.before",
+      "state": "verified",
+      "payloadBytes": 44844,
+      "beforeBytes": 44732
+    },
+    {
+      "source": "/tmp/witcher-audit/native-storage-controls60-20261009-v2/source/traveler_registry_status.ws",
+      "path": "workspace/scripts/local/travelerprobes/traveler_registry_status.ws",
+      "sourceSHA256": "1181a50f6842573b7a90158f08426b3e84e2e3986a8217d1ade28f865e0e5919",
+      "expectedBeforeSHA256": "28f2d308b4d3b99348ba2333503b6f4152fe0a4029808881bcfc9d16346143de",
+      "expectNew": false,
+      "utf8BOM": true,
+      "installedSHA256": "1181a50f6842573b7a90158f08426b3e84e2e3986a8217d1ade28f865e0e5919",
+      "destination": "C:/WitcherMod/verification/desktop-runner-v1/project/traveler_automation/workspace/scripts/local/travelerprobes/traveler_registry_status.ws",
+      "beforeSHA256": "28f2d308b4d3b99348ba2333503b6f4152fe0a4029808881bcfc9d16346143de",
+      "temporary": "C:/WitcherMod/verification/desktop-runner-v1/project/traveler_automation/workspace/scripts/local/travelerprobes/traveler_registry_status.ws.traveler-deploy-a8aabc80ed0946cea8c41d447ac68af4.tmp",
+      "backup": "/mnt/data/user/agent-state/the-traveler/completion-20261008/controls60-clone-install-20261009-v2/deployment/01-a4cdb7be78485578.before",
+      "state": "verified",
+      "payloadBytes": 17848,
+      "beforeBytes": 11948
+    }
+  ],
+  "finishedUtc": "2026-10-09T17:31:33.502124+00:00"
+}

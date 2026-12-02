@@ -1,0 +1,101 @@
+{
+  "format": "witcher-traversable-routing-research-v1",
+  "atUtc": "2026-10-06T12:23:04.922853+00:00",
+  "officialSource": {
+    "url": "https://cdprojektred.atlassian.net/wiki/spaces/W3REDkit/pages/16351233",
+    "title": "HOW-TO: Generate Navigation Data (Navmesh)",
+    "version": 2,
+    "updatedAt": "2024-04-26T13:59:20.066Z"
+  },
+  "observations": [
+    "Official tutorial explains NPC navigation meshes and collision-aware pathfinding.",
+    "Navigation instances can encode boundaries that allow entry but not exit. Connectivity cannot be assumed bidirectional.",
+    "Ground, platforms and stairs may need separate navigation instances; the displayed debug mesh is not the whole world.",
+    "Current installed query declaration takes an origin actor and actor list; returns async result, closest distance and entity. It exposes no waypoint list or arbitrary vector-target request in this declaration."
+  ],
+  "designConsequences": [
+    "Use directed transport edges where required, with world/instance/height context.",
+    "NPC navmesh data does not prove all movement Geralt can perform, including swimming, jumping and riding.",
+    "Keep general stop links separate from verified traversable paths; do not imply geometry is traversable from map XY alone.",
+    "Prefer supported native path query once proven; otherwise evaluate exported authored/navigation graph as a declared implementation alternative, not a silently equivalent API.",
+    "A pending/invalidated query is not a failed/unreachable route; retain explicit uncertainty and invalidate stale results after load.",
+    "Do not reuse the player combat query instance or create dummy world actors solely to make map pins queryable. Native query ownership and safe async lifecycle need proof.",
+    "NavigationLineTest validates a line segment; it is not an arbitrary-route solver."
+  ],
+  "notProven": [
+    "Arbitrary Geralt ground path query callable from WitcherScript.",
+    "Complete navigation export format/data access and changes across quest/world states.",
+    "Door, boat, horse and dynamic obstacle cost/reachability across whole world."
+  ],
+  "nativeRuntimeTested": false,
+  "gameFilesChanged": false,
+  "installedSourceEvidence": [
+    {
+      "file": "scripts/game/movement/navigationReachabilityQueryInterface.ws",
+      "sha256": "76053a0a6fc3282ed6582f22547729795b6dee2364a82699bdcf0e36701c326a",
+      "symbols": [
+        {
+          "symbol": "GetLastOutput",
+          "lines": [
+            10
+          ]
+        },
+        {
+          "symbol": "GetOutputClosestDistance",
+          "lines": [
+            12
+          ]
+        },
+        {
+          "symbol": "TestActorsList",
+          "lines": [
+            16
+          ]
+        }
+      ]
+    },
+    {
+      "file": "scripts/engine/world.ws",
+      "sha256": "543a33b221ede62447c90d2db2a6e818dc56f7b83d3b3c77fd1d2340f9fc133c",
+      "symbols": [
+        {
+          "symbol": "NavigationLineTest",
+          "lines": [
+            43
+          ]
+        },
+        {
+          "symbol": "NavigationFindSafeSpot",
+          "lines": [
+            70
+          ]
+        },
+        {
+          "symbol": "NavigationComputeZ",
+          "lines": [
+            74
+          ]
+        }
+      ]
+    },
+    {
+      "file": "scripts/game/player/r4Player.ws",
+      "sha256": "1c5b4a33875d68f03a07e6b35a031345f68c334794ac798ab4284a99ca40c15a",
+      "symbols": [
+        {
+          "symbol": "navQuery.TestActorsList",
+          "lines": [
+            6456
+          ]
+        },
+        {
+          "symbol": "navQuery.GetOutputClosestDistance",
+          "lines": [
+            6435,
+            6470
+          ]
+        }
+      ]
+    }
+  ]
+}

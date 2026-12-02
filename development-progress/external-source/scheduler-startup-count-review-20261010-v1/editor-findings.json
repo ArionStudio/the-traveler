@@ -1,0 +1,210 @@
+{
+  "scope": "Read-only Linux static binary analysis correlated with root-owned native captures; no binary/config/affinity/process changes.",
+  "inputs": [
+    {
+      "path": "/mnt/data/user/agent-state/the-traveler/windows-resume-20261010/editor.exe",
+      "bytes": 198202320,
+      "sha256": "422cebbcefde36375908cdd78d097a4672ef26f28494b2f1dc09b66b7a72aa46"
+    },
+    {
+      "path": "/mnt/data/user/agent-state/the-traveler/windows-resume-20261010/editor.download.json",
+      "bytes": 235,
+      "sha256": "8822e31d676fb4a989d0b8f794cce16fc66b1215cc880a7e5ed6b3edd43c14c2"
+    },
+    {
+      "path": "/mnt/data/user/agent-state/the-traveler/windows-resume-20261010/editor-load-hang-sample-v2/result.json",
+      "bytes": 109933,
+      "sha256": "fd7b2ca69aac09c36cb07b4060bcac2d8bfdf90cc793f1f8b00ac28ffe0cde29"
+    },
+    {
+      "path": "/mnt/data/user/agent-state/the-traveler/windows-resume-20261010/editor-gpu-lines.txt",
+      "bytes": 2161,
+      "sha256": "353111aead4c2a945e4a5a323d1e4443bf9c5c3e0a6523def96e2e30aee20f10"
+    }
+  ],
+  "mainThread": {
+    "classification": "CTaskScheduler::Flush waiting for all fence tasks to complete",
+    "functionRVA": "0x3b76090",
+    "sampledRVA": "0x3b76226",
+    "workerFenceRVA": "0x3b76a80",
+    "samples": [
+      {
+        "sample": 0,
+        "nativeUtc": "2026-10-10T13:04:15.8530102Z",
+        "threadId": 5748,
+        "rip": "00007FF69A3E6226",
+        "rsp": "000000386B7FCD00",
+        "expected": 16,
+        "started": 15,
+        "completed": 0,
+        "stackOffsets": {
+          "expected": "0xb0",
+          "completed": "0x120",
+          "started": "0x128"
+        }
+      },
+      {
+        "sample": 1,
+        "nativeUtc": "2026-10-10T13:04:19.0341930Z",
+        "threadId": 5748,
+        "rip": "00007FF69A3E6226",
+        "rsp": "000000386B7FCD00",
+        "expected": 16,
+        "started": 15,
+        "completed": 0,
+        "stackOffsets": {
+          "expected": "0xb0",
+          "completed": "0x120",
+          "started": "0x128"
+        }
+      }
+    ],
+    "interpretation": "15 of 16 fence tasks have entered the first counter barrier; the worker code increments completed only after started reaches 16. Which worker has not arrived and why remains unproved."
+  },
+  "stackDerivation": {
+    "method": "From Flush prologue and dynamic allocation for N=16, RBP=sampled RSP+0xb0. Expected at RBP, completed at RBP+0x70, started at RBP+0x78. Integer registers were not captured; this is static stack-layout inference corroborated by both stack captures.",
+    "notAnUnwoundBacktrace": true
+  },
+  "workerIdentityReadRecipe": {
+    "taskManagerGlobalRVA": "0xbf3d090",
+    "schedulerPointerOffset": "0x8",
+    "workerArrayPointerOffset": "0xbb8a8",
+    "countOffset": "0xbb8b0",
+    "countBound": 16,
+    "workerObjectBytes": 88,
+    "expectedWorkerVtableRVA": "0x6ef3ca8",
+    "nameOffset": "0x20",
+    "nameMaxBytes": 32,
+    "nativeHandleOffset": "0x18",
+    "schedulerOwnerOffset": "0x40",
+    "zeroBasedIndexOffset": "0x50",
+    "handleCaution": "Handle is in target process handle table, not usable directly by reader; identity capture must remain read-only and exactly process-bound."
+  },
+  "startupCount": {
+    "defaultFunctionRVA": "0x17bf420",
+    "formula": "min(16,max(2,logicalProcessorCount-3))",
+    "supportedSwitch": "-forcedeterminism",
+    "initializerRVA": "0x2c17b50",
+    "switchWriteRVA": "0x2c17c3c",
+    "forcedValue": 1,
+    "taskmanagerInitRVA": "0x3b0c860",
+    "schedulerCreateRVA": "0x3b75b10",
+    "workerConstructionRVA": "0x3b76530",
+    "currentLiveN": 16,
+    "runtimeCureVerified": false,
+    "limit": "WCC previously still hung with this flag; a scoped editor restart using it would be diagnostic only. No extra arbitrary worker-count option found in bounded trace."
+  },
+  "gpuEvidence": {
+    "softwareRendererSelected": true,
+    "mainRIPisGPUFence": false,
+    "causalRelationshipToMissingWorker": "unresolved; actual WARP use does not by itself identify the missing scheduler worker"
+  },
+  "nextDiscriminatingObservation": "Read exact scheduler worker identities then bounded thread contexts, or all current contexts with names to locate fence tasks and the outsider; retain suspend/resume and process identity safeguards.",
+  "artifacts": [
+    {
+      "path": "/mnt/data/user/agent-state/the-traveler/scheduler-startup-count-review-20261010-v1/editor-commandline.asm",
+      "bytes": 5222,
+      "sha256": "3048373951eca0385d6d23649cb26862ef046b919a1eba22e9f779a86fb30764"
+    },
+    {
+      "path": "/mnt/data/user/agent-state/the-traveler/scheduler-startup-count-review-20261010-v1/editor-default-count.asm",
+      "bytes": 3798,
+      "sha256": "f1d8610d8d9a4940b25aca0f111d9f01a3280ddd37cb2ef6ff97718da6077a17"
+    },
+    {
+      "path": "/mnt/data/user/agent-state/the-traveler/scheduler-startup-count-review-20261010-v1/editor-determinism-0x296beb8.asm",
+      "bytes": 3037,
+      "sha256": "25b728fbe9ff09b3bee46217ae47fe82f38fefc033353f16dcd533be62a9603e"
+    },
+    {
+      "path": "/mnt/data/user/agent-state/the-traveler/scheduler-startup-count-review-20261010-v1/editor-determinism-0x2c15bf6.asm",
+      "bytes": 2784,
+      "sha256": "d44a0b53e5dbd4028ef5a2bc7c89226928492aecdee41e0f31f4ceed64e65d2d"
+    },
+    {
+      "path": "/mnt/data/user/agent-state/the-traveler/scheduler-startup-count-review-20261010-v1/editor-determinism-0x2c17c23.asm",
+      "bytes": 2911,
+      "sha256": "da6d21a631be4a815b7f9374a46fed4d05376414c6b7d8c40dccda91d29fbfec"
+    },
+    {
+      "path": "/mnt/data/user/agent-state/the-traveler/scheduler-startup-count-review-20261010-v1/editor-engine-init-b.asm",
+      "bytes": 6491,
+      "sha256": "b8df50eec729ef430bb56ed819b08a340f0f21faea74a67c4f06fe2d564e21b6"
+    },
+    {
+      "path": "/mnt/data/user/agent-state/the-traveler/scheduler-startup-count-review-20261010-v1/editor-fence-worker-exact.asm",
+      "bytes": 748,
+      "sha256": "ac117ee4154440897430c1b75117b92de825261359c269a898cc79e84c8eb352"
+    },
+    {
+      "path": "/mnt/data/user/agent-state/the-traveler/scheduler-startup-count-review-20261010-v1/editor-fence-worker.asm",
+      "bytes": 5390,
+      "sha256": "6370c9960758d55621c40caa25fb9310b739d5984c53f8368edf94518fb67203"
+    },
+    {
+      "path": "/mnt/data/user/agent-state/the-traveler/scheduler-startup-count-review-20261010-v1/editor-flush-caller.asm",
+      "bytes": 1463,
+      "sha256": "fad2a7d56fecc17cf56097c8d1db6065242a8306810bb5d11e233d6078911918"
+    },
+    {
+      "path": "/mnt/data/user/agent-state/the-traveler/scheduler-startup-count-review-20261010-v1/editor-main-live-spin.asm",
+      "bytes": 9366,
+      "sha256": "9c48fc96141eb2929f51cbfc0e11321a8e27e552e6cc03d2a35bd39c1cc89dd6"
+    },
+    {
+      "path": "/mnt/data/user/agent-state/the-traveler/scheduler-startup-count-review-20261010-v1/editor-scheduler-create-workers.asm",
+      "bytes": 2231,
+      "sha256": "4beada3cb85c56ebc28da742c0bdea735c3318080a310185097f817771c80b98"
+    },
+    {
+      "path": "/mnt/data/user/agent-state/the-traveler/scheduler-startup-count-review-20261010-v1/editor-scheduler-workers-inner.asm",
+      "bytes": 18045,
+      "sha256": "7302a57e413b0d0daaf8935379733ca24350d32ee7d31a7dda5c9c5902e061f6"
+    },
+    {
+      "path": "/mnt/data/user/agent-state/the-traveler/scheduler-startup-count-review-20261010-v1/editor-taskmanager-constructor.asm",
+      "bytes": 491,
+      "sha256": "f14b3ae08d5325151cfedac5d00a9d262bbc6b3bfce956da27f7be87a4eeaab2"
+    },
+    {
+      "path": "/mnt/data/user/agent-state/the-traveler/scheduler-startup-count-review-20261010-v1/editor-taskmanager-init.asm",
+      "bytes": 1880,
+      "sha256": "de05f5a57dec94b439f7236f6d0d9280e73addf619a30b12d4b0b20f07ed2707"
+    },
+    {
+      "path": "/mnt/data/user/agent-state/the-traveler/scheduler-startup-count-review-20261010-v1/editor-thread-base.asm",
+      "bytes": 3417,
+      "sha256": "1798b22dfd85eed75af4bddee9adc14c7b678c3c2d54ce927b43ed9c7544fcf0"
+    },
+    {
+      "path": "/mnt/data/user/agent-state/the-traveler/scheduler-startup-count-review-20261010-v1/editor-thread-native-start.asm",
+      "bytes": 5297,
+      "sha256": "7670f4bc458c086896b38d12a0689f03fcdebcb9d9330d5234fded8d2a280842"
+    },
+    {
+      "path": "/mnt/data/user/agent-state/the-traveler/scheduler-startup-count-review-20261010-v1/editor-thread-start.asm",
+      "bytes": 2341,
+      "sha256": "605be651580c53f49dc4d525e5bb92013462bc4cc3b65b7895cd3e0b40e7c9c8"
+    },
+    {
+      "path": "/mnt/data/user/agent-state/the-traveler/scheduler-startup-count-review-20261010-v1/editor-thread-thunk.asm",
+      "bytes": 3318,
+      "sha256": "aeae549decad578119dbbedc4dc18d27946946d1362b0f49aa653011b3ab33b4"
+    },
+    {
+      "path": "/mnt/data/user/agent-state/the-traveler/scheduler-startup-count-review-20261010-v1/editor-worker-ctor-base.asm",
+      "bytes": 3079,
+      "sha256": "5f733238dec93584d6a8b2da699f0a09c6a2c785c2282469e7d81da9f7a6f1bc"
+    },
+    {
+      "path": "/mnt/data/user/agent-state/the-traveler/scheduler-startup-count-review-20261010-v1/editor-worker-object.asm",
+      "bytes": 1874,
+      "sha256": "c5b34592bed92f6e73119aea7c95be028206044799b15a214aa5a5aab0b0181e"
+    },
+    {
+      "path": "/mnt/data/user/agent-state/the-traveler/scheduler-startup-count-review-20261010-v1/editor-worker-run.asm",
+      "bytes": 11883,
+      "sha256": "69a8f93acd401a3ab9189564f6930897115b1dc66cf3f180b2eeb9507957856c"
+    }
+  ]
+}

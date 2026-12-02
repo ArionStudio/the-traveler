@@ -1,0 +1,142 @@
+{
+  "schemaVersion": 1,
+  "diagnosticOnly": true,
+  "productionEligible": false,
+  "officialImportSucceeded": false,
+  "cloneRoot": "C:/WitcherMod/verification/desktop-runner-v1/project/traveler_automation",
+  "purpose": "Reversible isolated native66v5+Map66 diagnostic with unchanged Menu61",
+  "forensicReportSHA256": "9bce1923e0ba9cacbe64a7582e6bbb5d24647c5396cd2ca210cdc2f5d75b076e",
+  "timeoutReceiptSHA256": "fdf1bfde7c3d3652514c01c35a90d831498f62c87d68ce5691e570ae77e0f97b",
+  "timeoutReceiptStatus": "timeout-owned-process-stopped",
+  "timeoutReceiptExitCode": -1,
+  "files": [
+    {
+      "path": "workspace/scripts/local/witcherplanner/planner_branch_plans.ws",
+      "source": "/mnt/data/user/agent-state/the-traveler/windows-resume-20261010/native66-v5/source/planner_branch_plans.ws",
+      "sourceSHA256": "8a51285c904eb7c9b0f675a6787021acecd4eb79e7894f42519c46fbf0cb24ee",
+      "utf8BOM": true,
+      "expectNew": false,
+      "expectedBeforeSHA256": "5a8beda62117193f8ee2080978d4829b1df0e432ad511c9c0ab3044c12bda39a"
+    },
+    {
+      "path": "workspace/scripts/local/witcherplanner/planner_checkpoint_state.ws",
+      "source": "/mnt/data/user/agent-state/the-traveler/windows-resume-20261010/native66-v5/source/planner_checkpoint_state.ws",
+      "sourceSHA256": "620c6912854a18b553908a47b63c011f66cf1e22acc564320fd3b1c0b10fb353",
+      "utf8BOM": true,
+      "expectNew": false,
+      "expectedBeforeSHA256": "4244a4fa4f1100ca6d48ded538f16a92065f8b3d2b4be6ec165306dae6043ad9"
+    },
+    {
+      "path": "workspace/scripts/local/witcherplanner/planner_choice_intents.ws",
+      "source": "/mnt/data/user/agent-state/the-traveler/windows-resume-20261010/native66-v5/source/planner_choice_intents.ws",
+      "sourceSHA256": "6243c5000004ca818fd7671d31b579221b5e7a31422e6ed3d61245be3ef93db6",
+      "utf8BOM": true,
+      "expectNew": true,
+      "expectedBeforeSHA256": null
+    },
+    {
+      "path": "workspace/scripts/local/witcherplanner/planner_decision_diagnostic.ws",
+      "source": "/mnt/data/user/agent-state/the-traveler/windows-resume-20261010/native66-v5/source/planner_decision_diagnostic.ws",
+      "sourceSHA256": "c67df20a53bf8a48920a448f75ad67e4610cc0a2a6b2078175fcb14a02c53a24",
+      "utf8BOM": true,
+      "expectNew": true,
+      "expectedBeforeSHA256": null
+    },
+    {
+      "path": "workspace/scripts/local/witcherplanner/planner_journal_acquisition.ws",
+      "source": "/mnt/data/user/agent-state/the-traveler/windows-resume-20261010/native66-v5/source/planner_journal_acquisition.ws",
+      "sourceSHA256": "951a064353fdafe0453f56e54f51c54680aa8a8017e7015232b6c6b68125bdbb",
+      "utf8BOM": true,
+      "expectNew": true,
+      "expectedBeforeSHA256": null
+    },
+    {
+      "path": "workspace/scripts/local/witcherplanner/planner_journal_catalogue.ws",
+      "source": "/mnt/data/user/agent-state/the-traveler/windows-resume-20261010/native66-v5/source/planner_journal_catalogue.ws",
+      "sourceSHA256": "1897b686be2fbadb9623e0d0dac0f754706c37a501dd657ffaf42f2d92b7b1ce",
+      "utf8BOM": true,
+      "expectNew": false,
+      "expectedBeforeSHA256": "53b23bf3449f9d055bf27a981298735ca58bbd06896fb15500d44b7b6bf40f0f"
+    },
+    {
+      "path": "workspace/scripts/local/witcherplanner/planner_objective_details.ws",
+      "source": "/mnt/data/user/agent-state/the-traveler/windows-resume-20261010/native66-v5/source/planner_objective_details.ws",
+      "sourceSHA256": "a5b7fedc3d8caae6357df62e2f926c6d59abef014c39a183d8a996f0226dba49",
+      "utf8BOM": true,
+      "expectNew": false,
+      "expectedBeforeSHA256": "3dc8bfa6b43ccab9cacd4b0451ddfa1c536d22e5d5599bc72c82aa62821ef8c5"
+    },
+    {
+      "path": "workspace/scripts/local/witcherplanner/planner_onboarding.ws",
+      "source": "/mnt/data/user/agent-state/the-traveler/windows-resume-20261010/native66-v5/source/planner_onboarding.ws",
+      "sourceSHA256": "7cd4325c6a0ebf97ab4c6842a6afe020d6eb66e9224d6e2cb39826fbe2d8a4bf",
+      "utf8BOM": true,
+      "expectNew": true,
+      "expectedBeforeSHA256": null
+    },
+    {
+      "path": "workspace/scripts/local/witcherplanner/planner_route_policy.ws",
+      "source": "/mnt/data/user/agent-state/the-traveler/windows-resume-20261010/native66-v5/source/planner_route_policy.ws",
+      "sourceSHA256": "b84bf92f1e443dbd0c00d340beba3c5ebf1c1a807d35ddb9b0237eb6e48ee7d3",
+      "utf8BOM": true,
+      "expectNew": false,
+      "expectedBeforeSHA256": "6ee38a741777279b3c9ee95b63842846d4b30ea25d177322562442eb0b72de63"
+    },
+    {
+      "path": "workspace/scripts/local/witcherplanner/planner_run_preferences_bridge.ws",
+      "source": "/mnt/data/user/agent-state/the-traveler/windows-resume-20261010/native66-v5/source/planner_run_preferences_bridge.ws",
+      "sourceSHA256": "d8da3eebd8b69e675c41ed5fdd52e5bf546bc2e33625bce4e1c8cf2f283485c6",
+      "utf8BOM": true,
+      "expectNew": false,
+      "expectedBeforeSHA256": "6816046e4f51b79a25e8df08d176887e6f27806fd609fa515b37aa966f3dcc13"
+    },
+    {
+      "path": "workspace/scripts/local/witcherplanner/planner_settings_presets.ws",
+      "source": "/mnt/data/user/agent-state/the-traveler/windows-resume-20261010/native66-v5/source/planner_settings_presets.ws",
+      "sourceSHA256": "40ee031a54d811478d8f012247c54aa341cbf5a203d7aac83875411200575f49",
+      "utf8BOM": true,
+      "expectNew": false,
+      "expectedBeforeSHA256": "35ddd96dc710d0a3f52cb4f56217b92b725d7f1fc396846538601853f0464459"
+    },
+    {
+      "path": "workspace/scripts/local/witcherplanner/planner_source_citation.ws",
+      "source": "/mnt/data/user/agent-state/the-traveler/windows-resume-20261010/native66-v5/source/planner_source_citation.ws",
+      "sourceSHA256": "f8acc10fb8cd2f06039fd9037f366d734d54aabf0f87506958eddb0e78ff681d",
+      "utf8BOM": true,
+      "expectNew": true,
+      "expectedBeforeSHA256": null
+    },
+    {
+      "path": "workspace/scripts/local/travelerprobes/traveler_checkpoint_snapshot.ws",
+      "source": "/mnt/data/user/agent-state/the-traveler/windows-resume-20261010/native66-v5/source/traveler_checkpoint_snapshot.ws",
+      "sourceSHA256": "f2e415484cef1d1db3f33d8efca9d5455e54d93547ac0332ca6009d5f4cc08bc",
+      "utf8BOM": true,
+      "expectNew": false,
+      "expectedBeforeSHA256": "ab9a89d652e3c6900032c0c02a87a5563d8f1b8fdd64d36c32d581cbae5b0e0b"
+    },
+    {
+      "path": "workspace/scripts/local/travelerprobes/traveler_isolated_persistence.ws",
+      "source": "/mnt/data/user/agent-state/the-traveler/windows-resume-20261010/native66-v5/source/traveler_isolated_persistence.ws",
+      "sourceSHA256": "f08cec987a62692d1e306aa3388d07fda1f4f21e55286ed8d59f2170da12b2e8",
+      "utf8BOM": true,
+      "expectNew": false,
+      "expectedBeforeSHA256": "eacf4f7155df5d6ebc89b221b49a072234585d09a43de75c9c17ce7d4fbed41d"
+    },
+    {
+      "path": "workspace/gameplay/gui_new/swf/worldmap/panel_worldmap.redswf",
+      "source": "/mnt/data/user/agent-state/the-traveler/windows-resume-20261010/import66-v2/worldmap/forensic-output/panel_worldmap.redswf",
+      "sourceSHA256": "1122c1a55b90a6d1a9449f952faa0cdfb5b4f613044c0b1bbd09cc6c94c6a8cb",
+      "utf8BOM": false,
+      "expectNew": false,
+      "expectedBeforeSHA256": "b1afc2e659dc935fff2dc9074ed9409eca03d7cd974b793a1087ba313fe10662"
+    },
+    {
+      "path": "LocalEditorStringDataBaseW3_UTF8_mod.db",
+      "source": "/mnt/data/user/agent-state/the-traveler/combined66-choice-diagnostics-20261010-v1/payload/LocalEditorStringDataBaseW3_UTF8_mod.db",
+      "sourceSHA256": "cbe51bf942838a2534c0d67061b39e4fcf0ca5e3b59c278dd6aadc64d5c2b1b8",
+      "utf8BOM": false,
+      "expectNew": false,
+      "expectedBeforeSHA256": "899cb0f3554fff077e6607ef3dae6f8e153dbdedfe22c49d0ef7edf92aef38f2"
+    }
+  ]
+}

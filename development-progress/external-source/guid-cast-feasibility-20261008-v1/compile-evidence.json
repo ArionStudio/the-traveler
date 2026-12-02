@@ -1,0 +1,20 @@
+{
+  "private_compile_only": true,
+  "deployed_or_executed": false,
+  "receipt": {
+    "Name": "compile-guid-cast-feasibility-v1",
+    "Executable": "C:\\WitcherMod\\verification\\g0-isolated\\toolkit\\bin\\x64_RedKit\\wcc_lite.exe",
+    "GameLaunchRequested": false,
+    "ProcessId": 25392,
+    "StartedUtc": "2026-10-08T00:42:00.9971012Z",
+    "Status": "exited",
+    "ExitCode": 1,
+    "Arguments": "compilescripts C:\\WitcherMod\\verification\\g0-isolated\\depot\\scripts -patch=C:\\WitcherMod\\verification\\guid-cast-feasibility-20261008-v1\\source -out=C:\\WitcherMod\\verification\\guid-cast-feasibility-20261008-v1\\outputs\\v1\\ -agreetoterms -noninteractivecrash -uncookDir C:\\WitcherMod\\verification\\g0-isolated\\depot\\ -workspaceDir C:\\WitcherMod\\verification\\guid-cast-feasibility-20261008-v1\\workspace\\"
+  },
+  "probe_source_sha256": "2bfc810a58592035f0b7e54390f6d1e40ae228dc8e193ec972521cd533189c35",
+  "script_errors": [
+    "[2026.10.08 02:42:19][Error][Core] [Script]: Error [4]: Unable to convert from '&CGUID' to 'String'",
+    "[2026.10.08 02:42:19][Error][Core] [Script]: Error [8]: syntax error, unexpected TOKEN_IDENT, expecting ';', near 'value'"
+  ],
+  "stable_guid_text_verified": false
+}

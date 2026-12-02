@@ -1,0 +1,21 @@
+{
+  "stage": "native_optional_syntax_corrected_offline_passed",
+  "timestampUtc": "2026-10-08T03:33:15.640984+00:00",
+  "previousCompile": "compile-manual-selection-bridge-v1-stdout.txt",
+  "previousCompileResult": "Native parser rejected assignment in optional bridgeContext:string=\"\" at line242; no deployment.",
+  "correction": "Use stock optional bridgeContext:string with no assigned default; JS fixture declaration lowering explicitly models omitted native string as empty. Four pure fences unchanged.",
+  "sourceHashes": {
+    "mod-development/native-ui-probe/source/planner_manual_selection_bridge.ws": "f029b1b1e9c642e7570da914a88656d609d43701aa5822e08ea9db1ad4a2aac1",
+    "mod-development/native-ui-probe/source/planner_manual_selection.ws": "fe9dafe0b84e60293ff4e90520b3b93f04bfacd2c3b5dba56203d933eeb5fc87",
+    "mod-development/native-ui-probe/test-manual-selection.py": "fdf3dcc2b2c2ccb8571dabbb6e57b6ae474f991b98ecb5a349a583eba6582d5a",
+    "mod-development/native-ui-probe/test-manual-selection-bridge.py": "681b8ced936294a47ef9538b4f998813ff76f260f8086c35e3415b5b4ca0cbff"
+  },
+  "tests": {
+    "bridgeActualSource": 33,
+    "bridgeMutations": 8,
+    "originalStorePhaseActualSource": 46,
+    "originalMutations": 13
+  },
+  "nativeV2CompileVerified": false,
+  "runtimeVerified": false
+}

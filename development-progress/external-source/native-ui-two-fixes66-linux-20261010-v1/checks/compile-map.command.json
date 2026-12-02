@@ -1,0 +1,12 @@
+[
+  "java",
+  "-Djava.io.tmpdir=/mnt/data/user/agent-state/the-traveler/native-ui-two-fixes66-linux-20261010-v1/temp",
+  "-jar",
+  "/tmp/witcher-audit/ffdec/ffdec-cli.jar",
+  "-onerror",
+  "abort",
+  "-importScript",
+  "/mnt/data/user/agent-state/the-traveler/combined66-choice-diagnostics-20261010-v1/payload/panel_worldmap.candidate.swf",
+  "/mnt/data/user/agent-state/the-traveler/native-ui-two-fixes66-linux-20261010-v1/panel_worldmap.candidate.swf",
+  "/mnt/data/user/agent-state/the-traveler/native-ui-two-fixes66-linux-20261010-v1/scripts"
+]

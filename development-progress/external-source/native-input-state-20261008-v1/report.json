@@ -1,0 +1,103 @@
+{
+  "schemaVersion": 1,
+  "scope": "private-native-input-state-diagnostic",
+  "createdUtc": "2026-10-08T20:52:10.777168+00:00",
+  "remoteRoot": "C:/WitcherMod/verification/input-state-20261008-v1-58df215e9cb04fd0ada302c82120ca0f",
+  "sourceCount": 3,
+  "sources": {
+    "mod-development/verification/desktop-runner/traveler_test_session.ws": "d350e8d96b1cdaa6e1227142e2d864864bb376c370b7ef57a7e2db91c0ab7b44",
+    "mod-development/verification/desktop-runner/traveler_test_map_lifecycle.ws": "372c9d860835493c0987cb3cf6b0b74e4589d3488d0354d9ef966bbfcc1e4a15",
+    "mod-development/verification/desktop-runner/traveler_input_state.ws": "27156f5dd87ff0a0f2a5c9a6f4c12cf1a1caba9f23f7b07688b9230faa62f2fb"
+  },
+  "nativeStagedSHA256": {
+    "traveler_test_session.ws": "3d1961b984474cc160da89467cfce501e07e04fcc8c7fbec0386aaa669336a43",
+    "traveler_test_map_lifecycle.ws": "94ba7bec77b8a9d86122cb55f9da7498402d798c5cca4137f007b0635d0fec8f",
+    "traveler_input_state.ws": "7e28880d1d324cbe70f007856973549c2a18b2d14c27fd7e325862b8bcca1797"
+  },
+  "baseNativeDependenciesUnchanged": {
+    "traveler_test_session.ws": "3d1961b984474cc160da89467cfce501e07e04fcc8c7fbec0386aaa669336a43",
+    "traveler_test_map_lifecycle.ws": "94ba7bec77b8a9d86122cb55f9da7498402d798c5cca4137f007b0635d0fec8f"
+  },
+  "command": "powershell -NoProfile -ExecutionPolicy Bypass -File C:/WitcherMod/verification/input-state-20261008-v1-58df215e9cb04fd0ada302c82120ca0f/compile.ps1",
+  "consoleCommand": "traveler_probe_input_state(<fresh-positive-request>,<exact-claimed-map-token>)",
+  "focusedChecks": 18,
+  "nativeCompilationVerified": true,
+  "remoteExecutionPerformed": false,
+  "installed": true,
+  "nativeInputVerified": false,
+  "nativeCursorVerified": false,
+  "frozenCombinedInstallationChanged": false,
+  "settersHooksOrProtectionChanges": false,
+  "limitations": [
+    "Native APIs confirmed by raw stock declarations; official WCC still required.",
+    "State is a bounded observation; no atomic input-state or rendered cursor proof.",
+    "Console command requires exact map token already claimed through traveler_test_map_status.",
+    "Unknown native context/device names are redacted as other with native length.",
+    "No MoveMouseTo helper is included."
+  ],
+  "localBundle": "/tmp/witcher-audit/input-state-20261008-v1-58df215e9cb04fd0ada302c82120ca0f",
+  "durableBundle": "/mnt/data/user/agent-state/the-traveler/native-input-state-20261008-v1",
+  "files": {
+    "source-test.py": "a0cc9d8f4d67040197dce0c4e42f294827dae5ba1011ab6b3739625bd9caf87a",
+    "install-manifest.json": "f75d033313364620a45b8a5f8919d81a62c3d8c09b91b971be0a429ee2e9d77f",
+    "native-api-audit.json": "8c66701a9c23a56957b81263dbf715b51d1bfc7c5b8de20a1876e8bacac0b76c",
+    "compile.ps1": "a81dfa2475a8c7fc4b9f89fe65fddd9f605098d7f292f4413a687557080a632b",
+    "analyze-compile.py": "254e6035ec617048f98c6762186e2bb6b2e73146570fa1f045af5583b69bb0ae",
+    "native-staged-source-hashes.json": "16a8c28b64a6ec7219e248ecd99ab6c37d6cf63d3d4c0d6b33c8a626dc160af4",
+    "run-tool.ps1": "21576db8f7d33f9e15d697a350e76b804f43c150149d2cc4c1329c2016b2c530",
+    "compile-source-hashes.json": "eacd3273bdb25268165348014f7485df652f573f2626fbf8ada888188aea6c8a",
+    "traveler_input_state.native.ws": "7e28880d1d324cbe70f007856973549c2a18b2d14c27fd7e325862b8bcca1797",
+    "bundle.json": "e2259640707cdf8a05b843ff9b13c8a555a0e47ffd93ff636bbb29128c467885",
+    "source/traveler_input_state.ws": "7e28880d1d324cbe70f007856973549c2a18b2d14c27fd7e325862b8bcca1797",
+    "source/traveler_test_map_lifecycle.ws": "94ba7bec77b8a9d86122cb55f9da7498402d798c5cca4137f007b0635d0fec8f",
+    "source/traveler_test_session.ws": "3d1961b984474cc160da89467cfce501e07e04fcc8c7fbec0386aaa669336a43",
+    "native-wcc/compile-input-state-v2-stdout.txt": "a3e98aa8dad8ee346d75f0b770d9ca11ef2510c2d1e3782831f64e7bb3bc7e72",
+    "native-wcc/compile-input-state-v1-stdout.txt": "ded0ff792641e059bef5da37cb7d7d2363dcef9fc2295414b488dcced283fd58",
+    "native-wcc/compile-input-state-v2-stderr.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "native-wcc/compile-input-state-v1-receipt.json": "e93bef4315e434873d5d08fa7ca618ff1058f4701e066c0e3e970a5ffe8027d0",
+    "native-wcc/accepted-v2.json": "bce82fc173fb0fe004e04df98e17b2db8bf45904ed2befab7da98bf0acf92660",
+    "native-wcc/compile-input-state-v2-receipt.json": "7341eba6d2af3d7e231699273fafb46aac3615f243e7d597271f370faf06df03"
+  },
+  "testSHA256": "a0cc9d8f4d67040197dce0c4e42f294827dae5ba1011ab6b3739625bd9caf87a",
+  "independentReview": {
+    "reviewer": "/root/ui_data_review",
+    "approved": true,
+    "sourceSHA256": "27156f5dd87ff0a0f2a5c9a6f4c12cf1a1caba9f23f7b07688b9230faa62f2fb",
+    "testSHA256": "a0cc9d8f4d67040197dce0c4e42f294827dae5ba1011ab6b3739625bd9caf87a",
+    "checksPassed": 18,
+    "scope": "actual source decision code plus mocked native boundaries and stock import audit; no native compiler/runtime proof"
+  },
+  "installedByRoot": true,
+  "nativeCompilationPerformedByRoot": true,
+  "remoteExecutionPerformedByPreparer": false,
+  "nativeBuildEvidence": {
+    "firstAttempt": {
+      "path": "/mnt/data/user/agent-state/the-traveler/native-input-state-20261008-v1/native-wcc/compile-input-state-v1-receipt.json",
+      "status": "timeout-owned-process-stopped",
+      "exitCode": -1,
+      "timeoutSeconds": 60
+    },
+    "acceptedAttempt": {
+      "path": "/mnt/data/user/agent-state/the-traveler/native-input-state-20261008-v1/native-wcc/compile-input-state-v2-receipt.json",
+      "status": "exited",
+      "exitCode": 0,
+      "timeoutSeconds": 180,
+      "successBlobLogged": true,
+      "compilerErrorLines": [],
+      "scriptCompiledCodeAssertions": 24,
+      "errorTaggedLines": 50,
+      "warningTaggedLines": 362,
+      "errorFreeCompileClaim": false
+    },
+    "exactReviewedSourceAndBOMManifestVerified": true
+  },
+  "installationEvidence": {
+    "receipt": "/mnt/data/user/agent-state/the-traveler/completion-20261008/input-state-install-v1/receipt.json",
+    "receiptSHA256": "0c04ec717f20657b45a7d93f5a07dd0165f021cfe8d7ff97df493d0d1e6d3055",
+    "installedSHA256": "7e28880d1d324cbe70f007856973549c2a18b2d14c27fd7e325862b8bcca1797",
+    "complete": true,
+    "scope": "verification-clone-only",
+    "editorAbsentVerified": true,
+    "runtimeObservationVerified": false
+  }
+}

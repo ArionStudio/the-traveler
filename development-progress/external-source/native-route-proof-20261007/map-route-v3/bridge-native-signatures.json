@@ -1,0 +1,62 @@
+[
+  {
+    "file": "game/gui/r4guimanager.ws",
+    "symbol": "GetRootMenu",
+    "line": 208,
+    "sha256": "5d3b3c9259364c15a071a55f2fd7d90185cba1dbe0c065ae9b9e50d307748312"
+  },
+  {
+    "file": "game/gui/menus/menu.ws",
+    "symbol": "GetSubMenu",
+    "line": 8,
+    "sha256": "0c0b7fb04e4a6b9fd4b2cf433b352e6ff41097411fd207d205b71e56a31257fa"
+  },
+  {
+    "file": "game/gui/flashScriptImports.ws",
+    "symbol": "GetMenuFlash",
+    "line": 25,
+    "sha256": "22aa58104e73265ea9897c33815588ddb40b881ad085a292c535d4be766395e4"
+  },
+  {
+    "file": "game/gui/flashScriptImports.ws",
+    "symbol": "GetMemberFlashFunction",
+    "line": 52,
+    "sha256": "22aa58104e73265ea9897c33815588ddb40b881ad085a292c535d4be766395e4"
+  },
+  {
+    "file": "game/gui/flashScriptImports.ws",
+    "symbol": "InvokeSelfFourArgs",
+    "line": 176,
+    "sha256": "22aa58104e73265ea9897c33815588ddb40b881ad085a292c535d4be766395e4"
+  },
+  {
+    "file": "game/gui/flashScriptImports.ws",
+    "symbol": "FlashArgInt",
+    "line": 165,
+    "sha256": "22aa58104e73265ea9897c33815588ddb40b881ad085a292c535d4be766395e4"
+  },
+  {
+    "file": "game/gui/flashScriptImports.ws",
+    "symbol": "FlashArgString",
+    "line": 168,
+    "sha256": "22aa58104e73265ea9897c33815588ddb40b881ad085a292c535d4be766395e4"
+  },
+  {
+    "file": "game/gui/flashScriptImports.ws",
+    "symbol": "SetMemberFlashNumber",
+    "line": 66,
+    "sha256": "22aa58104e73265ea9897c33815588ddb40b881ad085a292c535d4be766395e4"
+  },
+  {
+    "file": "game/gui/flashScriptImports.ws",
+    "symbol": "GetLength",
+    "line": 107,
+    "sha256": "22aa58104e73265ea9897c33815588ddb40b881ad085a292c535d4be766395e4"
+  },
+  {
+    "file": "game/gui/flashScriptImports.ws",
+    "symbol": "SetFlashObject",
+    "line": 186,
+    "sha256": "22aa58104e73265ea9897c33815588ddb40b881ad085a292c535d4be766395e4"
+  }
+]

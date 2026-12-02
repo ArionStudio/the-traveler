@@ -1,0 +1,45 @@
+{
+  "schemaVersion": 1,
+  "kind": "native_only_world_trail_candidate",
+  "sourceHashes": {
+    "source/planner_world_route_trail.ws": "2e26a1b050f6ba53d1759a71311d2b02bbec93608131dc951cd300e1c4b16517",
+    "source/planner-world-route-assets.json": "68d8e5b91aa45e05fda8f55c45062cd89002658418ca5aae91c5dbea9a55a993",
+    "prepare-world-trail-assets.py": "04b634d55ef0d60a83625aa14ef46620f243c0464ff52def30cdc655d1d8b1bc",
+    "test-world-trail-assets.py": "67dd4c92eb805a6e62495dad8dd70d541c70029d84b2f7d0d27ace2e9995f6b7",
+    "test-world-route-trail.py": "d7467919bbce6153137342a521815067237dcf0125065c91635096c8779d8fe2",
+    "test-world-route-trial.py": "0543a7d5979798234174cfbe647b16f8a6308b65c4c5c0a6b12a38f5f50b0337",
+    "test-world-route-ground-pipeline.py": "03a15182027a4f89fe187ec4ad8c51751d8ce3562a83b68698b16291e4968c19",
+    "WORLD-ROUTE-TRAIL.md": "ce8ea6933b9f7655ed49ddcf79f5ba481489b75d954f74951c0bfb5405b47c33"
+  },
+  "bundle": "/tmp/witcher-audit/world-route-native-parser-20261009-0521f4a5f3874faa8707002b46544914",
+  "createdUtc": "2026-10-09T01:01:03.284127+00:00",
+  "localVerification": {
+    "assetCases": 13,
+    "rendererCases": 20,
+    "rendererMutants": 10,
+    "protectedTrialCases": 8,
+    "protectedTrialMutants": 4,
+    "actualGroundPipelineCases": 6,
+    "actualGroundPipelineMutants": 2,
+    "actualDistancesMetres": [
+      12,
+      128
+    ]
+  },
+  "nativeParserVerified": false,
+  "nativeCookVerified": false,
+  "nativeResourceClassRegistrationNeeded": false,
+  "nativeRenderVerified": false,
+  "nativeTransientSaveVerified": false,
+  "automaticProductionActivation": false,
+  "nextContentVerified": false,
+  "initialVisibilityVerified": false,
+  "initiallyEnabledVerified": false,
+  "renderEntityClass": "CEntity",
+  "scriptWrapper": "TravelerWorldRouteFootprint extends IScriptable",
+  "previousArchivesPreserved": true,
+  "finalCookBundleSHA256Manifest": "416947ed7e284ef23afc432278002581ed89377eb7a85fc72441aa0f37130525",
+  "finalCookBundleSourceReviewApproved": true,
+  "nativeCookBundle": "native-cook-bundle-final",
+  "sourceReviewLimit": "PowerShell/C# compatibility by source inspection; root must execute native parse/compile/forwarding/dependency/cook/readback gates."
+}

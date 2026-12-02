@@ -1,0 +1,52 @@
+{
+  "pid": 28476,
+  "startedUtc": "2026-10-07T17:59:12.3351258Z",
+  "base": 140700699590656,
+  "consoleAddress": 1872823733760,
+  "consoleVTable": 140700812672368,
+  "expectedVTable": 140700812672368,
+  "changes": [
+    {
+      "keyboardOem3": 0,
+      "stopped": 0,
+      "resumeRequested": 0,
+      "visible": 1,
+      "utc": "2026-10-07T19:09:22.6234912Z",
+      "lastKey": 0,
+      "keyboardCapture": 2,
+      "control": 0,
+      "ms": 3,
+      "keyboardBlocked": 0,
+      "keyboardM": 0,
+      "shift": 0
+    },
+    {
+      "keyboardOem3": 1,
+      "stopped": 0,
+      "resumeRequested": 0,
+      "visible": 0,
+      "utc": "2026-10-07T19:09:26.7963504Z",
+      "lastKey": 0,
+      "keyboardCapture": 2,
+      "control": 0,
+      "ms": 4175,
+      "keyboardBlocked": 0,
+      "keyboardM": 0,
+      "shift": 0
+    },
+    {
+      "keyboardOem3": 0,
+      "stopped": 0,
+      "resumeRequested": 0,
+      "visible": 0,
+      "utc": "2026-10-07T19:09:27.3249417Z",
+      "lastKey": 0,
+      "keyboardCapture": 2,
+      "control": 0,
+      "ms": 4704,
+      "keyboardBlocked": 0,
+      "keyboardM": 0,
+      "shift": 0
+    }
+  ]
+}

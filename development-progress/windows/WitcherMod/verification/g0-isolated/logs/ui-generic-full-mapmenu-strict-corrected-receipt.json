@@ -1,0 +1,11 @@
+{
+    "Name":  "ui-generic-full-mapmenu-strict-corrected",
+    "ProcessId":  28836,
+    "Executable":  "C:\\Users\\user\\Documents\\WitcherPlanner-Verification\\20261006-g0-isolated\\toolkit\\bin\\x64_RedKit\\wcc_lite.exe",
+    "Arguments":  "import -depot=local -file=C:\\Users\\user\\Documents\\WitcherPlanner-Verification\\20261006-g0-isolated/fixtures/panel_worldmap-mapmenu-probe.swf -out=C:\\Users\\user\\Documents\\WitcherPlanner-Verification\\20261006-g0-isolated/outputs/ui-generic-corrected/panel_worldmap.redswf -agreetoterms -noninteractivecrash -uncookDir C:\\Users\\user\\Documents\\WitcherPlanner-Verification\\20261006-g0-isolated/depot/ -workspaceDir C:\\Users\\user\\Documents\\WitcherPlanner-Verification\\20261006-g0-isolated/workspace/",
+    "StartedUtc":  "2026-10-06T20:04:55.6367666Z",
+    "EndedUtc":  "2026-10-06T20:05:41.0903387Z",
+    "Status":  "exited",
+    "ExitCode":  0,
+    "GameLaunchRequested":  false
+}

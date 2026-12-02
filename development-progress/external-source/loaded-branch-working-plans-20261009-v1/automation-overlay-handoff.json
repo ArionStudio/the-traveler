@@ -1,0 +1,60 @@
+{
+  "schemaVersion": 1,
+  "scope": "required private automation delta, not applied",
+  "newPair": [
+    {
+      "path": "bin/config/base/the_traveler_branch_plans.ini",
+      "sha256": "049ee86cba6d96a3875a1b433bb136dfb03e4d42036293241b199c7e51188453",
+      "bytes": 2098
+    },
+    {
+      "path": "bin/config/r4game/user_config_matrix/pc/the_traveler_branch_plans.xml",
+      "sha256": "cdbad9d24719bad962841396929d459f95c0982a15a1bc9c783ff7a00d529bc0",
+      "bytes": 275
+    }
+  ],
+  "currentExactSixMustRemainAccepted": true,
+  "allowedExactSetCounts": [
+    0,
+    2,
+    4,
+    6,
+    8
+  ],
+  "partialPairRejected": true,
+  "sharedFilesNotEdited": [
+    "mod-development/verification/desktop-runner/isolated_relaunch.py",
+    "mod-development/verification/desktop-runner/isolated_cold_prepare.py",
+    "mod-development/verification/desktop-runner/worker.ps1"
+  ],
+  "requiredChanges": [
+    {
+      "file": "isolated_relaunch.py",
+      "points": [
+        "ALL_OVERLAYS closed eight-name set",
+        "prepare_spec limit8 and exact sets0/2/4/6/8 preserving legacy six"
+      ]
+    },
+    {
+      "file": "isolated_cold_prepare.py",
+      "points": [
+        "observe_overlay_script already dynamically iterates ALL_OVERLAYS; include branch pair in fresh current observations",
+        "preserve before/after hash/current owner checks"
+      ]
+    },
+    {
+      "file": "worker.ps1",
+      "points": [
+        "RelaunchOverlays count and exact membership0/2/4/6/8",
+        "fixed pair only, no job supplied arbitrary overlay names",
+        "both launch and current inspectors retain fresh file/critical process checks"
+      ]
+    }
+  ],
+  "testsRequired": [
+    "legacy six accepted unchanged",
+    "all exact eight accepted and readback pinned",
+    "seven or substituted branch-only partials rejected before launch",
+    "missing or changed branch file rejected by fresh/current inspection"
+  ]
+}

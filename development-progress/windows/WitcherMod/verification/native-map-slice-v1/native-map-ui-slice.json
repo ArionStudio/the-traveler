@@ -1,0 +1,199 @@
+{
+  "kind": "native-map-ui-slice-verification-v1",
+  "atUtc": "2026-10-06T20:56:58.128847+00:00",
+  "status": "native UI trial staged into user-created clean REDkit project; native rendering and input pending",
+  "userAuthorization": {
+    "threadId": "4af00864-6b0f-4767-8189-e1dfddbfaef0",
+    "proposalPosition": 6812,
+    "approvalPosition": 6814,
+    "scope": "Small native map trial and iteration in Witcher environment, following the existing UI specification. Native Steam runtime is the proposed target; no installation or game launch has occurred."
+  },
+  "windowsRoot": "C:\\WitcherMod\\verification\\native-map-slice-v1",
+  "depot": {
+    "path": "C:\\WitcherMod\\depot",
+    "userReportsGenerationFinished": true,
+    "temporaryGenerationDirectoryAbsent": true,
+    "gameMapResourceAtExpectedDepotPath": false,
+    "explanation": "Original UI source is available from the shipped REDkit r4data. This file absence alone does not invalidate the generated depot."
+  },
+  "project": {
+    "name": "the_traveler",
+    "path": "C:\\WitcherMod\\project\\the_traveler",
+    "createdByUser": true,
+    "configSHA256": "FE2D31AAF14470F6B11BD5524676E336FF2E0D57A576051BD8B6C5660EE65B18",
+    "stagedFiles": [
+      {
+        "ProjectPath": "workspace\\gameplay\\gui_new\\swf\\worldmap\\panel_worldmap.redswf",
+        "Bytes": 8943044,
+        "SHA256": "975F9736E6C29DE18AB3F42743E3BEF7C28199AD2E39FFF4047833E72DB3235D"
+      },
+      {
+        "ProjectPath": "workspace\\scripts\\local\\witcherplanner\\planner_map_focus.ws",
+        "Bytes": 975,
+        "SHA256": "8E88E3A790E81850651C9604B5B80F44EBFD006F3BD7D1C3893E54D06866BE14"
+      },
+      {
+        "ProjectPath": "source\\ui\\panel_worldmap.swf",
+        "Bytes": 5144074,
+        "SHA256": "084C18FF43A9B544B8310A48986F5898161C29DB6CBBA59176BB57D99006844C"
+      },
+      {
+        "ProjectPath": "source\\ui\\MapMenu.as",
+        "Bytes": 70502,
+        "SHA256": "89990019F6D8C0EF3504646D37330ACA97F7AEA7FA3AB1DCB9464000437A3C7F"
+      }
+    ],
+    "configurationUnchanged": true,
+    "renderedUiVerified": false
+  },
+  "nativeSlice": {
+    "host": "Original world-map screen and quest-tracker area",
+    "entry": "Small optional planner entry",
+    "rows": "Active objectives from native journal plus 2 explicitly labelled UI fixtures",
+    "preview": "Highlight changes compact help only; Confirm opens details and requests native objective focus",
+    "tracking": "No quest tracking/follow/completion/save write calls",
+    "inputs": "P / temporary R1; arrows / D-pad; Confirm A / Enter; Back B / Esc. Runtime bindings and conflicts are unverified."
+  },
+  "assetEvidence": {
+    "frameHeaderUnchanged": true,
+    "tagCount": 854,
+    "changedTags": [
+      {
+        "index": 850,
+        "tag": 82
+      }
+    ],
+    "nonCodeAssetsUnchanged": true,
+    "cookedDoABCMatchesModifiedSource": true,
+    "sha256": {
+      "original": "6cc55900503afa12c09b06f3c99f3146929f32ba9f229d3c2379b5617948c6c4",
+      "modified": "084c18ff43a9b544b8310a48986f5898161c29db6cbba59176bb57d99006844c",
+      "cookedGfx": "f4b3ae4ab2bc7b6c56adf0273b881407b4670b004650dd202ddb1ec706c9244b"
+    },
+    "nativeRenderingVerified": false,
+    "claimLimit": "Binary asset and bytecode preservation only. Runtime layout/input remain untested."
+  },
+  "scriptEvidence": {
+    "baseCodeNodes": 1366489,
+    "withOurEventCodeNodes": 1366601,
+    "addedCodeNodes": 112,
+    "sourceMetadataAssertions": 0,
+    "extraErrorsComparedWithBase": 0,
+    "inheritedStartupErrors": 26,
+    "startupErrorCategories": "Isolated profile/config, strings and soundbank bootstrap files. Same messages in base control; not a claim of an error-free environment.",
+    "earlierFailures": "Early return statements rejected by the patch event compiler. Patch source and full scripts outside the registered uncook depot triggered missing source metadata assertions. Full compilation with scripts in the matching isolated depot resolved the latter."
+  },
+  "receipts": {
+    "compile-combined-matching-depot-v11": {
+      "Name": "compile-combined-matching-depot-v11",
+      "ProcessId": 20956,
+      "StartedUtc": "2026-10-06T20:55:39.4769234Z",
+      "Status": "exited",
+      "ExitCode": 0,
+      "Arguments": "compilescripts C:\\WitcherMod\\verification\\native-map-slice-v1\\outputs\\combined-script-depot/scripts -out=C:\\WitcherMod\\verification\\native-map-slice-v1/outputs/combined-script-compile-v11/ -agreetoterms -noninteractivecrash -uncookDir C:\\WitcherMod\\verification\\native-map-slice-v1\\outputs\\combined-script-depot/ -workspaceDir C:\\WitcherMod\\verification\\native-map-slice-v1/workspace/"
+    },
+    "compile-unmodified-base-control-v10": {
+      "Name": "compile-unmodified-base-control-v10",
+      "ProcessId": 24084,
+      "StartedUtc": "2026-10-06T20:55:00.4779133Z",
+      "Status": "exited",
+      "ExitCode": 0,
+      "Arguments": "compilescripts C:\\WitcherMod\\verification\\g0-isolated\\depot/scripts -out=C:\\WitcherMod\\verification\\native-map-slice-v1/outputs/base-script-control/ -agreetoterms -noninteractivecrash -uncookDir C:\\WitcherMod\\verification\\g0-isolated\\depot/ -workspaceDir C:\\WitcherMod\\verification\\native-map-slice-v1/workspace/"
+    },
+    "import-native-map": {
+      "Name": "import-native-map",
+      "ProcessId": 29336,
+      "StartedUtc": "2026-10-06T20:51:44.4837391Z",
+      "Status": "exited",
+      "ExitCode": 0,
+      "Arguments": "import -depot=local -file=C:\\WitcherMod\\verification\\native-map-slice-v1/source/panel_worldmap.swf -out=C:\\WitcherMod\\verification\\native-map-slice-v1/outputs/panel_worldmap.redswf -agreetoterms -noninteractivecrash -uncookDir C:\\WitcherMod\\verification\\g0-isolated\\depot/ -workspaceDir C:\\WitcherMod\\verification\\native-map-slice-v1/workspace/"
+    },
+    "cook-native-map": {
+      "Name": "cook-native-map",
+      "ProcessId": 30692,
+      "StartedUtc": "2026-10-06T20:52:00.2668602Z",
+      "Status": "exited",
+      "ExitCode": 0,
+      "Arguments": "cook -platform=pc -file=verification/native_map_slice/panel_worldmap.redswf -outdir=C:\\WitcherMod\\verification\\native-map-slice-v1/outputs/cooked/ -agreetoterms -noninteractivecrash -uncookDir C:\\WitcherMod\\verification\\g0-isolated\\depot/ -workspaceDir C:\\WitcherMod\\verification\\native-map-slice-v1/workspace/"
+    },
+    "pack-native-map": {
+      "Name": "pack-native-map",
+      "ProcessId": 28504,
+      "StartedUtc": "2026-10-06T20:52:13.2077920Z",
+      "Status": "exited",
+      "ExitCode": 0,
+      "Arguments": "pack -dir=C:\\WitcherMod\\verification\\native-map-slice-v1\\outputs\\stage/ -outdir=C:\\WitcherMod\\verification\\native-map-slice-v1\\package\\modWitcherPlannerMapSlice\\content\\bundles/ -agreetoterms -noninteractivecrash -uncookDir C:\\WitcherMod\\verification\\g0-isolated\\depot/ -workspaceDir C:\\WitcherMod\\verification\\native-map-slice-v1/workspace/"
+    },
+    "unbundle-native-map": {
+      "Name": "unbundle-native-map",
+      "ProcessId": 6736,
+      "StartedUtc": "2026-10-06T20:52:23.7919564Z",
+      "Status": "exited",
+      "ExitCode": 0,
+      "Arguments": "unbundle -dir=C:\\WitcherMod\\verification\\native-map-slice-v1\\package\\modWitcherPlannerMapSlice\\content\\bundles/ -outdir=C:\\WitcherMod\\verification\\native-map-slice-v1/outputs/roundtrip/ -agreetoterms -noninteractivecrash -uncookDir C:\\WitcherMod\\verification\\g0-isolated\\depot/ -workspaceDir C:\\WitcherMod\\verification\\native-map-slice-v1/workspace/"
+    }
+  },
+  "packageManifest": [
+    {
+      "Path": "modWitcherPlannerMapSlice\\content\\bundles\\blob0.bundle",
+      "Bytes": 1880540,
+      "SHA256": "042673FF4DCE7C5BC88BD8ECFAFEF23B587383A11A221EAE7AD26457EB2B8C96"
+    },
+    {
+      "Path": "modWitcherPlannerMapSlice\\content\\scripts\\local\\witcherplanner\\planner_map_focus.ws",
+      "Bytes": 975,
+      "SHA256": "8E88E3A790E81850651C9604B5B80F44EBFD006F3BD7D1C3893E54D06866BE14"
+    }
+  ],
+  "bundleRoundtripVerified": true,
+  "notVerified": [
+    "Native map rendering",
+    "Physical controller and mouse/keyboard input",
+    "Focus callback in game",
+    "Original controls after closing panel",
+    "Editor map with original game context",
+    "Mod installation/loading through Steam"
+  ],
+  "notImplemented": [
+    "Route optimizer",
+    "Real decisions/deadlines recognition",
+    "Save/run management",
+    "Onboarding",
+    "Minimap/world path"
+  ],
+  "nextNativeChecks": [
+    "Capture unmodified map at current WQHD/UI scale",
+    "Open original game context using clean editor project; establish whether world-map menus render there",
+    "Preview native slice and inspect text/bounds, compact entry, list/details and Back",
+    "Highlight must keep camera steady; Confirm native objective must focus without tracking change",
+    "Fixtures must never focus/complete a real quest; hidden pane must release input",
+    "If editor cannot reproduce map context, use this exact private package for the agreed Steam runtime trial"
+  ],
+  "publicGameResourcesPublished": false,
+  "gameOrSaveFilesChanged": false,
+  "officialReferences": [
+    {
+      "title": "REDkit starting the editor",
+      "url": "https://cdprojektred.atlassian.net/wiki/spaces/W3REDkit/pages/6324341"
+    },
+    {
+      "title": "REDkit 5.0 script extensions",
+      "url": "https://cdprojektred.atlassian.net/wiki/spaces/W3REDkit/pages/12058625/Changelog"
+    },
+    {
+      "title": "Start the game from the editor",
+      "url": "https://cdprojektred.atlassian.net/wiki/spaces/W3REDkit/pages/6324858/Start+the+game+from+the+editor"
+    }
+  ],
+  "editorRuntimeCapability": {
+    "source": "Official CDPR guide retrieved from public Confluence content API, page 6324858",
+    "documented": [
+      "Play streaming world",
+      "Play current loaded layers from camera position",
+      "Play from selected game definition",
+      "Load saved game context"
+    ],
+    "nativeMapOurBuildVerified": false,
+    "nextAction": "Refresh/inspect staged map in Asset Browser, then establish real map runtime using documented editor context. Current save source/output isolation must be checked before loading an existing save."
+  }
+}

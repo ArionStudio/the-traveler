@@ -1,0 +1,26 @@
+{
+  "operation": "import-traveler-text-scope-menu-20261009-6f8dc2347e8143ca8c36d80fdd0dd6c2",
+  "target": "user@windows-pc",
+  "source": "C:/WitcherMod/verification/native-map-slice-v1/manual-candidates/import-traveler-text-scope-menu-20261009-6f8dc2347e8143ca8c36d80fdd0dd6c2/source/panel_ingamemenu.swf",
+  "output": "C:/WitcherMod/verification/native-map-slice-v1/manual-candidates/import-traveler-text-scope-menu-20261009-6f8dc2347e8143ca8c36d80fdd0dd6c2/outputs/panel_ingamemenu.redswf",
+  "workspace": "C:/WitcherMod/verification/native-map-slice-v1/manual-candidates/import-traveler-text-scope-menu-20261009-6f8dc2347e8143ca8c36d80fdd0dd6c2/workspace/",
+  "helper": "C:/WitcherMod/verification/native-map-slice-v1/source/planner-bridge-v23/run-owned-tool.ps1",
+  "arguments": "import -depot=local -file=C:/WitcherMod/verification/native-map-slice-v1/manual-candidates/import-traveler-text-scope-menu-20261009-6f8dc2347e8143ca8c36d80fdd0dd6c2/source/panel_ingamemenu.swf -out=C:/WitcherMod/verification/native-map-slice-v1/manual-candidates/import-traveler-text-scope-menu-20261009-6f8dc2347e8143ca8c36d80fdd0dd6c2/outputs/panel_ingamemenu.redswf -agreetoterms -noninteractivecrash -uncookDir C:/WitcherMod/verification/g0-isolated/depot/ -workspaceDir C:/WitcherMod/verification/native-map-slice-v1/manual-candidates/import-traveler-text-scope-menu-20261009-6f8dc2347e8143ca8c36d80fdd0dd6c2/workspace/",
+  "sourceSHA256": "c08091e6a5c8476184d42a10acdab24ddbb1523a67e7590abfd7077deefa908d",
+  "originalProjectFiles": [
+    "C:/WitcherMod/project/the_traveler/the_traveler.w3edit",
+    "C:/WitcherMod/project/the_traveler/LocalEditorStringDataBaseW3_UTF8_mod.db",
+    "C:/WitcherMod/project/the_traveler/workspace/gameplay/gui_new/swf/worldmap/panel_worldmap.redswf"
+  ],
+  "protectedCloneResource": "C:/WitcherMod/verification/desktop-runner-v1/project/traveler_automation/workspace/gameplay/gui_new/swf/worldmap/panel_worldmap.redswf",
+  "expectedProtectedBefore": {
+    "C:/WitcherMod/project/the_traveler/the_traveler.w3edit": "292da4a24c339d2c16fbb2aaae72206e5518a9a6ae451abc712e7b2c2107fcc1",
+    "C:/WitcherMod/project/the_traveler/LocalEditorStringDataBaseW3_UTF8_mod.db": "a65a60009f8b0a1daba326e0e9ad5f3c5a795e8c255da102a539cc6c964dc7c9",
+    "C:/WitcherMod/project/the_traveler/workspace/gameplay/gui_new/swf/worldmap/panel_worldmap.redswf": "001231609222a6451ace6a381f25a4adc29b6fb27416de902cea83686c44b1fd",
+    "C:/WitcherMod/verification/desktop-runner-v1/project/traveler_automation/workspace/gameplay/gui_new/swf/worldmap/panel_worldmap.redswf": "b1171409cbb26c61d4ffb6fa09d6efb7b9451985726cb3c102538ba5eba4a5e7"
+  },
+  "nativeRuntimeVerified": false,
+  "GUIInputRequested": false,
+  "liveFilesChanged": false,
+  "deadlineUtc": "2026-10-09T08:00:00+00:00"
+}

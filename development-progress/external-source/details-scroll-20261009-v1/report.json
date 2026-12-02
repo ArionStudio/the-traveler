@@ -1,0 +1,153 @@
+{
+  "schemaVersion": 1,
+  "kind": "native_details_pointer_scroll_candidate",
+  "createdUtc": "2026-10-09T15:39:02.161555+00:00",
+  "package": "/tmp/witcher-audit/details-scroll-v2",
+  "sourcePins": {
+    "PlannerDetailsScroll.as.inc": {
+      "path": "/home/user/projects/private/the-traveler/mod-development/native-ui-probe/candidates/details-scroll-v1/PlannerDetailsScroll.as.inc",
+      "sha256": "9ed25055204b76ecd9a7783e53f5d1f5bf4116ed49851e0d2350102ade7f319b",
+      "bytes": 4728
+    },
+    "compose.py": {
+      "path": "/home/user/projects/private/the-traveler/mod-development/native-ui-probe/candidates/details-scroll-v1/compose.py",
+      "sha256": "15af0b519901d15c345f1503747a405739f4a5197569b793e3332708963f30b0",
+      "bytes": 2654
+    },
+    "test-details-scroll.py": {
+      "path": "/home/user/projects/private/the-traveler/mod-development/native-ui-probe/candidates/details-scroll-v1/test-details-scroll.py",
+      "sha256": "1ed034262503eaaf4fd1f0a687a2cf4896c9e3a2ec67c42fd4e448803e6ac72d",
+      "bytes": 12947
+    },
+    "/tmp/witcher-audit/details-scroll-v2/MapMenu.as": {
+      "sha256": "eece74831386c7e100b5f94118704e5dc21a23089b0bc2fe477bb95f6fc152b0",
+      "bytes": 345369
+    },
+    "/tmp/witcher-audit/details-scroll-v2/panel_worldmap.candidate.swf": {
+      "sha256": "0301cd72ed8ff96b6cf93a8ac373eb3e1282454f9674d4844260c68cdf0f5e9d",
+      "bytes": 5229958
+    },
+    "/tmp/witcher-audit/details-scroll-v2/gate/VerifyDetailsScrollAssets.java": {
+      "sha256": "c772637c5de612275e72796649adc214a5054f1986777945432a7c35bdee28ee",
+      "bytes": 8436
+    },
+    "/tmp/witcher-audit/details-scroll-v2/readback/scripts/red/game/witcher3/menus/worldmap/MapMenu.as": {
+      "sha256": "9669e50415071ca943e715ca4fef1e39128e85c625c34888fffdf241c53053cf",
+      "bytes": 403275
+    }
+  },
+  "changedExistingMethods": [
+    "wpEnsurePanel",
+    "wpDraw",
+    "wpLayoutHints",
+    "wpHandleInput"
+  ],
+  "addedOwnedMethods": 10,
+  "userBehavior": [
+    "Mouse wheel over visible owned Details scrolls the existing native quest prose.",
+    "Existing native Up/Down Scroll hints become clickable only when prose overflows.",
+    "Scroll feedback shows visible native line range; stock mouse/controller glyphs retained.",
+    "Redraw retains current-body scroll; changed selected snapshot or prose resets to top."
+  ],
+  "checks": {
+    "sourceCases": 18,
+    "emittedCases": 18,
+    "mutantsKilled": 6,
+    "bytecode": {
+      "schemaVersion": 1,
+      "valid": true,
+      "methodsChecked": 434,
+      "instructionsChecked": 39981,
+      "reachableInstructions": 39969,
+      "exceptionMethods": 3,
+      "exceptionHandlersSupported": true,
+      "exceptionEdgesConservative": true,
+      "typeVerification": false,
+      "nativeRuntimeVerified": false,
+      "failureCount": 0,
+      "failures": []
+    },
+    "assetComparison": {
+      "nativeAssetTagsByteIdentical": 852,
+      "unchangedABCTagsByteIdentical": 7,
+      "unchangedNamedBodiesEquivalent": 5665,
+      "exactSerializedTypeNameAliasOperandChanges": 3,
+      "debugSourcePositionOperandChanges": 724,
+      "unchangedNamedBodiesByteIdentical": 5469,
+      "changedNamedBodies": [
+        "MapMenu/wpEnsurePanel,wpDraw,wpLayoutHints,wpHandleInput"
+      ],
+      "addedNamedBodiesCount": 10,
+      "nativeRuntimeVerified": false
+    },
+    "independentSourceReviewApproved": true,
+    "testOnlyDeltaReviewPending": false,
+    "independentArtifactReviewPending": false
+  },
+  "sourcePreservation": [
+    "Existing formatter wpSetText unchanged.",
+    "Reserved map/global bindings, controller action navigation, route methods unchanged.",
+    "No new native WS, support class, asset or localization key."
+  ],
+  "questPredicateConsumer": {
+    "liveConsumerAdded": false,
+    "developerResearchShownInProduct": false,
+    "reason": "Authored predicates lack proven native defaults, actual guard activation and pre-action interception.",
+    "verifiedCutoffPrerequisites": [
+      "Verify exact installed graph/journal source identity and native script-tag association for full qualified journal path.",
+      "Establish explicit engine inversion/logic defaults where properties are omitted.",
+      "Expose an actual current phase/guard activation signal including deletion-marker patch semantics.",
+      "Prove action/branch-specific failure paths across scripts, imported phases and alternate flow.",
+      "Install and verify a reliable pre-action native interception or event with enough time for warning and explicit detour consent.",
+      "Keep cutoff-alert ownership independent of route summaries, filters and deferral."
+    ],
+    "cutoffAlertsProduced": 0,
+    "mandatoryPrerequisitesProduced": 0,
+    "rawEvidence": "/mnt/data/user/agent-state/the-traveler/quest-semantics-20261009-v1/report.json"
+  },
+  "nativeImportVerified": false,
+  "nativeRuntimeVerified": false,
+  "WindowsOperationsPerformed": false,
+  "remainingNativeChecks": [
+    "Physical pointer wheel and native hint hit areas inside Details.",
+    "Controller arrow scrolling and action focus coexistence on actual native events.",
+    "Long and translated native prose line ranges/footer fit; original stock pins and tracked quest intact."
+  ],
+  "independentReview": {
+    "reviewer": "preview_context",
+    "status": "approved_bounded_source_and_artifact",
+    "reviewedUtc": "2026-10-09T15:40:59.950930+00:00",
+    "sourceCases": 18,
+    "emittedCases": 18,
+    "mutants": 6,
+    "bytecodeMethods": 434,
+    "bytecodeInstructions": 39981,
+    "nativeRuntimeVerified": false
+  },
+  "buildCommand": [
+    "java",
+    "-jar",
+    "/tmp/witcher-audit/ffdec/ffdec-cli.jar",
+    "-onerror",
+    "abort",
+    "-importScript",
+    "/tmp/witcher-audit/route-library-branch-plans-20261009-v1/panel_worldmap.candidate.swf",
+    "/tmp/witcher-audit/details-scroll-v2/panel_worldmap.candidate.swf",
+    "/tmp/witcher-audit/details-scroll-v2/scripts"
+  ],
+  "importRecipe": {
+    "operator": "root",
+    "target": "Private clone MapMenu resource through existing guarded native g0 import helper",
+    "candidateSWF": "/tmp/witcher-audit/details-scroll-v2/panel_worldmap.candidate.swf",
+    "candidateSHA256": "0301cd72ed8ff96b6cf93a8ac373eb3e1282454f9674d4844260c68cdf0f5e9d",
+    "nativeSourcesChanged": false,
+    "supportABCChanged": false,
+    "requiredReadback": [
+      "All candidate ABC tag bytes equal imported GFX ABC tag bytes.",
+      "All native resource/tag membership preserved.",
+      "Owned Map bytecode gate passes imported GFX.",
+      "Protected original files unchanged."
+    ],
+    "deploymentPerformed": false
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "recordedAtUtc": "2026-10-11T12:41:32.206675+00:00",
+  "userInstruction": "Finish project without recurring two-hour permission requests",
+  "authorization": "continuing isolated Windows testing and local implementation",
+  "compile": "/mnt/data/user/agent-state/the-traveler/completion-20261011/compile71-authored-v1/operation.json",
+  "deployment": "/mnt/data/user/agent-state/the-traveler/completion-20261011/deploy71-authored-v1/receipt.json",
+  "sessionDirectory": "/mnt/data/user/agent-state/the-traveler/windows-resume-20261010/cold71-authored-ac5b1c77a8dd406d9a0356745c2dc294",
+  "process": {
+    "pid": 25824,
+    "startedUtc": "2026-10-11T12:04:00.8232482Z"
+  },
+  "controller": "/mnt/data/user/agent-state/the-traveler/completion-20261011/controller71-resume-v16.py",
+  "interactiveExecSession": 16755,
+  "loaderPackage": "/mnt/data/user/agent-state/the-traveler/created-save-repeat-history-v16",
+  "fixEvidence": "/mnt/data/user/agent-state/the-traveler/completion-20261011/repeated-history-v16-check.json",
+  "currentState": "fixture_loaded; exact created save native ready true, load serial1; PC in use, no further desktop input",
+  "remaining": "Rendered catalogue/Next/region/HUD checks, controlled owned save/reload, remaining accepted native implementation and release, then web",
+  "completedFullRequirements": 0,
+  "personalSavesProtected": true,
+  "originalProjectProtected": true,
+  "continuationEvidence": "/mnt/data/user/agent-state/the-traveler/windows-resume-20261010/cold71-authored-ac5b1c77a8dd406d9a0356745c2dc294/continue-after-freshness-rejection.json",
+  "productSources": "/mnt/data/user/agent-state/the-traveler/completion-20261011/product71-sources-v2/preparation.json",
+  "neverReplay": "Do not call start(), launch, focus or Load Game for live PID25824. Existing exec16755 owns fixture_loaded. No desktop inputs until user releases PC; prepare protected normal close before restart.",
+  "minimumGraphicsPreparation": "/mnt/data/user/agent-state/the-traveler/completion-20261011/minimum-graphics-nvidia-v2/preparation.json",
+  "desktopAvailability": "User is using PC; continue local work",
+  "nativeTestProtectionEstablished": false,
+  "productCompileBundle": "/mnt/data/user/agent-state/the-traveler/completion-20261011/native72-product-v1/preparation.json",
+  "localChecks": "/mnt/data/user/agent-state/the-traveler/completion-20261011/minimum-product-local-checks-v1/receipt.json",
+  "structuredPreferenceRetry": "/mnt/data/user/agent-state/the-traveler/completion-20261011/minimum-graphics-memory-retry.json"
+}

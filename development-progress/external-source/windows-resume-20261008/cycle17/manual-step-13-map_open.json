@@ -1,0 +1,34 @@
+{
+  "index": 13,
+  "name": "map_open",
+  "state": "visual_pending",
+  "identity": {
+    "pid": 26408,
+    "startedUtc": "2026-10-08T05:40:45.6517471Z",
+    "hwnd": 1317226
+  },
+  "inputIds": [
+    "8066b055a70d46428893ff973f687806"
+  ],
+  "native": {
+    "nativeMapInitialized": true,
+    "mapRenderedVerified": false
+  },
+  "capture": {
+    "file": "/mnt/data/user/agent-state/the-traveler/windows-resume-20261008/cycle17/504fade78a164258a95ccf038345e24c.png",
+    "captureMode": "visible-screen-region",
+    "targetPixelsVerified": false,
+    "visualStateVerified": false,
+    "visualPending": true
+  },
+  "captureWindowRect": [
+    -10,
+    -10,
+    2170,
+    3790
+  ],
+  "captureSHA256": "5233e0d87260ce94c7b5eaa777c2f8155cc7d0717d79af53433bd2c79a6abc1c",
+  "expectedVisualState": "map",
+  "finishedUtc": "2026-10-08T05:57:32.603309Z",
+  "smokeVerified": false
+}

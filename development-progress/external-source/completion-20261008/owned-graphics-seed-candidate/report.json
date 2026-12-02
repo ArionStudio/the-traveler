@@ -1,0 +1,311 @@
+{
+  "schemaVersion": 1,
+  "scope": "Local nondeployed graphics-only seed experiment; runtime settings loader/source unverified.",
+  "source": {
+    "path": "/mnt/data/user/agent-state/the-traveler/completion-20261008/cold-session-c8ed05a0325c43e6b00f7fe4aefdaac0/exit-evidence/personal-editoruser.settings",
+    "sha256": "c66d9f8b47fc5def8f896b26fa24aa54bc06c01ebd0cb659a234b6f56bcedc28"
+  },
+  "ownedObserved": {
+    "path": "/mnt/data/user/agent-state/the-traveler/completion-20261008/cold-session-584415d743514b148c3faf59a2a908e6/exit-evidence/owned-editoruser-after.settings",
+    "sha256": "949d7bb6186b9cd37e0e21d4bf5757f34ad3a1d0733147f75daa55fd5c8e5b06"
+  },
+  "sections": [
+    "Rendering/RT/HBIL",
+    "Rendering/RT/PathTracer",
+    "PostProcess",
+    "Rendering/RT/RoughnessRemap",
+    "Rendering/DRS",
+    "LevelOfDetail",
+    "General",
+    "Rendering/RT",
+    "Rendering",
+    "Rendering/TAA",
+    "Rendering/SpeedTree",
+    "Rendering/TrimGrass",
+    "Rendering/Shadows",
+    "Foliage"
+  ],
+  "knownWorkingReference": true,
+  "syntheticRenderingKeysAdded": false,
+  "containsViewportInputGameplaySaveLocalizationOrProfileSections": false,
+  "personalFilesChanged": false,
+  "windowsOperationsPerformed": false,
+  "candidates": [
+    {
+      "path": "/mnt/data/user/agent-state/the-traveler/completion-20261008/owned-graphics-seed-candidate/editoruser.settings.graphics-section-replacement.candidate",
+      "sha256": "2bfe43cadb4b3af62ffbe94ac4b1b4c0fbd4eabe4b9685962dcb34ff829c9596",
+      "bytes": 7672
+    },
+    {
+      "path": "/mnt/data/user/agent-state/the-traveler/completion-20261008/owned-graphics-seed-candidate/user.settings.graphics-only.candidate",
+      "sha256": "6b1b5f67cb66fa02ea42d784f884c383c8b81cfe999727bd9019dd4aed1dbbc7",
+      "bytes": 3432
+    }
+  ],
+  "checks": {
+    "workingGraphicsSectionsExact": true,
+    "unrelatedEditorSectionsByteExact": true,
+    "seedSectionAllowlistExact": true
+  },
+  "runtimeGate": "Choose the actual owned-profile settings input only after filename/native-load evidence. Check exact rendering values after PROJECT initialization before fixture load; mere prelaunch file hashes do not establish runtime application.",
+  "postProjectObservation": [
+    {
+      "path": "/mnt/data/user/agent-state/the-traveler/completion-20261008/cold-session-123fc8a09e40434491888b82f0be572a/read-only-graphics/post-project-dx12user.settings",
+      "sha256": "6b1b5f67cb66fa02ea42d784f884c383c8b81cfe999727bd9019dd4aed1dbbc7",
+      "workingGraphicsDifferences": 0,
+      "differences": []
+    },
+    {
+      "path": "/mnt/data/user/agent-state/the-traveler/completion-20261008/cold-session-123fc8a09e40434491888b82f0be572a/read-only-graphics/post-project-editoruser.settings",
+      "sha256": "601352278bdc499d0d0fe3d2f7c426535b96059a07611148a3ab9e37878c4749",
+      "workingGraphicsDifferences": 33,
+      "differences": [
+        {
+          "section": "PostProcess",
+          "key": "AAMode",
+          "knownWorking": "1",
+          "observed": "5"
+        },
+        {
+          "section": "LevelOfDetail",
+          "key": "DecalsHideDistance",
+          "knownWorking": "15",
+          "observed": "90"
+        },
+        {
+          "section": "Rendering/RT",
+          "key": "EnableRT",
+          "knownWorking": "false",
+          "observed": "true"
+        },
+        {
+          "section": "Rendering/RT",
+          "key": "Shadows",
+          "knownWorking": "0",
+          "observed": "2"
+        },
+        {
+          "section": "Rendering/RT",
+          "key": "EnableRtRadiance",
+          "knownWorking": "false",
+          "observed": "true"
+        },
+        {
+          "section": "Rendering/RT",
+          "key": "RTAOEnabled",
+          "knownWorking": "false",
+          "observed": "true"
+        },
+        {
+          "section": "Rendering",
+          "key": "GrassDensity",
+          "knownWorking": "1400",
+          "observed": "6000"
+        },
+        {
+          "section": "Rendering",
+          "key": "GlobalOceanTesselationFactor",
+          "knownWorking": "8",
+          "observed": "52"
+        },
+        {
+          "section": "Rendering",
+          "key": "CascadeShadowFadeTreshold",
+          "knownWorking": "2",
+          "observed": "1"
+        },
+        {
+          "section": "Rendering",
+          "key": "CascadeShadowDistanceScale2",
+          "knownWorking": "1",
+          "observed": "1.5"
+        },
+        {
+          "section": "Rendering",
+          "key": "MaxTextureAnizotropy",
+          "knownWorking": "4",
+          "observed": "16"
+        },
+        {
+          "section": "Rendering",
+          "key": "MaxCascadeCount",
+          "knownWorking": "3",
+          "observed": null
+        },
+        {
+          "section": "Rendering",
+          "key": "UseDynamicWaterSimulation",
+          "knownWorking": "false",
+          "observed": null
+        },
+        {
+          "section": "Rendering",
+          "key": "TextureMemoryBudget",
+          "knownWorking": "600",
+          "observed": null
+        },
+        {
+          "section": "Rendering",
+          "key": "CascadeShadowDistanceScale3",
+          "knownWorking": "1",
+          "observed": "1.5"
+        },
+        {
+          "section": "Rendering",
+          "key": "MeshLODDistanceScale",
+          "knownWorking": "1",
+          "observed": "1.5"
+        },
+        {
+          "section": "Rendering",
+          "key": "MaxSpotShadowSize",
+          "knownWorking": "256",
+          "observed": null
+        },
+        {
+          "section": "Rendering",
+          "key": "MaxTextureSize",
+          "knownWorking": "2048",
+          "observed": null
+        },
+        {
+          "section": "Rendering",
+          "key": "SSREnabled",
+          "knownWorking": "false",
+          "observed": "true"
+        },
+        {
+          "section": "Rendering",
+          "key": "TerrainScreenSpaceErrorThreshold",
+          "knownWorking": "4",
+          "observed": "1.6"
+        },
+        {
+          "section": "Rendering",
+          "key": "TerrainScreenSpaceErrorThresholdFar",
+          "knownWorking": "8",
+          "observed": "3.5"
+        },
+        {
+          "section": "Rendering",
+          "key": "MaxCubeShadowSize",
+          "knownWorking": "256",
+          "observed": null
+        },
+        {
+          "section": "Rendering",
+          "key": "DetailTextureDownscale",
+          "knownWorking": "1",
+          "observed": null
+        },
+        {
+          "section": "Rendering",
+          "key": "TextureDownscale",
+          "knownWorking": "1",
+          "observed": null
+        },
+        {
+          "section": "Rendering",
+          "key": "TerrainErrorMetricMultiplier",
+          "knownWorking": "30",
+          "observed": null
+        },
+        {
+          "section": "Rendering",
+          "key": "CascadeShadowDistanceScale0",
+          "knownWorking": "1",
+          "observed": "1.8"
+        },
+        {
+          "section": "Rendering",
+          "key": "CascadeShadowDistanceScale1",
+          "knownWorking": "1",
+          "observed": "1.5"
+        },
+        {
+          "section": "Rendering/SpeedTree",
+          "key": "GrassDistanceScale",
+          "knownWorking": "1",
+          "observed": "2.5"
+        },
+        {
+          "section": "Rendering/SpeedTree",
+          "key": "FoliageDistanceScale",
+          "knownWorking": "1",
+          "observed": "1.8"
+        },
+        {
+          "section": "Rendering/SpeedTree",
+          "key": "FoliageShadowDistanceScale",
+          "knownWorking": "8",
+          "observed": "54"
+        },
+        {
+          "section": "Rendering/SpeedTree",
+          "key": "GrassRingSize",
+          "knownWorking": "2097152",
+          "observed": "8388608"
+        },
+        {
+          "section": "Rendering/Shadows",
+          "key": "ScreenShadows",
+          "knownWorking": "false",
+          "observed": "true"
+        },
+        {
+          "section": "Foliage",
+          "key": "MaxVisibilityDepth",
+          "knownWorking": "4",
+          "observed": "24"
+        }
+      ]
+    },
+    {
+      "path": "/mnt/data/user/agent-state/the-traveler/completion-20261008/cold-session-123fc8a09e40434491888b82f0be572a/read-only-graphics/post-project-user.settings",
+      "sha256": "6b1b5f67cb66fa02ea42d784f884c383c8b81cfe999727bd9019dd4aed1dbbc7",
+      "workingGraphicsDifferences": 0,
+      "differences": []
+    }
+  ],
+  "nativeAPIs": [
+    {
+      "path": "/tmp/witcher-feasibility-current/scripts/game/inGameConfigWrapper.ws",
+      "line": 12,
+      "signature": "ApplyGroupPreset(groupName:name,presetIdx:int)"
+    },
+    {
+      "path": "/tmp/witcher-feasibility-current/scripts/game/inGameConfigWrapper.ws",
+      "line": 21,
+      "signature": "GetVarValue(groupCName:name,varCName:name):string"
+    },
+    {
+      "path": "/tmp/witcher-feasibility-current/scripts/game/inGameConfigWrapper.ws",
+      "line": 23,
+      "signature": "SetVarValue(groupName:name,varName:name,varValue:string)"
+    },
+    {
+      "path": "/tmp/witcher-feasibility-current/scripts/game/inGameConfigWrapper.ws",
+      "line": 52,
+      "signature": "GetRawConfigValueByStr(groupName:string,varName:string):string"
+    },
+    {
+      "path": "/tmp/witcher-feasibility-current/scripts/game/inGameConfigWrapper.ws",
+      "line": 53,
+      "signature": "SetRawConfigValueByStr(groupName:string,varName:string,varValue:string)"
+    },
+    {
+      "path": "/tmp/witcher-feasibility-current/scripts/game/gui/main_menu/ingamemenu/igmOptions.ws",
+      "line": 1339,
+      "usage": "Stock preset change invokes ApplyGroupPreset through native wrapper."
+    }
+  ],
+  "diagnosis": {
+    "verified": "Post-project editoruser regenerates 33 graphics differences while both user and dx12 seeds retain working values.",
+    "notVerified": "No captured script call proves which native editor initializer/preset performs replacement. ConfigVersion is7 in both working and regenerated editor files.",
+    "existingUIPath": "View > Settings; CTRL+ALT+F",
+    "uiReference": "https://cdprojektred.atlassian.net/wiki/spaces/W3REDkit/pages/48398351",
+    "specificRenderingTreeVerified": false,
+    "stockGraphicsConsoleExecFound": false,
+    "smallestNextCheck": "Inspect native Settings property tree after project initialization, observe active Rendering/RT values before fixture load. If editor exposes these properties, edit there and re-read instead of relying on file seeding. New console getter/setter would require an explicit compiled diagnostic, not an invented existing command."
+  }
+}

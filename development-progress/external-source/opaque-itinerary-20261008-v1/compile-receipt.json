@@ -1,0 +1,34 @@
+{
+  "atUtc": "2026-10-08T01:44:21.665474+00:00",
+  "receipts": [
+    {
+      "command": [
+        "javac",
+        "-cp",
+        "/tmp/witcher-audit/ffdec/ffdec.jar:/tmp/witcher-audit/ffdec/lib/*",
+        "-d",
+        "/mnt/data/user/agent-state/the-traveler/opaque-itinerary-20261008-v1",
+        "/home/user/projects/private/the-traveler/mod-development/native-ui-probe/CompileItinerary.java"
+      ],
+      "exitCode": 0,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "java",
+        "-cp",
+        "/mnt/data/user/agent-state/the-traveler/opaque-itinerary-20261008-v1:/tmp/witcher-audit/ffdec/ffdec.jar:/tmp/witcher-audit/ffdec/lib/*",
+        "CompileItinerary",
+        "/home/user/projects/private/the-traveler/mod-development/native-ui-probe/source/TravelerItinerary.as",
+        "/home/user/projects/private/the-traveler/mod-development/native-ui-probe/source/TravelerJournalSession.as",
+        "/mnt/data/user/agent-state/the-traveler/opaque-itinerary-20261008-v1/TravelerJournalSession.abc"
+      ],
+      "exitCode": 0,
+      "stdout": "Compiled classes=2 methodBodies=47 bytes=12367\n",
+      "stderr": ""
+    }
+  ],
+  "nativeRuntimeVerified": false,
+  "windowsContacted": false
+}

@@ -1,0 +1,1464 @@
+{
+  "format": "witcher-native-cutoff-graph-source-review-v1",
+  "atUtc": "2026-10-06T18:26:49.577219+00:00",
+  "status": "selected-source-traces-established; whole-catalogue-semantic-audit-and-native-runtime-incomplete",
+  "scope": {
+    "catalogueDeadlineRules": 58,
+    "authoredMissingSteps": 5,
+    "affectedRules": 5,
+    "affectedQuestEntries": 5,
+    "missingReferenceOccurrences": 7,
+    "selectedPrivateResources": 15,
+    "phaseResources": 13,
+    "sceneResources": 2,
+    "allCatalogueGraphsAudited": false,
+    "semanticValidationComplete": false,
+    "nativeRuntimeTested": false,
+    "nativeToolsExecuted": false,
+    "windowsWrites": false,
+    "applicationChanged": false,
+    "saveFilesModified": false
+  },
+  "provenance": {
+    "atUtc": "2026-10-06T18:14:29.831327+00:00",
+    "target": "user@windows-pc",
+    "method": "ReadAllBytes over SSH; Windows files unchanged; local private raw copies only. No editor/compiler/runtime execution.",
+    "sourceOwner": "official installed REDkit",
+    "sourceMatchesInstalledGameRuntime": "unverified",
+    "updatedAtUtc": "2026-10-06T18:19:50.345969+00:00",
+    "files": [
+      {
+        "relative": "quests/part_1/q302_mafia.w2phase",
+        "source": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3 REDkit\\r4data\\quests\\part_1\\q302_mafia.w2phase",
+        "bytes": 626692,
+        "sha256": "4dc03f54e8f58561c33fd40020d613ba34f40790493c401b1fbfb625c0d63194",
+        "exportCount": 5316,
+        "readerReportedPropertyBoundaryErrors": 0,
+        "uniqueDirectedConnections": 842
+      },
+      {
+        "relative": "quests/part_1/q303_treasure.w2phase",
+        "source": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3 REDkit\\r4data\\quests\\part_1\\q303_treasure.w2phase",
+        "bytes": 1002225,
+        "sha256": "31882f56c7582e2c56350f2f316b73faad791caed87d88b6e83c5c355444d29e",
+        "exportCount": 8810,
+        "readerReportedPropertyBoundaryErrors": 0,
+        "uniqueDirectedConnections": 1353
+      },
+      {
+        "relative": "quests/part_3/q310_pregeels_new.w2phase",
+        "source": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3 REDkit\\r4data\\quests\\part_3\\q310_pregeels_new.w2phase",
+        "bytes": 2051415,
+        "sha256": "335eec3f8ad9bff0bbc5768fe5ee9ea2859523ed114c35965df413b4bd190a2a",
+        "exportCount": 18983,
+        "readerReportedPropertyBoundaryErrors": 0,
+        "uniqueDirectedConnections": 3058
+      },
+      {
+        "relative": "quests/sidequests/no_mans_land/sq106_killbill.w2phase",
+        "source": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3 REDkit\\r4data\\quests\\sidequests\\no_mans_land\\sq106_killbill.w2phase",
+        "bytes": 264673,
+        "sha256": "44afcbbcaaa86a8ec18e7112c0fda4ea02e13309a99f379420fc54a88edde60e",
+        "exportCount": 2376,
+        "readerReportedPropertyBoundaryErrors": 0,
+        "uniqueDirectedConnections": 344
+      },
+      {
+        "relative": "quests/minor_quests/novigrad/mq3005_bad_alley.w2phase",
+        "source": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3 REDkit\\r4data\\quests\\minor_quests\\novigrad\\mq3005_bad_alley.w2phase",
+        "bytes": 112192,
+        "sha256": "fd8a8098928edf5a0a8283a9f2159023306be9ecc708d1bb0af511ba0289d3ee",
+        "exportCount": 984,
+        "readerReportedPropertyBoundaryErrors": 0,
+        "uniqueDirectedConnections": 162
+      },
+      {
+        "relative": "quests/minor_quests/novigrad/mq3012_jade_statuettes.w2phase",
+        "source": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3 REDkit\\r4data\\quests\\minor_quests\\novigrad\\mq3012_jade_statuettes.w2phase",
+        "bytes": 97462,
+        "sha256": "729039822f7a222a77ed9637267effe8433a7bcf0023845d54f99bd5281af586",
+        "exportCount": 920,
+        "readerReportedPropertyBoundaryErrors": 0,
+        "uniqueDirectedConnections": 162
+      },
+      {
+        "relative": "quests/minor_quests/skellige/mq2020_flesh_for_cash_business.w2phase",
+        "source": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3 REDkit\\r4data\\quests\\minor_quests\\skellige\\mq2020_flesh_for_cash_business.w2phase",
+        "bytes": 204309,
+        "sha256": "fa86472b73ef57838dd39c3f4dcb3aa9dc9676319907ac9cd5ed5d6132e7008b",
+        "exportCount": 1714,
+        "readerReportedPropertyBoundaryErrors": 0,
+        "uniqueDirectedConnections": 256
+      },
+      {
+        "relative": "quests/part_1/part_1_sidequests.w2phase",
+        "source": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3 REDkit\\r4data\\quests\\part_1\\part_1_sidequests.w2phase",
+        "bytes": 368100,
+        "sha256": "e7536ee89c75ef29bb5f90d961eff6ce2a7d7be7142c1d0cb959781a3a72e271",
+        "exportCount": 3209,
+        "readerReportedPropertyBoundaryErrors": 0,
+        "uniqueDirectedConnections": 396
+      },
+      {
+        "relative": "quests/main_npcs/default_dialogues/triss_default.w2scene",
+        "source": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3 REDkit\\r4data\\quests\\main_npcs\\default_dialogues\\triss_default.w2scene",
+        "bytes": 227142,
+        "sha256": "4bf87fe5b8dd9d5b6735c61ff19131f1e6347272712b951e6a6e14d5a82c163d",
+        "exportCount": 871,
+        "readerReportedPropertyBoundaryErrors": 0
+      },
+      {
+        "relative": "quests/part_3/q210_precanaris.w2phase",
+        "source": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3 REDkit\\r4data\\quests\\part_3\\q210_precanaris.w2phase",
+        "bytes": 795080,
+        "sha256": "324362b1593b70d123a3e34dfe1ab147a729553c1aeb1461766a8af72e402f34",
+        "exportCount": 7139,
+        "readerReportedPropertyBoundaryErrors": 0,
+        "uniqueDirectedConnections": 1122
+      },
+      {
+        "relative": "quests/part_1/quest_files/q302_mafia/phases/cleaver.w2phase",
+        "source": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3 REDkit\\r4data\\quests\\part_1\\quest_files\\q302_mafia\\phases\\cleaver.w2phase",
+        "bytes": 85433,
+        "sha256": "0f01ec7798fb5966133dd4cf062ab18f4d1f6f4441a7d0691b0c5e871e6f8ddf",
+        "exportCount": 785,
+        "readerReportedPropertyBoundaryErrors": 0,
+        "uniqueDirectedConnections": 122
+      },
+      {
+        "relative": "quests/part_1/quest_files/q302_mafia/phases/camp.w2phase",
+        "source": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3 REDkit\\r4data\\quests\\part_1\\quest_files\\q302_mafia\\phases\\camp.w2phase",
+        "bytes": 56156,
+        "sha256": "8ce4e789eff0cc13d10c54e7b4fda911e5898dd80656c5ce9abd99bcf50cdf62",
+        "exportCount": 404,
+        "readerReportedPropertyBoundaryErrors": 0,
+        "uniqueDirectedConnections": 64
+      },
+      {
+        "relative": "quests/part_1/quest_files/q303_treasure/phases/q303_triss_outside_outpost.w2phase",
+        "source": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3 REDkit\\r4data\\quests\\part_1\\quest_files\\q303_treasure\\phases\\q303_triss_outside_outpost.w2phase",
+        "bytes": 74275,
+        "sha256": "ed3cae846b97203c56bb371aac7ae47be29bf73e579618895f579ac2f43e907c",
+        "exportCount": 636,
+        "readerReportedPropertyBoundaryErrors": 0,
+        "uniqueDirectedConnections": 107
+      },
+      {
+        "relative": "quests/sidequests/no_mans_land/quest_files/sq106_killbill/scenes/sq106_04_lambert_before_vienne.w2scene",
+        "source": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3 REDkit\\r4data\\quests\\sidequests\\no_mans_land\\quest_files\\sq106_killbill\\scenes\\sq106_04_lambert_before_vienne.w2scene",
+        "bytes": 115641,
+        "sha256": "d3434a70fb0769075bbe8ad19bd246d47d3f79046b9fb35e9621534f5ed7455e",
+        "exportCount": 434,
+        "readerReportedPropertyBoundaryErrors": 0
+      },
+      {
+        "relative": "quests/sidequests/no_mans_land/quest_files/sq106_killbill/phases/sq106_hammond.w2phase",
+        "source": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3 REDkit\\r4data\\quests\\sidequests\\no_mans_land\\quest_files\\sq106_killbill\\phases\\sq106_hammond.w2phase",
+        "bytes": 49898,
+        "sha256": "af1c1ae0b68d1f47f57c9d3f0a58cbe1e8bb141de6557c65a6b7c0ae8122f055",
+        "exportCount": 450,
+        "readerReportedPropertyBoundaryErrors": 0,
+        "uniqueDirectedConnections": 64
+      }
+    ],
+    "readerSha256": "875ffc929708c6d03b22bf60404675fab2d2d7c1ec1a88ba5fee16dadf77ae0a",
+    "traceReaderSha256": "d22677278235e067d21d78473d831f54e7246b3f2165cd229aff7d7ad3341bda",
+    "journalIndexSha256": "ba6ab4463dcf4e671659c1c16147308dea665df19ddb1028cd97c36c719a5228",
+    "rawResourcesPublished": false
+  },
+  "readerChecks": {
+    "reportedPropertyBoundaryErrors": 0,
+    "phaseExportCount": 51726,
+    "phaseDirectedConnectionCount": 8052,
+    "direction": "Resolve sockets by explicit LSD_Output, not serialized connection source field; reject ambiguous direction. Deduplicate by endpoint socket IDs, retain mirrored serialized edge IDs.",
+    "journalTargetCheck": "Every published target GUID resolves to exact class and native journal file. Each published direct edge was asserted in the parsed graph.",
+    "limits": [
+      "A custom read-only metadata reader, not a REDkit execution or full-format validation.",
+      "Uninterpreted/default properties, phase activation, native scheduler/cut control, imported phases and scene execution can alter behavior.",
+      "Installed REDkit raw sources are official tool resources, but their identity with the installed 5.00c runtime has not been established.",
+      "Source node/edge presence does not show that a current save has traversed it or when a pre-loss warning can run."
+    ]
+  },
+  "cases": [
+    {
+      "affectedQuest": {
+        "guid": "6ef66a4f4a74160d9d1b88bf4891a5c4",
+        "class": "CJournalQuest",
+        "file": "gameplay\\journal\\quests\\mq3005badalley.journal",
+        "resourceIndex": 2
+      },
+      "resource": "quests/minor_quests/novigrad/mq3005_bad_alley.w2phase",
+      "observed": "Within the active escort phase, a >=45m player-to-escort condition or an actor-killed fact connects to Failure on the whole quest.",
+      "conditions": [
+        {
+          "index": 186,
+          "class": "CQuestPauseConditionBlock",
+          "parent": 126,
+          "properties": {
+            "guid": "aa88c1ca43a65c605e60e9929abd23e6",
+            "name": "mq3005_noble >= 45 meters",
+            "conditions": [
+              223,
+              225
+            ]
+          }
+        },
+        {
+          "index": 223,
+          "class": "CQuestActorCondition",
+          "parent": 186,
+          "properties": {
+            "name": "mq3005_noble >= 45 meters",
+            "checkType": 224,
+            "actorTag": "PLAYER"
+          }
+        },
+        {
+          "index": 224,
+          "class": "CQCDistanceTo",
+          "parent": 223,
+          "properties": {
+            "compareFunc": "CF_GreaterEqual",
+            "targetNodeTag": "mq3005_noble",
+            "distance": 45.0
+          }
+        },
+        {
+          "index": 225,
+          "class": "CQuestFactsDBCondition",
+          "parent": 186,
+          "properties": {
+            "name": "actor_mq3005_noble_was_killed >= 1",
+            "factId": "actor_mq3005_noble_was_killed",
+            "value": 1,
+            "compareFunc": "CF_GreaterEqual"
+          }
+        }
+      ],
+      "distanceFailurePath": [
+        {
+          "edge": 190,
+          "source": 186,
+          "sourceSocketIndex": 189,
+          "destinationSocketIndex": 192,
+          "sourceSocket": "mq3005_noble >= 45 meters",
+          "destination": 191,
+          "destinationSocket": "In",
+          "serializedEdgeAliases": [
+            190,
+            222
+          ]
+        },
+        {
+          "edge": 194,
+          "source": 191,
+          "sourceSocketIndex": 193,
+          "destinationSocketIndex": 196,
+          "sourceSocket": "Out",
+          "destination": 195,
+          "destinationSocket": "In",
+          "serializedEdgeAliases": [
+            194,
+            221
+          ]
+        },
+        {
+          "edge": 199,
+          "source": 195,
+          "sourceSocketIndex": 198,
+          "destinationSocketIndex": 201,
+          "sourceSocket": "Out",
+          "destination": 200,
+          "destinationSocket": "Failure",
+          "serializedEdgeAliases": [
+            199,
+            217
+          ]
+        }
+      ],
+      "deathFailurePath": [
+        {
+          "edge": 218,
+          "source": 186,
+          "sourceSocketIndex": 219,
+          "destinationSocketIndex": 196,
+          "sourceSocket": "actor_mq3005_noble_was_killed >= 1",
+          "destination": 195,
+          "destinationSocket": "In",
+          "serializedEdgeAliases": [
+            218,
+            220
+          ]
+        },
+        {
+          "edge": 199,
+          "source": 195,
+          "sourceSocketIndex": 198,
+          "destinationSocketIndex": 201,
+          "sourceSocket": "Out",
+          "destination": 200,
+          "destinationSocket": "Failure",
+          "serializedEdgeAliases": [
+            199,
+            217
+          ]
+        }
+      ],
+      "context": "The escort indicator is enabled before this pause block. Distance alone outside this phase is not a global failure predicate. Exact engine distance semantics, phase activation and warning/interception timing remain unverified.",
+      "boundaryMappingGap": "The authored q303:6 step remains unmapped. Candidate journal goal 5b1260704d0a83d7fb613393dbdfc137 exists but is not a journal target in the inspected q303 main phase or selected outside-outpost phase.",
+      "wiki": [
+        {
+          "url": "https://witcher.fandom.com/wiki/Count_Reuven%27s_Treasure",
+          "claim": "Waterfront opportunity is unavailable once the witch-hunter outpost section starts."
+        }
+      ],
+      "verificationNeeded": [
+        "Active escort before/after abandonment or death, native whole-quest status and older-save rollback.",
+        "Find actual activation/end of the outpost entry boundary, rather than promote a title-similar journal candidate."
+      ]
+    },
+    {
+      "affectedQuest": {
+        "guid": "61f509304f9f98e3adf189b30f4b59ea",
+        "class": "CJournalQuest",
+        "file": "gameplay\\journal\\quests\\q302war.journal",
+        "resourceIndex": 2
+      },
+      "resource": "quests/part_1/quest_files/q302_mafia/phases/cleaver.w2phase",
+      "observed": "Two activated pause guards feed the whole-quest Failure socket: q302_whoreson_found and q302_cleaver_thugs_dead. The resource also has reward branches entering the same Failure socket, so reaching this block is not a unique cause.",
+      "guardNodes": [
+        {
+          "index": 277,
+          "class": "CQuestPauseConditionBlock",
+          "parent": 2,
+          "properties": {
+            "guid": "c194726c474490bcb2c02c83c8c2dc7b",
+            "name": "If q302_whoreson",
+            "conditions": [
+              279
+            ]
+          }
+        },
+        {
+          "index": 279,
+          "class": "CQuestFactsDBCondition",
+          "parent": 277,
+          "properties": {
+            "factId": "q302_whoreson",
+            "queryFact": "QF_DoesExist",
+            "value": 1,
+            "compareFunc": "CF_GreaterEqual"
+          }
+        },
+        {
+          "index": 309,
+          "class": "CQuestPauseConditionBlock",
+          "parent": 2,
+          "properties": {
+            "guid": "129d8b9246d883f647dc13afba409b24",
+            "name": "q302_whoreson_found",
+            "conditions": [
+              311
+            ]
+          }
+        },
+        {
+          "index": 311,
+          "class": "CQuestFactsDBCondition",
+          "parent": 309,
+          "properties": {
+            "factId": "q302_whoreson_found",
+            "queryFact": "QF_DoesExist",
+            "value": 1
+          }
+        },
+        {
+          "index": 639,
+          "class": "CQuestPauseConditionBlock",
+          "parent": 2,
+          "properties": {
+            "guid": "83490cee4cb8e546a3edf2a05cb91f2a",
+            "name": "If q302_cleaver_thugs_dead",
+            "conditions": [
+              641
+            ]
+          }
+        },
+        {
+          "index": 641,
+          "class": "CQuestFactsDBCondition",
+          "parent": 639,
+          "properties": {
+            "factId": "q302_cleaver_thugs_dead",
+            "queryFact": "QF_DoesExist",
+            "value": 1,
+            "compareFunc": "CF_GreaterEqual"
+          }
+        },
+        {
+          "index": 652,
+          "class": "CQuestConditionBlock",
+          "parent": 2,
+          "properties": {
+            "guid": "4ecbbbf24a18e465464a70b37ad97438",
+            "name": "q302_reward_cleaver_full",
+            "questCondition": 654
+          }
+        },
+        {
+          "index": 654,
+          "class": "CQuestFactsDBCondition",
+          "parent": 652,
+          "properties": {
+            "factId": "q302_reward_cleaver_full",
+            "queryFact": "QF_DoesExist",
+            "value": 1
+          }
+        },
+        {
+          "index": 753,
+          "class": "CQuestConditionBlock",
+          "parent": 2,
+          "properties": {
+            "guid": "ee5b2e264419c8464aac5793c3ab9661",
+            "name": "q302_reward_cleaver_half",
+            "questCondition": 755
+          }
+        },
+        {
+          "index": 755,
+          "class": "CQuestFactsDBCondition",
+          "parent": 753,
+          "properties": {
+            "factId": "q302_reward_cleaver_half",
+            "queryFact": "QF_DoesExist",
+            "value": 1
+          }
+        }
+      ],
+      "foundFailurePath": [
+        {
+          "edge": 308,
+          "source": 277,
+          "sourceSocketIndex": 278,
+          "destinationSocketIndex": 310,
+          "sourceSocket": null,
+          "destination": 309,
+          "destinationSocket": "In",
+          "serializedEdgeAliases": [
+            308,
+            775
+          ]
+        },
+        {
+          "edge": 314,
+          "source": 309,
+          "sourceSocketIndex": 313,
+          "destinationSocketIndex": 316,
+          "sourceSocket": null,
+          "destination": 315,
+          "destinationSocket": "Failure",
+          "serializedEdgeAliases": [
+            314,
+            646
+          ]
+        }
+      ],
+      "thugsFailurePath": [
+        {
+          "edge": 643,
+          "source": 7,
+          "sourceSocketIndex": 8,
+          "destinationSocketIndex": 642,
+          "sourceSocket": "Decided_now",
+          "destination": 639,
+          "destinationSocket": "In",
+          "serializedEdgeAliases": [
+            643,
+            778
+          ]
+        },
+        {
+          "edge": 638,
+          "source": 639,
+          "sourceSocketIndex": 640,
+          "destinationSocketIndex": 316,
+          "sourceSocket": null,
+          "destination": 315,
+          "destinationSocket": "Failure",
+          "serializedEdgeAliases": [
+            638,
+            645
+          ]
+        }
+      ],
+      "otherFailureInputs": [
+        {
+          "edge": 647,
+          "source": 648,
+          "sourceSocketIndex": 649,
+          "destinationSocketIndex": 316,
+          "sourceSocket": "Out",
+          "destination": 315,
+          "destinationSocket": "Failure",
+          "serializedEdgeAliases": [
+            647,
+            772
+          ]
+        },
+        {
+          "edge": 761,
+          "source": 758,
+          "sourceSocketIndex": 760,
+          "destinationSocketIndex": 316,
+          "sourceSocket": "Out",
+          "destination": 315,
+          "destinationSocket": "Failure",
+          "serializedEdgeAliases": [
+            761,
+            773
+          ]
+        },
+        {
+          "edge": 768,
+          "source": 765,
+          "sourceSocketIndex": 767,
+          "destinationSocketIndex": 316,
+          "sourceSocket": "Out",
+          "destination": 315,
+          "destinationSocket": "Failure",
+          "serializedEdgeAliases": [
+            768,
+            774
+          ]
+        }
+      ],
+      "otherFailureInputNodes": [
+        {
+          "index": 648,
+          "class": "CQuestRewardBlock",
+          "parent": 2,
+          "properties": {
+            "guid": "8dd79bf641f606e3595f6dba467344a8",
+            "rewardName": "q302_02_cleaver_reward"
+          }
+        },
+        {
+          "index": 758,
+          "class": "CQuestRewardBlock",
+          "parent": 2,
+          "properties": {
+            "guid": "8a4b73514e682376ec135b9fe2b47f5d",
+            "rewardName": "q302_02_cleaver_reward_half"
+          }
+        },
+        {
+          "index": 765,
+          "class": "CQuestRewardBlock",
+          "parent": 2,
+          "properties": {
+            "guid": "aa3b7afe46452efb8dff7f9515138598",
+            "rewardName": "q302_02_cleaver_reward_nogold"
+          }
+        }
+      ],
+      "important": "QF_DoesExist must not be flattened to a generic fact-sum>0 check. Both activation context and native final journal status matter. Reward paths require separate classification, not inference from reward names.",
+      "candidateObjectives": [
+        {
+          "guid": "66f9aa0045f66bdce10d08904fb28163",
+          "class": "CJournalQuestObjective",
+          "file": "gameplay\\journal\\quests\\q302mafia.journal",
+          "resourceIndex": 99
+        },
+        {
+          "guid": "cc7ce9d841ba1b67e8e8d99b9a42fb5b",
+          "class": "CJournalQuestObjective",
+          "file": "gameplay\\journal\\quests\\q302mafia.journal",
+          "resourceIndex": 101
+        }
+      ],
+      "boundaryMappingGap": "Meet-Roche and enter-chess-club journal goals have setters in q302, but their activation/completion has not been proven identical to the loss boundary. The found-fact writer is now traced below; native scheduling and exact warning event remain unverified.",
+      "wiki": [
+        {
+          "url": "https://witcher.fandom.com/wiki/Get_Junior",
+          "claim": "Meeting the Redanian contact can close unfinished parallel objectives and Gangs."
+        },
+        {
+          "url": "https://witcher.fandom.com/wiki/The_Gangs_of_Novigrad",
+          "claim": "Parallel progression and abandoning the dwarves during raids can cause failure."
+        }
+      ],
+      "verificationNeeded": [
+        "Native full/partial/no reward and thugs-death/found paths with quest/root status and causes.",
+        "Verify warning occurs before irreversible contact/raid progression and verify fact read/write and native phase scheduling."
+      ],
+      "foundFactWriter": {
+        "resource": "quests/part_1/q302_mafia.w2phase",
+        "nodes": [
+          {
+            "index": 346,
+            "class": "CQuestPauseConditionBlock",
+            "parent": 129,
+            "properties": {
+              "guid": "26ca0ac54ba57e8f3f7e4eb7d50a859f",
+              "name": "By main guard",
+              "conditions": [
+                743
+              ]
+            }
+          },
+          {
+            "index": 362,
+            "class": "CQuestScriptBlock",
+            "parent": 129,
+            "properties": {
+              "guid": "e05ff196430ab82a9a80c882ef1a54cd",
+              "functionName": "FadeOutQuest"
+            }
+          },
+          {
+            "index": 367,
+            "class": "CQuestPhaseBlock",
+            "parent": 129,
+            "properties": {
+              "guid": "ffaf28154c8029440c897eab26a04ba8",
+              "name": "Meeting with Radovid",
+              "embeddedGraph": 620
+            }
+          },
+          {
+            "index": 371,
+            "class": "CQuestScriptBlock",
+            "parent": 129,
+            "properties": {
+              "guid": "8d0f5e10424a0d422ccab58d47d40e1b",
+              "functionName": "FadeInQuest"
+            }
+          },
+          {
+            "index": 376,
+            "class": "CQuestFactsDBChangingBlock",
+            "parent": 129,
+            "properties": {
+              "guid": "907b822f46dc05dcf9db91809b7eaa86",
+              "factID": "q302_whoreson_found",
+              "value": 1
+            }
+          }
+        ],
+        "path": [
+          {
+            "edge": 361,
+            "source": 346,
+            "sourceSocketIndex": 349,
+            "destinationSocketIndex": 363,
+            "sourceSocket": null,
+            "destination": 362,
+            "destinationSocket": "In",
+            "serializedEdgeAliases": [
+              361,
+              742
+            ]
+          },
+          {
+            "edge": 366,
+            "source": 362,
+            "sourceSocketIndex": 365,
+            "destinationSocketIndex": 368,
+            "sourceSocket": "Out",
+            "destination": 367,
+            "destinationSocket": "In",
+            "serializedEdgeAliases": [
+              366,
+              741
+            ]
+          },
+          {
+            "edge": 370,
+            "source": 367,
+            "sourceSocketIndex": 369,
+            "destinationSocketIndex": 372,
+            "sourceSocket": "Out",
+            "destination": 371,
+            "destinationSocket": "In",
+            "serializedEdgeAliases": [
+              370,
+              618
+            ]
+          },
+          {
+            "edge": 375,
+            "source": 371,
+            "sourceSocketIndex": 374,
+            "destinationSocketIndex": 377,
+            "sourceSocket": "Out",
+            "destination": 376,
+            "destinationSocket": "In",
+            "serializedEdgeAliases": [
+              375,
+              617
+            ]
+          }
+        ],
+        "observed": "The found-fact write follows the output of Meeting with Radovid and FadeInQuest. The earlier guard also completes the enter-chess-club objective. This is a source sequence, not a proved runtime event subscription or precise wiki-boundary equivalence."
+      }
+    },
+    {
+      "affectedQuests": [
+        {
+          "guid": "6f0d2fff481e93d1cbfec0bc57e0ee02",
+          "class": "CJournalQuest",
+          "file": "gameplay\\journal\\quests\\mq3012noblestatuette.journal",
+          "resourceIndex": 2
+        },
+        {
+          "guid": "dd3cf855448b37b248e1c9bf0e94a5ad",
+          "class": "CJournalQuest",
+          "file": "gameplay\\journal\\quests\\mq3012warriorstatuette.journal",
+          "resourceIndex": 2
+        }
+      ],
+      "resource": "quests/minor_quests/novigrad/mq3012_jade_statuettes.w2phase",
+      "observed": "A journal condition accepts Active or Success for the battle-preparation ship-meeting objective, then sets mq3012_shut_down and takes item-dependent paths to Failure on statue objectives.",
+      "journalGuard": {
+        "guid": "6adaf3fa4d1227fd25b50093b550c9c4",
+        "class": "CJournalQuestObjective",
+        "file": "gameplay\\journal\\quests\\q210preparations.journal",
+        "resourceIndex": 7
+      },
+      "guardNodes": [
+        {
+          "index": 20,
+          "class": "CQuestPauseConditionBlock",
+          "parent": 2,
+          "properties": {
+            "guid": "1775279646cd979821001d95dcc8bcbd",
+            "name": "q210 meet on ship ",
+            "conditions": [
+              826
+            ]
+          }
+        },
+        {
+          "index": 826,
+          "class": "CQuestLogicOperationCondition",
+          "parent": 20,
+          "properties": {
+            "conditions": [
+              827,
+              832
+            ]
+          }
+        },
+        {
+          "index": 827,
+          "class": "CQuestJournalStatusCondition",
+          "parent": 826,
+          "properties": {
+            "entry": 828,
+            "status": "JS_Active"
+          }
+        },
+        {
+          "index": 832,
+          "class": "CQuestJournalStatusCondition",
+          "parent": 826,
+          "properties": {
+            "entry": 828,
+            "status": "JS_Success"
+          }
+        },
+        {
+          "index": 16,
+          "class": "CQuestFactsDBChangingBlock",
+          "parent": 2,
+          "properties": {
+            "guid": "40b3dc904c622d181fb5e8a723575630",
+            "factID": "mq3012_shut_down",
+            "value": 1
+          }
+        },
+        {
+          "index": 12,
+          "class": "CQuestConditionBlock",
+          "parent": 2,
+          "properties": {
+            "guid": "fd47fd3c45f1690b7b6df3ac725501d7",
+            "name": "mq3012_noble_statuette ?",
+            "questCondition": 913
+          }
+        },
+        {
+          "index": 913,
+          "class": "CQuestFactsDBCondition",
+          "parent": 12,
+          "properties": {
+            "factId": "mq3012_noble_statuette",
+            "queryFact": "QF_DoesExist",
+            "value": 1
+          }
+        },
+        {
+          "index": 860,
+          "class": "CQuestConditionBlock",
+          "parent": 2,
+          "properties": {
+            "guid": "7d12054d46dd44cd9e893693ec3f0150",
+            "name": "mq3012_soldier_statuette ?",
+            "questCondition": 897
+          }
+        },
+        {
+          "index": 897,
+          "class": "CQuestFactsDBCondition",
+          "parent": 860,
+          "properties": {
+            "factId": "mq3012_soldier_statuette",
+            "queryFact": "QF_DoesExist",
+            "value": 1
+          }
+        },
+        {
+          "index": 837,
+          "class": "CQuestConditionBlock",
+          "parent": 2,
+          "properties": {
+            "guid": "030106ba42cdbe5680fa18b51f559613",
+            "name": "mq3012_soldier_statuette ?",
+            "questCondition": 911
+          }
+        },
+        {
+          "index": 911,
+          "class": "CQuestFactsDBCondition",
+          "parent": 837,
+          "properties": {
+            "factId": "mq3012_soldier_statuette",
+            "queryFact": "QF_DoesExist",
+            "value": 1
+          }
+        }
+      ],
+      "nobleObjectiveFailure": {
+        "guid": "41f54eb1422008f9ca2ab7a897d81617",
+        "class": "CJournalQuestObjective",
+        "file": "gameplay\\journal\\quests\\mq3012noblestatuette.journal",
+        "resourceIndex": 7
+      },
+      "soldierObjectiveFailure": {
+        "guid": "cf7fb20244f77d5176ac529cac99146a",
+        "class": "CJournalQuestObjective",
+        "file": "gameplay\\journal\\quests\\mq3012warriorstatuette.journal",
+        "resourceIndex": 7
+      },
+      "noblePath": [
+        {
+          "edge": 19,
+          "source": 20,
+          "sourceSocketIndex": 21,
+          "destinationSocketIndex": 18,
+          "sourceSocket": null,
+          "destination": 16,
+          "destinationSocket": "In",
+          "serializedEdgeAliases": [
+            19,
+            833
+          ]
+        },
+        {
+          "edge": 15,
+          "source": 16,
+          "sourceSocketIndex": 17,
+          "destinationSocketIndex": 14,
+          "sourceSocket": "Out",
+          "destination": 12,
+          "destinationSocket": "In",
+          "serializedEdgeAliases": [
+            15,
+            834
+          ]
+        },
+        {
+          "edge": 11,
+          "source": 12,
+          "sourceSocketIndex": 13,
+          "destinationSocketIndex": 10,
+          "sourceSocket": "True",
+          "destination": 6,
+          "destinationSocket": "Failure",
+          "serializedEdgeAliases": [
+            11,
+            914
+          ]
+        }
+      ],
+      "soldierWithoutNoblePath": [
+        {
+          "edge": 19,
+          "source": 20,
+          "sourceSocketIndex": 21,
+          "destinationSocketIndex": 18,
+          "sourceSocket": null,
+          "destination": 16,
+          "destinationSocket": "In",
+          "serializedEdgeAliases": [
+            19,
+            833
+          ]
+        },
+        {
+          "edge": 15,
+          "source": 16,
+          "sourceSocketIndex": 17,
+          "destinationSocketIndex": 14,
+          "sourceSocket": "Out",
+          "destination": 12,
+          "destinationSocket": "In",
+          "serializedEdgeAliases": [
+            15,
+            834
+          ]
+        },
+        {
+          "edge": 836,
+          "source": 12,
+          "sourceSocketIndex": 835,
+          "destinationSocketIndex": 838,
+          "sourceSocket": "False",
+          "destination": 837,
+          "destinationSocket": "In",
+          "serializedEdgeAliases": [
+            836,
+            912
+          ]
+        },
+        {
+          "edge": 840,
+          "source": 837,
+          "sourceSocketIndex": 839,
+          "destinationSocketIndex": 842,
+          "sourceSocket": "True",
+          "destination": 841,
+          "destinationSocket": "Failure",
+          "serializedEdgeAliases": [
+            840,
+            910
+          ]
+        }
+      ],
+      "important": "The failure targets are CJournalQuestObjective, not either whole-quest root. No automatic whole-quest failure propagation is established here. Completion flags mq3012_noble_done and mq3012_soldier_done are removed in this graph, so their later absence cannot prove noncompletion.",
+      "completionRootTargets": [
+        {
+          "block": 464,
+          "target": {
+            "guid": "6f0d2fff481e93d1cbfec0bc57e0ee02",
+            "class": "CJournalQuest",
+            "file": "gameplay\\journal\\quests\\mq3012noblestatuette.journal",
+            "resourceIndex": 2
+          }
+        },
+        {
+          "block": 470,
+          "target": {
+            "guid": "dd3cf855448b37b248e1c9bf0e94a5ad",
+            "class": "CJournalQuest",
+            "file": "gameplay\\journal\\quests\\mq3012warriorstatuette.journal",
+            "resourceIndex": 2
+          }
+        },
+        {
+          "block": 579,
+          "target": {
+            "guid": "6f0d2fff481e93d1cbfec0bc57e0ee02",
+            "class": "CJournalQuest",
+            "file": "gameplay\\journal\\quests\\mq3012noblestatuette.journal",
+            "resourceIndex": 2
+          }
+        },
+        {
+          "block": 410,
+          "target": {
+            "guid": "dd3cf855448b37b248e1c9bf0e94a5ad",
+            "class": "CJournalQuest",
+            "file": "gameplay\\journal\\quests\\mq3012warriorstatuette.journal",
+            "resourceIndex": 2
+          }
+        }
+      ],
+      "boundaryMappingGap": "Neither authored Final Preparations:lodge nor :6 has an exact native loss mapping. The observed ship-stage guard is later context and does not establish the earliest loss point.",
+      "wiki": [
+        {
+          "url": "https://witcher.fandom.com/wiki/The_Nobleman_Statuette",
+          "claim": "Describes a cutoff at the conversation with Ciri about the Lodge."
+        },
+        {
+          "url": "https://witcher.fandom.com/wiki/The_Soldier_Statuette",
+          "claim": "Describes the Ciri/Lodge cutoff and an earlier missable item pickup during A Dangerous Game."
+        },
+        {
+          "url": "https://witcher.fandom.com/wiki/Final_Preparations",
+          "claim": "Describes the unavoidable meeting objective after three subquests as the cutoff."
+        }
+      ],
+      "sourceConflict": "The wiki pages use different event descriptions. A later native shutdown and failed objective do not resolve their precise earlier-boundary disagreement.",
+      "verificationNeeded": [
+        "Separate journal-root, objective, item-acquisition and availability evidence before/after Ciri, Final Preparations subquests and ship meeting.",
+        "Trace earlier Triss dialogue availability and Ciri objective activation; preserve previously completed quest roots.",
+        "Item absence after consumption and missing quest journal must not prove the original item was never collected."
+      ]
+    },
+    {
+      "affectedQuest": {
+        "guid": "75ce57004b1f1bbe069237ae6d20ca0f",
+        "class": "CJournalQuest",
+        "file": "gameplay\\journal\\quests\\mq2020fleshforcash.journal",
+        "resourceIndex": 2
+      },
+      "resource": "quests/minor_quests/skellige/mq2020_flesh_for_cash_business.w2phase",
+      "observed": "Activated sq106_hammond_knows>=1 pause guard sends Off to the embedded Journal phase. Its Off input checks mq2020_done>=1; False enters Failure on the whole quest, True bypasses that failure.",
+      "guardNodes": [
+        {
+          "index": 155,
+          "class": "CQuestPhaseBlock",
+          "parent": 2,
+          "properties": {
+            "guid": "a0691f5040554f879ea18e983873c4a8",
+            "name": "Setup",
+            "embeddedGraph": 163
+          }
+        },
+        {
+          "index": 675,
+          "class": "CQuestPauseConditionBlock",
+          "parent": 2,
+          "properties": {
+            "guid": "91d1cd05440136fb95de2dabaf0c4d5b",
+            "name": "sq106_hammond_knows",
+            "conditions": [
+              680
+            ]
+          }
+        },
+        {
+          "index": 680,
+          "class": "CQuestFactsDBCondition",
+          "parent": 675,
+          "properties": {
+            "factId": "sq106_hammond_knows",
+            "value": 1,
+            "compareFunc": "CF_GreaterEqual"
+          }
+        },
+        {
+          "index": 150,
+          "class": "CQuestPhaseBlock",
+          "parent": 2,
+          "properties": {
+            "guid": "ec9f31714185c5cf9236f6939436c0b3",
+            "name": "Journal",
+            "embeddedGraph": 1009
+          }
+        },
+        {
+          "index": 1009,
+          "class": "CQuestGraph",
+          "parent": 150,
+          "properties": {}
+        },
+        {
+          "index": 1318,
+          "class": "CQuestPhaseInputBlock",
+          "parent": 1009,
+          "properties": {
+            "guid": "c3778ec44afda32c2281aebf22bc7bc7",
+            "name": "Off",
+            "socketID": "Off"
+          }
+        },
+        {
+          "index": 1315,
+          "class": "CQuestConditionBlock",
+          "parent": 1009,
+          "properties": {
+            "guid": "cff7352842170be2cb0fafbe7429592b",
+            "name": "mq2020_done >= 1",
+            "questCondition": 1338
+          }
+        },
+        {
+          "index": 1338,
+          "class": "CQuestFactsDBCondition",
+          "parent": 1315,
+          "properties": {
+            "factId": "mq2020_done",
+            "value": 1,
+            "compareFunc": "CF_GreaterEqual"
+          }
+        }
+      ],
+      "parentGraphPath": [
+        {
+          "edge": 678,
+          "source": 155,
+          "sourceSocketIndex": 156,
+          "destinationSocketIndex": 677,
+          "sourceSocket": "Out",
+          "destination": 675,
+          "destinationSocket": "In",
+          "serializedEdgeAliases": [
+            678,
+            975
+          ]
+        },
+        {
+          "edge": 681,
+          "source": 675,
+          "sourceSocketIndex": 676,
+          "destinationSocketIndex": 151,
+          "sourceSocket": null,
+          "destination": 150,
+          "destinationSocket": "Off",
+          "serializedEdgeAliases": [
+            681,
+            1339
+          ]
+        }
+      ],
+      "embeddedPhaseBridge": {
+        "phaseBlock": 150,
+        "embeddedGraph": 1009,
+        "parentInputSocket": "Off",
+        "childPhaseInput": 1318,
+        "childInputSocketID": "Off",
+        "kind": "serialized matching socket names and embedding; native dispatch semantics not executed"
+      },
+      "incompleteFailurePath": [
+        {
+          "edge": 1317,
+          "source": 1318,
+          "sourceSocketIndex": 1319,
+          "destinationSocketIndex": 1316,
+          "sourceSocket": " ",
+          "destination": 1315,
+          "destinationSocket": "In",
+          "serializedEdgeAliases": [
+            1317,
+            1320
+          ]
+        },
+        {
+          "edge": 1331,
+          "source": 1315,
+          "sourceSocketIndex": 1332,
+          "destinationSocketIndex": 1330,
+          "sourceSocket": "False",
+          "destination": 1326,
+          "destinationSocket": "Failure",
+          "serializedEdgeAliases": [
+            1331,
+            1333
+          ]
+        }
+      ],
+      "completedBypassPath": [
+        {
+          "edge": 1317,
+          "source": 1318,
+          "sourceSocketIndex": 1319,
+          "destinationSocketIndex": 1316,
+          "sourceSocket": " ",
+          "destination": 1315,
+          "destinationSocket": "In",
+          "serializedEdgeAliases": [
+            1317,
+            1320
+          ]
+        },
+        {
+          "edge": 1322,
+          "source": 1315,
+          "sourceSocketIndex": 1321,
+          "destinationSocketIndex": 1324,
+          "sourceSocket": "True",
+          "destination": 1323,
+          "destinationSocket": " ",
+          "serializedEdgeAliases": [
+            1322,
+            1337
+          ]
+        }
+      ],
+      "boundaryMappingGap": "sq106:4 authored dialogue is not directly mapped. Seven Cats meeting objective has native activation and Success setters, but has not been proven identical to the writer/timing of sq106_hammond_knows.",
+      "wiki": [
+        {
+          "url": "https://witcher.fandom.com/wiki/Following_the_Thread_%28The_Witcher_3%29",
+          "claim": "The next Lambert conversation at Seven Cats prevents Flesh for Sale."
+        }
+      ],
+      "verificationNeeded": [
+        "Compare actual Seven Cats conversation, Vienne completion, Skellige arrival and Hammond-phase activation to determine earliest irreversible loss and safe warning timing.",
+        "Compare completed and uncompleted Flesh for Sale, inactive/missing native journal and old-save rollback."
+      ],
+      "writerSource": {
+        "resource": "quests/sidequests/no_mans_land/quest_files/sq106_killbill/phases/sq106_hammond.w2phase",
+        "writer": {
+          "index": 7,
+          "class": "CQuestFactsDBChangingBlock",
+          "parent": 2,
+          "properties": {
+            "guid": "cdf75d334f0aea13159c7fa560131d9b",
+            "name": "sq106_hammond_knows",
+            "factID": "sq106_hammond_knows",
+            "value": 1
+          }
+        },
+        "guard": {
+          "index": 43,
+          "class": "CQuestFactsDBCondition",
+          "parent": 15,
+          "properties": {
+            "factId": "sq106_local_game_dev_playin",
+            "value": 1,
+            "compareFunc": "CF_GreaterEqual"
+          }
+        },
+        "ordinaryPath": [
+          {
+            "edge": 18,
+            "source": 19,
+            "sourceSocketIndex": 20,
+            "destinationSocketIndex": 17,
+            "sourceSocket": " ",
+            "destination": 15,
+            "destinationSocket": "In",
+            "serializedEdgeAliases": [
+              18,
+              21
+            ]
+          },
+          {
+            "edge": 14,
+            "source": 15,
+            "sourceSocketIndex": 16,
+            "destinationSocketIndex": 13,
+            "sourceSocket": "False",
+            "destination": 11,
+            "destinationSocket": "In",
+            "serializedEdgeAliases": [
+              14,
+              44
+            ]
+          },
+          {
+            "edge": 10,
+            "source": 11,
+            "sourceSocketIndex": 12,
+            "destinationSocketIndex": 9,
+            "sourceSocket": "Out",
+            "destination": 7,
+            "destinationSocket": "In",
+            "serializedEdgeAliases": [
+              10,
+              47
+            ]
+          }
+        ],
+        "alternateGuardPath": [
+          {
+            "edge": 18,
+            "source": 19,
+            "sourceSocketIndex": 20,
+            "destinationSocketIndex": 17,
+            "sourceSocket": " ",
+            "destination": 15,
+            "destinationSocket": "In",
+            "serializedEdgeAliases": [
+              18,
+              21
+            ]
+          },
+          {
+            "edge": 23,
+            "source": 15,
+            "sourceSocketIndex": 22,
+            "destinationSocketIndex": 25,
+            "sourceSocket": "True",
+            "destination": 24,
+            "destinationSocket": "In",
+            "serializedEdgeAliases": [
+              23,
+              42
+            ]
+          },
+          {
+            "edge": 27,
+            "source": 24,
+            "sourceSocketIndex": 26,
+            "destinationSocketIndex": 13,
+            "sourceSocket": "Out",
+            "destination": 11,
+            "destinationSocket": "In",
+            "serializedEdgeAliases": [
+              27,
+              45
+            ]
+          },
+          {
+            "edge": 10,
+            "source": 11,
+            "sourceSocketIndex": 12,
+            "destinationSocketIndex": 9,
+            "sourceSocket": "Out",
+            "destination": 7,
+            "destinationSocket": "In",
+            "serializedEdgeAliases": [
+              10,
+              47
+            ]
+          }
+        ],
+        "parentResource": "quests/sidequests/no_mans_land/sq106_killbill.w2phase",
+        "parentNormalHandoff": [
+          {
+            "edge": 254,
+            "source": 251,
+            "sourceSocketIndex": 253,
+            "destinationSocketIndex": 256,
+            "sourceSocket": "Out",
+            "destination": 255,
+            "destinationSocket": "Activate",
+            "serializedEdgeAliases": [
+              254,
+              407
+            ]
+          },
+          {
+            "edge": 260,
+            "source": 255,
+            "sourceSocketIndex": 259,
+            "destinationSocketIndex": 262,
+            "sourceSocket": "Out",
+            "destination": 261,
+            "destinationSocket": "In",
+            "serializedEdgeAliases": [
+              260,
+              402
+            ]
+          },
+          {
+            "edge": 396,
+            "source": 261,
+            "sourceSocketIndex": 397,
+            "destinationSocketIndex": 270,
+            "sourceSocket": "False",
+            "destination": 269,
+            "destinationSocket": "In",
+            "serializedEdgeAliases": [
+              396,
+              398
+            ]
+          },
+          {
+            "edge": 272,
+            "source": 269,
+            "sourceSocketIndex": 271,
+            "destinationSocketIndex": 274,
+            "sourceSocket": "Out",
+            "destination": 273,
+            "destinationSocket": "In",
+            "serializedEdgeAliases": [
+              272,
+              375
+            ]
+          },
+          {
+            "edge": 277,
+            "source": 273,
+            "sourceSocketIndex": 276,
+            "destinationSocketIndex": 279,
+            "sourceSocket": null,
+            "destination": 278,
+            "destinationSocket": "In",
+            "serializedEdgeAliases": [
+              277,
+              373
+            ]
+          }
+        ],
+        "worldCondition": {
+          "index": 374,
+          "class": "W3QuestCond_World",
+          "parent": 273,
+          "properties": {
+            "currentArea": "AN_Skellige_ArdSkellig"
+          }
+        },
+        "parentDeveloperBranchCondition": {
+          "index": 401,
+          "class": "CQuestFactsDBCondition",
+          "parent": 261,
+          "properties": {
+            "factId": "sq106_local_game_dev_playin",
+            "value": 1,
+            "compareFunc": "CF_GreaterEqual"
+          }
+        },
+        "additionalEntry": [
+          {
+            "edge": 369,
+            "source": 370,
+            "sourceSocketIndex": 371,
+            "destinationSocketIndex": 279,
+            "sourceSocket": " ",
+            "destination": 278,
+            "destinationSocket": "In",
+            "serializedEdgeAliases": [
+              369,
+              372
+            ]
+          }
+        ],
+        "import": "External phase reference -6 resolves to this selected Hammond resource; an embedded placeholder graph also exists. External loading/native dispatch remains unexecuted."
+      },
+      "lambertObjectiveSuccess": {
+        "resource": "quests/sidequests/no_mans_land/sq106_killbill.w2phase",
+        "target": {
+          "guid": "2ae6d2294a8b1f2766bb50abedbcc2ee",
+          "class": "CJournalQuestObjective",
+          "file": "gameplay\\journal\\quests\\sq106killbill.journal",
+          "resourceIndex": 60
+        },
+        "path": [
+          {
+            "edge": 551,
+            "source": 552,
+            "sourceSocketIndex": 553,
+            "destinationSocketIndex": 550,
+            "sourceSocket": "Output",
+            "destination": 547,
+            "destinationSocket": "Success",
+            "serializedEdgeAliases": [
+              551,
+              560
+            ]
+          }
+        ],
+        "scene": "quests/sidequests/no_mans_land/quest_files/sq106_killbill/scenes/sq106_04_lambert_before_vienne.w2scene",
+        "selectedSceneInspection": "434 exports, no reported property boundary errors; no sq106_hammond_knows string in decoded properties. This negative result is scoped to this scene only."
+      },
+      "sourceTimingDiscrepancy": "The inspected writer is in the Hammond phase, after the parent normal handoff waits for Skellige, whereas the wiki describes the earlier Seven Cats conversation as the cutoff. Do not conclude the quest is safe after that conversation or replace its rule without establishing installed-runtime resource identity, all other failure paths and paired state transitions."
+    }
+  ],
+  "wikiEvidence": {
+    "sourceKind": "community Witcher Wiki, not verified CDPR-authored official quest encyclopedia",
+    "method": "Search-index excerpts; direct pages blocked by robots, no bypass and no retrieved revision IDs. Claims are cross-check hypotheses, not current 5.00c validation.",
+    "sourceLinksRequired": true
+  },
+  "planningImplications": [
+    "Model condition semantics, activation scope, timing and evidence separately per rule; do not map authored step by similar title alone.",
+    "Keep native whole-quest completion/failure separate from objective failure, consumed flags, inferred loss and unavailable-but-not-acquired content.",
+    "Preserve active forced/escort sequences when fitting nearby activities into the route.",
+    "Trace a reliable before-boundary event for warnings separately from an after-boundary failure detector.",
+    "Do not claim all 58 rules or all game consequences verified from these selected resources."
+  ]
+}

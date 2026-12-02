@@ -1,0 +1,61 @@
+{
+  "schemaVersion": 1,
+  "files": [
+    {
+      "source": "/mnt/data/user/agent-state/the-traveler/completion-20261008/native-ui-v1/panel_worldmap.redswf",
+      "path": "workspace/gameplay/gui_new/swf/worldmap/panel_worldmap.redswf",
+      "sourceSHA256": "665babf27898bbf8514f981ff608c672f18e3a650164ca188c960332bb47d4da",
+      "expectedBeforeSHA256": "bb2215f769ec4b13255d76ba1cb845d92ab42453e5050ba3cc8cf67af39c73f2",
+      "expectNew": false,
+      "utf8BOM": false
+    },
+    {
+      "source": "/tmp/traveler-completion-localization-v1/LocalEditorStringDataBaseW3_UTF8_mod.db",
+      "path": "LocalEditorStringDataBaseW3_UTF8_mod.db",
+      "sourceSHA256": "519199f70a26663ae78e72a5cbc5f5161b1432cb63b4f5225c83f1376e760599",
+      "expectedBeforeSHA256": "c4f8ab6f7642faba584da007a94c320126135c97bd4418950e8f180d5e6a7ffa",
+      "expectNew": false,
+      "utf8BOM": false
+    },
+    {
+      "source": "/home/user/projects/private/the-traveler/mod-development/native-ui-probe/source/planner_checkpoint_state.ws",
+      "path": "workspace/scripts/local/witcherplanner/planner_checkpoint_state.ws",
+      "sourceSHA256": "ce5238137bdda6d657f6fb210ed25063e333ae778b8147c5d814ba852be81606",
+      "expectedBeforeSHA256": null,
+      "expectNew": true,
+      "utf8BOM": true
+    },
+    {
+      "source": "/home/user/projects/private/the-traveler/mod-development/native-ui-probe/source/planner_shared_preferences.ws",
+      "path": "workspace/scripts/local/witcherplanner/planner_shared_preferences.ws",
+      "sourceSHA256": "8b223a8eeef576fe52a741f49f8cff1206d1d0a743629f721fbe9c8563a1f171",
+      "expectedBeforeSHA256": null,
+      "expectNew": true,
+      "utf8BOM": true
+    },
+    {
+      "source": "/home/user/projects/private/the-traveler/mod-development/native-ui-probe/source/planner_route_policy.ws",
+      "path": "workspace/scripts/local/witcherplanner/planner_route_policy.ws",
+      "sourceSHA256": "11f6cf6fc9ff3bbcd348ca0e0c9d26c7c10856ef8e9bbaf6cac528c0424728f8",
+      "expectedBeforeSHA256": null,
+      "expectNew": true,
+      "utf8BOM": true
+    },
+    {
+      "source": "/home/user/projects/private/the-traveler/mod-development/verification/probes/traveler_checkpoint_probe.ws",
+      "path": "workspace/scripts/local/travelerprobes/traveler_checkpoint_probe.ws",
+      "sourceSHA256": "d886c81ad6182fec7a24c10346e058adea17ea356ff4d841c80564288c23f46f",
+      "expectedBeforeSHA256": null,
+      "expectNew": true,
+      "utf8BOM": true
+    },
+    {
+      "source": "/home/user/projects/private/the-traveler/mod-development/verification/probes/traveler_route_policy_probe.ws",
+      "path": "workspace/scripts/local/travelerprobes/traveler_route_policy_probe.ws",
+      "sourceSHA256": "70fc10401ad3f6e91054aa48181020f9ac88b597586c80800008a40c7afd3461",
+      "expectedBeforeSHA256": null,
+      "expectNew": true,
+      "utf8BOM": true
+    }
+  ]
+}

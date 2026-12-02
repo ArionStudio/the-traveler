@@ -1,0 +1,7 @@
+{
+    "ok":  false,
+    "failure":  {
+                    "archive":  "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3\\content\\content0\\bundles\\buffers.bundle",
+                    "reason":  "Cannot convert argument \"val2\", with value: \"7640468800\", for \"Min\" to type \"System.Int32\": \"Cannot convert value \"7640468800\" to type \"System.Int32\". Error: \"Value was either too large or too small for an Int32.\"\""
+                }
+}

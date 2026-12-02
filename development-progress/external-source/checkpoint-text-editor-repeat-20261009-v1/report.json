@@ -1,0 +1,71 @@
+{
+  "createdAtUtc": "2026-10-09T07:06:54.034699+00:00",
+  "previousNativeSession": "ad25069d88c3413aa594eaecedfb214d",
+  "observed": {
+    "firstTyping": "Run FNG test appeared and map remained open",
+    "cancel": "Run name remained Not set",
+    "accept": "Run name draft displayed Run FNG test",
+    "reopen": "First Enter ignored, next Enter opened",
+    "laterBranchEditing": "Typing Branch native 18 followed by Enter switched to Meditation; metadata was not applied"
+  },
+  "causesAndChanges": [
+    "Opening Enter KEY_UP was intercepted before native InputDelegate cleared KEY_PRESSED. Raw release now reaches delegate while modal handler owns resulting input.",
+    "Repeated field opens registered the same native callback repeatedly. Registration now happens once per movie.",
+    "Hub Flash can call OnRequestMenu directly, bypassing hotkey lock. Matching child text scope now guards both OnRequestMenu and OnHideChildMenu."
+  ],
+  "checks": {
+    "textEditorCases": 18,
+    "nativeScopeCases": 12,
+    "nativeCompileExitCode": 0,
+    "map": {
+      "schemaVersion": 1,
+      "valid": true,
+      "methodsChecked": 398,
+      "instructionsChecked": 36755,
+      "reachableInstructions": 36743,
+      "exceptionMethods": 3,
+      "exceptionHandlersSupported": true,
+      "exceptionEdgesConservative": true,
+      "typeVerification": false,
+      "nativeRuntimeVerified": false,
+      "failureCount": 0,
+      "failures": []
+    },
+    "menu": {
+      "nativeAssetTagsByteIdentical": 1003,
+      "unownedNativeBodiesByteIdentical": 4525,
+      "unownedNativeBodiesMethodReferencesEquivalent": 4525,
+      "structuralGate": {
+        "schemaVersion": 1,
+        "valid": true,
+        "methodsChecked": 182,
+        "instructionsChecked": 14161,
+        "reachableInstructions": 14154,
+        "exceptionMethods": 2,
+        "exceptionHandlersSupported": true,
+        "exceptionEdgesConservative": true,
+        "typeVerification": false,
+        "nativeRuntimeVerified": false,
+        "failureCount": 0,
+        "failures": []
+      }
+    }
+  },
+  "nativeRepeatEditingVerified": false,
+  "saveLoadVerified": false,
+  "libraryColdDurabilityVerified": false,
+  "originalProjectModified": false,
+  "installationReceipt": "deployment/receipt.json",
+  "installedFilesVerified": 3,
+  "activeNativeTest": {
+    "session": "2d865bcdf06c4c178e6d3710f09021b2",
+    "pid": 29684,
+    "startedUtc": "2026-10-09T07:10:11.3782514Z",
+    "protectedBeginToken": 104901
+  },
+  "session19Result": {
+    "typing": "Run fng native 19 dismissed text editor and changed selected tab to Meditation while map stayed visible",
+    "separateSlowInput": "abc and single n appeared in field",
+    "status": "failed; no metadata Apply or persistence trial"
+  }
+}

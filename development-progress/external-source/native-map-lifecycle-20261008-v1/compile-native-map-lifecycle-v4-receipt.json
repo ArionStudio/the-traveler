@@ -1,0 +1,10 @@
+{
+    "Name":  "compile-native-map-lifecycle-v4",
+    "Executable":  "C:\\WitcherMod\\verification\\g0-isolated\\toolkit\\bin\\x64_RedKit\\wcc_lite.exe",
+    "GameLaunchRequested":  false,
+    "ProcessId":  5860,
+    "StartedUtc":  "2026-10-08T04:30:40.7667035Z",
+    "Status":  "exited",
+    "ExitCode":  0,
+    "Arguments":  "compilescripts C:/WitcherMod/verification/g0-isolated/depot/scripts -patch=C:/WitcherMod/verification/native-map-lifecycle-20261008-v1/source -out=C:/WitcherMod/verification/native-map-lifecycle-20261008-v1/outputs/v4/ -agreetoterms -noninteractivecrash -uncookDir C:/WitcherMod/verification/g0-isolated/depot/ -workspaceDir C:/WitcherMod/verification/native-map-lifecycle-20261008-v1/workspace/"
+}

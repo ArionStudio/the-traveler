@@ -1,0 +1,941 @@
+[2026.10.09 08:03:43][Error][Core] CreateFile failed to open 'c:\users\user\documents\witcherplanner-verification\base\mods.settings' for reading. GetLastError() returned 0x3
+[2026.10.09 08:03:43][Error][Core] CreateFile failed to open 'C:\Users\user\Documents\WitcherPlanner-Verification\mods.settings' for reading. GetLastError() returned 0x2
+[2026.10.09 08:03:43][Error][Core] CreateFile failed to open 'C:\Users\user\Documents\WitcherPlanner-Verification\\editoruser.settings' for reading. GetLastError() returned 0x2
+[2026.10.09 08:03:43][Error][Core] CreateFile failed to open 'C:\Users\user\Documents\WitcherPlanner-Verification\\editoruser.settings.bak' for reading. GetLastError() returned 0x2
+[2026.10.09 08:03:43][Error][Core] CreateFile failed to open 'C:\Users\user\Documents\WitcherPlanner-Verification\\profile.settings' for reading. GetLastError() returned 0x2
+[2026.10.09 08:03:43][Error][Core] CreateFile failed to open 'C:\Users\user\Documents\WitcherPlanner-Verification\\profile.settings.bak' for reading. GetLastError() returned 0x2
+[2026.10.09 08:03:44][Error][Engine] Connection to local sqlite string database failed.
+[2026.10.09 08:03:44][Error][Engine] Unable to open lang file(s)
+[2026.10.09 08:03:44][Error][Assertion] Assertion Failed: Fatal: fileDesc.iFileSize > 0
+Init.bnk file size == 0 !
+E:\Main.Lava\dev\src\common\engine\soundFileLoader.cpp(280)
+
+Debug Information
+================================================================
+
+Commandline: "C:\WitcherMod\verification\g0-isolated\toolkit\bin\x64_RedKit\wcc_lite.exe" compilescripts C:/WitcherMod/verification/g0-isolated/depot/scripts -patch=C:/WitcherMod/verification/checkpoint-text-scope-native-20261009-619e7ed2d28a43338fdf2fc1b1da3f2a/source -out=C:/WitcherMod/verification/checkpoint-text-scope-native-20261009-619e7ed2d28a43338fdf2fc1b1da3f2a/outputs/v1/ -agreetoterms -noninteractivecrash -uncookDir C:/WitcherMod/verification/g0-isolated/depot/ -workspaceDir C:/WitcherMod/verification/checkpoint-text-scope-native-20261009-619e7ed2d28a43338fdf2fc1b1da3f2a/workspace/ 
+
+Current Thread:
+
+Thread ID: 24720
+
+callstack:
+Scaleform::Render::Matrix4x4<float>::SetIdentity() + 0x2a92e7 - <Unknown File>(0)
+Scaleform::Render::Matrix4x4<float>::SetIdentity() + 0x176068a - <Unknown File>(0)
+Scaleform::Render::Matrix4x4<float>::SetIdentity() + 0x175fa7f - <Unknown File>(0)
+AK::StreamMgr::SetFileLocationResolver() + 0x7666 - <Unknown File>(0)
+AK::StreamMgr::SetFileLocationResolver() + 0x88e9 - <Unknown File>(0)
+BaseThreadInitThunk() + 0x17 - <Unknown File>(0)
+RtlUserThreadStart() + 0x2c - <Unknown File>(0)
+
+================================================================
+
+ScriptCallstack
+
+     NOT IN MAIN THREAD
+
+================================================================
+
+
+[2026.10.09 08:03:44][Error][Assertion] Assertion Failed: Fatal: handle != Red::IO::CAsyncFileHandleCache::INVALID_FILE_HANDLE
+Init.bnk file handle is invalid !
+E:\Main.Lava\dev\src\common\engine\soundFileLoader.cpp(281)
+
+Debug Information
+================================================================
+
+Commandline: "C:\WitcherMod\verification\g0-isolated\toolkit\bin\x64_RedKit\wcc_lite.exe" compilescripts C:/WitcherMod/verification/g0-isolated/depot/scripts -patch=C:/WitcherMod/verification/checkpoint-text-scope-native-20261009-619e7ed2d28a43338fdf2fc1b1da3f2a/source -out=C:/WitcherMod/verification/checkpoint-text-scope-native-20261009-619e7ed2d28a43338fdf2fc1b1da3f2a/outputs/v1/ -agreetoterms -noninteractivecrash -uncookDir C:/WitcherMod/verification/g0-isolated/depot/ -workspaceDir C:/WitcherMod/verification/checkpoint-text-scope-native-20261009-619e7ed2d28a43338fdf2fc1b1da3f2a/workspace/ 
+
+Current Thread:
+
+Thread ID: 24720
+
+callstack:
+Scaleform::Render::Matrix4x4<float>::SetIdentity() + 0x2a92e7 - <Unknown File>(0)
+Scaleform::Render::Matrix4x4<float>::SetIdentity() + 0x17606bc - <Unknown File>(0)
+Scaleform::Render::Matrix4x4<float>::SetIdentity() + 0x175fa7f - <Unknown File>(0)
+AK::StreamMgr::SetFileLocationResolver() + 0x7666 - <Unknown File>(0)
+AK::StreamMgr::SetFileLocationResolver() + 0x88e9 - <Unknown File>(0)
+BaseThreadInitThunk() + 0x17 - <Unknown File>(0)
+RtlUserThreadStart() + 0x2c - <Unknown File>(0)
+
+================================================================
+
+ScriptCallstack
+
+     NOT IN MAIN THREAD
+
+================================================================
+
+
+[2026.10.09 08:03:44][Error][Assertion] Assertion Failed: Fatal: fileDesc.iFileSize > 0
+Init.bnk file size == 0 !
+E:\Main.Lava\dev\src\common\engine\soundFileLoader.cpp(280)
+
+Debug Information
+================================================================
+
+Commandline: "C:\WitcherMod\verification\g0-isolated\toolkit\bin\x64_RedKit\wcc_lite.exe" compilescripts C:/WitcherMod/verification/g0-isolated/depot/scripts -patch=C:/WitcherMod/verification/checkpoint-text-scope-native-20261009-619e7ed2d28a43338fdf2fc1b1da3f2a/source -out=C:/WitcherMod/verification/checkpoint-text-scope-native-20261009-619e7ed2d28a43338fdf2fc1b1da3f2a/outputs/v1/ -agreetoterms -noninteractivecrash -uncookDir C:/WitcherMod/verification/g0-isolated/depot/ -workspaceDir C:/WitcherMod/verification/checkpoint-text-scope-native-20261009-619e7ed2d28a43338fdf2fc1b1da3f2a/workspace/ 
+
+Current Thread:
+
+Thread ID: 24720
+
+callstack:
+Scaleform::Render::Matrix4x4<float>::SetIdentity() + 0x2a92e7 - <Unknown File>(0)
+Scaleform::Render::Matrix4x4<float>::SetIdentity() + 0x176068a - <Unknown File>(0)
+Scaleform::Render::Matrix4x4<float>::SetIdentity() + 0x175fa7f - <Unknown File>(0)
+AK::StreamMgr::SetFileLocationResolver() + 0x7666 - <Unknown File>(0)
+AK::StreamMgr::SetFileLocationResolver() + 0x88e9 - <Unknown File>(0)
+BaseThreadInitThunk() + 0x17 - <Unknown File>(0)
+RtlUserThreadStart() + 0x2c - <Unknown File>(0)
+
+================================================================
+
+ScriptCallstack
+
+     NOT IN MAIN THREAD
+
+================================================================
+
+
+[2026.10.09 08:03:44][Error][Assertion] Assertion Failed: Fatal: handle != Red::IO::CAsyncFileHandleCache::INVALID_FILE_HANDLE
+Init.bnk file handle is invalid !
+E:\Main.Lava\dev\src\common\engine\soundFileLoader.cpp(281)
+
+Debug Information
+================================================================
+
+Commandline: "C:\WitcherMod\verification\g0-isolated\toolkit\bin\x64_RedKit\wcc_lite.exe" compilescripts C:/WitcherMod/verification/g0-isolated/depot/scripts -patch=C:/WitcherMod/verification/checkpoint-text-scope-native-20261009-619e7ed2d28a43338fdf2fc1b1da3f2a/source -out=C:/WitcherMod/verification/checkpoint-text-scope-native-20261009-619e7ed2d28a43338fdf2fc1b1da3f2a/outputs/v1/ -agreetoterms -noninteractivecrash -uncookDir C:/WitcherMod/verification/g0-isolated/depot/ -workspaceDir C:/WitcherMod/verification/checkpoint-text-scope-native-20261009-619e7ed2d28a43338fdf2fc1b1da3f2a/workspace/ 
+
+Current Thread:
+
+Thread ID: 24720
+
+callstack:
+Scaleform::Render::Matrix4x4<float>::SetIdentity() + 0x2a92e7 - <Unknown File>(0)
+Scaleform::Render::Matrix4x4<float>::SetIdentity() + 0x17606bc - <Unknown File>(0)
+Scaleform::Render::Matrix4x4<float>::SetIdentity() + 0x175fa7f - <Unknown File>(0)
+AK::StreamMgr::SetFileLocationResolver() + 0x7666 - <Unknown File>(0)
+AK::StreamMgr::SetFileLocationResolver() + 0x88e9 - <Unknown File>(0)
+BaseThreadInitThunk() + 0x17 - <Unknown File>(0)
+RtlUserThreadStart() + 0x2c - <Unknown File>(0)
+
+================================================================
+
+ScriptCallstack
+
+     NOT IN MAIN THREAD
+
+================================================================
+
+
+[2026.10.09 08:03:44][Error][RedIO] CAsyncFileHandleCache::FindCacheEntryByHandle_NoSync: Stale or invalid file handle '0' used
+[2026.10.09 08:03:44][Error][Wwise_Global] Cannot open file Init.bnk in path(s): 
+[2026.10.09 08:03:44][Error][Wwise_Global] Bank Load Failed Name: 1355168291
+[2026.10.09 08:03:44][Error][SoundFileLoader] Depot path soundbanks\pc\ does not exist. Aborting CSoundFileLoader::Init()
+[2026.10.09 08:03:52][Error][Core] CreateFile failed to open 'C:\WitcherMod\verification\g0-isolated\toolkit\bin\config\r4game\legacy\user.ini' for reading. GetLastError() returned 0x2
+[2026.10.09 08:03:52][Error][Core] CreateFile failed to open 'C:\WitcherMod\verification\g0-isolated\toolkit\bin\config\r4game\legacy\gameplay.ini' for reading. GetLastError() returned 0x2
+[2026.10.09 08:03:52][Error][Core] CreateFile failed to open 'C:\WitcherMod\verification\g0-isolated\toolkit\bin\config\r4game\legacy\explorations.ini' for reading. GetLastError() returned 0x2
+[2026.10.09 08:03:52][Error][Core] CreateFile failed to open 'c:\witchermod\verification\g0-isolated\toolkit\bin\config\r4game\legacy\base\lod.ini' for reading. GetLastError() returned 0x2
+[2026.10.09 08:03:52][Error][Core] CreateFile failed to open 'C:\WitcherMod\verification\g0-isolated\toolkit\bin\config\r4game\legacy\lod.ini' for reading. GetLastError() returned 0x2
+[2026.10.09 08:03:53][Error][Wwise_Global] SoundEngine is not initialized yet or Init bank has not been loaded. Function: AK::SoundEngine::AddOutput.
+[2026.10.09 08:03:53][Error][Core] CreateFile failed to open 'C:\WitcherMod\verification\g0-isolated\toolkit\bin\config\r4game\legacy\input_qwerty.ini' for reading. GetLastError() returned 0x2
+[2026.10.09 08:03:53][Error][Core] CreateFile failed to open 'C:\WitcherMod\verification\g0-isolated\toolkit\bin\config\r4game\legacy\community.ini' for reading. GetLastError() returned 0x2
+[2026.10.09 08:03:53][Error][Core] CreateFile failed to open 'c:\witchermod\verification\g0-isolated\toolkit\bin\config\r4game\legacy\base\debug.ini' for reading. GetLastError() returned 0x2
+[2026.10.09 08:03:53][Error][Core] CreateFile failed to open 'C:\WitcherMod\verification\g0-isolated\toolkit\bin\config\r4game\legacy\debug.ini' for reading. GetLastError() returned 0x2
+[2026.10.09 08:03:53][Info][WCC] Starting commandlet 'compilescripts'
+[2026.10.09 08:03:53][Info][WCC] Options: 'C:\WitcherMod\verification\g0-isolated\toolkit\bin\x64_RedKit\wcc_lite.exe compilescripts C:/WitcherMod/verification/g0-isolated/depot/scripts -patch=C:/WitcherMod/verification/checkpoint-text-scope-native-20261009-619e7ed2d28a43338fdf2fc1b1da3f2a/source -out=C:/WitcherMod/verification/checkpoint-text-scope-native-20261009-619e7ed2d28a43338fdf2fc1b1da3f2a/outputs/v1/ -uncookDir C:/WitcherMod/verification/g0-isolated/depot/ -workspaceDir C:/WitcherMod/verification/checkpoint-text-scope-native-20261009-619e7ed2d28a43338fdf2fc1b1da3f2a/workspace/'
+[2026.10.09 08:03:53][Info][WCC] ---------------------------------------------------------------
+[2026.10.09 08:03:54][Info][WCC] Source scripts CRC: 000000001dff04d7
+[2026.10.09 08:03:54][Info][WCC] Patch scripts CRC: 0000000088fa7a86
+[2026.10.09 08:03:54][Info][WCC] Parsing 1527 script files...
+[2026.10.09 08:03:59][Info][WCC] Creating types (4781 types)...
+[2026.10.09 08:03:59][Info][WCC] Creating types (4022 classes)...
+[2026.10.09 08:03:59][Info][WCC] Creating functions...
+[2026.10.09 08:03:59][Info][WCC] Scanning for incomplete classes...
+[2026.10.09 08:03:59][Warning][WCC] game\gameplay\ability\PlayerAbilityManager.ws[6]: Class W3PlayerAbilityManager is not marked as abstract, but has missing functions!
+[2026.10.09 08:03:59][Warning][WCC] game\gameplay\ability\PlayerAbilityManager.ws[6]:  - 'OnEssenceChanged' in base class 'W3AbilityManager'
+[2026.10.09 08:03:59][Warning][WCC] game\cameras\exploration\driftCamera.ws[6]: Class CCameraPivotPositionControllerDrift is not marked as abstract, but has missing functions!
+[2026.10.09 08:03:59][Warning][WCC] game\cameras\exploration\driftCamera.ws[6]:  - 'ControllerDeactivate' in base class 'ICustomCameraScriptedPivotPositionController'
+[2026.10.09 08:03:59][Warning][WCC] game\cameras\exploration\driftCamera.ws[6]:  - 'ControllerSetDesiredPosition' in base class 'ICustomCameraScriptedPivotPositionController'
+[2026.10.09 08:03:59][Warning][WCC] game\cameras\exploration\jumpCamera.ws[15]: Class CCameraPivotPositionControllerJump is not marked as abstract, but has missing functions!
+[2026.10.09 08:03:59][Warning][WCC] game\cameras\exploration\jumpCamera.ws[15]:  - 'ControllerDeactivate' in base class 'ICustomCameraScriptedPivotPositionController'
+[2026.10.09 08:03:59][Warning][WCC] game\cameras\exploration\jumpCamera.ws[15]:  - 'ControllerSetDesiredPosition' in base class 'ICustomCameraScriptedPivotPositionController'
+[2026.10.09 08:03:59][Warning][WCC] game\cameras\exploration\explorationInteractionCamera.ws[6]: Class CCameraPivotPositionControllerExplorationInteraction is not marked as abstract, but has missing functions!
+[2026.10.09 08:03:59][Warning][WCC] game\cameras\exploration\explorationInteractionCamera.ws[6]:  - 'ControllerSetDesiredPosition' in base class 'ICustomCameraScriptedPivotPositionController'
+[2026.10.09 08:03:59][Warning][WCC] game\cameras\exploration\keepRelativePosition.ws[6]: Class CCameraPivotPositionControllerKeepRelative is not marked as abstract, but has missing functions!
+[2026.10.09 08:03:59][Warning][WCC] game\cameras\exploration\keepRelativePosition.ws[6]:  - 'ControllerDeactivate' in base class 'ICustomCameraScriptedPivotPositionController'
+[2026.10.09 08:03:59][Warning][WCC] game\cameras\exploration\keepRelativePosition.ws[6]:  - 'ControllerSetDesiredPosition' in base class 'ICustomCameraScriptedPivotPositionController'
+[2026.10.09 08:03:59][Warning][WCC] game\cameras\exploration\slideCamera.ws[6]: Class CCameraPivotPositionControllerSlide is not marked as abstract, but has missing functions!
+[2026.10.09 08:03:59][Warning][WCC] game\cameras\exploration\slideCamera.ws[6]:  - 'ControllerDeactivate' in base class 'ICustomCameraScriptedPivotPositionController'
+[2026.10.09 08:03:59][Warning][WCC] game\cameras\exploration\slideCamera.ws[6]:  - 'ControllerSetDesiredPosition' in base class 'ICustomCameraScriptedPivotPositionController'
+[2026.10.09 08:03:59][Warning][WCC] game\gameplay\items\throwables\camera.ws[6]: Class ThrowingCamera is not marked as abstract, but has missing functions!
+[2026.10.09 08:03:59][Warning][WCC] game\gameplay\items\throwables\camera.ws[6]:  - 'ControllerActivate' in base class 'ICustomCameraScriptedPivotPositionController'
+[2026.10.09 08:03:59][Warning][WCC] game\gameplay\items\throwables\camera.ws[6]:  - 'ControllerDeactivate' in base class 'ICustomCameraScriptedPivotPositionController'
+[2026.10.09 08:03:59][Warning][WCC] game\gameplay\items\throwables\camera.ws[6]:  - 'ControllerSetDesiredPosition' in base class 'ICustomCameraScriptedPivotPositionController'
+[2026.10.09 08:03:59][Warning][WCC] game\cameras\exploration\driftCamera.ws[128]: Class CCameraRotationControllerDrift is not marked as abstract, but has missing functions!
+[2026.10.09 08:03:59][Warning][WCC] game\cameras\exploration\driftCamera.ws[128]:  - 'ControllerDeactivate' in base class 'ICustomCameraScriptedPivotRotationController'
+[2026.10.09 08:03:59][Warning][WCC] game\cameras\exploration\driftCamera.ws[128]:  - 'ControllerSetDesiredYaw' in base class 'ICustomCameraScriptedPivotRotationController'
+[2026.10.09 08:03:59][Warning][WCC] game\cameras\exploration\driftCamera.ws[128]:  - 'ControllerSetDesiredPitch' in base class 'ICustomCameraScriptedPivotRotationController'
+[2026.10.09 08:03:59][Warning][WCC] game\cameras\exploration\driftCamera.ws[128]:  - 'ControllerRotateHorizontal' in base class 'ICustomCameraScriptedPivotRotationController'
+[2026.10.09 08:03:59][Warning][WCC] game\cameras\exploration\driftCamera.ws[128]:  - 'ControllerRotateVertical' in base class 'ICustomCameraScriptedPivotRotationController'
+[2026.10.09 08:03:59][Warning][WCC] game\cameras\exploration\driftCamera.ws[128]:  - 'ControllerStopRotating' in base class 'ICustomCameraScriptedPivotRotationController'
+[2026.10.09 08:03:59][Warning][WCC] game\cameras\exploration\driftCamera.ws[128]:  - 'ControllerGetRotationDelta' in base class 'ICustomCameraScriptedPivotRotationController'
+[2026.10.09 08:03:59][Warning][WCC] game\cameras\exploration\driftCamera.ws[128]:  - 'ControllerUpdateInput' in base class 'ICustomCameraScriptedPivotRotationController'
+[2026.10.09 08:03:59][Warning][WCC] game\cameras\exploration\explorationInteractionCamera.ws[52]: Class CCameraRotationControllerInteraction is not marked as abstract, but has missing functions!
+[2026.10.09 08:03:59][Warning][WCC] game\cameras\exploration\explorationInteractionCamera.ws[52]:  - 'ControllerDeactivate' in base class 'ICustomCameraScriptedPivotRotationController'
+[2026.10.09 08:03:59][Warning][WCC] game\cameras\exploration\explorationInteractionCamera.ws[52]:  - 'ControllerSetDesiredYaw' in base class 'ICustomCameraScriptedPivotRotationController'
+[2026.10.09 08:03:59][Warning][WCC] game\cameras\exploration\explorationInteractionCamera.ws[52]:  - 'ControllerSetDesiredPitch' in base class 'ICustomCameraScriptedPivotRotationController'
+[2026.10.09 08:03:59][Warning][WCC] game\cameras\exploration\explorationInteractionCamera.ws[52]:  - 'ControllerRotateHorizontal' in base class 'ICustomCameraScriptedPivotRotationController'
+[2026.10.09 08:03:59][Warning][WCC] game\cameras\exploration\explorationInteractionCamera.ws[52]:  - 'ControllerRotateVertical' in base class 'ICustomCameraScriptedPivotRotationController'
+[2026.10.09 08:03:59][Warning][WCC] game\cameras\exploration\explorationInteractionCamera.ws[52]:  - 'ControllerStopRotating' in base class 'ICustomCameraScriptedPivotRotationController'
+[2026.10.09 08:03:59][Warning][WCC] game\cameras\exploration\explorationInteractionCamera.ws[52]:  - 'ControllerGetRotationDelta' in base class 'ICustomCameraScriptedPivotRotationController'
+[2026.10.09 08:03:59][Warning][WCC] game\cameras\exploration\explorationInteractionCamera.ws[52]:  - 'ControllerUpdateInput' in base class 'ICustomCameraScriptedPivotRotationController'
+[2026.10.09 08:03:59][Warning][WCC] game\cameras\exploration\jumpCamera.ws[630]: Class CCameraRotationControllerJump is not marked as abstract, but has missing functions!
+[2026.10.09 08:03:59][Warning][WCC] game\cameras\exploration\jumpCamera.ws[630]:  - 'ControllerDeactivate' in base class 'ICustomCameraScriptedPivotRotationController'
+[2026.10.09 08:03:59][Warning][WCC] game\cameras\exploration\jumpCamera.ws[630]:  - 'ControllerSetDesiredYaw' in base class 'ICustomCameraScriptedPivotRotationController'
+[2026.10.09 08:03:59][Warning][WCC] game\cameras\exploration\jumpCamera.ws[630]:  - 'ControllerSetDesiredPitch' in base class 'ICustomCameraScriptedPivotRotationController'
+[2026.10.09 08:03:59][Warning][WCC] game\cameras\exploration\jumpCamera.ws[630]:  - 'ControllerRotateHorizontal' in base class 'ICustomCameraScriptedPivotRotationController'
+[2026.10.09 08:03:59][Warning][WCC] game\cameras\exploration\jumpCamera.ws[630]:  - 'ControllerRotateVertical' in base class 'ICustomCameraScriptedPivotRotationController'
+[2026.10.09 08:03:59][Warning][WCC] game\cameras\exploration\jumpCamera.ws[630]:  - 'ControllerStopRotating' in base class 'ICustomCameraScriptedPivotRotationController'
+[2026.10.09 08:03:59][Warning][WCC] game\cameras\exploration\jumpCamera.ws[630]:  - 'ControllerGetRotationDelta' in base class 'ICustomCameraScriptedPivotRotationController'
+[2026.10.09 08:03:59][Warning][WCC] game\cameras\exploration\jumpCamera.ws[630]:  - 'ControllerUpdateInput' in base class 'ICustomCameraScriptedPivotRotationController'
+[2026.10.09 08:03:59][Warning][WCC] game\cameras\exploration\meditation.ws[6]: Class W3MeditationCameraRotationController is not marked as abstract, but has missing functions!
+[2026.10.09 08:03:59][Warning][WCC] game\cameras\exploration\meditation.ws[6]:  - 'ControllerDeactivate' in base class 'ICustomCameraScriptedPivotRotationController'
+[2026.10.09 08:03:59][Warning][WCC] game\cameras\exploration\meditation.ws[6]:  - 'ControllerSetDesiredPitch' in base class 'ICustomCameraScriptedPivotRotationController'
+[2026.10.09 08:03:59][Warning][WCC] game\cameras\exploration\meditation.ws[6]:  - 'ControllerRotateHorizontal' in base class 'ICustomCameraScriptedPivotRotationController'
+[2026.10.09 08:03:59][Warning][WCC] game\cameras\exploration\meditation.ws[6]:  - 'ControllerRotateVertical' in base class 'ICustomCameraScriptedPivotRotationController'
+[2026.10.09 08:03:59][Warning][WCC] game\cameras\exploration\meditation.ws[6]:  - 'ControllerStopRotating' in base class 'ICustomCameraScriptedPivotRotationController'
+[2026.10.09 08:03:59][Warning][WCC] game\cameras\exploration\meditation.ws[6]:  - 'ControllerGetRotationDelta' in base class 'ICustomCameraScriptedPivotRotationController'
+[2026.10.09 08:03:59][Warning][WCC] game\temp.ws[7394]: Class ARDebugCameraRot is not marked as abstract, but has missing functions!
+[2026.10.09 08:03:59][Warning][WCC] game\temp.ws[7394]:  - 'ControllerActivate' in base class 'ICustomCameraScriptedPivotRotationController'
+[2026.10.09 08:03:59][Warning][WCC] game\temp.ws[7394]:  - 'ControllerDeactivate' in base class 'ICustomCameraScriptedPivotRotationController'
+[2026.10.09 08:03:59][Warning][WCC] game\temp.ws[7394]:  - 'ControllerSetDesiredYaw' in base class 'ICustomCameraScriptedPivotRotationController'
+[2026.10.09 08:03:59][Warning][WCC] game\temp.ws[7394]:  - 'ControllerSetDesiredPitch' in base class 'ICustomCameraScriptedPivotRotationController'
+[2026.10.09 08:03:59][Warning][WCC] game\temp.ws[7394]:  - 'ControllerRotateHorizontal' in base class 'ICustomCameraScriptedPivotRotationController'
+[2026.10.09 08:03:59][Warning][WCC] game\temp.ws[7394]:  - 'ControllerRotateVertical' in base class 'ICustomCameraScriptedPivotRotationController'
+[2026.10.09 08:03:59][Warning][WCC] game\temp.ws[7394]:  - 'ControllerStopRotating' in base class 'ICustomCameraScriptedPivotRotationController'
+[2026.10.09 08:03:59][Warning][WCC] game\temp.ws[7394]:  - 'ControllerGetRotationDelta' in base class 'ICustomCameraScriptedPivotRotationController'
+[2026.10.09 08:03:59][Warning][WCC] game\temp.ws[7409]: Class ARDebugCameraDist is not marked as abstract, but has missing functions!
+[2026.10.09 08:03:59][Warning][WCC] game\temp.ws[7409]:  - 'ControllerActivate' in base class 'ICustomCameraScriptedPivotDistanceController'
+[2026.10.09 08:03:59][Warning][WCC] game\temp.ws[7409]:  - 'ControllerDeactivate' in base class 'ICustomCameraScriptedPivotDistanceController'
+[2026.10.09 08:03:59][Warning][WCC] game\temp.ws[7409]:  - 'ControllerSetDesiredDistance' in base class 'ICustomCameraScriptedPivotDistanceController'
+[2026.10.09 08:03:59][Warning][WCC] game\behavior_tree\tasks\animals\btTaskAnimalFlee.ws[6]: Class CMoveTRGAnimalFlee is not marked as abstract, but has missing functions!
+[2026.10.09 08:03:59][Warning][WCC] game\behavior_tree\tasks\animals\btTaskAnimalFlee.ws[6]:  - 'UpdateChannels' in base class 'CMoveTRGScript'
+[2026.10.09 08:03:59][Warning][WCC] game\player\states\movable.ws[133]: Class CMoveTRGPlayerManualMovement is not marked as abstract, but has missing functions!
+[2026.10.09 08:03:59][Warning][WCC] game\player\states\movable.ws[133]:  - 'UpdateChannels' in base class 'CMoveTRGScript'
+[2026.10.09 08:03:59][Warning][WCC] game\quests\conditions\actor\gameDifficulty.ws[6]: Class W3QuestCond_gameDifficulty is not marked as abstract, but has missing functions!
+[2026.10.09 08:03:59][Warning][WCC] game\quests\conditions\actor\gameDifficulty.ws[6]:  - 'Activate' in base class 'CQuestScriptedCondition'
+[2026.10.09 08:03:59][Warning][WCC] game\quests\conditions\actor\gameDifficulty.ws[6]:  - 'Deactivate' in base class 'CQuestScriptedCondition'
+[2026.10.09 08:03:59][Warning][WCC] game\quests\conditions\actor\questGlobalAttitudeCondition.ws[6]: Class W3QuestCond_GlobalAttitude is not marked as abstract, but has missing functions!
+[2026.10.09 08:03:59][Warning][WCC] game\quests\conditions\actor\questGlobalAttitudeCondition.ws[6]:  - 'Activate' in base class 'CQuestScriptedCondition'
+[2026.10.09 08:03:59][Warning][WCC] game\quests\conditions\actor\questGlobalAttitudeCondition.ws[6]:  - 'Deactivate' in base class 'CQuestScriptedCondition'
+[2026.10.09 08:03:59][Warning][WCC] game\quests\conditions\chosenLanguageCondition.ws[62]: Class W3QuestCond_chosenLanguage is not marked as abstract, but has missing functions!
+[2026.10.09 08:03:59][Warning][WCC] game\quests\conditions\chosenLanguageCondition.ws[62]:  - 'Activate' in base class 'CQuestScriptedCondition'
+[2026.10.09 08:03:59][Warning][WCC] game\quests\conditions\chosenLanguageCondition.ws[62]:  - 'Deactivate' in base class 'CQuestScriptedCondition'
+[2026.10.09 08:03:59][Warning][WCC] game\quests\conditions\dialogOrCutsceneFinished.ws[6]: Class W3QuestCond_DialogOrCutsceneFinished is not marked as abstract, but has missing functions!
+[2026.10.09 08:03:59][Warning][WCC] game\quests\conditions\dialogOrCutsceneFinished.ws[6]:  - 'Activate' in base class 'CQuestScriptedCondition'
+[2026.10.09 08:03:59][Warning][WCC] game\quests\conditions\dialogOrCutsceneFinished.ws[6]:  - 'Deactivate' in base class 'CQuestScriptedCondition'
+[2026.10.09 08:03:59][Warning][WCC] game\quests\conditions\HudTutorialEnabled.ws[6]: Class W3QuestCond_HudTutorialEnabled is not marked as abstract, but has missing functions!
+[2026.10.09 08:03:59][Warning][WCC] game\quests\conditions\HudTutorialEnabled.ws[6]:  - 'Activate' in base class 'CQuestScriptedCondition'
+[2026.10.09 08:03:59][Warning][WCC] game\quests\conditions\HudTutorialEnabled.ws[6]:  - 'Deactivate' in base class 'CQuestScriptedCondition'
+[2026.10.09 08:03:59][Warning][WCC] game\quests\conditions\isDlcEnabled.ws[14]: Class W3QuestCond_IsDLCEnabled is not marked as abstract, but has missing functions!
+[2026.10.09 08:03:59][Warning][WCC] game\quests\conditions\isDlcEnabled.ws[14]:  - 'Activate' in base class 'CQuestScriptedCondition'
+[2026.10.09 08:03:59][Warning][WCC] game\quests\conditions\isDlcEnabled.ws[14]:  - 'Deactivate' in base class 'CQuestScriptedCondition'
+[2026.10.09 08:03:59][Warning][WCC] game\quests\conditions\isOnBoat.ws[6]: Class W3QuestCond_PlayerIsOnBoat is not marked as abstract, but has missing functions!
+[2026.10.09 08:03:59][Warning][WCC] game\quests\conditions\isOnBoat.ws[6]:  - 'Activate' in base class 'CQuestScriptedCondition'
+[2026.10.09 08:03:59][Warning][WCC] game\quests\conditions\isOnBoat.ws[6]:  - 'Deactivate' in base class 'CQuestScriptedCondition'
+[2026.10.09 08:03:59][Warning][WCC] game\quests\conditions\isRadialMenuOpened.ws[6]: Class W3QuestCond_IsRadialMenuOpened is not marked as abstract, but has missing functions!
+[2026.10.09 08:03:59][Warning][WCC] game\quests\conditions\isRadialMenuOpened.ws[6]:  - 'Activate' in base class 'CQuestScriptedCondition'
+[2026.10.09 08:03:59][Warning][WCC] game\quests\conditions\isRadialMenuOpened.ws[6]:  - 'Deactivate' in base class 'CQuestScriptedCondition'
+[2026.10.09 08:03:59][Warning][WCC] game\quests\conditions\playerHasQuenActive.ws[6]: Class W3QuestCond_PlayerHasQuenActive is not marked as abstract, but has missing functions!
+[2026.10.09 08:03:59][Warning][WCC] game\quests\conditions\playerHasQuenActive.ws[6]:  - 'Activate' in base class 'CQuestScriptedCondition'
+[2026.10.09 08:03:59][Warning][WCC] game\quests\conditions\playerHasQuenActive.ws[6]:  - 'Deactivate' in base class 'CQuestScriptedCondition'
+[2026.10.09 08:03:59][Warning][WCC] game\quests\conditions\playerInRunAnimation.ws[6]: Class W3QuestCond_PlayerInRunAnimation is not marked as abstract, but has missing functions!
+[2026.10.09 08:03:59][Warning][WCC] game\quests\conditions\playerInRunAnimation.ws[6]:  - 'Activate' in base class 'CQuestScriptedCondition'
+[2026.10.09 08:03:59][Warning][WCC] game\quests\conditions\playerInRunAnimation.ws[6]:  - 'Deactivate' in base class 'CQuestScriptedCondition'
+[2026.10.09 08:03:59][Warning][WCC] game\quests\conditions\playerLevel.ws[6]: Class W3QuestCond_PlayerLevel is not marked as abstract, but has missing functions!
+[2026.10.09 08:03:59][Warning][WCC] game\quests\conditions\playerLevel.ws[6]:  - 'Activate' in base class 'CQuestScriptedCondition'
+[2026.10.09 08:03:59][Warning][WCC] game\quests\conditions\playerLevel.ws[6]:  - 'Deactivate' in base class 'CQuestScriptedCondition'
+[2026.10.09 08:03:59][Warning][WCC] game\quests\conditions\playerSkillPoints.ws[6]: Class W3QuestCond_PlayerSkillPoints is not marked as abstract, but has missing functions!
+[2026.10.09 08:03:59][Warning][WCC] game\quests\conditions\playerSkillPoints.ws[6]:  - 'Activate' in base class 'CQuestScriptedCondition'
+[2026.10.09 08:03:59][Warning][WCC] game\quests\conditions\playerSkillPoints.ws[6]:  - 'Deactivate' in base class 'CQuestScriptedCondition'
+[2026.10.09 08:03:59][Warning][WCC] game\quests\conditions\questCheckBrazierPuzzleState.ws[6]: Class W3QuestCond_CheckBrazierPuzzleState is not marked as abstract, but has missing functions!
+[2026.10.09 08:03:59][Warning][WCC] game\quests\conditions\questCheckBrazierPuzzleState.ws[6]:  - 'Deactivate' in base class 'CQuestScriptedCondition'
+[2026.10.09 08:03:59][Warning][WCC] game\quests\conditions\questCurrentQuestMultipleObjectives.ws[6]: Class W3QuestCond_CurrentQuestMultipleObjectives is not marked as abstract, but has missing functions!
+[2026.10.09 08:03:59][Warning][WCC] game\quests\conditions\questCurrentQuestMultipleObjectives.ws[6]:  - 'Activate' in base class 'CQuestScriptedCondition'
+[2026.10.09 08:03:59][Warning][WCC] game\quests\conditions\questCurrentQuestMultipleObjectives.ws[6]:  - 'Deactivate' in base class 'CQuestScriptedCondition'
+[2026.10.09 08:03:59][Warning][WCC] game\quests\conditions\questDialogChoiceCondition.ws[6]: Class W3QuestCond_DialogChoiceCondition is not marked as abstract, but has missing functions!
+[2026.10.09 08:03:59][Warning][WCC] game\quests\conditions\questDialogChoiceCondition.ws[6]:  - 'Activate' in base class 'CQuestScriptedCondition'
+[2026.10.09 08:03:59][Warning][WCC] game\quests\conditions\questDialogChoiceCondition.ws[6]:  - 'Deactivate' in base class 'CQuestScriptedCondition'
+[2026.10.09 08:03:59][Warning][WCC] game\quests\conditions\questGeraltHeadCondition.ws[6]: Class W3QuestCond_PlayerHead is not marked as abstract, but has missing functions!
+[2026.10.09 08:03:59][Warning][WCC] game\quests\conditions\questGeraltHeadCondition.ws[6]:  - 'Activate' in base class 'CQuestScriptedCondition'
+[2026.10.09 08:03:59][Warning][WCC] game\quests\conditions\questGeraltHeadCondition.ws[6]:  - 'Deactivate' in base class 'CQuestScriptedCondition'
+[2026.10.09 08:03:59][Warning][WCC] game\quests\conditions\questGeraltHeadCondition.ws[46]: Class W3QuestCond_IsGeraltShaved is not marked as abstract, but has missing functions!
+[2026.10.09 08:03:59][Warning][WCC] game\quests\conditions\questGeraltHeadCondition.ws[46]:  - 'Activate' in base class 'CQuestScriptedCondition'
+[2026.10.09 08:03:59][Warning][WCC] game\quests\conditions\questGeraltHeadCondition.ws[46]:  - 'Deactivate' in base class 'CQuestScriptedCondition'
+[2026.10.09 08:03:59][Warning][WCC] game\quests\conditions\questIsStandardCampaign.ws[6]: Class W3QuestCond_IsStandardCampaign is not marked as abstract, but has missing functions!
+[2026.10.09 08:03:59][Warning][WCC] game\quests\conditions\questIsStandardCampaign.ws[6]:  - 'Activate' in base class 'CQuestScriptedCondition'
+[2026.10.09 08:03:59][Warning][WCC] game\quests\conditions\questIsStandardCampaign.ws[6]:  - 'Deactivate' in base class 'CQuestScriptedCondition'
+[2026.10.09 08:03:59][Warning][WCC] game\quests\conditions\questItemSelected.ws[6]: Class W3QuestCond_ItemSelected is not marked as abstract, but has missing functions!
+[2026.10.09 08:03:59][Warning][WCC] game\quests\conditions\questItemSelected.ws[6]:  - 'Activate' in base class 'CQuestScriptedCondition'
+[2026.10.09 08:03:59][Warning][WCC] game\quests\conditions\questItemSelected.ws[6]:  - 'Deactivate' in base class 'CQuestScriptedCondition'
+[2026.10.09 08:03:59][Warning][WCC] game\quests\conditions\questMutationsCanResearchAny.ws[6]: Class W3QuestCond_MutationsCanStartResearch is not marked as abstract, but has missing functions!
+[2026.10.09 08:03:59][Warning][WCC] game\quests\conditions\questMutationsCanResearchAny.ws[6]:  - 'Activate' in base class 'CQuestScriptedCondition'
+[2026.10.09 08:03:59][Warning][WCC] game\quests\conditions\questMutationsCanResearchAny.ws[6]:  - 'Deactivate' in base class 'CQuestScriptedCondition'
+[2026.10.09 08:03:59][Warning][WCC] game\quests\conditions\questMutationSystemIsEnabled.ws[6]: Class W3QuestCond_MutationSystemIsEnabled is not marked as abstract, but has missing functions!
+[2026.10.09 08:03:59][Warning][WCC] game\quests\conditions\questMutationSystemIsEnabled.ws[6]:  - 'Activate' in base class 'CQuestScriptedCondition'
+[2026.10.09 08:03:59][Warning][WCC] game\quests\conditions\questMutationSystemIsEnabled.ws[6]:  - 'Deactivate' in base class 'CQuestScriptedCondition'
+[2026.10.09 08:03:59][Warning][WCC] game\quests\conditions\questNewGamePlusEnabled.ws[6]: Class W3QuestCond_NewGamePlusEnabled is not marked as abstract, but has missing functions!
+[2026.10.09 08:03:59][Warning][WCC] game\quests\conditions\questNewGamePlusEnabled.ws[6]:  - 'Activate' in base class 'CQuestScriptedCondition'
+[2026.10.09 08:03:59][Warning][WCC] game\quests\conditions\questNewGamePlusEnabled.ws[6]:  - 'Deactivate' in base class 'CQuestScriptedCondition'
+[2026.10.09 08:03:59][Warning][WCC] game\quests\conditions\questPlayerSkillLevel.ws[26]: Class W3QuestCond_PlayerSkillLevel is not marked as abstract, but has missing functions!
+[2026.10.09 08:03:59][Warning][WCC] game\quests\conditions\questPlayerSkillLevel.ws[26]:  - 'Activate' in base class 'CQuestScriptedCondition'
+[2026.10.09 08:03:59][Warning][WCC] game\quests\conditions\questPlayerSkillLevel.ws[26]:  - 'Deactivate' in base class 'CQuestScriptedCondition'
+[2026.10.09 08:03:59][Warning][WCC] game\quests\conditions\questPlayerState.ws[20]: Class W3QuestCond_PlayerState is not marked as abstract, but has missing functions!
+[2026.10.09 08:03:59][Warning][WCC] game\quests\conditions\questPlayerState.ws[20]:  - 'Activate' in base class 'CQuestScriptedCondition'
+[2026.10.09 08:03:59][Warning][WCC] game\quests\conditions\questPlayerState.ws[20]:  - 'Deactivate' in base class 'CQuestScriptedCondition'
+[2026.10.09 08:03:59][Warning][WCC] game\quests\conditions\questTutorialAreMessagesEnabled.ws[6]: Class W3QuestCond_TutorialMessagesEnabled is not marked as abstract, but has missing functions!
+[2026.10.09 08:03:59][Warning][WCC] game\quests\conditions\questTutorialAreMessagesEnabled.ws[6]:  - 'Activate' in base class 'CQuestScriptedCondition'
+[2026.10.09 08:03:59][Warning][WCC] game\quests\conditions\questTutorialAreMessagesEnabled.ws[6]:  - 'Deactivate' in base class 'CQuestScriptedCondition'
+[2026.10.09 08:03:59][Warning][WCC] game\quests\conditions\questTutorialIsInitialized.ws[6]: Class W3QuestCond_TutorialIsInitialized is not marked as abstract, but has missing functions!
+[2026.10.09 08:03:59][Warning][WCC] game\quests\conditions\questTutorialIsInitialized.ws[6]:  - 'Activate' in base class 'CQuestScriptedCondition'
+[2026.10.09 08:03:59][Warning][WCC] game\quests\conditions\questTutorialIsInitialized.ws[6]:  - 'Deactivate' in base class 'CQuestScriptedCondition'
+[2026.10.09 08:03:59][Warning][WCC] game\quests\conditions\questTutorialSystemIsAvailable.ws[6]: Class W3QuestCond_TutorialSystemIsAvailable is not marked as abstract, but has missing functions!
+[2026.10.09 08:03:59][Warning][WCC] game\quests\conditions\questTutorialSystemIsAvailable.ws[6]:  - 'Activate' in base class 'CQuestScriptedCondition'
+[2026.10.09 08:03:59][Warning][WCC] game\quests\conditions\questTutorialSystemIsAvailable.ws[6]:  - 'Deactivate' in base class 'CQuestScriptedCondition'
+[2026.10.09 08:03:59][Warning][WCC] game\quests\conditions\questTutorialWasSeen.ws[6]: Class W3QuestCond_TutorialWasSeen is not marked as abstract, but has missing functions!
+[2026.10.09 08:03:59][Warning][WCC] game\quests\conditions\questTutorialWasSeen.ws[6]:  - 'Activate' in base class 'CQuestScriptedCondition'
+[2026.10.09 08:03:59][Warning][WCC] game\quests\conditions\questTutorialWasSeen.ws[6]:  - 'Deactivate' in base class 'CQuestScriptedCondition'
+[2026.10.09 08:03:59][Warning][WCC] game\quests\conditions\questWasNoticeboardVisited.ws[6]: Class W3QuestCond_WasNoticeboardVisited is not marked as abstract, but has missing functions!
+[2026.10.09 08:03:59][Warning][WCC] game\quests\conditions\questWasNoticeboardVisited.ws[6]:  - 'Activate' in base class 'CQuestScriptedCondition'
+[2026.10.09 08:03:59][Warning][WCC] game\quests\conditions\questWasNoticeboardVisited.ws[6]:  - 'Deactivate' in base class 'CQuestScriptedCondition'
+[2026.10.09 08:03:59][Warning][WCC] game\quests\conditions\questWorld.ws[6]: Class W3QuestCond_World is not marked as abstract, but has missing functions!
+[2026.10.09 08:03:59][Warning][WCC] game\quests\conditions\questWorld.ws[6]:  - 'Activate' in base class 'CQuestScriptedCondition'
+[2026.10.09 08:03:59][Warning][WCC] game\quests\conditions\questWorld.ws[6]:  - 'Deactivate' in base class 'CQuestScriptedCondition'
+[2026.10.09 08:03:59][Warning][WCC] game\quests\conditions\questWorld.ws[30]: Class W3QuestCond_Area is not marked as abstract, but has missing functions!
+[2026.10.09 08:03:59][Warning][WCC] game\quests\conditions\questWorld.ws[30]:  - 'Activate' in base class 'CQuestScriptedCondition'
+[2026.10.09 08:03:59][Warning][WCC] game\quests\conditions\questWorld.ws[30]:  - 'Deactivate' in base class 'CQuestScriptedCondition'
+[2026.10.09 08:03:59][Warning][WCC] game\quests\conditions\replacer.ws[14]: Class W3QuestCond_ReplacerCondition is not marked as abstract, but has missing functions!
+[2026.10.09 08:03:59][Warning][WCC] game\quests\conditions\replacer.ws[14]:  - 'Activate' in base class 'CQuestScriptedCondition'
+[2026.10.09 08:03:59][Warning][WCC] game\quests\conditions\replacer.ws[14]:  - 'Deactivate' in base class 'CQuestScriptedCondition'
+[2026.10.09 08:03:59][Warning][WCC] game\quests\conditions\uiAnyMenuOpened.ws[6]: Class W3QuestCond_UIAnyMenuOpened is not marked as abstract, but has missing functions!
+[2026.10.09 08:03:59][Warning][WCC] game\quests\conditions\uiAnyMenuOpened.ws[6]:  - 'Activate' in base class 'CQuestScriptedCondition'
+[2026.10.09 08:03:59][Warning][WCC] game\quests\conditions\uiAnyMenuOpened.ws[6]:  - 'Deactivate' in base class 'CQuestScriptedCondition'
+[2026.10.09 08:03:59][Warning][WCC] game\quests\conditions\usedFocus.ws[6]: Class W3QuestCond_UsedFocus is not marked as abstract, but has missing functions!
+[2026.10.09 08:03:59][Warning][WCC] game\quests\conditions\usedFocus.ws[6]:  - 'Activate' in base class 'CQuestScriptedCondition'
+[2026.10.09 08:03:59][Warning][WCC] game\quests\conditions\usedFocus.ws[6]:  - 'Deactivate' in base class 'CQuestScriptedCondition'
+[2026.10.09 08:03:59][Warning][WCC] game\quests\conditions\usedMedallion.ws[6]: Class W3QuestCond_UsedMedallion is not marked as abstract, but has missing functions!
+[2026.10.09 08:03:59][Warning][WCC] game\quests\conditions\usedMedallion.ws[6]:  - 'Activate' in base class 'CQuestScriptedCondition'
+[2026.10.09 08:03:59][Warning][WCC] game\quests\conditions\usedMedallion.ws[6]:  - 'Deactivate' in base class 'CQuestScriptedCondition'
+[2026.10.09 08:03:59][Warning][WCC] game\vehicles\horse\horseComponent.ws[6]: Class W3HorseComponent is not marked as abstract, but has missing functions!
+[2026.10.09 08:03:59][Warning][WCC] game\vehicles\horse\horseComponent.ws[6]:  - 'UpdateLogic' in base class 'CVehicleComponent'
+[2026.10.09 08:03:59][Warning][WCC] game\vehicles\boat\boatComponent.ws[13]: Class CBoatComponent is not marked as abstract, but has missing functions!
+[2026.10.09 08:03:59][Warning][WCC] game\vehicles\boat\boatComponent.ws[13]:  - 'InternalGetSpeed' in base class 'CVehicleComponent'
+[2026.10.09 08:03:59][Warning][WCC] game\vehicles\boat\boatComponent.ws[13]:  - 'StopTheVehicle' in base class 'CVehicleComponent'
+[2026.10.09 08:03:59][Warning][WCC] game\vehicles\boat\boatComponent.ws[13]:  - 'UpdateLogic' in base class 'CVehicleComponent'
+[2026.10.09 08:03:59][Warning][WCC] game\gameplay\items\throwables\petards\whiteFrost.ws[196]: Class W3WhiteFrostWaveProjectile is not marked as abstract, but has missing functions!
+[2026.10.09 08:03:59][Warning][WCC] game\gameplay\items\throwables\petards\whiteFrost.ws[196]:  - 'OnRangeReached' in base class 'CProjectileTrajectory'
+[2026.10.09 08:03:59][Warning][WCC] game\gameplay\items\throwables\throwable.ws[6]: Class CThrowable is not marked as abstract, but has missing functions!
+[2026.10.09 08:03:59][Warning][WCC] game\gameplay\items\throwables\throwable.ws[6]:  - 'OnRangeReached' in base class 'CProjectileTrajectory'
+[2026.10.09 08:03:59][Warning][WCC] game\projectile\advancedProjectile.ws[127]: Class W3DeflectableAdvancedProjectile is not marked as abstract, but has missing functions!
+[2026.10.09 08:03:59][Warning][WCC] game\projectile\advancedProjectile.ws[127]:  - 'OnRangeReached' in base class 'CProjectileTrajectory'
+[2026.10.09 08:03:59][Warning][WCC] game\projectile\advancedProjectile.ws[418]: Class W3ThrallBoulderProjectile is not marked as abstract, but has missing functions!
+[2026.10.09 08:03:59][Warning][WCC] game\projectile\advancedProjectile.ws[418]:  - 'OnRangeReached' in base class 'CProjectileTrajectory'
+[2026.10.09 08:03:59][Warning][WCC] game\projectile\advancedProjectile.ws[208]: Class W3BoulderProjectile is not marked as abstract, but has missing functions!
+[2026.10.09 08:03:59][Warning][WCC] game\projectile\advancedProjectile.ws[208]:  - 'OnRangeReached' in base class 'CProjectileTrajectory'
+[2026.10.09 08:03:59][Warning][WCC] game\projectile\advancedProjectile.ws[2232]: Class W3IceSpearProjectile is not marked as abstract, but has missing functions!
+[2026.10.09 08:03:59][Warning][WCC] game\projectile\advancedProjectile.ws[2232]:  - 'OnRangeReached' in base class 'CProjectileTrajectory'
+[2026.10.09 08:03:59][Warning][WCC] game\projectile\advancedProjectile.ws[2355]: Class W3SpawnMeteor is not marked as abstract, but has missing functions!
+[2026.10.09 08:03:59][Warning][WCC] game\projectile\advancedProjectile.ws[2355]:  - 'OnRangeReached' in base class 'CProjectileTrajectory'
+[2026.10.09 08:03:59][Warning][WCC] game\projectile\advancedProjectile.ws[2495]: Class W3AirDrainProjectile is not marked as abstract, but has missing functions!
+[2026.10.09 08:03:59][Warning][WCC] game\projectile\advancedProjectile.ws[2495]:  - 'OnRangeReached' in base class 'CProjectileTrajectory'
+[2026.10.09 08:03:59][Warning][WCC] game\npc\npc.ws[20]: Class CNewNPC is not marked as abstract, but has missing functions!
+[2026.10.09 08:03:59][Warning][WCC] game\npc\npc.ws[20]:  - 'OnReactToBeingHit' in base class 'CActor'
+[2026.10.09 08:03:59][Warning][WCC] game\npc\npc.ws[20]:  - 'InterruptCombatFocusMode' in base class 'CActor'
+[2026.10.09 08:03:59][Warning][WCC] game\npc\npc.ws[20]:  - 'Agony' in base class 'CActor'
+[2026.10.09 08:03:59][Warning][WCC] game\npc\npc.ws[20]:  - 'OnRagdollInAir' in base class 'CActor'
+[2026.10.09 08:03:59][Warning][WCC] game\gameplay\ghosts\ghost.ws[6]: Class CGhost is not marked as abstract, but has missing functions!
+[2026.10.09 08:03:59][Warning][WCC] game\gameplay\ghosts\ghost.ws[6]:  - 'OnReactToBeingHit' in base class 'CActor'
+[2026.10.09 08:03:59][Warning][WCC] game\gameplay\ghosts\ghost.ws[6]:  - 'InterruptCombatFocusMode' in base class 'CActor'
+[2026.10.09 08:03:59][Warning][WCC] game\gameplay\ghosts\ghost.ws[6]:  - 'Agony' in base class 'CActor'
+[2026.10.09 08:03:59][Warning][WCC] game\gameplay\ghosts\ghost.ws[6]:  - 'OnRagdollInAir' in base class 'CActor'
+[2026.10.09 08:03:59][Warning][WCC] game\gameplay\monsters\heartMiniboss.ws[6]: Class CHeartMiniboss is not marked as abstract, but has missing functions!
+[2026.10.09 08:03:59][Warning][WCC] game\gameplay\monsters\heartMiniboss.ws[6]:  - 'OnReactToBeingHit' in base class 'CActor'
+[2026.10.09 08:03:59][Warning][WCC] game\gameplay\monsters\heartMiniboss.ws[6]:  - 'InterruptCombatFocusMode' in base class 'CActor'
+[2026.10.09 08:03:59][Warning][WCC] game\gameplay\monsters\heartMiniboss.ws[6]:  - 'Agony' in base class 'CActor'
+[2026.10.09 08:03:59][Warning][WCC] game\gameplay\monsters\heartMiniboss.ws[6]:  - 'OnRagdollInAir' in base class 'CActor'
+[2026.10.09 08:03:59][Warning][WCC] game\gameplay\spawned_obstacles\archesporBulb.ws[6]: Class W3ArchesporBulb is not marked as abstract, but has missing functions!
+[2026.10.09 08:03:59][Warning][WCC] game\gameplay\spawned_obstacles\archesporBulb.ws[6]:  - 'OnReactToBeingHit' in base class 'CActor'
+[2026.10.09 08:03:59][Warning][WCC] game\gameplay\spawned_obstacles\archesporBulb.ws[6]:  - 'InterruptCombatFocusMode' in base class 'CActor'
+[2026.10.09 08:03:59][Warning][WCC] game\gameplay\spawned_obstacles\archesporBulb.ws[6]:  - 'Agony' in base class 'CActor'
+[2026.10.09 08:03:59][Warning][WCC] game\gameplay\spawned_obstacles\archesporBulb.ws[6]:  - 'OnRagdollInAir' in base class 'CActor'
+[2026.10.09 08:03:59][Warning][WCC] game\npc\DogNPC.ws[6]: Class W3DogNPC is not marked as abstract, but has missing functions!
+[2026.10.09 08:03:59][Warning][WCC] game\npc\DogNPC.ws[6]:  - 'OnReactToBeingHit' in base class 'CActor'
+[2026.10.09 08:03:59][Warning][WCC] game\npc\DogNPC.ws[6]:  - 'InterruptCombatFocusMode' in base class 'CActor'
+[2026.10.09 08:03:59][Warning][WCC] game\npc\DogNPC.ws[6]:  - 'Agony' in base class 'CActor'
+[2026.10.09 08:03:59][Warning][WCC] game\npc\DogNPC.ws[6]:  - 'OnRagdollInAir' in base class 'CActor'
+[2026.10.09 08:03:59][Warning][WCC] game\npc\monsterHuntNPC.ws[6]: Class W3MonsterHuntNPC is not marked as abstract, but has missing functions!
+[2026.10.09 08:03:59][Warning][WCC] game\npc\monsterHuntNPC.ws[6]:  - 'OnReactToBeingHit' in base class 'CActor'
+[2026.10.09 08:03:59][Warning][WCC] game\npc\monsterHuntNPC.ws[6]:  - 'InterruptCombatFocusMode' in base class 'CActor'
+[2026.10.09 08:03:59][Warning][WCC] game\npc\monsterHuntNPC.ws[6]:  - 'Agony' in base class 'CActor'
+[2026.10.09 08:03:59][Warning][WCC] game\npc\monsterHuntNPC.ws[6]:  - 'OnRagdollInAir' in base class 'CActor'
+[2026.10.09 08:03:59][Warning][WCC] game\npc\npc_custom_classes\animal.ws[6]: Class CAnimal is not marked as abstract, but has missing functions!
+[2026.10.09 08:03:59][Warning][WCC] game\npc\npc_custom_classes\animal.ws[6]:  - 'OnReactToBeingHit' in base class 'CActor'
+[2026.10.09 08:03:59][Warning][WCC] game\npc\npc_custom_classes\animal.ws[6]:  - 'InterruptCombatFocusMode' in base class 'CActor'
+[2026.10.09 08:03:59][Warning][WCC] game\npc\npc_custom_classes\animal.ws[6]:  - 'Agony' in base class 'CActor'
+[2026.10.09 08:03:59][Warning][WCC] game\npc\npc_custom_classes\animal.ws[6]:  - 'OnRagdollInAir' in base class 'CActor'
+[2026.10.09 08:03:59][Warning][WCC] game\npc\npc_custom_classes\dettlaff_column.ws[6]: Class CDettlaffColumn is not marked as abstract, but has missing functions!
+[2026.10.09 08:03:59][Warning][WCC] game\npc\npc_custom_classes\dettlaff_column.ws[6]:  - 'OnReactToBeingHit' in base class 'CActor'
+[2026.10.09 08:03:59][Warning][WCC] game\npc\npc_custom_classes\dettlaff_column.ws[6]:  - 'InterruptCombatFocusMode' in base class 'CActor'
+[2026.10.09 08:03:59][Warning][WCC] game\npc\npc_custom_classes\dettlaff_column.ws[6]:  - 'Agony' in base class 'CActor'
+[2026.10.09 08:03:59][Warning][WCC] game\npc\npc_custom_classes\dettlaff_column.ws[6]:  - 'OnRagdollInAir' in base class 'CActor'
+[2026.10.09 08:03:59][Warning][WCC] game\npc\npc_custom_classes\dettlaff_column.ws[128]: Class CDettlaffConstruct is not marked as abstract, but has missing functions!
+[2026.10.09 08:03:59][Warning][WCC] game\npc\npc_custom_classes\dettlaff_column.ws[128]:  - 'OnReactToBeingHit' in base class 'CActor'
+[2026.10.09 08:03:59][Warning][WCC] game\npc\npc_custom_classes\dettlaff_column.ws[128]:  - 'InterruptCombatFocusMode' in base class 'CActor'
+[2026.10.09 08:03:59][Warning][WCC] game\npc\npc_custom_classes\dettlaff_column.ws[128]:  - 'Agony' in base class 'CActor'
+[2026.10.09 08:03:59][Warning][WCC] game\npc\npc_custom_classes\dettlaff_column.ws[128]:  - 'OnRagdollInAir' in base class 'CActor'
+[2026.10.09 08:03:59][Warning][WCC] game\npc\npc_custom_classes\hit_based_npc.ws[6]: Class CHitBasedNPC is not marked as abstract, but has missing functions!
+[2026.10.09 08:03:59][Warning][WCC] game\npc\npc_custom_classes\hit_based_npc.ws[6]:  - 'OnReactToBeingHit' in base class 'CActor'
+[2026.10.09 08:03:59][Warning][WCC] game\npc\npc_custom_classes\hit_based_npc.ws[6]:  - 'InterruptCombatFocusMode' in base class 'CActor'
+[2026.10.09 08:03:59][Warning][WCC] game\npc\npc_custom_classes\hit_based_npc.ws[6]:  - 'Agony' in base class 'CActor'
+[2026.10.09 08:03:59][Warning][WCC] game\npc\npc_custom_classes\hit_based_npc.ws[6]:  - 'OnRagdollInAir' in base class 'CActor'
+[2026.10.09 08:03:59][Warning][WCC] game\npc\npc_custom_classes\nightwraith_iris.ws[6]: Class W3NightWraithIris is not marked as abstract, but has missing functions!
+[2026.10.09 08:03:59][Warning][WCC] game\npc\npc_custom_classes\nightwraith_iris.ws[6]:  - 'OnReactToBeingHit' in base class 'CActor'
+[2026.10.09 08:03:59][Warning][WCC] game\npc\npc_custom_classes\nightwraith_iris.ws[6]:  - 'InterruptCombatFocusMode' in base class 'CActor'
+[2026.10.09 08:03:59][Warning][WCC] game\npc\npc_custom_classes\nightwraith_iris.ws[6]:  - 'Agony' in base class 'CActor'
+[2026.10.09 08:03:59][Warning][WCC] game\npc\npc_custom_classes\nightwraith_iris.ws[6]:  - 'OnRagdollInAir' in base class 'CActor'
+[2026.10.09 08:03:59][Warning][WCC] game\npc\npc_custom_classes\rat.ws[6]: Class W3Rat is not marked as abstract, but has missing functions!
+[2026.10.09 08:03:59][Warning][WCC] game\npc\npc_custom_classes\rat.ws[6]:  - 'OnReactToBeingHit' in base class 'CActor'
+[2026.10.09 08:03:59][Warning][WCC] game\npc\npc_custom_classes\rat.ws[6]:  - 'InterruptCombatFocusMode' in base class 'CActor'
+[2026.10.09 08:03:59][Warning][WCC] game\npc\npc_custom_classes\rat.ws[6]:  - 'Agony' in base class 'CActor'
+[2026.10.09 08:03:59][Warning][WCC] game\npc\npc_custom_classes\rat.ws[6]:  - 'OnRagdollInAir' in base class 'CActor'
+[2026.10.09 08:03:59][Warning][WCC] game\temp\dog.ws[6]: Class W3TinyDog is not marked as abstract, but has missing functions!
+[2026.10.09 08:03:59][Warning][WCC] game\temp\dog.ws[6]:  - 'OnReactToBeingHit' in base class 'CActor'
+[2026.10.09 08:03:59][Warning][WCC] game\temp\dog.ws[6]:  - 'InterruptCombatFocusMode' in base class 'CActor'
+[2026.10.09 08:03:59][Warning][WCC] game\temp\dog.ws[6]:  - 'Agony' in base class 'CActor'
+[2026.10.09 08:03:59][Warning][WCC] game\temp\dog.ws[6]:  - 'OnRagdollInAir' in base class 'CActor'
+[2026.10.09 08:03:59][Warning][WCC] game\npc\merchantNPC.ws[22]: Class W3MerchantNPC is not marked as abstract, but has missing functions!
+[2026.10.09 08:03:59][Warning][WCC] game\npc\merchantNPC.ws[22]:  - 'OnReactToBeingHit' in base class 'CActor'
+[2026.10.09 08:03:59][Warning][WCC] game\npc\merchantNPC.ws[22]:  - 'InterruptCombatFocusMode' in base class 'CActor'
+[2026.10.09 08:03:59][Warning][WCC] game\npc\merchantNPC.ws[22]:  - 'Agony' in base class 'CActor'
+[2026.10.09 08:03:59][Warning][WCC] game\npc\merchantNPC.ws[22]:  - 'OnRagdollInAir' in base class 'CActor'
+[2026.10.09 08:03:59][Warning][WCC] game\player\playerWitcher.ws[35]: Class W3PlayerWitcher is not marked as abstract, but has missing functions!
+[2026.10.09 08:03:59][Warning][WCC] game\player\playerWitcher.ws[35]:  - 'Agony' in base class 'CActor'
+[2026.10.09 08:03:59][Warning][WCC] game\replacers\replacer.ws[6]: Class W3Replacer is not marked as abstract, but has missing functions!
+[2026.10.09 08:03:59][Warning][WCC] game\replacers\replacer.ws[6]:  - 'InterruptCombatFocusMode' in base class 'CActor'
+[2026.10.09 08:03:59][Warning][WCC] game\replacers\replacer.ws[6]:  - 'GetTotalSignSpellPower' in base class 'CActor'
+[2026.10.09 08:03:59][Warning][WCC] game\replacers\replacer.ws[6]:  - 'Agony' in base class 'CActor'
+[2026.10.09 08:03:59][Warning][WCC] game\replacers\replacer.ws[6]:  - 'FinishQuen' in base class 'CActor'
+[2026.10.09 08:03:59][Warning][WCC] game\replacers\replacer.ws[6]:  - 'RepairItem' in base class 'CR4Player'
+[2026.10.09 08:03:59][Warning][WCC] game\replacers\replacer.ws[6]:  - 'HasRepairAbleGearEquiped' in base class 'CR4Player'
+[2026.10.09 08:03:59][Warning][WCC] game\replacers\replacer.ws[6]:  - 'HasRepairAbleWaponEquiped' in base class 'CR4Player'
+[2026.10.09 08:03:59][Warning][WCC] game\replacers\replacer.ws[6]:  - 'IsItemRepairAble' in base class 'CR4Player'
+[2026.10.09 08:03:59][Warning][WCC] game\replacers\replacer.ws[6]:  - 'IsInitialized' in base class 'CR4Player'
+[2026.10.09 08:03:59][Warning][WCC] game\replacers\replacer.ws[6]:  - 'GetEquippedSword' in base class 'CR4Player'
+[2026.10.09 08:03:59][Warning][WCC] game\replacers\ciri.ws[6]: Class W3ReplacerCiri is not marked as abstract, but has missing functions!
+[2026.10.09 08:03:59][Warning][WCC] game\replacers\ciri.ws[6]:  - 'InterruptCombatFocusMode' in base class 'CActor'
+[2026.10.09 08:03:59][Warning][WCC] game\replacers\ciri.ws[6]:  - 'GetTotalSignSpellPower' in base class 'CActor'
+[2026.10.09 08:03:59][Warning][WCC] game\replacers\ciri.ws[6]:  - 'Agony' in base class 'CActor'
+[2026.10.09 08:03:59][Warning][WCC] game\replacers\ciri.ws[6]:  - 'FinishQuen' in base class 'CActor'
+[2026.10.09 08:03:59][Warning][WCC] game\replacers\ciri.ws[6]:  - 'RepairItem' in base class 'CR4Player'
+[2026.10.09 08:03:59][Warning][WCC] game\replacers\ciri.ws[6]:  - 'HasRepairAbleGearEquiped' in base class 'CR4Player'
+[2026.10.09 08:03:59][Warning][WCC] game\replacers\ciri.ws[6]:  - 'HasRepairAbleWaponEquiped' in base class 'CR4Player'
+[2026.10.09 08:03:59][Warning][WCC] game\replacers\ciri.ws[6]:  - 'IsItemRepairAble' in base class 'CR4Player'
+[2026.10.09 08:03:59][Warning][WCC] game\replacers\commoner.ws[6]: Class W3ReplacerCommoner is not marked as abstract, but has missing functions!
+[2026.10.09 08:03:59][Warning][WCC] game\replacers\commoner.ws[6]:  - 'InterruptCombatFocusMode' in base class 'CActor'
+[2026.10.09 08:03:59][Warning][WCC] game\replacers\commoner.ws[6]:  - 'GetTotalSignSpellPower' in base class 'CActor'
+[2026.10.09 08:03:59][Warning][WCC] game\replacers\commoner.ws[6]:  - 'Agony' in base class 'CActor'
+[2026.10.09 08:03:59][Warning][WCC] game\replacers\commoner.ws[6]:  - 'FinishQuen' in base class 'CActor'
+[2026.10.09 08:03:59][Warning][WCC] game\replacers\commoner.ws[6]:  - 'RepairItem' in base class 'CR4Player'
+[2026.10.09 08:03:59][Warning][WCC] game\replacers\commoner.ws[6]:  - 'HasRepairAbleGearEquiped' in base class 'CR4Player'
+[2026.10.09 08:03:59][Warning][WCC] game\replacers\commoner.ws[6]:  - 'HasRepairAbleWaponEquiped' in base class 'CR4Player'
+[2026.10.09 08:03:59][Warning][WCC] game\replacers\commoner.ws[6]:  - 'IsItemRepairAble' in base class 'CR4Player'
+[2026.10.09 08:03:59][Warning][WCC] game\replacers\commoner.ws[6]:  - 'IsInitialized' in base class 'CR4Player'
+[2026.10.09 08:03:59][Warning][WCC] game\replacers\commoner.ws[6]:  - 'GetEquippedSword' in base class 'CR4Player'
+[2026.10.09 08:03:59][Warning][WCC] game\npc\npc_custom_classes\flying_whale.ws[6]: Class W3FlyingWhale is not marked as abstract, but has missing functions!
+[2026.10.09 08:03:59][Warning][WCC] game\npc\npc_custom_classes\flying_whale.ws[6]:  - 'SetAbilityManager' in base class 'CActor'
+[2026.10.09 08:03:59][Warning][WCC] game\npc\npc_custom_classes\flying_whale.ws[6]:  - 'OnReactToBeingHit' in base class 'CActor'
+[2026.10.09 08:03:59][Warning][WCC] game\npc\npc_custom_classes\flying_whale.ws[6]:  - 'InterruptCombatFocusMode' in base class 'CActor'
+[2026.10.09 08:03:59][Warning][WCC] game\npc\npc_custom_classes\flying_whale.ws[6]:  - 'CriticalBuffInformBehavior' in base class 'CActor'
+[2026.10.09 08:03:59][Warning][WCC] game\npc\npc_custom_classes\flying_whale.ws[6]:  - 'GetTotalSignSpellPower' in base class 'CActor'
+[2026.10.09 08:03:59][Warning][WCC] game\npc\npc_custom_classes\flying_whale.ws[6]:  - 'PerformCounterCheck' in base class 'CActor'
+[2026.10.09 08:03:59][Warning][WCC] game\npc\npc_custom_classes\flying_whale.ws[6]:  - 'PerformParryCheck' in base class 'CActor'
+[2026.10.09 08:03:59][Warning][WCC] game\npc\npc_custom_classes\flying_whale.ws[6]:  - 'IsInAgony' in base class 'CActor'
+[2026.10.09 08:03:59][Warning][WCC] game\npc\npc_custom_classes\flying_whale.ws[6]:  - 'Agony' in base class 'CActor'
+[2026.10.09 08:03:59][Warning][WCC] game\npc\npc_custom_classes\flying_whale.ws[6]:  - 'OnRagdollOnGround' in base class 'CActor'
+[2026.10.09 08:03:59][Warning][WCC] game\npc\npc_custom_classes\flying_whale.ws[6]:  - 'OnRagdollInAir' in base class 'CActor'
+[2026.10.09 08:03:59][Warning][WCC] game\npc\npc_custom_classes\flying_whale.ws[6]:  - 'OnNoLongerInRagdoll' in base class 'CActor'
+[2026.10.09 08:03:59][Warning][WCC] game\npc\npc_custom_classes\flying_whale.ws[6]:  - 'FinishQuen' in base class 'CActor'
+[2026.10.09 08:03:59][Warning][WCC] game\temp.ws[1736]: Class W3ProjectileShooterTest is not marked as abstract, but has missing functions!
+[2026.10.09 08:03:59][Warning][WCC] game\temp.ws[1736]:  - 'SetAbilityManager' in base class 'CActor'
+[2026.10.09 08:03:59][Warning][WCC] game\temp.ws[1736]:  - 'OnReactToBeingHit' in base class 'CActor'
+[2026.10.09 08:03:59][Warning][WCC] game\temp.ws[1736]:  - 'InterruptCombatFocusMode' in base class 'CActor'
+[2026.10.09 08:03:59][Warning][WCC] game\temp.ws[1736]:  - 'CriticalBuffInformBehavior' in base class 'CActor'
+[2026.10.09 08:03:59][Warning][WCC] game\temp.ws[1736]:  - 'GetTotalSignSpellPower' in base class 'CActor'
+[2026.10.09 08:03:59][Warning][WCC] game\temp.ws[1736]:  - 'PerformCounterCheck' in base class 'CActor'
+[2026.10.09 08:03:59][Warning][WCC] game\temp.ws[1736]:  - 'PerformParryCheck' in base class 'CActor'
+[2026.10.09 08:03:59][Warning][WCC] game\temp.ws[1736]:  - 'IsInAgony' in base class 'CActor'
+[2026.10.09 08:03:59][Warning][WCC] game\temp.ws[1736]:  - 'Agony' in base class 'CActor'
+[2026.10.09 08:03:59][Warning][WCC] game\temp.ws[1736]:  - 'OnRagdollOnGround' in base class 'CActor'
+[2026.10.09 08:03:59][Warning][WCC] game\temp.ws[1736]:  - 'OnRagdollInAir' in base class 'CActor'
+[2026.10.09 08:03:59][Warning][WCC] game\temp.ws[1736]:  - 'OnNoLongerInRagdoll' in base class 'CActor'
+[2026.10.09 08:03:59][Warning][WCC] game\temp.ws[1736]:  - 'FinishQuen' in base class 'CActor'
+[2026.10.09 08:03:59][Info][WCC] Creating properties...
+[2026.10.09 08:03:59][Info][WCC] Binding functions...
+[2026.10.09 08:03:59][Info][WCC] Creating default values...
+[2026.10.09 08:03:59][Warning][WCC] game\player\playerAiming.ws[12]: State machine 'PlayerAiming' has no autostate.
+[2026.10.09 08:03:59][Warning][WCC] game\player\playerWeaponHolster.ws[6]: State machine 'WeaponHolster' has no autostate.
+[2026.10.09 08:03:59][Warning][WCC] game\quests\tutorialManager\tutorialManagerUIHandler.ws[9]: State machine 'W3TutorialManagerUIHandler' has no autostate.
+[2026.10.09 08:03:59][Warning][WCC] game\gameplay\items\rangedWeapons\rangedWeapon.ws[6]: State machine 'RangedWeapon' has no autostate.
+[2026.10.09 08:03:59][Warning][WCC] game\gameplay\interactive\toxicCloudEntity.ws[12]: State machine 'W3ToxicCloud' has no autostate.
+[2026.10.09 08:03:59][Warning][WCC] game\gameplay\board.ws[27]: State machine 'W3NoticeBoard' has no autostate.
+[2026.10.09 08:03:59][Warning][WCC] game\gameplay\items\interactive_objects\W3DestroyableTerrain.ws[6]: State machine 'W3DestroyableTerrain' has no autostate.
+[2026.10.09 08:03:59][Warning][WCC] game\gameplay\interactive\witcherBed.ws[6]: State machine 'W3WitcherBed' has no autostate.
+[2026.10.09 08:03:59][Warning][WCC] game\gameplay\devices\elevator.ws[450]: State machine 'W3Elevator' has no autostate.
+[2026.10.09 08:03:59][Warning][WCC] game\gameplay\items\throwables\throwable.ws[6]: State machine 'CThrowable' has no autostate.
+[2026.10.09 08:03:59][Warning][WCC] game\player\player.ws[13]: State machine 'CPlayer' has no autostate.
+[2026.10.09 08:03:59][Warning][WCC] game\gameplay\interactive\beeSwarm.ws[6]: State machine 'W3BeeSwarm' has no autostate.
+[2026.10.09 08:03:59][Warning][WCC] game\gameplay\items\spells\signEntity.ws[6]: State machine 'W3SignEntity' has no autostate.
+[2026.10.09 08:03:59][Warning][WCC] game\gameplay\items\spells\aardEntity.ws[46]: State machine 'W3AardEntity' has no autostate.
+[2026.10.09 08:03:59][Warning][WCC] game\gameplay\items\spells\axiiEntity.ws[12]: State machine 'W3AxiiEntity' has no autostate.
+[2026.10.09 08:03:59][Warning][WCC] game\gameplay\items\spells\igniEntity.ws[30]: State machine 'W3IgniEntity' has no autostate.
+[2026.10.09 08:03:59][Warning][WCC] game\gameplay\items\spells\quenEntity.ws[18]: State machine 'W3QuenEntity' has no autostate.
+[2026.10.09 08:03:59][Warning][WCC] game\gameplay\items\spells\yrdenEntity.ws[29]: State machine 'W3YrdenEntity' has no autostate.
+[2026.10.09 08:03:59][Warning][WCC] game\npc\backgroundNPCPair.ws[40]: State machine 'W3NPCBackgroundPair' has no autostate.
+[2026.10.09 08:03:59][Warning][WCC] game\npc\npc_custom_classes\hornetSwarm.ws[6]: State machine 'W3HornetSwarm' has no autostate.
+[2026.10.09 08:03:59][Warning][WCC] game\gameplay\interactive\gate.ws[6]: State machine 'CGateEntity' has no autostate.
+[2026.10.09 08:03:59][Warning][WCC] game\gameplay\interactive\beehiveStandingEntity.ws[6]: State machine 'W3BeehiveStandingEntity' has no autostate.
+[2026.10.09 08:03:59][Info][WCC] Compiling functions...
+[2026.10.09 08:04:01][Warning][WCC] game\player\states\vehicles\horseRiding.ws[97]: Entry function 'ProcessHorseRiding' should be called only from events or other entry functions.
+[2026.10.09 08:04:01][Warning][WCC] game\player\states\vehicles\sailing.ws[43]: Entry function 'ProcessBoatSailing' should be called only from events or other entry functions.
+[2026.10.09 08:04:01][Warning][WCC] game\player\states\combat.ws[2030]: Entry function 'ProcessAttack' should be called only from events or other entry functions.
+[2026.10.09 08:04:01][Warning][WCC] game\player\states\combat.ws[2035]: Entry function 'ProcessAttack' should be called only from events or other entry functions.
+[2026.10.09 08:04:01][Warning][WCC] game\player\states\combat.ws[2040]: Entry function 'ProcessAttack' should be called only from events or other entry functions.
+[2026.10.09 08:04:01][Warning][WCC] game\player\states\combat.ws[2043]: Entry function 'ProcessAttack' should be called only from events or other entry functions.
+[2026.10.09 08:04:01][Warning][WCC] game\player\states\combat.ws[2050]: Entry function 'ProcessAttack' should be called only from events or other entry functions.
+[2026.10.09 08:04:01][Warning][WCC] game\player\states\combat.ws[2064]: Entry function 'ProcessAttack' should be called only from events or other entry functions.
+[2026.10.09 08:04:01][Warning][WCC] game\player\states\interactionObject\approachInteraction.ws[72]: Entry function 'InitStateApproachPettingInteraction' should be called only from events or other entry functions.
+[2026.10.09 08:04:01][Warning][WCC] game\gameplay\items\rangedWeapons\rangedWeapon.ws[1089]: Entry function 'DrawEvent' should be called only from events or other entry functions.
+[2026.10.09 08:04:01][Warning][WCC] game\player\states\vehicles\useVehicle.ws[1097]: Entry function 'AbortAttack' should be called only from events or other entry functions.
+[2026.10.09 08:04:01][Warning][WCC] game\player\states\vehicles\useVehicle.ws[2102]: Entry function 'WaitForShootingComplete' should be called only from events or other entry functions.
+[2026.10.09 08:04:01][Info][WCC] Script functions: generated 1366489 code nodes.
+[2026.10.09 08:04:02][Info][WCC] Script functions: successfully loaded.
+[2026.10.09 08:04:02][Info][WCC] Parsing 50 script files...
+[2026.10.09 08:04:02][Info][WCC] Creating types (31 types)...
+[2026.10.09 08:04:02][Info][WCC] Creating types (7 classes)...
+[2026.10.09 08:04:02][Info][WCC] Creating functions...
+[2026.10.09 08:04:02][Info][WCC] Scanning for incomplete classes...
+[2026.10.09 08:04:02][Info][WCC] Creating properties...
+[2026.10.09 08:04:02][Info][WCC] Script Extensions: Adding properties...
+[2026.10.09 08:04:02][Info][WCC] Script Extensions: Adding functions...
+[2026.10.09 08:04:02][Info][WCC] Script Extensions: Wrapping class functions...
+[2026.10.09 08:04:02][Info][WCC] Binding functions...
+[2026.10.09 08:04:02][Info][WCC] Creating default values...
+[2026.10.09 08:04:02][Info][WCC] Compiling functions...
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Error][Assert] [E:\Main.Lava\dev\src\common\core\scriptCompiledCode.cpp:56] ( !m_sourceFile.Empty() ). 
+[2026.10.09 08:04:02][Info][WCC] Script functions: generated 88861 code nodes.
+[2026.10.09 08:04:02][Info][WCC] Script functions: successfully loaded.
+[2026.10.09 08:04:02][Info][WCC] Success! Patch scripts blob saved to 'C:\WitcherMod\verification\checkpoint-text-scope-native-20261009-619e7ed2d28a43338fdf2fc1b1da3f2a\outputs\v1\blob.rsblob'.
+[2026.10.09 08:04:02][Info][WCC] ---------------------------------------------------------------

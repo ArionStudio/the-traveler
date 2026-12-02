@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "identity": {
+    "pid": 21400,
+    "startedUtc": "2026-10-11T01:23:18.1884851Z",
+    "hwnd": 591356
+  },
+  "windowRect": [
+    20,
+    40,
+    1620,
+    1040
+  ],
+  "capture": {
+    "file": "/mnt/data/user/agent-state/the-traveler/windows-resume-20261010/cold67-intel-wait-744df9c25c92435b865d1198ec6f3f68/lifecycle/ee1113741ce245b39cdc49072d060f86.png",
+    "captureMode": "visible-screen-region",
+    "targetPixelsVerified": false,
+    "visualStateVerified": false,
+    "visualPending": true
+  },
+  "captureSHA256": "8cdbaf48ffb4c5e083a717425db7ee14a0d455b5f905534f43040402d8a87b0d",
+  "capturedAtUtc": "2026-10-11T01:35:21.317258Z",
+  "visualVerified": false,
+  "smokeVerified": false
+}

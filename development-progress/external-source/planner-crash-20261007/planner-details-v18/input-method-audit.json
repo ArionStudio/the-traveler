@@ -1,0 +1,114 @@
+{
+  "handleInput": {
+    "v9": {
+      "maxstack": "5",
+      "localcount": "12",
+      "initscopedepth": "13",
+      "maxscopedepth": "14",
+      "unresolvedBranches": [],
+      "dynamicDefinitions": false
+    },
+    "v15": {
+      "maxstack": "5",
+      "localcount": "12",
+      "initscopedepth": "13",
+      "maxscopedepth": "14",
+      "unresolvedBranches": [],
+      "dynamicDefinitions": false,
+      "sameNormalizedAsV9": true
+    },
+    "v18": {
+      "maxstack": "5",
+      "localcount": "12",
+      "initscopedepth": "13",
+      "maxscopedepth": "14",
+      "unresolvedBranches": [],
+      "dynamicDefinitions": false,
+      "sameNormalizedAsV9": true
+    }
+  },
+  "wpHandleInput": {
+    "v9": {
+      "maxstack": "3",
+      "localcount": "9",
+      "initscopedepth": "13",
+      "maxscopedepth": "14",
+      "unresolvedBranches": [],
+      "dynamicDefinitions": false
+    },
+    "v15": {
+      "maxstack": "3",
+      "localcount": "9",
+      "initscopedepth": "13",
+      "maxscopedepth": "14",
+      "unresolvedBranches": [],
+      "dynamicDefinitions": false,
+      "sameNormalizedAsV9": true
+    },
+    "v18": {
+      "maxstack": "3",
+      "localcount": "9",
+      "initscopedepth": "13",
+      "maxscopedepth": "14",
+      "unresolvedBranches": [],
+      "dynamicDefinitions": false,
+      "sameNormalizedAsV9": false
+    }
+  },
+  "wpShow": {
+    "v9": {
+      "maxstack": "3",
+      "localcount": "1",
+      "initscopedepth": "13",
+      "maxscopedepth": "14",
+      "unresolvedBranches": [],
+      "dynamicDefinitions": false
+    },
+    "v15": {
+      "maxstack": "3",
+      "localcount": "1",
+      "initscopedepth": "13",
+      "maxscopedepth": "14",
+      "unresolvedBranches": [],
+      "dynamicDefinitions": false,
+      "sameNormalizedAsV9": false
+    },
+    "v18": {
+      "maxstack": "3",
+      "localcount": "1",
+      "initscopedepth": "13",
+      "maxscopedepth": "14",
+      "unresolvedBranches": [],
+      "dynamicDefinitions": false,
+      "sameNormalizedAsV9": false
+    }
+  },
+  "wpToggleClick": {
+    "v9": {
+      "maxstack": "1",
+      "localcount": "2",
+      "initscopedepth": "13",
+      "maxscopedepth": "14",
+      "unresolvedBranches": [],
+      "dynamicDefinitions": false
+    },
+    "v15": {
+      "maxstack": "1",
+      "localcount": "2",
+      "initscopedepth": "13",
+      "maxscopedepth": "14",
+      "unresolvedBranches": [],
+      "dynamicDefinitions": false,
+      "sameNormalizedAsV9": true
+    },
+    "v18": {
+      "maxstack": "2",
+      "localcount": "2",
+      "initscopedepth": "13",
+      "maxscopedepth": "14",
+      "unresolvedBranches": [],
+      "dynamicDefinitions": false,
+      "sameNormalizedAsV9": false
+    }
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "sourceSha256": "e86e44b939d6a4b72ee636f7a17583f3ea4df97ec960e7b87ffa4eb13f0b3eb5",
+  "testSha256": "4bfcc86181b65a66ab819a8d7b737afcd6a57447f318de71d642654a5cc7d45a",
+  "receipt": {
+    "Name": "compile-journal-catalogue-v2",
+    "Executable": "C:\\WitcherMod\\verification\\g0-isolated\\toolkit\\bin\\x64_RedKit\\wcc_lite.exe",
+    "GameLaunchRequested": false,
+    "ProcessId": 10748,
+    "StartedUtc": "2026-10-07T23:29:19.1387121Z",
+    "Status": "exited",
+    "ExitCode": 0,
+    "Arguments": "compilescripts C:\\WitcherMod\\verification\\g0-isolated\\depot\\scripts -patch=C:\\WitcherMod\\verification\\journal-catalogue-20261008-v1\\source -out=C:\\WitcherMod\\verification\\journal-catalogue-20261008-v1\\outputs\\v2\\ -agreetoterms -noninteractivecrash -uncookDir C:\\WitcherMod\\verification\\g0-isolated\\depot\\ -workspaceDir C:\\WitcherMod\\verification\\journal-catalogue-20261008-v1\\workspace\\"
+  },
+  "blobBytes": 6852,
+  "blobSha256": "110f5fd289adca292da54c9b51b29e344d54f8ade5cd38037a64575bd26d4898",
+  "scriptErrors": 0,
+  "knownSourceMetadataAsserts": 2,
+  "tests": 39,
+  "mutations": 5,
+  "runtimeLoaded": false,
+  "deployed": false
+}

@@ -1,0 +1,27 @@
+{
+  "kind": "private-planner-deferrals",
+  "baseline": "/tmp/witcher-audit/planner-controller-focus-v1/MapMenu.as",
+  "baselineSHA256": "d87b3b36b0c13cff52e430d0131e841507873df6764d34f5ef8b823611a0f4af",
+  "output": "/tmp/witcher-audit/planner-tab-focus-deferrals-v2/source/ui/MapMenu.as",
+  "outputSHA256": "c91f1e20f43f1476a665dc75d73a036a4a6131e0ebc6fd0137390af353b6a399",
+  "changedMethods": [
+    "cfActions",
+    "cfActivate",
+    "cfCapture",
+    "cfCurrent",
+    "closeMenu",
+    "ndCancel",
+    "ndDrawDetails",
+    "ndFrame",
+    "ndInit",
+    "ndReset",
+    "wmDraw",
+    "wmInfo",
+    "wmSetListRow"
+  ],
+  "allWpMethodsUnchanged": true,
+  "routeDrawingUnchanged": true,
+  "nativeRuntimeVerified": false,
+  "diskDurabilityVerified": false,
+  "liveFilesChanged": false
+}

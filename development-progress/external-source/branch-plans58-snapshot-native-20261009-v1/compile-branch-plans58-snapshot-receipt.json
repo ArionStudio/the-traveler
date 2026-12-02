@@ -1,0 +1,10 @@
+{
+    "Name":  "compile-branch-plans58-snapshot",
+    "Executable":  "C:\\WitcherMod\\verification\\g0-isolated\\toolkit\\bin\\x64_RedKit\\wcc_lite.exe",
+    "GameLaunchRequested":  false,
+    "ProcessId":  30020,
+    "StartedUtc":  "2026-10-09T14:51:08.6719073Z",
+    "Status":  "exited",
+    "ExitCode":  0,
+    "Arguments":  "compilescripts C:/WitcherMod/verification/g0-isolated/depot/scripts -patch=C:/WitcherMod/verification/branch-plans58-snapshot-native-20261009-v1/source -out=C:/WitcherMod/verification/branch-plans58-snapshot-native-20261009-v1/outputs/v1/ -agreetoterms -noninteractivecrash -uncookDir C:/WitcherMod/verification/g0-isolated/depot/ -workspaceDir C:/WitcherMod/verification/branch-plans58-snapshot-native-20261009-v1/workspace/"
+}

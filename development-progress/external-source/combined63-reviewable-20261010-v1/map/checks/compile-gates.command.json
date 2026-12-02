@@ -1,0 +1,10 @@
+[
+  "javac",
+  "-cp",
+  "/tmp/witcher-audit/ffdec/ffdec-cli.jar",
+  "/tmp/witcher-audit/acquisition-avm2-combined-db-20261010-v1/gate/MutateInsertionArtifact.java",
+  "/tmp/witcher-audit/acquisition-avm2-combined-db-20261010-v1/gate/VerifyAcquisitionAssets.java",
+  "/tmp/witcher-audit/acquisition-avm2-combined-db-20261010-v1/gate/VerifyAllMap.java",
+  "/tmp/witcher-audit/acquisition-avm2-combined-db-20261010-v1/gate/VerifyManagement.java",
+  "/tmp/witcher-audit/acquisition-avm2-combined-db-20261010-v1/gate/VerifyOwnedBytecode.java"
+]

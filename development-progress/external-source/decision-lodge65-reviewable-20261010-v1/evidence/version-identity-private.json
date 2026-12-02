@@ -1,0 +1,70 @@
+{
+  "manifests": [
+    {
+      "appId": "292030",
+      "buildId": "25646871"
+    },
+    {
+      "appId": "2684660",
+      "buildId": "25651183"
+    }
+  ],
+  "scriptSamples": [
+    {
+      "root": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3\\content\\content0\\scripts",
+      "sha256": "38e17aa1dcba7a7c86cba504e19bbcac3014fcff425db1f2be78242c5350cffa",
+      "relative": "game\\commonGame.ws"
+    },
+    {
+      "root": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3 REDkit\\r4data\\scripts",
+      "sha256": "38e17aa1dcba7a7c86cba504e19bbcac3014fcff425db1f2be78242c5350cffa",
+      "relative": "game\\commonGame.ws"
+    },
+    {
+      "root": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3\\content\\content0\\scripts",
+      "sha256": "5da801b6ddeee1b2f5825098fac5ca2ee6801d0da005e042da8bc6c57f48a678",
+      "relative": "game\\gui\\menus\\mapMenu.ws"
+    },
+    {
+      "root": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3 REDkit\\r4data\\scripts",
+      "sha256": "5da801b6ddeee1b2f5825098fac5ca2ee6801d0da005e042da8bc6c57f48a678",
+      "relative": "game\\gui\\menus\\mapMenu.ws"
+    },
+    {
+      "root": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3\\content\\content0\\scripts",
+      "sha256": "7393bd3965a311789f3d57d954e7c64f1bdd7c87d3fe0d1539223438a9515202",
+      "relative": "game\\inGameConfigWrapper.ws"
+    },
+    {
+      "root": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3 REDkit\\r4data\\scripts",
+      "sha256": "7393bd3965a311789f3d57d954e7c64f1bdd7c87d3fe0d1539223438a9515202",
+      "relative": "game\\inGameConfigWrapper.ws"
+    },
+    {
+      "root": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3\\content\\content0\\scripts",
+      "sha256": "543a33b221ede62447c90d2db2a6e818dc56f7b83d3b3c77fd1d2340f9fc133c",
+      "relative": "engine\\world.ws"
+    },
+    {
+      "root": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3 REDkit\\r4data\\scripts",
+      "sha256": "543a33b221ede62447c90d2db2a6e818dc56f7b83d3b3c77fd1d2340f9fc133c",
+      "relative": "engine\\world.ws"
+    },
+    {
+      "root": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3\\content\\content0\\scripts",
+      "sha256": "bd08072a0d58b33cde9ee67d32193491989a4a4becaaa3988868e69262137af4",
+      "relative": "engine\\game.ws"
+    },
+    {
+      "root": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3 REDkit\\r4data\\scripts",
+      "sha256": "bd08072a0d58b33cde9ee67d32193491989a4a4becaaa3988868e69262137af4",
+      "relative": "engine\\game.ws"
+    }
+  ],
+  "versions": [
+    {
+      "version": "5.0.0.1044392(Build Machine)",
+      "path": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3\\bin\\x64_dx12\\witcher3.exe"
+    }
+  ]
+}

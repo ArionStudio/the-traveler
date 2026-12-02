@@ -1,0 +1,32 @@
+{
+  "candidate": "/mnt/data/user/agent-state/the-traveler/created-save-list-client-clock-v9",
+  "privateManifestSHA256": "eb189de71a2882a4e854026754a424e70b20c987f8bd98464aa68c73bdac9ca9",
+  "verifiedModulePins": 11,
+  "changedModules": [
+    "created_save_operation.py",
+    "isolated_cold_prepare.py",
+    "isolated_relaunch.py",
+    "isolated_persistence.py"
+  ],
+  "workerUnchanged": true,
+  "bootstrapUnchanged": true,
+  "checks": {
+    "focusedAndLegacyCases": 32,
+    "coordinatorAndColdPersistenceCases": 64,
+    "operationCacheCases": 10,
+    "independentFocusedCases": 32,
+    "independentPipelineCases": 64
+  },
+  "clientFreshnessSeconds": {
+    "profileInventoryAndCurrent": 120,
+    "coldProfile": 30
+  },
+  "rawRemoteUTCUnchanged": true,
+  "liveReceiptTypeRequired": true,
+  "liveReceiptResponseAndAttemptBound": true,
+  "persistedReceiptGrantsCurrentAuthority": false,
+  "historicalBindingValidation": "Receipt is bound inside proof and attachment hashes and checked at original local proof/attachment time.",
+  "noRemoteCallsByThisAgent": true,
+  "pipelineLog": "/mnt/data/user/agent-state/the-traveler/created-save-list-client-clock-v9/checks/pipeline.stderr",
+  "pipelineLogSHA256": "07ffb1c5165f055b6a1640d5f143ee5f0f780e7b52e24031c7144f2f00f839ea"
+}

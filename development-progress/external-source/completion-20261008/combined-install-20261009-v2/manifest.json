@@ -1,0 +1,93 @@
+{
+  "schemaVersion": 1,
+  "files": [
+    {
+      "path": "workspace/scripts/local/witcherplanner/planner_checkpoint_library.ws",
+      "source": "/tmp/witcher-audit/checkpoint-library-world-selected-native-20261009-3431ba0695b64263a3eb03852c0542b0/source/planner_checkpoint_library.ws",
+      "sourceSHA256": "4baf8292b5951cede5419095e0ce7616eb9aa5fbf09f01fc7ef0aaa265dff3ad",
+      "utf8BOM": true,
+      "expectNew": true,
+      "expectedBeforeSHA256": null
+    },
+    {
+      "path": "workspace/scripts/local/witcherplanner/planner_ground_guidance.ws",
+      "source": "/tmp/witcher-audit/checkpoint-library-world-selected-native-20261009-3431ba0695b64263a3eb03852c0542b0/source/planner_ground_guidance.ws",
+      "sourceSHA256": "05a67a1438fc13311f6c31c47efd561239925ff686f64eab7bc987a4da36e784",
+      "utf8BOM": true,
+      "expectNew": false,
+      "expectedBeforeSHA256": "5ba9d17e9ae2dad9263664203bd327575390e1c408de9794958e403a36a9e7c1"
+    },
+    {
+      "path": "workspace/scripts/local/witcherplanner/planner_ground_selected_origin.ws",
+      "source": "/tmp/witcher-audit/checkpoint-library-world-selected-native-20261009-3431ba0695b64263a3eb03852c0542b0/source/planner_ground_selected_origin.ws",
+      "sourceSHA256": "4d47b317bb792d4ae73c8815130b79da80ea4bcd87764690c63f16b4ff85161b",
+      "utf8BOM": true,
+      "expectNew": true,
+      "expectedBeforeSHA256": null
+    },
+    {
+      "path": "workspace/scripts/local/witcherplanner/planner_ground_successor.ws",
+      "source": "/tmp/witcher-audit/checkpoint-library-world-selected-native-20261009-3431ba0695b64263a3eb03852c0542b0/source/planner_ground_successor.ws",
+      "sourceSHA256": "096ecd623390abd3b15d0788c70c6d1eb5f608ddea4259daa6d219e7b98a1765",
+      "utf8BOM": true,
+      "expectNew": true,
+      "expectedBeforeSHA256": null
+    },
+    {
+      "path": "workspace/scripts/local/witcherplanner/planner_ground_successor_search.ws",
+      "source": "/tmp/witcher-audit/checkpoint-library-world-selected-native-20261009-3431ba0695b64263a3eb03852c0542b0/source/planner_ground_successor_search.ws",
+      "sourceSHA256": "b5c127e74b19149e4a24a61c3d5907d0ede5dfa0d7f8e3081614aac0f64faadb",
+      "utf8BOM": true,
+      "expectNew": true,
+      "expectedBeforeSHA256": null
+    },
+    {
+      "path": "workspace/scripts/local/witcherplanner/planner_world_route_product.ws",
+      "source": "/tmp/witcher-audit/checkpoint-library-world-selected-native-20261009-3431ba0695b64263a3eb03852c0542b0/source/planner_world_route_product.ws",
+      "sourceSHA256": "00da339add8a3546060326e6913443723f692ae9ba08df6122dc7ac18a847d48",
+      "utf8BOM": true,
+      "expectNew": true,
+      "expectedBeforeSHA256": null
+    },
+    {
+      "path": "workspace/scripts/local/witcherplanner/planner_world_route_trail.ws",
+      "source": "/tmp/witcher-audit/checkpoint-library-world-selected-native-20261009-3431ba0695b64263a3eb03852c0542b0/source/planner_world_route_trail.ws",
+      "sourceSHA256": "7c1a028922e39a19ac07db54c8b68736e4e32aa668cdd60c22ca80ffcf9e1039",
+      "utf8BOM": true,
+      "expectNew": true,
+      "expectedBeforeSHA256": null
+    },
+    {
+      "path": "workspace/scripts/local/travelerprobes/traveler_world_trail_trial.ws",
+      "source": "/tmp/witcher-audit/checkpoint-library-world-selected-native-20261009-3431ba0695b64263a3eb03852c0542b0/source/traveler_world_trail_trial.ws",
+      "sourceSHA256": "97bf5f89c9291f7f1176325e64eb239bbd9baa2bfff671dea84f4cce50e7598d",
+      "utf8BOM": true,
+      "expectNew": true,
+      "expectedBeforeSHA256": null
+    },
+    {
+      "path": "workspace/gameplay/gui_new/swf/worldmap/panel_worldmap.redswf",
+      "source": "/mnt/data/user/agent-state/the-traveler/import-traveler-worldmap-20261009-b2bb07be42da42c39cdb3eb615c9d074/panel_worldmap.redswf",
+      "sourceSHA256": "45d9338a369ebc8b783abe5a0efef06d94bf69b480fd55c3f0ef78ad280f1107",
+      "utf8BOM": false,
+      "expectNew": false,
+      "expectedBeforeSHA256": "e36c0e7df15f5557f88e370925ff1ac8927521e0ba4148c3392985fc1dce62b0"
+    },
+    {
+      "path": "workspace/gameplay/gui_new/swf/mainmenu/panel_ingamemenu.redswf",
+      "source": "/mnt/data/user/agent-state/the-traveler/import-traveler-ingamemenu-20261009-01618fabb78e421d8cd04c1bd780fbe3/panel_ingamemenu.redswf",
+      "sourceSHA256": "f07f6e4199e3508a5f3c26ae1a282b9e6c24e8725e6920d158e9914c88e4696f",
+      "utf8BOM": false,
+      "expectNew": false,
+      "expectedBeforeSHA256": "04c2b3f6dfac80ad452e4ac212178df665a7c434c305dcf740a214c844104b8e"
+    },
+    {
+      "path": "LocalEditorStringDataBaseW3_UTF8_mod.db",
+      "source": "/mnt/data/user/agent-state/the-traveler/checkpoint-library-20261009-v1/LocalEditorStringDataBaseW3_UTF8_mod.db",
+      "sourceSHA256": "db442a2a36d696a7c3f7d9ef46cb5ad718f18c71be58b4ca92f4ee9103ec6ec1",
+      "utf8BOM": false,
+      "expectNew": false,
+      "expectedBeforeSHA256": "4461df179c394ea3e998a14b94d1d2d5bdfc014932200127e8c51b278a696e9f"
+    }
+  ]
+}

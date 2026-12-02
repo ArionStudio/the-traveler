@@ -1,0 +1,44 @@
+{
+  "updatedUtc": "2026-10-07T19:17:36.885774+00:00",
+  "status": "native UI sequence verified once; repeated lifecycle pending",
+  "verified": [
+    "Persistent interactive worker installed",
+    "Official WCC script compilation exit0",
+    "Isolated clone startup and fixture save loaded",
+    "Native test_begin receipt error0 readytrue save lock owned",
+    "Automated map M, Planner P, details Enter visually verified under uninterrupted foreground"
+  ],
+  "timing": {
+    "transportBaselineP95Ms": 365.0,
+    "transportSamples": 20,
+    "variantsTotalSamples": 100,
+    "plannerKeyObservedClientMs": 469.789,
+    "detailsKeyObservedClientMs": 487.728
+  },
+  "constraint": "Human and automation cannot concurrently use the same foreground desktop; abort on foreground drift",
+  "windowsHandoff": {
+    "reason": "User switched to Linux",
+    "stopRequest": "SSH connection timed out before stop.request delivery; worker termination not confirmed",
+    "editor": {
+      "pid": 28476,
+      "startedUtc": "2026-10-07T17:59:12.3351258Z",
+      "hwnd": 1577038,
+      "project": "traveler_automation",
+      "lastState": "Planner details; owned test save lock active"
+    },
+    "lastWorkerSourceSHA256": "3ad91d4f280f06c10fd8070ed194125432bd4589c55019d01fcef4978faa8082"
+  },
+  "pending": [
+    "Reconcile worker/editor processes when Windows returns",
+    "Release test lock via test_end before controlled normal shutdown if editor survived",
+    "Verify all original save/project hashes and restore personal INI after editor closes",
+    "Repeated cold/warm native lifecycle acceptance",
+    "Validate foreground-loss guard in live installed worker",
+    "Separate desktop/environment design if concurrent Windows use required"
+  ],
+  "localValidation": {
+    "testCount": 41,
+    "passed": 41,
+    "nativeLifecycleRepeated": false
+  }
+}

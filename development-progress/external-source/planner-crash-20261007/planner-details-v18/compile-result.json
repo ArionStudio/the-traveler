@@ -1,0 +1,16 @@
+{
+  "exitCode": 0,
+  "command": [
+    "java",
+    "-jar",
+    "/tmp/witcher-audit/ffdec/ffdec-cli.jar",
+    "-onerror",
+    "abort",
+    "-importScript",
+    "/tmp/witcher-audit/planner-details-v10/backup/panel_worldmap.swf",
+    "/home/user/.local/state/the-traveler/planner-crash-20261007/planner-details-v18/panel_worldmap.swf",
+    "/home/user/.local/state/the-traveler/planner-crash-20261007/planner-details-v18/scripts"
+  ],
+  "sha256": "1b159e8dc87b387c340ed8f03c04fcb42d5c3353b10dc965a62bc3a5e624a405",
+  "bytes": 5149094
+}

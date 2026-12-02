@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "kind": "world_route_native_parser_candidates",
+  "primarySchema": "https://github.com/WolvenKit/WolvenKit-7/tree/c3c1c2028177de37c97a2706412b499a5c04cbf4",
+  "files": [
+    {
+      "path": "gameplay/the_traveler/world_route/traveler_route_left.w2ent",
+      "size": 2205,
+      "sha256": "d78f5319d2de7af17089aa0fe4aa87c82420a550b847bf0cc49c42fc2b72d228"
+    },
+    {
+      "path": "gameplay/the_traveler/world_route/traveler_route_right.w2ent",
+      "size": 2209,
+      "sha256": "540c878d727191e6e521c3755b103eab796268ca7180c5dd07ef8ee1d9ed169d"
+    },
+    {
+      "path": "fx/the_traveler/world_route/traveler_route_mist.w2p",
+      "size": 3557,
+      "sha256": "09855e15f45848a019b72653989e387ecc09a4d0d8c1bc554760092c8a741433"
+    }
+  ],
+  "stockParticleSHA256": "eeaf96b0b50b1ab314ef0e79f29e0f9d43a450b749fde7410e85e3b79fc651f9",
+  "nativeParserVerified": false,
+  "nativeDependencyResolutionVerified": false,
+  "nativeRenderVerified": false,
+  "questGraphCopied": false,
+  "initialComponentDisableRequiresOwnOnSpawned": true,
+  "automaticProductActivation": false,
+  "nextContentVerified": false
+}

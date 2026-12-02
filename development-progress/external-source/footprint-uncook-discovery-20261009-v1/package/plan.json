@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "operationId": "15925bab273e482eb93926636e7ec2e2",
+  "root": "C:/WitcherMod/verification/footprint-uncook-discovery-15925bab273e482eb93926636e7ec2e2",
+  "sourceToolHelper": "/tmp/witcher-audit/branch-plans57-listready-native-20261009-v1/run-tool.ps1",
+  "sourceToolHelperSHA256": "7b6aa6da4efffe7b760fe9a959bbcc2469993083b1d804da6a20fd833cbb4ac8",
+  "helpReady": true,
+  "trialReady": false,
+  "action": "discover-installed-uncook-help",
+  "WindowsOperationsPerformed": false,
+  "command": "powershell.exe -NoProfile -ExecutionPolicy Bypass -File C:/WitcherMod/verification/footprint-uncook-discovery-15925bab273e482eb93926636e7ec2e2/discover-help.ps1 -NotAfterUtc <fresh explicit UTC cutoff>",
+  "exactInputCount": 2,
+  "inputRows": [
+    {
+      "path": "environment/textures_tileable/decals/human/human_footprint_shoe_left_mud.xbm",
+      "bytes": 1354,
+      "sha256": "076216c080207732f8cdfe3e1d62bc9f1e66eed01ab0b9665601684f08ad283f"
+    },
+    {
+      "path": "environment/textures_tileable/decals/human/human_footprint_shoe_right_mud.xbm",
+      "bytes": 1354,
+      "sha256": "0d9417893a6bd63e475a108aee599d127bae5abae43505078e490bca76200e29"
+    }
+  ],
+  "nativeFlagsApproved": false,
+  "futureTrialPrerequisites": [
+    "Actual installed uncook-help stdout and exact tool hash reviewed",
+    "Fresh trial directory and one-shot reservation separate from help",
+    "Only exact two input files; no whole bundle/cache copy",
+    "Bounded process/output/source readback and output membership"
+  ],
+  "futureOutputValidationCommand": "python3 validate-footprints.py <downloaded uncooked output root> --require-full",
+  "inheritedRunnerOutputMemoryBounded": false,
+  "inheritedRunnerLimitation": "ReadToEndAsync buffers stdout/stderr before post-exit8MiB readback rejection; process wait is bounded but output memory is not capped during execution.",
+  "nativeResourceParserVerified": false,
+  "nativeCookVerified": false,
+  "nativeRenderVerified": false
+}

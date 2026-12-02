@@ -1,0 +1,35 @@
+{
+  "native": {
+    "actualSourceCases": 19,
+    "mutantsRejected": 7,
+    "command": [
+      "python3",
+      "mod-development/native-ui-probe/test-library-identities.py",
+      "--mutations"
+    ]
+  },
+  "ui": {
+    "actualSourceCases": 10,
+    "actualNativeTextEditorApplyFilterPipeline": 1,
+    "mutantsRejected": 7,
+    "command": [
+      "python3",
+      "mod-development/native-ui-probe/test-library-identities-ui.py",
+      "--mutations"
+    ]
+  },
+  "localization": {
+    "actualSQLiteTests": 4,
+    "command": [
+      "python3",
+      "mod-development/native-ui-probe/test-group-localization.py"
+    ]
+  },
+  "executedLocally": true,
+  "passed": true,
+  "testSourceSHA256": {
+    "test-library-identities.py": "c76ea84455bf8e5b9688e5dc387c8acc40921fbe721be7fd84fa2b9b0cd77ad6",
+    "test-library-identities-ui.py": "dae5e65268a0aa0cc117ad56d193789f12a43c5ff4acd33ab28f1af3e01c5283",
+    "test-group-localization.py": "22502d8d98cf776bb46cf8cd9b70cad1d6fbda11491610794de48c46a957286c"
+  }
+}

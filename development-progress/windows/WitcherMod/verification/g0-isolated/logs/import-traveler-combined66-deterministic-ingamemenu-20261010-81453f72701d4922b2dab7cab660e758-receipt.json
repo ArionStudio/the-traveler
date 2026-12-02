@@ -1,0 +1,11 @@
+{
+    "Name":  "import-traveler-combined66-deterministic-ingamemenu-20261010-81453f72701d4922b2dab7cab660e758",
+    "ProcessId":  14816,
+    "Executable":  "C:\\WitcherMod\\verification\\g0-isolated\\toolkit\\bin\\x64_RedKit\\wcc_lite.exe",
+    "Arguments":  "import -depot=local -file=C:/WitcherMod/verification/native-map-slice-v1/manual-candidates/import-traveler-combined66-deterministic-ingamemenu-20261010-81453f72701d4922b2dab7cab660e758/source/panel_ingamemenu.swf -out=C:/WitcherMod/verification/native-map-slice-v1/manual-candidates/import-traveler-combined66-deterministic-ingamemenu-20261010-81453f72701d4922b2dab7cab660e758/outputs/panel_ingamemenu.redswf -agreetoterms -noninteractivecrash -forcedeterminism -uncookDir C:/WitcherMod/verification/g0-isolated/depot/ -workspaceDir C:/WitcherMod/verification/native-map-slice-v1/manual-candidates/import-traveler-combined66-deterministic-ingamemenu-20261010-81453f72701d4922b2dab7cab660e758/workspace/",
+    "StartedUtc":  "2026-10-10T12:09:29.5646562Z",
+    "EndedUtc":  "2026-10-10T12:10:29.8572456Z",
+    "Status":  "timeout-owned-process-stopped",
+    "ExitCode":  -1,
+    "GameLaunchRequested":  false
+}

@@ -1,0 +1,23 @@
+{
+  "result": {
+    "checks": 22,
+    "sourceExecution": true,
+    "nativeRuntime": false
+  },
+  "mutationControlsRejected": 4,
+  "sources": [
+    {
+      "path": "/tmp/witcher-feasibility-current/redkit/r4data/gameplay/gui_new/actionscript/scaleform/clik/managers/FocusHandler.as",
+      "sha256": "8f3119c874f714f92a5d5ed688176fe9815bae6eda14c92649b2c9bdecc6fd8d"
+    },
+    {
+      "path": "/tmp/witcher-feasibility-current/redkit/r4data/gameplay/gui_new/actionscript/scaleform/clik/controls/Button.as",
+      "sha256": "fb524a7cc7cf38d4139dcef93729c2a5f9be995fba59aa7a5b4298dbd9e531c1"
+    },
+    {
+      "path": "/tmp/witcher-feasibility-current/ground-route-full-imports/scripts/game/gui/menus/commonMenu.ws",
+      "sha256": "65182abd51d8116343eda68e2d46b40a6c653e24ae2b1f7fd8788b7a17290331"
+    }
+  ],
+  "lowering": "comments/type annotations removed; AS casts preserve instanceof semantics; dispatch/focus lookup/display geometry mocked; actual source method bodies unchanged"
+}

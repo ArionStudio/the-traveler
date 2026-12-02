@@ -1,0 +1,10 @@
+{
+    "Name":  "compile-manual-selection-phase-v1",
+    "Executable":  "C:\\WitcherMod\\verification\\g0-isolated\\toolkit\\bin\\x64_RedKit\\wcc_lite.exe",
+    "GameLaunchRequested":  false,
+    "ProcessId":  16848,
+    "StartedUtc":  "2026-10-08T02:53:06.3565573Z",
+    "Status":  "exited",
+    "ExitCode":  0,
+    "Arguments":  "compilescripts C:/WitcherMod/verification/g0-isolated/depot/scripts -patch=C:/WitcherMod/verification/manual-selection-phase-20261008-v1/source -out=C:/WitcherMod/verification/manual-selection-phase-20261008-v1/outputs/v1/ -agreetoterms -noninteractivecrash -uncookDir C:/WitcherMod/verification/g0-isolated/depot/ -workspaceDir C:/WitcherMod/verification/manual-selection-phase-20261008-v1/workspace/"
+}

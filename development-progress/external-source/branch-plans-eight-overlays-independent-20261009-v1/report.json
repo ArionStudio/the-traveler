@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "reviewedAtUtc": "2026-10-09T14:35:45.928044+00:00",
+  "reviewer": "preview_context",
+  "WindowsOperationsPerformed": false,
+  "scope": "Private exact eight-overlay Python/worker guard extension",
+  "package": "/tmp/witcher-audit/branch-plans-eight-overlays-v1",
+  "manifestSHA256": "cef7422108c484d44f776c9d2fea955dae97272e9880e6f9264e6b078d2d49f6",
+  "sourcePins": {
+    "worker.ps1": "2be7da33ebeb022976215135017242adc2b0e70894b3113a2c83d1dbbd012a97",
+    "isolated_relaunch.py": "49784f6b5302e297bf3a36b2630964b5704864cd8f516d1253cc684ad9f6cede",
+    "isolated_cold_prepare.py": "44220b771d7633cdd38eec20d0a6b4ac33175f65493432cfe1c2f264c755af23"
+  },
+  "decision": "approved_bounded_source_scope",
+  "newActualPythonCasesPassed": 9,
+  "subsetsExercised": 256,
+  "checks": [
+    "Pinned generator reproduces all three candidate bytes",
+    "Worker remainder byte-exact; only RelaunchOverlays changed",
+    "Exact zero/shared2/library4/preset6 preserved, eight requires all6 plus exact branch pair",
+    "Both strict metadata guard directions and complete two config-directory inventory checks retained",
+    "Actual cold coordinator rejects invalid set before upload/launch"
+  ],
+  "nativePowerShellExecuted": false,
+  "installed": false
+}

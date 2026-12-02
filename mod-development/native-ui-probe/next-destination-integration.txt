@@ -1,0 +1,90 @@
+NEXT DESTINATION AND EXPLICIT FOLLOW — PRIVATE NATIVE CANDIDATE
+
+This extends the existing Known/Your list/Details Planner. It preserves the
+manual list and native quest prose, focus, typography and route display. It
+does not compute or optimize a journey, move Geralt or certify ground routing.
+
+N / native R2: Next destination
+One explicit action refreshes the revealed native catalogue (and reads the
+Selected list when that tab is active), requests current checkpoint policy,
+chooses an exact qualified pair from its existing ordered rows, opens the
+existing Details/focus path and reads original native endpoints. Completed,
+native unavailable and level-deferred stops remain in the manual list while
+guidance advances. A conditional choice or verified blocking constraint stops
+selection. Unknown prerequisites and no map marker do not erase an acquired
+goal. Known mode uses native enumeration order, not optimized route order.
+No remaining destination, no pin, outside-region/hidden pin and blocked goal
+remain distinct. No fallback XYZ, road path or tracking mutation is invented.
+
+F / native X in Details: Follow
+Follow is separate and explicit. Ordinary list selection, Details and Next do
+not change the game's tracked quest. The owned native handler independently
+resolves the exact qualified pair and active parent/objective, checks the
+current map/browser/catalogue/checkpoint context, submits the native tracked
+quest and highlighted objective, then reports separate submitted/accepted/
+observed flags. Partial effects remain truthful and are never replayed or
+rolled back automatically. The native bool return and current highlighted
+objective observation are independent; an already highlighted objective does
+not prove that a new setter call succeeded.
+
+Controls use existing native InputFeedbackButton glyphs and current-device
+hints. F/X is owned only in Planner Details; list X keeps Add/Remove, and closed
+Planner leaves stock keys alone. Held keys cannot repeat the owned action.
+The current binding/layout/mouse/gamepad behavior still needs native review.
+
+Sources
+TravelerNextDestination.as: bounded ordered candidate selection only.
+PlannerDestination.as.inc: product actions, fresh reads, native control row,
+correlated pending/receive/cancel lifecycle and bounded structural diagnostics.
+planner_objective_follow.ws: explicit authenticated native tracking handler.
+compose-destination.py: new private composition after the frozen v6 endpoint
+candidate. Existing wp formatter/Planner methods and route methods stay exact.
+The five owned support classes and MapMenu require the emitted-bytecode gate.
+The stock native asset tags and all four preexisting support ABCs must match v6.
+
+Checks
+python3 mod-development/native-ui-probe/test-next-destination.py --mutations
+python3 mod-development/native-ui-probe/test-destination-glue.py --mutations
+python3 mod-development/native-ui-probe/test-destination-pipeline.py
+python3 mod-development/native-ui-probe/test-objective-follow.py --mutations
+python3 mod-development/native-ui-probe/test-destination-localization.py
+
+The tests execute actual owned AS/WS control flow with explicit native APIs,
+Flash primitive serialization and visual/input boundaries mocked. The native
+Follow->AS publication pipeline also delivers synchronously inside publication:
+the AS completion does not call WS recursively, because the native publisher
+retires that matching intent. Configure queues Request to a later ENTER_FRAME.
+Explicit cancellation still applies to timeout, user navigation and closing.
+Source tests and structural bytecode validation are not native AVM2/game proof.
+
+Freshness and ownership
+Every action carries the exact current owner/generation, accepted catalogue,
+tab/pair and Selected epoch/revision. Native policy/endpoint/Follow publication
+also carries checkpoint load generation and revision. Selection, tab, manual
+write, catalogue replacement, close/area/settings, timeout or newer intent
+invalidates old work. Cancellation clears own pending state before dispatch;
+newer reentrant intents cannot be replaced. Requests use bounded monotonic
+positive tokens and at most six seconds for the combined product operation.
+No native calls are made from Configure. There is no automatic catalogue poll,
+membership Begin/Add, native Follow, actor movement, settings or save write.
+
+Native acceptance, root controller only
+Use an isolated or verification environment with complete save backup and the
+healthy owned protected-close harness. Open the accepted map/Planner normally.
+Review current-device action glyphs and layout; do not infer objective identity
+from row ordinals. N should produce exactly one explicit catalogue refresh,
+route-policy projection, existing Details/focus and endpoint read. Confirm that
+the game's tracked banner stays unchanged. Manually test a completed/unavailable
+earlier Selected stop; order and membership must stay unchanged while guidance
+advances. Native prerequisites/location remain unknown where not observed.
+
+In active Details, press F explicitly once. Expected bounded receipts:
+TRAVELER_DESTINATION_UI follow_begin -> follow_queued -> follow_dispatch;
+TRAVELER_OBJECTIVE_FOLLOW configure_submitted -> effects_observed ->
+publish_submitted, followed by the UI finished/native_follow_observed receipt.
+Verify native tracked quest/highlight and partial-failure copy from fresh logs
+and screenshots. Submission alone is not observed success. Releasing/holding,
+close/reopen, stale selection, mouse/controller glyphs and no nested-Flash
+warning require real native tests. On a failed/uncertain operation do not replay
+the request; reconcile current state first. Protected close retains the owned
+save lock until normal process disposal.

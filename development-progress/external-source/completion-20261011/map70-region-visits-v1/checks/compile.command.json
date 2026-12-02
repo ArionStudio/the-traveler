@@ -1,0 +1,11 @@
+[
+  "java",
+  "-jar",
+  "/tmp/witcher-audit/ffdec/ffdec-cli.jar",
+  "-onerror",
+  "abort",
+  "-importScript",
+  "/mnt/data/user/agent-state/the-traveler/completion-20261011/map-next-window20-v1/panel_worldmap.candidate.swf",
+  "/mnt/data/user/agent-state/the-traveler/completion-20261011/map70-region-visits-v1/panel_worldmap.candidate.swf",
+  "/mnt/data/user/agent-state/the-traveler/completion-20261011/map70-region-visits-v1/scripts"
+]

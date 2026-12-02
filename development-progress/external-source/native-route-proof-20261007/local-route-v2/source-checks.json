@@ -1,0 +1,182 @@
+{
+  "kind": "local-route-source-and-control-flow-audit-v1",
+  "probe": "/home/user/projects/private/the-traveler/mod-development/verification/probes/traveler_local_route.ws",
+  "probeSHA256": "9967cf5269eab2e401467821444eced3fc5c42f8e333273a41e27886b14ba0b5",
+  "nativeDeclarations": [
+    {
+      "file": "scripts/engine/game.ws",
+      "symbol": "GetWorld",
+      "line": 155,
+      "sha256": "bd08072a0d58b33cde9ee67d32193491989a4a4becaaa3988868e69262137af4"
+    },
+    {
+      "file": "scripts/engine/game.ws",
+      "symbol": "GetEngineTimeAsSeconds",
+      "line": 58,
+      "sha256": "bd08072a0d58b33cde9ee67d32193491989a4a4becaaa3988868e69262137af4"
+    },
+    {
+      "file": "scripts/engine/world.ws",
+      "symbol": "GetDepotPath",
+      "line": 80,
+      "sha256": "543a33b221ede62447c90d2db2a6e818dc56f7b83d3b3c77fd1d2340f9fc133c"
+    },
+    {
+      "file": "scripts/engine/node.ws",
+      "symbol": "GetWorldPosition",
+      "line": 24,
+      "sha256": "ff72fe14c92add35d54442caa71fd5ffe5823f92156e048b3b20c63fa153b659"
+    },
+    {
+      "file": "scripts/engine/world.ws",
+      "symbol": "NavigationComputeZ",
+      "line": 74,
+      "sha256": "543a33b221ede62447c90d2db2a6e818dc56f7b83d3b3c77fd1d2340f9fc133c"
+    },
+    {
+      "file": "scripts/engine/world.ws",
+      "symbol": "NavigationCircleTest",
+      "line": 47,
+      "sha256": "543a33b221ede62447c90d2db2a6e818dc56f7b83d3b3c77fd1d2340f9fc133c"
+    },
+    {
+      "file": "scripts/engine/world.ws",
+      "symbol": "NavigationLineTest",
+      "line": 43,
+      "sha256": "543a33b221ede62447c90d2db2a6e818dc56f7b83d3b3c77fd1d2340f9fc133c"
+    },
+    {
+      "file": "scripts/core/math.ws",
+      "symbol": "AbsF",
+      "line": 97,
+      "sha256": "e4c280fb193cc1e8c3f25f332b611d55c33bbec39535661cdc607accaf63920b"
+    },
+    {
+      "file": "scripts/core/misc.ws",
+      "symbol": "LogChannel",
+      "line": 9,
+      "sha256": "60273aebc25f572f26318102e146cdd80cc086504d2e16a9c66d5d04b71d82f3"
+    },
+    {
+      "file": "scripts/engine/game.ws",
+      "symbol": "GetLocalTimeAsMilliseconds",
+      "line": 79,
+      "sha256": "bd08072a0d58b33cde9ee67d32193491989a4a4becaaa3988868e69262137af4"
+    },
+    {
+      "file": "scripts/core/math.ws",
+      "symbol": "VecDistance",
+      "line": 362,
+      "sha256": "e4c280fb193cc1e8c3f25f332b611d55c33bbec39535661cdc607accaf63920b"
+    }
+  ],
+  "sourceControlFlowExecutedWithMocks": true,
+  "behaviorChecksPassed": 71,
+  "behaviorChecks": [
+    "no game",
+    "no player",
+    "no world",
+    "invalid signed target (0, 0)",
+    "invalid signed target (-3, 0)",
+    "invalid signed target (3, 0)",
+    "invalid signed target (0, -3)",
+    "invalid signed target (0, 3)",
+    "invalid signed target (-2147483648, 2)",
+    "invalid signed target (2147483647, -2)",
+    "invalid origin X nan",
+    "invalid origin X inf",
+    "invalid origin X -inf",
+    "invalid origin X 1000001.0",
+    "invalid origin Y nan",
+    "invalid origin Y inf",
+    "invalid origin Y -inf",
+    "invalid origin Y 1000001.0",
+    "invalid origin Z nan",
+    "invalid origin Z inf",
+    "invalid origin Z -inf",
+    "invalid origin Z 1000001.0",
+    "grid envelope (999999, 200, 10)",
+    "grid envelope (-999999, 200, 10)",
+    "grid envelope (100, 999999, 10)",
+    "frozen clocks still cap at25Z25circle80 directed lines; cached native route [12,13,14]",
+    "signed grid target (-2, 0)",
+    "signed grid target (0, -2)",
+    "signed grid target (0, 2)",
+    "signed grid target (-2, -2)",
+    "signed grid target (2, 2)",
+    "center blocked",
+    "center Z unavailable",
+    "target height unavailable (False, nan)",
+    "target height unavailable (False, 10.05)",
+    "target height unavailable (True, nan)",
+    "target height unavailable (True, inf)",
+    "target height unavailable (True, 8.9)",
+    "target height unavailable (True, 11.1)",
+    "target circle blocked",
+    "no directed edges",
+    "blocked direct node takes deterministic cardinal detour; no blocked endpoint queried",
+    "equal-cost ties repeat deterministically",
+    "missing intermediate Z is omitted rather than substituted",
+    "directed asymmetry uses separately queried forward links",
+    "reverse-only links do not imply forward reachability",
+    "valid native Z but excessive step remains disconnected",
+    "neighbor wrong-floor band never enters graph",
+    "maximum25 unique-node reconstruction without smoothing or fallback",
+    "engine expiry after z",
+    "local expiry with frozen engine after z",
+    "engine expiry after circle",
+    "local expiry with frozen engine after circle",
+    "engine expiry after line",
+    "local expiry with frozen engine after line",
+    "local budget before before_z",
+    "local budget before before_circle",
+    "local budget before before_line",
+    "local budget during dijkstra",
+    "local budget during reconstruct",
+    "local budget during before_publish",
+    "local budget in final publication measurement",
+    "invalid engine clock nan",
+    "invalid engine clock inf",
+    "invalid engine clock 9.0",
+    "local backwards/rollover 999",
+    "local backwards/rollover -2147483648",
+    "negative local starting counter",
+    "capacity guard rejects131 calls or new call at130 independent of frozen clocks",
+    "injected predecessor outside grid aborts all geometry",
+    "injected predecessor cycle aborts all geometry"
+  ],
+  "deliberateRegressionsDetected": [
+    "adopt false native edge",
+    "ignore endpoint Z",
+    "accept missing native height",
+    "remove local clock budget"
+  ],
+  "bounds": {
+    "nodes": 25,
+    "spacingMeters": 2,
+    "originalZBandMeters": 1,
+    "maxAdjacentDeltaZMeters": 0.6,
+    "radiusMeters": 0.4,
+    "nativeCalls": {
+      "ComputeZ": 25,
+      "CircleTest": 25,
+      "directedLineTest": 80,
+      "total": 130
+    },
+    "engineBudgetSeconds": 0.025,
+    "localBudgetMilliseconds": 25,
+    "dijkstraIterations": 25,
+    "maxUniqueRoutePoints": 25
+  },
+  "sourceAuditPassed": true,
+  "compileVerified": false,
+  "runtimeVerified": false,
+  "groundRouteVerified": false,
+  "limitations": [
+    "Owned-source mock execution is not REDkit VM execution.",
+    "Individual synchronous native calls cannot be preempted by these guards.",
+    "Both native clocks and their pause behavior require runtime measurement.",
+    "The local grid is not road-network routing, correct-floor proof or actor traversal proof.",
+    "Publication begins only after complete caching and a final budget check; logging is not preempted mid-route."
+  ]
+}

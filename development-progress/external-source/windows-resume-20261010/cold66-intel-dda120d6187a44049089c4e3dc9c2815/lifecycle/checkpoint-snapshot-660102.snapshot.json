@@ -1,0 +1,78 @@
+{
+  "schemaVersion": 1,
+  "savedContent": {
+    "checkpointSchema": 1,
+    "checkpointRevision": 3,
+    "manualInitialized": true,
+    "runName": "",
+    "branchName": "",
+    "checkpointTitle": "",
+    "checkpointNote": "",
+    "preferences": {
+      "respectLevels": true,
+      "levelMargin": 5,
+      "fastTravelMode": 0,
+      "fastTravelThresholdMetres": 0,
+      "ordinaryTravelMode": 0,
+      "allowBoatShortcuts": true,
+      "preserveDestination": true,
+      "allowMeditation": true,
+      "includeRevealedLocations": false,
+      "informationScope": 0,
+      "manualOrdering": false,
+      "questFocusMode": 1
+    },
+    "labelSchema": 0,
+    "newGamePlus": false,
+    "loadedIdentity": {
+      "assigned": false,
+      "runId": "",
+      "branchId": "",
+      "witness": "",
+      "registryRevision": 0
+    },
+    "stops": [
+      {
+        "questId": "quest:Q301 Dreamer A7EA902C-4021DB99-121C2E86-77E6923D",
+        "objectiveId": "journal:Visit Triss in her house 9C36F625-4B7C7972-133DA5A9-671C84FE"
+      }
+    ],
+    "deferralRevision": 0,
+    "deferrals": [],
+    "visitHistory": [],
+    "plannedChoiceIntents": []
+  },
+  "loadSerial": 1,
+  "freshRegistryMatchVerified": false,
+  "diskDurabilityVerified": false,
+  "sessionToken": 660100,
+  "requestToken": 660102,
+  "rawLogSHA256": "f7f781792ca38a7ee79f3431b416742c78614068e461775405d7fb63bc644e87",
+  "fields": [
+    "2",
+    "1",
+    "1",
+    "3",
+    "1",
+    "",
+    "",
+    "",
+    "",
+    "1|5|0|0|0|1|1|1|0|0|0|1",
+    "0",
+    "0",
+    "0",
+    "",
+    "",
+    "",
+    "0",
+    "1",
+    "quest:Q301 Dreamer A7EA902C-4021DB99-121C2E86-77E6923D",
+    "journal:Visit Triss in her house 9C36F625-4B7C7972-133DA5A9-671C84FE",
+    "0",
+    "0",
+    "0",
+    "0"
+  ],
+  "storageCodec": "native_byte_scanner_v3"
+}

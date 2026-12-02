@@ -1,0 +1,17 @@
+{
+  "cleanCloseVerified": true,
+  "editorAbsentObserved": true,
+  "forcedTermination": false,
+  "manifestSHA256": "0ecca3619fb591aaf1fdb333529c2ec0ded33bff46aa61fa52694508a9b05829",
+  "observedAtUtc": "2026-10-08T20:49:06.118419Z",
+  "operationId": "568ae3db125749a98cd6387147e5eaf9",
+  "previousProcess": {
+    "executable": "C:/WitcherMod/verification/desktop-runner-v1/runtime/568ae3db125749a98cd6387147e5eaf9/bin/x64_RedKit/editor.exe",
+    "executableSHA256": "422cebbcefde36375908cdd78d097a4672ef26f28494b2f1dc09b66b7a72aa46",
+    "pid": 20044,
+    "startedUtc": "2026-10-08T20:20:20.8755837Z"
+  },
+  "resultSHA256": "d8fe7ab310607ffa2705cc00f435e8675e5c0628b28fb4c05fb936b1eb8dd346",
+  "schemaVersion": 1,
+  "state": "closed"
+}

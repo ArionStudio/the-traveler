@@ -1,0 +1,203 @@
+{
+  "kind": "isolated-native-map-lifecycle-compile",
+  "recordedAtUtc": "2026-10-08T03:33:18.754858+00:00",
+  "officialCompilerExitCode": 0,
+  "sourceCount": 2,
+  "sourceHashes": {
+    "mod-development/verification/desktop-runner/traveler_test_session.ws": "751ef910e25f7548d71d2db3aec4fc43ccc5bfae5bd98a7b1bf093dbe4fc258c",
+    "mod-development/verification/desktop-runner/traveler_test_map_lifecycle.ws": "5c781c37e7d4e44e76e67a25a54466109f7f17fddb1b30f1e857d926b3bd68d8"
+  },
+  "blob": {
+    "path": "/mnt/data/user/agent-state/the-traveler/native-map-lifecycle-20261008-v1/blob.rsblob",
+    "sha256": "673b6b84f01d336336f153c04ced6f9220d546ad8ab14de6cf0cb88e8268bf29",
+    "bytes": 14015
+  },
+  "baseCodeNodes": 1366489,
+  "patchCodeNodes": 3219,
+  "patchCompileErrorCount": 0,
+  "missingScriptSourceAssertCount": 17,
+  "otherBootstrapErrorCount": 26,
+  "errorChannels": {
+    "Core": 15,
+    "Engine": 2,
+    "Assertion": 4,
+    "RedIO": 1,
+    "Wwise_Global": 3,
+    "SoundFileLoader": 1,
+    "Assert": 17
+  },
+  "earlierFailure": {
+    "version": 1,
+    "exitCode": 1,
+    "cause": "Local identifier map is reserved; official compiler rejected TOKEN_MAP at line129.",
+    "receipt": {
+      "path": "/mnt/data/user/agent-state/the-traveler/native-map-lifecycle-20261008-v1/compile-native-map-lifecycle-v1-receipt.json",
+      "sha256": "f4726a4949e6ddd26129350479527a00eb8a1a8909e5ef2b7d24345fb48e8ddc",
+      "bytes": 736
+    },
+    "stdout": {
+      "path": "/mnt/data/user/agent-state/the-traveler/native-map-lifecycle-20261008-v1/compile-native-map-lifecycle-v1-stdout.txt",
+      "sha256": "693bdd89a602f96cf9a2ef9aae628287b92caeee3b51c53fe8943ceefc3e0b30",
+      "bytes": 64046
+    }
+  },
+  "renameOnlyProof": [
+    {
+      "path": "mod-development/verification/desktop-runner/traveler_test_map_lifecycle.ws",
+      "currentSHA256": "5c781c37e7d4e44e76e67a25a54466109f7f17fddb1b30f1e857d926b3bd68d8",
+      "inverseRenameSHA256": "3a394db4797cda8675f669a18af059029184733b1411563de8c343740664c70a",
+      "matchesPreviousReviewedHash": true,
+      "replacementCount": 20
+    },
+    {
+      "path": "mod-development/verification/desktop-runner/test_map_lifecycle.py",
+      "currentSHA256": "03bcc3d214f3c8ff66b0cac1fc55f4bcdeb9ba7b929f74743972960bb92e612f",
+      "inverseRenameSHA256": "5619fbfc0dc69768c54ea90715ad333f67ce9a0537d7420cc15216c3636c4e84",
+      "matchesPreviousReviewedHash": true,
+      "replacementCount": 3
+    }
+  ],
+  "tests": {
+    "total": 34,
+    "actualSourceCases": 30,
+    "mutations": 4,
+    "independentExitCode": 0
+  },
+  "gameLaunchRequested": false,
+  "nativeRuntimeVerified": false,
+  "configuredMeans": "Inherited OnConfigUI flag plus GlobalMap state; structural only. Every native receipt keeps ready/render_verified/keyboard_verified false.",
+  "caveat": "Official compilation emitted a blob but bootstrap settings/language/database errors and missing-script-source assertions remain. This is not an error-free native-run or asynchronous menu-transition proof.",
+  "proof": [
+    {
+      "path": "/mnt/data/user/agent-state/the-traveler/native-map-lifecycle-20261008-v1/compile-native-map-lifecycle-v2-receipt.json",
+      "sha256": "ac1f45e97a9eef4a559495b7c9c3b89f6c6dcb0dfa80f0013c70369a770dd831",
+      "bytes": 735
+    },
+    {
+      "path": "/mnt/data/user/agent-state/the-traveler/native-map-lifecycle-20261008-v1/compile-native-map-lifecycle-v2-stdout.txt",
+      "sha256": "1dec6d6ec0c1ccd9107c4f91085a68f12d323dcfd0e68d6433fe175a473a7484",
+      "bytes": 66681
+    },
+    {
+      "path": "/mnt/data/user/agent-state/the-traveler/native-map-lifecycle-20261008-v1/compile-native-map-lifecycle-v2-stderr.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "/mnt/data/user/agent-state/the-traveler/native-map-lifecycle-20261008-v1/compile-source-hashes.json",
+      "sha256": "3ba11f7f1a2c9f4fd05a224b1893e82bc797a3ed00d6d1e5e6a26c1a8f20bc71",
+      "bytes": 292
+    }
+  ],
+  "cloneInstallation": {
+    "receipt": {
+      "path": "/mnt/data/user/agent-state/the-traveler/windows-resume-20261008/clone-map-helper-v1-deploy/receipt.json",
+      "sha256": "e9f6f5d7687c5ca1bf54553e6a9f075f1bc232548521ac7e92919a571f542b30",
+      "bytes": 1491
+    },
+    "complete": true,
+    "sourceSHA256": "5c781c37e7d4e44e76e67a25a54466109f7f17fddb1b30f1e857d926b3bd68d8",
+    "installedSHA256": "3ce0bbf30517b38a1182e24a0c046fc5c3d7d53f545d0ab7767bf9f753d97eeb",
+    "runtimeVerified": false
+  },
+  "popupClassifierV3Compilation": {
+    "kind": "native-map-popup-classifier-v3-compile",
+    "officialCompilerExitCode": 0,
+    "sourceHashes": {
+      "mod-development/verification/desktop-runner/traveler_test_session.ws": "751ef910e25f7548d71d2db3aec4fc43ccc5bfae5bd98a7b1bf093dbe4fc258c",
+      "mod-development/verification/desktop-runner/traveler_test_map_lifecycle.ws": "e2121af735667a82e9ada1d75197190607708f4b332e10b3a9df5d808c870d26"
+    },
+    "blob": {
+      "path": "/mnt/data/user/agent-state/the-traveler/native-map-lifecycle-20261008-v1/blob-v3.rsblob",
+      "sha256": "c60e8ef0e63c958da71ffca2902ae5d3a7b5d05a7862e2855322fda05637bcb3",
+      "bytes": 16202
+    },
+    "baseCodeNodes": 1366489,
+    "patchCodeNodes": 3665,
+    "patchCompileErrorCount": 0,
+    "missingScriptSourceAssertCount": 18,
+    "otherBootstrapErrorCount": 26,
+    "gameLaunchRequested": false,
+    "nativeRuntimeVerified": false,
+    "sourceChecksAtSnapshot": 48,
+    "sourceOnlyCorrectionSupersedesV3": {
+      "sourceSHA256": "372c9d860835493c0987cb3cf6b0b74e4589d3488d0354d9ef966bbfcc1e4a15",
+      "testsSHA256": "6bcb44203683d60e59ee3a374ff8f65b71d3e06bf694bbd2c470111093063eb5",
+      "checks": 49,
+      "change": "Second stock modal read occurs before final fresh names read; final list remains last native popup predicate read.",
+      "nativeCompileVerified": false,
+      "nativeRuntimeVerified": false,
+      "evidenceLimit": "Mock getter reentry is source robustness evidence, not observed native callback behavior."
+    },
+    "proof": [
+      {
+        "path": "/mnt/data/user/agent-state/the-traveler/native-map-lifecycle-20261008-v1/compile-native-map-lifecycle-v3-receipt.json",
+        "sha256": "d9e1e14d110c93a322ce829f3d5f9bafd9b472bd83951f0bc61df2b32e134b14",
+        "bytes": 736
+      },
+      {
+        "path": "/mnt/data/user/agent-state/the-traveler/native-map-lifecycle-20261008-v1/compile-native-map-lifecycle-v3-stdout.txt",
+        "sha256": "aa091b6b5383230464111ff8d9c6e3cf205b1a5aab777d7ec2b4d732dce1f880",
+        "bytes": 66808
+      },
+      {
+        "path": "/mnt/data/user/agent-state/the-traveler/native-map-lifecycle-20261008-v1/compile-native-map-lifecycle-v3-stderr.txt",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "bytes": 0
+      }
+    ],
+    "caveat": "Native successful blob compilation retains bootstrap assertions/settings errors. No clean native run, actual popup-list semantics or runtime fix established."
+  },
+  "popupClassifierCurrentFrozenSource": {
+    "sourceSHA256": "372c9d860835493c0987cb3cf6b0b74e4589d3488d0354d9ef966bbfcc1e4a15",
+    "testsSHA256": "6bcb44203683d60e59ee3a374ff8f65b71d3e06bf694bbd2c470111093063eb5",
+    "checks": 49,
+    "change": "Second stock modal read occurs before final fresh names read; final list remains last native popup predicate read.",
+    "nativeCompileVerified": true,
+    "nativeRuntimeVerified": false,
+    "evidenceLimit": "Mock getter reentry is source robustness evidence, not observed native callback behavior."
+  },
+  "originalBlobAvailabilityNote": "The common blob.rsblob path was overwritten by v3. Original v2 SHA remains historical compilation metadata; v3 is preserved independently as blob-v3.rsblob.",
+  "nativeInitialTrial": {
+    "request": 1210,
+    "sourceSHA256": "5c781c37e7d4e44e76e67a25a54466109f7f17fddb1b30f1e857d926b3bd68d8",
+    "result": "popup_present rejection before any owned map request; no retry/replay by root",
+    "evidence": {
+      "path": "/mnt/data/user/agent-state/the-traveler/windows-resume-20261008/cycle12/native-map-open.log",
+      "sha256": "60d5866ca8accf13992fc98369d8e8b545e060f8e8f040d39e71fb5c0c757222",
+      "bytes": 13586
+    },
+    "completeTransitionVerified": false
+  },
+  "popupClassifierV3CloneInstallation": {
+    "receipt": "/mnt/data/user/agent-state/the-traveler/windows-resume-20261008/clone-map-helper-v3-deploy/receipt.json",
+    "receiptSHA256": "0e1b5a491bc5293c333403fc550686ee8d377db1db3d3b33f605564f15354210",
+    "complete": true,
+    "editorAbsentVerified": true,
+    "sourceSHA256": "e2121af735667a82e9ada1d75197190607708f4b332e10b3a9df5d808c870d26",
+    "installedSHA256": "25cb645fe9bac3c0d59fb6bb441729a504e234f9ddfcd74ae43466e67f0e1e7b",
+    "utf8BOM": true,
+    "runtimeVerified": false,
+    "scope": "Earlier v3 root-deployed for cycle13; source-only372 correction is not deployed."
+  },
+  "popupClassifierV3RuntimeFixture": {
+    "sourceSHA256": "e2121af735667a82e9ada1d75197190607708f4b332e10b3a9df5d808c870d26",
+    "fixtureSequencePassed": true,
+    "evidence": "/mnt/data/user/agent-state/the-traveler/planner-journal-browser-ui-20261008-v4/native-trial-cycle13-partial.json",
+    "scope": "One console-open Novigrad clone helper open/status/close/closed sequence; current372 is not compiled/runtime-verified.",
+    "closeEventWarningRetained": true
+  },
+  "popupClassifierV4Compilation": {
+    "evidence": "/mnt/data/user/agent-state/the-traveler/native-map-lifecycle-20261008-v1/compile-evidence-v4.json",
+    "sourceSHA256": "372c9d860835493c0987cb3cf6b0b74e4589d3488d0354d9ef966bbfcc1e4a15",
+    "exitCode": 0,
+    "patchCodeNodes": 3665,
+    "runtimeVerified": false
+  },
+  "popupClassifierV4CloneInstallation": {
+    "receipt": "/mnt/data/user/agent-state/the-traveler/windows-resume-20261008/clone-manual-ui-v3-deploy/receipt.json",
+    "complete": true,
+    "installedBOMSHA256": "94ba7bec77b8a9d86122cb55f9da7498402d798c5cca4137f007b0635d0fec8f",
+    "runtimeVerified": false
+  }
+}

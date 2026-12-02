@@ -1,0 +1,9 @@
+{
+  "nativeCollectorCompleted": true,
+  "elapsedMs": 346,
+  "threadCount": 12,
+  "allSingleNode": true,
+  "cycleReported": false,
+  "cause": "unresolved; wait-chain capture did not expose an owning lock or other-process dependency",
+  "forcedTerminationReceipt": "authorized-termination.json"
+}

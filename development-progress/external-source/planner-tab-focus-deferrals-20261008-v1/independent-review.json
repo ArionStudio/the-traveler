@@ -1,0 +1,20 @@
+{
+  "reviewer": "/root/ui_data_review",
+  "candidateSWFSHA256": "b1cf15c7def67e537e18b7d5bf848b3be90e7f6f783447ec623d7d49567956c7",
+  "MapMenuSHA256": "c91f1e20f43f1476a665dc75d73a036a4a6131e0ebc6fd0137390af353b6a399",
+  "sourceAndArtifactApproved": true,
+  "controlCases": 35,
+  "mutationControls": 15,
+  "additionalTabAssertions": 47,
+  "WS_AS_Pipelines": 3,
+  "layoutStates": 4,
+  "layoutMutants": 1,
+  "localizationChecks": 5,
+  "gateMethods": 332,
+  "gateInstructions": 33507,
+  "gateFailures": 0,
+  "nativeAssetsUnchanged": 852,
+  "existingSupportABCsUnchanged": 5,
+  "nativeActionsPerformed": false,
+  "nativeAcceptanceVerified": false
+}

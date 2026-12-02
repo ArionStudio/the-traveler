@@ -1,0 +1,75 @@
+SELECTED OBJECTIVE ENDPOINTS — ISOLATED NATIVE MAP CANDIDATE
+
+This connects the current accepted Known/Selected row to the original native
+quest marker read. It preserves complete opaque quest/objective IDs and XYZ.
+A positive native radius remains a search area, not an exact destination.
+Objectives without a marker remain candidates; no substitute point is invented.
+The copied route-policy row may include nativeEndpointKind/worldPath/endpoints,
+but canNavigate=false and groundVerified=false throughout. It does not calculate
+a journey, road route, actor movement or an optimal visiting order.
+
+Sources and checks
+PlannerObjectiveEndpoints.as.inc owns the bounded request/cache/frame lifecycle.
+planner_objective_endpoint_bridge.ws publishes primitive Flash values from the
+existing frozen planner_objective_endpoints.ws reader.
+traveler_selected_endpoint_probe.ws explicitly calls the already-open map.
+compose-objective-endpoints.py writes only a new private /tmp candidate after
+the manual UI and route-policy composers. Existing native planner formatter,
+route drawing and route protocol methods remain byte-identical.
+
+python3 mod-development/native-ui-probe/test-objective-endpoint-glue.py --mutations
+python3 mod-development/native-ui-probe/test-manual-selection-ui.py --mutations
+
+Endpoint checks execute 18 actual AS cases, six actual native publisher cases,
+one full owned-source catalogue/manual/policy/probe/endpoint/publication/AS
+pipeline and six behavioral mutations. Native APIs and Flash serialization are
+mocked. They do not execute the game or AVM2. The final private SWF compiled and
+passed the structural gate; this does not establish native display acceptance.
+
+Explicit verification, root controller only
+Use a verification clone with backed-up saves and the healthy owned pause/save
+lock harness. Map/Planner must already be open with a fresh accepted catalogue.
+Select the intended row; do not infer native quest ordinals from UI row numbers.
+
+traveler_probe_route_policy(2401, false)
+Wait for TRAVELER_ROUTE_POLICY_UI stage=projected. For Selected, use true instead,
+with an explicitly initialized and fresh list. Then, without changing selection:
+traveler_probe_selected_endpoint(2402)
+
+Both commands require fresh positive signed-31-bit tokens. Request submission
+does not prove accepted data. Expected structural receipts share the endpoint
+request token: UI queued -> dispatch, native request -> published, UI received
+-> accepted. No pin/inactive/outside-world/hidden-pin categories are successful
+empty reads. Native failure, malformed data, timeout or version/context change
+must yield no accepted geometry. The probe performs no menu launch, membership,
+tracking, quest, settings, actor or save writes.
+
+Freshness and limits
+Configure/registration never automatically queries endpoints. The explicit
+request dispatches once on a later ENTER_FRAME. Selection/tab/catalogue refresh,
+manual CAS, checkpoint load/revision, policy replacement, close/area/settings,
+timeout and newer requests invalidate pending/cached endpoint data. Native reads
+retain original reader bounds; UI allows at most32 markers and two-second
+getTimer freshness. Cancellation cannot overwrite a newer reentrant request.
+The cache returns copies and attaches geometry only to the matching copied
+policy row. New work requires a fresh endpoint request: endpointFreshnessVerified
+is false because a returned snapshot cannot detect a later moving native pin.
+Native publication echoes catalogue correlation but labels it unverified; AS
+separately checks the actual accepted catalogue and exact qualified selected pair.
+
+Known-view guidance
+Before explicit manual-list initialization, a fresh empty Known view now shows
+the existing localized Start help beside its unchanged live objective preview.
+It does not create a list or enable Add implicitly. Full Details omits that help.
+
+Runtime boundary
+The standalone native reader returned one original point and one no-pin
+objective in cycle23. Official WCC and private native import/readback then
+succeeded for the v6 publisher/receiver. Cycle24 explicitly selected no-pin
+request2413 (zero markers) and Visit Triss/Pyres request2414 (one native marker):
+both logged queued -> dispatch -> native publication -> received -> accepted.
+These prove the fixture receiver path, not global marker/floor/route validity.
+Root closed normally; all71 baseline saves plus nine preserved Steam files
+matched the prior80 hashes. Search-area/outside-world/hidden-marker native
+fixtures and physical Follow/Next product controls remain separate later gates.
+It has no global ground, cross-world destination or routing guarantee.

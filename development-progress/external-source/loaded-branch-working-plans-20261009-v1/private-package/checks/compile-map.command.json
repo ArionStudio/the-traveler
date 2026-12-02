@@ -1,0 +1,11 @@
+[
+  "/opt/jdk-23.0.2+7/bin/java",
+  "-jar",
+  "/tmp/witcher-audit/ffdec/ffdec.jar",
+  "-onerror",
+  "abort",
+  "-importScript",
+  "/tmp/witcher-audit/route-changes-ui-20261009-v3/panel_worldmap.support.swf",
+  "/tmp/witcher-audit/route-changes-ui-20261009-v3/panel_worldmap.candidate.swf",
+  "/tmp/witcher-audit/route-changes-ui-20261009-v3/scripts"
+]

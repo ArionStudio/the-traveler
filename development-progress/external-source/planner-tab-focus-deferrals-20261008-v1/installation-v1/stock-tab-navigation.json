@@ -1,0 +1,35 @@
+{
+  "actualStockHandlerCases": 10,
+  "passed": true,
+  "nativeExecution": false,
+  "source": "/tmp/witcher-feasibility-current/redkit/r4data/gameplay/gui_new/actionscript/red/game/witcher3/menus/common_menu/TopBarNew.as",
+  "sourceSHA256": "30852a7e548c9ae37a2cf9d6f85dcac9d0f4a1139a3a7d59eebd7d492c52edf8",
+  "next": [
+    "PAGE_UP:33",
+    "NUMBER_3:51",
+    "NUMPAD_3:99",
+    "GAMEPAD_R1"
+  ],
+  "previous": [
+    "PAGE_DOWN:34",
+    "NUMBER_1:49",
+    "NUMPAD_1:97",
+    "GAMEPAD_L1"
+  ],
+  "trigger": "KEY_UP",
+  "guards": [
+    "event unhandled",
+    "navigationEnabled",
+    "keyboard rblbenabled",
+    "parent input validation",
+    "Switch2 Mouser shoulders excluded"
+  ],
+  "ordinaryGeraltMapForward": [
+    "JournalQuestMenu",
+    "CharacterMenuDupe",
+    "MeditationClockMenu",
+    "MapMenu:TravelerPlanner"
+  ],
+  "fixedFourPressRecipe": false,
+  "requestOnSelection": true
+}

@@ -1,0 +1,60 @@
+{
+  "format": "witcher-official-registry-source-review-v1",
+  "atUtc": "2026-10-06T17:14:42.155835+00:00",
+  "method": "Fresh read-only SSH signature/call-site search of installed content0 scripts, followed by bounded inspection of previously copied native photo/config/main-menu sources. No getters/setters/native tools invoked.",
+  "filesScanned": 1527,
+  "matchingLines": 21,
+  "privateSearchReceiptSha256": "548db9038d954ab4ce6e9da192cfbb54452835562fd2f22773e6db5af965e349",
+  "sources": [
+    {
+      "file": "scripts/game/inGameConfigWrapper.ws",
+      "lines": "45,52-53",
+      "sha256": "7393bd3965a311789f3d57d954e7c64f1bdd7c87d3fe0d1539223438a9515202"
+    },
+    {
+      "file": "scripts/game/r4Game.ws",
+      "lines": "302",
+      "sha256": "d800caaf40fff71901f7c056b2fa1397b573710563a27ef766e466d5a2469431"
+    },
+    {
+      "file": "scripts/game/gui/menus/photomodeMenu.ws",
+      "lines": "262,3725-3776,3874-3885,3934-3945,3972-3989",
+      "sha256": "21f586891a43c40cdd2ac34a1abe7e0ab63589c862e13ca6bb30d6924f610910"
+    },
+    {
+      "file": "profile-storage/content/content0/scripts/game/gui/commonMainMenuBase.ws",
+      "lines": "50-53",
+      "sha256": "98e4ea07c54119d1ac27826995e4b02c87567482dd758a1eaad0e67ed7e52049"
+    }
+  ],
+  "findings": [
+    "GetRawConfigValueByStr/SetRawConfigValueByStr and SaveUserSettings are exposed. Native photo mode serializes presets and camera locations into dynamic string keys; a concrete candidate for independent namespaced metadata, not a tested registry.",
+    "Photo preset serialization is a bounded numeric format with delimiter parsing; it does not establish arbitrary Unicode notes, large branch history, unknown-key registration or durable multi-record writes.",
+    "SaveUserSettings returns no explicit success value in the inspected declaration. Immediate getter/readback is not proof of disk persistence or crash recovery.",
+    "Main-menu setup calls configuration APIs before entering normal menu. This is evidence of native menu configuration access, not proof that our custom package/screens/namespaced keys are available before the first game load.",
+    "PersistentRef represents entity/world references; GetScriptStorageObject is actor-associated. Neither identified signature establishes independent cross-save filesystem/profile storage. Native profile input/dialog controls are not generic database APIs.",
+    "No general JSON/file reader/writer or alternative independent user-data profile store identified in the bounded search. Not proof no other engine mechanism exists.",
+    "Custom DLL/loader/injection excluded by user. No external companion accepted; no presumed filesystem transport or fallback installation."
+  ],
+  "candidateContract": {
+    "stores": "Separate small global preferences/preset index from growing run/branch/checkpoint history. Save-attached observations may identify snapshot evidence but never replace the independent library.",
+    "namespace": "Own registered/supported namespace only; never reuse photo presets/HasSetup/vanilla settings or achievement facts.",
+    "format": "Versioned bounded encoded records with lengths/counts, stable IDs, generation and integrity checks. Escape Unicode/delimiters/newlines, validate before use. No native JSON parser assumed.",
+    "commit": "Explore bounded chunks plus two generations and a final validated index. This is a logical recovery proposal, not proof SaveUserSettings is atomic or independently durable. Prove restart/crash/older-save behavior before selection.",
+    "identity": "Distinct checkpoint evidence, annotations, actual loaded state and planned branch choices. Cache preview records only with audited identity and source; no later-history union into loaded progress/spoiler knowledge.",
+    "writes": "Coalesce own metadata changes, never flush all history on every position/frame. Guard target/load generation and settings/history revisions; profile switching must not leak another profile records.",
+    "failure": "Corrupt/unsupported/truncated record kept for recovery and labelled unavailable, not interpreted as an empty completed run or silently reset. Unknown write outcome cannot be claimed as confirmed on disk. No destructive cleanup or hidden save/game loading."
+  },
+  "requiredEvidence": [
+    "Official package supports creation/registration and raw access to independent namespace on both channels without hand-editing native installation/config.",
+    "Fresh Steam startup before loading, return to menu, old-save quickload and restart preserve correct metadata while actual state rolls back.",
+    "Unicode/IME/localization, punctuation/newline escaping, realistic history sizes, bounded frame cost and measured capacity.",
+    "Write failure/interruption/truncation/missing chunk/index mismatch and schema migration; recovery without destructive reset. No readback-only durability claim.",
+    "Separate disabled/all-off behavior, switching profiles if applicable, no automatic history collection while all optional consumers off."
+  ],
+  "runtimeVerified": false,
+  "largeHistoryDurabilityProved": false,
+  "remoteFilesChanged": false,
+  "customDllAllowed": false,
+  "companionAccepted": false
+}

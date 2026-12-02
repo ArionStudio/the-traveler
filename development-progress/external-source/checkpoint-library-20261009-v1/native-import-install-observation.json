@@ -1,0 +1,104 @@
+{
+  "schemaVersion": 1,
+  "kind": "actual-native-import-and-clone-registration-evidence",
+  "createdUtc": "2026-10-09T01:47:42.266898+00:00",
+  "imports": [
+    {
+      "kind": "map",
+      "evidence": "/mnt/data/user/agent-state/the-traveler/import-traveler-worldmap-20261009-b2bb07be42da42c39cdb3eb615c9d074/native-import-evidence.json",
+      "evidenceSHA256": "f7b16028a1bc2f8a92bab93267a728ad7ecec47a8ccaad62653a774850a8a813",
+      "candidateSHA256": "714f270dc5dcdda7a0868f6114f8d2531af9e1b25f9555a2bf6e17608e698c87",
+      "redswfSHA256": "45d9338a369ebc8b783abe5a0efef06d94bf69b480fd55c3f0ef78ad280f1107",
+      "gfxSHA256": "cd159e2ebda40c0778b4525a446227f908868b39e2b4af81c3b2441f6f88b032",
+      "importExitCode": 0,
+      "serializedABCsIndependentlyRechecked": 6,
+      "nativeRuntimeVerified": false,
+      "protectedOriginalAndCloneUnchangedDuringImport": true
+    },
+    {
+      "kind": "menu",
+      "evidence": "/mnt/data/user/agent-state/the-traveler/import-traveler-ingamemenu-20261009-01618fabb78e421d8cd04c1bd780fbe3/native-import-evidence.json",
+      "evidenceSHA256": "0f8a02eca21e86a0d4edadc12ae5d9ddc5d772edbaa3f3f6910ac61d5f7b5bfc",
+      "candidateSHA256": "189875bba54fcb2f6fd1e67df1f54712af7adaa5a731e118972f542da2e1e867",
+      "redswfSHA256": "f07f6e4199e3508a5f3c26ae1a282b9e6c24e8725e6920d158e9914c88e4696f",
+      "gfxSHA256": "c38187561be942801b3b63b1374b0289672b7c53f1669723532b9ea7d2a2849c",
+      "importExitCode": 0,
+      "serializedABCsIndependentlyRechecked": 1,
+      "nativeRuntimeVerified": false,
+      "protectedOriginalAndCloneUnchangedDuringImport": true
+    }
+  ],
+  "cloneInstall": {
+    "receipt": "/mnt/data/user/agent-state/the-traveler/completion-20261008/combined-install-20261009-v2/deployment/receipt.json",
+    "receiptSHA256": "2af827c31a56665837a45095bea46f3bf59ed29b2e3a12b41a9c069d3f5e3421",
+    "complete": true,
+    "files": 11,
+    "archivedInstalledReadbacksIndependentlyHashed": 11,
+    "verificationCloneOnly": true
+  },
+  "configWrites": [
+    {
+      "receipt": "/mnt/data/user/agent-state/the-traveler/checkpoint-library-registration-native-20261009-v1/receipt.json",
+      "receiptSHA256": "3da5f055bb10394af7cdf0cfaa8f0b31675a2c4d8a594a1f154e1adf3a9d520d",
+      "files": [
+        {
+          "destination": "C:/WitcherMod/verification/desktop-runner-v1/runtime/568ae3db125749a98cd6387147e5eaf9/bin/config/base/the_traveler_library.ini",
+          "beforeAbsent": true,
+          "writeAttempted": true,
+          "written": true,
+          "readbackVerified": true,
+          "sha256": "9e2d8ac58554f661c83206cd71eb6d66191c4eaba88cd29b9029ec69e3c9d65a",
+          "bytes": 2169
+        },
+        {
+          "destination": "C:/WitcherMod/verification/desktop-runner-v1/runtime/568ae3db125749a98cd6387147e5eaf9/bin/config/r4game/user_config_matrix/pc/the_traveler_library.xml",
+          "beforeAbsent": true,
+          "writeAttempted": true,
+          "written": true,
+          "readbackVerified": true,
+          "sha256": "86d64419aeabca047d079d970680c83660045a3ab53b1feab7854a1d8c9c106f",
+          "bytes": 269
+        }
+      ],
+      "nativeGroupRegistered": false,
+      "registryDiskDurabilityVerified": false
+    },
+    {
+      "receipt": "/mnt/data/user/agent-state/the-traveler/shared-preferences-registration-native-20261009-v1/receipt.json",
+      "receiptSHA256": "98a3b5181b2edf22cbd8b98c75fa4a10367a83fe927b14499797d6d3fa02d523",
+      "files": [
+        {
+          "destination": "C:/WitcherMod/verification/desktop-runner-v1/runtime/568ae3db125749a98cd6387147e5eaf9/bin/config/base/the_traveler_shared.ini",
+          "beforeAbsent": true,
+          "writeAttempted": true,
+          "written": true,
+          "readbackVerified": true,
+          "sha256": "475db674af610f019ef66e660181f6ba0cf8b65aed6f53e3b83673cc5672d278",
+          "bytes": 561
+        },
+        {
+          "destination": "C:/WitcherMod/verification/desktop-runner-v1/runtime/568ae3db125749a98cd6387147e5eaf9/bin/config/r4game/user_config_matrix/pc/the_traveler_shared.xml",
+          "beforeAbsent": true,
+          "writeAttempted": true,
+          "written": true,
+          "readbackVerified": true,
+          "sha256": "aae737c502b4b56ad27ed648f850219e7004a141b3b25058e68492a1c39cd112",
+          "bytes": 365
+        }
+      ],
+      "nativeGroupRegistered": false,
+      "registryDiskDurabilityVerified": false
+    }
+  ],
+  "allFourConfigFilesNowReportedAndReadbackVerified": true,
+  "priorLibraryOnlySpecRejectedBeforeLaunch": {
+    "attemptId": "64912be620d44c79bca085d3d0a85017",
+    "rootReported": true,
+    "guardWeakened": false
+  },
+  "nativeRuntimeVerified": false,
+  "nativeConfigGroupDiscoveryVerified": false,
+  "registryColdDurabilityVerified": false,
+  "personalSaveDiskTrialVerified": false,
+  "windowsActionsPerformedByReviewAgent": false
+}

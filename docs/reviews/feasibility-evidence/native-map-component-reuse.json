@@ -1,0 +1,197 @@
+{
+  "format": "witcher-native-map-component-reuse-evidence-v1",
+  "atUtc": "2026-10-06T13:07:32.181949+00:00",
+  "source": "Installed REDkit 25651183 panel_worldmap.fla and external AS",
+  "method": "Read-only OpenRead of FLA ZIP; selected XML copied through an in-memory archive. No Windows write or executable launch.",
+  "stage": {
+    "width": "1920",
+    "height": "1080",
+    "creator": "Adobe Animate",
+    "sourceVersion": "Saved by Animate Windows 24.0 build 5"
+  },
+  "sourceEntryHashes": [
+    {
+      "entry": "DOMDocument.xml",
+      "bytes": 231087,
+      "sha256": "0c2f82f63c9fc70e77cdfacd9a0874844f83137aca84222053be50548006d9ad"
+    },
+    {
+      "entry": "LIBRARY/Common_Assets/Quests_TitleHint.xml",
+      "bytes": 39556,
+      "sha256": "fb087c13244ae8b6cb39601a334dfcf55de9d31eb94c6ee0d665e5b0d279937d"
+    },
+    {
+      "entry": "LIBRARY/Common_Assets/Quests_TitleHint_background.xml",
+      "bytes": 1365,
+      "sha256": "16fab2608922d5ed01fe7519361b0879a7bde57a64659d21594d2a226f3e1a34"
+    },
+    {
+      "entry": "LIBRARY/UserMapPinSelection/MC_UserPinPanel.xml",
+      "bytes": 21829,
+      "sha256": "ef0f9d5bba488403c3b85e184d49a362ada28d942d82c700d2ab9cd674571b54"
+    },
+    {
+      "entry": "LIBRARY/MC_UserPinPanelBackground.xml",
+      "bytes": 1084,
+      "sha256": "020be25873f21473c02d5044ac13e8cd8a333a88e2090e65b18e324540bdd199"
+    },
+    {
+      "entry": "LIBRARY/MC_HubMapPinPanel.xml",
+      "bytes": 15100,
+      "sha256": "fb3c0426bdb9e0b01f7da8ae05655f6ddcf09fd9b1311246eda5129fbcc3b5bd"
+    },
+    {
+      "entry": "LIBRARY/MC_HubMapPinPanelArrow.xml",
+      "bytes": 1968,
+      "sha256": "533e4237b36b9a5d65d12ff7a9434aa911b4b51be7cd440d8ff2a913f10ae9af"
+    },
+    {
+      "entry": "LIBRARY/MC_HubMapQuestTracker.xml",
+      "bytes": 33800,
+      "sha256": "d5d2c6bfbc8a1542eae077f7017741682f341e1808e34ab0147545e7148416b3"
+    },
+    {
+      "entry": "LIBRARY/MC_HubMapQuestTracker_Quest.xml",
+      "bytes": 2924,
+      "sha256": "330be818ebc366ebcc13307a36233ba2f1e1414f4244a5c8cb909603f2063891"
+    },
+    {
+      "entry": "LIBRARY/MC_HubMapQuestTrackerList.xml",
+      "bytes": 57038,
+      "sha256": "785a3237d81c7de939ed54bdea3e07305bfa7e74c7b3d3f3826779748b6f245d"
+    },
+    {
+      "entry": "LIBRARY/MC_HubMapQuestTrackerRendererItem.xml",
+      "bytes": 3871,
+      "sha256": "1d65950920ddfd633e946590c5d913192b66b4bb09780d06125801fc74579d4a"
+    },
+    {
+      "entry": "LIBRARY/MapPin_Assets/MC_PinIconQuestTracker.xml",
+      "bytes": 59648,
+      "sha256": "9d09c4dd131a80387a0499ab2ae730181b06222a906b10d61704f8a1a789de40"
+    },
+    {
+      "entry": "LIBRARY/MC_HubMapQuestTrackerItemRendererBackground.xml",
+      "bytes": 1088,
+      "sha256": "9085a7e8b04f87ad41fbf722ff3fc7aaf64008324e72a32253a1892a3f7b206e"
+    },
+    {
+      "entry": "LIBRARY/MC_HubMapQuestTrackerQuestBackground.xml",
+      "bytes": 1129,
+      "sha256": "7f279af7c7c330193957dcf505dc760e04704a31013bf178d17711c44eea490b"
+    },
+    {
+      "entry": "LIBRARY/MC_HubMapQuestTracker_QuestSelector.xml",
+      "bytes": 4508,
+      "sha256": "aca8e0d1cb5e7cef9626ec8f5e8feb5b715d5a02e1b7578b707526362cc4fa08"
+    },
+    {
+      "entry": "LIBRARY/MC_HubMapQuestTracker_ObjSelector.xml",
+      "bytes": 4534,
+      "sha256": "b3df6875f859957469be6c2cda377d4e74d68051de1299cffca82763361078bc"
+    },
+    {
+      "entry": "LIBRARY/MC_QuestTrackerButtons.xml",
+      "bytes": 6280,
+      "sha256": "368b942165d9be810524148e242cb1d6f6fa16e11df55f644e1159b4ceab2811"
+    }
+  ],
+  "stageInstances": [
+    {
+      "instance": "mcHubMapPinPanel",
+      "librarySymbol": "MC_HubMapPinPanel",
+      "matrix": [
+        {
+          "tx": "146.05",
+          "ty": "857.6"
+        }
+      ]
+    },
+    {
+      "instance": "mcHubMapQuestTracker",
+      "librarySymbol": "MC_HubMapQuestTracker",
+      "matrix": [
+        {
+          "tx": "1642.3",
+          "ty": "415.85"
+        }
+      ]
+    },
+    {
+      "instance": "mcVisibleArea",
+      "librarySymbol": "UNSORTED/MC_VisibleArea",
+      "matrix": [
+        {
+          "tx": "960",
+          "ty": "540"
+        }
+      ]
+    }
+  ],
+  "nativeTextStyles": [
+    {
+      "entry": "LIBRARY/MC_HubMapQuestTrackerRendererItem.xml",
+      "instance": "tfObjective",
+      "width": "559.95",
+      "height": "27.35",
+      "styles": [
+        {
+          "face": "$NormalFont*",
+          "size": "23",
+          "fillColor": "#DFDEDE",
+          "alignment": "right"
+        }
+      ]
+    },
+    {
+      "entry": "LIBRARY/MC_HubMapQuestTracker_Quest.xml",
+      "instance": "tfQuest",
+      "width": "553",
+      "height": "28.55",
+      "styles": [
+        {
+          "face": "$NormalFont*",
+          "size": "24",
+          "fillColor": "#FFFFFF",
+          "alignment": "right"
+        }
+      ]
+    },
+    {
+      "entry": "LIBRARY/Common_Assets/Quests_TitleHint.xml",
+      "instance": "tfQuest",
+      "width": "402.1",
+      "height": "32.15",
+      "styles": [
+        {
+          "face": "$NormalFont*",
+          "size": "27",
+          "fillColor": "#FFCC33",
+          "alignment": "right"
+        }
+      ]
+    }
+  ],
+  "questTrackerSource": {
+    "file": "r4data/gameplay/gui_new/actionscript/red/game/witcher3/menus/worldmap/HubMapQuestTracker.as",
+    "sha256": "d7ff4d999a3c63dbaf356a59172b533574470fe795e87e6ef9f9e7bfafe0946e"
+  },
+  "observations": [
+    "Native quest tracker FLA symbol links to external HubMapQuestTracker AS, with W3ScrollingList symbols, quest/objective row renderers and native feedback controls.",
+    "Native text fields use $NormalFont* alias. Observed source sizes 23/24/27 and colours are style references at the source 1920x1080 stage, not measured readable WQHD output.",
+    "Native quest-list index change can call OnShowQuestOnMap; objective-list index change can call OnShowObjectiveOnMap; current objectives index change calls OnHighlightObjective.",
+    "GetObjectives and GetActivatedOfType provide source examples for observing acquired quests and active objectives without changing the tracked quest.",
+    "A quest phase/objective child order is not evidence of actual prerequisite ordering, mutually exclusive branch ordering or forced sequence timing."
+  ],
+  "proposedIntegration": [
+    "Reuse native list, row, font alias, frame/feedback assets as presentation components; separate planner event semantics from native quest-tracker callbacks.",
+    "Planner preview must not invoke native map-show/ObjectiveHighlight/tracking side effects. Rebuilding row selection cannot accidentally choose an objective.",
+    "Confirm may focus known locations; Follow resolves available native targets. Preserve controller and pointer distinction already accepted.",
+    "Use active-quest/objective reconciliation to expose catalogue mapping gaps rather than silently dropping an acquired quest. Explicit scope/manual exclusions retain their reason.",
+    "Future quest stages, notice-board timing, choices and cutoffs require verified graph/catalogue conditions; native currently-active objective list alone is not a complete future quest model."
+  ],
+  "nativeRuntimeTested": false,
+  "fullFlaRebuildTested": false,
+  "privateAssetsIncludedInPackages": false,
+  "layoutStatus": "Metadata evidence only; native pane footprint and read-only proposed layouts are not a rendered game test."
+}

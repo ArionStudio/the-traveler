@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "status": "reviewed_static_mapping_and_source_tested_opt_in_native_diagnostic",
+  "base": "/tmp/witcher-audit/combined-focus-choice-qr64-linux-20261010-v2",
+  "baseManifestSHA256": "82f1574369cf694c56b3d3dae2cec22c45666b9a63db42793705bf8878330d1c",
+  "baseEntriesVerified": 1197,
+  "preservedNativeScripts": 64,
+  "candidateNativeScripts": 65,
+  "newNativeScriptSHA256": "6ad85c7c2564ea7f89016e2ce0a202a9fa50cdb9e817fe0a8c192cb25c5c685d",
+  "nativeCompileVerified": false,
+  "runtimeVerified": false,
+  "productionMappingValidated": false,
+  "productionRows": 0,
+  "historyWrites": false,
+  "nativeFactWrites": false,
+  "autoRunHooks": false,
+  "windowsOperations": false,
+  "checks": {
+    "offlineCases": 12,
+    "actualNativeSourceCases": 10,
+    "nativeBehaviorMutantsRejected": 5,
+    "rawProofMutantsRejected": 6
+  },
+  "entryPoint": "traveler_decision_diagnostic(positive_integer_token)",
+  "entryUsage": "Explicit console call only after a separately authorized native compilation/install. No automatic activation. The current native quest and Lodge objective must be revealed.",
+  "futureAcceptance": [
+    "Validate exact installed cooked graph/build identity against these REDkit source pins.",
+    "Compile and load the script without introducing automatic hooks.",
+    "Observe independently grounded opposite real saved states for alone and together, plus before-choice, shared-completion-only, older save reload and different world/load.",
+    "Confirm raw QuerySum values and persistence/lifetime across real save/reload; generated fact injection is not accepted evidence.",
+    "Retain conflict/unknown on both-positive, missing branch fact, context drift and unestablished subject.",
+    "Only after separate per-option review consider a production predicate. Branch objective/route consequences need their own source evidence."
+  ],
+  "limitations": [
+    "No opposite real-save observations or native compilation/runtime validation.",
+    "REDkit phase/scene build identity recorded; exact cooked current game graph equivalence not established.",
+    "Cooked journal comes from cached installed-game bundle extraction; extraction timestamp/current build equivalence not established.",
+    "Fact writes omit validFor and setExactValue; engine defaults and save persistence unknown.",
+    "Together writer follows external lodge scene Output; alone writer precedes wait scene. Observations can lag choice.",
+    "Common completion and absence cannot select an option; both positive is conflict.",
+    "Repeated reads detect visible drift only, not atomicity or ABA.",
+    "Current loaded save only, no historical save filename lookup.",
+    "No verified outcome, ending score, branch-objective stop mapping or route permission.",
+    "Cache writer scan is not complete global game/mod writer coverage.",
+    "Lena failure includes cutoff/abandonment; cannot map it to explicit refusal."
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "inputAttempted": false,
+  "completedIncrements": 0,
+  "id": "a7bf38b5eabd4a528ce57c5a84165bb7",
+  "buttonOrKeyReleased": false,
+  "releaseAttempted": false,
+  "applicationEffectVerified": false,
+  "inputDispatched": false,
+  "cursorObservations": [],
+  "inputOutcomeUnknown": false,
+  "cursorObservationSchema": 1,
+  "cursorObservationTruncated": false,
+  "pointerMoveAttempted": false,
+  "pointerMoved": false,
+  "error": "Exception calling \"KeySequence\" with \"5\" argument(s): \"Sequence key outside allowlist\"",
+  "partialDispatched": false,
+  "elapsedMs": 67.4487,
+  "cursorCoordinateSpace": "dpi-aware-screen-drift;physical-cursor-also-recorded",
+  "ok": false,
+  "workerPid": 6220,
+  "clientElapsedMs": 407.6287349453196
+}

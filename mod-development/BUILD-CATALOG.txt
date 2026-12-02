@@ -1,0 +1,15 @@
+Odtworzenie katalogu — paczka rozwojowa 5.00c
+
+Uruchom z głównego katalogu wypakowanej paczki, gdzie są foldery app i mod-development:
+
+node app/scripts/export-mod-catalog.mjs
+node --test app/tests/mod-catalog.test.mjs
+
+Generator używa wyłącznie wbudowanych modułów Node.js. Nie uruchamiaj npm install.
+Dane źródłowe: app/src/world.json i app/src/save-choice-rules.json.
+Wynik: mod-development/native-catalog-v1.json.
+
+world.json jest źródłem planera, a nie odczytem bieżącego save. Generator usuwa
+pola saveState na każdym poziomie. Nie przelicza współrzędnych na przestrzeń gry
+ani nie dowodzi działania mapowania decyzji w natywnym runtime. Do tego służą
+próby G0–G3 w dołączonym planie HTML. Ten krok nie kompiluje moda.

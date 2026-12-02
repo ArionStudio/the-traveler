@@ -1,0 +1,9 @@
+{
+  "pid": 9716,
+  "startUtc": "2026-10-10T13:12:55.7327540Z",
+  "nativeUtc": "2026-10-10T13:15:15.7509172Z",
+  "cpu": 129.15625,
+  "logBytes": 2533536,
+  "tail": "[2026.10.10 15:15:13][Info][Engine] Broken child attachment in 'CLayer \"levels\\novigrad\\witch_triangle\\interiors\\interior_witch_house_basement\\interior_witch_house_basement.w2l\"::candle_small_group_melted_b_complex108' ( child is NULL )\n[2026.10.10 15:15:13][Info][Engine] Broken child attachment in 'CLayer \"levels\\novigrad\\witch_triangle\\swamp\\gameplay.w2l\"::candle_small_group_melted_c13' ( child is NULL )\n[2026.10.10 15:15:13][Info][Engine] Broken child attachment in 'CLayer \"levels\\novigrad\\witch_triangle\\swamp\\gameplay.w2l\"::candle_small_group_melted_c13' ( child is NULL )\n[2026.10.10 15:15:13][Info][Engine] Broken child attachment in 'CLayer \"levels\\novigrad\\witch_triangle\\swamp\\gameplay.w2l\"::candle_small_group_melted_c13' ( child is NULL )\n[2026.10.10 15:15:13][Info][Engine] Broken child attachment in 'CLayer \"levels\\novigrad\\witch_triangle\\swamp\\gameplay.w2l\"::candle_small_group_melted_c13' ( child is NULL )\n[2026.10.10 15:15:13][Info][Engine] Broken child attachmen",
+  "adapter": "[2026.10.10 15:13:44][Info][Engine] Engine running with command line parameters '-forceshadercacheusage -useGpuByVendorId=3 '\n[2026.10.10 15:13:55][Info][GpuApi] GpuApi:  Using adapter 'Intel(R) UHD Graphics'"
+}

@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "kind": "local-private-native-import-preparation",
+  "operation": "import-traveler-tab-focus-deferrals-20261008-b1cf15c7-2912ab4c",
+  "candidate": "/tmp/witcher-audit/planner-tab-focus-deferrals-v2/panel_worldmap.candidate.swf",
+  "candidateSHA256": "b1cf15c7def67e537e18b7d5bf848b3be90e7f6f783447ec623d7d49567956c7",
+  "MapMenuSHA256": "c91f1e20f43f1476a665dc75d73a036a4a6131e0ebc6fd0137390af353b6a399",
+  "importScriptSHA256": "a8331526ad065393e4a05015a4e6c12072ea933919994d79dd783bd6fe3aa6c8",
+  "remoteRoot": "C:/WitcherMod/verification/native-map-slice-v1/manual-candidates/import-traveler-tab-focus-deferrals-20261008-b1cf15c7-2912ab4c",
+  "executionCommand": "python3 /tmp/witcher-audit/planner-tab-focus-deferrals-v2/import-candidate.py --not-after <explicit-current-UTC-cutoff> --protected-baseline <root-reviewed-json-of-exact-four-protected-path-hashes>",
+  "protectedPaths": [
+    "C:/WitcherMod/project/the_traveler/the_traveler.w3edit",
+    "C:/WitcherMod/project/the_traveler/LocalEditorStringDataBaseW3_UTF8_mod.db",
+    "C:/WitcherMod/project/the_traveler/workspace/gameplay/gui_new/swf/worldmap/panel_worldmap.redswf",
+    "C:/WitcherMod/verification/desktop-runner-v1/project/traveler_automation/workspace/gameplay/gui_new/swf/worldmap/panel_worldmap.redswf"
+  ],
+  "nativeImportExecuted": false,
+  "cloneInstalled": false,
+  "compileBundle": "/tmp/witcher-audit/checkpoint-integration-20261008-v25-tab-focus-deferrals-2912ab4cb6234f20822e25552bf99f57",
+  "existingG0HelperUsed": true,
+  "allNativeReadbackChecksStillRequired": true
+}

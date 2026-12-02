@@ -1,0 +1,34 @@
+{
+  "source_only_candidate": true,
+  "no_deployment_gui_or_native_writes": true,
+  "source_hashes": {
+    "planner_journal_catalogue.ws": "bce9f3c130019720eab54f4c9d6e83ab5edb1f5fa20be32aedecf65f9648b44e",
+    "planner_objective_details.ws": "5095dece0b921f641fbd49fecfd1ae880ea75682c786ee6dba7ce903cd36bc90",
+    "planner_journal_browser_owner.ws": "83d009605494b90a264684fc86f17ae03e5d12e3ff3cd422dfe2193be3855aae",
+    "traveler_journal_catalogue_probe.ws": "45af722a5e5c635034b83ad017d05a3a0f2f4a0792a61780284de6118a4a483c"
+  },
+  "actual_collector_tests": 48,
+  "probe_tests": 4,
+  "mutation_controls": 5,
+  "identity_policy_unchanged": true,
+  "first_actual_tag_not_yet_observed": true,
+  "receipt": {
+    "Name": "compile-journal-identity-diagnostic-v3",
+    "Executable": "C:\\WitcherMod\\verification\\g0-isolated\\toolkit\\bin\\x64_RedKit\\wcc_lite.exe",
+    "GameLaunchRequested": false,
+    "ProcessId": 3508,
+    "StartedUtc": "2026-10-08T00:40:45.0105829Z",
+    "Status": "exited",
+    "ExitCode": 0,
+    "Arguments": "compilescripts C:\\WitcherMod\\verification\\g0-isolated\\depot\\scripts -patch=C:\\WitcherMod\\verification\\journal-identity-diagnostic-20261008-v1\\source -out=C:\\WitcherMod\\verification\\journal-identity-diagnostic-20261008-v1\\outputs\\v3\\ -agreetoterms -noninteractivecrash -uncookDir C:\\WitcherMod\\verification\\g0-isolated\\depot\\ -workspaceDir C:\\WitcherMod\\verification\\journal-identity-diagnostic-20261008-v1\\workspace\\"
+  },
+  "bootstrap_error_lines_before_first_parse": 26,
+  "script_errors": [],
+  "metadata_assert_lines": 21,
+  "generated_nodes": [
+    "1366489",
+    "5549"
+  ],
+  "blob_bytes": 21964,
+  "blob_sha256": "352637210162b944bff431a378e91e803d3f412fdbd7a58a7fb535cd073e86c0"
+}

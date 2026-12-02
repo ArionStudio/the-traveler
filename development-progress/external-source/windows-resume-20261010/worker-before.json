@@ -1,0 +1,1814 @@
+{
+  "observedAtUtc": "2026-10-10T13:24:56.897801+00:00",
+  "jobs": [
+    {
+      "name": "6d2e632692714cb7b328ca1ead3326f2.json",
+      "id": "6d2e632692714cb7b328ca1ead3326f2",
+      "action": "status"
+    }
+  ],
+  "task": {
+    "task": {
+      "CimClass": {
+        "CimSuperClassName": null,
+        "CimSuperClass": null,
+        "CimClassProperties": [
+          {
+            "Name": "Actions",
+            "Value": null,
+            "CimType": 32,
+            "Flags": "Property, NullValue",
+            "Qualifiers": [
+              {
+                "Name": "EmbeddedInstance",
+                "Value": "MSFT_TaskAction",
+                "CimType": 14,
+                "Flags": "EnableOverride, ToSubclass"
+              }
+            ],
+            "ReferenceClassName": "MSFT_TaskAction"
+          },
+          {
+            "Name": "Author",
+            "Value": null,
+            "CimType": 14,
+            "Flags": "Property, NullValue",
+            "Qualifiers": [],
+            "ReferenceClassName": null
+          },
+          {
+            "Name": "Date",
+            "Value": null,
+            "CimType": 14,
+            "Flags": "Property, NullValue",
+            "Qualifiers": [],
+            "ReferenceClassName": null
+          },
+          {
+            "Name": "Description",
+            "Value": null,
+            "CimType": 14,
+            "Flags": "Property, NullValue",
+            "Qualifiers": [],
+            "ReferenceClassName": null
+          },
+          {
+            "Name": "Documentation",
+            "Value": null,
+            "CimType": 14,
+            "Flags": "Property, NullValue",
+            "Qualifiers": [],
+            "ReferenceClassName": null
+          },
+          {
+            "Name": "Principal",
+            "Value": null,
+            "CimType": 16,
+            "Flags": "Property, NullValue",
+            "Qualifiers": [
+              {
+                "Name": "EmbeddedInstance",
+                "Value": "MSFT_TaskPrincipal",
+                "CimType": 14,
+                "Flags": "EnableOverride, ToSubclass"
+              }
+            ],
+            "ReferenceClassName": "MSFT_TaskPrincipal"
+          },
+          {
+            "Name": "SecurityDescriptor",
+            "Value": null,
+            "CimType": 14,
+            "Flags": "Property, NullValue",
+            "Qualifiers": [],
+            "ReferenceClassName": null
+          },
+          {
+            "Name": "Settings",
+            "Value": null,
+            "CimType": 16,
+            "Flags": "Property, NullValue",
+            "Qualifiers": [
+              {
+                "Name": "EmbeddedInstance",
+                "Value": "MSFT_TaskSettings",
+                "CimType": 14,
+                "Flags": "EnableOverride, ToSubclass"
+              }
+            ],
+            "ReferenceClassName": "MSFT_TaskSettings"
+          },
+          {
+            "Name": "Source",
+            "Value": null,
+            "CimType": 14,
+            "Flags": "Property, NullValue",
+            "Qualifiers": [],
+            "ReferenceClassName": null
+          },
+          {
+            "Name": "State",
+            "Value": null,
+            "CimType": 7,
+            "Flags": "Property, ReadOnly, NullValue",
+            "Qualifiers": [
+              {
+                "Name": "read",
+                "Value": true,
+                "CimType": 1,
+                "Flags": "EnableOverride, ToSubclass"
+              },
+              {
+                "Name": "ValueMap",
+                "Value": "0 1 2 3 4",
+                "CimType": 30,
+                "Flags": "EnableOverride, ToSubclass"
+              },
+              {
+                "Name": "Values",
+                "Value": "17 18 19 20 21",
+                "CimType": 30,
+                "Flags": "EnableOverride, ToSubclass"
+              }
+            ],
+            "ReferenceClassName": null
+          },
+          {
+            "Name": "TaskName",
+            "Value": null,
+            "CimType": 14,
+            "Flags": "Property, Key, ReadOnly, NullValue",
+            "Qualifiers": [
+              {
+                "Name": "key",
+                "Value": true,
+                "CimType": 1,
+                "Flags": "DisableOverride, ToSubclass"
+              },
+              {
+                "Name": "read",
+                "Value": true,
+                "CimType": 1,
+                "Flags": "EnableOverride, ToSubclass"
+              }
+            ],
+            "ReferenceClassName": null
+          },
+          {
+            "Name": "TaskPath",
+            "Value": null,
+            "CimType": 14,
+            "Flags": "Property, Key, ReadOnly, NullValue",
+            "Qualifiers": [
+              {
+                "Name": "key",
+                "Value": true,
+                "CimType": 1,
+                "Flags": "DisableOverride, ToSubclass"
+              },
+              {
+                "Name": "read",
+                "Value": true,
+                "CimType": 1,
+                "Flags": "EnableOverride, ToSubclass"
+              }
+            ],
+            "ReferenceClassName": null
+          },
+          {
+            "Name": "Triggers",
+            "Value": null,
+            "CimType": 32,
+            "Flags": "Property, NullValue",
+            "Qualifiers": [
+              {
+                "Name": "EmbeddedInstance",
+                "Value": "MSFT_TaskTrigger",
+                "CimType": 14,
+                "Flags": "EnableOverride, ToSubclass"
+              }
+            ],
+            "ReferenceClassName": "MSFT_TaskTrigger"
+          },
+          {
+            "Name": "URI",
+            "Value": null,
+            "CimType": 14,
+            "Flags": "Property, ReadOnly, NullValue",
+            "Qualifiers": [
+              {
+                "Name": "read",
+                "Value": true,
+                "CimType": 1,
+                "Flags": "EnableOverride, ToSubclass"
+              }
+            ],
+            "ReferenceClassName": null
+          },
+          {
+            "Name": "Version",
+            "Value": null,
+            "CimType": 14,
+            "Flags": "Property, NullValue",
+            "Qualifiers": [],
+            "ReferenceClassName": null
+          }
+        ],
+        "CimClassQualifiers": [
+          {
+            "Name": "dynamic",
+            "Value": true,
+            "CimType": 1,
+            "Flags": "EnableOverride, ToSubclass"
+          },
+          {
+            "Name": "provider",
+            "Value": "ScheduledTaskProv",
+            "CimType": 14,
+            "Flags": "EnableOverride, ToSubclass"
+          }
+        ],
+        "CimClassMethods": [],
+        "CimSystemProperties": {
+          "Namespace": "Root/Microsoft/Windows/TaskScheduler",
+          "ServerName": "WINDOWS-PC",
+          "ClassName": "MSFT_ScheduledTask",
+          "Path": null
+        }
+      },
+      "CimInstanceProperties": [
+        {
+          "Name": "Actions",
+          "Value": [
+            {
+              "CimClass": {
+                "CimSuperClassName": "MSFT_TaskAction",
+                "CimSuperClass": "ROOT/Microsoft/Windows/TaskScheduler:MSFT_TaskAction",
+                "CimClassProperties": "Id Arguments Execute WorkingDirectory",
+                "CimClassQualifiers": "",
+                "CimClassMethods": "",
+                "CimSystemProperties": "Microsoft.Management.Infrastructure.CimSystemProperties"
+              },
+              "CimInstanceProperties": [
+                "Id",
+                "Arguments = \"-NoLogo -NoProfile -STA -WindowStyle Hi...",
+                "Execute = \"powershell.exe\"",
+                "WorkingDirectory"
+              ],
+              "CimSystemProperties": {
+                "Namespace": "Root/Microsoft/Windows/TaskScheduler",
+                "ServerName": "WINDOWS-PC",
+                "ClassName": "MSFT_TaskExecAction",
+                "Path": null
+              }
+            }
+          ],
+          "CimType": 32,
+          "Flags": "Property, NotModified",
+          "IsValueModified": false
+        },
+        {
+          "Name": "Author",
+          "Value": null,
+          "CimType": 14,
+          "Flags": "Property, NotModified, NullValue",
+          "IsValueModified": false
+        },
+        {
+          "Name": "Date",
+          "Value": null,
+          "CimType": 14,
+          "Flags": "Property, NotModified, NullValue",
+          "IsValueModified": false
+        },
+        {
+          "Name": "Description",
+          "Value": null,
+          "CimType": 14,
+          "Flags": "Property, NotModified, NullValue",
+          "IsValueModified": false
+        },
+        {
+          "Name": "Documentation",
+          "Value": null,
+          "CimType": 14,
+          "Flags": "Property, NotModified, NullValue",
+          "IsValueModified": false
+        },
+        {
+          "Name": "Principal",
+          "Value": {
+            "CimClass": {
+              "CimSuperClassName": "MSFT_TaskPrincipal",
+              "CimSuperClass": {
+                "CimSuperClassName": null,
+                "CimSuperClass": null,
+                "CimClassProperties": "DisplayName GroupId Id LogonType RunLevel UserId",
+                "CimClassQualifiers": "",
+                "CimClassMethods": "",
+                "CimSystemProperties": "Microsoft.Management.Infrastructure.CimSystemProperties"
+              },
+              "CimClassProperties": [
+                "DisplayName",
+                "GroupId",
+                "Id",
+                "LogonType",
+                "RunLevel",
+                "UserId",
+                "ProcessTokenSidType",
+                "RequiredPrivilege"
+              ],
+              "CimClassQualifiers": [],
+              "CimClassMethods": [],
+              "CimSystemProperties": {
+                "Namespace": "Root/Microsoft/Windows/TaskScheduler",
+                "ServerName": "WINDOWS-PC",
+                "ClassName": "MSFT_TaskPrincipal2",
+                "Path": null
+              }
+            },
+            "CimInstanceProperties": [
+              {
+                "Name": "DisplayName",
+                "Value": null,
+                "CimType": 14,
+                "Flags": "Property, NotModified, NullValue",
+                "IsValueModified": false
+              },
+              {
+                "Name": "GroupId",
+                "Value": null,
+                "CimType": 14,
+                "Flags": "Property, NotModified, NullValue",
+                "IsValueModified": false
+              },
+              {
+                "Name": "Id",
+                "Value": "Author",
+                "CimType": 14,
+                "Flags": "Property, NotModified",
+                "IsValueModified": false
+              },
+              {
+                "Name": "LogonType",
+                "Value": 3,
+                "CimType": 7,
+                "Flags": "Property, ReadOnly, NotModified",
+                "IsValueModified": false
+              },
+              {
+                "Name": "RunLevel",
+                "Value": 0,
+                "CimType": 7,
+                "Flags": "Property, NotModified",
+                "IsValueModified": false
+              },
+              {
+                "Name": "UserId",
+                "Value": "user",
+                "CimType": 14,
+                "Flags": "Property, NotModified",
+                "IsValueModified": false
+              },
+              {
+                "Name": "ProcessTokenSidType",
+                "Value": 2,
+                "CimType": 7,
+                "Flags": "Property, ReadOnly, NotModified",
+                "IsValueModified": false
+              },
+              {
+                "Name": "RequiredPrivilege",
+                "Value": null,
+                "CimType": 30,
+                "Flags": "Property, NotModified, NullValue",
+                "IsValueModified": false
+              }
+            ],
+            "CimSystemProperties": {
+              "Namespace": "Root/Microsoft/Windows/TaskScheduler",
+              "ServerName": "WINDOWS-PC",
+              "ClassName": "MSFT_TaskPrincipal2",
+              "Path": null
+            }
+          },
+          "CimType": 16,
+          "Flags": "Property, NotModified",
+          "IsValueModified": false
+        },
+        {
+          "Name": "SecurityDescriptor",
+          "Value": "",
+          "CimType": 14,
+          "Flags": "Property, NotModified",
+          "IsValueModified": false
+        },
+        {
+          "Name": "Settings",
+          "Value": {
+            "CimClass": {
+              "CimSuperClassName": "MSFT_TaskSettings2",
+              "CimSuperClass": {
+                "CimSuperClassName": "MSFT_TaskSettings",
+                "CimSuperClass": "ROOT/Microsoft/Windows/TaskScheduler:MSFT_TaskSettings",
+                "CimClassProperties": "AllowDemandStart AllowHardTerminate Compatibility DeleteExpiredTaskAfter DisallowStartIfOnBatteries Enabled ExecutionTimeLimit Hidden IdleSettings MultipleInstances NetworkSettings Priority RestartCount RestartInterval RunOnlyIfIdle RunOnlyIfNetworkAvailable StartWhenAvailable StopIfGoingOnBatteries WakeToRun DisallowStartOnRemoteAppSession UseUnifiedSchedulingEngine",
+                "CimClassQualifiers": "",
+                "CimClassMethods": "",
+                "CimSystemProperties": "Microsoft.Management.Infrastructure.CimSystemProperties"
+              },
+              "CimClassProperties": [
+                "AllowDemandStart",
+                "AllowHardTerminate",
+                "Compatibility",
+                "DeleteExpiredTaskAfter",
+                "DisallowStartIfOnBatteries",
+                "Enabled",
+                "ExecutionTimeLimit",
+                "Hidden",
+                "IdleSettings",
+                "MultipleInstances",
+                "NetworkSettings",
+                "Priority",
+                "RestartCount",
+                "RestartInterval",
+                "RunOnlyIfIdle",
+                "RunOnlyIfNetworkAvailable",
+                "StartWhenAvailable",
+                "StopIfGoingOnBatteries",
+                "WakeToRun",
+                "DisallowStartOnRemoteAppSession",
+                "UseUnifiedSchedulingEngine",
+                "MaintenanceSettings",
+                "volatile"
+              ],
+              "CimClassQualifiers": [],
+              "CimClassMethods": [],
+              "CimSystemProperties": {
+                "Namespace": "Root/Microsoft/Windows/TaskScheduler",
+                "ServerName": "WINDOWS-PC",
+                "ClassName": "MSFT_TaskSettings3",
+                "Path": null
+              }
+            },
+            "CimInstanceProperties": [
+              {
+                "Name": "AllowDemandStart",
+                "Value": true,
+                "CimType": 1,
+                "Flags": "Property, NotModified",
+                "IsValueModified": false
+              },
+              {
+                "Name": "AllowHardTerminate",
+                "Value": true,
+                "CimType": 1,
+                "Flags": "Property, NotModified",
+                "IsValueModified": false
+              },
+              {
+                "Name": "Compatibility",
+                "Value": 3,
+                "CimType": 7,
+                "Flags": "Property, ReadOnly, NotModified",
+                "IsValueModified": false
+              },
+              {
+                "Name": "DeleteExpiredTaskAfter",
+                "Value": null,
+                "CimType": 14,
+                "Flags": "Property, NotModified, NullValue",
+                "IsValueModified": false
+              },
+              {
+                "Name": "DisallowStartIfOnBatteries",
+                "Value": true,
+                "CimType": 1,
+                "Flags": "Property, NotModified",
+                "IsValueModified": false
+              },
+              {
+                "Name": "Enabled",
+                "Value": true,
+                "CimType": 1,
+                "Flags": "Property, NotModified",
+                "IsValueModified": false
+              },
+              {
+                "Name": "ExecutionTimeLimit",
+                "Value": "PT8H",
+                "CimType": 14,
+                "Flags": "Property, NotModified",
+                "IsValueModified": false
+              },
+              {
+                "Name": "Hidden",
+                "Value": false,
+                "CimType": 1,
+                "Flags": "Property, NotModified",
+                "IsValueModified": false
+              },
+              {
+                "Name": "IdleSettings",
+                "Value": "MSFT_TaskIdleSettings",
+                "CimType": 16,
+                "Flags": "Property, NotModified",
+                "IsValueModified": false
+              },
+              {
+                "Name": "MultipleInstances",
+                "Value": 2,
+                "CimType": 7,
+                "Flags": "Property, ReadOnly, NotModified",
+                "IsValueModified": false
+              },
+              {
+                "Name": "NetworkSettings",
+                "Value": "MSFT_TaskNetworkSettings",
+                "CimType": 16,
+                "Flags": "Property, NotModified",
+                "IsValueModified": false
+              },
+              {
+                "Name": "Priority",
+                "Value": 4,
+                "CimType": 6,
+                "Flags": "Property, NotModified",
+                "IsValueModified": false
+              },
+              {
+                "Name": "RestartCount",
+                "Value": 0,
+                "CimType": 6,
+                "Flags": "Property, NotModified",
+                "IsValueModified": false
+              },
+              {
+                "Name": "RestartInterval",
+                "Value": null,
+                "CimType": 14,
+                "Flags": "Property, NotModified, NullValue",
+                "IsValueModified": false
+              },
+              {
+                "Name": "RunOnlyIfIdle",
+                "Value": false,
+                "CimType": 1,
+                "Flags": "Property, NotModified",
+                "IsValueModified": false
+              },
+              {
+                "Name": "RunOnlyIfNetworkAvailable",
+                "Value": false,
+                "CimType": 1,
+                "Flags": "Property, NotModified",
+                "IsValueModified": false
+              },
+              {
+                "Name": "StartWhenAvailable",
+                "Value": false,
+                "CimType": 1,
+                "Flags": "Property, NotModified",
+                "IsValueModified": false
+              },
+              {
+                "Name": "StopIfGoingOnBatteries",
+                "Value": true,
+                "CimType": 1,
+                "Flags": "Property, NotModified",
+                "IsValueModified": false
+              },
+              {
+                "Name": "WakeToRun",
+                "Value": false,
+                "CimType": 1,
+                "Flags": "Property, NotModified",
+                "IsValueModified": false
+              },
+              {
+                "Name": "DisallowStartOnRemoteAppSession",
+                "Value": false,
+                "CimType": 1,
+                "Flags": "Property, NotModified",
+                "IsValueModified": false
+              },
+              {
+                "Name": "UseUnifiedSchedulingEngine",
+                "Value": true,
+                "CimType": 1,
+                "Flags": "Property, NotModified",
+                "IsValueModified": false
+              },
+              {
+                "Name": "MaintenanceSettings",
+                "Value": null,
+                "CimType": 16,
+                "Flags": "Property, NotModified, NullValue",
+                "IsValueModified": false
+              },
+              {
+                "Name": "volatile",
+                "Value": false,
+                "CimType": 1,
+                "Flags": "Property, NotModified",
+                "IsValueModified": false
+              }
+            ],
+            "CimSystemProperties": {
+              "Namespace": "Root/Microsoft/Windows/TaskScheduler",
+              "ServerName": "WINDOWS-PC",
+              "ClassName": "MSFT_TaskSettings3",
+              "Path": null
+            }
+          },
+          "CimType": 16,
+          "Flags": "Property, NotModified",
+          "IsValueModified": false
+        },
+        {
+          "Name": "Source",
+          "Value": null,
+          "CimType": 14,
+          "Flags": "Property, NotModified, NullValue",
+          "IsValueModified": false
+        },
+        {
+          "Name": "State",
+          "Value": 3,
+          "CimType": 7,
+          "Flags": "Property, ReadOnly, NotModified",
+          "IsValueModified": false
+        },
+        {
+          "Name": "TaskName",
+          "Value": "TravelerPersistentDesktopV1",
+          "CimType": 14,
+          "Flags": "Property, Key, ReadOnly, NotModified",
+          "IsValueModified": false
+        },
+        {
+          "Name": "TaskPath",
+          "Value": "\\",
+          "CimType": 14,
+          "Flags": "Property, Key, ReadOnly, NotModified",
+          "IsValueModified": false
+        },
+        {
+          "Name": "Triggers",
+          "Value": null,
+          "CimType": 32,
+          "Flags": "Property, NotModified, NullValue",
+          "IsValueModified": false
+        },
+        {
+          "Name": "URI",
+          "Value": "\\TravelerPersistentDesktopV1",
+          "CimType": 14,
+          "Flags": "Property, ReadOnly, NotModified",
+          "IsValueModified": false
+        },
+        {
+          "Name": "Version",
+          "Value": null,
+          "CimType": 14,
+          "Flags": "Property, NotModified, NullValue",
+          "IsValueModified": false
+        }
+      ],
+      "CimSystemProperties": {
+        "Namespace": "Root/Microsoft/Windows/TaskScheduler",
+        "ServerName": "WINDOWS-PC",
+        "ClassName": "MSFT_ScheduledTask",
+        "Path": null
+      },
+      "State": 3,
+      "Actions": [
+        {
+          "CimClass": {
+            "CimSuperClassName": "MSFT_TaskAction",
+            "CimSuperClass": {
+              "CimSuperClassName": null,
+              "CimSuperClass": null,
+              "CimClassProperties": [
+                "Id"
+              ],
+              "CimClassQualifiers": [],
+              "CimClassMethods": [],
+              "CimSystemProperties": {
+                "Namespace": "ROOT/Microsoft/Windows/TaskScheduler",
+                "ServerName": "WINDOWS-PC",
+                "ClassName": "MSFT_TaskAction",
+                "Path": null
+              }
+            },
+            "CimClassProperties": [
+              {
+                "Name": "Id",
+                "Value": null,
+                "CimType": 14,
+                "Flags": "Property, NullValue",
+                "Qualifiers": "",
+                "ReferenceClassName": null
+              },
+              {
+                "Name": "Arguments",
+                "Value": null,
+                "CimType": 14,
+                "Flags": "Property, NullValue",
+                "Qualifiers": "",
+                "ReferenceClassName": null
+              },
+              {
+                "Name": "Execute",
+                "Value": null,
+                "CimType": 14,
+                "Flags": "Property, NullValue",
+                "Qualifiers": "",
+                "ReferenceClassName": null
+              },
+              {
+                "Name": "WorkingDirectory",
+                "Value": null,
+                "CimType": 14,
+                "Flags": "Property, NullValue",
+                "Qualifiers": "",
+                "ReferenceClassName": null
+              }
+            ],
+            "CimClassQualifiers": [],
+            "CimClassMethods": [],
+            "CimSystemProperties": {
+              "Namespace": "Root/Microsoft/Windows/TaskScheduler",
+              "ServerName": "WINDOWS-PC",
+              "ClassName": "MSFT_TaskExecAction",
+              "Path": null
+            }
+          },
+          "CimInstanceProperties": [
+            {
+              "Name": "Id",
+              "Value": null,
+              "CimType": 14,
+              "Flags": "Property, NotModified, NullValue",
+              "IsValueModified": false
+            },
+            {
+              "Name": "Arguments",
+              "Value": "-NoLogo -NoProfile -STA -WindowStyle Hidden -File C:\\WitcherMod\\verification\\desktop-runner-v1\\worker.ps1",
+              "CimType": 14,
+              "Flags": "Property, NotModified",
+              "IsValueModified": false
+            },
+            {
+              "Name": "Execute",
+              "Value": "powershell.exe",
+              "CimType": 14,
+              "Flags": "Property, NotModified",
+              "IsValueModified": false
+            },
+            {
+              "Name": "WorkingDirectory",
+              "Value": null,
+              "CimType": 14,
+              "Flags": "Property, NotModified, NullValue",
+              "IsValueModified": false
+            }
+          ],
+          "CimSystemProperties": {
+            "Namespace": "Root/Microsoft/Windows/TaskScheduler",
+            "ServerName": "WINDOWS-PC",
+            "ClassName": "MSFT_TaskExecAction",
+            "Path": null
+          }
+        }
+      ],
+      "Author": null,
+      "Date": null,
+      "Description": null,
+      "Documentation": null,
+      "Principal": {
+        "CimClass": {
+          "CimSuperClassName": "MSFT_TaskPrincipal",
+          "CimSuperClass": {
+            "CimSuperClassName": null,
+            "CimSuperClass": null,
+            "CimClassProperties": [
+              {
+                "Name": "DisplayName",
+                "Value": null,
+                "CimType": 14,
+                "Flags": "Property, NullValue",
+                "Qualifiers": "",
+                "ReferenceClassName": null
+              },
+              {
+                "Name": "GroupId",
+                "Value": null,
+                "CimType": 14,
+                "Flags": "Property, NullValue",
+                "Qualifiers": "",
+                "ReferenceClassName": null
+              },
+              {
+                "Name": "Id",
+                "Value": null,
+                "CimType": 14,
+                "Flags": "Property, NullValue",
+                "Qualifiers": "",
+                "ReferenceClassName": null
+              },
+              {
+                "Name": "LogonType",
+                "Value": null,
+                "CimType": 7,
+                "Flags": "Property, ReadOnly, NullValue",
+                "Qualifiers": "read = True ValueMap = ... Values = ...",
+                "ReferenceClassName": null
+              },
+              {
+                "Name": "RunLevel",
+                "Value": null,
+                "CimType": 7,
+                "Flags": "Property, NullValue",
+                "Qualifiers": "",
+                "ReferenceClassName": null
+              },
+              {
+                "Name": "UserId",
+                "Value": null,
+                "CimType": 14,
+                "Flags": "Property, NullValue",
+                "Qualifiers": "",
+                "ReferenceClassName": null
+              }
+            ],
+            "CimClassQualifiers": [],
+            "CimClassMethods": [],
+            "CimSystemProperties": {
+              "Namespace": "ROOT/Microsoft/Windows/TaskScheduler",
+              "ServerName": "WINDOWS-PC",
+              "ClassName": "MSFT_TaskPrincipal",
+              "Path": null
+            }
+          },
+          "CimClassProperties": [
+            {
+              "Name": "DisplayName",
+              "Value": null,
+              "CimType": 14,
+              "Flags": "Property, NullValue",
+              "Qualifiers": [],
+              "ReferenceClassName": null
+            },
+            {
+              "Name": "GroupId",
+              "Value": null,
+              "CimType": 14,
+              "Flags": "Property, NullValue",
+              "Qualifiers": [],
+              "ReferenceClassName": null
+            },
+            {
+              "Name": "Id",
+              "Value": null,
+              "CimType": 14,
+              "Flags": "Property, NullValue",
+              "Qualifiers": [],
+              "ReferenceClassName": null
+            },
+            {
+              "Name": "LogonType",
+              "Value": null,
+              "CimType": 7,
+              "Flags": "Property, ReadOnly, NullValue",
+              "Qualifiers": [
+                "read = True",
+                "ValueMap = ...",
+                "Values = ..."
+              ],
+              "ReferenceClassName": null
+            },
+            {
+              "Name": "RunLevel",
+              "Value": null,
+              "CimType": 7,
+              "Flags": "Property, NullValue",
+              "Qualifiers": [],
+              "ReferenceClassName": null
+            },
+            {
+              "Name": "UserId",
+              "Value": null,
+              "CimType": 14,
+              "Flags": "Property, NullValue",
+              "Qualifiers": [],
+              "ReferenceClassName": null
+            },
+            {
+              "Name": "ProcessTokenSidType",
+              "Value": null,
+              "CimType": 7,
+              "Flags": "Property, ReadOnly, NullValue",
+              "Qualifiers": [
+                "read = True",
+                "ValueMap = ...",
+                "Values = ..."
+              ],
+              "ReferenceClassName": null
+            },
+            {
+              "Name": "RequiredPrivilege",
+              "Value": null,
+              "CimType": 30,
+              "Flags": "Property, NullValue",
+              "Qualifiers": [],
+              "ReferenceClassName": null
+            }
+          ],
+          "CimClassQualifiers": [],
+          "CimClassMethods": [],
+          "CimSystemProperties": {
+            "Namespace": "Root/Microsoft/Windows/TaskScheduler",
+            "ServerName": "WINDOWS-PC",
+            "ClassName": "MSFT_TaskPrincipal2",
+            "Path": null
+          }
+        },
+        "CimInstanceProperties": [
+          {
+            "Name": "DisplayName",
+            "Value": null,
+            "CimType": 14,
+            "Flags": "Property, NotModified, NullValue",
+            "IsValueModified": false
+          },
+          {
+            "Name": "GroupId",
+            "Value": null,
+            "CimType": 14,
+            "Flags": "Property, NotModified, NullValue",
+            "IsValueModified": false
+          },
+          {
+            "Name": "Id",
+            "Value": "Author",
+            "CimType": 14,
+            "Flags": "Property, NotModified",
+            "IsValueModified": false
+          },
+          {
+            "Name": "LogonType",
+            "Value": 3,
+            "CimType": 7,
+            "Flags": "Property, ReadOnly, NotModified",
+            "IsValueModified": false
+          },
+          {
+            "Name": "RunLevel",
+            "Value": 0,
+            "CimType": 7,
+            "Flags": "Property, NotModified",
+            "IsValueModified": false
+          },
+          {
+            "Name": "UserId",
+            "Value": "user",
+            "CimType": 14,
+            "Flags": "Property, NotModified",
+            "IsValueModified": false
+          },
+          {
+            "Name": "ProcessTokenSidType",
+            "Value": 2,
+            "CimType": 7,
+            "Flags": "Property, ReadOnly, NotModified",
+            "IsValueModified": false
+          },
+          {
+            "Name": "RequiredPrivilege",
+            "Value": null,
+            "CimType": 30,
+            "Flags": "Property, NotModified, NullValue",
+            "IsValueModified": false
+          }
+        ],
+        "CimSystemProperties": {
+          "Namespace": "Root/Microsoft/Windows/TaskScheduler",
+          "ServerName": "WINDOWS-PC",
+          "ClassName": "MSFT_TaskPrincipal2",
+          "Path": null
+        }
+      },
+      "SecurityDescriptor": "",
+      "Settings": {
+        "CimClass": {
+          "CimSuperClassName": "MSFT_TaskSettings2",
+          "CimSuperClass": {
+            "CimSuperClassName": "MSFT_TaskSettings",
+            "CimSuperClass": {
+              "CimSuperClassName": null,
+              "CimSuperClass": null,
+              "CimClassProperties": [
+                "AllowDemandStart",
+                "AllowHardTerminate",
+                "Compatibility",
+                "DeleteExpiredTaskAfter",
+                "DisallowStartIfOnBatteries",
+                "Enabled",
+                "ExecutionTimeLimit",
+                "Hidden",
+                "IdleSettings",
+                "MultipleInstances",
+                "NetworkSettings",
+                "Priority",
+                "RestartCount",
+                "RestartInterval",
+                "RunOnlyIfIdle",
+                "RunOnlyIfNetworkAvailable",
+                "StartWhenAvailable",
+                "StopIfGoingOnBatteries",
+                "WakeToRun"
+              ],
+              "CimClassQualifiers": [],
+              "CimClassMethods": [],
+              "CimSystemProperties": {
+                "Namespace": "ROOT/Microsoft/Windows/TaskScheduler",
+                "ServerName": "WINDOWS-PC",
+                "ClassName": "MSFT_TaskSettings",
+                "Path": null
+              }
+            },
+            "CimClassProperties": [
+              {
+                "Name": "AllowDemandStart",
+                "Value": null,
+                "CimType": 1,
+                "Flags": "Property, NullValue",
+                "Qualifiers": "",
+                "ReferenceClassName": null
+              },
+              {
+                "Name": "AllowHardTerminate",
+                "Value": null,
+                "CimType": 1,
+                "Flags": "Property, NullValue",
+                "Qualifiers": "",
+                "ReferenceClassName": null
+              },
+              {
+                "Name": "Compatibility",
+                "Value": null,
+                "CimType": 7,
+                "Flags": "Property, ReadOnly, NullValue",
+                "Qualifiers": "read = True ValueMap = ... Values = ...",
+                "ReferenceClassName": null
+              },
+              {
+                "Name": "DeleteExpiredTaskAfter",
+                "Value": null,
+                "CimType": 14,
+                "Flags": "Property, NullValue",
+                "Qualifiers": "",
+                "ReferenceClassName": null
+              },
+              {
+                "Name": "DisallowStartIfOnBatteries",
+                "Value": null,
+                "CimType": 1,
+                "Flags": "Property, NullValue",
+                "Qualifiers": "",
+                "ReferenceClassName": null
+              },
+              {
+                "Name": "Enabled",
+                "Value": null,
+                "CimType": 1,
+                "Flags": "Property, NullValue",
+                "Qualifiers": "",
+                "ReferenceClassName": null
+              },
+              {
+                "Name": "ExecutionTimeLimit",
+                "Value": null,
+                "CimType": 14,
+                "Flags": "Property, NullValue",
+                "Qualifiers": "",
+                "ReferenceClassName": null
+              },
+              {
+                "Name": "Hidden",
+                "Value": null,
+                "CimType": 1,
+                "Flags": "Property, NullValue",
+                "Qualifiers": "",
+                "ReferenceClassName": null
+              },
+              {
+                "Name": "IdleSettings",
+                "Value": null,
+                "CimType": 16,
+                "Flags": "Property, NullValue",
+                "Qualifiers": "EmbeddedInstance = \"MSFT_TaskIdleSettings\"",
+                "ReferenceClassName": "MSFT_TaskIdleSettings"
+              },
+              {
+                "Name": "MultipleInstances",
+                "Value": null,
+                "CimType": 7,
+                "Flags": "Property, ReadOnly, NullValue",
+                "Qualifiers": "read = True ValueMap = ... Values = ...",
+                "ReferenceClassName": null
+              },
+              {
+                "Name": "NetworkSettings",
+                "Value": null,
+                "CimType": 16,
+                "Flags": "Property, NullValue",
+                "Qualifiers": "EmbeddedInstance = \"MSFT_TaskNetworkSettings\"",
+                "ReferenceClassName": "MSFT_TaskNetworkSettings"
+              },
+              {
+                "Name": "Priority",
+                "Value": null,
+                "CimType": 6,
+                "Flags": "Property, NullValue",
+                "Qualifiers": "",
+                "ReferenceClassName": null
+              },
+              {
+                "Name": "RestartCount",
+                "Value": null,
+                "CimType": 6,
+                "Flags": "Property, NullValue",
+                "Qualifiers": "",
+                "ReferenceClassName": null
+              },
+              {
+                "Name": "RestartInterval",
+                "Value": null,
+                "CimType": 14,
+                "Flags": "Property, NullValue",
+                "Qualifiers": "",
+                "ReferenceClassName": null
+              },
+              {
+                "Name": "RunOnlyIfIdle",
+                "Value": null,
+                "CimType": 1,
+                "Flags": "Property, NullValue",
+                "Qualifiers": "",
+                "ReferenceClassName": null
+              },
+              {
+                "Name": "RunOnlyIfNetworkAvailable",
+                "Value": null,
+                "CimType": 1,
+                "Flags": "Property, NullValue",
+                "Qualifiers": "",
+                "ReferenceClassName": null
+              },
+              {
+                "Name": "StartWhenAvailable",
+                "Value": null,
+                "CimType": 1,
+                "Flags": "Property, NullValue",
+                "Qualifiers": "",
+                "ReferenceClassName": null
+              },
+              {
+                "Name": "StopIfGoingOnBatteries",
+                "Value": null,
+                "CimType": 1,
+                "Flags": "Property, NullValue",
+                "Qualifiers": "",
+                "ReferenceClassName": null
+              },
+              {
+                "Name": "WakeToRun",
+                "Value": null,
+                "CimType": 1,
+                "Flags": "Property, NullValue",
+                "Qualifiers": "",
+                "ReferenceClassName": null
+              },
+              {
+                "Name": "DisallowStartOnRemoteAppSession",
+                "Value": null,
+                "CimType": 1,
+                "Flags": "Property, NullValue",
+                "Qualifiers": "",
+                "ReferenceClassName": null
+              },
+              {
+                "Name": "UseUnifiedSchedulingEngine",
+                "Value": null,
+                "CimType": 1,
+                "Flags": "Property, NullValue",
+                "Qualifiers": "",
+                "ReferenceClassName": null
+              }
+            ],
+            "CimClassQualifiers": [],
+            "CimClassMethods": [],
+            "CimSystemProperties": {
+              "Namespace": "ROOT/Microsoft/Windows/TaskScheduler",
+              "ServerName": "WINDOWS-PC",
+              "ClassName": "MSFT_TaskSettings2",
+              "Path": null
+            }
+          },
+          "CimClassProperties": [
+            {
+              "Name": "AllowDemandStart",
+              "Value": null,
+              "CimType": 1,
+              "Flags": "Property, NullValue",
+              "Qualifiers": [],
+              "ReferenceClassName": null
+            },
+            {
+              "Name": "AllowHardTerminate",
+              "Value": null,
+              "CimType": 1,
+              "Flags": "Property, NullValue",
+              "Qualifiers": [],
+              "ReferenceClassName": null
+            },
+            {
+              "Name": "Compatibility",
+              "Value": null,
+              "CimType": 7,
+              "Flags": "Property, ReadOnly, NullValue",
+              "Qualifiers": [
+                "read = True",
+                "ValueMap = ...",
+                "Values = ..."
+              ],
+              "ReferenceClassName": null
+            },
+            {
+              "Name": "DeleteExpiredTaskAfter",
+              "Value": null,
+              "CimType": 14,
+              "Flags": "Property, NullValue",
+              "Qualifiers": [],
+              "ReferenceClassName": null
+            },
+            {
+              "Name": "DisallowStartIfOnBatteries",
+              "Value": null,
+              "CimType": 1,
+              "Flags": "Property, NullValue",
+              "Qualifiers": [],
+              "ReferenceClassName": null
+            },
+            {
+              "Name": "Enabled",
+              "Value": null,
+              "CimType": 1,
+              "Flags": "Property, NullValue",
+              "Qualifiers": [],
+              "ReferenceClassName": null
+            },
+            {
+              "Name": "ExecutionTimeLimit",
+              "Value": null,
+              "CimType": 14,
+              "Flags": "Property, NullValue",
+              "Qualifiers": [],
+              "ReferenceClassName": null
+            },
+            {
+              "Name": "Hidden",
+              "Value": null,
+              "CimType": 1,
+              "Flags": "Property, NullValue",
+              "Qualifiers": [],
+              "ReferenceClassName": null
+            },
+            {
+              "Name": "IdleSettings",
+              "Value": null,
+              "CimType": 16,
+              "Flags": "Property, NullValue",
+              "Qualifiers": [
+                "EmbeddedInstance = \"MSFT_TaskIdleSettings\""
+              ],
+              "ReferenceClassName": "MSFT_TaskIdleSettings"
+            },
+            {
+              "Name": "MultipleInstances",
+              "Value": null,
+              "CimType": 7,
+              "Flags": "Property, ReadOnly, NullValue",
+              "Qualifiers": [
+                "read = True",
+                "ValueMap = ...",
+                "Values = ..."
+              ],
+              "ReferenceClassName": null
+            },
+            {
+              "Name": "NetworkSettings",
+              "Value": null,
+              "CimType": 16,
+              "Flags": "Property, NullValue",
+              "Qualifiers": [
+                "EmbeddedInstance = \"MSFT_TaskNetworkSettings\""
+              ],
+              "ReferenceClassName": "MSFT_TaskNetworkSettings"
+            },
+            {
+              "Name": "Priority",
+              "Value": null,
+              "CimType": 6,
+              "Flags": "Property, NullValue",
+              "Qualifiers": [],
+              "ReferenceClassName": null
+            },
+            {
+              "Name": "RestartCount",
+              "Value": null,
+              "CimType": 6,
+              "Flags": "Property, NullValue",
+              "Qualifiers": [],
+              "ReferenceClassName": null
+            },
+            {
+              "Name": "RestartInterval",
+              "Value": null,
+              "CimType": 14,
+              "Flags": "Property, NullValue",
+              "Qualifiers": [],
+              "ReferenceClassName": null
+            },
+            {
+              "Name": "RunOnlyIfIdle",
+              "Value": null,
+              "CimType": 1,
+              "Flags": "Property, NullValue",
+              "Qualifiers": [],
+              "ReferenceClassName": null
+            },
+            {
+              "Name": "RunOnlyIfNetworkAvailable",
+              "Value": null,
+              "CimType": 1,
+              "Flags": "Property, NullValue",
+              "Qualifiers": [],
+              "ReferenceClassName": null
+            },
+            {
+              "Name": "StartWhenAvailable",
+              "Value": null,
+              "CimType": 1,
+              "Flags": "Property, NullValue",
+              "Qualifiers": [],
+              "ReferenceClassName": null
+            },
+            {
+              "Name": "StopIfGoingOnBatteries",
+              "Value": null,
+              "CimType": 1,
+              "Flags": "Property, NullValue",
+              "Qualifiers": [],
+              "ReferenceClassName": null
+            },
+            {
+              "Name": "WakeToRun",
+              "Value": null,
+              "CimType": 1,
+              "Flags": "Property, NullValue",
+              "Qualifiers": [],
+              "ReferenceClassName": null
+            },
+            {
+              "Name": "DisallowStartOnRemoteAppSession",
+              "Value": null,
+              "CimType": 1,
+              "Flags": "Property, NullValue",
+              "Qualifiers": [],
+              "ReferenceClassName": null
+            },
+            {
+              "Name": "UseUnifiedSchedulingEngine",
+              "Value": null,
+              "CimType": 1,
+              "Flags": "Property, NullValue",
+              "Qualifiers": [],
+              "ReferenceClassName": null
+            },
+            {
+              "Name": "MaintenanceSettings",
+              "Value": null,
+              "CimType": 16,
+              "Flags": "Property, NullValue",
+              "Qualifiers": [
+                "EmbeddedInstance = \"MSFT_TaskMaintenanceSettings\""
+              ],
+              "ReferenceClassName": "MSFT_TaskMaintenanceSettings"
+            },
+            {
+              "Name": "volatile",
+              "Value": null,
+              "CimType": 1,
+              "Flags": "Property, NullValue",
+              "Qualifiers": [],
+              "ReferenceClassName": null
+            }
+          ],
+          "CimClassQualifiers": [],
+          "CimClassMethods": [],
+          "CimSystemProperties": {
+            "Namespace": "Root/Microsoft/Windows/TaskScheduler",
+            "ServerName": "WINDOWS-PC",
+            "ClassName": "MSFT_TaskSettings3",
+            "Path": null
+          }
+        },
+        "CimInstanceProperties": [
+          {
+            "Name": "AllowDemandStart",
+            "Value": true,
+            "CimType": 1,
+            "Flags": "Property, NotModified",
+            "IsValueModified": false
+          },
+          {
+            "Name": "AllowHardTerminate",
+            "Value": true,
+            "CimType": 1,
+            "Flags": "Property, NotModified",
+            "IsValueModified": false
+          },
+          {
+            "Name": "Compatibility",
+            "Value": 3,
+            "CimType": 7,
+            "Flags": "Property, ReadOnly, NotModified",
+            "IsValueModified": false
+          },
+          {
+            "Name": "DeleteExpiredTaskAfter",
+            "Value": null,
+            "CimType": 14,
+            "Flags": "Property, NotModified, NullValue",
+            "IsValueModified": false
+          },
+          {
+            "Name": "DisallowStartIfOnBatteries",
+            "Value": true,
+            "CimType": 1,
+            "Flags": "Property, NotModified",
+            "IsValueModified": false
+          },
+          {
+            "Name": "Enabled",
+            "Value": true,
+            "CimType": 1,
+            "Flags": "Property, NotModified",
+            "IsValueModified": false
+          },
+          {
+            "Name": "ExecutionTimeLimit",
+            "Value": "PT8H",
+            "CimType": 14,
+            "Flags": "Property, NotModified",
+            "IsValueModified": false
+          },
+          {
+            "Name": "Hidden",
+            "Value": false,
+            "CimType": 1,
+            "Flags": "Property, NotModified",
+            "IsValueModified": false
+          },
+          {
+            "Name": "IdleSettings",
+            "Value": {
+              "CimClass": {
+                "CimSuperClassName": null,
+                "CimSuperClass": null,
+                "CimClassProperties": "IdleDuration RestartOnIdle StopOnIdleEnd WaitTimeout",
+                "CimClassQualifiers": "",
+                "CimClassMethods": "",
+                "CimSystemProperties": "Microsoft.Management.Infrastructure.CimSystemProperties"
+              },
+              "CimInstanceProperties": [
+                "IdleDuration = \"PT10M\"",
+                "RestartOnIdle = False",
+                "StopOnIdleEnd = True",
+                "WaitTimeout = \"PT1H\""
+              ],
+              "CimSystemProperties": {
+                "Namespace": "Root/Microsoft/Windows/TaskScheduler",
+                "ServerName": "WINDOWS-PC",
+                "ClassName": "MSFT_TaskIdleSettings",
+                "Path": null
+              }
+            },
+            "CimType": 16,
+            "Flags": "Property, NotModified",
+            "IsValueModified": false
+          },
+          {
+            "Name": "MultipleInstances",
+            "Value": 2,
+            "CimType": 7,
+            "Flags": "Property, ReadOnly, NotModified",
+            "IsValueModified": false
+          },
+          {
+            "Name": "NetworkSettings",
+            "Value": {
+              "CimClass": {
+                "CimSuperClassName": null,
+                "CimSuperClass": null,
+                "CimClassProperties": "Id Name",
+                "CimClassQualifiers": "",
+                "CimClassMethods": "",
+                "CimSystemProperties": "Microsoft.Management.Infrastructure.CimSystemProperties"
+              },
+              "CimInstanceProperties": [
+                "Id",
+                "Name"
+              ],
+              "CimSystemProperties": {
+                "Namespace": "Root/Microsoft/Windows/TaskScheduler",
+                "ServerName": "WINDOWS-PC",
+                "ClassName": "MSFT_TaskNetworkSettings",
+                "Path": null
+              }
+            },
+            "CimType": 16,
+            "Flags": "Property, NotModified",
+            "IsValueModified": false
+          },
+          {
+            "Name": "Priority",
+            "Value": 4,
+            "CimType": 6,
+            "Flags": "Property, NotModified",
+            "IsValueModified": false
+          },
+          {
+            "Name": "RestartCount",
+            "Value": 0,
+            "CimType": 6,
+            "Flags": "Property, NotModified",
+            "IsValueModified": false
+          },
+          {
+            "Name": "RestartInterval",
+            "Value": null,
+            "CimType": 14,
+            "Flags": "Property, NotModified, NullValue",
+            "IsValueModified": false
+          },
+          {
+            "Name": "RunOnlyIfIdle",
+            "Value": false,
+            "CimType": 1,
+            "Flags": "Property, NotModified",
+            "IsValueModified": false
+          },
+          {
+            "Name": "RunOnlyIfNetworkAvailable",
+            "Value": false,
+            "CimType": 1,
+            "Flags": "Property, NotModified",
+            "IsValueModified": false
+          },
+          {
+            "Name": "StartWhenAvailable",
+            "Value": false,
+            "CimType": 1,
+            "Flags": "Property, NotModified",
+            "IsValueModified": false
+          },
+          {
+            "Name": "StopIfGoingOnBatteries",
+            "Value": true,
+            "CimType": 1,
+            "Flags": "Property, NotModified",
+            "IsValueModified": false
+          },
+          {
+            "Name": "WakeToRun",
+            "Value": false,
+            "CimType": 1,
+            "Flags": "Property, NotModified",
+            "IsValueModified": false
+          },
+          {
+            "Name": "DisallowStartOnRemoteAppSession",
+            "Value": false,
+            "CimType": 1,
+            "Flags": "Property, NotModified",
+            "IsValueModified": false
+          },
+          {
+            "Name": "UseUnifiedSchedulingEngine",
+            "Value": true,
+            "CimType": 1,
+            "Flags": "Property, NotModified",
+            "IsValueModified": false
+          },
+          {
+            "Name": "MaintenanceSettings",
+            "Value": null,
+            "CimType": 16,
+            "Flags": "Property, NotModified, NullValue",
+            "IsValueModified": false
+          },
+          {
+            "Name": "volatile",
+            "Value": false,
+            "CimType": 1,
+            "Flags": "Property, NotModified",
+            "IsValueModified": false
+          }
+        ],
+        "CimSystemProperties": {
+          "Namespace": "Root/Microsoft/Windows/TaskScheduler",
+          "ServerName": "WINDOWS-PC",
+          "ClassName": "MSFT_TaskSettings3",
+          "Path": null
+        }
+      },
+      "Source": null,
+      "TaskName": "TravelerPersistentDesktopV1",
+      "TaskPath": "\\",
+      "Triggers": null,
+      "URI": "\\TravelerPersistentDesktopV1",
+      "Version": null,
+      "PSComputerName": null
+    },
+    "info": {
+      "CimClass": {
+        "CimSuperClassName": null,
+        "CimSuperClass": null,
+        "CimClassProperties": [
+          {
+            "Name": "LastRunTime",
+            "Value": null,
+            "CimType": 13,
+            "Flags": "Property, ReadOnly, NullValue",
+            "Qualifiers": [
+              {
+                "Name": "read",
+                "Value": true,
+                "CimType": 1,
+                "Flags": "EnableOverride, ToSubclass"
+              }
+            ],
+            "ReferenceClassName": null
+          },
+          {
+            "Name": "LastTaskResult",
+            "Value": null,
+            "CimType": 6,
+            "Flags": "Property, ReadOnly, NullValue",
+            "Qualifiers": [
+              {
+                "Name": "read",
+                "Value": true,
+                "CimType": 1,
+                "Flags": "EnableOverride, ToSubclass"
+              }
+            ],
+            "ReferenceClassName": null
+          },
+          {
+            "Name": "NextRunTime",
+            "Value": null,
+            "CimType": 13,
+            "Flags": "Property, ReadOnly, NullValue",
+            "Qualifiers": [
+              {
+                "Name": "read",
+                "Value": true,
+                "CimType": 1,
+                "Flags": "EnableOverride, ToSubclass"
+              }
+            ],
+            "ReferenceClassName": null
+          },
+          {
+            "Name": "NumberOfMissedRuns",
+            "Value": null,
+            "CimType": 6,
+            "Flags": "Property, ReadOnly, NullValue",
+            "Qualifiers": [
+              {
+                "Name": "read",
+                "Value": true,
+                "CimType": 1,
+                "Flags": "EnableOverride, ToSubclass"
+              }
+            ],
+            "ReferenceClassName": null
+          },
+          {
+            "Name": "TaskName",
+            "Value": null,
+            "CimType": 14,
+            "Flags": "Property, Key, NullValue",
+            "Qualifiers": [
+              {
+                "Name": "key",
+                "Value": true,
+                "CimType": 1,
+                "Flags": "DisableOverride, ToSubclass"
+              }
+            ],
+            "ReferenceClassName": null
+          },
+          {
+            "Name": "TaskPath",
+            "Value": null,
+            "CimType": 14,
+            "Flags": "Property, Key, NullValue",
+            "Qualifiers": [
+              {
+                "Name": "key",
+                "Value": true,
+                "CimType": 1,
+                "Flags": "DisableOverride, ToSubclass"
+              }
+            ],
+            "ReferenceClassName": null
+          }
+        ],
+        "CimClassQualifiers": [],
+        "CimClassMethods": [],
+        "CimSystemProperties": {
+          "Namespace": "Root/Microsoft/Windows/TaskScheduler",
+          "ServerName": "WINDOWS-PC",
+          "ClassName": "MSFT_TaskDynamicInfo",
+          "Path": null
+        }
+      },
+      "CimInstanceProperties": [
+        {
+          "Name": "LastRunTime",
+          "Value": "/Date(1791564937000)/",
+          "CimType": 13,
+          "Flags": "Property, ReadOnly, NotModified",
+          "IsValueModified": false
+        },
+        {
+          "Name": "LastTaskResult",
+          "Value": 1073807364,
+          "CimType": 6,
+          "Flags": "Property, ReadOnly, NotModified",
+          "IsValueModified": false
+        },
+        {
+          "Name": "NextRunTime",
+          "Value": null,
+          "CimType": 13,
+          "Flags": "Property, ReadOnly, NotModified, NullValue",
+          "IsValueModified": false
+        },
+        {
+          "Name": "NumberOfMissedRuns",
+          "Value": 0,
+          "CimType": 6,
+          "Flags": "Property, ReadOnly, NotModified",
+          "IsValueModified": false
+        },
+        {
+          "Name": "TaskName",
+          "Value": "TravelerPersistentDesktopV1",
+          "CimType": 14,
+          "Flags": "Property, Key, NotModified",
+          "IsValueModified": false
+        },
+        {
+          "Name": "TaskPath",
+          "Value": null,
+          "CimType": 14,
+          "Flags": "Property, Key, NotModified, NullValue",
+          "IsValueModified": false
+        }
+      ],
+      "CimSystemProperties": {
+        "Namespace": "Root/Microsoft/Windows/TaskScheduler",
+        "ServerName": "WINDOWS-PC",
+        "ClassName": "MSFT_TaskDynamicInfo",
+        "Path": null
+      },
+      "LastRunTime": "/Date(1791564937000)/",
+      "LastTaskResult": 1073807364,
+      "NextRunTime": null,
+      "NumberOfMissedRuns": 0,
+      "TaskName": "TravelerPersistentDesktopV1",
+      "TaskPath": null,
+      "PSComputerName": null
+    },
+    "editors": [],
+    "wcc": []
+  },
+  "stderr": "#< CLIXML\r\n<Objs Version=\"1.1.0.1\" xmlns=\"http://schemas.microsoft.com/powershell/2004/04\"><Obj S=\"progress\" RefId=\"0\"><TN RefId=\"0\"><T>System.Management.Automation.PSCustomObject</T><T>System.Object</T></TN><MS><I64 N=\"SourceId\">1</I64><PR N=\"Record\"><AV>Preparing modules for first use.</AV><AI>0</AI><Nil /><PI>-1</PI><PC>-1</PC><T>Completed</T><SR>-1</SR><SD> </SD></PR></MS></Obj><Obj S=\"progress\" RefId=\"1\"><TNRef RefId=\"0\" /><MS><I64 N=\"SourceId\">2</I64><PR N=\"Record\"><AV>Get-ScheduledTask -TaskName 'TravelerPersistentDesktopV1';$i=Get-ScheduledTaskInfo -TaskName 'TravelerPersistentDesktopV1';[pscustomobject]@{task=$t;info=$i;editors=@(Get-Process editor -ErrorAction SilentlyContinue | Select-Object Id,StartTime);wcc=@(Get-Process wcc_lite -ErrorAction SilentlyContinue | Select-Object Id,StartTime)}|ConvertTo-Json -Depth 6 -Compress</AV><AI>224788023</AI><Nil /><PI>-1</PI><PC>100</PC><T>Completed</T><SR>0</SR><SD>1/1 completed</SD></PR></MS></Obj><Obj S=\"progress\" RefId=\"2\"><TNRef RefId=\"0\" /><MS><I64 N=\"SourceId\">3</I64><PR N=\"Record\"><AV>Get-ScheduledTaskInfo -TaskName 'TravelerPersistentDesktopV1';[pscustomobject]@{task=$t;info=$i;editors=@(Get-Process editor -ErrorAction SilentlyContinue | Select-Object Id,StartTime);wcc=@(Get-Process wcc_lite -ErrorAction SilentlyContinue | Select-Object Id,StartTime)}|ConvertTo-Json -Depth 6 -Compress</AV><AI>1421584770</AI><Nil /><PI>-1</PI><PC>100</PC><T>Completed</T><SR>0</SR><SD>1/1 completed</SD></PR></MS></Obj><Obj S=\"progress\" RefId=\"3\"><TNRef RefId=\"0\" /><MS><I64 N=\"SourceId\">1</I64><PR N=\"Record\"><AV>Preparing modules for first use.</AV><AI>0</AI><Nil /><PI>-1</PI><PC>-1</PC><T>Completed</T><SR>-1</SR><SD> </SD></PR></MS></Obj><Obj S=\"progress\" RefId=\"4\"><TNRef RefId=\"0\" /><MS><I64 N=\"SourceId\">1</I64><PR N=\"Record\"><AV>Preparing modules for first use.</AV><AI>0</AI><Nil /><PI>-1</PI><PC>-1</PC><T>Completed</T><SR>-1</SR><SD> </SD></PR></MS></Obj></Objs>",
+  "worker.ps1SHA256": "9639e72d70c03b1a06898b0543f6b5e99dc5739453a47c330a1d400f3e2ddb13"
+}

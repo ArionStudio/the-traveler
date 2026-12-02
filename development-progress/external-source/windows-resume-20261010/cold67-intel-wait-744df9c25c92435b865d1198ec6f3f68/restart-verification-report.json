@@ -1,0 +1,96 @@
+{
+  "schemaVersion": 1,
+  "completedAtUtc": "2026-10-11T01:43:05.765927Z",
+  "scope": "Fresh-process reload of the isolated created save",
+  "result": "passed",
+  "attempt": "cold67-intel-wait-744df9c25c92435b865d1198ec6f3f68",
+  "createdSave": {
+    "bytes": 848166,
+    "mtimeTicks": 639272383341930170,
+    "name": "ManualSave_11eed1_7ea4a400_40c371a.sav",
+    "sha256": "e76e0465e2ffad79a49dbdfd710fb172047506cd4d8b458cd18e33ab65e5b360"
+  },
+  "session": {
+    "pid": 21400,
+    "startedUtc": "2026-10-11T01:23:18.1884851Z",
+    "project": "C:/WitcherMod/verification/desktop-runner-v1/project/traveler_automation/traveler_automation.w3edit",
+    "fixture": "C:/WitcherMod/verification/desktop-runner-v1/baseline/gamesaves/AutoSave_11eed1_7ea49800_4ee2eca.sav",
+    "state": "closed",
+    "isolatedOperationId": "568ae3db125749a98cd6387147e5eaf9",
+    "isolatedExecutable": "C:/WitcherMod/verification/desktop-runner-v1/runtime/568ae3db125749a98cd6387147e5eaf9/bin/x64_RedKit/editor.exe",
+    "isolatedExecutableSHA256": "422cebbcefde36375908cdd78d097a4672ef26f28494b2f1dc09b66b7a72aa46",
+    "isolatedManifestSHA256": "0ecca3619fb591aaf1fdb333529c2ec0ded33bff46aa61fa52694508a9b05829",
+    "isolatedProofSHA256": "b387d37181f86cf075bae3679f6571a838f9a2156731c1738402f3a3b954d4cb",
+    "isolatedSaveRoot": "C:/Users/user/Documents/TheTraveler-Verification-568ae3db125749a98cd6387147e5eaf9/gamesaves",
+    "isolatedSaveTrialAuthorized": false,
+    "isolatedRequireProtectionHeld": true,
+    "isolatedRelaunchAttemptId": "744df9c25c92435b865d1198ec6f3f68",
+    "isolatedRelaunchSpecSHA256": "218617b141e592f9b22995f0d8d7c590e595144e42e9840711191abe9979d0c0",
+    "notAfterUtc": "2026-10-11T02:49:50Z",
+    "createdSaveLoadSHA256": "3fea0cbacdf8736f7deb8529edf7387afaada97c16bcf34921de8ba1f89d1351",
+    "startupFocusAttempted": true,
+    "beforeFixtureLoadRequired": true,
+    "resumeFocusAttempted": true,
+    "viewportActivationAttempted": true,
+    "gameCloseFocusAttempted": true
+  },
+  "savedContentComparison": {
+    "schemaVersion": 1,
+    "savedContentEqual": true,
+    "changedFields": [],
+    "orderedStopsEqual": true,
+    "beforeLoadSerial": 1,
+    "afterLoadSerial": 1,
+    "beforeRawLogSHA256": "f7f781792ca38a7ee79f3431b416742c78614068e461775405d7fb63bc644e87",
+    "afterRawLogSHA256": "1660743f3b06a344a47080e18cb58b8c56c036f096484d84334fbec2df9a3141",
+    "diskDurabilityVerified": false,
+    "scope": "read-only memory snapshots; save provenance and disk durability are separate"
+  },
+  "preferenceCount": 12,
+  "savedObjectiveList": {
+    "count": 1,
+    "objective": "Visit Triss in her house",
+    "quest": "Pyres of Novigrad",
+    "backendAndVisibleUIVerified": true
+  },
+  "normalClose": {
+    "state": "closed",
+    "cleanCloseVerified": true,
+    "smokeVerified": false
+  },
+  "editorProcessesAfterClose": [],
+  "saveIntegrity": {
+    "personalFiles": 89,
+    "personalUnchanged": true,
+    "verificationFiles": 10,
+    "verificationUnchanged": true,
+    "comparison": "filename, byte length, SHA-256; exact membership"
+  },
+  "repairs": {
+    "nativeLaunchIdentityWait": "v13, same PID/start/handle, maximum 3000 ms",
+    "pinnedWorkerReader": "v14, read bound 105487 bytes plus overflow sentinel"
+  },
+  "limitations": [
+    "One isolated save fixture; not all persistence scenarios",
+    "Read-only snapshot comparator does not itself establish disk durability; native fresh-process save loading and provenance are separate evidence",
+    "Empty run/branch/title/note, empty deferrals and planned choices in this fixture",
+    "Rendering retained the prior Intel process argument; newly installed NVIDIA driver rendering was not tested",
+    "Full accepted mod feature set remains open"
+  ],
+  "evidence": {
+    "before": "/mnt/data/user/agent-state/the-traveler/windows-resume-20261010/cold66-intel-dda120d6187a44049089c4e3dc9c2815/lifecycle/checkpoint-snapshot-660102.snapshot.json",
+    "after": "/mnt/data/user/agent-state/the-traveler/windows-resume-20261010/cold67-intel-wait-744df9c25c92435b865d1198ec6f3f68/lifecycle/checkpoint-snapshot-671101.snapshot.json",
+    "visiblePlanner": "/mnt/data/user/agent-state/the-traveler/windows-resume-20261010/cold67-intel-wait-744df9c25c92435b865d1198ec6f3f68/lifecycle/2180bf5977574b169595e3f2b49917d8.png",
+    "integrity": "/mnt/data/user/agent-state/the-traveler/windows-resume-20261010/cold67-intel-wait-744df9c25c92435b865d1198ec6f3f68/save-integrity.json",
+    "close": "/mnt/data/user/agent-state/the-traveler/windows-resume-20261010/cold67-intel-wait-744df9c25c92435b865d1198ec6f3f68/normal-close.json"
+  },
+  "createdSaveProvenance": {
+    "kind": "observed_created_save",
+    "source": "/mnt/data/user/agent-state/the-traveler/windows-resume-20261010/cold66-intel-dda120d6187a44049089c4e3dc9c2815/observed-save660101/selection.json"
+  },
+  "persistenceVerification": {
+    "freshProcessReloadVerified": true,
+    "savedSettingsAndOrderedListRestored": true,
+    "scope": "Native restart and load of this exact isolated created save; not power-loss durability or other fixtures"
+  }
+}

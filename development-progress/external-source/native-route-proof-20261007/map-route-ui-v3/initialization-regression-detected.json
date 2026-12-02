@@ -1,0 +1,6 @@
+{
+  "mutation": "Remove explicit-request owned projection configuration",
+  "exitCode": 1,
+  "actualComposedInitializationRegressionDetected": true,
+  "liveSourceChanged": false
+}

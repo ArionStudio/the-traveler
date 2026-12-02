@@ -1,0 +1,16 @@
+{
+  "privateNativeSource": "/tmp/witcher-audit/planner-details-v11/abc-review-v11/scripts/red/game/witcher3/menus/worldmap/HubMap.pcode",
+  "sha256": "02d428cd0fe005f7ae45ef963b64e55a0b1b8736929d33898e59bb10144fed33",
+  "ownedProjectionMatchesNative": true,
+  "nativeReferences": {
+    "WorldXToMapX": 8059,
+    "WorldYToMapY": 8103,
+    "GetScale": 6073,
+    "pinContainerTranslation": 6633
+  },
+  "details": "Native pins use x*(2*textureSize/mapSize), -y*(2*textureSize/mapSize), scaled by zoom; pin-container translation derives map-container x/y times zoom. Owned projection uses actual container localToGlobal then ownedRoot globalToLocal.",
+  "nativeRuntimeProjectionVerified": false,
+  "nativeHierarchyGuardVerified": false,
+  "nativeMaskBoundsVerified": false,
+  "nativeVisualOutputVerified": false
+}

@@ -1,0 +1,1 @@
+param([string]$Name,[string]$Arguments,[int]$TimeoutMs);[pscustomobject]@{Name=$Name;Arguments=$Arguments;TimeoutMs=$TimeoutMs}

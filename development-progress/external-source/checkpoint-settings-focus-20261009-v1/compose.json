@@ -1,0 +1,16 @@
+{
+  "changedMethods": [
+    "rsClose",
+    "rsDraw",
+    "rsBack",
+    "rsActivate",
+    "rsRowClick",
+    "rsNavigate",
+    "rsHandleInput"
+  ],
+  "addedFields": [
+    "rsApplyFocused"
+  ],
+  "checkpointIntegrationPreserved": true,
+  "sourceSHA256": "eaa880a486ab42720ea590f809928bb4a447cb7509a71224a8dcf1a71f4a75ef"
+}

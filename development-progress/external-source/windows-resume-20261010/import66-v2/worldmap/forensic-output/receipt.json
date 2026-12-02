@@ -1,0 +1,23 @@
+{
+  "reason": "timed-out import forensic copy only; not deployment evidence",
+  "files": [
+    {
+      "remote": "C:/WitcherMod/verification/native-map-slice-v1/manual-candidates/import-traveler-combined66-v2-worldmap-20261010-e56768365ffd4d1d81cd2de20f521c07/outputs/panel_worldmap.redswf",
+      "local": "/mnt/data/user/agent-state/the-traveler/windows-resume-20261010/import66-v2/worldmap/forensic-output/panel_worldmap.redswf",
+      "bytes": 9150515,
+      "sha256": "1122c1a55b90a6d1a9449f952faa0cdfb5b4f613044c0b1bbd09cc6c94c6a8cb"
+    },
+    {
+      "remote": "C:/WitcherMod/verification/g0-isolated/tool-temp/gfximport{B5200E2D-463F6741-256A6CBA-B77EDC14}/panel_worldmap/panel_worldmap.gfx",
+      "local": "/mnt/data/user/agent-state/the-traveler/windows-resume-20261010/import66-v2/worldmap/forensic-output/panel_worldmap.gfx",
+      "bytes": 698736,
+      "sha256": "41509f630d04202af448699c7a0c70a9d1e41f3f8356bd1fb12fa6d34d58ee2a"
+    },
+    {
+      "remote": "C:/WitcherMod/verification/g0-isolated/tool-temp/gfximport{B5200E2D-463F6741-256A6CBA-B77EDC14}/panel_worldmap/panel_worldmap.lst",
+      "local": "/mnt/data/user/agent-state/the-traveler/windows-resume-20261010/import66-v2/worldmap/forensic-output/panel_worldmap.lst",
+      "bytes": 726,
+      "sha256": "36a272ca5c78bee8d3aa771ff663dd75d3deb5128f055251d4420b5499646ddc"
+    }
+  ]
+}

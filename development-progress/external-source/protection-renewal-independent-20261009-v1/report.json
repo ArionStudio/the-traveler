@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "reviewedAtUtc": "2026-10-09T13:49:03.146767+00:00",
+  "scope": "Linux-only independent review of evidence-bound byte-cursor repair and explicit protected Status renewal",
+  "decision": "approved_bounded_source_scope",
+  "concreteBlockers": [],
+  "candidate": "/tmp/witcher-audit/protection-renewal-20261009-v1",
+  "candidateManifestSHA256": "5a94aa33364e0c1f869c38b8a3019777df7858d10c5553d2169721f1559574a9",
+  "pins": [
+    {
+      "path": "console_state.py",
+      "bytes": 5810,
+      "sha256": "9563cb939c46c538192f63af553ae59edd00ea9ab86740fc7c9e49e89caa927c"
+    },
+    {
+      "path": "isolated_persistence.py",
+      "bytes": 63401,
+      "sha256": "537b2bc610f643f42f6a77aa0c65cace38afdec515671c1f99f5b3926a762311"
+    },
+    {
+      "path": "lifecycle.py",
+      "bytes": 41569,
+      "sha256": "1301203d534efe36b7b84a7403bfc22a685938ea32925deb8b646b8b95160e82"
+    },
+    {
+      "path": "persistence_cursor_repair.py",
+      "bytes": 9213,
+      "sha256": "a3f6a2cbd1d1684cb94477ac90e98b91bc632dd3f84459eabcb624bcf60db35e"
+    },
+    {
+      "path": "procedure.txt",
+      "bytes": 2507,
+      "sha256": "28f66ec8d50ded0f56afd9284f9b551544026fe7e869c200caf2f2c49a372c51"
+    },
+    {
+      "path": "report.json",
+      "bytes": 1228,
+      "sha256": "85cbe3901091a6afa48ae3db762671dfdb3896b7646657005bd62c85b8802376"
+    },
+    {
+      "path": "test_console_state.py",
+      "bytes": 6885,
+      "sha256": "faacf498b1149c987204f37cacc19580a298692a859227f193868b5dffbd5924"
+    },
+    {
+      "path": "test_lifecycle.py",
+      "bytes": 49919,
+      "sha256": "dea20b75ae768af1a8a531149a6cba40a77b3a8c2431871db083f4c8b5cf9908"
+    },
+    {
+      "path": "test_persistence_cursor_repair.py",
+      "bytes": 4801,
+      "sha256": "84c6e21f72db074af9511d7d976e876898147b9d806ae5d28275200579e08849"
+    },
+    {
+      "path": "test_persistence_renewal.py",
+      "bytes": 6629,
+      "sha256": "d291840e32081349deed34bc342b3a77d6d2a1000df1ad4a7bca094ae829527a"
+    },
+    {
+      "path": "test_smoke.py",
+      "bytes": 20185,
+      "sha256": "b2369d331ead41e2ef5be82b8e47825bb8301f5827c3278be2917066979d82a5"
+    }
+  ],
+  "independentTests": {
+    "newRenewalCases": 8,
+    "newCursorRepairCases": 6,
+    "renewalSuiteIncludingImportedBaseCases": 25,
+    "repairSuiteIncludingImportedRenewalCases": 14,
+    "allPassed": true
+  },
+  "reviewedGuards": [
+    "unique actual accepted receipt newline-byte offsets; no invented cursor",
+    "fresh raw-log prefix and personal/owned inventories",
+    "exact original state/health/reservation bytes; final CAS and preserved archive",
+    "existing live log retained; no lifecycle reload",
+    "Status-only renewal; original Begin and Arm retained",
+    "phase/pause/lock continuity and owned post-Save lock replacement",
+    "unchanged proof age and current desktop lease; unknown cannot replay"
+  ],
+  "procedure": "/tmp/witcher-audit/protection-renewal-20261009-v1/procedure.txt",
+  "nativeRepairVerified": false,
+  "nativeRenewalVerified": false,
+  "nativeSaveLoadVerified": false,
+  "windowsActionsPerformed": false
+}

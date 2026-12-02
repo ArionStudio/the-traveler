@@ -1,0 +1,16 @@
+{
+  "device": "desktop-clarke",
+  "kind": "knowledge",
+  "subject": "redkit-windows:journal-browser-and-input-reopen",
+  "text": "Native verification clone on 2026-10-08: full opaque native script tags must preserve spaces/apostrophes; native Ciri quest tag length72 previously rejected by our ASCII validator. Corrected collector returns6quests8revealedobjectives. New browser shows all8/native prose; focusing Cabaret preserves Envoys tracked banner. Map route scan8points14.024821m visibly renders, ground_verified=false. Console requires typekeys, Unicode text action was ignored. Cycle09 M180ms initialized then immediately closed map; new explicit60ms trial stayed visible, not yet causal/repetition proof. Gate must reject OnClosingMenu after init; initialization alone is not visible readiness. Normal end/close cycles08/09 and71 unchanged saves verified.",
+  "value": {
+    "evidence": "/mnt/data/user/agent-state/the-traveler/windows-resume-20261008",
+    "fullMapReopenVisualCycle": "08",
+    "saveBaselineFiles": 71,
+    "routeGroundVerified": false,
+    "workerSourceSHA256": "1d92ebedf6cfe1009e1bde2793ba7722868fbcc27d816afc3419d8d3b3f4b0ce"
+  },
+  "source": "Native screenshots, ordered logs, normal process exits and SHA256 comparisons",
+  "tool": "redkit-desktop-runner",
+  "ttl": 604800
+}

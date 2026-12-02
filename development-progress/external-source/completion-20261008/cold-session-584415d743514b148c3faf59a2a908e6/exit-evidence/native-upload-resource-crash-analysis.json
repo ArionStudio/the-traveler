@@ -1,0 +1,194 @@
+{
+  "schemaVersion": 1,
+  "scope": "Local read-only analysis of two captured native crashes and exact executable ranges. No Windows operations or executable patching.",
+  "executable": {
+    "sha256": "422cebbcefde36375908cdd78d097a4672ef26f28494b2f1dc09b66b7a72aa46",
+    "bytes": 198202320,
+    "fullExecutableDownloaded": false
+  },
+  "rangeInputs": [
+    {
+      "path": "/mnt/data/user/agent-state/the-traveler/completion-20261008/copied-editor.fault-code.bin",
+      "bytes": 32768,
+      "sha256": "df1dd32d1b04545d27d2fe655d1672d724bdc11b71dfa9eb83592ba3ac1796d5"
+    },
+    {
+      "path": "/mnt/data/user/agent-state/the-traveler/completion-20261008/copied-editor.fault-code.json",
+      "bytes": 171,
+      "sha256": "b7f6ee5b921ec68dc89ba0bb142009a4ceb37ad953048e584c7f470db9953595"
+    },
+    {
+      "path": "/mnt/data/user/agent-state/the-traveler/completion-20261008/copied-editor.guid-7bc44c0.bin",
+      "bytes": 32,
+      "sha256": "df59a5ec0462929f0d173a550ffbf1dd7c5f446df5f6dd1c187fb5fead54cc5f"
+    },
+    {
+      "path": "/mnt/data/user/agent-state/the-traveler/completion-20261008/copied-editor.helper-4188800.bin",
+      "bytes": 4096,
+      "sha256": "0738bb00d35768a41a9dc82b34c9d12e0f4cb47d366b443ff60035757b0a4438"
+    },
+    {
+      "path": "/mnt/data/user/agent-state/the-traveler/completion-20261008/copied-editor.hresult-4140600.bin",
+      "bytes": 2048,
+      "sha256": "df75053e3704b68745e9a8ee6660685371cc15b12d1c6a09f9cec3e2222a95e5"
+    },
+    {
+      "path": "/mnt/data/user/agent-state/the-traveler/completion-20261008/copied-editor.pe-header.bin",
+      "bytes": 16384,
+      "sha256": "32eac9fbc38c6899224bdf190a433965c7adb2c42886b85c2b971aa7da76b6d8"
+    },
+    {
+      "path": "/mnt/data/user/agent-state/the-traveler/completion-20261008/copied-editor.rdata-6b17700.bin",
+      "bytes": 1024,
+      "sha256": "b97d0bd92b192ed109adccce5f2a4fe09425c5d9d2b3c73fec64c1ecce3ef1cb"
+    },
+    {
+      "path": "/mnt/data/user/agent-state/the-traveler/completion-20261008/copied-editor.rdata-7bd3000.bin",
+      "bytes": 768,
+      "sha256": "9d9ae1338adc33163e1ee822db60a20570b6106f68c290e9e7e57561b94f535e"
+    },
+    {
+      "path": "/mnt/data/user/agent-state/the-traveler/completion-20261008/copied-editor.rdata-7bda700.bin",
+      "bytes": 768,
+      "sha256": "83fca4b5db0ede3f121b209aaabda11c10c245a3ca4566130f34874cda0c1539"
+    },
+    {
+      "path": "/mnt/data/user/agent-state/the-traveler/completion-20261008/copied-editor.rdata-8d91f00.bin",
+      "bytes": 4096,
+      "sha256": "666ccf6e183e8f79c34248f958a76e894edc20ff6f4b8e7b4aab8e08fd2eb6a8"
+    },
+    {
+      "path": "/mnt/data/user/agent-state/the-traveler/completion-20261008/copied-editor.resource-40d6000.bin",
+      "bytes": 4096,
+      "sha256": "8d8c62cd24dea39f419955950770dc3a50e3fedc23249f0b4ec107cdfd9122fe"
+    }
+  ],
+  "crashes": [
+    {
+      "pid": 28236,
+      "dump": "/mnt/data/user/agent-state/the-traveler/completion-20261008/cold-session-584415d743514b148c3faf59a2a908e6/exit-evidence/editor.exe.28236.dmp",
+      "dumpSHA256": "eeaa4c28a77794bc1f9587a4b0fb7d3c583e25399674bcbd556f54602e9ebdda",
+      "exception": {
+        "threadId": 28124,
+        "code": "0xc0000005",
+        "flags": "0x0",
+        "address": "0x7ff6ee2831cd",
+        "parameters": [
+          "0x0",
+          "0x0"
+        ],
+        "contextFlags": "0x10005f",
+        "module": {
+          "name": "C:\\WitcherMod\\verification\\desktop-runner-v1\\runtime\\568ae3db125749a98cd6387147e5eaf9\\bin\\x64_RedKit\\editor.exe",
+          "rva": "0x41831cd",
+          "base": "0x7ff6ea100000"
+        },
+        "registers": {
+          "RAX": "0x0",
+          "RCX": "0x0",
+          "RDX": "0x0",
+          "RBX": "0x0",
+          "RSP": "0x53a191f9f0",
+          "RBP": "0x0",
+          "RSI": "0x0",
+          "RDI": "0x0",
+          "R8": "0x53a191eb50",
+          "R9": "0x53a191eb30",
+          "R10": "0x1",
+          "R11": "0x53a191e180",
+          "R12": "0x0",
+          "R13": "0x0",
+          "R14": "0x0",
+          "R15": "0x0",
+          "RIP": "0x7ffaeaaccaec"
+        }
+      }
+    },
+    {
+      "pid": 2404,
+      "dump": "/mnt/data/user/agent-state/the-traveler/completion-20261008/cold-session-c8ed05a0325c43e6b00f7fe4aefdaac0/exit-evidence/editor.exe.2404.dmp",
+      "dumpSHA256": "cae113fc2b42ed5b4f5e0964ea7c0fdba3141bfea447f9dc7df93ed0f1f4ce28",
+      "exception": {
+        "threadId": 26144,
+        "code": "0xc0000005",
+        "flags": "0x0",
+        "address": "0x7ff6ee2831cd",
+        "parameters": [
+          "0x0",
+          "0x0"
+        ],
+        "contextFlags": "0x10005f",
+        "module": {
+          "name": "C:\\WitcherMod\\verification\\desktop-runner-v1\\runtime\\568ae3db125749a98cd6387147e5eaf9\\bin\\x64_RedKit\\editor.exe",
+          "rva": "0x41831cd",
+          "base": "0x7ff6ea100000"
+        },
+        "registers": {
+          "RAX": "0x0",
+          "RCX": "0x0",
+          "RDX": "0x0",
+          "RBX": "0x0",
+          "RSP": "0xa492a7fbe0",
+          "RBP": "0x0",
+          "RSI": "0x0",
+          "RDI": "0x0",
+          "R8": "0xa492a7ed40",
+          "R9": "0xa492a7ed20",
+          "R10": "0x1",
+          "R11": "0xa492a7e370",
+          "R12": "0x0",
+          "R13": "0x0",
+          "R14": "0x0",
+          "R15": "0x0",
+          "RIP": "0x7ffaeaaccaec"
+        }
+      }
+    }
+  ],
+  "verifiedFindings": {
+    "sameExceptionCode": "0xc0000005",
+    "sameFaultRVA": "0x41831cd",
+    "access": "read",
+    "accessAddress": "0x0",
+    "instruction": "mov rax, qword ptr [rbx]",
+    "instructionBytes": "48 8b 03",
+    "capturedDumpCodeEqualsExactExecutableRange": true,
+    "effectiveRBXAtFaultDeduced": "0x0",
+    "functionStartRVA": "0x4182fc0",
+    "owningSourceLiteral": "E:\\Main.Lava\\dev\\src\\common\\gpuApi\\DX12\\gpuApiDX12CopyQueueMemory.cpp",
+    "sourceLineNearAllocation": 143,
+    "sourceLineLaterMappingError": 166,
+    "allocatorCallRVA": "0x4188d80",
+    "resourceFactoryRVA": "0x40d6300",
+    "resourceFactorySourceLiteral": "E:\\Main.Lava\\dev\\src\\common\\gpuApi\\DX12\\gpuApiDX12Alloc.cpp",
+    "placedResourceAssertionLine": 469,
+    "interfaceGUID": "696442be-a72e-4059-bc79-5b5c98040fad",
+    "resourceInterface": "ID3D12Resource",
+    "calls": {
+      "0x40": "ID3D12Resource::Map",
+      "0x48": "ID3D12Resource::Unmap",
+      "0x70": "ID3D12Resource::GetHeapProperties",
+      "0xe8": "ID3D12Device::CreatePlacedResource"
+    },
+    "uploadSizeAlignmentBytes": 65536,
+    "enclosingMaximumUploadBytes": 268435456,
+    "faultBeforeMapCall": true,
+    "allocationOutPointerInitializedNullAndUsedWithoutNullCheck": true
+  },
+  "supportedNullReturnPaths": [
+    "Allocator cannot reserve a region and emits OOM request-size/max-size assertion.",
+    "Zero resource size.",
+    "Missing allocation heap or insufficient available heap size.",
+    "CreatePlacedResource returns failing HRESULT and resource remains NULL."
+  ],
+  "unresolved": [
+    "No original fault-frame CONTEXT recovered. Exception-stream context RIP is ntdll+0xacaec in both dumps, not the fault RIP.",
+    "Original allocation size, allocator capacity, heap descriptor and HRESULT were not captured.",
+    "Raw stack module pointers are not unwound caller frames.",
+    "The specific failed allocator/resource-creation branch cannot be selected from this evidence.",
+    "A nearby shader compile log is not causal proof.",
+    "RT-off runtime was NOT established: parent reports the owned settings file reverted to the original configuration before exit."
+  ],
+  "primaryInterfaceReference": "https://raw.githubusercontent.com/microsoft/DirectX-Headers/main/include/directx/d3d12.h",
+  "nextExperiment": "Apply and read back the exact known-working rendering configuration within the owned profile; verify native applied values before loading. Preserve private Root/Base/Save/settings identity and personal-save integrity. A successful load would support configuration causality; do not claim OOM solely from these settings."
+}

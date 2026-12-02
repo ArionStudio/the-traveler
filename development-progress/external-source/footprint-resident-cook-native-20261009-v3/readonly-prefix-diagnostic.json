@@ -1,0 +1,49 @@
+{
+    "schemaVersion":  1,
+    "kind":  "read_only_actual_cook_prefix",
+    "scriptSHA256":  "7c4868d59960eba738eca048f0321ee14ecf19d6b6832bd7c167b1e28a5c3ad0",
+    "checks":  [
+                   {
+                       "path":  "C:/WitcherMod/verification/footprint-resident-cook-edbfaf33a1924faaaa5296a8eae14e5b",
+                       "noReparsePassed":  true
+                   },
+                   {
+                       "path":  "C:/WitcherMod/verification/footprint-resident-cook-edbfaf33a1924faaaa5296a8eae14e5b/run-tool.ps1",
+                       "noReparsePassed":  true,
+                       "sha256":  "ec5c559564c206419616ef5a04639d85af2abce9ad772cb6a60f6ea4449584fa"
+                   },
+                   {
+                       "path":  "C:/WitcherMod/verification/footprint-resident-cook-edbfaf33a1924faaaa5296a8eae14e5b/resource-hashes.json",
+                       "noReparsePassed":  true,
+                       "sha256":  "56caa204ccb7649ee7450f066217ba55a7e721ed4525ceb2e84af8b65af3ab7c"
+                   },
+                   {
+                       "path":  "C:/WitcherMod/verification/g0-isolated/toolkit/bin/x64_RedKit/wcc_lite.exe",
+                       "noReparsePassed":  true,
+                       "sha256":  "37ac28519adc8bc234653fcf973ba76935096aea50003b0f3a03af4007788f7d"
+                   },
+                   {
+                       "path":  "C:/WitcherMod/verification/footprint-resident-cook-edbfaf33a1924faaaa5296a8eae14e5b/workspace/environment/textures_tileable/decals/human/human_footprint_shoe_left_mud.xbm",
+                       "noReparsePassed":  true,
+                       "sha256":  "4d846d77a7589147629b582733206f9603a6bb780074b6b1bbd3e0e6c7948f11"
+                   },
+                   {
+                       "path":  "C:/WitcherMod/verification/footprint-resident-cook-edbfaf33a1924faaaa5296a8eae14e5b/workspace/environment/textures_tileable/decals/human/human_footprint_shoe_right_mud.xbm",
+                       "noReparsePassed":  true,
+                       "sha256":  "5c89cfe1a41bb7fff192c0b6872e447d1dd0b0132019ca4458ee1f7c96ea311c"
+                   }
+               ],
+    "directoryExpression":  "@($root+\u0027/logs\u0027,$root+\u0027/outputs\u0027,$root+\u0027/tool-temp\u0027)",
+    "directoryExpressionCount":  1,
+    "directoryChecks":  [
+                            {
+                                "path":  "C:/WitcherMod/verification/footprint-resident-cook-edbfaf33a1924faaaa5296a8eae14e5b/logs C:/WitcherMod/verification/footprint-resident-cook-edbfaf33a1924faaaa5296a8eae14e5b/outputs C:/WitcherMod/verification/footprint-resident-cook-edbfaf33a1924faaaa5296a8eae14e5b/tool-temp",
+                                "passed":  false,
+                                "errorType":  "System.Management.Automation.MethodInvocationException",
+                                "error":  "Exception calling \"GetFullPath\" with \"1\" argument(s): \"The given path\u0027s format is not supported.\"",
+                                "stack":  "at NoReparse, \u003cNo file\u003e: line 1\r\nat \u003cScriptBlock\u003e, C:\\WitcherMod\\verification\\footprint-resident-cook-edbfaf33a1924faaaa5296a8eae14e5b\\inspect-prefix-readonly.ps1: line 18"
+                            }
+                        ],
+    "nativeToolInvoked":  false,
+    "filesystemWritten":  false
+}

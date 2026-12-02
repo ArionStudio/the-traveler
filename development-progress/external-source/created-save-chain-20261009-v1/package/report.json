@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 1,
+  "scope": "previously confirmed created-save cold-load chain",
+  "package": "/tmp/witcher-audit/created-save-chain-20261009-v3",
+  "manifestSHA256": "c24aded37e35678d0463fc8aa4be86ddc5152f8a3614d328fc9fca9429fc03c6",
+  "packagePinsSHA256": "b01acc199345d4879cd4593972cbe09812111631ae28439eb54aff530d27a196",
+  "runtimeFiles": {
+    "created_save_chain.py": "e2d81670d57a339a162e3cd7b23de458ec50719cd90efd8224615ada1c345944",
+    "created_save_load.py": "7473b6e955b4820a7bcc230465ba2833e9ae7294804124f6ea11c0718c11011e",
+    "created_save_loader.py": "37a6f1df92108ef5b7cae2471758a9524f7a25d9861b460213f74646ff4ebc50",
+    "isolated_cold_prepare.py": "63d5e9343f7dafd707943375f82c4272b96a014d74c5070d9c9d2239173fa3bc",
+    "isolated_relaunch.py": "a63b9e5fe999f241353d5a2c98486c3f9ab5a788e703c9fa9c04a0ece0a1fd38",
+    "lifecycle.py": "76e37de1c534e56337f97b93e526b15c2e329f09e40995dc42afd71dab6ea939"
+  },
+  "originalSaveToken": 208001,
+  "originalProcessPID": 24264,
+  "confirmedLoadedProcessPID": 12368,
+  "createdSave": {
+    "name": "ManualSave_11eed1_7ea4a000_3f37cba.sav",
+    "sha256": "6c9ecdf1698fc0727eb3164517490c63efd499971e3241fff831736b36d3d93e"
+  },
+  "tests": {
+    "actualHistoryAndMutationCases": 9,
+    "authorSeconds": 77.65,
+    "independentSeconds": 76.739,
+    "compositionParityCases": 1,
+    "compositionSeconds": 25.057
+  },
+  "independentReview": {
+    "agent": "/root/journal_adapter",
+    "approved": true,
+    "scope": "source-level cold path only"
+  },
+  "unchanged": [
+    "original observed-created-save descriptor and phase9 unknown broker state",
+    "frozen v3 runtime package",
+    "v3 lifecycle/cold coordinator/selected loader bytes",
+    "eight-overlay relaunch guards except explicit selected-load reconstruction and historical validator extraction"
+  ],
+  "historicalLoadAuthority": "actual isolated-start-complete nativeLoadVerified result bound to context and attachment; historical fresh-load.log lacks filename line and no raw filename proof is invented",
+  "gates": {
+    "nativeExecuted": false,
+    "newColdLoadVerified": false,
+    "newCheckpointRestorationVerified": false,
+    "diskDurabilityVerified": false
+  },
+  "remaining": [
+    "root fresh normal-close absence and eight-overlay/profile observation",
+    "root fresh Welcome authorization and one-shot exact save file load",
+    "full protected exporter or actual memory fields verification after load"
+  ]
+}

@@ -1,0 +1,119 @@
+[
+  {
+    "sample": 0,
+    "thread": 5748,
+    "rip": "00007FF69A3E6226",
+    "stackCodeCandidates": [
+      {
+        "offset": "0x10",
+        "module": "editor.exe",
+        "rva": "0x6ef3cbd"
+      },
+      {
+        "offset": "0xb8",
+        "module": "editor.exe",
+        "rva": "0x4bd47f"
+      },
+      {
+        "offset": "0xc0",
+        "module": "editor.exe",
+        "rva": "0xb5a2420"
+      },
+      {
+        "offset": "0xd0",
+        "module": "editor.exe",
+        "rva": "0xb5a2420"
+      },
+      {
+        "offset": "0xe8",
+        "module": "editor.exe",
+        "rva": "0xb5a2420"
+      }
+    ]
+  },
+  {
+    "sample": 0,
+    "thread": 3796,
+    "rip": "00007FFD4E66DD79",
+    "stackCodeCandidates": [
+      {
+        "offset": "0x8",
+        "module": "d3d10warp.dll",
+        "rva": "0xb888e"
+      }
+    ]
+  },
+  {
+    "sample": 0,
+    "thread": 18028,
+    "rip": "00007FFD511ABB0F",
+    "stackCodeCandidates": [
+      {
+        "offset": "0x28",
+        "module": "editor.exe",
+        "rva": "0x3ece89c"
+      }
+    ]
+  },
+  {
+    "sample": 1,
+    "thread": 5748,
+    "rip": "00007FF69A3E6226",
+    "stackCodeCandidates": [
+      {
+        "offset": "0x10",
+        "module": "editor.exe",
+        "rva": "0x6ef3cbd"
+      },
+      {
+        "offset": "0xb8",
+        "module": "editor.exe",
+        "rva": "0x4bd47f"
+      },
+      {
+        "offset": "0xc0",
+        "module": "editor.exe",
+        "rva": "0xb5a2420"
+      },
+      {
+        "offset": "0xd0",
+        "module": "editor.exe",
+        "rva": "0xb5a2420"
+      },
+      {
+        "offset": "0xe8",
+        "module": "editor.exe",
+        "rva": "0xb5a2420"
+      }
+    ]
+  },
+  {
+    "sample": 1,
+    "thread": 3796,
+    "rip": "00007FFD4E66DD79",
+    "stackCodeCandidates": [
+      {
+        "offset": "0x8",
+        "module": "d3d10warp.dll",
+        "rva": "0xb888e"
+      }
+    ]
+  },
+  {
+    "sample": 1,
+    "thread": 18028,
+    "rip": "00007FFD4F7427C0",
+    "stackCodeCandidates": [
+      {
+        "offset": "0x0",
+        "module": "editor.exe",
+        "rva": "0x3ece89c"
+      },
+      {
+        "offset": "0xf0",
+        "module": "editor.exe",
+        "rva": "0x17c58f0"
+      }
+    ]
+  }
+]

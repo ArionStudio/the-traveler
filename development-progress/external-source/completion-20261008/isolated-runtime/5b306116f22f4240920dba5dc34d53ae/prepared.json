@@ -1,0 +1,37 @@
+{
+  "editorLaunched": false,
+  "executorSHA256": "573fce01c420667183a86704199f3a78ed0b078dbec7782783cd28fead2e55e6",
+  "expectedArtifacts": [
+    "copy.started.json",
+    "copy.progress.json",
+    "copy.receipt.json",
+    "runtime-inventory.json",
+    "runtime-readback.json"
+  ],
+  "fixtureCopied": false,
+  "fullCopyRequired": true,
+  "gameplayAuthorized": false,
+  "launchArguments": [
+    "-NoProfile",
+    "-NonInteractive",
+    "-ExecutionPolicy",
+    "Bypass",
+    "-File",
+    "C:/WitcherMod/verification/desktop-runner-v1/isolation-operations/5b306116f22f4240920dba5dc34d53ae/copy-runtime.ps1",
+    "-OperationId",
+    "5b306116f22f4240920dba5dc34d53ae",
+    "-ExpectedSpecSHA256",
+    "1a6038dc55420f1d2d5535d390830d50f4efd6a51c6908c6cef1ecf35da200bb"
+  ],
+  "notAfterUtc": "2026-10-08T14:30:00Z",
+  "operationId": "5b306116f22f4240920dba5dc34d53ae",
+  "partialCopyLaunchAuthorized": false,
+  "personalProfileCopied": false,
+  "phase": "prepared",
+  "remoteOperationRoot": "C:/WitcherMod/verification/desktop-runner-v1/isolation-operations/5b306116f22f4240920dba5dc34d53ae",
+  "remoteScript": "C:/WitcherMod/verification/desktop-runner-v1/isolation-operations/5b306116f22f4240920dba5dc34d53ae/copy-runtime.ps1",
+  "saveTrialAuthorized": false,
+  "schemaVersion": 1,
+  "sourceAtomicityVerified": false,
+  "specSHA256": "1a6038dc55420f1d2d5535d390830d50f4efd6a51c6908c6cef1ecf35da200bb"
+}

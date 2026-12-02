@@ -1,0 +1,113 @@
+{
+  "schemaVersion": 1,
+  "source": {
+    "path": "/mnt/data/user/agent-state/the-traveler/completion-20261008/cold-session-123fc8a09e40434491888b82f0be572a/exit-evidence/editor.raw.log",
+    "bytes": 7522425,
+    "sha256": "76ab437bbf3894fe1f92b28410d93679a71ee4c02d62814a94da449d2070d3e6"
+  },
+  "ownerPID": 12400,
+  "reportedAtUTC": "2026-10-08T16:30:58Z",
+  "normalCloseVerified": false,
+  "nativeWERVerified": false,
+  "exceptionOffsetVerified": false,
+  "failure": {
+    "hr": "0x887a0005",
+    "hrName": "DXGI_ERROR_DEVICE_REMOVED",
+    "removedReason": "0x887a0006",
+    "removedReasonName": "DXGI_ERROR_DEVICE_HUNG",
+    "engineReason": "Unknown",
+    "engineSource": "gpuApiDX12Error.cpp:223"
+  },
+  "gpuProgress": {
+    "inProgressList": "TaskGroupId::NormalFrameEpilogue",
+    "queue": "Default",
+    "commandsObserved": 360,
+    "commandCount": 985,
+    "markedOperation": "Dispatch",
+    "contexts": 0,
+    "pageFaultVA": "0000000000000000",
+    "allocationEntriesObserved": 0,
+    "guiltyShaderIdentified": false,
+    "guiltyCommandIdentified": false
+  },
+  "observations": [
+    {
+      "line": 51111,
+      "text": "[2026.10.08 18:30:58][Error][DirectX12] GpuApi: HR=0x887a0005. The GPU device instance has been suspended. Use GetDeviceRemovedReason to determine the appropriate action."
+    },
+    {
+      "line": 51112,
+      "text": "[2026.10.08 18:30:58][Error][DirectX12] GpuApi: RemovedReason=0x887a0006. The GPU will not respond to more commands, most likely because of an invalid command passed by the calling application."
+    },
+    {
+      "line": 51522,
+      "text": "[2026.10.08 18:30:58][Error][GpuApiDX12] GpuCrash: DRED:       Commands 360 / 985"
+    },
+    {
+      "line": 51532,
+      "text": "[2026.10.08 18:30:58][Error][GpuApiDX12] GpuCrash: DRED:          360: *Dispatch (6)"
+    },
+    {
+      "line": 51734,
+      "text": "[2026.10.08 18:30:58][Error][GpuApiDX12] GpuCrash: DRED:     PageFaultVA: 0000000000000000"
+    },
+    {
+      "line": 2188,
+      "text": "[2026.10.08 18:03:16][Info][GpuApi] Couldn't initialize Aftermath GPU crash dumps!"
+    },
+    {
+      "line": 51741,
+      "text": "[2026.10.08 18:30:58][Error][Assert] [E:\\Main.Lava\\dev\\src\\common\\gpuApi\\DX12\\gpuApiDX12Error.cpp:223] ( Halt ). Gpu Crash for unknown reasons! Callstack here is probably irrelevant. Check if Breadcrumbs or Aftermath logged anything useful."
+    },
+    {
+      "line": 19393,
+      "text": "[2026.10.08 18:29:01][Info][Engine] Game started"
+    }
+  ],
+  "limits": [
+    "GPU device hang/removal is positively logged; root cause and system-wide driver reset are unverified.",
+    "DRED counter locates observed progress, not necessarily the responsible command; no contexts identify a shader.",
+    "Zero DRED PageFaultVA is not evidence of the previous CPU NULL dereference.",
+    "No settings Save-click success or persisted/applied Low preset is claimed by this crash log.",
+    "Game started is a native log observation; no initiating actor or fixture-load request is inferred."
+  ],
+  "primaryReferences": [
+    {
+      "url": "https://learn.microsoft.com/en-us/windows/win32/direct3ddxgi/dxgi-error",
+      "supports": "Exact HRESULT names and definitions."
+    },
+    {
+      "url": "https://learn.microsoft.com/windows/win32/direct3d12/use-dred",
+      "supports": "Breadcrumb progress-counter interpretation and limitations."
+    }
+  ],
+  "nextReadOnlyEvidence": [
+    "Windows system/display/kernel graphics events at16:30:58UTC to assess systemicTDR.",
+    "Exact GPUCrashDumps/Witcher3_20261008_163058990/breadcrumbs.log and any independentGPUdump.",
+    "Owned graphics file readback plus actual nativeLowUI/Save evidence before any new gameplay trial."
+  ],
+  "breadcrumbsFile": {
+    "path": "/mnt/data/user/agent-state/the-traveler/completion-20261008/cold-session-123fc8a09e40434491888b82f0be572a/exit-evidence/breadcrumbs.log",
+    "bytes": 28963,
+    "sha256": "4216487fe23e54a0c8916eca4e19f52d7d4bf1f6b04558715b777e5e73980cbe"
+  },
+  "persistedAfterExit": {
+    "path": "/mnt/data/user/agent-state/the-traveler/completion-20261008/cold-session-123fc8a09e40434491888b82f0be572a/exit-evidence/editoruser.after-exit.settings",
+    "bytes": 7536,
+    "sha256": "601352278bdc499d0d0fe3d2f7c426535b96059a07611148a3ab9e37878c4749",
+    "lowPresetSavedVerified": false,
+    "lowExpandedExpectedCount": 57,
+    "matchedCount": 5,
+    "contradictionCount": 35,
+    "unobservedCount": 17,
+    "criticalPresentCount": 13,
+    "criticalContradictionCount": 13,
+    "lowPresetFixEvaluated": false
+  },
+  "systemicDriverResetVerified": false,
+  "parentReadOnlySystemObservation": {
+    "timeRangeLocal": "2026-10-08T18:29:30\u201318:32:00+02:00",
+    "matchingEventsReported": 0,
+    "scope": "Parent reports bounded System GetWinEvent returned empty; no systemicTDR inference."
+  }
+}

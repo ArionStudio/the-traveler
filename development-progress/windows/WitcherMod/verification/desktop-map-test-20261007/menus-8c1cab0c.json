@@ -1,0 +1,1589 @@
+{
+    "Job":  "menus-8c1cab0c",
+    "AtUtc":  "2026-10-07T00:38:10.5218828Z",
+    "Success":  true,
+    "ProcessId":  21288,
+    "MenuItems":  [
+                      {
+                          "Name":  "File",
+                          "Id":  4294967295,
+                          "Children":  [
+                                           {
+                                               "Name":  "",
+                                               "Id":  65534,
+                                               "Children":  [
+
+                                                            ]
+                                           },
+                                           {
+                                               "Name":  "\u0026New World",
+                                               "Id":  34143,
+                                               "Children":  [
+
+                                                            ]
+                                           },
+                                           {
+                                               "Name":  "",
+                                               "Id":  65534,
+                                               "Children":  [
+
+                                                            ]
+                                           },
+                                           {
+                                               "Name":  "\u0026Open World",
+                                               "Id":  34144,
+                                               "Children":  [
+
+                                                            ]
+                                           },
+                                           {
+                                               "Name":  "\u0026Restore session",
+                                               "Id":  34150,
+                                               "Children":  [
+
+                                                            ]
+                                           },
+                                           {
+                                               "Name":  "\u0026Save World\tCtrl+S",
+                                               "Id":  34145,
+                                               "Children":  [
+
+                                                            ]
+                                           },
+                                           {
+                                               "Name":  "Save World Modified Only",
+                                               "Id":  34146,
+                                               "Children":  [
+
+                                                            ]
+                                           },
+                                           {
+                                               "Name":  "Save All Modified Files\tCtrl+Shift+S",
+                                               "Id":  34147,
+                                               "Children":  [
+
+                                                            ]
+                                           },
+                                           {
+                                               "Name":  "",
+                                               "Id":  65534,
+                                               "Children":  [
+
+                                                            ]
+                                           },
+                                           {
+                                               "Name":  "\u0026Close Game",
+                                               "Id":  34149,
+                                               "Children":  [
+
+                                                            ]
+                                           },
+                                           {
+                                               "Name":  "\u0026Close World",
+                                               "Id":  34148,
+                                               "Children":  [
+
+                                                            ]
+                                           },
+                                           {
+                                               "Name":  "",
+                                               "Id":  65534,
+                                               "Children":  [
+
+                                                            ]
+                                           },
+                                           {
+                                               "Name":  "",
+                                               "Id":  65534,
+                                               "Children":  [
+
+                                                            ]
+                                           },
+                                           {
+                                               "Name":  "",
+                                               "Id":  65534,
+                                               "Children":  [
+
+                                                            ]
+                                           },
+                                           {
+                                               "Name":  "Restart...",
+                                               "Id":  34155,
+                                               "Children":  [
+
+                                                            ]
+                                           },
+                                           {
+                                               "Name":  "E\u0026xit\tAlt+F4",
+                                               "Id":  34122,
+                                               "Children":  [
+
+                                                            ]
+                                           }
+                                       ]
+                      },
+                      {
+                          "Name":  "\u0026View",
+                          "Id":  4294967295,
+                          "Children":  [
+                                           {
+                                               "Name":  "Panel",
+                                               "Id":  4294967295,
+                                               "Children":  [
+                                                                {
+                                                                    "Name":  "Scene",
+                                                                    "Id":  4294967295,
+                                                                    "Children":  [
+                                                                                     {
+                                                                                         "Name":  "Visible",
+                                                                                         "Id":  9000,
+                                                                                         "Children":  [
+
+                                                                                                      ]
+                                                                                     },
+                                                                                     {
+                                                                                         "Name":  "Tabbed",
+                                                                                         "Id":  9001,
+                                                                                         "Children":  [
+
+                                                                                                      ]
+                                                                                     },
+                                                                                     {
+                                                                                         "Name":  "Show",
+                                                                                         "Id":  9002,
+                                                                                         "Children":  [
+
+                                                                                                      ]
+                                                                                     }
+                                                                                 ]
+                                                                },
+                                                                {
+                                                                    "Name":  "Tools",
+                                                                    "Id":  4294967295,
+                                                                    "Children":  [
+                                                                                     {
+                                                                                         "Name":  "Visible",
+                                                                                         "Id":  9020,
+                                                                                         "Children":  [
+
+                                                                                                      ]
+                                                                                     },
+                                                                                     {
+                                                                                         "Name":  "Tabbed",
+                                                                                         "Id":  9021,
+                                                                                         "Children":  [
+
+                                                                                                      ]
+                                                                                     },
+                                                                                     {
+                                                                                         "Name":  "Show",
+                                                                                         "Id":  9022,
+                                                                                         "Children":  [
+
+                                                                                                      ]
+                                                                                     }
+                                                                                 ]
+                                                                },
+                                                                {
+                                                                    "Name":  "Properties",
+                                                                    "Id":  4294967295,
+                                                                    "Children":  [
+                                                                                     {
+                                                                                         "Name":  "Visible",
+                                                                                         "Id":  9060,
+                                                                                         "Children":  [
+
+                                                                                                      ]
+                                                                                     },
+                                                                                     {
+                                                                                         "Name":  "Tabbed",
+                                                                                         "Id":  9061,
+                                                                                         "Children":  [
+
+                                                                                                      ]
+                                                                                     },
+                                                                                     {
+                                                                                         "Name":  "Show",
+                                                                                         "Id":  9062,
+                                                                                         "Children":  [
+
+                                                                                                      ]
+                                                                                     }
+                                                                                 ]
+                                                                },
+                                                                {
+                                                                    "Name":  "Entities Browser",
+                                                                    "Id":  4294967295,
+                                                                    "Children":  [
+                                                                                     {
+                                                                                         "Name":  "Visible",
+                                                                                         "Id":  9070,
+                                                                                         "Children":  [
+
+                                                                                                      ]
+                                                                                     },
+                                                                                     {
+                                                                                         "Name":  "Tabbed",
+                                                                                         "Id":  9071,
+                                                                                         "Children":  [
+
+                                                                                                      ]
+                                                                                     },
+                                                                                     {
+                                                                                         "Name":  "Show",
+                                                                                         "Id":  9072,
+                                                                                         "Children":  [
+
+                                                                                                      ]
+                                                                                     }
+                                                                                 ]
+                                                                },
+                                                                {
+                                                                    "Name":  "World",
+                                                                    "Id":  4294967295,
+                                                                    "Children":  [
+                                                                                     {
+                                                                                         "Name":  "Visible",
+                                                                                         "Id":  9090,
+                                                                                         "Children":  [
+
+                                                                                                      ]
+                                                                                     },
+                                                                                     {
+                                                                                         "Name":  "Tabbed",
+                                                                                         "Id":  9091,
+                                                                                         "Children":  [
+
+                                                                                                      ]
+                                                                                     },
+                                                                                     {
+                                                                                         "Name":  "Show",
+                                                                                         "Id":  9092,
+                                                                                         "Children":  [
+
+                                                                                                      ]
+                                                                                     }
+                                                                                 ]
+                                                                },
+                                                                {
+                                                                    "Name":  "Show all",
+                                                                    "Id":  8000,
+                                                                    "Children":  [
+
+                                                                                 ]
+                                                                },
+                                                                {
+                                                                    "Name":  "Hide all",
+                                                                    "Id":  8001,
+                                                                    "Children":  [
+
+                                                                                 ]
+                                                                },
+                                                                {
+                                                                    "Name":  "All to windows",
+                                                                    "Id":  8002,
+                                                                    "Children":  [
+
+                                                                                 ]
+                                                                },
+                                                                {
+                                                                    "Name":  "All to tab",
+                                                                    "Id":  8003,
+                                                                    "Children":  [
+
+                                                                                 ]
+                                                                }
+                                                            ]
+                                           },
+                                           {
+                                               "Name":  "Toolbars",
+                                               "Id":  4294967295,
+                                               "Children":  [
+                                                                {
+                                                                    "Name":  "Main",
+                                                                    "Id":  7001,
+                                                                    "Children":  [
+
+                                                                                 ]
+                                                                },
+                                                                {
+                                                                    "Name":  "Mode",
+                                                                    "Id":  7002,
+                                                                    "Children":  [
+
+                                                                                 ]
+                                                                }
+                                                            ]
+                                           },
+                                           {
+                                               "Name":  "Viewport",
+                                               "Id":  4294967295,
+                                               "Children":  [
+                                                                {
+                                                                    "Name":  "Float",
+                                                                    "Id":  7003,
+                                                                    "Children":  [
+
+                                                                                 ]
+                                                                }
+                                                            ]
+                                           },
+                                           {
+                                               "Name":  "Popup notification",
+                                               "Id":  4294967295,
+                                               "Children":  [
+                                                                {
+                                                                    "Name":  "Center",
+                                                                    "Id":  7100,
+                                                                    "Children":  [
+
+                                                                                 ]
+                                                                },
+                                                                {
+                                                                    "Name":  "Top left",
+                                                                    "Id":  7101,
+                                                                    "Children":  [
+
+                                                                                 ]
+                                                                },
+                                                                {
+                                                                    "Name":  "Top right",
+                                                                    "Id":  7102,
+                                                                    "Children":  [
+
+                                                                                 ]
+                                                                },
+                                                                {
+                                                                    "Name":  "Bottom left",
+                                                                    "Id":  7103,
+                                                                    "Children":  [
+
+                                                                                 ]
+                                                                },
+                                                                {
+                                                                    "Name":  "Bottom right",
+                                                                    "Id":  7104,
+                                                                    "Children":  [
+
+                                                                                 ]
+                                                                }
+                                                            ]
+                                           },
+                                           {
+                                               "Name":  "",
+                                               "Id":  65534,
+                                               "Children":  [
+
+                                                            ]
+                                           },
+                                           {
+                                               "Name":  "Field of view...",
+                                               "Id":  7010,
+                                               "Children":  [
+
+                                                            ]
+                                           },
+                                           {
+                                               "Name":  "Cached aspect ratio...",
+                                               "Id":  4294967295,
+                                               "Children":  [
+                                                                {
+                                                                    "Name":  "21:9",
+                                                                    "Id":  7108,
+                                                                    "Children":  [
+
+                                                                                 ]
+                                                                },
+                                                                {
+                                                                    "Name":  "16:9",
+                                                                    "Id":  7105,
+                                                                    "Children":  [
+
+                                                                                 ]
+                                                                },
+                                                                {
+                                                                    "Name":  "16:10",
+                                                                    "Id":  7106,
+                                                                    "Children":  [
+
+                                                                                 ]
+                                                                },
+                                                                {
+                                                                    "Name":  "4:3",
+                                                                    "Id":  7107,
+                                                                    "Children":  [
+
+                                                                                 ]
+                                                                },
+                                                                {
+                                                                    "Name":  "NONE",
+                                                                    "Id":  7109,
+                                                                    "Children":  [
+
+                                                                                 ]
+                                                                }
+                                                            ]
+                                           },
+                                           {
+                                               "Name":  "Overlay vertex sprites",
+                                               "Id":  7011,
+                                               "Children":  [
+
+                                                            ]
+                                           },
+                                           {
+                                               "Name":  "List entities around camera...",
+                                               "Id":  7012,
+                                               "Children":  [
+
+                                                            ]
+                                           },
+                                           {
+                                               "Name":  "",
+                                               "Id":  65534,
+                                               "Children":  [
+
+                                                            ]
+                                           },
+                                           {
+                                               "Name":  "Meshes",
+                                               "Id":  4294967295,
+                                               "Children":  [
+                                                                {
+                                                                    "Name":  "None",
+                                                                    "Id":  34214,
+                                                                    "Children":  [
+
+                                                                                 ]
+                                                                },
+                                                                {
+                                                                    "Name":  "Collision Type",
+                                                                    "Id":  34216,
+                                                                    "Children":  [
+
+                                                                                 ]
+                                                                },
+                                                                {
+                                                                    "Name":  "Mesh entity type",
+                                                                    "Id":  34215,
+                                                                    "Children":  [
+
+                                                                                 ]
+                                                                },
+                                                                {
+                                                                    "Name":  "Shadows",
+                                                                    "Id":  34217,
+                                                                    "Children":  [
+
+                                                                                 ]
+                                                                },
+                                                                {
+                                                                    "Name":  "Texture density",
+                                                                    "Id":  34219,
+                                                                    "Children":  [
+
+                                                                                 ]
+                                                                },
+                                                                {
+                                                                    "Name":  "Chunks count",
+                                                                    "Id":  34218,
+                                                                    "Children":  [
+
+                                                                                 ]
+                                                                },
+                                                                {
+                                                                    "Name":  "Rendering LOD",
+                                                                    "Id":  34220,
+                                                                    "Children":  [
+
+                                                                                 ]
+                                                                },
+                                                                {
+                                                                    "Name":  "Streaming LOD",
+                                                                    "Id":  34221,
+                                                                    "Children":  [
+
+                                                                                 ]
+                                                                },
+                                                                {
+                                                                    "Name":  "Layer Build Tag",
+                                                                    "Id":  34222,
+                                                                    "Children":  [
+
+                                                                                 ]
+                                                                }
+                                                            ]
+                                           },
+                                           {
+                                               "Name":  "Move to terrain level",
+                                               "Id":  34223,
+                                               "Children":  [
+
+                                                            ]
+                                           },
+                                           {
+                                               "Name":  "Load layers around camera",
+                                               "Id":  34224,
+                                               "Children":  [
+
+                                                            ]
+                                           },
+                                           {
+                                               "Name":  "Unload layers around camera",
+                                               "Id":  34225,
+                                               "Children":  [
+
+                                                            ]
+                                           },
+                                           {
+                                               "Name":  "",
+                                               "Id":  65534,
+                                               "Children":  [
+
+                                                            ]
+                                           },
+                                           {
+                                               "Name":  "Asset Browser\tCtrl+A",
+                                               "Id":  34142,
+                                               "Children":  [
+
+                                                            ]
+                                           },
+                                           {
+                                               "Name":  "Log\tCtrl+L",
+                                               "Id":  34203,
+                                               "Children":  [
+
+                                                            ]
+                                           },
+                                           {
+                                               "Name":  "Data Error Reporter",
+                                               "Id":  34204,
+                                               "Children":  [
+
+                                                            ]
+                                           },
+                                           {
+                                               "Name":  "",
+                                               "Id":  65534,
+                                               "Children":  [
+
+                                                            ]
+                                           },
+                                           {
+                                               "Name":  "Show free space around selection",
+                                               "Id":  34226,
+                                               "Children":  [
+
+                                                            ]
+                                           },
+                                           {
+                                               "Name":  "Lock free space visualization",
+                                               "Id":  34227,
+                                               "Children":  [
+
+                                                            ]
+                                           },
+                                           {
+                                               "Name":  "",
+                                               "Id":  65534,
+                                               "Children":  [
+
+                                                            ]
+                                           },
+                                           {
+                                               "Name":  "Toggle display mode\tAlt+Ctrl+D",
+                                               "Id":  34228,
+                                               "Children":  [
+
+                                                            ]
+                                           },
+                                           {
+                                               "Name":  "",
+                                               "Id":  65534,
+                                               "Children":  [
+
+                                                            ]
+                                           },
+                                           {
+                                               "Name":  "\u0026Customize editor shortcuts...\tAlt+Ctrl+G",
+                                               "Id":  34213,
+                                               "Children":  [
+
+                                                            ]
+                                           },
+                                           {
+                                               "Name":  "Game Settings",
+                                               "Id":  34212,
+                                               "Children":  [
+
+                                                            ]
+                                           },
+                                           {
+                                               "Name":  "Settings\tAlt+Ctrl+F",
+                                               "Id":  34211,
+                                               "Children":  [
+
+                                                            ]
+                                           }
+                                       ]
+                      },
+                      {
+                          "Name":  "\u0026Edit",
+                          "Id":  4294967295,
+                          "Children":  [
+                                           {
+                                               "Name":  "\u0026Undo\tCtrl+Z",
+                                               "Id":  33730,
+                                               "Children":  [
+
+                                                            ]
+                                           },
+                                           {
+                                               "Name":  "\u0026Redo\tCtrl+Y",
+                                               "Id":  33731,
+                                               "Children":  [
+
+                                                            ]
+                                           },
+                                           {
+                                               "Name":  "Undo History...",
+                                               "Id":  34162,
+                                               "Children":  [
+
+                                                            ]
+                                           },
+                                           {
+                                               "Name":  "Undo tracks selection",
+                                               "Id":  34163,
+                                               "Children":  [
+
+                                                            ]
+                                           },
+                                           {
+                                               "Name":  "",
+                                               "Id":  65534,
+                                               "Children":  [
+
+                                                            ]
+                                           },
+                                           {
+                                               "Name":  "\u0026Copy\tCtrl+C",
+                                               "Id":  33778,
+                                               "Children":  [
+
+                                                            ]
+                                           },
+                                           {
+                                               "Name":  "Cu\u0026t\tCtrl+X",
+                                               "Id":  33777,
+                                               "Children":  [
+
+                                                            ]
+                                           },
+                                           {
+                                               "Name":  "\u0026Paste\tCtrl+V",
+                                               "Id":  33779,
+                                               "Children":  [
+
+                                                            ]
+                                           },
+                                           {
+                                               "Name":  "Paste Aligned Here\tCtrl+V",
+                                               "Id":  34164,
+                                               "Children":  [
+
+                                                            ]
+                                           },
+                                           {
+                                               "Name":  "\u0026Delete",
+                                               "Id":  33732,
+                                               "Children":  [
+
+                                                            ]
+                                           },
+                                           {
+                                               "Name":  "",
+                                               "Id":  65534,
+                                               "Children":  [
+
+                                                            ]
+                                           },
+                                           {
+                                               "Name":  "Copy Camera View\tAlt+Ctrl+C",
+                                               "Id":  34165,
+                                               "Children":  [
+
+                                                            ]
+                                           },
+                                           {
+                                               "Name":  "Paste Camera View\tAlt+Ctrl+V",
+                                               "Id":  34166,
+                                               "Children":  [
+
+                                                            ]
+                                           },
+                                           {
+                                               "Name":  "Reset Camera Rotation",
+                                               "Id":  34167,
+                                               "Children":  [
+
+                                                            ]
+                                           },
+                                           {
+                                               "Name":  "",
+                                               "Id":  65534,
+                                               "Children":  [
+
+                                                            ]
+                                           },
+                                           {
+                                               "Name":  "Paste Quest View\tCtrl+Shift+V",
+                                               "Id":  34168,
+                                               "Children":  [
+
+                                                            ]
+                                           },
+                                           {
+                                               "Name":  "",
+                                               "Id":  65534,
+                                               "Children":  [
+
+                                                            ]
+                                           },
+                                           {
+                                               "Name":  "Select",
+                                               "Id":  4294967295,
+                                               "Children":  [
+                                                                {
+                                                                    "Name":  "Select All\tCtrl+Shift+A",
+                                                                    "Id":  34089,
+                                                                    "Children":  [
+
+                                                                                 ]
+                                                                },
+                                                                {
+                                                                    "Name":  "Unselect All\tCtrl+D",
+                                                                    "Id":  34090,
+                                                                    "Children":  [
+
+                                                                                 ]
+                                                                },
+                                                                {
+                                                                    "Name":  "Invert Selection\tCtrl+I",
+                                                                    "Id":  34091,
+                                                                    "Children":  [
+
+                                                                                 ]
+                                                                },
+                                                                {
+                                                                    "Name":  "Select By The Same",
+                                                                    "Id":  4294967295,
+                                                                    "Children":  [
+                                                                                     {
+                                                                                         "Name":  "Entity Template\tCtrl+Shift+E",
+                                                                                         "Id":  34169,
+                                                                                         "Children":  [
+
+                                                                                                      ]
+                                                                                     },
+                                                                                     {
+                                                                                         "Name":  "Tag\tCtrl+Shift+T",
+                                                                                         "Id":  34170,
+                                                                                         "Children":  [
+
+                                                                                                      ]
+                                                                                     }
+                                                                                 ]
+                                                                }
+                                                            ]
+                                           },
+                                           {
+                                               "Name":  "Selection Mode",
+                                               "Id":  4294967295,
+                                               "Children":  [
+                                                                {
+                                                                    "Name":  "Active Layer",
+                                                                    "Id":  34172,
+                                                                    "Children":  [
+
+                                                                                 ]
+                                                                },
+                                                                {
+                                                                    "Name":  "Multi Layer",
+                                                                    "Id":  34171,
+                                                                    "Children":  [
+
+                                                                                 ]
+                                                                }
+                                                            ]
+                                           },
+                                           {
+                                               "Name":  "Center On Selected\tCtrl+Shift+C",
+                                               "Id":  34173,
+                                               "Children":  [
+
+                                                            ]
+                                           },
+                                           {
+                                               "Name":  "",
+                                               "Id":  65534,
+                                               "Children":  [
+
+                                                            ]
+                                           },
+                                           {
+                                               "Name":  "Layer Visibility",
+                                               "Id":  4294967295,
+                                               "Children":  [
+                                                                {
+                                                                    "Name":  "Hide Layers With Selected Objects",
+                                                                    "Id":  34174,
+                                                                    "Children":  [
+
+                                                                                 ]
+                                                                },
+                                                                {
+                                                                    "Name":  "Unhide All Loaded Layers",
+                                                                    "Id":  34175,
+                                                                    "Children":  [
+
+                                                                                 ]
+                                                                }
+                                                            ]
+                                           }
+                                       ]
+                      },
+                      {
+                          "Name":  "\u0026Mode",
+                          "Id":  4294967295,
+                          "Children":  [
+                                           {
+                                               "Name":  "\u0026Move",
+                                               "Id":  34177,
+                                               "Children":  [
+
+                                                            ]
+                                           },
+                                           {
+                                               "Name":  "\u0026Rotate",
+                                               "Id":  34178,
+                                               "Children":  [
+
+                                                            ]
+                                           },
+                                           {
+                                               "Name":  "\u0026Scale",
+                                               "Id":  34179,
+                                               "Children":  [
+
+                                                            ]
+                                           },
+                                           {
+                                               "Name":  "Change\tSpace",
+                                               "Id":  34180,
+                                               "Children":  [
+
+                                                            ]
+                                           },
+                                           {
+                                               "Name":  "",
+                                               "Id":  65534,
+                                               "Children":  [
+
+                                                            ]
+                                           },
+                                           {
+                                               "Name":  "No snap",
+                                               "Id":  34185,
+                                               "Children":  [
+
+                                                            ]
+                                           },
+                                           {
+                                               "Name":  "Snap to visual terrain",
+                                               "Id":  34186,
+                                               "Children":  [
+
+                                                            ]
+                                           },
+                                           {
+                                               "Name":  "Snap to physical terrain",
+                                               "Id":  34187,
+                                               "Children":  [
+
+                                                            ]
+                                           },
+                                           {
+                                               "Name":  "Snap to static collision",
+                                               "Id":  34188,
+                                               "Children":  [
+
+                                                            ]
+                                           },
+                                           {
+                                               "Name":  "",
+                                               "Id":  65534,
+                                               "Children":  [
+
+                                                            ]
+                                           },
+                                           {
+                                               "Name":  "Snap to pivot",
+                                               "Id":  34189,
+                                               "Children":  [
+
+                                                            ]
+                                           },
+                                           {
+                                               "Name":  "Snap to bounding volume",
+                                               "Id":  34190,
+                                               "Children":  [
+
+                                                            ]
+                                           },
+                                           {
+                                               "Name":  "",
+                                               "Id":  65534,
+                                               "Children":  [
+
+                                                            ]
+                                           },
+                                           {
+                                               "Name":  "\u0026Local space",
+                                               "Id":  34182,
+                                               "Children":  [
+
+                                                            ]
+                                           },
+                                           {
+                                               "Name":  "\u0026World space",
+                                               "Id":  34181,
+                                               "Children":  [
+
+                                                            ]
+                                           },
+                                           {
+                                               "Name":  "\u0026Change\tCtrl+Space",
+                                               "Id":  34184,
+                                               "Children":  [
+
+                                                            ]
+                                           }
+                                       ]
+                      },
+                      {
+                          "Name":  "Publish",
+                          "Id":  4294967295,
+                          "Children":  [
+                                           {
+                                               "Name":  "Open Depot",
+                                               "Id":  34129,
+                                               "Children":  [
+
+                                                            ]
+                                           },
+                                           {
+                                               "Name":  "Open Uncooked Depot",
+                                               "Id":  34130,
+                                               "Children":  [
+
+                                                            ]
+                                           },
+                                           {
+                                               "Name":  "Open Workspace Depot",
+                                               "Id":  34131,
+                                               "Children":  [
+
+                                                            ]
+                                           },
+                                           {
+                                               "Name":  "",
+                                               "Id":  65534,
+                                               "Children":  [
+
+                                                            ]
+                                           },
+                                           {
+                                               "Name":  "Cook Occlusion for Marked Tiles",
+                                               "Id":  34132,
+                                               "Children":  [
+
+                                                            ]
+                                           },
+                                           {
+                                               "Name":  "Cook Occlusion for All Tiles",
+                                               "Id":  34133,
+                                               "Children":  [
+
+                                                            ]
+                                           },
+                                           {
+                                               "Name":  "Export Shadowmesh",
+                                               "Id":  34134,
+                                               "Children":  [
+
+                                                            ]
+                                           },
+                                           {
+                                               "Name":  "Import Shadowmesh",
+                                               "Id":  34135,
+                                               "Children":  [
+
+                                                            ]
+                                           },
+                                           {
+                                               "Name":  "Optimize Shadowmesh",
+                                               "Id":  34136,
+                                               "Children":  [
+
+                                                            ]
+                                           },
+                                           {
+                                               "Name":  "Generate Navigation Data",
+                                               "Id":  34137,
+                                               "Children":  [
+
+                                                            ]
+                                           },
+                                           {
+                                               "Name":  "",
+                                               "Id":  65534,
+                                               "Children":  [
+
+                                                            ]
+                                           },
+                                           {
+                                               "Name":  "Resave Mod Xmls",
+                                               "Id":  34138,
+                                               "Children":  [
+
+                                                            ]
+                                           },
+                                           {
+                                               "Name":  "",
+                                               "Id":  65534,
+                                               "Children":  [
+
+                                                            ]
+                                           },
+                                           {
+                                               "Name":  "Cook Mod Strings",
+                                               "Id":  34139,
+                                               "Children":  [
+
+                                                            ]
+                                           },
+                                           {
+                                               "Name":  "Cook Mod Sounds",
+                                               "Id":  34140,
+                                               "Children":  [
+
+                                                            ]
+                                           },
+                                           {
+                                               "Name":  "Save and publish mod project",
+                                               "Id":  34141,
+                                               "Children":  [
+
+                                                            ]
+                                           }
+                                       ]
+                      },
+                      {
+                          "Name":  "Tools",
+                          "Id":  4294967295,
+                          "Children":  [
+                                           {
+                                               "Name":  "",
+                                               "Id":  65534,
+                                               "Children":  [
+
+                                                            ]
+                                           },
+                                           {
+                                               "Name":  "Script Studio...",
+                                               "Id":  34124,
+                                               "Children":  [
+
+                                                            ]
+                                           },
+                                           {
+                                               "Name":  "Journal Editor...",
+                                               "Id":  34251,
+                                               "Children":  [
+
+                                                            ]
+                                           },
+                                           {
+                                               "Name":  "World Environment Editor...",
+                                               "Id":  34252,
+                                               "Children":  [
+
+                                                            ]
+                                           },
+                                           {
+                                               "Name":  "Attitude Editor...",
+                                               "Id":  34259,
+                                               "Children":  [
+
+                                                            ]
+                                           },
+                                           {
+                                               "Name":  "Loot Editor...",
+                                               "Id":  34260,
+                                               "Children":  [
+
+                                                            ]
+                                           },
+                                           {
+                                               "Name":  "Combine with loot entity",
+                                               "Id":  34261,
+                                               "Children":  [
+
+                                                            ]
+                                           },
+                                           {
+                                               "Name":  "Localized Strings Editor...",
+                                               "Id":  34242,
+                                               "Children":  [
+
+                                                            ]
+                                           },
+                                           {
+                                               "Name":  "Scene Sequencer...",
+                                               "Id":  34243,
+                                               "Children":  [
+
+                                                            ]
+                                           },
+                                           {
+                                               "Name":  "Scene Validator...",
+                                               "Id":  34244,
+                                               "Children":  [
+
+                                                            ]
+                                           },
+                                           {
+                                               "Name":  "Quest Blocks Validator...",
+                                               "Id":  34245,
+                                               "Children":  [
+
+                                                            ]
+                                           },
+                                           {
+                                               "Name":  "Minimap Generator...",
+                                               "Id":  34209,
+                                               "Children":  [
+
+                                                            ]
+                                           },
+                                           {
+                                               "Name":  "Blender Plugin Manager...",
+                                               "Id":  34247,
+                                               "Children":  [
+
+                                                            ]
+                                           },
+                                           {
+                                               "Name":  "Asset Diff Tool",
+                                               "Id":  34248,
+                                               "Children":  [
+
+                                                            ]
+                                           },
+                                           {
+                                               "Name":  "",
+                                               "Id":  65534,
+                                               "Children":  [
+
+                                                            ]
+                                           },
+                                           {
+                                               "Name":  "Sound",
+                                               "Id":  4294967295,
+                                               "Children":  [
+                                                                {
+                                                                    "Name":  "Reload Soundbanks",
+                                                                    "Id":  34151,
+                                                                    "Children":  [
+
+                                                                                 ]
+                                                                },
+                                                                {
+                                                                    "Name":  "Set Wwise path...",
+                                                                    "Id":  34128,
+                                                                    "Children":  [
+
+                                                                                 ]
+                                                                }
+                                                            ]
+                                           },
+                                           {
+                                               "Name":  "Animation",
+                                               "Id":  4294967295,
+                                               "Children":  [
+                                                                {
+                                                                    "Name":  "Behaviors Listener...",
+                                                                    "Id":  34232,
+                                                                    "Children":  [
+
+                                                                                 ]
+                                                                },
+                                                                {
+                                                                    "Name":  "Animations report...",
+                                                                    "Id":  34250,
+                                                                    "Children":  [
+
+                                                                                 ]
+                                                                },
+                                                                {
+                                                                    "Name":  "Export list of anims...",
+                                                                    "Id":  34253,
+                                                                    "Children":  [
+
+                                                                                 ]
+                                                                }
+                                                            ]
+                                           },
+                                           {
+                                               "Name":  "Level",
+                                               "Id":  4294967295,
+                                               "Children":  [
+                                                                {
+                                                                    "Name":  "Export global mappins",
+                                                                    "Id":  34233,
+                                                                    "Children":  [
+
+                                                                                 ]
+                                                                },
+                                                                {
+                                                                    "Name":  "Export entity mappins",
+                                                                    "Id":  34234,
+                                                                    "Children":  [
+
+                                                                                 ]
+                                                                },
+                                                                {
+                                                                    "Name":  "Export quest mappins",
+                                                                    "Id":  34235,
+                                                                    "Children":  [
+
+                                                                                 ]
+                                                                },
+                                                                {
+                                                                    "Name":  "Export envProbes",
+                                                                    "Id":  34236,
+                                                                    "Children":  [
+
+                                                                                 ]
+                                                                },
+                                                                {
+                                                                    "Name":  "",
+                                                                    "Id":  65534,
+                                                                    "Children":  [
+
+                                                                                 ]
+                                                                },
+                                                                {
+                                                                    "Name":  "Update map pin entities",
+                                                                    "Id":  34237,
+                                                                    "Children":  [
+
+                                                                                 ]
+                                                                },
+                                                                {
+                                                                    "Name":  "",
+                                                                    "Id":  65534,
+                                                                    "Children":  [
+
+                                                                                 ]
+                                                                },
+                                                                {
+                                                                    "Name":  "Check Entities That Use Entity Handles",
+                                                                    "Id":  34238,
+                                                                    "Children":  [
+
+                                                                                 ]
+                                                                }
+                                                            ]
+                                           },
+                                           {
+                                               "Name":  "Level specific",
+                                               "Id":  4294967295,
+                                               "Children":  [
+
+                                                            ]
+                                           },
+                                           {
+                                               "Name":  "Gameplay",
+                                               "Id":  4294967295,
+                                               "Children":  [
+                                                                {
+                                                                    "Name":  "Update focus entity templates",
+                                                                    "Id":  34239,
+                                                                    "Children":  [
+
+                                                                                 ]
+                                                                },
+                                                                {
+                                                                    "Name":  "Dump community agents",
+                                                                    "Id":  34240,
+                                                                    "Children":  [
+
+                                                                                 ]
+                                                                }
+                                                            ]
+                                           },
+                                           {
+                                               "Name":  "Physics",
+                                               "Id":  4294967295,
+                                               "Children":  [
+                                                                {
+                                                                    "Name":  "Generate apex destruction statistics",
+                                                                    "Id":  34152,
+                                                                    "Children":  [
+
+                                                                                 ]
+                                                                },
+                                                                {
+                                                                    "Name":  "Generate apex cloth statistics",
+                                                                    "Id":  34153,
+                                                                    "Children":  [
+
+                                                                                 ]
+                                                                },
+                                                                {
+                                                                    "Name":  "Generate physx geometry statistics from collision cache",
+                                                                    "Id":  34154,
+                                                                    "Children":  [
+
+                                                                                 ]
+                                                                }
+                                                            ]
+                                           },
+                                           {
+                                               "Name":  "",
+                                               "Id":  65534,
+                                               "Children":  [
+
+                                                            ]
+                                           },
+                                           {
+                                               "Name":  "Debuggers",
+                                               "Id":  4294967295,
+                                               "Children":  [
+                                                                {
+                                                                    "Name":  "Launch The Marauder\u0027s Map...",
+                                                                    "Id":  34241,
+                                                                    "Children":  [
+
+                                                                                 ]
+                                                                },
+                                                                {
+                                                                    "Name":  "World scene debugger",
+                                                                    "Id":  34197,
+                                                                    "Children":  [
+
+                                                                                 ]
+                                                                },
+                                                                {
+                                                                    "Name":  "Run Community Debugger...",
+                                                                    "Id":  34229,
+                                                                    "Children":  [
+
+                                                                                 ]
+                                                                },
+                                                                {
+                                                                    "Name":  "Quests Debugger...",
+                                                                    "Id":  34230,
+                                                                    "Children":  [
+
+                                                                                 ]
+                                                                },
+                                                                {
+                                                                    "Name":  "Behavior Debugger...",
+                                                                    "Id":  34231,
+                                                                    "Children":  [
+
+                                                                                 ]
+                                                                },
+                                                                {
+                                                                    "Name":  "",
+                                                                    "Id":  65534,
+                                                                    "Children":  [
+
+                                                                                 ]
+                                                                },
+                                                                {
+                                                                    "Name":  "Static memory profiler...",
+                                                                    "Id":  34694,
+                                                                    "Children":  [
+
+                                                                                 ]
+                                                                },
+                                                                {
+                                                                    "Name":  "",
+                                                                    "Id":  65534,
+                                                                    "Children":  [
+
+                                                                                 ]
+                                                                },
+                                                                {
+                                                                    "Name":  "",
+                                                                    "Id":  65534,
+                                                                    "Children":  [
+
+                                                                                 ]
+                                                                },
+                                                                {
+                                                                    "Name":  "Reload scripts",
+                                                                    "Id":  34202,
+                                                                    "Children":  [
+
+                                                                                 ]
+                                                                },
+                                                                {
+                                                                    "Name":  "Reload resource definitions",
+                                                                    "Id":  34200,
+                                                                    "Children":  [
+
+                                                                                 ]
+                                                                },
+                                                                {
+                                                                    "Name":  "Reload game definitions",
+                                                                    "Id":  34201,
+                                                                    "Children":  [
+
+                                                                                 ]
+                                                                }
+                                                            ]
+                                           },
+                                           {
+                                               "Name":  "",
+                                               "Id":  65534,
+                                               "Children":  [
+
+                                                            ]
+                                           },
+                                           {
+                                               "Name":  "Other tools ...",
+                                               "Id":  4294967295,
+                                               "Children":  [
+                                                                {
+                                                                    "Name":  "Move entities tool...",
+                                                                    "Id":  34198,
+                                                                    "Children":  [
+
+                                                                                 ]
+                                                                },
+                                                                {
+                                                                    "Name":  "Entities Browser...",
+                                                                    "Id":  34246,
+                                                                    "Children":  [
+
+                                                                                 ]
+                                                                },
+                                                                {
+                                                                    "Name":  "Screenshots",
+                                                                    "Id":  34210,
+                                                                    "Children":  [
+
+                                                                                 ]
+                                                                },
+                                                                {
+                                                                    "Name":  "",
+                                                                    "Id":  65534,
+                                                                    "Children":  [
+
+                                                                                 ]
+                                                                },
+                                                                {
+                                                                    "Name":  "Import texture source data",
+                                                                    "Id":  34263,
+                                                                    "Children":  [
+
+                                                                                 ]
+                                                                },
+                                                                {
+                                                                    "Name":  "DLC List...",
+                                                                    "Id":  34254,
+                                                                    "Children":  [
+
+                                                                                 ]
+                                                                },
+                                                                {
+                                                                    "Name":  "Show XML errors",
+                                                                    "Id":  34256,
+                                                                    "Children":  [
+
+                                                                                 ]
+                                                                },
+                                                                {
+                                                                    "Name":  "Generate Env Paths",
+                                                                    "Id":  34257,
+                                                                    "Children":  [
+
+                                                                                 ]
+                                                                },
+                                                                {
+                                                                    "Name":  "Create voiceset scenes from voicetag entries",
+                                                                    "Id":  34258,
+                                                                    "Children":  [
+
+                                                                                 ]
+                                                                }
+                                                            ]
+                                           }
+                                       ]
+                      },
+                      {
+                          "Name":  "Help",
+                          "Id":  4294967295,
+                          "Children":  [
+                                           {
+                                               "Name":  "",
+                                               "Id":  65534,
+                                               "Children":  [
+
+                                                            ]
+                                           },
+                                           {
+                                               "Name":  "\u0026Get help",
+                                               "Id":  34125,
+                                               "Children":  [
+
+                                                            ]
+                                           },
+                                           {
+                                               "Name":  "\u0026Report a bug...",
+                                               "Id":  34127,
+                                               "Children":  [
+
+                                                            ]
+                                           },
+                                           {
+                                               "Name":  "\u0026Share ideas and feedback...",
+                                               "Id":  34126,
+                                               "Children":  [
+
+                                                            ]
+                                           },
+                                           {
+                                               "Name":  "",
+                                               "Id":  65534,
+                                               "Children":  [
+
+                                                            ]
+                                           },
+                                           {
+                                               "Name":  "\u0026About",
+                                               "Id":  34123,
+                                               "Children":  [
+
+                                                            ]
+                                           }
+                                       ]
+                      }
+                  ]
+}

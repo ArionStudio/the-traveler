@@ -1,0 +1,92 @@
+{
+  "schemaVersion": 1,
+  "kind": "bounded_native_byte_storage_scanner_candidate",
+  "sourceFiles": {
+    "mod-development/native-ui-probe/candidates/native-storage-scanner-v1/native-replace-evidence.py": "1d0b94ef4fb6f0be89aa5731182548f25412b448c627d4b2bfebd92f37047895",
+    "mod-development/native-ui-probe/candidates/native-storage-scanner-v1/prepare-compile.py": "7e547e5368871634d8b8f5210756e651614cca7259877f177226447fc4a3b85e",
+    "mod-development/native-ui-probe/candidates/native-storage-scanner-v1/prepare-compile61.py": "178967fd64dd76ee01c121e25ff6fad193bfe9fa412b8f45d2424e720376f3ee",
+    "mod-development/native-ui-probe/candidates/native-storage-scanner-v1/prepare-parser.py": "6217dc8e905e9cbec42727b2753928ce08a775411292fddc4586ed64f3ec5150",
+    "mod-development/native-ui-probe/candidates/native-storage-scanner-v1/prepare.py": "4a01d0856d12e8913ee81f3457b1caa8e87f464e5c149f2b0a54ef4d2feeec03",
+    "mod-development/native-ui-probe/candidates/native-storage-scanner-v1/scanner-probe.ws.inc": "353ff990d2d55c2c04c19542349e4d9014edbb81d67dde5a23384e1c6278013f",
+    "mod-development/native-ui-probe/candidates/native-storage-scanner-v1/scanner.ws.inc": "fe5fd82c643ff7ed0a42f02fb0be06fe5ca4e01709e07b6324d424b34dc94870",
+    "mod-development/native-ui-probe/candidates/native-storage-scanner-v1/test-parser.py": "e13944e6a24413f248352a136f69d76c702535e3b41a27ea2e95a5525e482007",
+    "mod-development/native-ui-probe/candidates/native-storage-scanner-v1/test-scanner.py": "088eb7909108a86ac6712ffaae9d87908726ea7ff4173c2196fba7179d1d3d43"
+  },
+  "priorActualNativeProbe": {
+    "path": "/mnt/data/user/agent-state/the-traveler/completion-20261008/cold-controls60-b3cafbe0bb044287876fcdfff6f4075a/lifecycle/controls-323001.log",
+    "sha256": "154f72c9af670457101f103e0e55aa6bd585915829305266fea0f93a32e47a02",
+    "storageWritesAuthorizedByThisCandidate": false
+  },
+  "nativeReplacementEvidence": {
+    "path": "/mnt/data/user/agent-state/the-traveler/native-storage-scanner-20261009-v1/native-replace-evidence.json",
+    "sha256": "31a8a8410657022a537a085aa39e15c208329b964f8ec50e7d8f7d06af9ee44b",
+    "matchedExecutableSHA256": "422cebbcefde36375908cdd78d097a4672ef26f28494b2f1dc09b66b7a72aa46"
+  },
+  "codec": "v3",
+  "bounds": {
+    "maximumPlainNativeBytes": 4096,
+    "maximumEncodedNativeBytes": 24576,
+    "inputTraversal": "fixed captured byte count",
+    "unsupportedControls": "reject except real CR LF TAB; no NUL support claim"
+  },
+  "legacy": "Exact existing v1/v2 decoder and canonical old re-encoder retained under renamed helpers; can reject values; no salvage or automatic rewrite. Trimmed original whitespace cannot be reconstructed.",
+  "tests": {
+    "scannerGroups": 6,
+    "scannerActualByteCases": 8,
+    "protectedProbeCases": 2,
+    "meaningfulScannerMutants": 7,
+    "parserCases": 5,
+    "actualBankWriterCases": 7
+  },
+  "independentReview": {
+    "scannerSource": true,
+    "parserExtension": true,
+    "combined61Package": true
+  },
+  "compileBundle": "/tmp/witcher-audit/native-storage-scanner-insertion61-20261009-v1",
+  "compileBundlePinsSHA256": "b2d4be6caf952b04f05c294402d47515fc895650a84136a4e4d6f34585b8218c",
+  "preparation": {
+    "schemaVersion": 1,
+    "operation": "native-storage-scanner-insertion61-20261009-d2d76a1b603648b6b9a69453cabfc7d9",
+    "windowsRoot": "C:/WitcherMod/verification/native-storage-scanner-insertion61-20261009-d2d76a1b603648b6b9a69453cabfc7d9",
+    "sourceCount": 61,
+    "sourceManifestSHA256": "1324c7a8c22376b4564cfa0b8480389dbe875d23a12a84439bc8c3b08a77f191",
+    "runnerSHA256": "10f24b038e1ccfd750f2c39caa2c2b07a77e1f64ec0e26b88a4aa678109ac14d",
+    "compileScriptSHA256": "531c29f984c3fc886abb8f471d5196f113aadca1480c8fa5ec0c6db12cb30e82",
+    "priorLocalBundle": "/tmp/witcher-audit/manual-insertion61-native-v1",
+    "priorCompileRoot": "C:/WitcherMod/verification/manual-insertion61-20261009-57c93bea462647f989994c191a8abd22",
+    "priorRunnerRoot": "C:/WitcherMod/verification/manual-insertion61-20261009-57c93bea462647f989994c191a8abd22",
+    "sourceBytesUnchanged": false,
+    "bothRuntimeRootsRebound": true,
+    "nativeExecuted": false,
+    "remoteAttemptChanged": false,
+    "unchangedSourceCount": 59,
+    "substitutions": {
+      "planner_checkpoint_library.ws": {
+        "beforeSHA256": "73a01a03218a75f5c2cc37f8cd4c27544a4805849e44151cff117d23b90bb123",
+        "nativeBOMSHA256": "2b8bbd56fcfb9264bf28fef87b4e6eda9692f4b2ff2cb874163577f046100420",
+        "logicalSHA256": "af5dd523c3ea14280ada028a70dfb3815e002bad0d1df3976ca2578b0d1d45d7"
+      },
+      "traveler_registry_status.ws": {
+        "beforeSHA256": "1181a50f6842573b7a90158f08426b3e84e2e3986a8217d1ade28f865e0e5919",
+        "nativeBOMSHA256": "e6f05dbf65f8165acf5e8da5bf191f064d88f2e0153b27708c6b023ea085944d",
+        "logicalSHA256": "9dbf1c683e5e2cebe8e5db48d8d9d5fe326d73451300aef613049a683833592f"
+      }
+    },
+    "nativeCompiled": false,
+    "nativeControlRuntimeVerified": false,
+    "UIOrConfigurationIncluded": false
+  },
+  "parser": {
+    "path": "/tmp/witcher-audit/native-storage-scanner-20261009-v1/compare-snapshots-v3.py",
+    "sha256": "ea31bf762147d13c5f7a3da221ae049100d5b62e2236a8906ecbb089849902b6",
+    "codecIdentity": "native_byte_scanner_v3",
+    "framing": "Native UTF8 bytes only v3; prior v1/v2 paths unchanged; all chunks/source identities exact and single-format"
+  },
+  "nativeCommand": "traveler_storage_scanner_status(sessionToken, requestToken)",
+  "nativeCompiled": false,
+  "nativeRuntimeRoundtripVerified": false,
+  "nativeUTF8ByteTraversalVerified": false,
+  "settingsDiskDurabilityVerified": false,
+  "noWindowsOperationsPerformed": true
+}

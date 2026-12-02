@@ -1,0 +1,29 @@
+{
+  "atUtc": "2026-10-08T05:13:42.515246+00:00",
+  "sources": {
+    "manual_acceptance.py": "9251250d45e5811fb14db6f061d7cbc0d0c537ea0bdbceb23d25c451c04fbb9b",
+    "test_manual_acceptance.py": "d45a5b330075818e4cc905b2fb07b730f753c5fc86182321369facb627fb2b23"
+  },
+  "focusedCases": 23,
+  "focusedExitCode": 0,
+  "fullDesktopRunnerCasesPassed": 310,
+  "stepCount": 18,
+  "independentReview": {
+    "reviewer": "ui_data_review",
+    "sourceApproved": true,
+    "originalCloseBeforePRegressionRejected": true,
+    "actionRebindRegressionRejected": true,
+    "remainingConcreteDefect": false,
+    "finalTestNameChange": "Only two test method labels clarified the actual scenario; no executable logic changed."
+  },
+  "windowsOperationsPerformed": false,
+  "nativeRuntimeVerified": false,
+  "scope": [
+    "explicit same-clone/same-GUI manual membership workflow only",
+    "new empty list requires fresh visible button and zero prior selected count, never discard",
+    "native counts/CAS/request receipts do not prove exact pair or order; screenshots require caller review",
+    "window geometry checked at fresh boundaries, not atomic inside existing worker single-key action",
+    "unknown/failed reserved steps never replay"
+  ],
+  "documentation": "mod-development/verification/desktop-runner/README.md#manual-selected-stop-acceptance"
+}

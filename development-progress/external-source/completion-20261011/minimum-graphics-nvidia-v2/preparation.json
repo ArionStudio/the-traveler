@@ -1,0 +1,450 @@
+{
+  "schemaVersion": 1,
+  "xmlSHA256": "bed2d938803828f82aa47c262053f7401016a74206a4e3c08ff077fd2bd7c522",
+  "beforePath": "/mnt/data/user/agent-state/the-traveler/windows-resume-20261010/cold71-authored-ac5b1c77a8dd406d9a0356745c2dc294/lifecycle/post-project-low-41afe154d2e84b1e89845a1802e3c435.settings",
+  "beforeSHA256": "ca91b39c823093ba6b4ba31527c865a212772f1408f7e1537df59b2315c08268",
+  "candidateSHA256": "ee0cf6cfa6e95bb3d6306465725055bcf2a5cbd46dc5994b1290afeb3533c6c2",
+  "minimumValues": [
+    {
+      "section": "Foliage",
+      "key": "MaxVisibilityDepth",
+      "value": "4"
+    },
+    {
+      "section": "Gameplay/EntityPool",
+      "key": "SpawnedLimit",
+      "value": "75"
+    },
+    {
+      "section": "LevelOfDetail",
+      "key": "DecalsHideDistance",
+      "value": "15"
+    },
+    {
+      "section": "PostProcess",
+      "key": "AAMode",
+      "value": "0"
+    },
+    {
+      "section": "PostProcess",
+      "key": "AllowBloom",
+      "value": "false"
+    },
+    {
+      "section": "PostProcess",
+      "key": "AllowBlur",
+      "value": "false"
+    },
+    {
+      "section": "PostProcess",
+      "key": "AllowChromaticAberration",
+      "value": "false"
+    },
+    {
+      "section": "PostProcess",
+      "key": "AllowDOF",
+      "value": "false"
+    },
+    {
+      "section": "PostProcess",
+      "key": "AllowLensEffects",
+      "value": "false"
+    },
+    {
+      "section": "PostProcess",
+      "key": "AllowMotionBlur",
+      "value": "false"
+    },
+    {
+      "section": "PostProcess",
+      "key": "AllowShafts",
+      "value": "false"
+    },
+    {
+      "section": "PostProcess",
+      "key": "AllowVignette",
+      "value": "false"
+    },
+    {
+      "section": "PostProcess",
+      "key": "EnableDLSSRR",
+      "value": "false"
+    },
+    {
+      "section": "PostProcess",
+      "key": "GTAOQuality",
+      "value": "0"
+    },
+    {
+      "section": "PostProcess",
+      "key": "SSAOEnabled",
+      "value": "0"
+    },
+    {
+      "section": "PostProcess",
+      "key": "SharpenAmount",
+      "value": "0"
+    },
+    {
+      "section": "PostProcess",
+      "key": "XeLowLatency",
+      "value": "false"
+    },
+    {
+      "section": "PostProcess",
+      "key": "XessFrameGeneration",
+      "value": "false"
+    },
+    {
+      "section": "Rendering",
+      "key": "AtlasTextureDownscale",
+      "value": "2"
+    },
+    {
+      "section": "Rendering",
+      "key": "CascadeShadowDistanceScale0",
+      "value": "1.0"
+    },
+    {
+      "section": "Rendering",
+      "key": "CascadeShadowDistanceScale1",
+      "value": "1.0"
+    },
+    {
+      "section": "Rendering",
+      "key": "CascadeShadowDistanceScale2",
+      "value": "1.0"
+    },
+    {
+      "section": "Rendering",
+      "key": "CascadeShadowDistanceScale3",
+      "value": "1.0"
+    },
+    {
+      "section": "Rendering",
+      "key": "CascadeShadowFadeTreshold",
+      "value": "2.0"
+    },
+    {
+      "section": "Rendering",
+      "key": "CascadeShadowQuality",
+      "value": "0"
+    },
+    {
+      "section": "Rendering",
+      "key": "CascadeShadowmapSize",
+      "value": "1024"
+    },
+    {
+      "section": "Rendering",
+      "key": "DetailTextureDownscale",
+      "value": "2"
+    },
+    {
+      "section": "Rendering",
+      "key": "GlobalOceanTesselationFactor",
+      "value": "8"
+    },
+    {
+      "section": "Rendering",
+      "key": "GrassDensity",
+      "value": "1400.0"
+    },
+    {
+      "section": "Rendering",
+      "key": "HairWorksAALevel",
+      "value": "0"
+    },
+    {
+      "section": "Rendering",
+      "key": "HairWorksGlobalDensityQuality",
+      "value": "0.75"
+    },
+    {
+      "section": "Rendering",
+      "key": "HairWorksGlobalDetailLODFactor",
+      "value": "0.65"
+    },
+    {
+      "section": "Rendering",
+      "key": "HairWorksGlobalStrandSmoothness",
+      "value": "2"
+    },
+    {
+      "section": "Rendering",
+      "key": "HairWorksGlobalWidthLimit",
+      "value": "2.25"
+    },
+    {
+      "section": "Rendering",
+      "key": "HairWorksLevel",
+      "value": "0"
+    },
+    {
+      "section": "Rendering",
+      "key": "HairWorkstGlobalDensityLimit",
+      "value": "0.35"
+    },
+    {
+      "section": "Rendering",
+      "key": "MaxAtlasTextureSize",
+      "value": "2048"
+    },
+    {
+      "section": "Rendering",
+      "key": "MaxCascadeCount",
+      "value": "3"
+    },
+    {
+      "section": "Rendering",
+      "key": "MaxCubeShadowSize",
+      "value": "256"
+    },
+    {
+      "section": "Rendering",
+      "key": "MaxSpotShadowSize",
+      "value": "256"
+    },
+    {
+      "section": "Rendering",
+      "key": "MaxTerrainShadowAtlasCount",
+      "value": "2"
+    },
+    {
+      "section": "Rendering",
+      "key": "MaxTextureAnizotropy",
+      "value": "1"
+    },
+    {
+      "section": "Rendering",
+      "key": "MaxTextureSize",
+      "value": "1024"
+    },
+    {
+      "section": "Rendering",
+      "key": "MeshLODDistanceScale",
+      "value": "1"
+    },
+    {
+      "section": "Rendering",
+      "key": "MeshRenderingDistanceScale",
+      "value": "1.5"
+    },
+    {
+      "section": "Rendering",
+      "key": "SSREnabled",
+      "value": "false"
+    },
+    {
+      "section": "Rendering",
+      "key": "TerrainErrorMetricMultiplier",
+      "value": "30"
+    },
+    {
+      "section": "Rendering",
+      "key": "TerrainScreenSpaceErrorThreshold",
+      "value": "4.0"
+    },
+    {
+      "section": "Rendering",
+      "key": "TerrainScreenSpaceErrorThresholdFar",
+      "value": "8.0"
+    },
+    {
+      "section": "Rendering",
+      "key": "TextureDownscale",
+      "value": "2"
+    },
+    {
+      "section": "Rendering",
+      "key": "TextureInFlightBudget",
+      "value": "500"
+    },
+    {
+      "section": "Rendering",
+      "key": "TextureMemoryBudget",
+      "value": "400"
+    },
+    {
+      "section": "Rendering",
+      "key": "TextureMemoryGUIBudget",
+      "value": "80"
+    },
+    {
+      "section": "Rendering",
+      "key": "TextureMipBias",
+      "value": "0"
+    },
+    {
+      "section": "Rendering",
+      "key": "TextureTimeBudget",
+      "value": "10"
+    },
+    {
+      "section": "Rendering",
+      "key": "UseDynamicWaterSimulation",
+      "value": "false"
+    },
+    {
+      "section": "Rendering/RT",
+      "key": "EnableRT",
+      "value": "false"
+    },
+    {
+      "section": "Rendering/RT",
+      "key": "EnableRtRadiance",
+      "value": "false"
+    },
+    {
+      "section": "Rendering/RT",
+      "key": "RTAOEnabled",
+      "value": "false"
+    },
+    {
+      "section": "Rendering/RT",
+      "key": "RTGIPreset",
+      "value": "false"
+    },
+    {
+      "section": "Rendering/RT",
+      "key": "Shadows",
+      "value": "0"
+    },
+    {
+      "section": "Rendering/RT/PathTracer",
+      "key": "PTEnable",
+      "value": "false"
+    },
+    {
+      "section": "Rendering/RT/PathTracer",
+      "key": "PTHairQualityMode",
+      "value": "0"
+    },
+    {
+      "section": "Rendering/Shadows",
+      "key": "ScreenShadows",
+      "value": "false"
+    },
+    {
+      "section": "Rendering/SpeedTree",
+      "key": "FoliageDistanceScale",
+      "value": "1"
+    },
+    {
+      "section": "Rendering/SpeedTree",
+      "key": "FoliageShadowDistanceScale",
+      "value": "8.0"
+    },
+    {
+      "section": "Rendering/SpeedTree",
+      "key": "GrassDistanceScale",
+      "value": "1"
+    },
+    {
+      "section": "Rendering/SpeedTree",
+      "key": "GrassRingSize",
+      "value": "2097152"
+    },
+    {
+      "section": "Streaming/Textures",
+      "key": "CinematicModeMipBias",
+      "value": "1"
+    },
+    {
+      "section": "TextureStreaming",
+      "key": "MaxResidentMipMap",
+      "value": "6"
+    }
+  ],
+  "changes": [
+    {
+      "section": "PostProcess",
+      "key": "AAMode",
+      "before": "1",
+      "after": "0"
+    },
+    {
+      "section": "PostProcess",
+      "key": "AllowShafts",
+      "before": null,
+      "after": "false"
+    },
+    {
+      "section": "PostProcess",
+      "key": "GTAOQuality",
+      "before": null,
+      "after": "0"
+    },
+    {
+      "section": "Rendering",
+      "key": "CascadeShadowQuality",
+      "before": null,
+      "after": "0"
+    },
+    {
+      "section": "Rendering",
+      "key": "CascadeShadowmapSize",
+      "before": null,
+      "after": "1024"
+    },
+    {
+      "section": "Rendering",
+      "key": "MaxAtlasTextureSize",
+      "before": null,
+      "after": "2048"
+    },
+    {
+      "section": "Rendering",
+      "key": "TextureInFlightBudget",
+      "before": null,
+      "after": "500"
+    },
+    {
+      "section": "Rendering",
+      "key": "TextureMemoryGUIBudget",
+      "before": null,
+      "after": "80"
+    },
+    {
+      "section": "Rendering",
+      "key": "TextureMipBias",
+      "before": null,
+      "after": "0"
+    },
+    {
+      "section": "Rendering",
+      "key": "TextureTimeBudget",
+      "before": null,
+      "after": "10"
+    },
+    {
+      "section": "Rendering/Shadows",
+      "key": "ScreenShadows",
+      "before": "true",
+      "after": "false"
+    },
+    {
+      "section": "TextureStreaming",
+      "key": "MaxResidentMipMap",
+      "before": null,
+      "after": "6"
+    }
+  ],
+  "sourcePackage": "/mnt/data/user/agent-state/the-traveler/created-save-repeat-history-v16",
+  "adapterArgument": "-useGpuByVendorId=1",
+  "selectorCount": 70,
+  "minimumGate": "loader-nvidia/minimum_graphics_gate.py:gate",
+  "windowsInputSent": false,
+  "windowsFilesChanged": false,
+  "settingsApplied": false,
+  "nativeAdapterVerified": false,
+  "fpsMeasured": false,
+  "resolution": "Native editor viewport sizing unchanged; available minimum requires a native mode/viewport check",
+  "applicationGate": "Close owned editor normally first; refresh exact owned settings snapshot, back up and patch only isolated editoruser.settings. Verify all native values after project initialization. Do not replace active worker while PC is in use.",
+  "nativeChecksRemaining": [
+    "Native config values",
+    "NVIDIA adapter selection",
+    "Minimum supported viewport/resolution",
+    "FPS in same scene"
+  ]
+}

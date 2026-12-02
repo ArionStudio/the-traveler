@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "id": "53b7f202290c4281bba19da0edf4bbd1",
+  "scope": "verification-clone-only",
+  "cloneRoot": "C:/WitcherMod/verification/desktop-runner-v1/project/traveler_automation",
+  "notAfterUtc": "2026-10-08T08:00:00+00:00",
+  "startedUtc": "2026-10-08T03:43:32.910399+00:00",
+  "phase": "complete",
+  "complete": true,
+  "outcomeUncertain": false,
+  "editorAbsentVerified": true,
+  "files": [
+    {
+      "source": "/home/user/projects/private/the-traveler/mod-development/native-ui-probe/source/planner_manual_selection.ws",
+      "path": "workspace/scripts/local/witcherplanner/planner_manual_selection.ws",
+      "sourceSHA256": "fe9dafe0b84e60293ff4e90520b3b93f04bfacd2c3b5dba56203d933eeb5fc87",
+      "expectedBeforeSHA256": "b74b2c06b7eaa1b3394f0905166ace38e1162db506b8d3e809ed501d6ff2e394",
+      "expectNew": false,
+      "utf8BOM": true,
+      "installedSHA256": "e2687a8291cd75b89ee5910b4935e464a1238710aad20bb2f2018133d2053c06",
+      "destination": "C:/WitcherMod/verification/desktop-runner-v1/project/traveler_automation/workspace/scripts/local/witcherplanner/planner_manual_selection.ws",
+      "beforeSHA256": "b74b2c06b7eaa1b3394f0905166ace38e1162db506b8d3e809ed501d6ff2e394",
+      "temporary": "C:/WitcherMod/verification/desktop-runner-v1/project/traveler_automation/workspace/scripts/local/witcherplanner/planner_manual_selection.ws.traveler-deploy-53b7f202290c4281bba19da0edf4bbd1.tmp",
+      "backup": "/mnt/data/user/agent-state/the-traveler/windows-resume-20261008/clone-selection-bridge-v3-deploy/00-38def5c2472122e0.before",
+      "state": "verified",
+      "payloadBytes": 22794,
+      "beforeBytes": 21774
+    },
+    {
+      "source": "/home/user/projects/private/the-traveler/mod-development/native-ui-probe/source/planner_manual_selection_bridge.ws",
+      "path": "workspace/scripts/local/witcherplanner/planner_manual_selection_bridge.ws",
+      "sourceSHA256": "66d436404771cdfa1853270d8d50901f7a59d8c24af92ab30ed6a4f33fcc4021",
+      "expectedBeforeSHA256": null,
+      "expectNew": true,
+      "utf8BOM": true,
+      "installedSHA256": "0871ac2216ea5874ac8c2e7db0d4745906f93a9a7f6a71c84fa2573be9156e5b",
+      "destination": "C:/WitcherMod/verification/desktop-runner-v1/project/traveler_automation/workspace/scripts/local/witcherplanner/planner_manual_selection_bridge.ws",
+      "beforeSHA256": null,
+      "temporary": "C:/WitcherMod/verification/desktop-runner-v1/project/traveler_automation/workspace/scripts/local/witcherplanner/planner_manual_selection_bridge.ws.traveler-deploy-53b7f202290c4281bba19da0edf4bbd1.tmp",
+      "backup": null,
+      "state": "verified",
+      "payloadBytes": 15837,
+      "beforeBytes": null
+    }
+  ],
+  "finishedUtc": "2026-10-08T03:43:45.859145+00:00"
+}

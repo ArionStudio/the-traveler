@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "createdUtc": "2026-10-08T21:38:53.889467+00:00",
+  "scope": "exact-receipt-observed-installed-native-source-combination",
+  "localRoot": "/tmp/witcher-audit/installed-planner-25-source-20261008-v1-b42a0f902e834c50955aaef4075fe18d",
+  "remoteRoot": "C:/WitcherMod/verification/installed-planner-25-source-20261008-v1-b42a0f902e834c50955aaef4075fe18d",
+  "sourceCount": 25,
+  "unchangedDependencies": 21,
+  "combinedInstalledAdditions": 3,
+  "inputStateAddition": 1,
+  "uniqueFilenames": 25,
+  "exactInstalledReadbackBytesPreserved": true,
+  "BOMRewritePerformed": false,
+  "sourceEditsPerformed": false,
+  "gameEditorLaunchRequested": false,
+  "nativeCompilationVerified": false,
+  "remoteExecutionPerformedByPreparer": false,
+  "sourceReceiptHashes": {
+    "/mnt/data/user/agent-state/the-traveler/completion-20261008/combined-planner-install-v1/installation.json": "0158ab6ee611986ba7fdd385d7e08f6e3f6d51edc6a24e26ebb2fbf67c66e920",
+    "/mnt/data/user/agent-state/the-traveler/completion-20261008/combined-planner-install-v1/deployment/receipt.json": "de817b5c00a031534ad4f589fe761d72f527348763bf425bbfdf182613e9bb3e",
+    "/mnt/data/user/agent-state/the-traveler/completion-20261008/input-state-install-v1/receipt.json": "0c04ec717f20657b45a7d93f5a07dd0165f021cfe8d7ff97df493d0d1e6d3055",
+    "/mnt/data/user/agent-state/the-traveler/planner-tab-focus-deferrals-20261008-v1/installation-v1/source-dependencies.json": "8bd360530e622f3542628c5b524ec20ad367f3511140ffeeecee7e386bde8fd6"
+  },
+  "bytes": 299235,
+  "command": "powershell -NoProfile -ExecutionPolicy Bypass -File C:/WitcherMod/verification/installed-planner-25-source-20261008-v1-b42a0f902e834c50955aaef4075fe18d/compile.ps1",
+  "timeoutMs": 180000,
+  "originalProjectMutated": false,
+  "copiedRuntimeMutated": false,
+  "limits": [
+    "Only actual installed .ws receipt/readback bytes are staged; no current mutable repository sources are substituted.",
+    "The set reflects archived successful deployment and after-dependency receipts; no new remote filesystem enumeration was performed.",
+    "Official combined WCC and actual editor RTTI/runtime remain unverified.",
+    "Native compile assertions/error-tag counts must be preserved; exit0 alone is not an error-free run claim."
+  ]
+}

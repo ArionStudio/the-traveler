@@ -1,0 +1,96 @@
+{
+  "schemaVersion": 1,
+  "savedContent": {
+    "checkpointSchema": 1,
+    "checkpointRevision": 6,
+    "manualInitialized": true,
+    "runName": "VerificationRun",
+    "branchName": "NativeBranch",
+    "checkpointTitle": "PersistenceTest",
+    "checkpointNote": "Lineone\rLinetwo",
+    "preferences": {
+      "respectLevels": false,
+      "levelMargin": 5,
+      "fastTravelMode": 0,
+      "fastTravelThresholdMetres": 0,
+      "ordinaryTravelMode": 0,
+      "allowBoatShortcuts": true,
+      "preserveDestination": true,
+      "allowMeditation": true,
+      "includeRevealedLocations": false,
+      "informationScope": 0,
+      "manualOrdering": false
+    },
+    "labelSchema": 1,
+    "newGamePlus": false,
+    "loadedIdentity": {
+      "assigned": false,
+      "runId": "",
+      "branchId": "",
+      "witness": "",
+      "registryRevision": 0
+    },
+    "stops": [
+      {
+        "questId": "quest:Q301 Dreamer A7EA902C-4021DB99-121C2E86-77E6923D",
+        "objectiveId": "journal:Visit Triss in her house 9C36F625-4B7C7972-133DA5A9-671C84FE"
+      },
+      {
+        "questId": "quest:STORY - Chapter 1 - Ciri's footsteps 78F7725E-43AE9EE2-361B119F-28DDF476",
+        "objectiveId": "journal:check Ciri trail in Novigrad - new 353AC65B-4B4BABDC-727B6593-B7D5298B"
+      }
+    ],
+    "deferralRevision": 1,
+    "deferrals": [
+      {
+        "questId": "quest:STORY - Chapter 1 - Ciri's footsteps 78F7725E-43AE9EE2-361B119F-28DDF476",
+        "objectiveId": "journal:check Ciri trail in Novigrad - new 353AC65B-4B4BABDC-727B6593-B7D5298B",
+        "condition": "manual",
+        "level": 7,
+        "regionId": "",
+        "visitSerial": 0
+      }
+    ],
+    "visitHistory": []
+  },
+  "loadSerial": 1,
+  "freshRegistryMatchVerified": false,
+  "diskDurabilityVerified": false,
+  "sessionToken": 110001,
+  "requestToken": 310001,
+  "rawLogSHA256": "8304ac39e883618d95331f1f9ee9e275ab9938412969dcd3970016c6616de093",
+  "fields": [
+    "1",
+    "1",
+    "1",
+    "6",
+    "1",
+    "VerificationRun",
+    "NativeBranch",
+    "PersistenceTest",
+    "Lineone\rLinetwo",
+    "0|5|0|0|0|1|1|1|0|0|0",
+    "1",
+    "0",
+    "0",
+    "",
+    "",
+    "",
+    "0",
+    "2",
+    "quest:Q301 Dreamer A7EA902C-4021DB99-121C2E86-77E6923D",
+    "journal:Visit Triss in her house 9C36F625-4B7C7972-133DA5A9-671C84FE",
+    "quest:STORY - Chapter 1 - Ciri's footsteps 78F7725E-43AE9EE2-361B119F-28DDF476",
+    "journal:check Ciri trail in Novigrad - new 353AC65B-4B4BABDC-727B6593-B7D5298B",
+    "1",
+    "1",
+    "quest:STORY - Chapter 1 - Ciri's footsteps 78F7725E-43AE9EE2-361B119F-28DDF476",
+    "journal:check Ciri trail in Novigrad - new 353AC65B-4B4BABDC-727B6593-B7D5298B",
+    "manual",
+    "7",
+    "",
+    "0",
+    "0"
+  ],
+  "storageCodec": "native_strchar_clamped_legacy_v1"
+}

@@ -1,0 +1,305 @@
+{
+  "status": "authored_native_component_proven_runtime_presence_and_world_points_unverified",
+  "source_kind": "native-authored-resource",
+  "world_depot_path": "levels/novigrad/novigrad.w2w",
+  "world_path_evidence": "read-only installed file metadata; present, 449473 bytes",
+  "source_depot_path": "levels/novigrad/quests/q303_treasure/novigrad/harbor_district/paths/q303_paths.w2l",
+  "source_sha256": "7cd49683755c2174a483e7b5f6ba153de9bf5871ca8613bd4a46d0144e92e1b5",
+  "bytes": 4312,
+  "format_version": 154,
+  "private_source": "/tmp/witcher-feasibility-current/authored-path-fixture/levels/novigrad/quests/q303_treasure/novigrad/harbor_district/paths/q303_paths.w2l",
+  "private_parser": "/tmp/witcher-feasibility-current/authored-path-fixture/parse_fixture.py",
+  "parser_sha256": "2649a2583b496dd88ad6396370c5117d09e2887d84968d3873f6505d5304e30d",
+  "private_geometry": "/tmp/witcher-feasibility-current/authored-path-fixture/parsed-authored-geometry-private.json",
+  "private_geometry_sha256": "907f790e0ed31431f5487dd6dc6132f9d46722b7ef190d3652e238ac309fb89c",
+  "chunks": [
+    {
+      "index": 1,
+      "class": "CLayer",
+      "parent_index": 0,
+      "offset": 785,
+      "size": 30,
+      "end": 815
+    },
+    {
+      "index": 2,
+      "class": "CEntity",
+      "parent_index": 1,
+      "offset": 815,
+      "size": 176,
+      "end": 991
+    },
+    {
+      "index": 3,
+      "class": "CPathComponent",
+      "parent_index": 2,
+      "offset": 991,
+      "size": 2569,
+      "end": 3560
+    }
+  ],
+  "entity_tag": "q303_pt_triss_to_witch_hunters",
+  "component_tag": "q303_pt_triss_to_witch_hunters",
+  "component_class": "CPathComponent",
+  "parent_link": "CPathComponent export parent_index=2 -> CEntity export; CEntity parent_index=1 -> CLayer",
+  "entity_tags_property_offset": 854,
+  "component_tags_property_offset": 3430,
+  "curve_property_offset": 991,
+  "curve_type": "ECurveType_Vector",
+  "stored_axis_count": 3,
+  "authored_point_count": 10,
+  "matching_axis_times": true,
+  "curve_and_axis_properties_exact_bounds": true,
+  "raw_geometry_published": false,
+  "transform_chain": {
+    "entity_property_offset": 865,
+    "component_property_offset": 3441,
+    "curve_initial_parent_property_offset": 3339,
+    "composition_verified": false,
+    "limits": "Serialized float triplets/flags parsed privately. No certified local-to-world composition, rotation/scale convention, or native GetWorldPoint comparison."
+  },
+  "runtime_tag_resolution": "not tested; quest-owned q303 layer may be unloaded at current checkpoint",
+  "nearby_to_current_gate": "unknown; current player coordinates unavailable",
+  "walkable": null,
+  "ground_route_validated": false,
+  "ambient_bounded_pass": [
+    {
+      "source": "levels/novigrad/communities/novigrad_poor_district/guards/guards_patrole.w2l",
+      "bytes": 14385,
+      "sha256": "615e0ae8f6a2fd10c18e3da5769c4db78367de18f097fe46c54ca8f4ea461dc7",
+      "CPathComponent_name_present": false,
+      "CWanderPointComponent_name_present": true,
+      "conclusion": "not a verified CPathComponent fixture"
+    },
+    {
+      "source": "levels/novigrad/communities/novigrad_citizen_district/guards/patrole.w2l",
+      "bytes": 21080,
+      "sha256": "ec37e28403c778509d95bfa173d6fbf0daca81593c1632adea16c1e8a2985738",
+      "CPathComponent_name_present": false,
+      "CWanderPointComponent_name_present": true,
+      "conclusion": "not a verified CPathComponent fixture"
+    }
+  ],
+  "smallest_next_acquisition": "Primary gate: bounded native navigation surface/segment query near current player, independent of quest layers. Authored-path gate remains separate: a loaded tagged native path or another proven read-only reader seam is still needed.",
+  "actions": {
+    "remote_reads_only": true,
+    "gui_or_actor_control": false,
+    "live_writes": false,
+    "game_launch": false
+  },
+  "first_runtime_trial": {
+    "command": "traveler_probe_authored_path(q303_pt_triss_to_witch_hunters, levels/novigrad/novigrad.w2w)",
+    "reported_status": "entity_count_rejected",
+    "world_and_tag_guards_passed": true,
+    "exact_entity_count": null,
+    "possible_counts": "0 or greater than the 8-entity bound",
+    "geometry_returned": false,
+    "crash_reported": false,
+    "conclusion": "This trial did not resolve an accepted bounded entity set; it does not prove global absence."
+  },
+  "world_startup_metadata": {
+    "private_source": "/tmp/witcher-feasibility-current/authored-path-fixture/levels/novigrad/novigrad.w2w",
+    "sha256": "e2816928b80e7ab4cee2ab4ba48d9e9df4a171c9633a48352c065ad2db4b841e",
+    "export_class": "CGameWorld",
+    "initial_hidden_property_offset": 307644,
+    "initial_hidden_property_type": "handle:C2dArray",
+    "serialized_reference": -2122,
+    "import_index_one_based": 2122,
+    "imported_resource": "levels/novigrad/novigrad_lg.csv",
+    "private_imported_copy": "/tmp/witcher-feasibility-current/authored-path-fixture/levels/novigrad/novigrad_lg.csv",
+    "imported_sha256": "57586ddabebbbcd2d80593ffbe333e2f8e4edd0dc0f26bdb8a075f575aae4894",
+    "header": "LayerGroupPath",
+    "data_row_count": 2005,
+    "fixture_group_listed_initially_hidden": {
+      "line": 1180,
+      "value": "world\\quests\\q303_treasure\\novigrad\\harbor_district\\paths"
+    },
+    "fixture_parent_listed_initially_hidden": {
+      "line": 1178,
+      "value": "world\\quests\\q303_treasure\\novigrad\\harbor_district"
+    },
+    "current_runtime_visibility": "not queried; startup defaults may later be changed by native quest/session logic"
+  },
+  "new_ambient_candidate": {
+    "source_depot_path": "levels/novigrad/descent/de9_destroyed_farmstead/path_for_pigs.w2l",
+    "sha256": "f79fb159ec50c8bbfb91ec409d42ed8e278afab021fb9a57f2baefd281aa20d3",
+    "bytes": 4476,
+    "version": 156,
+    "entity": {
+      "class": "CEntity",
+      "export_index": 2,
+      "parent_index": 1,
+      "name": "Path1",
+      "offset": 1372,
+      "size": 149,
+      "tags_field_present": false
+    },
+    "component": {
+      "class": "CPathComponent",
+      "export_index": 3,
+      "parent_index": 2,
+      "name": "CPathComponent0",
+      "offset": 1521,
+      "size": 1949,
+      "tags_field_present": false
+    },
+    "raw_geometry_public": false,
+    "tag_query_ready": false,
+    "current_runtime_presence": "not tested",
+    "near_gate": "unknown",
+    "conclusion": "A general authored path exists but no tag property is present in the parsed entity/component. Names are not tags. This is not a usable tagged live fixture."
+  },
+  "capped_ambient_search": {
+    "filename_candidates": 107,
+    "layers_inspected": 20,
+    "inspection": "bounded raw class-name screening; one positive CPathComponent export parsed separately",
+    "limitations": "No explicit name in these bytes does not rule out imported templates, derived components or native ground/navigation data. This scan is not runtime layer discovery.",
+    "observations": [
+      {
+        "relative": "novigrad/_novigrad_brothel_district/path_on_roofs_ns.w2l",
+        "bytes": 19539,
+        "sha256": "d920c2afbce42f14d9bcd5326ce4fed0de03a08c1a1185b8c11dff695c9f4c26",
+        "CPathComponent_name_present": false,
+        "raw_copy_retained": true
+      },
+      {
+        "relative": "novigrad/_novigrad_brothel_district/path_on_roofs.w2l",
+        "bytes": 180412,
+        "sha256": "aedef297a00d10a952b42bc601a6f7bda2e8b1d278f82aacfea19757cf0d405b",
+        "CPathComponent_name_present": false,
+        "raw_copy_retained": true
+      },
+      {
+        "relative": "novigrad_suburbian/windmill_village/paths.w2l",
+        "bytes": 19807,
+        "sha256": "8f38dc1467b01e4199b3efd5212ca29d133cf2b0fed1e565996efafdf1c4ecf7",
+        "CPathComponent_name_present": false,
+        "raw_copy_retained": true
+      },
+      {
+        "relative": "homestead/bridge_pontar/paths.w2l",
+        "bytes": 12789,
+        "sha256": "8634d3b3cfd3972aeeb0a476289e75f2a34ae06eb3dc7e355558ca2f48541435",
+        "CPathComponent_name_present": false,
+        "raw_copy_retained": true
+      },
+      {
+        "relative": "gustfields/gf10_guardpost/paths.w2l",
+        "bytes": 25142,
+        "sha256": "710558b9552d661f9a08ec8d3b5536316dc09877fa284844ac435116cd480929",
+        "CPathComponent_name_present": false,
+        "raw_copy_retained": true
+      },
+      {
+        "relative": "gustfields/defence_post/paths.w2l",
+        "bytes": 55535,
+        "sha256": "afa80702745fa138db5d9fc5685af726e2c1d89d42c4df0c78d7e71d5139dad9",
+        "CPathComponent_name_present": false,
+        "raw_copy_retained": true
+      },
+      {
+        "relative": "gustfields/gf16_vineyards/paths.w2l",
+        "bytes": 67586,
+        "sha256": "2d9356c2462cec0b338dea9fa01aedee5bd64b24de79850339669ceb9fc89299",
+        "CPathComponent_name_present": false,
+        "raw_copy_retained": true
+      },
+      {
+        "relative": "greyrocks/gr4_poppystone/paths.w2l",
+        "bytes": 32192,
+        "sha256": "caffd9b176270c22389b3487420d3f44ae995897ef9042d617809b035e8b2ad6",
+        "CPathComponent_name_present": false,
+        "raw_copy_retained": true
+      },
+      {
+        "relative": "witch_triangle/exterior/paths.w2l",
+        "bytes": 29215,
+        "sha256": "4e9c2a8c358df66fd352682180072502b513be13371496695dc23c20d679aea5",
+        "CPathComponent_name_present": false,
+        "raw_copy_retained": false
+      },
+      {
+        "relative": "witch_triangle/swamp/paths.w2l",
+        "bytes": 84290,
+        "sha256": "8d6a3a5456d08d1d6f7146e50305810f847a2be93313c437f231b893ac5c4b12",
+        "CPathComponent_name_present": false,
+        "raw_copy_retained": false
+      },
+      {
+        "relative": "spitfire_bluff/sb10_doomsday_worshippers/path.w2l",
+        "bytes": 8850,
+        "sha256": "3eb7b961a805b3c7633a59ab67f4e121373a4d17fbb4d296866718ad0bf8f9c0",
+        "CPathComponent_name_present": false,
+        "raw_copy_retained": false
+      },
+      {
+        "relative": "descent/de9_destroyed_farmstead/path_for_pigs.w2l",
+        "bytes": 4476,
+        "sha256": "f79fb159ec50c8bbfb91ec409d42ed8e278afab021fb9a57f2baefd281aa20d3",
+        "CPathComponent_name_present": true,
+        "raw_copy_retained": false
+      },
+      {
+        "relative": "gameplay/encounters/animals/birds/birds89_crow_sweetpath.w2l",
+        "bytes": 9729,
+        "sha256": "1a55710bd7c935ae9e69635b2c6b6cbe3bfa430c6b538422793fe1e79949124e",
+        "CPathComponent_name_present": false,
+        "raw_copy_retained": false
+      },
+      {
+        "relative": "gameplay/encounters/animals/birds/birds90_crow_sweetpath.w2l",
+        "bytes": 9728,
+        "sha256": "8ff6b40891a3ba2e1d71221d4695c8ef8b6c95aac51e074287a61aaee36d710a",
+        "CPathComponent_name_present": false,
+        "raw_copy_retained": false
+      },
+      {
+        "relative": "gameplay/encounters/animals/birds/birds91_crow_sweetpath.w2l",
+        "bytes": 9729,
+        "sha256": "6674e3b8eb2578a8ae715743754ee472fce5f57fb6db59f4317220842f033d53",
+        "CPathComponent_name_present": false,
+        "raw_copy_retained": false
+      },
+      {
+        "relative": "novigrad/passiflora/road.w2l",
+        "bytes": 19756,
+        "sha256": "c3a8f9c853e98df26182f508f91a438469e79735dc7459a081b403350ba97704",
+        "CPathComponent_name_present": false,
+        "raw_copy_retained": false
+      },
+      {
+        "relative": "novigrad/passiflora/road_new.w2l",
+        "bytes": 2614,
+        "sha256": "0d6a1c34e921a6193eec773ed938655582760721352979674b57f7f1c9dadaad",
+        "CPathComponent_name_present": false,
+        "raw_copy_retained": false
+      },
+      {
+        "relative": "novigrad/q303_witch_hunters_outpost/roads.w2l",
+        "bytes": 5892,
+        "sha256": "a11d6098468480e903f06e172ed74296da1d144ef4c20c6cb85a49893a252f93",
+        "CPathComponent_name_present": false,
+        "raw_copy_retained": false
+      },
+      {
+        "relative": "novigrad/theatre_square/road_tool.w2l",
+        "bytes": 6501,
+        "sha256": "408c30c8f755b1bf763c26a1e335e7dc325e78946e0a16e6d2391a37aa649ea1",
+        "CPathComponent_name_present": false,
+        "raw_copy_retained": false
+      },
+      {
+        "relative": "novigrad/_harbour_district/harbour_deco_foreland/roadtool.w2l",
+        "bytes": 39214,
+        "sha256": "bdb5e5353b16fd3045874dbd6eb733a8bde32226dfc74478960ffcc37fee4c8c",
+        "CPathComponent_name_present": false,
+        "raw_copy_retained": false
+      }
+    ]
+  },
+  "additional_private_parser": {
+    "path": "/tmp/witcher-feasibility-current/authored-path-fixture/parse_startup_and_ambient.py",
+    "sha256": "68b98b845af0fed384fdfca9a7644611648ecfa7cc1173ab5200fd80d7736b5c",
+    "result": "passed exact startup-import mapping, CSV fixture line, ambient parent/chunk and missing-tags assertions"
+  }
+}

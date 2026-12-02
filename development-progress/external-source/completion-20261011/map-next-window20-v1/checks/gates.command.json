@@ -1,0 +1,10 @@
+[
+  "javac",
+  "-cp",
+  "/tmp/witcher-audit/ffdec/ffdec-cli.jar",
+  "/mnt/data/user/agent-state/the-traveler/completion-20261011/map-next-window20-v1/gate/MutateInsertionArtifact.java",
+  "/mnt/data/user/agent-state/the-traveler/completion-20261011/map-next-window20-v1/gate/VerifyAllMap.java",
+  "/mnt/data/user/agent-state/the-traveler/completion-20261011/map-next-window20-v1/gate/VerifyManagement.java",
+  "/mnt/data/user/agent-state/the-traveler/completion-20261011/map-next-window20-v1/gate/VerifyOwnedBytecode.java",
+  "/mnt/data/user/agent-state/the-traveler/completion-20261011/map-next-window20-v1/gate/VerifySmallUiAssets.java"
+]

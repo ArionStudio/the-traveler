@@ -1,0 +1,143 @@
+{
+  "schemaVersion": 1,
+  "results": [
+    {
+      "kind": "worldmap",
+      "checks": [
+        {
+          "command": [
+            "java",
+            "-cp",
+            "/tmp/witcher-audit/ffdec/ffdec-cli.jar:/mnt/data/user/agent-state/the-traveler/combined-v3-import-pair-20261009-5e8a9821e59c4368bc6c534f47dea420/gate",
+            "VerifyImportedABC",
+            "/mnt/data/user/agent-state/the-traveler/import-traveler-combined-v3-worldmap-20261009-df5d3f8c98744c1891e2f2902e33276b/panel_worldmap.candidate.swf",
+            "/mnt/data/user/agent-state/the-traveler/import-traveler-combined-v3-worldmap-20261009-df5d3f8c98744c1891e2f2902e33276b/panel_worldmap.gfx"
+          ],
+          "result": {
+            "importedABCsByteIdentical": 7,
+            "assetConversionRuntimeVerified": false
+          }
+        },
+        {
+          "command": [
+            "java",
+            "-cp",
+            "/tmp/witcher-audit/ffdec/ffdec-cli.jar:/mnt/data/user/agent-state/the-traveler/combined-v3-import-pair-20261009-5e8a9821e59c4368bc6c534f47dea420/gate",
+            "VerifyAllMap",
+            "/mnt/data/user/agent-state/the-traveler/import-traveler-combined-v3-worldmap-20261009-df5d3f8c98744c1891e2f2902e33276b/panel_worldmap.gfx"
+          ],
+          "result": {
+            "schemaVersion": 1,
+            "valid": true,
+            "methodsChecked": 409,
+            "instructionsChecked": 38068,
+            "reachableInstructions": 38056,
+            "exceptionMethods": 3,
+            "exceptionHandlersSupported": true,
+            "exceptionEdgesConservative": true,
+            "typeVerification": false,
+            "nativeRuntimeVerified": false,
+            "failureCount": 0,
+            "failures": []
+          }
+        },
+        {
+          "command": [
+            "java",
+            "-cp",
+            "/tmp/witcher-audit/ffdec/ffdec-cli.jar:/mnt/data/user/agent-state/the-traveler/combined-v3-import-pair-20261009-5e8a9821e59c4368bc6c534f47dea420/gate",
+            "VerifyOwnedBytecode",
+            "/mnt/data/user/agent-state/the-traveler/import-traveler-combined-v3-worldmap-20261009-df5d3f8c98744c1891e2f2902e33276b/panel_worldmap.gfx",
+            "TravelerJourneyGroundWindow"
+          ],
+          "result": {
+            "schemaVersion": 1,
+            "valid": true,
+            "methodsChecked": 15,
+            "instructionsChecked": 1743,
+            "reachableInstructions": 1743,
+            "exceptionMethods": 0,
+            "exceptionHandlersSupported": true,
+            "exceptionEdgesConservative": true,
+            "typeVerification": false,
+            "nativeRuntimeVerified": false,
+            "failureCount": 0,
+            "failures": []
+          }
+        },
+        {
+          "command": [
+            "java",
+            "-cp",
+            "/tmp/witcher-audit/ffdec/ffdec-cli.jar:/mnt/data/user/agent-state/the-traveler/combined-v3-import-pair-20261009-5e8a9821e59c4368bc6c534f47dea420/gate",
+            "VerifyEditorClosures",
+            "/mnt/data/user/agent-state/the-traveler/import-traveler-combined-v3-worldmap-20261009-df5d3f8c98744c1891e2f2902e33276b/panel_worldmap.gfx",
+            "MapMenu",
+            "coKeyboard"
+          ],
+          "result": {
+            "schemaVersion": 1,
+            "valid": true,
+            "methodsChecked": 2,
+            "instructionsChecked": 69,
+            "reachableInstructions": 69,
+            "exceptionMethods": 0,
+            "exceptionHandlersSupported": true,
+            "exceptionEdgesConservative": true,
+            "typeVerification": false,
+            "nativeRuntimeVerified": false,
+            "failureCount": 0,
+            "failures": []
+          }
+        }
+      ],
+      "nativeUIRuntimeVerified": false
+    },
+    {
+      "kind": "ingamemenu",
+      "checks": [
+        {
+          "command": [
+            "java",
+            "-cp",
+            "/tmp/witcher-audit/ffdec/ffdec-cli.jar:/mnt/data/user/agent-state/the-traveler/combined-v3-import-pair-20261009-5e8a9821e59c4368bc6c534f47dea420/gate",
+            "VerifyImportedABC",
+            "/mnt/data/user/agent-state/the-traveler/import-traveler-combined-v3-ingamemenu-20261009-29506d6a7c6241c180b6d390bbc92812/panel_ingamemenu.candidate.swf",
+            "/mnt/data/user/agent-state/the-traveler/import-traveler-combined-v3-ingamemenu-20261009-29506d6a7c6241c180b6d390bbc92812/panel_ingamemenu.gfx"
+          ],
+          "result": {
+            "importedABCsByteIdentical": 1,
+            "assetConversionRuntimeVerified": false
+          }
+        },
+        {
+          "command": [
+            "java",
+            "-cp",
+            "/tmp/witcher-audit/ffdec/ffdec-cli.jar:/mnt/data/user/agent-state/the-traveler/combined-v3-import-pair-20261009-5e8a9821e59c4368bc6c534f47dea420/gate",
+            "VerifyAllMenu",
+            "/mnt/data/user/agent-state/the-traveler/import-traveler-combined-v3-ingamemenu-20261009-29506d6a7c6241c180b6d390bbc92812/panel_ingamemenu.gfx"
+          ],
+          "result": {
+            "schemaVersion": 1,
+            "valid": true,
+            "methodsChecked": 204,
+            "instructionsChecked": 16740,
+            "reachableInstructions": 16733,
+            "exceptionMethods": 2,
+            "exceptionHandlersSupported": true,
+            "exceptionEdgesConservative": true,
+            "typeVerification": false,
+            "nativeRuntimeVerified": false,
+            "failureCount": 0,
+            "failures": []
+          }
+        }
+      ],
+      "nativeUIRuntimeVerified": false
+    }
+  ],
+  "officialImportedBytecodeVerified": true,
+  "nativeUIRuntimeVerified": false,
+  "cloneInstalled": false
+}

@@ -1,0 +1,44 @@
+{
+  "startedUtc": "2026-10-08T07:27:05.892360+00:00",
+  "complete": true,
+  "editorAbsentBefore": true,
+  "originalFiles": [
+    {
+      "path": "C:/WitcherMod/project/the_traveler/the_traveler.w3edit",
+      "sha256": "292da4a24c339d2c16fbb2aaae72206e5518a9a6ae451abc712e7b2c2107fcc1",
+      "unchanged": true
+    },
+    {
+      "path": "C:/WitcherMod/project/the_traveler/workspace/gameplay/gui_new/swf/worldmap/panel_worldmap.redswf",
+      "sha256": "001231609222a6451ace6a381f25a4adc29b6fb27416de902cea83686c44b1fd",
+      "unchanged": true
+    },
+    {
+      "path": "C:/WitcherMod/project/the_traveler/LocalEditorStringDataBaseW3_UTF8_mod.db",
+      "sha256": "a65a60009f8b0a1daba326e0e9ad5f3c5a795e8c255da102a539cc6c964dc7c9",
+      "unchanged": true
+    }
+  ],
+  "postPrepareSaveEvents": [],
+  "editorLogSHA256": "5e66c476219c9d0b356e40b783d670b45ab00ae41099ab82c2d64e4be29c824e",
+  "iniBackupReconciliation": {
+    "initialAttemptStoppedBeforeWrites": true,
+    "remoteBaselineSHA256": "5994c0ff489958b7c2ce7a1abcf1980051fa630314b5c546d83c4f39c3226356",
+    "chosenBackup": "desktop-runner-v1/r4LavaEditor2.before.ini",
+    "chosenSHA256": "feae35bf78bf9eb49199344213dd78993a9f551b5d7f26083359e3b20ff9a055",
+    "difference": "Remote baseline has different Asset Browser path and older debug console history. Both retain original project and same window layout. Restore local before-automation snapshot; both backups preserved."
+  },
+  "ini": {
+    "path": "C:/Program Files (x86)/Steam/steamapps/common/The Witcher 3 REDkit/bin/r4LavaEditor2.ini",
+    "beforeSHA256": "ce14a24ec38de39c05a9767018840c86b986ec39e986771b6da20286b9ca230e",
+    "restoredSHA256": "feae35bf78bf9eb49199344213dd78993a9f551b5d7f26083359e3b20ff9a055",
+    "verified": true
+  },
+  "workerStopRequestedUtc": "2026-10-08T07:32:12.142565+00:00",
+  "finalStatus": {
+    "editorProcesses": [],
+    "workerPidPresent": false,
+    "taskState": "Ready"
+  },
+  "completedUtc": "2026-10-08T07:32:15.059681+00:00"
+}

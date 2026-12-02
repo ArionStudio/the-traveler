@@ -1,0 +1,225 @@
+{
+  "sourceBaseline": {
+    "bootstrap_chain.py": "110950dcdb76da9c049ea2dfd53aa5a3ed181a7873a864d0c4fa5776ebe5c9f7",
+    "created_save_chain.py": "c1b916e7401f28bea5447ffad6692e954faaf6518dbc2a035df91e3b825417c0",
+    "created_save_load.py": "db909e0ccdcc9c3876e3e1d11fba644fa428fe2dce3c5c3ed3176087ebc5c581",
+    "created_save_loader.py": "37a6f1df92108ef5b7cae2471758a9524f7a25d9861b460213f74646ff4ebc50",
+    "created_save_operation.py": "386b73053229c06f242b0084ba555438c9329ba0b45f76e31b2dd788d81b4698",
+    "isolated_cold_prepare.py": "63d5e9343f7dafd707943375f82c4272b96a014d74c5070d9c9d2239173fa3bc",
+    "isolated_relaunch.py": "a63b9e5fe999f241353d5a2c98486c3f9ab5a788e703c9fa9c04a0ece0a1fd38",
+    "lifecycle.py": "76e37de1c534e56337f97b93e526b15c2e329f09e40995dc42afd71dab6ea939"
+  },
+  "sourceManifestSHA256": "f6f910499cc4c1822136371c9047b56fee6234edeaa8654f69c16a7e491afb22",
+  "files": {
+    "created_save_success.py": "7b133d2e7076732be074cbdaffbdebf8d4faf986c73955884e99a7d374ec2429",
+    "isolated_cold_prepare.py": "656dfc36d54f9a1d04cec04a0ac361300c1cf2a6cf6844163227e7529ccaaec9",
+    "worker.diff": "1a0a170f1902bc2dc559a0ca23206d0743a54c1a5bfd808983a95cc9c254c283",
+    "bootstrap_chain.py": "6f24642b1a8f6c205c8d85f4102d02cd9ab0eba4cf12effc0a73f2daeb6eaece",
+    "worker.ps1": "bb0a4dc1a77b697c3ecc133260c4b764cb021744aced0203d3e464874a30696e",
+    "created_save_loader.py": "37a6f1df92108ef5b7cae2471758a9524f7a25d9861b460213f74646ff4ebc50",
+    "isolated_relaunch.py": "c0ea72cd81067a6d8be6739df2d1fc400dd9e21337ed5f47266ddd5b79adf2bf",
+    "isolated_persistence.py": "373a3034fbcfcdac1160b96d71f3efdea26ae57d74388d41fd669b99cf616b09",
+    "created_save_operation.py": "62707f36074abaa9c2c2ee656b3f230e701aefdef11753b1cc5922694229b394",
+    "created_save_load.py": "38f233a3ed856cbf730d3e8fcbea0a6eebaea748df28a82d9010f3eb34e87102",
+    "isolated_profile.py": "1ab4be1f0be138bd9b25a722018771d5f71945d241ba2d90a8708208f1274e33",
+    "created_save_chain.py": "caf2eab133256808f36adff2cfdc97c94565d1323ae9dbc00a095c42df5f52ed",
+    "created_save_intermediary.py": "146457cdf73f6314bacbf83aff8219788542e1d74d97a21838c27f7b27c69fd8",
+    "lifecycle.py": "76e37de1c534e56337f97b93e526b15c2e329f09e40995dc42afd71dab6ea939",
+    "minimum_graphics.py": "c4e228a11ab7bd61ccc1bad75c11dcf23ef3613ff8abf74153edde4c9a36e8a7",
+    "minimum_graphics_gate.py": "0b13bf473e2b6b5e7590231e21bb289b1bde4fd3d8bb1d1d2e5e227f77f8f048"
+  },
+  "nativeExecuted": false,
+  "runningPackageChanged": false,
+  "changedFunctions": [
+    "created_save_load.observed_receipts",
+    "created_save_chain.validate_selection",
+    "created_save_operation.HistorySnapshot.__init__",
+    "created_save_operation.ContextSnapshot.__init__",
+    "created_save_operation._selection",
+    "bootstrap_chain.MODULES"
+  ],
+  "nativeMemoRewritten": false,
+  "phase4Fabricated": false,
+  "parentManifestSHA256": "2a9bf4c1987b1b1a1de57f386a909fdbafda66c8f1d654df2bd9867f2edc1b3d",
+  "parentFiles": {
+    "bootstrap_chain.py": "6f24642b1a8f6c205c8d85f4102d02cd9ab0eba4cf12effc0a73f2daeb6eaece",
+    "created_save_chain.py": "76d690f08fb7aefc253529a8fa7da69f406db4445afee7f0a20ebfdda9b32e0d",
+    "created_save_load.py": "38f233a3ed856cbf730d3e8fcbea0a6eebaea748df28a82d9010f3eb34e87102",
+    "created_save_loader.py": "37a6f1df92108ef5b7cae2471758a9524f7a25d9861b460213f74646ff4ebc50",
+    "created_save_operation.py": "1bdd35c9411f1d2b377f9c26fc95c9cc55795858e1cdd5cb895b9f2d284c241d",
+    "isolated_cold_prepare.py": "656dfc36d54f9a1d04cec04a0ac361300c1cf2a6cf6844163227e7529ccaaec9",
+    "isolated_relaunch.py": "c0ea72cd81067a6d8be6739df2d1fc400dd9e21337ed5f47266ddd5b79adf2bf",
+    "lifecycle.py": "76e37de1c534e56337f97b93e526b15c2e329f09e40995dc42afd71dab6ea939",
+    "created_save_intermediary.py": "146457cdf73f6314bacbf83aff8219788542e1d74d97a21838c27f7b27c69fd8",
+    "isolated_persistence.py": "1bd3651abe445d42450951c48b88dd2e7d51e5391fca020ca9e99d63fff753df",
+    "worker.ps1": "21fd06885009bce9c873a0b181b32b26db689949d0ca7304b7059b426d90b1e9",
+    "isolated_profile.py": "1ab4be1f0be138bd9b25a722018771d5f71945d241ba2d90a8708208f1274e33",
+    "created_save_success.py": "7b133d2e7076732be074cbdaffbdebf8d4faf986c73955884e99a7d374ec2429"
+  },
+  "overlayExtension": {
+    "beforeSHA256": "49784f6b5302e297bf3a36b2630964b5704864cd8f516d1253cc684ad9f6cede",
+    "afterSHA256": "b05b486f345513f75cdafb40314e303d05d63cc14f355078457c382205cd01d1",
+    "exactCounts": [
+      0,
+      2,
+      4,
+      6,
+      8,
+      10
+    ],
+    "changedSeams": [
+      "overlay_constants",
+      "prepare_spec_exact_overlay_sets"
+    ],
+    "workerSourceSHA256": "9639e72d70c03b1a06898b0543f6b5e99dc5739453a47c330a1d400f3e2ddb13"
+  },
+  "nativeReadBroker": {
+    "sourceSHA256": "1ae87a8de44ebdff6c2c44405a6f848d3a373ec20a3e0a0a7170ca5667c91f11",
+    "changedSeams": [
+      "bounded_hash_pinned_native_worker_extraction"
+    ]
+  },
+  "historicalHelpersUnchanged": false,
+  "saveProvenanceUnchanged": true,
+  "confirmedIntermediaryExtension": true,
+  "maxHistoricalPins": 13,
+  "existingSavePhase9Preserved": true,
+  "nativeCloseInvented": false,
+  "checkpointRestorationVerified": false,
+  "diskDurabilityVerified": false,
+  "clientInventoryFreshness": {
+    "changedModules": [
+      "isolated_cold_prepare.py",
+      "isolated_relaunch.py",
+      "isolated_persistence.py",
+      "created_save_operation.py"
+    ],
+    "previousSHA256": {
+      "isolated_cold_prepare.py": "63d5e9343f7dafd707943375f82c4272b96a014d74c5070d9c9d2239173fa3bc",
+      "isolated_relaunch.py": "eee018df362e56cbf3539ec29901db53dafb24626b3a8c5e8894ed34f5783d22",
+      "isolated_persistence.py": "9f9f8728c7d4ce5bc450cee3d96ddacd36b2f56bf79713b2a7856b71847b1076",
+      "created_save_operation.py": "7544030d453bc1133b463a8725fe0e4f2b6a70eeb39f4634be82acc487337b8d"
+    },
+    "maximumSeconds": 120,
+    "remoteTimestampPreserved": true,
+    "typedInProcessReceipt": true,
+    "responseHashAndAttemptBound": true,
+    "workerUnchanged": true,
+    "coldProfileMaximumSeconds": 30
+  },
+  "nativeAbsenceClockRepair": {
+    "parent": "/mnt/data/user/agent-state/the-traveler/created-save-list-client-clock-v9",
+    "parentManifestSHA256": "eb189de71a2882a4e854026754a424e70b20c987f8bd98464aa68c73bdac9ca9",
+    "maximumSeconds": 120,
+    "originalTimestampsPreserved": true,
+    "nativeOutboxVerified": true,
+    "sharedDeadlineClockRepair": false,
+    "nativeExecuted": false
+  },
+  "nativeDecimalClockRepair": {
+    "parent": "/mnt/data/user/agent-state/the-traveler/created-save-list-client-clock-v10",
+    "parentManifestSHA256": "c518f3a015476780ee8f0adb7ff8e9f86efdd59ca0fd32c182e77a1362868447",
+    "changedRuntimeFiles": [
+      "worker.ps1",
+      "isolated_persistence.py"
+    ],
+    "elapsedJSONNumberTypes": [
+      "System.Double",
+      "System.Decimal",
+      "System.Int32",
+      "System.Int64"
+    ],
+    "sameFiniteNonnegativeMaximumSeconds": 120,
+    "nativeExecuted": false
+  },
+  "nativeClockScopeRepair": {
+    "parent": "/mnt/data/user/agent-state/the-traveler/created-save-list-client-clock-v10-1",
+    "parentManifestSHA256": "f0b410bb25317c0f08a2698d94491997f9c1c7d456b100ae4aa445928b375029",
+    "changedRuntimeFiles": [
+      "worker.ps1",
+      "isolated_persistence.py"
+    ],
+    "workerLookupScope": "script:Root",
+    "nativeTestCallerRootShadowed": true,
+    "nativeExecuted": false
+  },
+  "processLocalIntelPreference": {
+    "parent": "/mnt/data/user/agent-state/the-traveler/created-save-list-client-clock-v10-2",
+    "parentManifestSHA256": "5d32f8d7e7d2c43e661791f81ab8e0723064d46ce484360e2bd70f56b3579b37",
+    "changedRuntimeFiles": [
+      "worker.ps1",
+      "isolated_persistence.py",
+      "bootstrap_chain.py",
+      "isolated_profile.py"
+    ],
+    "exactArguments": "-forceshadercacheusage -useGpuByVendorId=3",
+    "nativeExecuted": false,
+    "installPerformed": false,
+    "staticEvidence": "/mnt/data/user/agent-state/the-traveler/windows-resume-20261010/gpu-static-review/report.json",
+    "staticEvidenceSHA256": "52b0c8e2766917ce408315b2217a1d02d91ca2eb871e096a6f375c76392f620d",
+    "attachmentCompatibility": "Private pinned isolated_profile accepts only either original exact command or exact Intel command; rejects mixed conflicting observations and arbitrary extra arguments. Shared repository unchanged.",
+    "privateProfileSourceSHA256": "75a3ae89ba83189e18270a110110084419ced858491dcef429585c687e928c66"
+  },
+  "successfulSaveColdSelection": {
+    "parent": "/mnt/data/user/agent-state/the-traveler/created-save-list-intel-v11",
+    "changedRuntimeFiles": [
+      "created_save_chain.py",
+      "created_save_success.py",
+      "bootstrap_chain.py"
+    ],
+    "kind": "accepted_created_save",
+    "scope": "One cold restart from successful phase4 or phase6; no claimed cold durability without separate before/after snapshot proof",
+    "nativeExecuted": false
+  },
+  "v13LaunchReadiness": {
+    "parentManifestSHA256": "0f55d5c85b9d585d2d80826ae25299f94faba5cc8e113ac1dcffd1c4ba9eb724",
+    "changedFiles": [
+      "worker.ps1",
+      "isolated_persistence.py"
+    ],
+    "maximumModuleWaitMilliseconds": 3000,
+    "startProcessCallsPerRelaunch": 1,
+    "nativeExecuted": false,
+    "priorFailureReconciled": false
+  },
+  "v14ReadBoundRepair": {
+    "parent": "/mnt/data/user/agent-state/the-traveler/created-save-launch-module-v13",
+    "priorBound": 103835,
+    "currentBound": 105487,
+    "workerHashUnchanged": true,
+    "nativeExecuted": false
+  },
+  "v15RepeatedHistory": {
+    "maximumDepth": 4,
+    "maximumPins": 29,
+    "workerUnchanged": true,
+    "historyIdentitiesRebound": false,
+    "nativeExecuted": false
+  },
+  "cachedHistoryCurrentInventory": {
+    "parent": "/mnt/data/user/agent-state/the-traveler/created-save-repeat-history-v15",
+    "parentManifestSHA256": "9a8364a79d3761f6a78e67eee6a486a764b817a853a5d40f809db5b0178fa094",
+    "changedModules": [
+      "created_save_chain.py"
+    ],
+    "allNestedPinsRehashed": true,
+    "currentInventoryStillChecked": true,
+    "nativeFreshnessSeconds": 30,
+    "workerUnchanged": true,
+    "nativeExecuted": false
+  },
+  "graphicsAdapterPreparation": {
+    "parentManifestSHA256": "7f0a833b0830ad9ffea6cdc09d19a341388e51fbd8afd983828e5f8e20767a8d",
+    "parentWorkerSHA256": "21fd06885009bce9c873a0b181b32b26db689949d0ca7304b7059b426d90b1e9",
+    "argument": "-useGpuByVendorId=1",
+    "staticMeaning": "NVIDIA internal vendor enum; not PCI vendor or adapter ordinal",
+    "changedModules": [
+      "worker.ps1",
+      "isolated_persistence.py"
+    ],
+    "nativeReadGuardsUnchanged": true,
+    "nativeInspectorWorkerPinUpdated": true,
+    "installed": false,
+    "nativeAdapterVerified": false
+  }
+}

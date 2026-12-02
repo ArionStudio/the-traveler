@@ -1,0 +1,16 @@
+{
+  "device": "desktop-clarke",
+  "kind": "knowledge",
+  "subject": "redkit-windows:viewport-activation-and-native-smoke",
+  "text": "Verified REDkit build5.0.1044630 on Windows: left-click centre of exact UIA EditorViewport before game input. Main foreground or child focus alone did not activate game input; right-click gamefocus was insufficient. Use unshifted CONSOLE/VK192; TILDE/Shift opens overlay. Verification clone completed20 same-map Planner reopen/list/details cycles, healthy native status503, end504 released owned pause/save lock, normal CloseGame+editor close.71 baseline saves unchanged. These are warm Planner cycles, not20 map reloads or five cold lifecycles.",
+  "value": {
+    "evidence": "/mnt/data/user/agent-state/the-traveler/windows-resume-20261008/cycle-05",
+    "build": "5.0.1044630",
+    "cycle": "05",
+    "warmPlannerCycles": 20,
+    "coldCyclesAccepted": 1
+  },
+  "source": "Native screenshots, correlated schema2 receipts, process exit and save hash comparison2026-10-08",
+  "tool": "redkit-desktop-runner",
+  "ttl": 604800
+}

@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "recordedUtc": "2026-10-08T02:18:30.346377+00:00",
+  "scope": "isolated same-GUI-lifetime bookmark membership prototype; dependency coverage unknown; navigation disabled",
+  "files": {
+    "mod-development/native-ui-probe/source/planner_manual_selection.ws": "dff3dae3fa5e69215f675d3a126740feb13f7e01e5b6138e200a12c8dd3c7426",
+    "mod-development/verification/probes/traveler_manual_selection_probe.ws": "ce91a184275595a231b55748e425b2906c33eacda4b76dadb4a6107567572ec5",
+    "mod-development/native-ui-probe/test-manual-selection.py": "126011e557244ee08c1986e299267ad04bb272852356efe2303d55dac80b282f"
+  },
+  "unchangedCompileDependencies": {
+    "planner_journal_catalogue.ws": "23efaa3237430a9e49809d234cdd6ef306085e3185921866eb249a2d34706dcd",
+    "planner_journal_browser_owner.ws": "5b4511dbf87db507121fca8a2ecadd59249f48907f48f4e6ac3e6fd8f6bbf9e8",
+    "planner_objective_details.ws": "859e1601a0dae1662bcba626c5934c5a1522aca438fb8b8f20c3df771417b566"
+  },
+  "staging": {
+    "atUtc": "2026-10-08T02:16:36.700619+00:00",
+    "script": "if(Get-Process wcc_lite -ErrorAction SilentlyContinue){throw 'Another WCC is active'};[void][IO.Directory]::CreateDirectory('C:/WitcherMod/verification/manual-selection-20261008-v1/outputs/v4'); & 'C:/WitcherMod/verification/manual-selection-20261008-v1/run-tool.ps1' -Name 'compile-manual-selection-v4' -Arguments 'compilescripts C:/WitcherMod/verification/g0-isolated/depot/scripts -patch=C:/WitcherMod/verification/manual-selection-20261008-v1/source -out=C:/WitcherMod/verification/manual-selection-20261008-v1/outputs/v4/ -agreetoterms -noninteractivecrash -uncookDir C:/WitcherMod/verification/g0-isolated/depot/ -workspaceDir C:/WitcherMod/verification/manual-selection-20261008-v1/workspace/' -TimeoutMs 60000",
+    "sources": {
+      "mod-development/native-ui-probe/source/planner_manual_selection.ws": "dff3dae3fa5e69215f675d3a126740feb13f7e01e5b6138e200a12c8dd3c7426",
+      "mod-development/verification/probes/traveler_manual_selection_probe.ws": "ce91a184275595a231b55748e425b2906c33eacda4b76dadb4a6107567572ec5"
+    },
+    "argumentPreparationFailure": "initial invocation used wrong wrapper parameter names; no WCC launched/no receipt"
+  },
+  "nativeCompile": {
+    "receipt": {
+      "Name": "compile-manual-selection-v4",
+      "Executable": "C:\\WitcherMod\\verification\\g0-isolated\\toolkit\\bin\\x64_RedKit\\wcc_lite.exe",
+      "GameLaunchRequested": false,
+      "ProcessId": 10132,
+      "StartedUtc": "2026-10-08T02:16:39.3436612Z",
+      "Status": "exited",
+      "ExitCode": 0,
+      "Arguments": "compilescripts C:/WitcherMod/verification/g0-isolated/depot/scripts -patch=C:/WitcherMod/verification/manual-selection-20261008-v1/source -out=C:/WitcherMod/verification/manual-selection-20261008-v1/outputs/v4/ -agreetoterms -noninteractivecrash -uncookDir C:/WitcherMod/verification/g0-isolated/depot/ -workspaceDir C:/WitcherMod/verification/manual-selection-20261008-v1/workspace/"
+    },
+    "sourceFiles": 5,
+    "baseFiles": 1527,
+    "patchCodeNodes": 10537,
+    "patchScriptErrors": 0,
+    "baselineBootstrapErrorLines": 26,
+    "concurrentEditorPortBindErrors": 2,
+    "scriptCompiledCodeSourceMetadataAssertions": 45,
+    "artifact": "/mnt/data/user/agent-state/the-traveler/manual-selection-20261008-v1/blob-v4.rsblob",
+    "bytes": 39956,
+    "sha256": "19d88f1a23c0eaff45926d65b8a3f73336c733315e89b5aca8acf92c8ed04f28"
+  },
+  "tests": {
+    "actualSourceCases": 35,
+    "behavioralMutationControls": 8,
+    "receipt": "/mnt/data/user/agent-state/the-traveler/manual-selection-20261008-v1/tests-final.txt",
+    "exitCode": 0
+  },
+  "runtime": {
+    "tested": false,
+    "deployed": false,
+    "guiActions": false,
+    "originalProjectWrites": false
+  },
+  "verifiedNativeHookSignatures": {
+    "source": "/tmp/witcher-audit/route-display-bridge-readonly/r4guimanager.ws",
+    "sha256": "5d3b3c9259364c15a071a55f2fd7d90185cba1dbe0c065ae9b9e50d307748312",
+    "OnGameStart": 250,
+    "OnGameEnd": 280,
+    "OnWorldEnd": 288
+  },
+  "limitations": [
+    "Wrappers accepted by compiler; actual native lifecycle interception needs verification-clone runtime proof.",
+    "Same-GUI lifetime owner/run epoch is explicit transient state, not detected playthrough/save identity; load/world/game end fail closed and hide retained old membership.",
+    "Completion/status are freshly read native facts; no prerequisites are inferred, and bookmark reordering is explicitly unverified.",
+    "No persistence or AS/UI integration. Same-count native hierarchy replacement and native-query latency are not proven by mocks."
+  ],
+  "probe": "traveler_probe_manual_selection(positiveToken): existing bound browser and empty owned store only; add2/move/read/remove2; succeeds only tested=true cleanup=true count=0; never launch/change menus or mutate journal/save/tracking"
+}

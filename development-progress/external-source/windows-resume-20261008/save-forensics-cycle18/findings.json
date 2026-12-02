@@ -1,0 +1,101 @@
+{
+  "schemaVersion": 1,
+  "atUtc": "2026-10-08T06:34:23.373973+00:00",
+  "scope": "Read-only Windows filesystem/Steam cloud text log; no GUI, API calls, remote mutations, restoration, or deletion.",
+  "missingExpectedFiles": [
+    {
+      "LastWriteTimeUtc": "2026-10-06T03:10:58.0000000Z",
+      "SHA256": "e816b1f03eaadf2723386b2b0c9f2305b6cb31117899c9f50856e3410488bbd0",
+      "Name": "AutoSave_108d8d_7ea49400_14aee0b.json",
+      "CreationTimeUtc": "2026-10-08T04:05:21.9410218Z",
+      "Length": 423
+    },
+    {
+      "LastWriteTimeUtc": "2026-10-06T03:10:59.0000000Z",
+      "SHA256": "956b7385b711e3e9221bbe4f6cb93a95eeb1492d59ab9e288359dbcc98593107",
+      "Name": "AutoSave_108d8d_7ea49400_14aee0b.png",
+      "CreationTimeUtc": "2026-10-08T04:05:22.2991097Z",
+      "Length": 41819
+    },
+    {
+      "LastWriteTimeUtc": "2026-10-06T03:10:58.0000000Z",
+      "SHA256": "3dde55e0f28c952058041b8059c9684efb1ee47a2a35204b0f16cbf337b79a42",
+      "Name": "AutoSave_108d8d_7ea49400_14aee0b.sav",
+      "CreationTimeUtc": "2026-10-08T04:05:22.0016566Z",
+      "Length": 1146429
+    }
+  ],
+  "copySearchEvidence": [
+    "exact-name-copy-search.json",
+    "exact-byte-copy-search.json",
+    "documents-known-witcher-directories.json",
+    "documents-verification-backup-search.json"
+  ],
+  "recovery": {
+    "json": {
+      "state": "exact_bytes_found_and_archived_privately",
+      "windowsSource": "C:/WitcherMod/verification/desktop-runner-v1/baseline/gamesaves/CheckPoint_fa7a8_7ea49400_ebe1a3.json",
+      "privateCopy": "/mnt/data/user/agent-state/the-traveler/windows-resume-20261008/save-forensics-cycle18/recoverable-exact-AutoSave_108d8d_7ea49400_14aee0b.json",
+      "bytes": 423,
+      "sha256": "e816b1f03eaadf2723386b2b0c9f2305b6cb31117899c9f50856e3410488bbd0"
+    },
+    "png": {
+      "state": "no_exact_copy_found_in_completed_scopes",
+      "sha256": "956b7385b711e3e9221bbe4f6cb93a95eeb1492d59ab9e288359dbcc98593107"
+    },
+    "sav": {
+      "state": "no_exact_copy_found_in_completed_scopes",
+      "sha256": "3dde55e0f28c952058041b8059c9684efb1ee47a2a35204b0f16cbf337b79a42"
+    }
+  },
+  "nativeAutosaveEvidence": {
+    "source": "../cycle18/console-receipts.log",
+    "excerpt": "native-unlock-autosave-window.txt",
+    "sequence": [
+      {
+        "line": 871,
+        "nativeLocalTime": "08:28:18",
+        "event": "NoSave verification lock unlock to0"
+      },
+      {
+        "line": 872,
+        "nativeLocalTime": "08:28:18",
+        "event": "end1890 acknowledges saves_lockedfalse/ownedpausefalse"
+      },
+      {
+        "line": 873,
+        "nativeLocalTime": "08:28:19",
+        "event": "doing autosave"
+      },
+      {
+        "line": 874,
+        "nativeLocalTime": "08:28:19",
+        "event": "reason every X minutes"
+      },
+      {
+        "line": 880,
+        "nativeLocalTime": "08:28:19",
+        "event": "writes AutoSave_11eed1_7ea49c00_21c4e19"
+      },
+      {
+        "line": 955,
+        "nativeLocalTime": "08:28:19",
+        "event": "OnSaveCompleted SGT_AutoSave true"
+      }
+    ],
+    "filesystemCreationUtc": "2026-10-08T06:28:19.620Z",
+    "inference": "The live end-before-Stop window permits the due native timed autosave. This confirms creation origin; deletion/rotation of the old triplet is consistent but not directly identified by these log lines."
+  },
+  "steamLogEvidence": {
+    "source": "C:/Program Files (x86)/Steam/logs/cloud_log.txt",
+    "excerpt": "steam-cloud-window-private.txt",
+    "observation": "06:05:20-labelled AppID292030 ValidateCache lines say all9 old extras were missing from disk with remote stateunknown and removecacheentries; does not identify who deletedthefiles. Timestampzone not independently established for Steam textlog."
+  },
+  "limits": [
+    "Search is complete within recorded scoped roots and caps, not all Windows volumes, RecycleBin, filesystem snapshots, or remote Steam Cloud.",
+    "C:/WitcherMod/depot is native uncooked content and was excluded from backup searches.",
+    "No exact original SAV/PNG recovered; do not claim triplet restored.",
+    "Original71 baseline unchanged is parent integrity-report evidence, not an independent wholebaseline rerun here."
+  ],
+  "recommendedNextStep": "Change opt-in harness shutdown to keep own save lock/pause until nativegameclose and release through proven end-of-game cleanup, with root/journalagent native acceptance; do not unlock a live due-autosave session before Stop."
+}

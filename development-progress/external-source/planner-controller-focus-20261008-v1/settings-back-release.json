@@ -1,0 +1,59 @@
+{
+  "actualV9": [
+    {
+      "key": "PAD_B_CIRCLE",
+      "afterDown": {
+        "open": true,
+        "settings": false,
+        "handled": true
+      },
+      "afterUp": {
+        "open": false,
+        "settings": false,
+        "handled": true
+      }
+    },
+    {
+      "key": "ESCAPE",
+      "afterDown": {
+        "open": true,
+        "settings": false,
+        "handled": true
+      },
+      "afterUp": {
+        "open": false,
+        "settings": false,
+        "handled": true
+      }
+    }
+  ],
+  "candidate": [
+    {
+      "key": "PAD_B_CIRCLE",
+      "afterDown": {
+        "open": true,
+        "settings": false,
+        "handled": true
+      },
+      "afterUp": {
+        "open": true,
+        "settings": false,
+        "handled": true
+      }
+    },
+    {
+      "key": "ESCAPE",
+      "afterDown": {
+        "open": true,
+        "settings": false,
+        "handled": true
+      },
+      "afterUp": {
+        "open": true,
+        "settings": false,
+        "handled": true
+      }
+    }
+  ],
+  "interpretation": "Settings closes on Back DOWN; before fix matching UP closes outer Planner. Candidate consumes only retained rsHeld release; ordinary outer Back remains native owned behavior."
+}

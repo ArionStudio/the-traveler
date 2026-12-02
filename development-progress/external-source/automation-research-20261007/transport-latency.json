@@ -1,0 +1,14 @@
+{
+  "operation": "Fresh SSH + Windows PowerShell -NoProfile invocation; read-only constant output",
+  "milliseconds": [
+    878.44,
+    918.42,
+    1387.99,
+    1459.6,
+    799.86
+  ],
+  "minimum": 799.86,
+  "maximum": 1459.6,
+  "median": 918.42,
+  "note": "Not input latency or full GUI action measurement."
+}

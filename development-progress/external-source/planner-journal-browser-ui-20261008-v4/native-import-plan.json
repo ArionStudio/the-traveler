@@ -1,0 +1,19 @@
+{
+  "operation": "import-traveler-journal-browser-ui-v4-20261008-0209798a",
+  "target": "user@windows-pc",
+  "source": "C:/WitcherMod/verification/native-map-slice-v1/browser-candidates/import-traveler-journal-browser-ui-v4-20261008-0209798a/source/panel_worldmap.swf",
+  "output": "C:/WitcherMod/verification/native-map-slice-v1/browser-candidates/import-traveler-journal-browser-ui-v4-20261008-0209798a/outputs/panel_worldmap.redswf",
+  "workspace": "C:/WitcherMod/verification/native-map-slice-v1/browser-candidates/import-traveler-journal-browser-ui-v4-20261008-0209798a/workspace/",
+  "helper": "C:/WitcherMod/verification/native-map-slice-v1/source/planner-bridge-v23/run-owned-tool.ps1",
+  "arguments": "import -depot=local -file=C:/WitcherMod/verification/native-map-slice-v1/browser-candidates/import-traveler-journal-browser-ui-v4-20261008-0209798a/source/panel_worldmap.swf -out=C:/WitcherMod/verification/native-map-slice-v1/browser-candidates/import-traveler-journal-browser-ui-v4-20261008-0209798a/outputs/panel_worldmap.redswf -agreetoterms -noninteractivecrash -uncookDir C:/WitcherMod/verification/g0-isolated/depot/ -workspaceDir C:/WitcherMod/verification/native-map-slice-v1/browser-candidates/import-traveler-journal-browser-ui-v4-20261008-0209798a/workspace/",
+  "sourceSHA256": "c650260370207ac2794ba830111cc7a36d890adad68452b32d45ef9b6ef6a826",
+  "originalProjectFiles": [
+    "C:/WitcherMod/project/the_traveler/the_traveler.w3edit",
+    "C:/WitcherMod/project/the_traveler/LocalEditorStringDataBaseW3_UTF8_mod.db",
+    "C:/WitcherMod/project/the_traveler/workspace/gameplay/gui_new/swf/worldmap/panel_worldmap.redswf"
+  ],
+  "nativeRuntimeVerified": false,
+  "GUIInputRequested": false,
+  "liveFilesChanged": false,
+  "deadlineUtc": "2026-10-08T08:00:00+00:00"
+}

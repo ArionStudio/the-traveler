@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "operator": "root only",
+  "executionByPreparer": false,
+  "nativeInputs": "Set FINAL_NATIVE_STAGE, FINAL_NATIVE_MANIFEST_SHA256, FINAL_SUCCESSFUL_COMPILE_RECEIPT, and FINAL_COMPILE_INVOCATION from the successful repaired stage; failed native stages are not admissible.",
+  "importCommands": [
+    [
+      "python3",
+      "/mnt/data/user/agent-state/the-traveler/windows-resume-20261010/import66-v2/worldmap/import-candidate.py",
+      "--protected-baseline",
+      "/mnt/data/user/agent-state/the-traveler/windows-resume-20261010/protected-five-before.json",
+      "--not-after",
+      "2026-10-10T21:30:00Z"
+    ],
+    [
+      "python3",
+      "/mnt/data/user/agent-state/the-traveler/windows-resume-20261010/import66-v2/ingamemenu/import-candidate.py",
+      "--protected-baseline",
+      "/mnt/data/user/agent-state/the-traveler/windows-resume-20261010/protected-five-before.json",
+      "--not-after",
+      "2026-10-10T21:30:00Z"
+    ]
+  ],
+  "offlinePrepareCommand": [
+    "python3",
+    "/mnt/data/user/agent-state/the-traveler/windows-resume-20261010/import66-v2/prepare-deployment.py",
+    "--observed",
+    "/mnt/data/user/agent-state/the-traveler/windows-resume-20261010/clone-before.json",
+    "--protected-baseline",
+    "/mnt/data/user/agent-state/the-traveler/windows-resume-20261010/protected-five-before.json",
+    "--compile-receipt",
+    "FINAL_SUCCESSFUL_COMPILE_RECEIPT",
+    "--compile-invocation",
+    "FINAL_COMPILE_INVOCATION",
+    "--native-stage",
+    "FINAL_NATIVE_STAGE",
+    "--native-manifest-sha256",
+    "FINAL_NATIVE_MANIFEST_SHA256",
+    "--out",
+    "/mnt/data/user/agent-state/the-traveler/windows-resume-20261010/deployment66-prepared-v1",
+    "--not-after",
+    "2026-10-10T21:30:00Z"
+  ],
+  "deployCommand": [
+    "python3",
+    "/home/user/projects/private/the-traveler/mod-development/verification/desktop-runner/deploy.py",
+    "--manifest",
+    "/mnt/data/user/agent-state/the-traveler/windows-resume-20261010/deployment66-prepared-v1/manifest.json",
+    "--evidence-dir",
+    "/mnt/data/user/agent-state/the-traveler/windows-resume-20261010/deployment66-operation-v1",
+    "--not-after",
+    "2026-10-10T21:30:00Z"
+  ],
+  "replayPolicy": "Each operation is unique and one-shot. If a plan or receipt exists, inspect it instead of replaying."
+}

@@ -1,0 +1,98 @@
+{
+  "atUtc": "2026-10-06T13:45:59.064205+00:00",
+  "method": "Read-only SSH copies of installed game source; static inspection. No executable, compiler, editor, game or save changes.",
+  "nativeRuntimeTested": false,
+  "sources": [
+    {
+      "relative": "scripts/game/gameplay/focus/focus.ws",
+      "sha256": "8034f3728bd3d614298495b268506f9e16fadff4c468044011b474cb5977574c",
+      "bytes": 16049
+    },
+    {
+      "relative": "scripts/game/inputManager.ws",
+      "sha256": "9aa531cf1642408bfeabeb799fe5170e71e0d5a659983d934c28d52558a113a5",
+      "bytes": 8250
+    },
+    {
+      "relative": "scripts/game/components/windEffectOnGroundComponent.ws",
+      "sha256": "6b0526146524a64123b646c518ce3b51915b5c6716508327d321a55cd730e0f8",
+      "bytes": 4030
+    },
+    {
+      "relative": "scripts/game/components/effectComponent.ws",
+      "sha256": "d83243acb87ffe63dfd71a2dff4681ed3b059deb987babd043a38975fe2fbed6",
+      "bytes": 515
+    },
+    {
+      "relative": "scripts/game/r4Game.ws",
+      "sha256": "d800caaf40fff71901f7c056b2fa1397b573710563a27ef766e466d5a2469431"
+    },
+    {
+      "relative": "scripts/game/gui/main_menu/ingameMenu.ws",
+      "sha256": "7ff28bec9cea34b55364160df7f2929dcee0aa2e7a5c7530cc77449405e50516",
+      "bytes": 163906
+    },
+    {
+      "relative": "redkit/r4data/gameplay/gui_new/actionscript/red/game/witcher3/menus/mainmenu/KeyBindsOptionModule.as",
+      "sha256": "4e5d300849202d0d77ec3453185b9303fec1ebeecf251a5c9e8480a868560baa",
+      "bytes": 16369
+    }
+  ],
+  "observations": [
+    {
+      "source": "scripts/game/r4Game.ws",
+      "lines": "196-205",
+      "finding": "IsFocusModeActive reads the focus controller and returns IsActive, or false when unavailable."
+    },
+    {
+      "source": "scripts/game/gameplay/focus/focus.ws",
+      "lines": "101-112",
+      "finding": "CFocusModeController imports IsActive and visual/clue mutation methods. Use the state read only; no requirement to activate senses or repurpose scent clues."
+    },
+    {
+      "source": "scripts/game/inputManager.ws",
+      "lines": "39-43,118-141,143-168",
+      "finding": "Imports action listener lifecycle, context, mapped key queries, propagation control and virtual keyboard state; script helpers distinguish pressed/released actions. These signatures do not prove how a new rebindable mod action is registered or exposed in native settings."
+    },
+    {
+      "source": "scripts/game/components/windEffectOnGroundComponent.ws",
+      "lines": "104,127,136-151",
+      "finding": "Existing component creates an entity, places it using actor ground/water distance and plays a named effect. This is a point-effect candidate, not an arbitrary route renderer or generic XYZ terrain sampler."
+    },
+    {
+      "source": "scripts/game/gui/main_menu/ingameMenu.ws",
+      "lines": "4622-4640,4687-4744",
+      "finding": "SendKeybindData builds native keybind array. OnChangeKeybind scans PCInput bindings and overlap tags, clears conflicting bindings via OnClearKeybind, then writes the new PCInput binding. Directly invoking it for a planner key can clear another game action."
+    },
+    {
+      "source": "redkit/r4data/gameplay/gui_new/actionscript/red/game/witcher3/menus/mainmenu/KeyBindsOptionModule.as",
+      "lines": "369-403,443-477",
+      "finding": "Native rebinding UI processes key release, supports Escape cancel, rejects F5/F7 and additional smart-keybinding protected keys, and rejects locked/permaLocked items. Gameplay shortcut activation must stay separate from this rebinding key-up event."
+    }
+  ],
+  "proposedContract": [
+    "Store enabled flag and remembered Witcher Senses/Always mode separately; None disables without erasing mode. Shortcut flips enabled once per physical press.",
+    "Senses renderer gates against native state; does not call SetActive, ActivateScentClue or mutate discovery/quest clues.",
+    "Render only owned transient effects with valid route geometry, world/floor identity and bounded cost. Stop/clear own objects on off, load, world change and shutdown; never clear unrelated effects. Exact cleanup API and lifecycle remain unverified.",
+    "No straight 3D line through obstacles, inferred floor or XY-only minimap geometry advertised as an exact path. Unknown geometry remains unknown.",
+    "Suppress gameplay toggle in text entry/native menus and correctly unregister listeners. Preserve native bindings and both input device profiles. Native new-action registration and conflict handling need proof.",
+    "Preflight planner key conflicts and protected/native context bindings before invoking existing setters. Never silently unbind another native/mod action. Native PCInput/overlap semantics and new variable/action registration need a verified extension design; do not reinterpret overlap tags as blanket safety. This read did not change settings."
+  ],
+  "unverified": [
+    "Arbitrary owned 3D route renderer and usable effect assets/templates.",
+    "Full route XYZ, surface projection, cave floor and reachability.",
+    "New action registration/rebinding in current input settings.",
+    "Renderer resource budget, native clue coexistence and save/load cleanup."
+  ],
+  "notAssumed": [
+    "Native minimap MapPath is not a world-space 3D path API.",
+    "Existing point-effect ground lookup is actor-relative, not evidence of general terrain sampling."
+  ],
+  "pendingProductDecisions": [],
+  "updatedAtUtc": "2026-10-06T14:13:48.070939+00:00",
+  "acceptedProductDecisions": [
+    "Next eligible itinerary content visit only, independent minimap window.",
+    "First-use mode configured in onboarding; Witcher Senses is editable preselected recommendation.",
+    "Discrete ground footsteps, very light mist/subdued tint; native asset reuse and REDkit preferred, Blender only if necessary."
+  ]
+}

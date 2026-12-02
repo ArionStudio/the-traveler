@@ -1,0 +1,45 @@
+{
+  "state": "visual_pending",
+  "session": {
+    "pid": 16420,
+    "startedUtc": "2026-10-08T09:36:13.7928706Z",
+    "project": "C:/WitcherMod/verification/desktop-runner-v1/project/traveler_automation/traveler_automation.w3edit",
+    "fixture": "C:/WitcherMod/verification/desktop-runner-v1/baseline/gamesaves/AutoSave_11eed1_7ea49800_4ee2eca.sav",
+    "state": "fixture_loaded",
+    "saveSnapshot": "/mnt/data/user/agent-state/the-traveler/completion-20261008/cycle23/save-snapshot-before-launch.json",
+    "notAfterUtc": "2026-10-08T10:30:00Z",
+    "startupFocusAttempted": true,
+    "projectFocusAttempted": true,
+    "viewportActivationAttempted": true
+  },
+  "capture": {
+    "file": "/mnt/data/user/agent-state/the-traveler/completion-20261008/cycle23/b8bc5c3741da4419b036a0a441c854c7.png",
+    "captureMode": "visible-screen-region",
+    "targetPixelsVerified": false,
+    "visualStateVerified": false,
+    "visualPending": true
+  },
+  "consoleProofTemplate": {
+    "id": "99d6b77743c24a04bc57914cd4a2ddea",
+    "pid": 16420,
+    "startedUtc": "2026-10-08T09:36:13.7928706Z",
+    "hwnd": 1382246,
+    "observedAtUtc": "2026-10-08T09:38:00.630860Z",
+    "evidencePath": "/mnt/data/user/agent-state/the-traveler/completion-20261008/cycle23/b8bc5c3741da4419b036a0a441c854c7.png",
+    "evidenceSHA256": "49485dfe4823f7a6bd3a308e95ef7c43c563877ea546219d233831c806cf0437",
+    "windowRect": [
+      -10,
+      -10,
+      2170,
+      3790
+    ],
+    "consoleOpenVerified": false,
+    "consoleInputEmptyVerified": false
+  },
+  "nativeMapInitialized": false,
+  "mapMode": "native",
+  "expectedVisualState": "gameplay_console",
+  "visualPending": true,
+  "readyVerified": false,
+  "smokeVerified": false
+}

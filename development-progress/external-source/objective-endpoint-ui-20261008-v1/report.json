@@ -1,0 +1,185 @@
+{
+  "schemaVersion": 1,
+  "createdAtUtc": "2026-10-08T10:01:21.768042+00:00",
+  "purpose": "Explicit accepted current-row native endpoint -> copied policy candidate integration; no journey or navigation.",
+  "sources": [
+    {
+      "path": "/home/user/projects/private/the-traveler/mod-development/native-ui-probe/source/PlannerObjectiveEndpoints.as.inc",
+      "sha256": "44a7f75b2bfebf8298936b41cd823e1495f516b243a63c587cd3af65f49d2ddf"
+    },
+    {
+      "path": "/home/user/projects/private/the-traveler/mod-development/native-ui-probe/source/planner_objective_endpoint_bridge.ws",
+      "sha256": "ebec1ed7abb64ee2cd8049d078f5186f981058d5893e14e5213f592f2b4e50cd"
+    },
+    {
+      "path": "/home/user/projects/private/the-traveler/mod-development/native-ui-probe/compose-objective-endpoints.py",
+      "sha256": "0f4c4fbd954b05469c7866fa87647ae1c8269077214de31b4f1c4c8354d12b34"
+    },
+    {
+      "path": "/home/user/projects/private/the-traveler/mod-development/native-ui-probe/test-objective-endpoint-glue.py",
+      "sha256": "2043b2672d996cc4e283f290a9cc837fde3902ffb9d873adc9eff14a6f74a46a"
+    },
+    {
+      "path": "/home/user/projects/private/the-traveler/mod-development/native-ui-probe/source/PlannerManualSelection.as.inc",
+      "sha256": "05470e733558dd4eff83e0b9db74edf3138fcbecc04c485480c6b81ad1215702"
+    },
+    {
+      "path": "/home/user/projects/private/the-traveler/mod-development/native-ui-probe/test-manual-selection-ui.py",
+      "sha256": "622e9cdb98004daa4d7bf2fda31a03b9c47b21c2449ac07d1bc81ce7a7c6c862"
+    },
+    {
+      "path": "/home/user/projects/private/the-traveler/mod-development/native-ui-probe/objective-endpoint-integration.txt",
+      "sha256": "9f5e3cd20d0272c9f72f6a7bce1430e1f10db3fa2ec76bcae54ea0815a6c65c6"
+    },
+    {
+      "path": "/home/user/projects/private/the-traveler/mod-development/verification/probes/traveler_selected_endpoint_probe.ws",
+      "sha256": "69cc1c990660651d8c6c670556cd9731e71c2634a5cdae80455edccc9306f71d"
+    }
+  ],
+  "build": {
+    "source": {
+      "path": "/mnt/data/user/agent-state/the-traveler/objective-endpoint-ui-20261008-v1/MapMenu.as",
+      "sha256": "2620c8b3fb68945391aa7cee5139ede6475497fb1691d079518b72c8071dfca7"
+    },
+    "artifact": {
+      "path": "/mnt/data/user/agent-state/the-traveler/objective-endpoint-ui-20261008-v1/panel_worldmap.candidate.swf",
+      "sha256": "8c95df4fafb7b3379cf38de67f7436a55c7fd3c099abb655c17cc26c08a96896"
+    },
+    "compileExitCode": 0,
+    "gate": {
+      "schemaVersion": 1,
+      "valid": true,
+      "methodsChecked": 205,
+      "instructionsChecked": 18871,
+      "reachableInstructions": 18866,
+      "exceptionMethods": 1,
+      "exceptionHandlersSupported": true,
+      "exceptionEdgesConservative": true,
+      "typeVerification": false,
+      "nativeRuntimeVerified": false,
+      "failureCount": 0,
+      "failures": [],
+      "artifact": "/tmp/traveler-objective-endpoint-map-v6-final/panel_worldmap.candidate.swf",
+      "artifactSHA256": "8c95df4fafb7b3379cf38de67f7436a55c7fd3c099abb655c17cc26c08a96896",
+      "validatorSourceSHA256": "5a6907979f5ad256c389ff8e57acfa02a49b7d4fa6a6bfc87992f9cd7ec91915",
+      "ffdecJarSHA256": "2e368522ea8ae2b5644851a5dad3ead4053d978b247af3d4a3b1ae152817592d",
+      "ownedClasses": [
+        "TravelerJournalBrowser",
+        "TravelerManualSelection",
+        "TravelerRouteEligibility",
+        "TravelerRouteCandidateAdapter"
+      ],
+      "ownedMapPrefixes": [
+        "wm",
+        "wj",
+        "wp",
+        "rp",
+        "ep",
+        "ConfigureTraveler",
+        "RequestTraveler",
+        "GetTraveler"
+      ]
+    },
+    "assetAudit": {
+      "valid": true,
+      "nativeNonABCTagsByteIdentical": 852,
+      "browserManualSupportABCByteIdentical": true,
+      "oneEachOwnedFourClassesAndMapMenu": true,
+      "nativeRuntimeVerified": false
+    },
+    "baseline": {
+      "path": "/tmp/traveler-route-policy-map-v5-details/panel_worldmap.candidate.swf",
+      "sha256": "32cafdb8514e020d133c7b1389a63bff9f6dc8ca8680f0ae3af71ad5610440c6"
+    },
+    "privateSource": "/tmp/traveler-objective-endpoint-map-v6-final/source/ui/MapMenu.as",
+    "earlierArtifactSuperseded": "7cb6ee140ad16601bdbcae9a6d79350e7d6fe0afbcd18485d3783a5d3745eea2"
+  },
+  "checks": {
+    "endpointASCases": 18,
+    "endpointNativePublisherCases": 6,
+    "actualOwnedSourceFullPipeline": 1,
+    "endpointMutations": 6,
+    "manualUIActualCases": 50,
+    "manualUIMutations": 29,
+    "routePolicyActualASCases": 17,
+    "routePolicyNativeAndProbeCases": 11,
+    "routePolicyMutations": 8,
+    "passed": true,
+    "nativeBoundaryMocked": true
+  },
+  "contract": {
+    "identity": "Opaque complete qualified quest/objective pair, exact accepted owner/generation/catalogue and policy/checkpoint versions.",
+    "dispatch": "Explicit next-frame single-use read only; no automatic requests.",
+    "geometry": "Original native XYZ plus independent authored/native/visible radii; point/search-area/empty categories distinct.",
+    "projection": "Only matching copied policy row receives accepted endpoint data. No-pin and unavailable-marker rows remain policy candidates.",
+    "freshness": "Returned geometry snapshot requires fresh request for new work; no moving-pin/floor guarantee.",
+    "bounds": {
+      "markers": 32,
+      "pendingMilliseconds": 2000,
+      "receiptQuota": 8
+    },
+    "knownHelp": "Fresh uninitialized empty Known view exposes existing localized Start help without implicit Begin/Add.",
+    "sideEffects": "Owned UI cache/diagnostics only; native reads and publication. No tracking/progress/menu/actor/settings/save writes."
+  },
+  "nativeReaderEvidence": [
+    {
+      "path": "/mnt/data/user/agent-state/the-traveler/completion-20261008/cycle23/endpoint-0-0.log",
+      "sha256": "0191b3ff8e1fe77d7f25abcbea8e6eb939e333eff50af797f281e1e3aaf4d8cf"
+    },
+    {
+      "path": "/mnt/data/user/agent-state/the-traveler/completion-20261008/cycle23/endpoint-1-0.log",
+      "sha256": "d91a12e37b97faede63fc7cd29febff4cbcc79ae70f9621c77ac7a8e7b516b99"
+    }
+  ],
+  "nativeReaderFixtureResults": [
+    {
+      "request": 2313,
+      "kind": "no_pin",
+      "count": 0,
+      "visitedPins": 0,
+      "localMilliseconds": 0
+    },
+    {
+      "request": 2314,
+      "kind": "native_markers",
+      "count": 1,
+      "visitedPins": 483,
+      "localMilliseconds": 0,
+      "originalPoint": {
+        "x": 642.154541,
+        "y": 1841.893799,
+        "z": 10.107275
+      },
+      "radii": [
+        0,
+        0,
+        0
+      ]
+    }
+  ],
+  "nativePublisherCompileVerified": true,
+  "nativeComposedReceiverRuntimeVerified": true,
+  "nativeReaderRuntimeFixtureVerified": true,
+  "groundVerified": false,
+  "canNavigate": false,
+  "liveFilesChanged": false,
+  "pending": [
+    "Search-area/hidden/outside-world marker native fixtures and broader catalogue scale not verified.",
+    "No full routing, ground, moving-marker or global consistency claim."
+  ],
+  "independentReview": {
+    "reviewer": "/root/ui_data_review",
+    "approvedSourceOnly": true,
+    "sourceSHA256": "44a7f75b2bfebf8298936b41cd823e1495f516b243a63c587cd3af65f49d2ddf",
+    "checks": "18AS+6publisher+1actualpipeline+6mutants rerun",
+    "limitations": [
+      "nativereceiver pending",
+      "Known-start-help native visual fit pending"
+    ]
+  },
+  "nativeReceiverRuntimeScope": "Cycle24 exact current row no_pin0 and Visit Triss/Pyres marker1 accepted. No geometry rendering or routing promise.",
+  "nativeReceiverEvidence": {
+    "path": "/mnt/data/user/agent-state/the-traveler/objective-endpoint-ui-20261008-v1/cycle24-native-receiver-evidence.json",
+    "sha256": "a329a15bacde70f9ffe69a4baa79edfd638e0487cd08b71d92c6e12bc022c167"
+  }
+}

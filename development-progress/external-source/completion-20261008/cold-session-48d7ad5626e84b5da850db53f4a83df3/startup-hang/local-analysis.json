@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "scope": "local log comparison and collector preparation; no Windows execution by this agent",
+  "currentProcess": {
+    "pid": 10716,
+    "startUtc": "2026-10-08T21:24:16.4718737Z",
+    "knownSplashHwnd": 662100
+  },
+  "observations": {
+    "currentLogSHA256": "5539e07e6edbfdef9815535c2da0d0e7bbf8c102f961890355501ec2b551931b",
+    "successfulWelcomeLogSHA256": "b6ccbf0336231952b3d892ed342c49b4f57c63441192575bae6b44c5386c8e79",
+    "bothLogsEndWithSameIncompleteMemoryPoolStringsLine": true,
+    "rttiKB": 1143.44,
+    "rttiBlocks": 3560,
+    "objectMapKB": 56896.09,
+    "objectMapBlocks": 7,
+    "lastMilestones": [
+      "User settings applied to config registry",
+      "Object system initialized",
+      "CEditorEngine::Initialise"
+    ],
+    "causeIdentified": false,
+    "outOfMemoryEstablished": false,
+    "scriptCompilerErrorObserved": false,
+    "gpuErrorObserved": false
+  },
+  "collector": {
+    "path": "/mnt/data/user/agent-state/the-traveler/completion-20261008/cold-session-48d7ad5626e84b5da850db53f4a83df3/startup-hang/collect_wait_chains.ps1",
+    "sha256": "55cd6bb105d8eb6354bc5946e385e0e66dcca42e8ce810ba037660944c0fe4c7",
+    "nativeCompiled": false,
+    "nativeExecuted": false,
+    "maxThreads": 32,
+    "requestedThreads": 13,
+    "maxNodesPerChain": 16,
+    "helperTimeoutMs": 5000,
+    "asynchronous": true,
+    "targetInputPerformed": false,
+    "targetTerminationPerformed": false,
+    "targetSuspensionPerformed": false,
+    "privilegeAdjustmentPerformed": false,
+    "threadIdsFilteredToPinnedProcessSnapshot": true
+  },
+  "references": [
+    "https://learn.microsoft.com/en-us/windows/win32/api/wct/nf-wct-getthreadwaitchain",
+    "https://learn.microsoft.com/en-us/windows/win32/api/wct/nc-wct-pwaitchaincallback",
+    "https://learn.microsoft.com/en-us/windows/win32/api/wct/ns-wct-waitchain_node_info"
+  ],
+  "limitations": [
+    "The log tail appears in a known successful startup and does not identify the blocked instruction.",
+    "WCT reports only supported waits; a single node does not rule out a hang.",
+    "SE_DEBUG is not enabled by the collector; access failures remain explicit.",
+    "A timed-out background helper can remain active until the observer process exits.",
+    "Native compile and execution are performed only by the parent.",
+    "Thread ownership is checked against a process snapshot; thread lifecycle may change after that observation."
+  ]
+}

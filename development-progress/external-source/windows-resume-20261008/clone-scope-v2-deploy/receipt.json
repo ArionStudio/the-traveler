@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "id": "8dca4c81039246d18f350b2f238d3efc",
+  "scope": "verification-clone-only",
+  "cloneRoot": "C:/WitcherMod/verification/desktop-runner-v1/project/traveler_automation",
+  "notAfterUtc": "2026-10-08T08:00:00+00:00",
+  "startedUtc": "2026-10-08T01:47:26.379766+00:00",
+  "phase": "complete",
+  "complete": true,
+  "outcomeUncertain": false,
+  "editorAbsentVerified": true,
+  "files": [
+    {
+      "source": "/mnt/data/user/agent-state/the-traveler/planner-journal-browser-ui-20261008-v4/localization-scope-v2/LocalEditorStringDataBaseW3_UTF8_mod.db",
+      "path": "LocalEditorStringDataBaseW3_UTF8_mod.db",
+      "sourceSHA256": "18afd873fee48427cb911f102205e9474fb624e5523e5f8a76042dc9a9b1922a",
+      "expectedBeforeSHA256": "93493d29faf7249f77f642dac28258a667e6f294bd5acc90a8f9b652cf6712b3",
+      "expectNew": false,
+      "utf8BOM": false,
+      "installedSHA256": "18afd873fee48427cb911f102205e9474fb624e5523e5f8a76042dc9a9b1922a",
+      "destination": "C:/WitcherMod/verification/desktop-runner-v1/project/traveler_automation/LocalEditorStringDataBaseW3_UTF8_mod.db",
+      "beforeSHA256": "93493d29faf7249f77f642dac28258a667e6f294bd5acc90a8f9b652cf6712b3",
+      "temporary": "C:/WitcherMod/verification/desktop-runner-v1/project/traveler_automation/LocalEditorStringDataBaseW3_UTF8_mod.db.traveler-deploy-8dca4c81039246d18f350b2f238d3efc.tmp",
+      "backup": "/mnt/data/user/agent-state/the-traveler/windows-resume-20261008/clone-scope-v2-deploy/00-773fac12c3179901.before",
+      "state": "verified",
+      "payloadBytes": 57344,
+      "beforeBytes": 57344
+    }
+  ],
+  "finishedUtc": "2026-10-08T01:47:36.664473+00:00"
+}

@@ -1,0 +1,223 @@
+{
+  "schemaVersion": 1,
+  "scope": "Local structural inspection of actual archived native-extracted footprint XBM bytes",
+  "nativeReceipt": "/mnt/data/user/agent-state/the-traveler/world-route-native-fixtures-20261009-v1/observed-footprint-payloads/report.json",
+  "nativeReceiptSHA256": "14ccf111547838c3a8592bd52347bbfb9d263a3c69adf7d500e99a7e33c5c130",
+  "rows": [
+    {
+      "side": "left",
+      "copies": 8,
+      "bytes": 1354,
+      "sha256": "076216c080207732f8cdfe3e1d62bc9f1e66eed01ab0b9665601684f08ad283f",
+      "crc32": 2799371284,
+      "version": 164,
+      "className": "CBitmapTexture",
+      "exportFlags": 8192,
+      "importCount": 0,
+      "properties": {
+        "width": [
+          "Uint32",
+          "00010000"
+        ],
+        "height": [
+          "Uint32",
+          "00010000"
+        ],
+        "compression": [
+          "ETextureCompression",
+          "0700"
+        ],
+        "textureGroup": [
+          "CName",
+          "0a00"
+        ],
+        "residentMipIndex": [
+          "Uint8",
+          "03"
+        ],
+        "textureCacheKey": [
+          "Uint32",
+          "ec9f9c56"
+        ]
+      },
+      "mipMetadata": [
+        [
+          256,
+          256,
+          512
+        ],
+        [
+          128,
+          128,
+          256
+        ],
+        [
+          64,
+          64,
+          128
+        ],
+        [
+          32,
+          32,
+          64
+        ],
+        [
+          16,
+          16,
+          32
+        ],
+        [
+          8,
+          8,
+          16
+        ],
+        [
+          4,
+          4,
+          8
+        ],
+        [
+          4,
+          4,
+          8
+        ],
+        [
+          4,
+          4,
+          8
+        ]
+      ],
+      "residentMipBytes": 696,
+      "headerTableChunkCRCVerified": true,
+      "allCopiesIdentical": true
+    },
+    {
+      "side": "right",
+      "copies": 8,
+      "bytes": 1354,
+      "sha256": "0d9417893a6bd63e475a108aee599d127bae5abae43505078e490bca76200e29",
+      "crc32": 2999674528,
+      "version": 164,
+      "className": "CBitmapTexture",
+      "exportFlags": 8192,
+      "importCount": 0,
+      "properties": {
+        "width": [
+          "Uint32",
+          "00010000"
+        ],
+        "height": [
+          "Uint32",
+          "00010000"
+        ],
+        "compression": [
+          "ETextureCompression",
+          "0700"
+        ],
+        "textureGroup": [
+          "CName",
+          "0a00"
+        ],
+        "residentMipIndex": [
+          "Uint8",
+          "03"
+        ],
+        "textureCacheKey": [
+          "Uint32",
+          "3b523848"
+        ]
+      },
+      "mipMetadata": [
+        [
+          256,
+          256,
+          512
+        ],
+        [
+          128,
+          128,
+          256
+        ],
+        [
+          64,
+          64,
+          128
+        ],
+        [
+          32,
+          32,
+          64
+        ],
+        [
+          16,
+          16,
+          32
+        ],
+        [
+          8,
+          8,
+          16
+        ],
+        [
+          4,
+          4,
+          8
+        ],
+        [
+          4,
+          4,
+          8
+        ],
+        [
+          4,
+          4,
+          8
+        ]
+      ],
+      "residentMipBytes": 696,
+      "headerTableChunkCRCVerified": true,
+      "allCopiesIdentical": true
+    }
+  ],
+  "primarySources": [
+    {
+      "url": "https://raw.githubusercontent.com/WolvenKit/WolvenKit-7/c3c1c2028177de37c97a2706412b499a5c04cbf4/WolvenKit.CR2W/Types/W3/Partial/CBitmapTexture.cs",
+      "file": "/mnt/data/user/agent-state/the-traveler/world-route-footprint-analysis-20261009-v1/primary/0-CBitmapTexture.cs",
+      "sha256": "539c1d7f0d744990d7a4534aa2e55f03ba5b8021154b2bc3fc2c9bff6eefb82c"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/WolvenKit/WolvenKit-7/c3c1c2028177de37c97a2706412b499a5c04cbf4/WolvenKit.CR2W/Types/BufferedTypes/Complex/CBitmapTexture.cs",
+      "file": "/mnt/data/user/agent-state/the-traveler/world-route-footprint-analysis-20261009-v1/primary/1-CBitmapTexture.cs",
+      "sha256": "719fab24f1266034c02742a1c64439c32109349bcc42fffbc8adbcb471e2a2d1"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/WolvenKit/WolvenKit-7/c3c1c2028177de37c97a2706412b499a5c04cbf4/WolvenKit.CR2W/Types/BufferedTypes/BufferStructs/SMipData.cs",
+      "file": "/mnt/data/user/agent-state/the-traveler/world-route-footprint-analysis-20261009-v1/primary/2-SMipData.cs",
+      "sha256": "5f7c4820b044ae92ad6e789ba735ec3622cffdaf6f54e7ba00ab631ceb1be4e5"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/WolvenKit/WolvenKit-7/c3c1c2028177de37c97a2706412b499a5c04cbf4/WolvenKit.Cache/TextureCache/TextureCacheItem.cs",
+      "file": "/mnt/data/user/agent-state/the-traveler/world-route-footprint-analysis-20261009-v1/primary/3-TextureCacheItem.cs",
+      "sha256": "6429566b236cdb377417e802a5fc031f239e27c6d3636c4bf57bec1b29629e45"
+    }
+  ],
+  "conclusions": [
+    "Both observed resources are cooked CR2W164 CBitmapTexture with no imported handles.",
+    "Each carries256x256 metadata, residentMipIndex3 and696 resident bytes: this is not a fullresolution uncooked texture proof.",
+    "Existing generator Graph159..163 intentionally rejects164; it was not relaxed or used to rewrite these resources."
+  ],
+  "nextStep": [
+    "Use fresh owned two-file input with exact original depot paths and SHA-pinned left/right bytes; no further bundle scan or full unbundle required.",
+    "First obtain exact installed uncook -help output using bounded native tool helper; old tool flags are proposals, not established native behavior.",
+    "If installed help supports existing uncookonly, run one bounded uncookonly/xbm/tga trial against the two-file input with NEW output and existing read-only depot context.",
+    "Require exact produced XBM/image bytes, class/version/width/height/full-mip inspection and output membership; exit0 alone is insufficient.",
+    "If upper mips are absent or tool requires texture cache, inspect exact source cache entries for keys0x569c9fec/0x4838523b via bounded read-only metadata lookup before extraction. Do not reinterpret resident bytes as fullpixels or copy a whole cache.",
+    "After accepted texture conversion, resolve existing mist dependencies and cook owned left/right templates plus mist separately, retaining born-invisible/native parser/cook/render gates."
+  ],
+  "WindowsOperationsPerformed": false,
+  "fullResolutionPixelsVerified": false,
+  "nativeResourceParserVerified": false,
+  "officialUncookVerified": false,
+  "nativeCookVerified": false,
+  "nativeRenderVerified": false
+}

@@ -1,0 +1,17 @@
+{
+  "nativeCompile": {
+    "sourceStage": "native66-v5",
+    "result": "exit0",
+    "receipt": "compile66-v5/logs/compile-combined66-receipt.json"
+  },
+  "installedClone": "unchanged-native61",
+  "importFindings": {
+    "knownGoodControl": "same post-import stall",
+    "lateSingleCoreAffinity": "did not fix",
+    "threadContexts": "wcc_lite CTaskScheduler Flush barrier at RVA2ad5a16 and2ad6280/89",
+    "nextTest": "supported -forcedeterminism switches scheduler count1 at init; runtime pending"
+  },
+  "windowsAuthorized": true,
+  "desktopInputsThisResume": 0,
+  "protectedOriginalFiles": "unchanged by all import attempts"
+}

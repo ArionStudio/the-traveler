@@ -1,0 +1,33 @@
+{
+  "source": "native minidump registers, captured fault bytes, small read-only editor.exe PE excerpts",
+  "faultModule": "editor.exe",
+  "faultRVA": "0x49b6d9b",
+  "faultInstruction": "mov rdx,[rax]",
+  "faultAddress": "0xffffffffffffffff",
+  "originatingLoad": "mov rax,[rbx+8]",
+  "nodeAddress": "0x2e68f402180",
+  "nodeLinks": [
+    "0xffffffffffffffff",
+    "0xffffffffffffffff"
+  ],
+  "containingFunctionRVA": "0x49b6930",
+  "calledFactoryRVA": "0x49bc300",
+  "factoryMetadataTableRVA": "0xa15f4a0",
+  "metadataNames": [
+    "nop",
+    "throw",
+    "getsuper",
+    "setsuper",
+    "iftrue",
+    "iffalse",
+    "jump",
+    "lookupswitch",
+    "pushnull",
+    "callproperty",
+    "returnvalue"
+  ],
+  "conclusion": "Native AVM2 bytecode node processing; exact verifier/optimizer/inliner symbol unavailable",
+  "dumpSHA256": "39191547d21b4dd3bfe2e5098859211c949489f9683139000b2e1086bcdc8a5c",
+  "dumpRemoteSHA256Matched": true,
+  "repoOrWindowsFilesChanged": false
+}

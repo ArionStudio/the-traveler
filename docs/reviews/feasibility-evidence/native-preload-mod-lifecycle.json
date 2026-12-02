@@ -1,0 +1,56 @@
+{
+  "atUtc": "2026-10-06T15:51:40.675428+00:00",
+  "method": "Static read-only inspection of copied installed game scripts. No game/native API/REDkit execution.",
+  "sources": [
+    {
+      "file": "modHandlerSystem.ws",
+      "sha256": "b46cac1ce5ddf60a2a62d4a696e971ab82d9987f410a450b338835f41c5e2ccc"
+    },
+    {
+      "file": "ingameMenu.ws",
+      "sha256": "7ff28bec9cea34b55364160df7f2929dcee0aa2e7a5c7530cc77449405e50516"
+    },
+    {
+      "file": "modMenuStates.ws",
+      "sha256": "698cffd2b031f25c539a135986d637d96ed62cc809c2b2ee172a67ea0199f882"
+    }
+  ],
+  "observations": [
+    {
+      "file": "modHandlerSystem.ws",
+      "lines": "95-111",
+      "finding": "Distinct declared installed/startup mod enumeration APIs; signatures do not prove specific planner resources available in pre-load UI."
+    },
+    {
+      "file": "modHandlerSystem.ws",
+      "lines": "122-137",
+      "finding": "Save-associated names/version/availability checks and separate local-disabled/load-order/modio enable controls exist; no mutator invoked."
+    },
+    {
+      "file": "ingameMenu.ws",
+      "lines": "1073-1116,1321-1326",
+      "finding": "Startup verification distinguished from save loading, native startup list path present."
+    },
+    {
+      "file": "modMenuStates.ws",
+      "lines": "401-464",
+      "finding": "Menu-bound progress state handles download/extraction indicator; does not prove arbitrary gameplay mod/menu code initialized before save load."
+    }
+  ],
+  "plannedAcceptance": [
+    "Fresh Steam game boot before first load: planner entry/resources/registry accessible only when supported package active.",
+    "Check independent metadata view without player/world and no hidden game load.",
+    "Both distribution packages: native startup enable/disable, no account/network condition invented for already installed local management; offline behaviour verified.",
+    "Feature all-off remains configurable while package active; actual native disabled/uninstalled package yields normal native UI, no dangling planner actions.",
+    "Native compatibility/mod list/checks remain, no automatic enable/load-order change or download.",
+    "Named third-party UI resources/hook conflicts audited and adapters tested, no blanket compatibility from names alone."
+  ],
+  "unverified": [
+    "Pre-load resource lifetime and new UI registration",
+    "Startup/package activation and restart effects",
+    "Durable metadata access without gameplay",
+    "Full active third-party mod inventory"
+  ],
+  "nativeRuntimeTested": false,
+  "windowsFilesChanged": false
+}

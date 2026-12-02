@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "valid": false,
+  "methodsChecked": 56,
+  "instructionsChecked": 4623,
+  "reachableInstructions": 4622,
+  "exceptionMethods": 0,
+  "exceptionHandlersSupported": true,
+  "exceptionEdgesConservative": true,
+  "typeVerification": false,
+  "nativeRuntimeVerified": false,
+  "failureCount": 1,
+  "failures": [
+    {
+      "method": "method#55",
+      "offset": -1,
+      "reason": "selected_method_body_missing"
+    }
+  ],
+  "artifact": "/tmp/witcher-audit/bytecode-metadata-review/missing_iinit_body.swf",
+  "artifactSHA256": "ea3867536bed4705b9a864f56185b9bf0454643115008c029142cb398da68ff4",
+  "validatorSourceSHA256": "5a6907979f5ad256c389ff8e57acfa02a49b7d4fa6a6bfc87992f9cd7ec91915",
+  "ffdecJarSHA256": "2e368522ea8ae2b5644851a5dad3ead4053d978b247af3d4a3b1ae152817592d",
+  "ownedClasses": [
+    "TravelerJournalBrowser",
+    "TravelerManualSelection"
+  ],
+  "ownedMapPrefixes": []
+}

@@ -1,0 +1,11 @@
+[
+  "java",
+  "-jar",
+  "/tmp/witcher-audit/ffdec/ffdec-cli.jar",
+  "-onerror",
+  "abort",
+  "-export",
+  "script",
+  "/tmp/witcher-audit/native-save-quest-focus-menu-linux-20261010-v1/readback",
+  "/tmp/witcher-audit/native-save-quest-focus-menu-linux-20261010-v1/panel_ingamemenu.candidate.swf"
+]

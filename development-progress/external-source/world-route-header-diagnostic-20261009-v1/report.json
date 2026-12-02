@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "kind": "world_route_header_diagnostic_source_review",
+  "createdUtc": "2026-10-09T01:46:35.011247+00:00",
+  "localBundle": "/tmp/witcher-audit/world-route-bundle-headers-v2",
+  "remoteRoot": "C:/WitcherMod/verification/world-route-bundle-headers-c01837f3a0534bd8b4f8d512d34ba63c",
+  "manifestSHA256": "c49eb2ebf8f033eaeda7adfd111e5ea64fb96fbf2d73db22da71742a74e4f18f",
+  "hashes": {
+    "inspect-headers.ps1": "56587b39230ac97bd80d5e852e22e0b7dd47fe3051c906b4caeef656924ad040",
+    "test-native.ps1": "27b3c782017a6295c7eaab43c991919dd7fd547e3821110f4e68551194406fcb"
+  },
+  "generatorContractChecks": 4,
+  "nativeFixtureExpectedChecks": 6,
+  "independentSourceReview": {
+    "reviewer": "preview_context",
+    "approved": true
+  },
+  "previousNativeEvidence": {
+    "fixture": "/mnt/data/user/agent-state/the-traveler/world-route-index-20261009-v3/native-fixture-output.txt",
+    "fixtureChecks": 11,
+    "installedScanOutcome": "Archive table byte bound; no index.json; operation not replayed"
+  },
+  "nativeHeaderFixtureExecuted": false,
+  "nativeArchiveHeadersObserved": false,
+  "tableLayoutVerified": false,
+  "extraction": false,
+  "stockWritten": false,
+  "wholeArchiveRead": false
+}

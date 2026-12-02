@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "scope": "copied runtime save-list diagnostics; no invariant repair",
+  "candidateSHA256": "628280c40d8cb92da5601e851c63909884f254877abb40e0a0840834ec577cd5",
+  "source": "/tmp/witcher-audit/persistence-list-diagnostics-v1/traveler_isolated_persistence.ws",
+  "baselineSource": "/tmp/witcher-audit/branch-plans58-snapshot-native-20261009-v1/source/traveler_isolated_persistence.ws",
+  "baselineSHA256": "d6d8ad93f0a42164147819f01567899d62b1224cc39ae0ae07a09751069cec44",
+  "changedExistingMethods": [
+    "TravelerPersistenceReadManual",
+    "TravelerPersistenceArm",
+    "TravelerPersistenceReadCompletedList"
+  ],
+  "addedMethods": [
+    "TravelerPersistenceObserveRows",
+    "TravelerPersistenceObserveDelta"
+  ],
+  "diagnosticRowLimit": 32,
+  "nativeListCountLimit": 256,
+  "tests": {
+    "retainedCallbacks": 18,
+    "retainedNativeDecisions": 38,
+    "diagnosticCases": 7,
+    "meaningfulMutants": 3
+  },
+  "saveRetryAdded": false,
+  "baselineIdentityInvariantChanged": false,
+  "saveLoadLockBehaviorChanged": false,
+  "nativeCompiled": false,
+  "nativeCallbackObserved": false,
+  "WindowsOperations": false,
+  "independentReviewPending": false,
+  "slotIndexSemantics": {
+    "declaredAs": "imported int",
+    "stableAcrossInsertionVerified": false,
+    "reordersOnInsertVerified": false,
+    "stockUsage": "recent native list record selected by list ordinal; slotIndex supplied to overwrite; whole record supplied to LoadGameInit"
+  },
+  "sourceGrounding": [
+    "/tmp/witcher-feasibility-current/scripts/game/r4Game.ws:6",
+    "/tmp/witcher-feasibility-current/scripts/game/gui/main_menu/ingameMenu.ws:3517",
+    "/tmp/witcher-feasibility-current/scripts/game/commonGame.ws:90"
+  ],
+  "independentReview": {
+    "agent": "preview_context",
+    "approved": true,
+    "sourceOnly": true,
+    "tests": {
+      "callbacks": 18,
+      "retainedNative": 38,
+      "diagnostic": 7,
+      "mutants": 3
+    }
+  }
+}

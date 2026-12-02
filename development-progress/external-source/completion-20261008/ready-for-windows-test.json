@@ -1,0 +1,24 @@
+{
+  "state": "local_preparation_complete_windows_focus_pending",
+  "windowsContactedSinceUserFocusHandoff": false,
+  "files": {
+    "isolated_profile.py": "75a3ae89ba83189e18270a110110084419ced858491dcef429585c687e928c66",
+    "isolated_lifecycle.py": "cdc56bd94f533c0f913a7db564a997f17a9c583517dece0d500de890a4347e8e",
+    "isolated_prepare.py": "87ee7324bb2aa860f98e886c342d071acdc8dbb329e64d4fe2591e1d846adefd",
+    "isolated_session.py": "6c6504f7839de5720b042445e32f7204af34ffefeb81a22fca9daca787aa5e35",
+    "isolated_relaunch.py": "48ef1857f0acf7ea5d3a31a5741403daaff8ecea221d76b3cb5ce2f14a654ddb",
+    "isolated_cold_prepare.py": "005924deacf62be5d0826d1cc93443b6993d493109e43c2f477d1914a9c0f5ee"
+  },
+  "nativeFixtureStageVerified": true,
+  "nativeColdRelaunchVerified": false,
+  "nextDriver": "/mnt/data/user/agent-state/the-traveler/completion-20261008/next-cold-session.py",
+  "nextNativeChecks": [
+    "load isolated fixture",
+    "protected test begin",
+    "click Planner entry",
+    "list and details",
+    "N meditation F tracked quest C zoom preservation",
+    "normal protected close"
+  ],
+  "userFocusHandoff": "Yield ready-to-test and wait for user to release Windows before taking control."
+}

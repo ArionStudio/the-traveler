@@ -1,0 +1,430 @@
+{
+  "schemaVersion": 1,
+  "ruleId": "ciri-lodge:scene28:phase5810:v1",
+  "decisionId": "ciri-lodge",
+  "evidenceKind": "static_graph_candidate",
+  "runtimeVerified": false,
+  "productionMappingValidated": false,
+  "productionRows": [],
+  "sourcePins": {
+    "/tmp/witcher-expanded-cutoff-audit/quests/part_3/q310_pregeels_new.w2phase": "335eec3f8ad9bff0bbc5768fe5ee9ea2859523ed114c35965df413b4bd190a2a",
+    "/tmp/witcher-expanded-cutoff-audit/quests/part_3/quest_files/q310_pregeels/scenes/q310_43_ciri_to_sorceress_talk.w2scene": "5be1df6b52fac44306b5a61e144a16d6201b87cd12ad9aa39f7e832a5ae204b7",
+    "/tmp/witcher-expanded-cutoff-audit/source-manifest.json": "d0bc7ef8fc81f180fced2755fa0c12f63036c53d1dcde7b33ac7d8d92a784947",
+    "/tmp/witcher-expanded-cutoff-audit/version-identity-private.json": "9a17a5ec3a4f8c702518123beb5fba3baa82f89a1d44cb531299d4526b0809f0",
+    "/tmp/witcher-world/journal-raw.json": "c8e7594b167eb5bea7923c482a066378f2dc6cda1d9d372ff57a48411779faf2",
+    "/tmp/witcher-world/fetch-journals.py": "4058e85f527e7f06df3b608ee4fe7175b2222e88c0499e6d8b513d7ae6eb8519",
+    "/tmp/witcher-world/journal-index.json": "e379699105d0b89cd72958e8afdd3352d422209af397d59247b3c74d43715eb6",
+    "/tmp/witcher-read-phase.py": "875ffc929708c6d03b22bf60404675fab2d2d7c1ec1a88ba5fee16dadf77ae0a",
+    "/home/user/projects/private/the-traveler/mod-development/native-ui-probe/prepare-world-trail-assets.py": "04b634d55ef0d60a83625aa14ef46620f243c0464ff52def30cdc655d1d8b1bc",
+    "/tmp/witcher-feasibility-current/scripts/game/facts.ws": "5dac2120120657b38e346612d4de48656ba107362c413c8076d3b493bfc85fe9",
+    "/tmp/witcher-feasibility-current/scripts/game/journal.ws": "db0c9586e6ec1d83a4b8bc2652fa66cd17cbb4bb859263a1b89cc11e1034ace1",
+    "/tmp/witcher-audit/decision-lodge65-linux-20261010-v1/evidence/source/q310preparationsnovigrad.journal": "06233c82559ecd8a35634b9e3c720cff3162fbe02f64b1738f8dfa6166312d79"
+  },
+  "proof": {
+    "graph": 5810,
+    "sceneBlock": 5874,
+    "softSceneImport": 110,
+    "choiceExport": 28,
+    "completeChoiceLines": [
+      29,
+      39
+    ],
+    "paths": {
+      "together": [
+        5874,
+        5879,
+        5884,
+        5889,
+        5893,
+        5898
+      ],
+      "alone": [
+        5874,
+        5907,
+        5903,
+        5898
+      ]
+    },
+    "oppositeWriterUnreachableWithinGraph": true,
+    "commonCompletionReachableFromBoth": true,
+    "subject": {
+      "journal": "gameplay\\journal\\quests\\q310preparationsnovigrad.journal",
+      "phasePath": [
+        6095,
+        6096,
+        6097,
+        6098
+      ],
+      "journalNodes": [
+        2,
+        16,
+        17
+      ],
+      "questGuid": "edcccdf649d327d0307cdabad4db1f8a",
+      "objectiveGuid": "5251fb1b4c949b48695221804a9930ee",
+      "questTag": "STORY - Chapter 3 - Preparations in Novigrad EDCCCDF6-49D327D0-307CDABA-D4DB1F8A",
+      "objectiveTag": "Head back to Dandelion's to meet with the Lodge 5251FB1B-4C949B48-69522180-4A9930EE"
+    },
+    "edges": [
+      [
+        5814,
+        null,
+        5811,
+        "In"
+      ],
+      [
+        5818,
+        "Out",
+        5814,
+        "In"
+      ],
+      [
+        5822,
+        "False",
+        5818,
+        "In"
+      ],
+      [
+        5826,
+        null,
+        5822,
+        "In"
+      ],
+      [
+        5830,
+        "Out",
+        5826,
+        "In"
+      ],
+      [
+        5834,
+        " ",
+        5830,
+        "In"
+      ],
+      [
+        5834,
+        " ",
+        5838,
+        "Activate"
+      ],
+      [
+        5842,
+        null,
+        5838,
+        "Success"
+      ],
+      [
+        5846,
+        "Out",
+        5842,
+        "In"
+      ],
+      [
+        5850,
+        "Out",
+        5846,
+        "In"
+      ],
+      [
+        5822,
+        "True",
+        5850,
+        "In"
+      ],
+      [
+        5811,
+        "Out",
+        5850,
+        "In"
+      ],
+      [
+        5842,
+        null,
+        5869,
+        "In"
+      ],
+      [
+        5869,
+        "Out",
+        5874,
+        "Input"
+      ],
+      [
+        5874,
+        "out help",
+        5879,
+        "In"
+      ],
+      [
+        5879,
+        "Out",
+        5884,
+        "in no keira"
+      ],
+      [
+        5884,
+        "Output",
+        5889,
+        "In"
+      ],
+      [
+        5889,
+        "Out",
+        5893,
+        "In"
+      ],
+      [
+        5893,
+        "Out",
+        5898,
+        "in lodge_talk"
+      ],
+      [
+        5903,
+        "Out",
+        5898,
+        "in lodge_wait"
+      ],
+      [
+        5907,
+        "Out",
+        5903,
+        "In"
+      ],
+      [
+        5874,
+        "out no help",
+        5907,
+        "In"
+      ],
+      [
+        5918,
+        "Out",
+        5898,
+        "in next day"
+      ],
+      [
+        5922,
+        null,
+        5918,
+        "In"
+      ],
+      [
+        5926,
+        "Out",
+        5922,
+        "In"
+      ],
+      [
+        5930,
+        "Out",
+        5926,
+        "In"
+      ],
+      [
+        5934,
+        "Out",
+        5930,
+        "In"
+      ],
+      [
+        5898,
+        "out revenge postponed",
+        5934,
+        "In"
+      ],
+      [
+        5898,
+        "out revenge postponed",
+        5940,
+        "In"
+      ],
+      [
+        5898,
+        "Output",
+        5940,
+        "In"
+      ],
+      [
+        5898,
+        "Output",
+        5947,
+        "In"
+      ],
+      [
+        5947,
+        "Out",
+        5951,
+        "In"
+      ],
+      [
+        5951,
+        "Out",
+        5955,
+        "In"
+      ],
+      [
+        5898,
+        "out revenge postponed",
+        5947,
+        "In"
+      ],
+      [
+        5898,
+        "Output",
+        5970,
+        "In"
+      ],
+      [
+        5970,
+        "True",
+        5974,
+        "In"
+      ],
+      [
+        5974,
+        "Out",
+        5978,
+        "In"
+      ],
+      [
+        5978,
+        null,
+        5983,
+        "In"
+      ],
+      [
+        5983,
+        "Out",
+        5988,
+        "In"
+      ],
+      [
+        5988,
+        "Out",
+        5992,
+        "Success"
+      ],
+      [
+        5992,
+        "Out",
+        5998,
+        "In"
+      ],
+      [
+        5998,
+        "Out",
+        6002,
+        " "
+      ],
+      [
+        6012,
+        "True",
+        5983,
+        "In"
+      ],
+      [
+        6016,
+        "False",
+        6012,
+        "In"
+      ],
+      [
+        6020,
+        "True",
+        6016,
+        "In"
+      ],
+      [
+        6024,
+        null,
+        6020,
+        "In"
+      ],
+      [
+        5970,
+        "False",
+        6024,
+        "In"
+      ],
+      [
+        6020,
+        "False",
+        6012,
+        "In"
+      ],
+      [
+        6016,
+        "True",
+        6039,
+        "In"
+      ],
+      [
+        6039,
+        "Out",
+        5983,
+        "In"
+      ],
+      [
+        6012,
+        "False",
+        6050,
+        "In"
+      ],
+      [
+        6050,
+        "Out",
+        6054,
+        "In"
+      ],
+      [
+        6054,
+        null,
+        5983,
+        "In"
+      ],
+      [
+        5826,
+        null,
+        6108,
+        "In"
+      ]
+    ]
+  },
+  "mutationGuards": [
+    "third_option",
+    "wrong_import",
+    "opposite_writer",
+    "wrong_journal_guid",
+    "wrong_output",
+    "journal_chunk_crc"
+  ],
+  "optionCandidates": [
+    {
+      "optionId": "together",
+      "choiceLine": 29,
+      "positiveFact": "q310_geralt_helped_ciri_talk",
+      "oppositePositiveIsConflict": "q310_ciri_faced_lodge"
+    },
+    {
+      "optionId": "alone",
+      "choiceLine": 39,
+      "positiveFact": "q310_ciri_faced_lodge",
+      "oppositePositiveIsConflict": "q310_geralt_helped_ciri_talk"
+    }
+  ],
+  "limitations": [
+    "No opposite real-save observations or native compilation/runtime validation.",
+    "REDkit phase/scene build identity recorded; exact cooked current game graph equivalence not established.",
+    "Cooked journal comes from cached installed-game bundle extraction; extraction timestamp/current build equivalence not established.",
+    "Fact writes omit validFor and setExactValue; engine defaults and save persistence unknown.",
+    "Together writer follows external lodge scene Output; alone writer precedes wait scene. Observations can lag choice.",
+    "Common completion and absence cannot select an option; both positive is conflict.",
+    "Repeated reads detect visible drift only, not atomicity or ABA.",
+    "Current loaded save only, no historical save filename lookup.",
+    "No verified outcome, ending score, branch-objective stop mapping or route permission.",
+    "Cache writer scan is not complete global game/mod writer coverage.",
+    "Lena failure includes cutoff/abandonment; cannot map it to explicit refusal."
+  ]
+}

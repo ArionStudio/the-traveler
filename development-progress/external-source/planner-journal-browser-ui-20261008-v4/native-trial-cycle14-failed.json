@@ -1,0 +1,78 @@
+{
+  "kind": "native-cycle14-failed-candidate-evidence",
+  "recordedAtUtc": "2026-10-08T04:47:30.522666+00:00",
+  "fullyAccepted": false,
+  "nativeCandidateAccepted": false,
+  "normalCleanupVerified": false,
+  "scope": "Clone manual UIv3 crashed after full-map M and before Planner P; root proved PID580 absent read-only. No completed map configuration/Planner runtime/relative-drag/final-helper acceptance.",
+  "editorIdentity": {
+    "pid": 580,
+    "startedUtc": "2026-10-08T04:35:10.0253739Z",
+    "project": "C:/WitcherMod/verification/desktop-runner-v1/project/traveler_automation/traveler_automation.w3edit",
+    "fixture": "C:/WitcherMod/verification/desktop-runner-v1/baseline/gamesaves/AutoSave_11eed1_7ea49800_4ee2eca.sav",
+    "state": "fixture_loaded",
+    "notAfterUtc": "2026-10-08T08:00:00Z",
+    "startupFocusAttempted": true,
+    "projectFocusAttempted": true,
+    "viewportActivationAttempted": true
+  },
+  "sessionStateCaveat": "Persisted fixture_loaded is historical lifecycle state; process absence is root-observed after crash, not an active session claim.",
+  "rootObservedEditorAbsent": true,
+  "nativeCrashLog": {
+    "path": "/mnt/data/user/agent-state/the-traveler/windows-resume-20261008/cycle14/editor-after-crash.log",
+    "sha256": "29d51739c5fd385182af94ed4e42f2a07f15dc48918fd35faebfa664805b2e78",
+    "bytes": 7123109
+  },
+  "newPlannerDiagnosticsPresent": false,
+  "crashCauseCandidate": {
+    "finding": "Native-imported TravelerManualSelection constructor contains malformed compiled bytecode: missing getlex class operand before construct0, setproperty underflow with maxstack1.",
+    "evidenceActor": "Root/journal_adapter direct ABC audit; child did not rederive opcode analysis.",
+    "repairOwner": "ui_data_review explicit constructor repair in progress",
+    "causalityScope": "Concrete candidate bytecode defect; repaired native runtime still needed to verify this crash cause."
+  },
+  "secondaryStatusFailure": {
+    "proof": {
+      "path": "/mnt/data/user/agent-state/the-traveler/windows-resume-20261008/cycle14/1791434215389289348-0112-status.json",
+      "sha256": "bc7023bb25ddecc5ef5fbd44a8246ec98afe91f0ef479f0d42b753a2bce5818b",
+      "bytes": 835
+    },
+    "error": "You cannot call a method on a null-valued expression.",
+    "windowsEnumeratedBeforeFailure": 2,
+    "processPid": 580,
+    "scope": "Read-only status enumerated live windows, then process disappeared while StartTime was accessed. Secondary automation error is separate from native UI crash."
+  },
+  "saveReconciliation": {
+    "proof": {
+      "path": "/mnt/data/user/agent-state/the-traveler/windows-resume-20261008/after-cycle14-saves.json",
+      "sha256": "853ccb84cdd3567970bec15d98a65d831c3f26e87c5797cd97ca56f6657040e8",
+      "bytes": 402
+    },
+    "baselineCount": 71,
+    "baselineHashesUnchanged": true,
+    "sameNineSteamExtrasAsPriorCycle": true,
+    "extraFilesPreserved": true
+  },
+  "workerStatusCandidate": {
+    "source": {
+      "path": "mod-development/verification/desktop-runner/worker.ps1",
+      "sha256": "cdd96a27d8845e1764ebf1ef0d480617a069a9ba706968043e6d8a14aa019884",
+      "bytes": 50848
+    },
+    "regressionHarness": {
+      "path": "mod-development/verification/desktop-runner/test_worker_status.ps1",
+      "sha256": "3caaad5d3d7629c86a8fba1f6778d713a53b6178301e704a77e45ad13fc03c91",
+      "bytes": 5081
+    },
+    "actualPowerShellCasesPrepared": 12,
+    "nativePowerShellTestsExecuted": false,
+    "existingActualCSharpTestsPassed": 50,
+    "actionAndIdentityGuardsByteIdenticalTo4505": true,
+    "nativeCompileVerified": false,
+    "nativeRuntimeVerified": false
+  },
+  "caveats": [
+    "No forced kill or input replay by child; source-only status correction and local evidence updates.",
+    "No native normal-close, owned-state release, full acceptance or error-free claim for crashed cycle14.",
+    "Official compiler/import/readback success did not establish native constructor behavior; candidate requires repaired typed constructor and runtime validation."
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "createdAtUtc": "2026-10-10T00:44:02.883558+00:00",
+  "kind": "combined64_reviewable_candidate",
+  "nativeSourceCount": 64,
+  "payloads": {
+    "map": "map/panel_worldmap.candidate.swf",
+    "menu": "menu/panel_ingamemenu.candidate.swf",
+    "database": "map/LocalEditorStringDataBaseW3_UTF8_mod.db",
+    "nativeSources": "map/source"
+  },
+  "filesVerified": 1258,
+  "sourceAndArtifactGatesVerified": true,
+  "nativeCompiled": false,
+  "nativeImported": false,
+  "nativeRuntimeVerified": false,
+  "installed": false,
+  "windowsOperationsPerformed": false,
+  "manifestSHA256": "b72d19c036189a36bb4c829072ffb37efb687b15d95b6174570b7dfb0ce8a10e",
+  "previousInstalledVersion": "scanner+insertion61",
+  "requirementScope": "Adds scoped source article metadata to onboarding/acquisition; full 68 requirements remain incomplete."
+}

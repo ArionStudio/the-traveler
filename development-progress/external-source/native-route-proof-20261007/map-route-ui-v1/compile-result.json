@@ -1,0 +1,17 @@
+{
+  "exitCode": 0,
+  "command": [
+    "java",
+    "-jar",
+    "/tmp/witcher-audit/ffdec/ffdec-cli.jar",
+    "-onerror",
+    "abort",
+    "-importScript",
+    "/tmp/witcher-audit/planner-details-v10/backup/panel_worldmap.swf",
+    "/mnt/data/user/agent-state/the-traveler/native-route-proof-20261007/map-route-ui-v1/panel_worldmap.swf",
+    "/mnt/data/user/agent-state/the-traveler/native-route-proof-20261007/map-route-ui-v1/scripts"
+  ],
+  "sourceSHA256": "a2ec546881b4b44a2dc54ba3f4af0d77059d1702d9670927e571c4141e7e66ca",
+  "sha256": "74c5cd524fad46f858f3f6dce6a5a3c9ef247aee38f34c33eaf36f3fb5a5413a",
+  "bytes": 5151535
+}

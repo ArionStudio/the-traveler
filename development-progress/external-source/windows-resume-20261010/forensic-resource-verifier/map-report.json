@@ -1,0 +1,75 @@
+{
+  "kind": "worldmap",
+  "purpose": "isolated_diagnostic_runtime_probe_only",
+  "redswfSHA256": "1122c1a55b90a6d1a9449f952faa0cdfb5b4f613044c0b1bbd09cc6c94c6a8cb",
+  "redswfBytes": 9150515,
+  "gfxSHA256": "41509f630d04202af448699c7a0c70a9d1e41f3f8356bd1fb12fa6d34d58ee2a",
+  "gfxBytes": 698736,
+  "sourceSWFSHA256": "befd4cd3f95e0be0f61215c211e1234032f0a0ff2052f26a378a3cff6ef63d64",
+  "exactReviewedSourceEmbedded": true,
+  "allOrderedABCsExact": true,
+  "abcCount": 8,
+  "cr2wVersion": 164,
+  "crcBoundsAndCompleteConsumptionPassed": true,
+  "embeddedTextureCount": 5,
+  "texturePayloadsAndNonlinkagePropertiesExactPrior": true,
+  "resourceNonlinkagePropertiesExactPrior": true,
+  "priorNativeSHA256": "b1afc2e659dc935fff2dc9074ed9409eca03d7cd974b793a1087ba313fe10662",
+  "priorReceipt": "/tmp/witcher-audit/insertion61-library-readability-official-import-v1/worldmap/import-traveler-insertion61-worldmap-20261009-46772e8033e24159b2349183858dd4eb-receipt.json",
+  "textureReferencesComplete": true,
+  "externalImports": 0,
+  "externalBuffers": 0,
+  "resourceLinkage": "panel-worldmap{6265250e}.gfx",
+  "textures": [
+    {
+      "name": "panel-worldmap{6265250e}_i1.dds",
+      "payloadBytes": 1040412,
+      "payloadSHA256": "bfdaad6bfce3cf0e34ca957900ab8145272237e40673fc65aa24907e11e63798"
+    },
+    {
+      "name": "panel-worldmap{6265250e}_i55.dds",
+      "payloadBytes": 276668,
+      "payloadSHA256": "9e153865aba3d06d6d051a49f81bf2a195eb44ed6541cfb39b53f7107abcfed4"
+    },
+    {
+      "name": "panel-worldmap{6265250e}_id0.dds",
+      "payloadBytes": 1948,
+      "payloadSHA256": "3f08bef3cf7bc7ee1bc802e1f6ddf5fd304f9ed724c2fe67bb7ef7ea5487fb60"
+    },
+    {
+      "name": "panel-worldmap{6265250e}_i2a7.dds",
+      "payloadBytes": 434428,
+      "payloadSHA256": "3ff8bb6b9a070db47e0dd11e4a54047e1ad121e7297a5c40a6944cbbac1299bb"
+    },
+    {
+      "name": "panel-worldmap{6265250e}_i2fe.dds",
+      "payloadBytes": 1449028,
+      "payloadSHA256": "1c75b57092bf0aee2d712a5f9863b1af1eb279dfe49d7d4555339775f62eadff"
+    }
+  ],
+  "opaqueGFXSuffix": {
+    "currentBytes": 624,
+    "priorBytes": 1215,
+    "currentSHA256": "07be1c639410c7a9c639666188dc6ef6dd8594e1afec920a8f209b2dc388feed",
+    "priorSHA256": "753efbdedff63a65801ea435e0f865f34f079ea91aac7dd1c86c58c1ff3ee875",
+    "semanticallyVerified": false
+  },
+  "threeCRCMutantsRejected": true,
+  "failedImportReceipt": "/mnt/data/user/agent-state/the-traveler/windows-resume-20261010/import66-v2/worldmap/import-traveler-combined66-v2-worldmap-20261010-e56768365ffd4d1d81cd2de20f521c07-receipt.json",
+  "failedImportReceiptSHA256": "fdf1bfde7c3d3652514c01c35a90d831498f62c87d68ce5691e570ae77e0f97b",
+  "failedImportStatus": "timeout-owned-process-stopped",
+  "failedImportExitCode": -1,
+  "successfulOfficialImport": false,
+  "productionEligible": false,
+  "nativeRuntimeVerified": false,
+  "diagnosticProbeStructurallySupported": true,
+  "windowsCalls": false,
+  "readerSHA256": "04b634d55ef0d60a83625aa14ef46620f243c0464ff52def30cdc655d1d8b1bc",
+  "versionAdapter": "Only existing version allowlist extends through164; all CRC/table/body rules retained.",
+  "limitations": [
+    "Failed process receipt stays failed; no promotion to successful import.",
+    "Loader and rendering behavior remain unverified.",
+    "GFx bytes beyond declared movie length remain opaque; this convention also exists in the prior successful resource.",
+    "This report authorizes no filesystem installation by itself."
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "atUtc": "2026-10-07T14:06:43.790477+00:00",
+  "source": "/home/user/projects/private/the-traveler/mod-development/verification/probes/traveler_authored_path.ws",
+  "sourceSHA256": "a80e2c933702359848ae37ce06b03952c5abf0c2cb0fdf056551f99168fab2f6",
+  "target": "C:/WitcherMod/project/the_traveler/workspace/scripts/local/travelerprobes/traveler_authored_path.ws",
+  "filesToAdd": 1,
+  "uiReplacement": false,
+  "existingPlannerAndLocalizationMustRemainUnchanged": true,
+  "automaticExecution": false,
+  "freshEditorRequired": true,
+  "normalCloseStatusRequired": true,
+  "isolatedCompileReceipt": "docs/reviews/feasibility-evidence/native-authored-path-probe-build.json",
+  "nativeRuntimeVerified": false
+}

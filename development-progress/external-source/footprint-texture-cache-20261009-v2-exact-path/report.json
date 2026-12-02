@@ -1,0 +1,61 @@
+{
+  "schemaVersion": 1,
+  "candidate": "footprint-texture-cache-v2-exact-path",
+  "operationId": "98fdcf2bb19f467ba4dc04925fabf0a2",
+  "package": "/tmp/witcher-audit/footprint-texture-cache-20261009-v2-exact-path",
+  "nativeRoot": "C:/WitcherMod/verification/footprint-cache-read-98fdcf2bb19f467ba4dc04925fabf0a2",
+  "sourceCache": "C:/Program Files (x86)/Steam/steamapps/common/The Witcher 3/content/content0/texture.cache",
+  "runtimeManifestSHA256": "0501efada810dc9fb2878f59946b31c153fe56220785213f424642a96c468827",
+  "readerSHA256": "548ba27251996e16cc3fcebc2830699e4b0d3e9470e19350c0589b497cf34715",
+  "scriptSHA256": "1f3a0120a91ecbe6952a199d11e6e5f051ead1d27ebadab52de669a5f7c6d314",
+  "exactDelta": {
+    "sourceTraversalRemoved": true,
+    "sourceOnly": "content0/texture.cache",
+    "sourceCacheFilename": "root confirmed via bounded SFTP top-level listing",
+    "sourceBudgetNotRaised": true,
+    "readerDecoderNativeFixtureBytesEqualApprovedV1": true
+  },
+  "priorNativeObservation": {
+    "fixtureChecksPassed": 10,
+    "operation": "7c49e6854d8740f1a08298280ee2b51f",
+    "failurePath": "/mnt/data/user/agent-state/the-traveler/footprint-cache-native-20261009-v1/read-stderr.txt",
+    "failureSHA256": "5ba6aaa551bac4cdc2afe9f0e727e94756d5d58aca9ddea4af27d2b80abbd53c",
+    "cacheReadReached": false,
+    "startedMarkerAndEmptyPayloadsPreserved": true
+  },
+  "localChecks": {
+    "preparationCasesPassed": 2,
+    "actualCSharpFixtureChecksPassed": 10,
+    "actualExtractedSourcePathHelperPassed": true,
+    "unrelatedDirectoriesIgnored": 64,
+    "unrelatedCacheIgnored": true,
+    "readerDecoderCasesPreviouslyPassedAndSourceUnchanged": 9
+  },
+  "independentReview": {
+    "reviewer": "journal_adapter",
+    "approvedBoundedPathDelta": true,
+    "twoPreparationCasesIndependentlyRerun": true
+  },
+  "limits": {
+    "seconds": 180,
+    "directories": 1,
+    "entries": 1,
+    "cacheFiles": 1,
+    "nativeBytes": 134217728,
+    "selectedEntries": 2,
+    "selectedPayloadBytes": 524288
+  },
+  "remainingGates": [
+    "WindowsPS5 exact-path invocation",
+    "Actual cache footer version and stringoffset convention",
+    "Exact selected packet recovery and resident-tail comparison",
+    "Official texture/resource parser and cook",
+    "Smoke material closure and Selected-origin native trail render/cleanup"
+  ],
+  "wholeCacheCopyRequested": false,
+  "runtimeDLLRequested": false,
+  "WindowsActionsByAuthor": false,
+  "nativeTextureParserVerified": false,
+  "nativeCookVerified": false,
+  "nativeRenderVerified": false
+}

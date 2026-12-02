@@ -1,0 +1,50 @@
+{
+  "status": "PASS",
+  "kind": "Linux source consistency guards; not C# compilation or Win32 behavioral execution",
+  "checks": [
+    "context helper differs only by integer register capture and RCX output",
+    "OwnedSchedulerMap.cs SHA pinned by coordinator",
+    "OwnedThreadContext.cs SHA pinned by coordinator",
+    "no default context capture",
+    "no mapper suspension or memory-write API",
+    "duplicate obtains only limited thread query rights without closing source",
+    "duplicate closes in finally",
+    "target process handle always closes",
+    "exact16 count",
+    "owner/vtable/index bound",
+    "table identity read again",
+    "bounded reads and elapsed",
+    "fresh output only",
+    "fixed process tuple",
+    "full binary hash bound",
+    "mapped exact fence sentinel",
+    "optional capture resume failure halts",
+    "counter addresses not invented"
+  ],
+  "runtimeExecuted": false,
+  "compiled": false,
+  "sources": [
+    {
+      "path": "/mnt/data/user/agent-state/the-traveler/windows-resume-20261010/editor-worker-map-v1/OwnedSchedulerMap.cs",
+      "sha256": "4eef2a583b724de22e79cc58c90bf624646a67b90c8d802f2710d5a99264db14",
+      "bytes": 7532
+    },
+    {
+      "path": "/mnt/data/user/agent-state/the-traveler/windows-resume-20261010/editor-worker-map-v1/OwnedThreadContext.cs",
+      "sha256": "024f7c3a6a2f88aa65d10b4a682f785c51ae4e3dddd08790fb5b9423d4b5d1da",
+      "bytes": 5427
+    },
+    {
+      "path": "/mnt/data/user/agent-state/the-traveler/windows-resume-20261010/editor-worker-map-v1/sample.ps1",
+      "sha256": "59f5da877a612e441a0a39186de57e977a41ac1a9275a2d87b80f1fc970db2ad",
+      "bytes": 5561
+    }
+  ],
+  "staticEvidence": "/mnt/data/user/agent-state/the-traveler/scheduler-startup-count-review-20261010-v1/editor-findings.json",
+  "limits": [
+    "Read-only mapping duplicates query-only thread handles into sampler; target handles remain open and unchanged.",
+    "Default mode does not suspend threads. Optional -CaptureContexts pauses only the exact mapped threads, one at a time, using the existing resume-in-finally helper.",
+    "Mapping is sequential with identity rereads, not an atomic thread-state snapshot.",
+    "No Linux C# or PowerShell compiler available; native compile/runtime remains unverified."
+  ]
+}

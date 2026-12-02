@@ -1,0 +1,145 @@
+{
+  "schemaVersion": 1,
+  "kind": "private-deferral-cache-repair",
+  "createdUtc": "2026-10-09T11:32:19.428302+00:00",
+  "status": "compiled-private-independently-reviewed-native-import-pending",
+  "baselineSource": {
+    "path": "/tmp/witcher-audit/journey-ground-window-20261009-86e578ae49cd449491ab1a1163d755e2/map/scripts/red/game/witcher3/menus/worldmap/MapMenu.as",
+    "sha256": "b5119f2881f1543dcb1dcc68ffc27dece9db1b57839206e4025ec1b5a85656e8"
+  },
+  "mapSourceSHA256": "a42f4786df8dca9411c421a0da1542ddda0f1873a8f8c8e45f1fd9e205b58e3b",
+  "candidateSWFSHA256": "e51669defab0eb5ee56589fae43f746d65d906a76e45665c73a48a000269593c",
+  "changedExistingMethods": [
+    "coReceive",
+    "dfApply",
+    "dfBinding",
+    "dfCacheCurrent",
+    "dfCurrent",
+    "dfDrawControls",
+    "dfReceive",
+    "dfRequestRead",
+    "dfReset",
+    "rsReceive"
+  ],
+  "constructorScalarInitializationsChanged": true,
+  "addedMethod": "dfCheckpointObserved",
+  "implementation": {
+    "membershipFence": [
+      "runtimeEpoch",
+      "revision",
+      "selectedFresh"
+    ],
+    "checkpointCallbacksInvalidateOnly": true,
+    "uncertainCheckpointApplyInvalidatesAuthority": true,
+    "laterFrameReadAfterMutation": true,
+    "singleReadPerObservedScope": true,
+    "noCallbackNativeDispatch": true,
+    "noWriteReplay": true,
+    "pendingAndCacheFinalPureIdentityFences": true
+  },
+  "checks": {
+    "newComposedCasesPassed": 8,
+    "omissionMutantsRejected": 7,
+    "retainedDeferralUICasesPassed": 25,
+    "actualWSDeferralASPipelineCasesPassed": 3,
+    "originalBaselineFailsRegression": true,
+    "mapCompileExit": 0,
+    "mapGateMethods": 409,
+    "mapGateInstructions": 38068,
+    "mapGateFailures": 0,
+    "nativeAssetsUnchanged": 852,
+    "supportABCsUnchanged": 6,
+    "unchangedPriorBodiesEquivalent": 5632,
+    "unchangedPriorBodiesByteIdentical": 5549,
+    "serializedTypeNameAliasOperandChanges": 3,
+    "debugSourcePositionOperandChanges": 282,
+    "modelGateMethods": 15,
+    "modelGateFailures": 0,
+    "editorClosureGateMethods": 2,
+    "editorClosureGateFailures": 0
+  },
+  "sourceReview": {
+    "reviewer": "/root/remaining_scope_audit",
+    "candidateSHA256": "f4a76564bb2a30a31636e73a2bd5e9162938f91b3e45ee2d325dea679b6d659b",
+    "approved": true,
+    "originalFirstAndFinalReplyGetterReprosPassed": true
+  },
+  "source": {
+    "repair-deferral-cache.py": {
+      "sha256": "8adccefc4b97674b615771205b63f6b313deae1d4591083185015bb94000546e",
+      "bytes": 6510
+    },
+    "test-deferral-cache.py": {
+      "sha256": "4ec0eeb942860e61d750a6707ba85d37292a6174bdc19d1e4e0cdef4c91a527e",
+      "bytes": 9703
+    }
+  },
+  "nativeIncidentEvidence": {
+    "failure": {
+      "path": "/mnt/data/user/agent-state/the-traveler/completion-20261008/cold-session-4c88f0b2fe504a9593ff75990064aae6/lifecycle/0d5bbe487c3a4610ad0ab30a4340a840.png",
+      "sha256": "84ce51e9b5d5174836ce825d44367ce3c4898fef62e1b7839e0200bdcedfcd74",
+      "independentlyViewed": true
+    },
+    "after_explicit_refresh_and_retry": {
+      "path": "/mnt/data/user/agent-state/the-traveler/completion-20261008/cold-session-4c88f0b2fe504a9593ff75990064aae6/lifecycle/0dbbb9b6f6f8464db9b54491cebf4410.png",
+      "sha256": "06b7859ad5b446512712179ad4a01c29b9b91af670c7e77abe0afb9def3e07ca",
+      "independentlyViewed": true
+    }
+  },
+  "incidentScope": "Native request 31 stale_checkpoint rejection, read 32 acceptance and apply 33 success independently reconciled from hash-pinned raw snapshot. Private repair remains untested natively.",
+  "nativeScriptsChanged": false,
+  "installedSourcesChanged": false,
+  "nativeCompileNewRequiredForASRepair": false,
+  "native54CompileEvidenceVerifiedByThisReview": false,
+  "nativeImport": false,
+  "nativeRuntimeFixVerified": false,
+  "freshLiveBaselineObserved": false,
+  "windowsOperations": false,
+  "remainingNativeAcceptance": [
+    "Apply checkpoint metadata and per-run settings; change Selected epoch/membership; verify Do later becomes usable after queued read without manual Refresh.",
+    "After a matching deferral Apply, verify automatic read makes Restore or another row action usable once; no repeated Apply.",
+    "Exercise Next/Selected Window with current checkpoint/deferral scope; stale or failed reads never certify old metadata."
+  ],
+  "nativeBundle": {
+    "sources": 54,
+    "allBytesPreserved": true,
+    "hashManifestSHA256": "6774f47ae37b64b13e1e819d1184391b6eca2d94d017fdf6ed5a0519d867d09c",
+    "presetsAllFilesPreserved": true,
+    "originalPackage": "/tmp/witcher-audit/journey-ground-window-20261009-86e578ae49cd449491ab1a1163d755e2",
+    "originalPackageManifestSHA256": "bd68f3bb9894e552fd53c884a9fd2a9f6a7669f04f72e70aec8afc072ccd1116",
+    "nativeCompilePendingUnlessRootProvidesSeparateReceipt": true
+  },
+  "mainMenuSWFSHA256": "1d5d3089db6e293f49ca3f7c9537298e42f47946d35f8ea5749d55212655e5ca",
+  "combinedArtifactReviewPending": false,
+  "originalFrozenPackage": {
+    "path": "/tmp/witcher-audit/journey-ground-window-deferral-cache-20261009-v1",
+    "manifestSHA256": "28f55dc55693adf41a457664ae29cd9359c54e135a328689119db45962ab8874",
+    "reportSHA256": "0f597356e1bd9c9890d8873ee5b44feaa272b954ad1424f7cc7429a54322f9f1",
+    "preserved": true
+  },
+  "combinedArtifactReview": {
+    "reviewer": "/root/remaining_scope_audit",
+    "approved": true,
+    "manifestSHA256": "28f55dc55693adf41a457664ae29cd9359c54e135a328689119db45962ab8874",
+    "pinsVerified": 83,
+    "nativeSourcesVerified": 54,
+    "newComposedCasesPassed": 8,
+    "retainedUICasesPassed": 25,
+    "actualWSCombinedDriverCasesPassed": 3,
+    "mapMethods": 409,
+    "mapInstructions": 38068,
+    "modelMethods": 15,
+    "modelInstructions": 1743,
+    "editorClosures": 2,
+    "editorClosureInstructions": 69,
+    "gateFailures": 0,
+    "nativeAssetsExact": 852,
+    "supportABCsExact": 6,
+    "priorBodiesEquivalent": 5632,
+    "windowsOperations": false
+  },
+  "nativeIncidentReconciliation": {
+    "path": "/mnt/data/user/agent-state/the-traveler/journey-ground-window-deferral-cache-20261009-v1/native-incident-reconciliation.json",
+    "sha256": "f7b0d3e35a6898060a2744fe0c9bd98ecb13031093131a9ee44e2e324005f21c"
+  }
+}

@@ -1,0 +1,81 @@
+READ-ONLY ROUTE CANDIDATE POLICY — ISOLATED INTEGRATION
+
+Sources
+TravelerRouteEligibility.as decides candidacy from strict native availability and
+separately verified facts. TravelerRouteCandidateAdapter.as reads the actual
+TravelerManualSelection Known/Selected view. PlannerRouteCandidates.as.inc adds
+an explicit request/response handshake to a PRIVATE composed MapMenu candidate.
+planner_route_policy.ws reads current checkpoint preferences and Geralt level;
+it changes neither preferences nor membership, progress, tracking or actor state.
+compose-route-candidates.py writes only a new /tmp candidate after the manual UI
+composer. Existing wp formatter and trp/trd route methods remain byte-identical.
+
+Local checks
+python3 mod-development/native-ui-probe/test-route-candidates.py --mutations
+python3 mod-development/native-ui-probe/test-route-policy-glue.py --mutations
+
+The first command executes 23 AS cases, one actual WS catalogue/store/bridge ->
+AS manual view -> policy pipeline, and 7 behavioral mutation controls. The second
+executes 17 actual AS driver cases, 11 WS/AS/probe scenarios and 8 mutations.
+Native APIs, clocks and serialization boundaries are mocked explicitly. These
+checks establish source behavior; they do not execute AVM2 or the game.
+
+Explicit native verification (root controller only)
+Use a verification clone with backed-up saves and the existing healthy owned
+pause/save-lock harness. The map and Planner must already be open and its Known
+catalogue accepted. No command here opens a map or creates a list.
+
+traveler_probe_route_policy(2301, false)
+
+false reads acquired/revealed Known candidates in native enumeration order.
+true reads the current fresh Selected list, retaining exact manual order.
+Use a new positive signed-31-bit token for every request on the same MapMenu.
+For true, an explicitly initialized/fresh Selected list must already exist.
+
+Expected bounded receipts:
+TRAVELER_ROUTE_POLICY_PROBE result=request_submitted proves invocation only.
+Native begin/configure_submitted/request/published must share the request token.
+TRAVELER_ROUTE_POLICY_UI stage=projected includes the bounded candidate row count.
+UI stage=received alone is not a successful policy projection. Cancel/reject,
+owner/generation change, expired response or checkpoint load/revision drift must
+not publish an old policy. A second explicit token must not reuse the first one.
+
+The native Begin reads checkpoint versions, AS accepts the exact owned configure,
+and Configure queues the exact versions. The next owned ENTER_FRAME consumes
+the queue once before dispatching Request, which must echo those versions.
+Matching cached policy received before this dispatch cannot project. Fresh Geralt-level reads are fenced before
+publication. Catalogue refresh/Selected CAS/close/area/settings invalidate owned
+cache or pending requests. Pending work has a two-second getTimer freshness cap.
+Cancellation dispatch cannot let an older invocation overwrite a newer request.
+
+Unknowns and remaining product scope
+Current native carrier supplies no invented authored dependency/level metadata.
+Active acquired objectives remain candidates with unknown certification, including
+objectives without a pin. Mutual exclusions remain conditional. Verified activity
+level may postpone a stop; incidental stronger transit level does not do so.
+Completed manual rows remain in place and are skipped for the next candidate.
+An unavailable first unfinished manual row is not silently skipped to a later row.
+GetTravelerRouteCandidateProjection returns a copy and requires a fresh explicit
+policy request for authoritative new work: policyFreshnessVerified=false.
+
+This is candidate policy, not geometry, shortest travel cost or navigation.
+optimized=false, fullCatalogue=false, canNavigate=false, groundVerified=false.
+The source checkpoint stores run preferences separately from list initialization;
+loadSerial identifies a native load generation, not a durable playthrough ID.
+Native saved-field serialization and actual mouse/controller parity retain their
+separate runtime gates. Cycle 22 projected eight native Known candidates with
+checkpoint revision 0, but its synchronous handshake emitted a recursive Flash
+event warning. The frame-deferred v5 repair is compiled and source-tested only;
+its native warning-free request still requires a new trial.
+
+Private build/evidence
+/mnt/data/user/agent-state/the-traveler/route-candidates-20261008-v1/report.json
+Original map-v4 FFDec compiled; structural gate covers 190 method bodies, zero errors.
+Frame-deferred request plus Details glyph hiding: final v5-details candidate
+/mnt/data/user/agent-state/the-traveler/route-candidates-20261008-v1/frame-deferred-details-v5/report.json
+Compiled gate covers 190 method bodies and 16670 instructions, zero errors.
+The earlier route-only map-v5 is superseded by this combined candidate.
+All 852 non-ABC native tags and original Browser/Manual support ABC are identical.
+Official complete native WCC package compiled exit0 with exact carrier/probe hashes.
+Compiler baseline assertions remain recorded. No source test or compiler success
+is described as zero-warning, rendered or gameplay acceptance.

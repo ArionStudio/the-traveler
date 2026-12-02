@@ -1,0 +1,475 @@
+{
+  "recordedAtUtc": "2026-10-08T04:01:58.412476+00:00",
+  "kind": "native-cycle12-partial-evidence",
+  "scope": "One guarded eight-step fixture acceptance sequence; whole product remains incomplete.",
+  "fullyAccepted": false,
+  "nativeScenarioFinished": true,
+  "guardedEightStepSequenceRootReviewed": true,
+  "guardedEightStepSequenceNativeAndVisualPassed": true,
+  "repeatedFiveColdScenariosAccepted": false,
+  "repeatedTwentyFullMapReloadsAccepted": false,
+  "editorIdentity": {
+    "pid": 23084,
+    "startedUtc": "2026-10-08T03:49:29.5911105Z",
+    "hwnd": 661212
+  },
+  "workerPid": 4372,
+  "beginRequest": 1201,
+  "beginEvidence": {
+    "path": "/mnt/data/user/agent-state/the-traveler/planner-journal-browser-ui-20261008-v4/cycle12-partial-snapshots/console-receipts.log",
+    "sha256": "22c6874a2d48d41483dad2b240fb1c5ddb5b952d1549d5274c966c7b58c7c4ab",
+    "bytes": 29157,
+    "sourcePath": "/mnt/data/user/agent-state/the-traveler/windows-resume-20261008/cycle12/console-receipts.log",
+    "snapshot": true
+  },
+  "steps": [
+    {
+      "index": 0,
+      "name": "planner_list",
+      "identity": {
+        "pid": 23084,
+        "startedUtc": "2026-10-08T03:49:29.5911105Z",
+        "hwnd": 661212
+      },
+      "native": {
+        "owner": "journal-browser:1",
+        "generation": 1,
+        "seed": "open:1",
+        "request": 1,
+        "rowCount": 8,
+        "nativeDrawCommandsIssued": true
+      },
+      "receipt": {
+        "path": "/mnt/data/user/agent-state/the-traveler/windows-resume-20261008/cycle12/acceptance-step-00-planner_list.json",
+        "sha256": "db8df707e6ec0b76b0f2e8b0e7e7390d18de1813ad4a984274f5163b56d2fc7f",
+        "bytes": 946
+      },
+      "capture": {
+        "path": "/mnt/data/user/agent-state/the-traveler/windows-resume-20261008/cycle12/2d48b2b06e1c46a687c8751570c232fc.png",
+        "sha256": "1123a26c3846029157e7370faea8a661c5f94d515f3e81cb1ade362dee9ce169",
+        "bytes": 4654242
+      },
+      "precedingExactCaptureVisualProof": {
+        "path": "/mnt/data/user/agent-state/the-traveler/windows-resume-20261008/cycle12/acceptance-proof-b1a63e00122c47e6b043778004de84c6.json",
+        "sha256": "1e205e73f3b367d97664df80ca1831c7bd1e7cee13a37c3c80f38ecb0b892abd",
+        "bytes": 427
+      },
+      "visualReviewActor": "Root",
+      "visualReviewed": true,
+      "rawReceiptState": "visual_pending",
+      "rawMachineSmokeVerified": false
+    },
+    {
+      "index": 1,
+      "name": "planner_details",
+      "identity": {
+        "pid": 23084,
+        "startedUtc": "2026-10-08T03:49:29.5911105Z",
+        "hwnd": 661212
+      },
+      "native": {
+        "owner": "journal-browser:1",
+        "generation": 1,
+        "request": 3,
+        "nativeDetailsAccepted": true,
+        "nativeFocusAcknowledged": false
+      },
+      "receipt": {
+        "path": "/mnt/data/user/agent-state/the-traveler/windows-resume-20261008/cycle12/acceptance-step-01-planner_details.json",
+        "sha256": "b22c5249aeb0013fbe5c9b3c756e3bc3b9b610944a245a7844966041816fe66d",
+        "bytes": 946
+      },
+      "capture": {
+        "path": "/mnt/data/user/agent-state/the-traveler/windows-resume-20261008/cycle12/d064cdc8fa6047dab5c6344444f1567a.png",
+        "sha256": "ee7a7c0997e15cc40670d1a87c06072002f6a24209fdac3eab12a35d37567738",
+        "bytes": 4618137
+      },
+      "precedingExactCaptureVisualProof": {
+        "path": "/mnt/data/user/agent-state/the-traveler/windows-resume-20261008/cycle12/acceptance-proof-d5c4bf9385cf4b9a80930c88ea19b935.json",
+        "sha256": "e759eb2182c3955bf8709639dee66d8071645c374bfcd99e9d69d1b88b6b3410",
+        "bytes": 436
+      },
+      "visualReviewActor": "Root",
+      "visualReviewed": true,
+      "rawReceiptState": "visual_pending",
+      "rawMachineSmokeVerified": false
+    },
+    {
+      "index": 2,
+      "name": "planner_return",
+      "identity": {
+        "pid": 23084,
+        "startedUtc": "2026-10-08T03:49:29.5911105Z",
+        "hwnd": 661212
+      },
+      "native": {
+        "nativeStateUnproven": true
+      },
+      "receipt": {
+        "path": "/mnt/data/user/agent-state/the-traveler/windows-resume-20261008/cycle12/acceptance-step-02-planner_return.json",
+        "sha256": "040628f8152f90b95f96744efc2e741084b7b213c2fe3b9cb35dda51edb421eb",
+        "bytes": 829
+      },
+      "capture": {
+        "path": "/mnt/data/user/agent-state/the-traveler/windows-resume-20261008/cycle12/cc466792c61245c9a3626c82ad26f66a.png",
+        "sha256": "51b4962ecb9923a6c46536cadd7dff78506647a0305d025524bdfb1ad6d3cb0b",
+        "bytes": 4655050
+      },
+      "precedingExactCaptureVisualProof": {
+        "path": "/mnt/data/user/agent-state/the-traveler/windows-resume-20261008/cycle12/acceptance-proof-6ced138503fc45a29eded4e6c1dee519.json",
+        "sha256": "9e859b36f7b2dc92af1ff9351e071ab95f47189aca7e84b78c60935b68d42d5f",
+        "bytes": 439
+      },
+      "visualReviewActor": "Root",
+      "visualReviewed": true,
+      "rawReceiptState": "visual_pending",
+      "rawMachineSmokeVerified": false
+    },
+    {
+      "index": 3,
+      "name": "planner_close",
+      "identity": {
+        "pid": 23084,
+        "startedUtc": "2026-10-08T03:49:29.5911105Z",
+        "hwnd": 661212
+      },
+      "native": {
+        "owner": "journal-browser:1",
+        "generation": 1,
+        "seed": "open:1",
+        "nativeOwnerClosed": true
+      },
+      "receipt": {
+        "path": "/mnt/data/user/agent-state/the-traveler/windows-resume-20261008/cycle12/acceptance-step-03-planner_close.json",
+        "sha256": "88d4bc94e1f6e4392ab29020fac233f8f62025a1d83ac954ae871ce6b2e4e986",
+        "bytes": 894
+      },
+      "capture": {
+        "path": "/mnt/data/user/agent-state/the-traveler/windows-resume-20261008/cycle12/cb335d86d314463d962c5674c78d0862.png",
+        "sha256": "aecbcc2b29f5b7c04bbcff939dcf55ccec7e49a9b0338b06e0a7c6d2d21c81a7",
+        "bytes": 4713257
+      },
+      "precedingExactCaptureVisualProof": {
+        "path": "/mnt/data/user/agent-state/the-traveler/windows-resume-20261008/cycle12/acceptance-proof-14cf4789ccd446e9a845103a21561057.json",
+        "sha256": "f55c6b6d3951f0eb8a669d35d643b48281dcd9107625916933de544b1b92098d",
+        "bytes": 436
+      },
+      "visualReviewActor": "Root",
+      "visualReviewed": true,
+      "rawReceiptState": "visual_pending",
+      "rawMachineSmokeVerified": false
+    },
+    {
+      "index": 4,
+      "name": "map_close",
+      "identity": {
+        "pid": 23084,
+        "startedUtc": "2026-10-08T03:49:29.5911105Z",
+        "hwnd": 661212
+      },
+      "native": {
+        "nativeStateUnproven": true
+      },
+      "receipt": {
+        "path": "/mnt/data/user/agent-state/the-traveler/windows-resume-20261008/cycle12/acceptance-step-04-map_close.json",
+        "sha256": "079701d93bbeb287f4298306fc19fa0c567fb377aede3110edb1df6611e5da09",
+        "bytes": 820
+      },
+      "capture": {
+        "path": "/mnt/data/user/agent-state/the-traveler/windows-resume-20261008/cycle12/c34b7064f13240e5a4f61d618ae194bd.png",
+        "sha256": "3ace87def32c07afb6e6d2d0203d1fea65fd7df7975fa579b598bd3404f83dfc",
+        "bytes": 5065624
+      },
+      "precedingExactCaptureVisualProof": {
+        "path": "/mnt/data/user/agent-state/the-traveler/windows-resume-20261008/cycle12/acceptance-proof-30a573228b3a4ffaa4b3471098dcf0c7.json",
+        "sha256": "d386cdf2bcaaf6cc7e8cfa155431dd9bc4285616d45ab81de4f72aa44524be3a",
+        "bytes": 427
+      },
+      "visualReviewActor": "Root",
+      "visualReviewed": true,
+      "rawReceiptState": "visual_pending",
+      "rawMachineSmokeVerified": false
+    },
+    {
+      "index": 5,
+      "name": "map_open",
+      "identity": {
+        "pid": 23084,
+        "startedUtc": "2026-10-08T03:49:29.5911105Z",
+        "hwnd": 661212
+      },
+      "native": {
+        "nativeMapInitialized": true,
+        "mapRenderedVerified": false
+      },
+      "receipt": {
+        "path": "/mnt/data/user/agent-state/the-traveler/windows-resume-20261008/cycle12/acceptance-step-05-map_open.json",
+        "sha256": "dd5554b489d2675ea3ec429af93d2960108a3c5a594b4ef2bc330d6ab765a5c4",
+        "bytes": 849
+      },
+      "capture": {
+        "path": "/mnt/data/user/agent-state/the-traveler/windows-resume-20261008/cycle12/55fac4a08b3e42c8b4bca147ee43f27d.png",
+        "sha256": "3a7fb13d5bc650103f05a75f908a92468d938aa48f39a5cb8c4ea50bacd1c613",
+        "bytes": 4712262
+      },
+      "precedingExactCaptureVisualProof": {
+        "path": "/mnt/data/user/agent-state/the-traveler/windows-resume-20261008/cycle12/acceptance-proof-129e8fe7061f4c8fb4c7c4a6b096d0d2.json",
+        "sha256": "d8ec388a520cf070eeeab46e81d8165742d23a6007fd8cb6b237c51a4e41055f",
+        "bytes": 432
+      },
+      "visualReviewActor": "Root",
+      "visualReviewed": true,
+      "rawReceiptState": "visual_pending",
+      "rawMachineSmokeVerified": false
+    },
+    {
+      "index": 6,
+      "name": "console_open",
+      "identity": {
+        "pid": 23084,
+        "startedUtc": "2026-10-08T03:49:29.5911105Z",
+        "hwnd": 661212
+      },
+      "native": {
+        "nativeStateUnproven": true
+      },
+      "receipt": {
+        "path": "/mnt/data/user/agent-state/the-traveler/windows-resume-20261008/cycle12/acceptance-step-06-console_open.json",
+        "sha256": "431bf8c4d1f98f80a3cdd3a532be79195d798173251274dc214167f573d24b9a",
+        "bytes": 822
+      },
+      "capture": {
+        "path": "/mnt/data/user/agent-state/the-traveler/windows-resume-20261008/cycle12/cff7c6cf8b024980a549cc92fe17cde9.png",
+        "sha256": "3b3d471900cb097904959546f7d27753c8947df4f77485562a10a496abec7d16",
+        "bytes": 4091277
+      },
+      "precedingExactCaptureVisualProof": {
+        "path": "/mnt/data/user/agent-state/the-traveler/windows-resume-20261008/cycle12/acceptance-proof-00d6f6e900e94676b8b97aaa137d821b.json",
+        "sha256": "301505cc688b31c35a176d1e43370a772c40cd21a4b1c1a85b6bf5a8b7be279e",
+        "bytes": 427
+      },
+      "visualReviewActor": "Root",
+      "visualReviewed": true,
+      "rawReceiptState": "visual_pending",
+      "rawMachineSmokeVerified": false
+    },
+    {
+      "index": 7,
+      "name": "route_scan",
+      "identity": {
+        "pid": 23084,
+        "startedUtc": "2026-10-08T03:49:29.5911105Z",
+        "hwnd": 661212
+      },
+      "native": {
+        "token": 1,
+        "generation": 2,
+        "status": "ok",
+        "pointCount": 8,
+        "nativeDrawCommandsIssued": true,
+        "routeVisibleVerified": false,
+        "groundVerified": false
+      },
+      "receipt": {
+        "path": "/mnt/data/user/agent-state/the-traveler/windows-resume-20261008/cycle12/acceptance-step-07-route_scan.json",
+        "sha256": "232cf65cf69b29eb76bb40bba0df9ee3ef6424d1e2dc8f0aa6b872473bf13a37",
+        "bytes": 1007
+      },
+      "capture": {
+        "path": "/mnt/data/user/agent-state/the-traveler/windows-resume-20261008/cycle12/39d631af3c9642d3a125dcd8d38da076.png",
+        "sha256": "970eba002d185260daf36c43903d22de223355e71328e04b682a3b096268eec7",
+        "bytes": 4196437
+      },
+      "precedingExactCaptureVisualProof": {
+        "path": "/mnt/data/user/agent-state/the-traveler/windows-resume-20261008/cycle12/acceptance-proof-de407d39c0904412aa8b154d0d1b2288.json",
+        "sha256": "c1fd09d77d209b9ae685f6c4ebe290feae3d32ccc941ad3926c61c773c0c4cb9",
+        "bytes": 495
+      },
+      "visualReviewActor": "Root",
+      "visualReviewed": true,
+      "rawReceiptState": "visual_pending",
+      "rawMachineSmokeVerified": false
+    }
+  ],
+  "captureHashAndPrecedingProofChainVerified": true,
+  "rawOrchestratorState": {
+    "path": "/mnt/data/user/agent-state/the-traveler/planner-journal-browser-ui-20261008-v4/cycle12-partial-snapshots/acceptance-state.json",
+    "sha256": "ecf270276d716c20fb358b8b018f7bb19b38dd7007dbff7c1075e27a7015590f",
+    "bytes": 8472,
+    "sourcePath": "/mnt/data/user/agent-state/the-traveler/windows-resume-20261008/cycle12/acceptance-state.json",
+    "snapshot": true
+  },
+  "rawReceiptCaveat": "Raw receipts retain visual_pending/smokeVerified=false. External root reviewed exact captures sequentially; these files are not rewritten as automatic visual proof.",
+  "localRoute": {
+    "token": 1,
+    "generation": 2,
+    "pointCount": 8,
+    "nativeCalls": 122,
+    "localMs": 2,
+    "pathLengthMeters": 14.024821,
+    "groundVerified": false,
+    "floorVerified": false,
+    "fullRoutingVerified": false,
+    "receipt": {
+      "path": "/mnt/data/user/agent-state/the-traveler/windows-resume-20261008/cycle12/acceptance-07-route_scan.log",
+      "sha256": "353ce0808479114866acc1f82933a60bb998d70860cb76dbf0709f70ae7f90a0",
+      "bytes": 3527
+    },
+    "stagesVerified": [
+      "request_dispatched",
+      "received_matching",
+      "queued",
+      "frame_consumed",
+      "display_attached",
+      "draw_commands_issued"
+    ],
+    "visibleGoldOriginalPoints": true,
+    "visualReview": "Root full screenshots; child independently viewed root crop showing short gold stroke/endpoints beside native player marker.",
+    "afterConsoleClosedCapture": {
+      "path": "/mnt/data/user/agent-state/the-traveler/windows-resume-20261008/cycle12/4ed4dac66b4a469d8baa102e5e5a3e1c.png",
+      "sha256": "f3502943734be39c2a6b0c5a50adade1b52726f7da146b9e8eeca4695a83a233",
+      "bytes": 4716797
+    },
+    "sourceFullCaptureForCrop": {
+      "path": "/mnt/data/user/agent-state/the-traveler/windows-resume-20261008/cycle12/2b7f8df03bec4c5a8e878d6cd961c64f.png",
+      "sha256": "031eebd7c43a8f10d48dc587f9dace65d0f6462bfc3f685fa2e5da2fabe7c3dc",
+      "bytes": 4842594
+    },
+    "privateReviewedCrop": {
+      "path": "/tmp/route12-detail.png",
+      "sha256": "6c30bc82b5e9f7b092ac07e8ce7dc8dd53ff0c9c102cc878f0cad9760b1de43b",
+      "bytes": 120551
+    }
+  },
+  "drag": {
+    "receipt": {
+      "path": "/mnt/data/user/agent-state/the-traveler/windows-resume-20261008/cycle12/drag-native.json",
+      "sha256": "70fab2dca2d6c231c39507766ad8e742872fca94c855ec64cca6de13b1254fdd",
+      "bytes": 722
+    },
+    "capture": {
+      "path": "/mnt/data/user/agent-state/the-traveler/windows-resume-20261008/cycle12/b4b0d829c11d4293a1b05d4f5e5eb726.png",
+      "sha256": "fc8e1b05bb4ae40610484f09320af650b86d9a9561e4aa975e26e562d9a6dfa1",
+      "bytes": 4818969
+    },
+    "workerSourceSHA256": "edbd1418aa842567965c17966f5a4a6023bcf5900fb4c1f2e6e7d75b740c65c3",
+    "workerPid": 4372,
+    "workerElapsedMs": 704.0989000000001,
+    "completedIncrements": 8,
+    "buttonReleased": true,
+    "pointerDelta": [
+      120,
+      80
+    ],
+    "applicationEffectVerifiedByReceipt": false,
+    "preciseNativePanVerified": false,
+    "initial60msSettleFixAccepted": false,
+    "visualFinding": "Oversized pan after8 increments/120x80 pointer delta, root-reviewed; child inspected resulting full map capture. No cause or precision repair established."
+  },
+  "structuralNativeMapHelper": {
+    "runtimeTrialInProgress": true,
+    "completeTransitionVerified": false,
+    "evidence": {
+      "path": "/mnt/data/user/agent-state/the-traveler/planner-journal-browser-ui-20261008-v4/cycle12-partial-snapshots/native-map-open.log",
+      "sha256": "60d5866ca8accf13992fc98369d8e8b545e060f8e8f040d39e71fb5c0c757222",
+      "bytes": 13586,
+      "sourcePath": "/mnt/data/user/agent-state/the-traveler/windows-resume-20261008/cycle12/native-map-open.log",
+      "snapshot": true
+    },
+    "firstOpenRequest": 1210,
+    "firstOpenResult": "rejected/popup_present",
+    "readyRenderKeyboardVerified": false
+  },
+  "cleanup": {
+    "nativeEndOwnershipReleasedVerified": true,
+    "requestToken": 1204,
+    "ownLockReleased": true,
+    "ownPauseReleased": true,
+    "otherNativeLocksStillPresentAtEnd": true,
+    "nativeEndLine": "[2026.10.08 06:05:52][Info][Script_TheTravelerProbe] TRAVELER_TEST|ready_schema=2|source_token=test-session-paused-v2|request_token=1204|operation=end|error=0|game=true|player=true|world=true|ready=false|lock_owned=false|lock_handle=-1|saves_locked=true|world_path=levels\\novigrad\\novigrad.w2w|alive=true|player_state=Exploration|load_status=LOAD_NotInitialized|loading=false|fading=false|blackscreen=false|blackscreen_requested=false|game_paused=true|game_time_paused=true|pause_owned=false|pause_active=false",
+    "nativeEndEvidence": {
+      "path": "/mnt/data/user/agent-state/the-traveler/windows-resume-20261008/cycle12/console-receipts.log",
+      "sha256": "b18babbe154cdfab763c3599655976e7b80fd45fcd0a013ed709fe8389d7bd99",
+      "bytes": 30106
+    },
+    "normalEditorExitVerified": true,
+    "normalExitEvidence": {
+      "path": "/mnt/data/user/agent-state/the-traveler/windows-resume-20261008/cycle12/1791432432943431252-0036-close-complete.json",
+      "sha256": "536f230c8a3a94ad6dba05fbf56af80b55fb86b8ea94e03f3e0a3f4e3950c5ba",
+      "bytes": 79
+    },
+    "saveHashesReconciled": true,
+    "saveEvidence": {
+      "path": "/mnt/data/user/agent-state/the-traveler/windows-resume-20261008/after-cycle12-saves.json",
+      "sha256": "853ccb84cdd3567970bec15d98a65d831c3f26e87c5797cd97ca56f6657040e8",
+      "bytes": 402
+    },
+    "baselineCount": 71,
+    "baselineDifferences": [],
+    "extraFiles": [
+      "AutoSave_10034b_7ea49400_1551c4b.json",
+      "AutoSave_10034b_7ea49400_1551c4b.png",
+      "AutoSave_10034b_7ea49400_1551c4b.sav",
+      "AutoSave_108d8d_7ea49400_14aee0b.json",
+      "AutoSave_108d8d_7ea49400_14aee0b.png",
+      "AutoSave_108d8d_7ea49400_14aee0b.sav",
+      "AutoSave_108d8d_7ea49400_1501846.json",
+      "AutoSave_108d8d_7ea49400_1501846.png",
+      "AutoSave_108d8d_7ea49400_1501846.sav"
+    ],
+    "extraCount": 9,
+    "extraOriginSupported": "Steam Cloud AppID292030 Download OK for all9 exact files at06:05:21–22 local. Old Oct6 original timestamps were reported by root; not independently re-read by this child.",
+    "steamDownloadMatches": [
+      {
+        "localTime": "2026-10-08 06:05:21",
+        "name": "AutoSave_108d8d_7ea49400_1501846.png"
+      },
+      {
+        "localTime": "2026-10-08 06:05:21",
+        "name": "AutoSave_108d8d_7ea49400_14aee0b.json"
+      },
+      {
+        "localTime": "2026-10-08 06:05:21",
+        "name": "AutoSave_108d8d_7ea49400_14aee0b.sav"
+      },
+      {
+        "localTime": "2026-10-08 06:05:22",
+        "name": "AutoSave_10034b_7ea49400_1551c4b.json"
+      },
+      {
+        "localTime": "2026-10-08 06:05:22",
+        "name": "AutoSave_108d8d_7ea49400_1501846.json"
+      },
+      {
+        "localTime": "2026-10-08 06:05:22",
+        "name": "AutoSave_108d8d_7ea49400_14aee0b.png"
+      },
+      {
+        "localTime": "2026-10-08 06:05:22",
+        "name": "AutoSave_10034b_7ea49400_1551c4b.png"
+      },
+      {
+        "localTime": "2026-10-08 06:05:22",
+        "name": "AutoSave_10034b_7ea49400_1551c4b.sav"
+      },
+      {
+        "localTime": "2026-10-08 06:05:22",
+        "name": "AutoSave_108d8d_7ea49400_1501846.sav"
+      }
+    ],
+    "steamEvidence": {
+      "path": "/mnt/data/user/agent-state/the-traveler/windows-resume-20261008/cycle12/steam-save-downloads.log",
+      "sha256": "241919c3501cfddb055165bedf238b86e060c46abab3c72987a45c62ec969149",
+      "bytes": 15779
+    },
+    "extraFilesPreserved": true,
+    "cloudSettingsChangedByThisWork": false,
+    "noExtraFilesClaim": false,
+    "noSaveWriteGlobalGuarantee": false
+  },
+  "caveats": [
+    "Native localizationCache assertions existed in the verification configuration; this is not an error-free native-run claim.",
+    "Manual bridge install alone does not establish AS/UI delivery or native optional-string default behavior.",
+    "Source/local routing still keeps ground_verified=false; no dependency-safe route, floor or persistence acceptance."
+  ]
+}

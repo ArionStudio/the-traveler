@@ -1,0 +1,70 @@
+{
+  "kind": "native-authored-path-probe-build-v1",
+  "atUtc": "2026-10-07T14:03:15.599433+00:00",
+  "source": "mod-development/verification/probes/traveler_authored_path.ws",
+  "sourceSha256": "a80e2c933702359848ae37ce06b03952c5abf0c2cb0fdf056551f99168fab2f6",
+  "nativeSignaturesMatched": 14,
+  "offlineBehaviorChecksPassed": 39,
+  "officialCompile": {
+    "Name": "compile-traveler-authored-path-v1",
+    "ProcessId": 23824,
+    "Executable": "C:\\WitcherMod\\verification\\g0-isolated\\toolkit\\bin\\x64_RedKit\\wcc_lite.exe",
+    "Arguments": "compilescripts C:\\WitcherMod\\verification\\g0-isolated\\depot\\scripts -patch=C:\\WitcherMod\\verification\\native-map-slice-v1\\source\\traveler-authored-path-v1 -out=C:\\WitcherMod\\verification\\native-map-slice-v1\\outputs\\traveler-authored-path-v1\\ -agreetoterms -noninteractivecrash -uncookDir C:\\WitcherMod\\verification\\g0-isolated\\depot\\ -workspaceDir C:\\WitcherMod\\verification\\native-map-slice-v1\\workspace\\",
+    "StartedUtc": "2026-10-07T14:01:02.0264062Z",
+    "EndedUtc": "2026-10-07T14:01:20.8999718Z",
+    "Status": "exited",
+    "ExitCode": 0,
+    "GameLaunchRequested": false
+  },
+  "fixtureEvidence": "docs/reviews/feasibility-evidence/native-authored-path-fixture.json",
+  "privateEvidence": "/home/user/.local/state/the-traveler/native-route-proof-20261007/authored-path-v1",
+  "liveProjectChanged": true,
+  "probeInstalled": true,
+  "gameLaunched": false,
+  "guiControlled": false,
+  "nativePointReadVerified": false,
+  "groundRoutingVerified": false,
+  "remaining": [
+    "A real loaded path component and current-world XYZ must be observed through native GetWorldPoint.",
+    "Quest-owned fixture may not be loaded or within the 256m user-local probe limit.",
+    "Authored path does not certify walkability or connected road-network routing.",
+    "Source logs include unrelated base tool bootstrap errors and existing sourceFile.Empty assertions; zero exit and own script loaded do not imply an error-free log."
+  ],
+  "installation": {
+    "Status": "installed",
+    "Target": "C:/WitcherMod/project/the_traveler/workspace/scripts/local/travelerprobes/traveler_authored_path.ws",
+    "SHA256": "71e5c4820d22d70462ccb305af86b6da46fab6ea0da22878bd67c3b5b8529bab",
+    "FilesAdded": 1,
+    "ProtectedFilesUnchanged": true,
+    "ProtectedFilesCount": 8,
+    "Backup": "C:/WitcherMod/verification/native-map-slice-v1/backups/authored-path-v1-20261007T141003Z",
+    "EditorProcessAbsent": true,
+    "GameLaunched": false,
+    "NativeRuntimeVerified": false,
+    "AtUtc": "2026-10-07T14:10:03.5998864Z"
+  },
+  "next": "First command ran and rejected entity count; prepare current-player local navigation query independent of quest-owned layer.",
+  "consoleObservation": {
+    "atUtc": "2026-10-07T14:15:24.894190+00:00",
+    "userQuote": "mam konsole",
+    "consoleOpenConfirmed": true,
+    "commandExecutionVerified": true
+  },
+  "nextCommand": "traveler_probe_authored_path('q303_pt_triss_to_witch_hunters', 'levels\\novigrad\\novigrad.w2w')",
+  "nextCommandEvidence": {
+    "tag": "docs/reviews/feasibility-evidence/native-authored-path-fixture.json",
+    "worldPath": "Native commonMapManager.ws FillAreaMapPinInfo uses levels\\novigrad\\novigrad.w2w; native console parsing remains to verify"
+  },
+  "firstNativeTrial": {
+    "atUtc": "2026-10-07T14:16:31.935140+00:00",
+    "screenshot": "/home/user/.t3/userdata/attachments/f376a793-9ace-4eef-a4f9-d3bda59fff28-d44ca734-499d-4a72-936c-53c7cad4fdc1.png",
+    "consoleCommandAccepted": true,
+    "nativeExecReachedTagQuery": true,
+    "status": "entity_count_rejected",
+    "exactEntityCountKnown": false,
+    "guard": "Count is outside 1..8; printed status does not distinguish zero from more than eight.",
+    "worldGuardPassed": true,
+    "pointGeometryReturned": false,
+    "groundRouteVerified": false
+  }
+}

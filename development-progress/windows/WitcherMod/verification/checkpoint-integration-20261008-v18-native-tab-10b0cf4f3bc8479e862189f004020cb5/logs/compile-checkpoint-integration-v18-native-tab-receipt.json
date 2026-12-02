@@ -1,0 +1,10 @@
+{
+    "Name":  "compile-checkpoint-integration-v18-native-tab",
+    "Executable":  "C:\\WitcherMod\\verification\\g0-isolated\\toolkit\\bin\\x64_RedKit\\wcc_lite.exe",
+    "GameLaunchRequested":  false,
+    "ProcessId":  5436,
+    "StartedUtc":  "2026-10-08T13:23:43.6690017Z",
+    "Status":  "exited",
+    "ExitCode":  1,
+    "Arguments":  "compilescripts C:/WitcherMod/verification/g0-isolated/depot/scripts -patch=C:/WitcherMod/verification/checkpoint-integration-20261008-v18-native-tab-10b0cf4f3bc8479e862189f004020cb5/source -out=C:/WitcherMod/verification/checkpoint-integration-20261008-v18-native-tab-10b0cf4f3bc8479e862189f004020cb5/outputs/v18/ -agreetoterms -noninteractivecrash -uncookDir C:/WitcherMod/verification/g0-isolated/depot/ -workspaceDir C:/WitcherMod/verification/checkpoint-integration-20261008-v18-native-tab-10b0cf4f3bc8479e862189f004020cb5/workspace/"
+}

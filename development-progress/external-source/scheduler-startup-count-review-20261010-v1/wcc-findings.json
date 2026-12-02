@@ -1,0 +1,91 @@
+{
+  "schemaVersion": 1,
+  "executable": "/mnt/data/user/agent-state/the-traveler/windows-resume-20261010/wcc_lite.exe",
+  "executableSHA256": "37ac28519adc8bc234653fcf973ba76935096aea50003b0f3a03af4007788f7d",
+  "staticOnly": true,
+  "windowsCalls": false,
+  "binaryPatch": false,
+  "finding": "No additional supported CTaskScheduler worker-count override found in the bounded initialization trace.",
+  "defaultCount": {
+    "configurationConstructorRVA": "0x7081e0",
+    "countFieldRVA": "0x8a32a7c",
+    "topologyConstructorRVA": "0x70f340",
+    "finalCountProducerRVA": "0x2e42708",
+    "nativeAPI": "GetNativeSystemInfo",
+    "systemInfoFieldOffset": "0x20 (dwNumberOfProcessors)",
+    "storeAtTopologyOffset": "0x4",
+    "expression": "min(16,max(2,dwNumberOfProcessors-3))",
+    "resultFor28LogicalProcessors": 16,
+    "processAffinityReadInThisPath": false,
+    "environmentProcessorCountReadInThisPath": false,
+    "note": "GetLogicalProcessorInformation later updates topology+0 physical-core field; it does not replace the +4 field used by this scheduler."
+  },
+  "knownOverride": {
+    "argument": "-forcedeterminism",
+    "engineInitializerRVAs": [
+      "0x17554a0",
+      "0x1757690"
+    ],
+    "effect": "Replace the default task-thread count with1 immediately before scheduler initialization.",
+    "runtimeWorkaroundVerified": false,
+    "priorRootExperiment": "Flag was present in actual WCC import command line; root reports it did not cure the import hang. No recommendation to repeat it blindly."
+  },
+  "otherSettings": [
+    {
+      "group": "ResourceLoading/Decompression",
+      "key": "NumThreads",
+      "default": 2,
+      "registrationRVA": "0x36ed00",
+      "schedulerOverrideProven": false,
+      "runtimeConsumerUnresolved": true
+    },
+    {
+      "group": "HTTP",
+      "key": "NumThreads",
+      "default": 1,
+      "registrationRVA": "0x38dc80",
+      "consumerRVA": "0x2b469d5",
+      "threadName": "HTTPServerThread",
+      "schedulerOverrideProven": false
+    }
+  ],
+  "boundedConclusion": [
+    "No grounded arbitrary worker/thread-count command flag or config cap is available from this trace.",
+    "Process affinity changes are not evidenced to alter the default count because its source is a native system-information field, not a process mask.",
+    "An isolated startup experiment would first need to prove a changed scheduler count; the current evidence does not justify inventing a thread-count setting."
+  ],
+  "limits": [
+    "WCC binary only; live editor classification awaits its separately verified image.",
+    "Raw RIP reference scans are discovery aids; reported semantics are checked against disassembled instructions.",
+    "No claim that this is an exhaustive review of every third-party pool or indirect configuration consumer.",
+    "CPU saturation alone does not establish one shared fence/deadlock."
+  ],
+  "verification": {
+    "byteAssertions": 9,
+    "literalAssertions": 4,
+    "defaultCountBoundaryCases": 7
+  },
+  "artifactsSHA256": {
+    "all-byte-count-refs.json": "9bf4e70617078f34afad4dfdcc57e7547cc54559f106722d2cd123ba3f0fb654",
+    "broader-strings.json": "88227e78e17916c14d331b9612316d79170a9cc84e5af00e119f32bbfca3047d",
+    "config-reader-0x2b469d6.asm": "8b3106a5a1233a1453cdb4e62cb095e5331ba3209fc5b193beeed3e45abdd3fe",
+    "config-reader-0x36ed48.asm": "300e692394cbabcdcaa9d0cfa0b8067796518f6584c827aa36e03630da9f7d49",
+    "config-reader-0x38dcc8.asm": "62ab8bdfa6b5ccae5b53af3c4f9f13e2fa62eb7c8247dc75b8c1f6eb20d5cafc",
+    "config_trace.py": "b7728d2170f04f4e7c4e46ca498729a72b3d244f8314250cfccb628f47a1c714",
+    "configuration-call-refs.json": "da9c128764a5fdcce9edb5334a026014c8b12e67629c9960064967f5f33487ee",
+    "count-and-import-refs.json": "b05727020f2298b53c3ffc4a04f9b28194b1e4a6cf737a7e1239975064489ce1",
+    "cpu-imports.json": "ed39d64576bf55d22a6c836fa6199e89c1e4ef6770d04f0a9442dbd51b295ab9",
+    "crt-hardware-concurrency.asm": "88346f3e7457cb6211e6f0ab40ded147040b63f2cfa3b2e77140af8c711313f2",
+    "engine-env-reader.asm": "75ee90e6b60bf60565b98cfa38829a437f56ee4ba7a54e4429a2d53269399fb6",
+    "extra_scan.py": "fda3cfb3c2e75d3f90096255561510df4f136ebe77d14122aeed369fbdc0fbf4",
+    "hardware-topology-complete.asm": "b418dad31f6f9ebe96882c25e1e5c059a77e0935f6ae23bb55e0b9148ee28216",
+    "hardware-topology-init.asm": "c69495b6172f0c64e61236b6a40b6da5a97beaa891cb5d2196886041b7d8374a",
+    "numthreads-0x326db6.asm": "962e74b27c7710cc3ef3ed7d92cb942dbc3381a48d0567f69b4d223fcd1b75dd",
+    "numthreads-0x36ed0f.asm": "300e692394cbabcdcaa9d0cfa0b8067796518f6584c827aa36e03630da9f7d49",
+    "numthreads-0x38dc8f.asm": "62ab8bdfa6b5ccae5b53af3c4f9f13e2fa62eb7c8247dc75b8c1f6eb20d5cafc",
+    "pe_tools.py": "9200164c6e26e5b5418e74a3a79df57f82d7e8a25b0cd9916a5dbc18b7019d82",
+    "scheduler-strings.json": "da787d6a913a92e6ac1e5b5183d94e92875dc58f07d5c53f6c12f16e46c515ca",
+    "trace.py": "9457a3c70d8bbe720551875cfe4f290a5b5ac205e074849de909f0f474151bb3",
+    "wcc_findings.py": "99c6ae0c035226d57184cb112fa159682cb31e2d142a7f012054f7c3857bdcef"
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "createdAtUtc": "2026-10-10T14:46:22.800378+00:00",
+  "candidate": "/mnt/data/user/agent-state/the-traveler/created-save-list-client-clock-v10-2",
+  "manifestSHA256": "5d32f8d7e7d2c43e661791f81ab8e0723064d46ce484360e2bd70f56b3579b37",
+  "runtimePinsVerified": 11,
+  "parentManifestSHA256": "f0b410bb25317c0f08a2698d94491997f9c1c7d456b100ae4aa445928b375029",
+  "changedRuntimeFiles": {
+    "isolated_persistence.py": {
+      "before": "121f74ca555ce180e24844820920281d221f78f9bf5279c654736bd72997c4bd",
+      "after": "48ad379e46fd32805f90f340e7509cf3137cbda77e09c379bd0b579035eb04ed"
+    },
+    "worker.ps1": {
+      "before": "149fc482497b577424824c5ab05d192a70886c35d63b0d942fbc211f321a9f8f",
+      "after": "faf7bbcd4e8fbdd4204ddafec258d3bbaebad0832da5222d1d4390305470a7b5"
+    }
+  },
+  "cause": "PowerShell dynamic scope resolved the helper reference $Root to RelaunchSpec caller-local $root, selecting the attempt directory instead of the worker directory.",
+  "fix": "Explicit $script:Root in the single native observation lookup expression; exact worker length/hash repin in read-only broker.",
+  "nativeTest": {
+    "path": "/mnt/data/user/agent-state/the-traveler/windows-resume-20261010/native-clock-guard-v10-2/result.txt",
+    "sha256": "4fe26e56bd7384dafa71fffc136997cc7ba3cb6f4dbc1d0bff668050912cba26",
+    "cases": 28,
+    "actualGuardExecuted": true,
+    "callerRootShadowedInEveryCase": true,
+    "testSourceSHA256": "9839209b0a6b55cb9892fadce6c7d8645154984597bf7fcb6beb7336ed39aadb",
+    "performedBy": "root"
+  },
+  "linuxTest": {
+    "path": "/mnt/data/user/agent-state/the-traveler/created-save-list-client-clock-v10-2/checks/absence.stderr",
+    "sha256": "a16868784b546817491aff58e9abfc9204f4a204bf919c4b762fb89158966532",
+    "cases": 19
+  },
+  "review": {
+    "agent": "/root",
+    "exactWorkerDeltaIndependentlyVerified": true
+  },
+  "frozenV10AndV101Unchanged": true,
+  "remoteActionsByThisAgent": false,
+  "editorLaunchedByTest": false,
+  "sharedDeadlineFixImplemented": false,
+  "actualLaunchStillSeparateGate": true
+}

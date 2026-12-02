@@ -1,0 +1,89 @@
+{
+  "schemaVersion": 1,
+  "candidate": "footprint-texture-cache-v1",
+  "operationId": "7c49e6854d8740f1a08298280ee2b51f",
+  "package": "/tmp/witcher-audit/footprint-texture-cache-20261009-v1",
+  "nativeRoot": "C:/WitcherMod/verification/footprint-cache-read-7c49e6854d8740f1a08298280ee2b51f",
+  "runtimeManifestSHA256": "201c9e81bd9bc64f79f1e24d10d42459c7fee1121575a4814772af7e25f55d31",
+  "readerSHA256": "548ba27251996e16cc3fcebc2830699e4b0d3e9470e19350c0589b497cf34715",
+  "scriptSHA256": "8b7e1ce0379622a7b56153af6fb3131d35671550750b42145d0118f85b0d4e32",
+  "localTests": {
+    "readerAndDecoderCases": 9,
+    "preparationCases": 2,
+    "actualPowerShellHostCSharpChecks": 10,
+    "generatedPowerShellSyntaxPassed": true,
+    "csharpLanguageVersion": "5",
+    "WindowsPowerShell51Verified": false
+  },
+  "independentReview": {
+    "agent": "ui_data_review",
+    "boundedSourceApproved": true,
+    "sourceTestsIndependentlyRerun": true,
+    "findingsRemaining": []
+  },
+  "grounding": {
+    "nativeUncookObservation": {
+      "schemaVersion": 1,
+      "nativeLogPath": "/mnt/data/user/agent-state/the-traveler/footprint-uncook-native-20261009-v2/logs/two-footprint-uncook-stdout.txt",
+      "nativeLogBytes": 11849,
+      "nativeLogSHA256": "29cf6151d66a46539ccfe9655beb458058f8845d6ca2768e7bf568eeaee2e3bf",
+      "nativeToolExitCode": 0,
+      "outputResourceBytesPerSide": 1354,
+      "outputResourcesUnchanged": true,
+      "relevantNativeLines": [
+        {
+          "line": 152,
+          "text": "[2026.10.09 17:48:49][Warning][WCC] Failed to find texture caches in 'C:/WitcherMod/verification/footprint-uncook-trial-6d8106c018b74aab83ba25792afd6621/bundled-empty/\\'!"
+        },
+        {
+          "line": 153,
+          "text": "[2026.10.09 17:48:49][Info][WCC] Uncooking file 'C:/WitcherMod/verification/footprint-uncook-trial-6d8106c018b74aab83ba25792afd6621/unbundled/\\environment\\textures_tileable\\decals\\human\\human_footprint_shoe_left_mud.xbm'..."
+        },
+        {
+          "line": 154,
+          "text": "[2026.10.09 17:48:49][Warning][WCC] Failed to find cached texture for file 'C:/WitcherMod/verification/footprint-uncook-trial-6d8106c018b74aab83ba25792afd6621/unbundled/\\environment\\textures_tileable\\decals\\human\\human_footprint_shoe_left_mud.xbm'!"
+        },
+        {
+          "line": 155,
+          "text": "[2026.10.09 17:48:49][Info][WCC] Uncooking file 'C:/WitcherMod/verification/footprint-uncook-trial-6d8106c018b74aab83ba25792afd6621/unbundled/\\environment\\textures_tileable\\decals\\human\\human_footprint_shoe_right_mud.xbm'..."
+        },
+        {
+          "line": 156,
+          "text": "[2026.10.09 17:48:49][Warning][WCC] Failed to find cached texture for file 'C:/WitcherMod/verification/footprint-uncook-trial-6d8106c018b74aab83ba25792afd6621/unbundled/\\environment\\textures_tileable\\decals\\human\\human_footprint_shoe_right_mud.xbm'!"
+        }
+      ],
+      "fullMipRecoveryVerified": false,
+      "nativeTextureParserVerified": false,
+      "cacheReaderWindowsExecuted": false
+    },
+    "pinnedPrimaryCommit": "c3c1c2028177de37c97a2706412b499a5c04cbf4",
+    "nativeKeys": [
+      "569c9fec",
+      "4838523b"
+    ],
+    "selectedNames": [
+      "environment\\textures_tileable\\decals\\human\\human_footprint_shoe_left_mud.xbm",
+      "environment\\textures_tileable\\decals\\human\\human_footprint_shoe_right_mud.xbm"
+    ]
+  },
+  "proposedNativeActions": [
+    "Run package test-native.ps1 against synthetic.cache in new owned fixture directory",
+    "Execute read-cache.ps1 once with fresh explicit UTC cutoff",
+    "Download exact receipt and up to8 payload packets, run offline decode.py into new directory"
+  ],
+  "remainingGates": [
+    "Actual installed cache footer version and52-byte row layout",
+    "Actual end-of-name StringTableOffset convention",
+    "Two exact full-cache entries and resident-tail comparison",
+    "Official texture/resource parsing and cook with full inputs",
+    "Chimney-smoke material dependency closure",
+    "Protected Selected-origin spawn/render/lifecycle trial"
+  ],
+  "wholeCacheCopyRequested": false,
+  "runtimeDLLRequested": false,
+  "WindowsOperationsPerformed": false,
+  "nativeTextureParserVerified": false,
+  "nativeCookVerified": false,
+  "nativeRenderVerified": false,
+  "featureComplete": false
+}

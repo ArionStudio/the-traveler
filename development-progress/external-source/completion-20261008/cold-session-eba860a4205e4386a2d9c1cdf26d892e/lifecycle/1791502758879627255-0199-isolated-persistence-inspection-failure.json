@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "sourceToken": "isolated-persistence-v1",
+  "scriptSHA256": "3f1002af981f7f6a2cf57e777be72232ff365bf2e6717e7c5d1adb65aa09a954",
+  "exitCode": 1,
+  "stdout": "",
+  "stderr": "The command line is too long.\r\n",
+  "stdoutObservedBytes": 0,
+  "stderrObservedBytes": 31,
+  "error": "Read-only persistence inspection failed/bounded output exceeded",
+  "completeOutputClaimed": false
+}

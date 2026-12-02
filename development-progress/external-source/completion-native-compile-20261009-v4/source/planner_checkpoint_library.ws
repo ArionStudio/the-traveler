@@ -1,0 +1,498 @@
+﻿// Independent, explicit native save library. Config storage is separate from
+// CR4Game saved fields, so browsing at main menu requires no loaded player.
+// Never SaveGame/LoadGame/DeleteSavedGame. Names are grouping, not ancestry.
+struct TravelerLibraryRecord
+{
+    var filename, saveType, slot, displayName, runName, branchName, title, note : string;
+}
+struct TravelerLibrarySnapshot
+{
+    var success : bool;
+    var reason, head : string;
+    var bank, revision : int;
+    var records : array<TravelerLibraryRecord>;
+    var saves : array<SSavegameInfo>;
+    var displays : array<string>;
+}
+@addField(CR4IngameMenu)
+private var travelerLibraryRequest : int;
+@addField(CR4IngameMenu)
+private var travelerLibraryReadRequest : int;
+@addField(CR4IngameMenu)
+private var travelerLibraryActive : bool;
+@addField(CR4IngameMenu)
+private var travelerLibraryExecuting : bool;
+@addField(CR4IngameMenu)
+private var travelerLibraryReadReady : bool;
+@addField(CR4IngameMenu)
+private var travelerLibraryReadHead : string;
+@addField(CR4IngameMenu)
+private var travelerLibraryReadSnapshot : TravelerLibrarySnapshot;
+@addField(CR4IngameMenu)
+private var travelerLibraryKeyboard : TravelerLibraryTextInput;
+
+function TravelerLibraryUnsigned(text : string, maximum : int) : int
+{
+    var i, value : int;
+    if (StrLen(text) == 0 || StrLen(text) > 10) return -1;
+    for (i = 0; i < StrLen(text); i += 1) if (StrFindFirst("0123456789", StrMid(text, i, 1)) < 0) return -1;
+    value = StringToInt(text, -1);
+    if (value < 0 || value > maximum || IntToString(value) != text) return -1;
+    return value;
+}
+function TravelerLibraryPack(text : string) : string
+{ return IntToString(StrLen(text)) + ":" + text; }
+function TravelerLibraryTake(out remaining : string, maximum : int, out value : string) : bool
+{
+    var colon, length : int;
+    colon = StrFindFirst(remaining, ":");
+    if (colon < 1 || colon > 10) return false;
+    length = TravelerLibraryUnsigned(StrMid(remaining, 0, colon), maximum);
+    if (length < 0 || StrLen(remaining) - colon - 1 < length) return false;
+    value = StrMid(remaining, colon + 1, length);
+    remaining = StrMid(remaining, colon + 1 + length);
+    return true;
+}
+function TravelerLibraryRecordValid(record : TravelerLibraryRecord) : bool
+{
+    return (record.saveType == "manual" || record.saveType == "auto" || record.saveType == "quick" || record.saveType == "checkpoint" || record.saveType == "forced_checkpoint") && IntToString(StringToInt(record.slot, 0)) == record.slot && StrLen(record.filename) > 0 && StrLen(record.filename) <= 512 && StrLen(record.saveType) > 0 && StrLen(record.saveType) <= 32 && StrLen(record.slot) <= 12 && StrLen(record.displayName) <= 512 && StrLen(record.runName) <= 96 && StrLen(record.branchName) <= 96 && ((record.runName == "") == (record.branchName == "")) && StrLen(record.title) <= 160 && StrLen(record.note) <= 2048;
+}
+function TravelerLibraryRecordPack(record : TravelerLibraryRecord) : string
+{
+    return TravelerLibraryPack(record.filename) + TravelerLibraryPack(record.saveType) + TravelerLibraryPack(record.slot) + TravelerLibraryPack(record.displayName) + TravelerLibraryPack(record.runName) + TravelerLibraryPack(record.branchName) + TravelerLibraryPack(record.title) + TravelerLibraryPack(record.note);
+}
+function TravelerLibraryRecordParse(text : string, out record : TravelerLibraryRecord) : bool
+{
+    if (StrLen(text) > 4096) return false;
+    if (!TravelerLibraryTake(text, 512, record.filename) || !TravelerLibraryTake(text, 32, record.saveType) || !TravelerLibraryTake(text, 12, record.slot) || !TravelerLibraryTake(text, 512, record.displayName) || !TravelerLibraryTake(text, 96, record.runName) || !TravelerLibraryTake(text, 96, record.branchName) || !TravelerLibraryTake(text, 160, record.title) || !TravelerLibraryTake(text, 2048, record.note) || text != "") return false;
+    return TravelerLibraryRecordValid(record);
+}
+function TravelerLibraryStorageEncode(text : string) : string
+{
+    var i : int;
+    var code : string;
+    text = StrReplaceAll(text, "%", "%P");
+    for (i = 0; i < 32; i += 1) { code = IntToString(i); if (i < 10) code = "0" + code; text = StrReplaceAll(text, StrChar(i), "%C" + code); }
+    text = StrReplaceAll(text, "\\", "%B"); text = StrReplaceAll(text, "\"", "%Q");
+    text = StrReplaceAll(text, ";", "%S"); text = StrReplaceAll(text, "=", "%E");
+    text = StrReplaceAll(text, "[", "%L"); text = StrReplaceAll(text, "]", "%R");
+    return "v1:" + text;
+}
+function TravelerLibraryStorageDecode(text : string, out decoded : string) : bool
+{
+    var i : int;
+    var code : string;
+    if (StrLen(text) < 3 || StrLen(text) > 24576 || StrMid(text, 0, 3) != "v1:") return false;
+    decoded = StrMid(text, 3);
+    for (i = 0; i < 32; i += 1) { code = IntToString(i); if (i < 10) code = "0" + code; decoded = StrReplaceAll(decoded, "%C" + code, StrChar(i)); }
+    decoded = StrReplaceAll(decoded, "%B", "\\"); decoded = StrReplaceAll(decoded, "%Q", "\"");
+    decoded = StrReplaceAll(decoded, "%S", ";"); decoded = StrReplaceAll(decoded, "%E", "=");
+    decoded = StrReplaceAll(decoded, "%L", "["); decoded = StrReplaceAll(decoded, "%R", "]");
+    decoded = StrReplaceAll(decoded, "%P", "%");
+    return StrLen(decoded) <= 4096 && TravelerLibraryStorageEncode(decoded) == text;
+}
+function TravelerLibraryHead(bank : int, revision : int, count : int) : string
+{ return "1:" + IntToString(bank) + ":" + IntToString(revision) + ":" + IntToString(count); }
+function TravelerLibraryParseHead(text : string, out bank : int, out revision : int, out count : int) : bool
+{
+    var colon : int;
+    var field : string;
+    if (StrLen(text) > 40 || StrMid(text, 0, 2) != "1:") return false;
+    text = StrMid(text, 2); colon = StrFindFirst(text, ":");
+    if (colon < 1) return false;
+    bank = TravelerLibraryUnsigned(StrMid(text, 0, colon), 1); text = StrMid(text, colon + 1);
+    colon = StrFindFirst(text, ":"); if (colon < 1) return false;
+    revision = TravelerLibraryUnsigned(StrMid(text, 0, colon), 2147483647); count = TravelerLibraryUnsigned(StrMid(text, colon + 1), 64);
+    return bank >= 0 && revision >= 0 && count >= 0;
+}
+function TravelerLibraryKey(bank : int, index : int) : string
+{ return "bank" + IntToString(bank) + "_" + IntToString(index); }
+function TravelerLibrarySaveType(info : SSavegameInfo) : string
+{
+    if (info.slotType == SGT_Manual) return "manual";
+    if (info.slotType == SGT_AutoSave) return "auto";
+    if (info.slotType == SGT_QuickSave) return "quick";
+    if (info.slotType == SGT_CheckPoint) return "checkpoint";
+    if (info.slotType == SGT_ForcedCheckPoint) return "forced_checkpoint";
+    return "native_unknown";
+}
+function TravelerLibraryMatches(record : TravelerLibraryRecord, info : SSavegameInfo, display : string) : bool
+{ return record.filename == info.filename && record.saveType == TravelerLibrarySaveType(info) && record.slot == IntToString(info.slotIndex) && record.displayName == display; }
+@addMethod(CR4IngameMenu)
+function TravelerLibraryIntent(requestId : int, game : CR4Game) : bool
+{ return game && theGame == game && travelerLibraryActive && requestId > 0 && requestId == travelerLibraryRequest; }
+@addMethod(CR4IngameMenu)
+function TravelerLibraryCurrent(requestId : int, game : CR4Game, config : CInGameConfigWrapper) : bool
+{
+    var gui : CR4GuiManager;
+    var menu : CR4Menu;
+    var depth : int;
+    if (!TravelerLibraryIntent(requestId, game) || !config) return false;
+    if ((CInGameConfigWrapper)game.GetInGameConfigWrapper() != config) return false;
+    gui = game.GetGuiManager(); if (!gui) return false;
+    menu = gui.GetRootMenu();
+    for (depth = 0; depth < 8 && menu; depth += 1) { if (menu == this) break; menu = (CR4Menu)menu.GetSubMenu(); }
+    if (game.GetGuiManager() != gui || (CInGameConfigWrapper)game.GetInGameConfigWrapper() != config) return false;
+    // Re-observe the menu chain after config/GUI native reads.
+    if (menu != this || depth >= 8) return false;
+    menu = gui.GetRootMenu();
+    for (depth = 0; depth < 8 && menu; depth += 1) { if (menu == this) break; menu = (CR4Menu)menu.GetSubMenu(); }
+    return menu == this && depth < 8 && TravelerLibraryIntent(requestId, game);
+}
+@addMethod(CR4IngameMenu)
+function TravelerLibraryReserve(requestId : int) : bool
+{
+    if (requestId <= travelerLibraryRequest || requestId <= 0) return false;
+    travelerLibraryRequest = requestId; travelerLibraryActive = true; travelerLibraryExecuting = true;
+    return true;
+}
+@addMethod(CR4IngameMenu)
+event OnPlannerLibraryCancel(requestId : int)
+{
+    if (requestId == travelerLibraryRequest) { travelerLibraryActive = false; travelerLibraryReadReady = false; travelerLibraryExecuting = false; }
+}
+@addMethod(CR4IngameMenu)
+function TravelerLibraryReadNative(requestId : int, game : CR4Game, config : CInGameConfigWrapper) : TravelerLibrarySnapshot
+{
+    var result : TravelerLibrarySnapshot;
+    var row : TravelerLibraryRecord;
+    var i, j, count, groupIndex, groupCount, bytes : int;
+    var stored, decoded, currentHead : string;
+    var info : SSavegameInfo;
+    if (!TravelerLibraryCurrent(requestId, game, config)) { result.reason = "context_changed"; return result; }
+    groupIndex = config.GetGroupIdx("the_traveler_library");
+    if (!TravelerLibraryCurrent(requestId, game, config)) { result.reason = "context_changed"; return result; }
+    groupCount = config.GetGroupsNum();
+    if (!TravelerLibraryCurrent(requestId, game, config)) { result.reason = "context_changed"; return result; }
+    if (groupIndex < 0 || groupCount <= 0 || groupCount > 4096 || groupIndex >= groupCount) { result.reason = "registry_unavailable"; return result; }
+    result.head = config.GetRawConfigValueByStr("the_traveler_library", "head");
+    if (!TravelerLibraryCurrent(requestId, game, config)) { result.reason = "context_changed"; return result; }
+    if (!TravelerLibraryParseHead(result.head, result.bank, result.revision, count)) { result.reason = "invalid_registry"; return result; }
+    stored = config.GetRawConfigValueByStr("the_traveler_library", "ready" + IntToString(result.bank));
+    if (!TravelerLibraryCurrent(requestId, game, config)) { result.reason = "context_changed"; return result; }
+    if (stored != result.head) { result.reason = "registry_incomplete"; return result; }
+    for (i = 0; i < count; i += 1)
+    {
+        stored = config.GetRawConfigValueByStr("the_traveler_library", TravelerLibraryKey(result.bank, i));
+        if (!TravelerLibraryCurrent(requestId, game, config)) { result.reason = "context_changed"; return result; }
+        bytes += StrLen(stored); if (bytes > 262144 || !TravelerLibraryStorageDecode(stored, decoded) || !TravelerLibraryRecordParse(decoded, row)) { result.reason = "invalid_registry"; return result; }
+        for (j = 0; j < i; j += 1) if (result.records[j].filename == row.filename) { result.reason = "duplicate_registry_identity"; return result; }
+        result.records.PushBack(row);
+    }
+    if (!game.ListSavedGames(result.saves)) { result.reason = "native_saves_unavailable"; return result; }
+    if (!TravelerLibraryCurrent(requestId, game, config)) { result.reason = "context_changed"; return result; }
+    if (result.saves.Size() > 512) { result.reason = "native_saves_over_limit"; return result; }
+    for (i = 0; i < result.saves.Size(); i += 1)
+    {
+        info = result.saves[i];
+        if (StrLen(info.filename) == 0 || StrLen(info.filename) > 512) { result.reason = "invalid_native_identity"; return result; }
+        for (j = 0; j < i; j += 1) if (result.saves[j].filename == info.filename) { result.reason = "duplicate_native_identity"; return result; }
+        stored = game.GetDisplayNameForSavedGame(info);
+        if (!TravelerLibraryCurrent(requestId, game, config)) { result.reason = "context_changed"; return result; }
+        bytes += StrLen(stored) + StrLen(info.filename);
+        if (StrLen(stored) > 512 || bytes > 262144) { result.reason = "native_metadata_over_limit"; return result; }
+        result.displays.PushBack(stored);
+    }
+    currentHead = config.GetRawConfigValueByStr("the_traveler_library", "head");
+    if (!TravelerLibraryCurrent(requestId, game, config) || currentHead != result.head) { result.reason = "registry_changed"; return result; }
+    if (!TravelerLibrarySavesCurrent(requestId, game, config, result)) { result.reason = "save_metadata_changed"; return result; }
+    result.success = true; return result;
+}
+// Recheck actual filename/type/opaque-slot/combo and display metadata. This
+// verifies observed metadata only; native APIs expose no save-byte hash/UID.
+@addMethod(CR4IngameMenu)
+function TravelerLibrarySavesCurrent(requestId : int, game : CR4Game, config : CInGameConfigWrapper, snapshot : TravelerLibrarySnapshot) : bool
+{
+    var saves : array<SSavegameInfo>;
+    var i : int;
+    var display : string;
+    if (!game.ListSavedGames(saves)) return false;
+    if (!TravelerLibraryCurrent(requestId, game, config) || saves.Size() != snapshot.saves.Size() || saves.Size() > 512) return false;
+    for (i = 0; i < saves.Size(); i += 1)
+    {
+        if (saves[i].filename != snapshot.saves[i].filename || saves[i].slotType != snapshot.saves[i].slotType || saves[i].slotIndex != snapshot.saves[i].slotIndex || saves[i].comboStatus != snapshot.saves[i].comboStatus) return false;
+        display = game.GetDisplayNameForSavedGame(saves[i]);
+        if (!TravelerLibraryCurrent(requestId, game, config) || display != snapshot.displays[i]) return false;
+    }
+    return TravelerLibraryIntent(requestId, game);
+}
+@addMethod(CR4IngameMenu)
+function TravelerLibraryPublish(requestId : int, kind : string, reason : string, applied : bool, snapshot : TravelerLibrarySnapshot, game : CR4Game, config : CInGameConfigWrapper, optional field : string, optional text : string) : void
+{
+    var storage : CScriptedFlashValueStorage;
+    var envelope, row : CScriptedFlashObject;
+    var rows, detached : CScriptedFlashArray;
+    var i, j, index : int;
+    var record : TravelerLibraryRecord;
+    if (!TravelerLibraryCurrent(requestId, game, config)) return;
+    storage = GetMenuFlashValueStorage(); if (!storage) return;
+    envelope = storage.CreateTempFlashObject(); rows = storage.CreateTempFlashArray(); detached = storage.CreateTempFlashArray();
+    envelope.SetMemberFlashInt("schemaVersion", 1); envelope.SetMemberFlashInt("requestId", requestId);
+    envelope.SetMemberFlashString("kind", kind); envelope.SetMemberFlashString("reason", reason);
+    envelope.SetMemberFlashBool("success", snapshot.success && reason == ""); envelope.SetMemberFlashBool("applied", applied);
+    envelope.SetMemberFlashBool("durabilityVerified", false); envelope.SetMemberFlashBool("byteIdentityVerified", false); envelope.SetMemberFlashBool("historyAvailable", false);
+    envelope.SetMemberFlashInt("readRequestId", travelerLibraryReadRequest);
+    envelope.SetMemberFlashString("head", snapshot.head); envelope.SetMemberFlashInt("revision", snapshot.revision);
+    if (snapshot.success && reason == "")
+    {
+        for (i = 0; i < snapshot.saves.Size(); i += 1)
+        {
+            index = -1;
+            for (j = 0; j < snapshot.records.Size(); j += 1) if (TravelerLibraryMatches(snapshot.records[j], snapshot.saves[i], snapshot.displays[i])) index = j;
+            row = storage.CreateTempFlashObject();
+            row.SetMemberFlashInt("index", i); row.SetMemberFlashString("filename", snapshot.saves[i].filename);
+            row.SetMemberFlashString("saveType", TravelerLibrarySaveType(snapshot.saves[i])); row.SetMemberFlashInt("slot", snapshot.saves[i].slotIndex); row.SetMemberFlashString("displayName", snapshot.displays[i]);
+            row.SetMemberFlashBool("associationAssigned", index >= 0 && snapshot.records[index].runName != "");
+            row.SetMemberFlashBool("metadataMismatch", false);
+            for (j = 0; j < snapshot.records.Size(); j += 1) if (snapshot.records[j].filename == snapshot.saves[i].filename && index < 0) row.SetMemberFlashBool("metadataMismatch", true);
+            if (index >= 0)
+            {
+                record = snapshot.records[index];
+                row.SetMemberFlashString("runName", record.runName); row.SetMemberFlashString("branchName", record.branchName); row.SetMemberFlashString("title", record.title); row.SetMemberFlashString("note", record.note);
+            }
+            else
+            { row.SetMemberFlashString("runName", ""); row.SetMemberFlashString("branchName", ""); row.SetMemberFlashString("title", ""); row.SetMemberFlashString("note", ""); }
+            rows.PushBackFlashObject(row);
+        }
+        for (i = 0; i < snapshot.records.Size(); i += 1)
+        {
+            index = -1;
+            for (j = 0; j < snapshot.saves.Size(); j += 1) if (TravelerLibraryMatches(snapshot.records[i], snapshot.saves[j], snapshot.displays[j])) index = j;
+            if (index >= 0) continue;
+            record = snapshot.records[i]; row = storage.CreateTempFlashObject();
+            row.SetMemberFlashString("filename", record.filename); row.SetMemberFlashString("runName", record.runName); row.SetMemberFlashString("branchName", record.branchName); row.SetMemberFlashString("title", record.title); row.SetMemberFlashString("note", record.note);
+            detached.PushBackFlashObject(row);
+        }
+    }
+    envelope.SetMemberFlashArray("rows", rows); envelope.SetMemberFlashArray("detached", detached);
+    if (kind == "text") { envelope.SetMemberFlashString("field", field); envelope.SetMemberFlashString("text", text); }
+    if (!TravelerLibraryCurrent(requestId, game, config)) return;
+    if (kind == "read" && snapshot.success && reason == "")
+    { travelerLibraryReadSnapshot = snapshot; travelerLibraryReadRequest = requestId; travelerLibraryReadHead = snapshot.head; travelerLibraryReadReady = true; }
+    travelerLibraryExecuting = false;
+    storage.SetFlashObject("planner.library", envelope);
+    LogChannel('TheTravelerProbe', "TRAVELER_LIBRARY|stage=published|request=" + requestId + "|kind=" + kind + "|success=" + (snapshot.success && reason == "") + "|applied=" + applied + "|count=" + snapshot.saves.Size() + "|revision=" + snapshot.revision + "|disk_durability=unverified|byte_identity=unverified");
+}
+@addMethod(CR4IngameMenu)
+event OnPlannerLibraryRead(requestId : int)
+{
+    var game : CR4Game;
+    var config : CInGameConfigWrapper;
+    var snapshot : TravelerLibrarySnapshot;
+    if (!TravelerLibraryReserve(requestId)) return false;
+    travelerLibraryReadReady = false; game = theGame; if (!game) return false;
+    config = (CInGameConfigWrapper)game.GetInGameConfigWrapper();
+    snapshot = TravelerLibraryReadNative(requestId, game, config);
+    TravelerLibraryPublish(requestId, "read", snapshot.reason, false, snapshot, game, config);
+    return true;
+}
+@addMethod(CR4IngameMenu)
+function TravelerLibraryWrite(requestId : int, game : CR4Game, config : CInGameConfigWrapper, snapshot : TravelerLibrarySnapshot, records : array<TravelerLibraryRecord>) : string
+{
+    var newHead, actual, value : string;
+    var bank, i, bytes : int;
+    if (snapshot.revision >= 2147483647) return "revision_exhausted";
+    if (records.Size() > 64) return "registry_full";
+    for (i = 0; i < records.Size(); i += 1)
+    {
+        if (!TravelerLibraryRecordValid(records[i])) return "invalid_registry";
+        bytes += StrLen(TravelerLibraryStorageEncode(TravelerLibraryRecordPack(records[i])));
+        if (bytes > 262144) return "registry_text_over_limit";
+    }
+    bank = 1 - snapshot.bank; newHead = TravelerLibraryHead(bank, snapshot.revision + 1, records.Size());
+    actual = config.GetRawConfigValueByStr("the_traveler_library", "head");
+    if (!TravelerLibraryCurrent(requestId, game, config) || actual != snapshot.head) return "stale_registry";
+    // The published bank is never modified. A partial inactive bank is ignored.
+    config.SetRawConfigValueByStr("the_traveler_library", "ready" + IntToString(bank), "pending");
+    if (!TravelerLibraryCurrent(requestId, game, config)) return "write_context_changed_uncertain";
+    for (i = 0; i < records.Size(); i += 1)
+    {
+        value = TravelerLibraryStorageEncode(TravelerLibraryRecordPack(records[i]));
+        config.SetRawConfigValueByStr("the_traveler_library", TravelerLibraryKey(bank, i), value);
+        if (!TravelerLibraryCurrent(requestId, game, config)) return "write_context_changed_uncertain";
+        actual = config.GetRawConfigValueByStr("the_traveler_library", TravelerLibraryKey(bank, i));
+        if (!TravelerLibraryCurrent(requestId, game, config) || actual != value) return "write_readback_failed_uncertain";
+    }
+    config.SetRawConfigValueByStr("the_traveler_library", "ready" + IntToString(bank), newHead);
+    if (!TravelerLibraryCurrent(requestId, game, config)) return "write_context_changed_uncertain";
+    game.SaveUserSettings();
+    if (!TravelerLibraryCurrent(requestId, game, config)) return "flush_context_changed_uncertain";
+    // Recheck every new row after flush, and old head immediately before commit.
+    for (i = 0; i < records.Size(); i += 1)
+    {
+        actual = config.GetRawConfigValueByStr("the_traveler_library", TravelerLibraryKey(bank, i));
+        if (!TravelerLibraryCurrent(requestId, game, config) || actual != TravelerLibraryStorageEncode(TravelerLibraryRecordPack(records[i]))) return "flush_readback_failed_uncertain";
+    }
+    actual = config.GetRawConfigValueByStr("the_traveler_library", "ready" + IntToString(bank));
+    if (!TravelerLibraryCurrent(requestId, game, config) || actual != newHead) return "flush_readback_failed_uncertain";
+    actual = config.GetRawConfigValueByStr("the_traveler_library", "head");
+    if (!TravelerLibraryCurrent(requestId, game, config) || actual != snapshot.head) return "stale_registry_uncertain";
+    if (!TravelerLibrarySavesCurrent(requestId, game, config, snapshot)) return "save_metadata_changed_uncertain";
+    if (!TravelerLibraryCurrent(requestId, game, config)) return "stale_registry_uncertain";
+    actual = config.GetRawConfigValueByStr("the_traveler_library", "head");
+    // No native getter follows this final CAS observation before its setter.
+    if (!TravelerLibraryIntent(requestId, game) || actual != snapshot.head) return "stale_registry_uncertain";
+    config.SetRawConfigValueByStr("the_traveler_library", "head", newHead);
+    if (!TravelerLibraryCurrent(requestId, game, config)) return "commit_context_changed_uncertain";
+    game.SaveUserSettings();
+    if (!TravelerLibraryCurrent(requestId, game, config)) return "commit_flush_changed_uncertain";
+    actual = config.GetRawConfigValueByStr("the_traveler_library", "head");
+    if (!TravelerLibraryCurrent(requestId, game, config) || actual != newHead) return "commit_readback_failed_uncertain";
+    return "";
+}
+@addMethod(CR4IngameMenu)
+event OnPlannerLibraryApply(requestId : int, readRequestId : int, expectedHead : string, saveIndex : int, payload : string, unassignConfirmed : bool, replaceConfirmed : bool)
+{
+    var game : CR4Game;
+    var config : CInGameConfigWrapper;
+    var snapshot, after : TravelerLibrarySnapshot;
+    var record : TravelerLibraryRecord;
+    var records : array<TravelerLibraryRecord>;
+    var i, found : int;
+    var reason : string;
+    var applied : bool;
+    if (!travelerLibraryActive || travelerLibraryExecuting || !travelerLibraryReadReady || readRequestId != travelerLibraryReadRequest || expectedHead != travelerLibraryReadHead || saveIndex < 0 || saveIndex >= travelerLibraryReadSnapshot.saves.Size() || !TravelerLibraryRecordParse(payload, record)) return false;
+    if (!TravelerLibraryMatches(record, travelerLibraryReadSnapshot.saves[saveIndex], travelerLibraryReadSnapshot.displays[saveIndex])) return false;
+    if (!TravelerLibraryReserve(requestId)) return false;
+    travelerLibraryReadReady = false; game = theGame; if (!game) return false;
+    config = (CInGameConfigWrapper)game.GetInGameConfigWrapper();
+    snapshot = TravelerLibraryReadNative(requestId, game, config);
+    if (!TravelerLibraryCurrent(requestId, game, config)) return false;
+    reason = snapshot.reason;
+    if (reason == "" && (snapshot.head != expectedHead || saveIndex >= snapshot.saves.Size() || !TravelerLibraryMatches(record, snapshot.saves[saveIndex], snapshot.displays[saveIndex]))) reason = "stale_save_or_registry";
+    found = -1;
+    if (reason == "")
+    {
+        records = snapshot.records;
+        for (i = 0; i < records.Size(); i += 1) if (records[i].filename == record.filename) found = i;
+        if (found >= 0 && !TravelerLibraryMatches(records[found], snapshot.saves[saveIndex], snapshot.displays[saveIndex]) && !replaceConfirmed) reason = "replacement_confirmation_required";
+        if (found >= 0 && records[found].runName != "" && record.runName == "" && !unassignConfirmed) reason = "unassign_confirmation_required";
+        if (found < 0 && records.Size() == 64) reason = "registry_full";
+    }
+    if (reason == "")
+    {
+        if (found >= 0) records[found] = record; else records.PushBack(record);
+        reason = TravelerLibraryWrite(requestId, game, config, snapshot, records);
+        applied = reason == "";
+    }
+    if (!TravelerLibraryCurrent(requestId, game, config)) return false;
+    after = TravelerLibraryReadNative(requestId, game, config);
+    if (reason == "" && !after.success) reason = "applied_readback_unavailable_uncertain";
+    TravelerLibraryPublish(requestId, "apply", reason, applied, after, game, config);
+    return true;
+}
+// Separate owned latent text input works at main or pause menu without player.
+statemachine class TravelerLibraryTextInput extends CR4MenuBase
+{
+    public var menu : CR4IngameMenu;
+    public var game : CR4Game;
+    public var input : CInputManager;
+    public var config : SVirtualKeyboardConfig;
+    public var requestId, readRequestId : int;
+    public var head, field : string;
+    default autoState = 'Idle';
+    public function Start() { GotoState('Editing'); }
+}
+state Idle in TravelerLibraryTextInput {}
+state Editing in TravelerLibraryTextInput
+{
+    event OnEnterState(previous : name) { super.OnEnterState(previous); Edit(); }
+    entry function Edit() : void
+    {
+        var text : string;
+        if (!parent.menu || !parent.game || !parent.input || theGame != parent.game || theInput != parent.input) return;
+        if (!parent.menu.TravelerLibraryTextCurrent(parent.requestId, parent.readRequestId, parent.head, parent.game)) return;
+        text = parent.input.OpenVirtualKeyboard(parent.config);
+        if (theGame != parent.game || theInput != parent.input || !parent.menu) return;
+        parent.menu.TravelerLibraryTextReceived(parent.requestId, parent.readRequestId, parent.head, parent.field, text, parent.game);
+        GotoState('Idle');
+    }
+}
+function TravelerLibraryFieldMaximum(field : string) : int
+{
+    if (field == "runName" || field == "branchName") return 96;
+    if (field == "title") return 160;
+    if (field == "note") return 2048;
+    return 0;
+}
+@addMethod(CR4IngameMenu)
+function TravelerLibraryTextCurrent(requestId : int, readRequestId : int, head : string, game : CR4Game) : bool
+{
+    var config : CInGameConfigWrapper;
+    var actual : string;
+    if (!game || theGame != game) return false;
+    config = (CInGameConfigWrapper)game.GetInGameConfigWrapper();
+    if (!TravelerLibraryCurrent(requestId, game, config) || !travelerLibraryReadReady || readRequestId != travelerLibraryReadRequest || head != travelerLibraryReadHead) return false;
+    actual = config.GetRawConfigValueByStr("the_traveler_library", "head");
+    if (!TravelerLibraryCurrent(requestId, game, config)) return false;
+    return actual == head && travelerLibraryReadReady && readRequestId == travelerLibraryReadRequest && head == travelerLibraryReadHead && TravelerLibraryIntent(requestId, game);
+}
+@addMethod(CR4IngameMenu)
+function TravelerLibraryTextReceived(requestId : int, readRequestId : int, head : string, field : string, text : string, game : CR4Game) : void
+{
+    var config : CInGameConfigWrapper;
+    var snapshot : TravelerLibrarySnapshot;
+    var reason : string;
+    if (!TravelerLibraryTextCurrent(requestId, readRequestId, head, game)) return;
+    if (StrLen(text) == 0) reason = "input_cancelled";
+    else if (TravelerLibraryFieldMaximum(field) == 0 || StrLen(text) > TravelerLibraryFieldMaximum(field)) reason = "invalid_labels";
+    config = (CInGameConfigWrapper)game.GetInGameConfigWrapper();
+    snapshot = travelerLibraryReadSnapshot;
+    if (reason != "") text = "";
+    if (!TravelerLibraryTextCurrent(requestId, readRequestId, head, game)) return;
+    TravelerLibraryPublish(requestId, "text", reason, false, snapshot, game, config, field, text);
+}
+@addMethod(CR4IngameMenu)
+event OnPlannerLibraryEdit(requestId : int, readRequestId : int, expectedHead : string, field : string, current : string)
+{
+    var game : CR4Game;
+    var keyboard : TravelerLibraryTextInput;
+    var keyboardConfig : SVirtualKeyboardConfig;
+    var titleKey : string;
+    if (TravelerLibraryFieldMaximum(field) == 0 || StrLen(current) > TravelerLibraryFieldMaximum(field) || travelerLibraryExecuting || !travelerLibraryReadReady || readRequestId != travelerLibraryReadRequest || expectedHead != travelerLibraryReadHead) return false;
+    if (!TravelerLibraryReserve(requestId)) return false;
+    game = theGame;
+    if (!TravelerLibraryTextCurrent(requestId, readRequestId, expectedHead, game)) return false;
+    titleKey = "plannerRunName";
+    if (field == "branchName") titleKey = "plannerBranchName";
+    else if (field == "title") titleKey = "plannerCheckpointTitle";
+    else if (field == "note") titleKey = "plannerCheckpointNote";
+    keyboardConfig.titleStr = GetLocStringByKeyExt("the_traveler_planner_" + titleKey);
+    keyboardConfig.defaultStr = current;
+    keyboard = new TravelerLibraryTextInput in this;
+    if (!keyboard || !TravelerLibraryTextCurrent(requestId, readRequestId, expectedHead, game)) return false;
+    keyboard.menu = this; keyboard.game = game; keyboard.input = theInput; keyboard.config = keyboardConfig;
+    keyboard.requestId = requestId; keyboard.readRequestId = readRequestId; keyboard.head = expectedHead; keyboard.field = field;
+    if (!TravelerLibraryTextCurrent(requestId, readRequestId, expectedHead, game)) return false;
+    travelerLibraryKeyboard = keyboard; keyboard.Start(); return true;
+}
+// Forget removes only an explicit registry row. It never deletes a native save.
+@addMethod(CR4IngameMenu)
+event OnPlannerLibraryForget(requestId : int, readRequestId : int, expectedHead : string, filename : string, confirmed : bool)
+{
+    var game : CR4Game;
+    var config : CInGameConfigWrapper;
+    var snapshot, after : TravelerLibrarySnapshot;
+    var records : array<TravelerLibraryRecord>;
+    var i, found : int;
+    var reason : string;
+    var applied : bool;
+    if (!confirmed || StrLen(filename) == 0 || StrLen(filename) > 512 || travelerLibraryExecuting || !travelerLibraryActive || !travelerLibraryReadReady || readRequestId != travelerLibraryReadRequest || expectedHead != travelerLibraryReadHead) return false;
+    if (!TravelerLibraryReserve(requestId)) return false;
+    travelerLibraryReadReady = false; game = theGame; if (!game) return false;
+    config = (CInGameConfigWrapper)game.GetInGameConfigWrapper();
+    snapshot = TravelerLibraryReadNative(requestId, game, config); reason = snapshot.reason; found = -1;
+    if (!TravelerLibraryCurrent(requestId, game, config)) return false;
+    if (reason == "" && snapshot.head != expectedHead) reason = "stale_registry";
+    if (reason == "")
+    {
+        for (i = 0; i < snapshot.records.Size(); i += 1)
+        { if (snapshot.records[i].filename == filename) found = i; else records.PushBack(snapshot.records[i]); }
+        if (found < 0) reason = "association_missing";
+    }
+    if (reason == "") { reason = TravelerLibraryWrite(requestId, game, config, snapshot, records); applied = reason == ""; }
+    if (!TravelerLibraryCurrent(requestId, game, config)) return false;
+    after = TravelerLibraryReadNative(requestId, game, config);
+    if (reason == "" && !after.success) reason = "applied_readback_unavailable_uncertain";
+    TravelerLibraryPublish(requestId, "forget", reason, applied, after, game, config); return true;
+}

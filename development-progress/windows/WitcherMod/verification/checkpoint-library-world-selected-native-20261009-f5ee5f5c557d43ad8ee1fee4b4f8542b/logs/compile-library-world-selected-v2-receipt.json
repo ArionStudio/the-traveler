@@ -1,0 +1,10 @@
+{
+    "Name":  "compile-library-world-selected-v2",
+    "Executable":  "C:\\WitcherMod\\verification\\g0-isolated\\toolkit\\bin\\x64_RedKit\\wcc_lite.exe",
+    "GameLaunchRequested":  false,
+    "ProcessId":  7596,
+    "StartedUtc":  "2026-10-09T01:21:41.3030439Z",
+    "Status":  "exited",
+    "ExitCode":  0,
+    "Arguments":  "compilescripts C:/WitcherMod/verification/g0-isolated/depot/scripts -patch=C:/WitcherMod/verification/checkpoint-library-world-selected-native-20261009-705dd0ea855a47dfb012396f9e2b2a18/source -out=C:/WitcherMod/verification/checkpoint-library-world-selected-native-20261009-705dd0ea855a47dfb012396f9e2b2a18/outputs/v1/ -agreetoterms -noninteractivecrash -uncookDir C:/WitcherMod/verification/g0-isolated/depot/ -workspaceDir C:/WitcherMod/verification/checkpoint-library-world-selected-native-20261009-705dd0ea855a47dfb012396f9e2b2a18/workspace/"
+}

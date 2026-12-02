@@ -1,0 +1,221 @@
+{
+  "differences": [
+    {
+      "actual": "5",
+      "expected": "1",
+      "key": "aamode",
+      "section": "PostProcess"
+    },
+    {
+      "actual": "90",
+      "expected": "15",
+      "key": "decalshidedistance",
+      "section": "LevelOfDetail"
+    },
+    {
+      "actual": "true",
+      "expected": "false",
+      "key": "enablert",
+      "section": "Rendering/RT"
+    },
+    {
+      "actual": "2",
+      "expected": "0",
+      "key": "shadows",
+      "section": "Rendering/RT"
+    },
+    {
+      "actual": "true",
+      "expected": "false",
+      "key": "enablertradiance",
+      "section": "Rendering/RT"
+    },
+    {
+      "actual": "true",
+      "expected": "false",
+      "key": "rtaoenabled",
+      "section": "Rendering/RT"
+    },
+    {
+      "actual": "6000",
+      "expected": "1400",
+      "key": "grassdensity",
+      "section": "Rendering"
+    },
+    {
+      "actual": "52",
+      "expected": "8",
+      "key": "globaloceantesselationfactor",
+      "section": "Rendering"
+    },
+    {
+      "actual": "1",
+      "expected": "2",
+      "key": "cascadeshadowfadetreshold",
+      "section": "Rendering"
+    },
+    {
+      "actual": "1.5",
+      "expected": "1",
+      "key": "cascadeshadowdistancescale2",
+      "section": "Rendering"
+    },
+    {
+      "actual": "16",
+      "expected": "4",
+      "key": "maxtextureanizotropy",
+      "section": "Rendering"
+    },
+    {
+      "actual": null,
+      "expected": "3",
+      "key": "maxcascadecount",
+      "section": "Rendering"
+    },
+    {
+      "actual": null,
+      "expected": "false",
+      "key": "usedynamicwatersimulation",
+      "section": "Rendering"
+    },
+    {
+      "actual": null,
+      "expected": "600",
+      "key": "texturememorybudget",
+      "section": "Rendering"
+    },
+    {
+      "actual": "1.5",
+      "expected": "1",
+      "key": "cascadeshadowdistancescale3",
+      "section": "Rendering"
+    },
+    {
+      "actual": "1.5",
+      "expected": "1",
+      "key": "meshloddistancescale",
+      "section": "Rendering"
+    },
+    {
+      "actual": null,
+      "expected": "256",
+      "key": "maxspotshadowsize",
+      "section": "Rendering"
+    },
+    {
+      "actual": null,
+      "expected": "2048",
+      "key": "maxtexturesize",
+      "section": "Rendering"
+    },
+    {
+      "actual": "true",
+      "expected": "false",
+      "key": "ssrenabled",
+      "section": "Rendering"
+    },
+    {
+      "actual": "1.6",
+      "expected": "4",
+      "key": "terrainscreenspaceerrorthreshold",
+      "section": "Rendering"
+    },
+    {
+      "actual": "3.5",
+      "expected": "8",
+      "key": "terrainscreenspaceerrorthresholdfar",
+      "section": "Rendering"
+    },
+    {
+      "actual": null,
+      "expected": "256",
+      "key": "maxcubeshadowsize",
+      "section": "Rendering"
+    },
+    {
+      "actual": null,
+      "expected": "1",
+      "key": "detailtexturedownscale",
+      "section": "Rendering"
+    },
+    {
+      "actual": null,
+      "expected": "1",
+      "key": "texturedownscale",
+      "section": "Rendering"
+    },
+    {
+      "actual": null,
+      "expected": "30",
+      "key": "terrainerrormetricmultiplier",
+      "section": "Rendering"
+    },
+    {
+      "actual": "1.8",
+      "expected": "1",
+      "key": "cascadeshadowdistancescale0",
+      "section": "Rendering"
+    },
+    {
+      "actual": "1.5",
+      "expected": "1",
+      "key": "cascadeshadowdistancescale1",
+      "section": "Rendering"
+    },
+    {
+      "actual": "2.5",
+      "expected": "1",
+      "key": "grassdistancescale",
+      "section": "Rendering/SpeedTree"
+    },
+    {
+      "actual": "1.8",
+      "expected": "1",
+      "key": "foliagedistancescale",
+      "section": "Rendering/SpeedTree"
+    },
+    {
+      "actual": "54",
+      "expected": "8",
+      "key": "foliageshadowdistancescale",
+      "section": "Rendering/SpeedTree"
+    },
+    {
+      "actual": "8388608",
+      "expected": "2097152",
+      "key": "grassringsize",
+      "section": "Rendering/SpeedTree"
+    },
+    {
+      "actual": "true",
+      "expected": "false",
+      "key": "screenshadows",
+      "section": "Rendering/Shadows"
+    },
+    {
+      "actual": "24",
+      "expected": "4",
+      "key": "maxvisibilitydepth",
+      "section": "Foliage"
+    }
+  ],
+  "engineConfigGetterVerified": false,
+  "files": {
+    "dx12user.settings": {
+      "bytes": 3432,
+      "sha256": "6b1b5f67cb66fa02ea42d784f884c383c8b81cfe999727bd9019dd4aed1dbbc7"
+    },
+    "editoruser.settings": {
+      "bytes": 7536,
+      "sha256": "601352278bdc499d0d0fe3d2f7c426535b96059a07611148a3ab9e37878c4749"
+    },
+    "user.settings": {
+      "bytes": 3432,
+      "sha256": "6b1b5f67cb66fa02ea42d784f884c383c8b81cfe999727bd9019dd4aed1dbbc7"
+    }
+  },
+  "fixtureLoadAllowed": false,
+  "pid": 12400,
+  "startedUtc": "2026-10-08T16:02:24.9523123Z",
+  "state": "post_project_graphics_values_checked"
+}

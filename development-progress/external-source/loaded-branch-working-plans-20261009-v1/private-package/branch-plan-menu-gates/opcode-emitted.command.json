@@ -1,0 +1,9 @@
+[
+  "java",
+  "-cp",
+  "/tmp/witcher-audit/ffdec/ffdec-cli.jar:/tmp/witcher-audit/run-branch-library-v2/ui-v2/gate",
+  "MutateLibraryUnowned",
+  "/tmp/witcher-audit/branch-working-plans-v3/panel_ingamemenu.raw.swf",
+  "/tmp/witcher-audit/branch-working-plans-v3/gates/opcode.swf",
+  "opcode"
+]

@@ -1,0 +1,1586 @@
+[
+  {
+    "id": 7564,
+    "contextBytes": 1663,
+    "contextRva": 76678,
+    "stackStart": "0x53fe36e318",
+    "stackBytes": 597224,
+    "registers": {
+      "RSP": "0x53fe36e318",
+      "RIP": "0x7ffaeab84a14",
+      "RCX": "0x25f0ec7fc40",
+      "RDX": "0x0",
+      "RBX": "0x53fe36e378",
+      "RBP": "0x53fe36e3b9",
+      "RSI": "0xfffffffa",
+      "RDI": "0x25f0ec7fc40"
+    },
+    "ripModule": {
+      "name": "C:\\Windows\\System32\\ntdll.dll",
+      "rva": "0x164a14",
+      "base": "0x7ffaeaa20000"
+    }
+  },
+  {
+    "id": 27556,
+    "contextBytes": 1663,
+    "contextRva": 78341,
+    "stackStart": "0x5389fff288",
+    "stackBytes": 3448,
+    "registers": {
+      "RSP": "0x5389fff288",
+      "RIP": "0x7ffaeab81914",
+      "RCX": "0x1",
+      "RDX": "0x24af7cd41c0",
+      "RBX": "0x1",
+      "RBP": "0x0",
+      "RSI": "0x0",
+      "RDI": "0x1"
+    },
+    "ripModule": {
+      "name": "C:\\Windows\\System32\\ntdll.dll",
+      "rva": "0x161914",
+      "base": "0x7ffaeaa20000"
+    }
+  },
+  {
+    "id": 27864,
+    "contextBytes": 1663,
+    "contextRva": 80004,
+    "stackStart": "0x538dfff938",
+    "stackBytes": 1736,
+    "registers": {
+      "RSP": "0x538dfff938",
+      "RIP": "0x7ffae8711344",
+      "RCX": "0x538dfff9d0",
+      "RDX": "0x950b2c",
+      "RBX": "0x0",
+      "RBP": "0x0",
+      "RSI": "0x0",
+      "RDI": "0x538dfff9d0"
+    },
+    "ripModule": {
+      "name": "C:\\Windows\\System32\\win32u.dll",
+      "rva": "0x1344",
+      "base": "0x7ffae8710000"
+    }
+  },
+  {
+    "id": 27176,
+    "contextBytes": 1663,
+    "contextRva": 81667,
+    "stackStart": "0x538bfff6e8",
+    "stackBytes": 2328,
+    "registers": {
+      "RSP": "0x538bfff6e8",
+      "RIP": "0x7ffaeab84a14",
+      "RCX": "0x2673d67f960",
+      "RDX": "0x0",
+      "RBX": "0x0",
+      "RBP": "0x538bfff760",
+      "RSI": "0x0",
+      "RDI": "0x0"
+    },
+    "ripModule": {
+      "name": "C:\\Windows\\System32\\ntdll.dll",
+      "rva": "0x164a14",
+      "base": "0x7ffaeaa20000"
+    }
+  },
+  {
+    "id": 23744,
+    "contextBytes": 1663,
+    "contextRva": 83330,
+    "stackStart": "0x538ffffa18",
+    "stackBytes": 1512,
+    "registers": {
+      "RSP": "0x538ffffa18",
+      "RIP": "0x7ffaeab84a74",
+      "RCX": "0x50c",
+      "RDX": "0x2673d6ef4a0",
+      "RBX": "0x0",
+      "RBP": "0x0",
+      "RSI": "0x7ffaeaa38d70",
+      "RDI": "0x24af9cdf8c0"
+    },
+    "ripModule": {
+      "name": "C:\\Windows\\System32\\ntdll.dll",
+      "rva": "0x164a74",
+      "base": "0x7ffaeaa20000"
+    }
+  },
+  {
+    "id": 28212,
+    "contextBytes": 1663,
+    "contextRva": 84993,
+    "stackStart": "0x53961ff6d8",
+    "stackBytes": 2344,
+    "registers": {
+      "RSP": "0x53961ff6d8",
+      "RIP": "0x7ffaeab84a14",
+      "RCX": "0x7ff6f7a03ae0",
+      "RDX": "0x0",
+      "RBX": "0x0",
+      "RBP": "0x7ff6f7a03ae0",
+      "RSI": "0x0",
+      "RDI": "0x0"
+    },
+    "ripModule": {
+      "name": "C:\\Windows\\System32\\ntdll.dll",
+      "rva": "0x164a14",
+      "base": "0x7ffaeaa20000"
+    }
+  },
+  {
+    "id": 17932,
+    "contextBytes": 1663,
+    "contextRva": 86656,
+    "stackStart": "0x539627f708",
+    "stackBytes": 2296,
+    "registers": {
+      "RSP": "0x539627f708",
+      "RIP": "0x7ffaeab80e44",
+      "RCX": "0x3e8",
+      "RDX": "0x0",
+      "RBX": "0x3e8",
+      "RBP": "0x0",
+      "RSI": "0xffffffff",
+      "RDI": "0x0"
+    },
+    "ripModule": {
+      "name": "C:\\Windows\\System32\\ntdll.dll",
+      "rva": "0x160e44",
+      "base": "0x7ffaeaa20000"
+    }
+  },
+  {
+    "id": 27000,
+    "contextBytes": 1663,
+    "contextRva": 88319,
+    "stackStart": "0x539647f218",
+    "stackBytes": 3560,
+    "registers": {
+      "RSP": "0x539647f218",
+      "RIP": "0x7ffaeab84a14",
+      "RCX": "0x24efa619848",
+      "RDX": "0x0",
+      "RBX": "0x0",
+      "RBP": "0x24efa619848",
+      "RSI": "0x0",
+      "RDI": "0x0"
+    },
+    "ripModule": {
+      "name": "C:\\Windows\\System32\\ntdll.dll",
+      "rva": "0x164a14",
+      "base": "0x7ffaeaa20000"
+    }
+  },
+  {
+    "id": 26760,
+    "contextBytes": 1663,
+    "contextRva": 89982,
+    "stackStart": "0x539667fa78",
+    "stackBytes": 1416,
+    "registers": {
+      "RSP": "0x539667fa78",
+      "RIP": "0x7ffae8711344",
+      "RCX": "0x539667fb00",
+      "RDX": "0x0",
+      "RBX": "0x0",
+      "RBP": "0x0",
+      "RSI": "0x0",
+      "RDI": "0x539667fb00"
+    },
+    "ripModule": {
+      "name": "C:\\Windows\\System32\\win32u.dll",
+      "rva": "0x1344",
+      "base": "0x7ffae8710000"
+    }
+  },
+  {
+    "id": 27084,
+    "contextBytes": 1663,
+    "contextRva": 91645,
+    "stackStart": "0x5393fff528",
+    "stackBytes": 2776,
+    "registers": {
+      "RSP": "0x5393fff528",
+      "RIP": "0x7ffaeab84a74",
+      "RCX": "0x18",
+      "RDX": "0x2673d8f3220",
+      "RBX": "0x2673d8f35a0",
+      "RBP": "0x0",
+      "RSI": "0x7ffaeaa38d70",
+      "RDI": "0x24af7ca1a80"
+    },
+    "ripModule": {
+      "name": "C:\\Windows\\System32\\ntdll.dll",
+      "rva": "0x164a74",
+      "base": "0x7ffaeaa20000"
+    }
+  },
+  {
+    "id": 28304,
+    "contextBytes": 1663,
+    "contextRva": 93308,
+    "stackStart": "0x53a467f608",
+    "stackBytes": 2552,
+    "registers": {
+      "RSP": "0x53a467f608",
+      "RIP": "0x7ffaeab81914",
+      "RCX": "0x3",
+      "RDX": "0x2673da610b0",
+      "RBX": "0x3",
+      "RBP": "0x1",
+      "RSI": "0x0",
+      "RDI": "0x3"
+    },
+    "ripModule": {
+      "name": "C:\\Windows\\System32\\ntdll.dll",
+      "rva": "0x161914",
+      "base": "0x7ffaeaa20000"
+    }
+  },
+  {
+    "id": 21744,
+    "contextBytes": 1663,
+    "contextRva": 94971,
+    "stackStart": "0x539687fa58",
+    "stackBytes": 1448,
+    "registers": {
+      "RSP": "0x539687fa58",
+      "RIP": "0x7ffaeab80e44",
+      "RCX": "0xeac",
+      "RDX": "0x0",
+      "RBX": "0xeac",
+      "RBP": "0x0",
+      "RSI": "0xffffffff",
+      "RDI": "0x0"
+    },
+    "ripModule": {
+      "name": "C:\\Windows\\System32\\ntdll.dll",
+      "rva": "0x160e44",
+      "base": "0x7ffaeaa20000"
+    }
+  },
+  {
+    "id": 23076,
+    "contextBytes": 1663,
+    "contextRva": 96634,
+    "stackStart": "0x5396a7fcc8",
+    "stackBytes": 824,
+    "registers": {
+      "RSP": "0x5396a7fcc8",
+      "RIP": "0x7ffaeab80e44",
+      "RCX": "0xeac",
+      "RDX": "0x0",
+      "RBX": "0xeac",
+      "RBP": "0x0",
+      "RSI": "0xffffffff",
+      "RDI": "0x0"
+    },
+    "ripModule": {
+      "name": "C:\\Windows\\System32\\ntdll.dll",
+      "rva": "0x160e44",
+      "base": "0x7ffaeaa20000"
+    }
+  },
+  {
+    "id": 26748,
+    "contextBytes": 1663,
+    "contextRva": 98297,
+    "stackStart": "0x5396c7f928",
+    "stackBytes": 1752,
+    "registers": {
+      "RSP": "0x5396c7f928",
+      "RIP": "0x7ffaeab80e44",
+      "RCX": "0xeac",
+      "RDX": "0x0",
+      "RBX": "0xeac",
+      "RBP": "0x0",
+      "RSI": "0xffffffff",
+      "RDI": "0x0"
+    },
+    "ripModule": {
+      "name": "C:\\Windows\\System32\\ntdll.dll",
+      "rva": "0x160e44",
+      "base": "0x7ffaeaa20000"
+    }
+  },
+  {
+    "id": 28188,
+    "contextBytes": 1663,
+    "contextRva": 99960,
+    "stackStart": "0x5396e7f908",
+    "stackBytes": 1784,
+    "registers": {
+      "RSP": "0x5396e7f908",
+      "RIP": "0x7ffaeab80e44",
+      "RCX": "0xeac",
+      "RDX": "0x0",
+      "RBX": "0xeac",
+      "RBP": "0x0",
+      "RSI": "0xffffffff",
+      "RDI": "0x0"
+    },
+    "ripModule": {
+      "name": "C:\\Windows\\System32\\ntdll.dll",
+      "rva": "0x160e44",
+      "base": "0x7ffaeaa20000"
+    }
+  },
+  {
+    "id": 18156,
+    "contextBytes": 1663,
+    "contextRva": 101623,
+    "stackStart": "0x539707fb38",
+    "stackBytes": 1224,
+    "registers": {
+      "RSP": "0x539707fb38",
+      "RIP": "0x7ffaeab80e44",
+      "RCX": "0xeac",
+      "RDX": "0x0",
+      "RBX": "0xeac",
+      "RBP": "0x0",
+      "RSI": "0xffffffff",
+      "RDI": "0x0"
+    },
+    "ripModule": {
+      "name": "C:\\Windows\\System32\\ntdll.dll",
+      "rva": "0x160e44",
+      "base": "0x7ffaeaa20000"
+    }
+  },
+  {
+    "id": 6756,
+    "contextBytes": 1663,
+    "contextRva": 103286,
+    "stackStart": "0x539727fa68",
+    "stackBytes": 1432,
+    "registers": {
+      "RSP": "0x539727fa68",
+      "RIP": "0x7ffaeab80e44",
+      "RCX": "0xeac",
+      "RDX": "0x0",
+      "RBX": "0xeac",
+      "RBP": "0x0",
+      "RSI": "0xffffffff",
+      "RDI": "0x0"
+    },
+    "ripModule": {
+      "name": "C:\\Windows\\System32\\ntdll.dll",
+      "rva": "0x160e44",
+      "base": "0x7ffaeaa20000"
+    }
+  },
+  {
+    "id": 27664,
+    "contextBytes": 1663,
+    "contextRva": 104949,
+    "stackStart": "0x539747f988",
+    "stackBytes": 1656,
+    "registers": {
+      "RSP": "0x539747f988",
+      "RIP": "0x7ffaeab80e44",
+      "RCX": "0xeac",
+      "RDX": "0x0",
+      "RBX": "0xeac",
+      "RBP": "0x0",
+      "RSI": "0xffffffff",
+      "RDI": "0x0"
+    },
+    "ripModule": {
+      "name": "C:\\Windows\\System32\\ntdll.dll",
+      "rva": "0x160e44",
+      "base": "0x7ffaeaa20000"
+    }
+  },
+  {
+    "id": 16368,
+    "contextBytes": 1663,
+    "contextRva": 106612,
+    "stackStart": "0x539767f6e8",
+    "stackBytes": 2328,
+    "registers": {
+      "RSP": "0x539767f6e8",
+      "RIP": "0x7ffaeab80e44",
+      "RCX": "0xeac",
+      "RDX": "0x0",
+      "RBX": "0xeac",
+      "RBP": "0x0",
+      "RSI": "0xffffffff",
+      "RDI": "0x0"
+    },
+    "ripModule": {
+      "name": "C:\\Windows\\System32\\ntdll.dll",
+      "rva": "0x160e44",
+      "base": "0x7ffaeaa20000"
+    }
+  },
+  {
+    "id": 13036,
+    "contextBytes": 1663,
+    "contextRva": 108275,
+    "stackStart": "0x539787f6c8",
+    "stackBytes": 2360,
+    "registers": {
+      "RSP": "0x539787f6c8",
+      "RIP": "0x7ffaeab80e44",
+      "RCX": "0xeac",
+      "RDX": "0x0",
+      "RBX": "0xeac",
+      "RBP": "0x0",
+      "RSI": "0xffffffff",
+      "RDI": "0x0"
+    },
+    "ripModule": {
+      "name": "C:\\Windows\\System32\\ntdll.dll",
+      "rva": "0x160e44",
+      "base": "0x7ffaeaa20000"
+    }
+  },
+  {
+    "id": 27092,
+    "contextBytes": 1663,
+    "contextRva": 109938,
+    "stackStart": "0x5397a7f708",
+    "stackBytes": 2296,
+    "registers": {
+      "RSP": "0x5397a7f708",
+      "RIP": "0x7ffaeab80e44",
+      "RCX": "0xeac",
+      "RDX": "0x0",
+      "RBX": "0xeac",
+      "RBP": "0x0",
+      "RSI": "0xffffffff",
+      "RDI": "0x0"
+    },
+    "ripModule": {
+      "name": "C:\\Windows\\System32\\ntdll.dll",
+      "rva": "0x160e44",
+      "base": "0x7ffaeaa20000"
+    }
+  },
+  {
+    "id": 17616,
+    "contextBytes": 1663,
+    "contextRva": 111601,
+    "stackStart": "0x5397c7f898",
+    "stackBytes": 1896,
+    "registers": {
+      "RSP": "0x5397c7f898",
+      "RIP": "0x7ffaeab80e44",
+      "RCX": "0xeac",
+      "RDX": "0x0",
+      "RBX": "0xeac",
+      "RBP": "0x0",
+      "RSI": "0xffffffff",
+      "RDI": "0x0"
+    },
+    "ripModule": {
+      "name": "C:\\Windows\\System32\\ntdll.dll",
+      "rva": "0x160e44",
+      "base": "0x7ffaeaa20000"
+    }
+  },
+  {
+    "id": 3980,
+    "contextBytes": 1663,
+    "contextRva": 113264,
+    "stackStart": "0x5397e7fa18",
+    "stackBytes": 1512,
+    "registers": {
+      "RSP": "0x5397e7fa18",
+      "RIP": "0x7ffaeab80e44",
+      "RCX": "0xeac",
+      "RDX": "0x0",
+      "RBX": "0xeac",
+      "RBP": "0x0",
+      "RSI": "0xffffffff",
+      "RDI": "0x0"
+    },
+    "ripModule": {
+      "name": "C:\\Windows\\System32\\ntdll.dll",
+      "rva": "0x160e44",
+      "base": "0x7ffaeaa20000"
+    }
+  },
+  {
+    "id": 26016,
+    "contextBytes": 1663,
+    "contextRva": 114927,
+    "stackStart": "0x539807f848",
+    "stackBytes": 1976,
+    "registers": {
+      "RSP": "0x539807f848",
+      "RIP": "0x7ffaeab80e44",
+      "RCX": "0xeac",
+      "RDX": "0x0",
+      "RBX": "0xeac",
+      "RBP": "0x0",
+      "RSI": "0xffffffff",
+      "RDI": "0x0"
+    },
+    "ripModule": {
+      "name": "C:\\Windows\\System32\\ntdll.dll",
+      "rva": "0x160e44",
+      "base": "0x7ffaeaa20000"
+    }
+  },
+  {
+    "id": 26476,
+    "contextBytes": 1663,
+    "contextRva": 116590,
+    "stackStart": "0x539827f688",
+    "stackBytes": 2424,
+    "registers": {
+      "RSP": "0x539827f688",
+      "RIP": "0x7ffaeab80e44",
+      "RCX": "0xeac",
+      "RDX": "0x0",
+      "RBX": "0xeac",
+      "RBP": "0x0",
+      "RSI": "0xffffffff",
+      "RDI": "0x0"
+    },
+    "ripModule": {
+      "name": "C:\\Windows\\System32\\ntdll.dll",
+      "rva": "0x160e44",
+      "base": "0x7ffaeaa20000"
+    }
+  },
+  {
+    "id": 9416,
+    "contextBytes": 1663,
+    "contextRva": 118253,
+    "stackStart": "0x539847f868",
+    "stackBytes": 1944,
+    "registers": {
+      "RSP": "0x539847f868",
+      "RIP": "0x7ffaeab80e44",
+      "RCX": "0xeac",
+      "RDX": "0x0",
+      "RBX": "0xeac",
+      "RBP": "0x0",
+      "RSI": "0xffffffff",
+      "RDI": "0x0"
+    },
+    "ripModule": {
+      "name": "C:\\Windows\\System32\\ntdll.dll",
+      "rva": "0x160e44",
+      "base": "0x7ffaeaa20000"
+    }
+  },
+  {
+    "id": 21836,
+    "contextBytes": 1663,
+    "contextRva": 119916,
+    "stackStart": "0x539867f8c8",
+    "stackBytes": 1848,
+    "registers": {
+      "RSP": "0x539867f8c8",
+      "RIP": "0x7ffaeab80e44",
+      "RCX": "0xeac",
+      "RDX": "0x0",
+      "RBX": "0xeac",
+      "RBP": "0x0",
+      "RSI": "0xffffffff",
+      "RDI": "0x0"
+    },
+    "ripModule": {
+      "name": "C:\\Windows\\System32\\ntdll.dll",
+      "rva": "0x160e44",
+      "base": "0x7ffaeaa20000"
+    }
+  },
+  {
+    "id": 15228,
+    "contextBytes": 1663,
+    "contextRva": 121579,
+    "stackStart": "0x539887f188",
+    "stackBytes": 3704,
+    "registers": {
+      "RSP": "0x539887f188",
+      "RIP": "0x7ffaeab80e44",
+      "RCX": "0xb24",
+      "RDX": "0x539887f101",
+      "RBX": "0x0",
+      "RBP": "0x539887f1f0",
+      "RSI": "0x0",
+      "RDI": "0x0"
+    },
+    "ripModule": {
+      "name": "C:\\Windows\\System32\\ntdll.dll",
+      "rva": "0x160e44",
+      "base": "0x7ffaeaa20000"
+    }
+  },
+  {
+    "id": 21796,
+    "contextBytes": 1663,
+    "contextRva": 123242,
+    "stackStart": "0x539a87fad8",
+    "stackBytes": 1320,
+    "registers": {
+      "RSP": "0x539a87fad8",
+      "RIP": "0x7ffaeab80e44",
+      "RCX": "0x1040",
+      "RDX": "0x0",
+      "RBX": "0x1040",
+      "RBP": "0x24b069217b0",
+      "RSI": "0xffffffff",
+      "RDI": "0x0"
+    },
+    "ripModule": {
+      "name": "C:\\Windows\\System32\\ntdll.dll",
+      "rva": "0x160e44",
+      "base": "0x7ffaeaa20000"
+    }
+  },
+  {
+    "id": 28072,
+    "contextBytes": 1663,
+    "contextRva": 124905,
+    "stackStart": "0x539c87fd08",
+    "stackBytes": 760,
+    "registers": {
+      "RSP": "0x539c87fd08",
+      "RIP": "0x7ffaeab80e44",
+      "RCX": "0xe74",
+      "RDX": "0x0",
+      "RBX": "0xe74",
+      "RBP": "0x0",
+      "RSI": "0xffffffff",
+      "RDI": "0x0"
+    },
+    "ripModule": {
+      "name": "C:\\Windows\\System32\\ntdll.dll",
+      "rva": "0x160e44",
+      "base": "0x7ffaeaa20000"
+    }
+  },
+  {
+    "id": 27856,
+    "contextBytes": 1663,
+    "contextRva": 126568,
+    "stackStart": "0x539e87fc68",
+    "stackBytes": 920,
+    "registers": {
+      "RSP": "0x539e87fc68",
+      "RIP": "0x7ffaeab80e44",
+      "RCX": "0xe04",
+      "RDX": "0x0",
+      "RBX": "0xe04",
+      "RBP": "0x0",
+      "RSI": "0xffffffff",
+      "RDI": "0x0"
+    },
+    "ripModule": {
+      "name": "C:\\Windows\\System32\\ntdll.dll",
+      "rva": "0x160e44",
+      "base": "0x7ffaeaa20000"
+    }
+  },
+  {
+    "id": 25596,
+    "contextBytes": 1663,
+    "contextRva": 128231,
+    "stackStart": "0x53a087fba8",
+    "stackBytes": 1112,
+    "registers": {
+      "RSP": "0x53a087fba8",
+      "RIP": "0x7ffaeab80e44",
+      "RCX": "0xeb8",
+      "RDX": "0x0",
+      "RBX": "0xeb8",
+      "RBP": "0x0",
+      "RSI": "0x14",
+      "RDI": "0x0"
+    },
+    "ripModule": {
+      "name": "C:\\Windows\\System32\\ntdll.dll",
+      "rva": "0x160e44",
+      "base": "0x7ffaeaa20000"
+    }
+  },
+  {
+    "id": 21976,
+    "contextBytes": 1663,
+    "contextRva": 129894,
+    "stackStart": "0x53a667f468",
+    "stackBytes": 2968,
+    "registers": {
+      "RSP": "0x53a667f468",
+      "RIP": "0x7ffaeab81914",
+      "RCX": "0x3",
+      "RDX": "0x53a667f7a0",
+      "RBX": "0x3",
+      "RBP": "0x0",
+      "RSI": "0x0",
+      "RDI": "0x3"
+    },
+    "ripModule": {
+      "name": "C:\\Windows\\System32\\ntdll.dll",
+      "rva": "0x161914",
+      "base": "0x7ffaeaa20000"
+    }
+  },
+  {
+    "id": 1516,
+    "contextBytes": 1663,
+    "contextRva": 131557,
+    "stackStart": "0x53a0a7f818",
+    "stackBytes": 2024,
+    "registers": {
+      "RSP": "0x53a0a7f818",
+      "RIP": "0x7ffaeab80e44",
+      "RCX": "0xa7c",
+      "RDX": "0x0",
+      "RBX": "0xa7c",
+      "RBP": "0x7ff6f045e170",
+      "RSI": "0xffffffff",
+      "RDI": "0x0"
+    },
+    "ripModule": {
+      "name": "C:\\Windows\\System32\\ntdll.dll",
+      "rva": "0x160e44",
+      "base": "0x7ffaeaa20000"
+    }
+  },
+  {
+    "id": 28368,
+    "contextBytes": 1663,
+    "contextRva": 133220,
+    "stackStart": "0x53a0c7f698",
+    "stackBytes": 2408,
+    "registers": {
+      "RSP": "0x53a0c7f698",
+      "RIP": "0x7ffaeab84a14",
+      "RCX": "0x24b078992e8",
+      "RDX": "0x0",
+      "RBX": "0x0",
+      "RBP": "0x24b078992e8",
+      "RSI": "0x0",
+      "RDI": "0x0"
+    },
+    "ripModule": {
+      "name": "C:\\Windows\\System32\\ntdll.dll",
+      "rva": "0x164a14",
+      "base": "0x7ffaeaa20000"
+    }
+  },
+  {
+    "id": 3356,
+    "contextBytes": 1663,
+    "contextRva": 134883,
+    "stackStart": "0x53a0e7e248",
+    "stackBytes": 7608,
+    "registers": {
+      "RSP": "0x53a0e7e248",
+      "RIP": "0x7ffaeab80e44",
+      "RCX": "0x1140",
+      "RDX": "0x53a0e7e201",
+      "RBX": "0x0",
+      "RBP": "0x53a0e7e2b0",
+      "RSI": "0x0",
+      "RDI": "0x0"
+    },
+    "ripModule": {
+      "name": "C:\\Windows\\System32\\ntdll.dll",
+      "rva": "0x160e44",
+      "base": "0x7ffaeaa20000"
+    }
+  },
+  {
+    "id": 28372,
+    "contextBytes": 1663,
+    "contextRva": 136546,
+    "stackStart": "0x53a0e9f8e8",
+    "stackBytes": 1816,
+    "registers": {
+      "RSP": "0x53a0e9f8e8",
+      "RIP": "0x7ffaeab80e44",
+      "RCX": "0x104c",
+      "RDX": "0x0",
+      "RBX": "0x104c",
+      "RBP": "0x53a0e9fa90",
+      "RSI": "0xffffffff",
+      "RDI": "0x0"
+    },
+    "ripModule": {
+      "name": "C:\\Windows\\System32\\ntdll.dll",
+      "rva": "0x160e44",
+      "base": "0x7ffaeaa20000"
+    }
+  },
+  {
+    "id": 28444,
+    "contextBytes": 1663,
+    "contextRva": 138209,
+    "stackStart": "0x53a109f7e8",
+    "stackBytes": 2072,
+    "registers": {
+      "RSP": "0x53a109f7e8",
+      "RIP": "0x7ffaeab80e44",
+      "RCX": "0x1058",
+      "RDX": "0x0",
+      "RBX": "0x1058",
+      "RBP": "0x0",
+      "RSI": "0xffffffff",
+      "RDI": "0x0"
+    },
+    "ripModule": {
+      "name": "C:\\Windows\\System32\\ntdll.dll",
+      "rva": "0x160e44",
+      "base": "0x7ffaeaa20000"
+    }
+  },
+  {
+    "id": 16936,
+    "contextBytes": 1663,
+    "contextRva": 139872,
+    "stackStart": "0x53a867d5d8",
+    "stackBytes": 10792,
+    "registers": {
+      "RSP": "0x53a867d5d8",
+      "RIP": "0x7ffaeab81444",
+      "RCX": "0x0",
+      "RDX": "0x53a867d6b0",
+      "RBX": "0x53a867d6b0",
+      "RBP": "0x0",
+      "RSI": "0x53fc344000",
+      "RDI": "0x0"
+    },
+    "ripModule": {
+      "name": "C:\\Windows\\System32\\ntdll.dll",
+      "rva": "0x161444",
+      "base": "0x7ffaeaa20000"
+    }
+  },
+  {
+    "id": 26564,
+    "contextBytes": 1663,
+    "contextRva": 141535,
+    "stackStart": "0x53aa67f968",
+    "stackBytes": 1688,
+    "registers": {
+      "RSP": "0x53aa67f968",
+      "RIP": "0x7ffaeab80e44",
+      "RCX": "0xba4",
+      "RDX": "0x0",
+      "RBX": "0xba4",
+      "RBP": "0x7ff6f696cf50",
+      "RSI": "0xffffffff",
+      "RDI": "0x0"
+    },
+    "ripModule": {
+      "name": "C:\\Windows\\System32\\ntdll.dll",
+      "rva": "0x160e44",
+      "base": "0x7ffaeaa20000"
+    }
+  },
+  {
+    "id": 26640,
+    "contextBytes": 1663,
+    "contextRva": 143198,
+    "stackStart": "0x53ac67fb38",
+    "stackBytes": 1224,
+    "registers": {
+      "RSP": "0x53ac67fb38",
+      "RIP": "0x7ffaeab81444",
+      "RCX": "0x0",
+      "RDX": "0x53ac67fc10",
+      "RBX": "0x53ac67fc10",
+      "RBP": "0x0",
+      "RSI": "0x53fc348000",
+      "RDI": "0x0"
+    },
+    "ripModule": {
+      "name": "C:\\Windows\\System32\\ntdll.dll",
+      "rva": "0x161444",
+      "base": "0x7ffaeaa20000"
+    }
+  },
+  {
+    "id": 18172,
+    "contextBytes": 1663,
+    "contextRva": 144861,
+    "stackStart": "0x53a129f7f8",
+    "stackBytes": 2056,
+    "registers": {
+      "RSP": "0x53a129f7f8",
+      "RIP": "0x7ffaeab81444",
+      "RCX": "0x0",
+      "RDX": "0x53a129f8d0",
+      "RBX": "0x53a129f8d0",
+      "RBP": "0x0",
+      "RSI": "0x53fc34e000",
+      "RDI": "0x0"
+    },
+    "ripModule": {
+      "name": "C:\\Windows\\System32\\ntdll.dll",
+      "rva": "0x161444",
+      "base": "0x7ffaeaa20000"
+    }
+  },
+  {
+    "id": 27140,
+    "contextBytes": 1663,
+    "contextRva": 146524,
+    "stackStart": "0x53b267f998",
+    "stackBytes": 1640,
+    "registers": {
+      "RSP": "0x53b267f998",
+      "RIP": "0x7ffaeab81444",
+      "RCX": "0x0",
+      "RDX": "0x53b267fa70",
+      "RBX": "0x53b267fa70",
+      "RBP": "0x0",
+      "RSI": "0x53fc350000",
+      "RDI": "0x0"
+    },
+    "ripModule": {
+      "name": "C:\\Windows\\System32\\ntdll.dll",
+      "rva": "0x161444",
+      "base": "0x7ffaeaa20000"
+    }
+  },
+  {
+    "id": 26668,
+    "contextBytes": 1663,
+    "contextRva": 148187,
+    "stackStart": "0x53a131fa68",
+    "stackBytes": 1432,
+    "registers": {
+      "RSP": "0x53a131fa68",
+      "RIP": "0x7ffaeab80e44",
+      "RCX": "0xf88",
+      "RDX": "0x0",
+      "RBX": "0xf88",
+      "RBP": "0x53a131fb90",
+      "RSI": "0xffffffff",
+      "RDI": "0x0"
+    },
+    "ripModule": {
+      "name": "C:\\Windows\\System32\\ntdll.dll",
+      "rva": "0x160e44",
+      "base": "0x7ffaeaa20000"
+    }
+  },
+  {
+    "id": 5012,
+    "contextBytes": 1663,
+    "contextRva": 149850,
+    "stackStart": "0x53b467fe48",
+    "stackBytes": 440,
+    "registers": {
+      "RSP": "0x53b467fe48",
+      "RIP": "0x7ffae871aee4",
+      "RCX": "0x1",
+      "RDX": "0x53b467fec8",
+      "RBX": "0x1",
+      "RBP": "0x0",
+      "RSI": "0x2673da659e0",
+      "RDI": "0x0"
+    },
+    "ripModule": {
+      "name": "C:\\Windows\\System32\\win32u.dll",
+      "rva": "0xaee4",
+      "base": "0x7ffae8710000"
+    }
+  },
+  {
+    "id": 27052,
+    "contextBytes": 1663,
+    "contextRva": 151513,
+    "stackStart": "0x53b667fc38",
+    "stackBytes": 968,
+    "registers": {
+      "RSP": "0x53b667fc38",
+      "RIP": "0x7ffaeab84a14",
+      "RCX": "0x2674017d520",
+      "RDX": "0x0",
+      "RBX": "0x0",
+      "RBP": "0x53b667fcb0",
+      "RSI": "0x0",
+      "RDI": "0x53ba67f810"
+    },
+    "ripModule": {
+      "name": "C:\\Windows\\System32\\ntdll.dll",
+      "rva": "0x164a14",
+      "base": "0x7ffaeaa20000"
+    }
+  },
+  {
+    "id": 8720,
+    "contextBytes": 1663,
+    "contextRva": 153176,
+    "stackStart": "0x53b867f8b8",
+    "stackBytes": 1864,
+    "registers": {
+      "RSP": "0x53b867f8b8",
+      "RIP": "0x7ffaeab84a14",
+      "RCX": "0x2674017d520",
+      "RDX": "0x0",
+      "RBX": "0x0",
+      "RBP": "0x53b867f930",
+      "RSI": "0x0",
+      "RDI": "0x53bc67f9e0"
+    },
+    "ripModule": {
+      "name": "C:\\Windows\\System32\\ntdll.dll",
+      "rva": "0x164a14",
+      "base": "0x7ffaeaa20000"
+    }
+  },
+  {
+    "id": 26004,
+    "contextBytes": 1663,
+    "contextRva": 154839,
+    "stackStart": "0x53ba67f7c8",
+    "stackBytes": 2104,
+    "registers": {
+      "RSP": "0x53ba67f7c8",
+      "RIP": "0x7ffaeab84a14",
+      "RCX": "0x2674017d520",
+      "RDX": "0x0",
+      "RBX": "0x0",
+      "RBP": "0x53ba67f840",
+      "RSI": "0x0",
+      "RDI": "0x53b867f900"
+    },
+    "ripModule": {
+      "name": "C:\\Windows\\System32\\ntdll.dll",
+      "rva": "0x164a14",
+      "base": "0x7ffaeaa20000"
+    }
+  },
+  {
+    "id": 5576,
+    "contextBytes": 1663,
+    "contextRva": 156502,
+    "stackStart": "0x53bc67f998",
+    "stackBytes": 1640,
+    "registers": {
+      "RSP": "0x53bc67f998",
+      "RIP": "0x7ffaeab84a14",
+      "RCX": "0x2674017d520",
+      "RDX": "0x0",
+      "RBX": "0x0",
+      "RBP": "0x53bc67fa10",
+      "RSI": "0x0",
+      "RDI": "0x0"
+    },
+    "ripModule": {
+      "name": "C:\\Windows\\System32\\ntdll.dll",
+      "rva": "0x164a14",
+      "base": "0x7ffaeaa20000"
+    }
+  },
+  {
+    "id": 28664,
+    "contextBytes": 1663,
+    "contextRva": 158165,
+    "stackStart": "0x53be67f8e8",
+    "stackBytes": 1816,
+    "registers": {
+      "RSP": "0x53be67f8e8",
+      "RIP": "0x7ffaeab80e44",
+      "RCX": "0xcb8",
+      "RDX": "0x0",
+      "RBX": "0xcb8",
+      "RBP": "0x53be67fa90",
+      "RSI": "0xb9",
+      "RDI": "0x0"
+    },
+    "ripModule": {
+      "name": "C:\\Windows\\System32\\ntdll.dll",
+      "rva": "0x160e44",
+      "base": "0x7ffaeaa20000"
+    }
+  },
+  {
+    "id": 25864,
+    "contextBytes": 1663,
+    "contextRva": 159828,
+    "stackStart": "0x53a151f7c8",
+    "stackBytes": 2104,
+    "registers": {
+      "RSP": "0x53a151f7c8",
+      "RIP": "0x7ffaeab80e44",
+      "RCX": "0x1258",
+      "RDX": "0x0",
+      "RBX": "0x1258",
+      "RBP": "0x53a151f939",
+      "RSI": "0xffffffff",
+      "RDI": "0x0"
+    },
+    "ripModule": {
+      "name": "C:\\Windows\\System32\\ntdll.dll",
+      "rva": "0x160e44",
+      "base": "0x7ffaeaa20000"
+    }
+  },
+  {
+    "id": 28532,
+    "contextBytes": 1663,
+    "contextRva": 161491,
+    "stackStart": "0x53a171f528",
+    "stackBytes": 2776,
+    "registers": {
+      "RSP": "0x53a171f528",
+      "RIP": "0x7ffaeab80e44",
+      "RCX": "0x1258",
+      "RDX": "0x0",
+      "RBX": "0x1258",
+      "RBP": "0x53a171f699",
+      "RSI": "0xffffffff",
+      "RDI": "0x0"
+    },
+    "ripModule": {
+      "name": "C:\\Windows\\System32\\ntdll.dll",
+      "rva": "0x160e44",
+      "base": "0x7ffaeaa20000"
+    }
+  },
+  {
+    "id": 28124,
+    "contextBytes": 1663,
+    "contextRva": 163154,
+    "stackStart": "0x53a191d598",
+    "stackBytes": 10856,
+    "registers": {
+      "RSP": "0x53a191d598",
+      "RIP": "0x7ffaeab81914",
+      "RCX": "0x3",
+      "RDX": "0x53a191d9e8",
+      "RBX": "0x3",
+      "RBP": "0x0",
+      "RSI": "0x0",
+      "RDI": "0x3"
+    },
+    "ripModule": {
+      "name": "C:\\Windows\\System32\\ntdll.dll",
+      "rva": "0x161914",
+      "base": "0x7ffaeaa20000"
+    }
+  },
+  {
+    "id": 8896,
+    "contextBytes": 1663,
+    "contextRva": 164817,
+    "stackStart": "0x53c667fac8",
+    "stackBytes": 1336,
+    "registers": {
+      "RSP": "0x53c667fac8",
+      "RIP": "0x7ffaeab80e44",
+      "RCX": "0x13a4",
+      "RDX": "0x0",
+      "RBX": "0x13a4",
+      "RBP": "0x0",
+      "RSI": "0xffffffff",
+      "RDI": "0x0"
+    },
+    "ripModule": {
+      "name": "C:\\Windows\\System32\\ntdll.dll",
+      "rva": "0x160e44",
+      "base": "0x7ffaeaa20000"
+    }
+  },
+  {
+    "id": 27908,
+    "contextBytes": 1663,
+    "contextRva": 166480,
+    "stackStart": "0x53c867fb48",
+    "stackBytes": 1208,
+    "registers": {
+      "RSP": "0x53c867fb48",
+      "RIP": "0x7ffaeab80e44",
+      "RCX": "0x169c",
+      "RDX": "0x0",
+      "RBX": "0x169c",
+      "RBP": "0x0",
+      "RSI": "0xffffffff",
+      "RDI": "0x0"
+    },
+    "ripModule": {
+      "name": "C:\\Windows\\System32\\ntdll.dll",
+      "rva": "0x160e44",
+      "base": "0x7ffaeaa20000"
+    }
+  },
+  {
+    "id": 15520,
+    "contextBytes": 1663,
+    "contextRva": 168143,
+    "stackStart": "0x53ca67fa68",
+    "stackBytes": 1432,
+    "registers": {
+      "RSP": "0x53ca67fa68",
+      "RIP": "0x7ffaeab80e44",
+      "RCX": "0x16a4",
+      "RDX": "0x0",
+      "RBX": "0x16a4",
+      "RBP": "0x0",
+      "RSI": "0xffffffff",
+      "RDI": "0x0"
+    },
+    "ripModule": {
+      "name": "C:\\Windows\\System32\\ntdll.dll",
+      "rva": "0x160e44",
+      "base": "0x7ffaeaa20000"
+    }
+  },
+  {
+    "id": 22436,
+    "contextBytes": 1663,
+    "contextRva": 169806,
+    "stackStart": "0x53cc67fc18",
+    "stackBytes": 1000,
+    "registers": {
+      "RSP": "0x53cc67fc18",
+      "RIP": "0x7ffaeab80e44",
+      "RCX": "0x16ac",
+      "RDX": "0x0",
+      "RBX": "0x16ac",
+      "RBP": "0x0",
+      "RSI": "0xffffffff",
+      "RDI": "0x0"
+    },
+    "ripModule": {
+      "name": "C:\\Windows\\System32\\ntdll.dll",
+      "rva": "0x160e44",
+      "base": "0x7ffaeaa20000"
+    }
+  },
+  {
+    "id": 3236,
+    "contextBytes": 1663,
+    "contextRva": 171469,
+    "stackStart": "0x53ce67f748",
+    "stackBytes": 2232,
+    "registers": {
+      "RSP": "0x53ce67f748",
+      "RIP": "0x7ffaeab80e44",
+      "RCX": "0x16b4",
+      "RDX": "0x0",
+      "RBX": "0x16b4",
+      "RBP": "0x0",
+      "RSI": "0xffffffff",
+      "RDI": "0x0"
+    },
+    "ripModule": {
+      "name": "C:\\Windows\\System32\\ntdll.dll",
+      "rva": "0x160e44",
+      "base": "0x7ffaeaa20000"
+    }
+  },
+  {
+    "id": 26268,
+    "contextBytes": 1663,
+    "contextRva": 173132,
+    "stackStart": "0x53d067fbe8",
+    "stackBytes": 1048,
+    "registers": {
+      "RSP": "0x53d067fbe8",
+      "RIP": "0x7ffaeab80e44",
+      "RCX": "0x16bc",
+      "RDX": "0x0",
+      "RBX": "0x16bc",
+      "RBP": "0x0",
+      "RSI": "0xffffffff",
+      "RDI": "0x0"
+    },
+    "ripModule": {
+      "name": "C:\\Windows\\System32\\ntdll.dll",
+      "rva": "0x160e44",
+      "base": "0x7ffaeaa20000"
+    }
+  },
+  {
+    "id": 18400,
+    "contextBytes": 1663,
+    "contextRva": 174795,
+    "stackStart": "0x53d267fae8",
+    "stackBytes": 1304,
+    "registers": {
+      "RSP": "0x53d267fae8",
+      "RIP": "0x7ffaeab80e44",
+      "RCX": "0x16c4",
+      "RDX": "0x0",
+      "RBX": "0x16c4",
+      "RBP": "0x0",
+      "RSI": "0xffffffff",
+      "RDI": "0x0"
+    },
+    "ripModule": {
+      "name": "C:\\Windows\\System32\\ntdll.dll",
+      "rva": "0x160e44",
+      "base": "0x7ffaeaa20000"
+    }
+  },
+  {
+    "id": 12496,
+    "contextBytes": 1663,
+    "contextRva": 176458,
+    "stackStart": "0x53d467f7e8",
+    "stackBytes": 2072,
+    "registers": {
+      "RSP": "0x53d467f7e8",
+      "RIP": "0x7ffaeab81914",
+      "RCX": "0x3",
+      "RDX": "0x269540f1080",
+      "RBX": "0x3",
+      "RBP": "0xa",
+      "RSI": "0x0",
+      "RDI": "0x3"
+    },
+    "ripModule": {
+      "name": "C:\\Windows\\System32\\ntdll.dll",
+      "rva": "0x161914",
+      "base": "0x7ffaeaa20000"
+    }
+  },
+  {
+    "id": 21800,
+    "contextBytes": 1663,
+    "contextRva": 178121,
+    "stackStart": "0x53d667faf8",
+    "stackBytes": 1288,
+    "registers": {
+      "RSP": "0x53d667faf8",
+      "RIP": "0x7ffaeab81914",
+      "RCX": "0x2",
+      "RDX": "0x53d667fe50",
+      "RBX": "0x2",
+      "RBP": "0x0",
+      "RSI": "0x0",
+      "RDI": "0x2"
+    },
+    "ripModule": {
+      "name": "C:\\Windows\\System32\\ntdll.dll",
+      "rva": "0x161914",
+      "base": "0x7ffaeaa20000"
+    }
+  },
+  {
+    "id": 22416,
+    "contextBytes": 1663,
+    "contextRva": 179784,
+    "stackStart": "0x53da67fb98",
+    "stackBytes": 1128,
+    "registers": {
+      "RSP": "0x53da67fb98",
+      "RIP": "0x7ffae871aee4",
+      "RCX": "0x0",
+      "RDX": "0x0",
+      "RBX": "0x7ffa12268430",
+      "RBP": "0x26956b97aa0",
+      "RSI": "0x0",
+      "RDI": "0x53da67fc10"
+    },
+    "ripModule": {
+      "name": "C:\\Windows\\System32\\win32u.dll",
+      "rva": "0xaee4",
+      "base": "0x7ffae8710000"
+    }
+  },
+  {
+    "id": 11684,
+    "contextBytes": 1663,
+    "contextRva": 181447,
+    "stackStart": "0x5381fff818",
+    "stackBytes": 2024,
+    "registers": {
+      "RSP": "0x5381fff818",
+      "RIP": "0x7ffaeab81914",
+      "RCX": "0x1",
+      "RDX": "0x5381fffb60",
+      "RBX": "0x1",
+      "RBP": "0x0",
+      "RSI": "0x0",
+      "RDI": "0x1"
+    },
+    "ripModule": {
+      "name": "C:\\Windows\\System32\\ntdll.dll",
+      "rva": "0x161914",
+      "base": "0x7ffaeaa20000"
+    }
+  },
+  {
+    "id": 28420,
+    "contextBytes": 1663,
+    "contextRva": 183110,
+    "stackStart": "0x5383fff258",
+    "stackBytes": 3496,
+    "registers": {
+      "RSP": "0x5383fff258",
+      "RIP": "0x7ffaeab81914",
+      "RCX": "0x1",
+      "RDX": "0x5383fff5d0",
+      "RBX": "0x1",
+      "RBP": "0x1",
+      "RSI": "0x5383fff2a0",
+      "RDI": "0x1"
+    },
+    "ripModule": {
+      "name": "C:\\Windows\\System32\\ntdll.dll",
+      "rva": "0x161914",
+      "base": "0x7ffaeaa20000"
+    }
+  },
+  {
+    "id": 2548,
+    "contextBytes": 1663,
+    "contextRva": 184773,
+    "stackStart": "0x53ae67fb88",
+    "stackBytes": 1144,
+    "registers": {
+      "RSP": "0x53ae67fb88",
+      "RIP": "0x7ffaeab84a74",
+      "RCX": "0x18",
+      "RDX": "0x267400cd9c0",
+      "RBX": "0x267400cdd40",
+      "RBP": "0x0",
+      "RSI": "0x7ffaeaa38d70",
+      "RDI": "0x24af7ca1a80"
+    },
+    "ripModule": {
+      "name": "C:\\Windows\\System32\\ntdll.dll",
+      "rva": "0x164a74",
+      "base": "0x7ffaeaa20000"
+    }
+  },
+  {
+    "id": 4652,
+    "contextBytes": 1663,
+    "contextRva": 186436,
+    "stackStart": "0x53c467f8c8",
+    "stackBytes": 1848,
+    "registers": {
+      "RSP": "0x53c467f8c8",
+      "RIP": "0x7ffae8711344",
+      "RCX": "0x53c467f950",
+      "RDX": "0xf1ba6",
+      "RBX": "0x0",
+      "RBP": "0x0",
+      "RSI": "0x0",
+      "RDI": "0x53c467f950"
+    },
+    "ripModule": {
+      "name": "C:\\Windows\\System32\\win32u.dll",
+      "rva": "0x1344",
+      "base": "0x7ffae8710000"
+    }
+  },
+  {
+    "id": 26044,
+    "contextBytes": 1663,
+    "contextRva": 188099,
+    "stackStart": "0x5391fffb38",
+    "stackBytes": 1224,
+    "registers": {
+      "RSP": "0x5391fffb38",
+      "RIP": "0x7ffaeab84a74",
+      "RCX": "0x18",
+      "RDX": "0x24ae6e91110",
+      "RBX": "0x24ae6e91490",
+      "RBP": "0x0",
+      "RSI": "0x7ffaeaa38d70",
+      "RDI": "0x24af7ca1a80"
+    },
+    "ripModule": {
+      "name": "C:\\Windows\\System32\\ntdll.dll",
+      "rva": "0x164a74",
+      "base": "0x7ffaeaa20000"
+    }
+  },
+  {
+    "id": 23616,
+    "contextBytes": 1663,
+    "contextRva": 189762,
+    "stackStart": "0x5385fff5f8",
+    "stackBytes": 2568,
+    "registers": {
+      "RSP": "0x5385fff5f8",
+      "RIP": "0x7ffaeab84a74",
+      "RCX": "0x18",
+      "RDX": "0x24ae6e914b0",
+      "RBX": "0x24ae6e91830",
+      "RBP": "0x0",
+      "RSI": "0x7ffaeaa38d70",
+      "RDI": "0x24af7ca1a80"
+    },
+    "ripModule": {
+      "name": "C:\\Windows\\System32\\ntdll.dll",
+      "rva": "0x164a74",
+      "base": "0x7ffaeaa20000"
+    }
+  },
+  {
+    "id": 24524,
+    "contextBytes": 1663,
+    "contextRva": 191425,
+    "stackStart": "0x5387fff9e8",
+    "stackBytes": 1560,
+    "registers": {
+      "RSP": "0x5387fff9e8",
+      "RIP": "0x7ffaeab81914",
+      "RCX": "0x1",
+      "RDX": "0x27163e70650",
+      "RBX": "0x1",
+      "RBP": "0x0",
+      "RSI": "0x5387fffa30",
+      "RDI": "0x1"
+    },
+    "ripModule": {
+      "name": "C:\\Windows\\System32\\ntdll.dll",
+      "rva": "0x161914",
+      "base": "0x7ffaeaa20000"
+    }
+  },
+  {
+    "id": 7216,
+    "contextBytes": 1663,
+    "contextRva": 193088,
+    "stackStart": "0x5395fffa78",
+    "stackBytes": 1416,
+    "registers": {
+      "RSP": "0x5395fffa78",
+      "RIP": "0x7ffaeab84a74",
+      "RCX": "0x310",
+      "RDX": "0x24ae6e90d70",
+      "RBX": "0x24ae6e910f0",
+      "RBP": "0x0",
+      "RSI": "0x7ffaeaa38d70",
+      "RDI": "0x24af7cb9f90"
+    },
+    "ripModule": {
+      "name": "C:\\Windows\\System32\\ntdll.dll",
+      "rva": "0x164a74",
+      "base": "0x7ffaeaa20000"
+    }
+  },
+  {
+    "id": 28032,
+    "contextBytes": 1663,
+    "contextRva": 194751,
+    "stackStart": "0x53b067fb88",
+    "stackBytes": 1144,
+    "registers": {
+      "RSP": "0x53b067fb88",
+      "RIP": "0x7ffaeab84a74",
+      "RCX": "0x310",
+      "RDX": "0x24ae6e909d0",
+      "RBX": "0x24ae6e90d50",
+      "RBP": "0x0",
+      "RSI": "0x7ffaeaa38d70",
+      "RDI": "0x24af7cb9f90"
+    },
+    "ripModule": {
+      "name": "C:\\Windows\\System32\\ntdll.dll",
+      "rva": "0x164a74",
+      "base": "0x7ffaeaa20000"
+    }
+  }
+]

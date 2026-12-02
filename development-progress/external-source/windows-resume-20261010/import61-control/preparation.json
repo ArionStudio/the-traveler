@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "operation": "import-traveler-control61-worldmap-20261010-2eee66084dae4754b3a5c605a1c2f930",
+  "diagnosticOnly": true,
+  "deploymentEligible": false,
+  "sourceSHA256": "3f6d90cbe25316ea9c666027e74bf2f178bedf24d53d0dbbef2d6a42283ba5e7",
+  "sourceFrom": "/tmp/witcher-audit/manual-insertion61-library-readability-20261009-v3/panel_worldmap.candidate.swf",
+  "templateFrom": "/mnt/data/user/agent-state/the-traveler/windows-resume-20261010/import66-v2/worldmap/import-candidate.py",
+  "scriptSHA256": "98004019a09ffc91a3ebf2b796a48be494561ab5184e1da729aa3c9945039b6a",
+  "timeoutMs": 180000,
+  "WindowsOperationsPerformedByPreparer": false,
+  "deadlineUtc": "2026-10-10T21:30:00Z",
+  "command": [
+    "python3",
+    "/mnt/data/user/agent-state/the-traveler/windows-resume-20261010/import61-control/import-candidate.py",
+    "--protected-baseline",
+    "/mnt/data/user/agent-state/the-traveler/windows-resume-20261010/protected-five-before.json",
+    "--not-after",
+    "2026-10-10T21:30:00Z"
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "v15.wpDraw": {
+    "instructions": 490,
+    "conditionBranches": 31,
+    "jumps": 11,
+    "locals": 18,
+    "maxStack": 9
+  },
+  "v20.wpDraw": {
+    "instructions": 264,
+    "conditionBranches": 19,
+    "jumps": 5,
+    "locals": 11,
+    "maxStack": 5
+  },
+  "v20.wpDrawDetailHeaders": {
+    "instructions": 162,
+    "conditionBranches": 4,
+    "jumps": 1,
+    "locals": 7,
+    "maxStack": 9
+  },
+  "v20.wpDrawDetailContext": {
+    "instructions": 95,
+    "conditionBranches": 8,
+    "jumps": 5,
+    "locals": 6,
+    "maxStack": 4
+  }
+}

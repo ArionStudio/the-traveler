@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "status": "approved-bounded-local-source-artifact",
+  "package": "/tmp/witcher-audit/route-changes-ui-20261009-v3",
+  "manifestSHA256": "39ffe76c1b3ba72bab6d91b55f1ec1af134e9ca7eba2aa890033a5587c2ded92",
+  "pinsVerified": 129,
+  "nativeBaseline54ByteExact": true,
+  "nativeSources": 55,
+  "modelSHA256": "a4fabb5ea6c30ad20c73bf182dbaecf508d16ae5a816eb5a748a4fbecff357c7",
+  "exactCompositionReproduced": true,
+  "existingMethodsChanged": 12,
+  "sourceTestsPassed": 27,
+  "mutantsRejected": 5,
+  "localizationChecksPassed": 4,
+  "recompiledGates": {
+    "Map": [
+      424,
+      39322,
+      0
+    ],
+    "model": [
+      11,
+      1035,
+      0
+    ],
+    "closures": [
+      2,
+      69,
+      0
+    ]
+  },
+  "preservation": {
+    "nativeAssets": 852,
+    "unchangedABCs": 6,
+    "unlistedBodies": 5631
+  },
+  "packagingNote": "Archived candidate-source composer has a relative repository dependency not included as a sibling in the package. Exact composition was independently reproduced through the byte-identical repository composer.",
+  "remaining": [
+    "Official exact55 WCC compile and imported bytecode comparison.",
+    "Native layout, affected names/story disclosure, pointer/controller traversal and translated font/fit.",
+    "Broader factual cause producers and durable route history remain outside this slice."
+  ],
+  "nativeCompileVerified": false,
+  "nativeRuntimeVerified": false,
+  "windowsOperations": false
+}

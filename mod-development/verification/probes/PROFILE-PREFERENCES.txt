@@ -1,0 +1,108 @@
+Native profile preferences: isolated candidate and acceptance protocol
+
+Files
+  traveler_profile_preferences.ws: four explicit diagnostic console commands.
+  verify_profile_probe.py: executes the actual command branches against a model.
+  profile-config/bin/config/base/the_traveler_probe.ini: own defaults only.
+  profile-config/bin/config/r4game/user_config_matrix/pc/the_traveler_probe.xml:
+    one native settings group and one boolean TOGGLE, using existing localized
+    Planner/Active labels. These are diagnostic labels, not a new product screen.
+
+No files here install themselves, run on lifecycle events, or change the live
+Planner adapter. The only direct writes use group "the_traveler" and fixed keys
+probe_g3_epoch, probe_g3_unicode, probe_g3_enabled. No photo presets, journal,
+tracking, flags, savegames, world entities or existing native keys are written.
+The explicit native SaveUserSettings flush can also persist other settings
+already pending in the engine; the command itself does not call any setter.
+There is no atomic-write guarantee for the three separate native setter calls.
+
+Source proof
+  CInGameConfigWrapper.GetRawConfigValueByStr(string, string): string
+  CInGameConfigWrapper.SetRawConfigValueByStr(string, string, string)
+  CR4Game.SaveUserSettings()
+  CR4GuiManager.GetRootMenu(): CR4Menu
+  CInGameConfigWrapper.GetGroupIdx(string): int
+  CInGameConfigWrapper.IsGroupVisible(name): bool
+  CInGameConfigWrapper.DoGroupHasTag(name, name): bool
+  CInGameConfigWrapper.GetVarsNumByGroupName(name): int
+
+Native igmOptions.ws enumerates GetGroupsNum/GetGroupName and calls
+IngameMenu_FillArrayFromConfigGroup(..., isMainMenu). Visible non-Hidden groups
+that are not keybinds are included; customDisplayName selects an unprefixed
+localized group label. Empty groups are subsequently removed. The supplied XML
+matches stock UserConfig/Group/VisibleVars/Var/TOGGLE structure. A scoped,
+read-only installed REDkit lookup confirmed gameplay.xml line 131:
+  Group id="Accessibility", displayName="option_accessibility",
+  tags="customDisplayName".
+Native ingameconfig.ini selects MatrixPath="r4game\user_config_matrix\".
+
+This proves source shape and native menu enumeration, not arbitrary XML/INI
+discovery, supported packaging in either distribution channel, or an independent
+Planner management screen. No RegisterMenu API was found in the copied evidence.
+The native commonMainMenuBase already obtains the config wrapper before a load;
+this probe adds no hook to that class and does not duplicate its native writes.
+
+Offline check
+  python3 mod-development/verification/probes/verify_profile_probe.py
+  python3 mod-development/verification/probes/verify_profile_probe.py \
+    --native-source-root /tmp/witcher-feasibility-current
+The checker uses Node for a minimal declaration/cast translation of the actual
+WS source. It verifies 29 behaviors and 4 XML/INI assertions. It retains source
+branches/API call order, models the main-menu cast, and audits native signatures
+with path, line and file SHA256. It is neither WCC compilation nor native
+execution, and its in-memory reads do not prove durability.
+
+Isolated compilation
+1. Copy the actual native depot to a new private compile workspace. Add ONLY
+   traveler_profile_preferences.ws under scripts/local/travelerprobes. Do not
+   change the working v22 adapter/SWF or publish vanilla source.
+2. Root's existing bounded Windows compile batch invokes compilescripts with
+   private output/workspace paths. Keep receipt, exit code and errors. Any
+   compile error means this source is not yet accepted for native loading.
+3. Treat config templates as a separate installation candidate. Verify the
+   actual native loader/package path and exact own-file hashes before including
+   them in a dedicated diagnostic project. Neither base INI auto-discovery nor
+   PC XML auto-discovery is assumed from the offline check.
+
+Manual cold-restart acceptance (user owns all Windows controls)
+1. Start a fresh process, remain in the main menu, do not load/continue a save.
+   Record process/start time, package/config hashes and no-world-load evidence.
+   In main-menu Options verify the Planner diagnostic group/Active toggle.
+   Run traveler_probe_profile_context() and traveler_probe_profile_read() if
+   native console commands are reachable here. Require main_menu_root=true,
+   player_present=false, registered group metadata and the returned own values.
+   A console unavailable before load is a failed/unknown execution seam, not
+   permission to load a world and call that pre-load evidence. A narrowly scoped
+   read-only native menu hook would need a separate compiled candidate in that
+   case; this probe contains none.
+2. Explicitly run:
+     traveler_probe_profile_write('write-the_traveler-probe', 'g3-cold-A')
+     traveler_probe_profile_read()
+   Inspect returned epoch, multilingual Unicode fixture and enabled=true.
+   This proves immediate native API behavior only, not persistence.
+3. Explicitly run:
+     traveler_probe_profile_flush('flush-the_traveler-probe')
+   Normally exit the process. The void native return does not prove disk success.
+4. Start a distinct fresh process and stay before any checkpoint load. Run ONLY
+   context/read first; no write/flush and no automatic initialization. Require
+   exact g3-cold-A, exact Unicode and true. Keep both process logs. Only this
+   independent read supports restart durability.
+5. After step 4, load an older copied checkpoint. Read again without any setter;
+   require the same own profile values. This distinguishes preference durability
+   from progress rollback. Do not overwrite the user's source checkpoint.
+6. Repeat A -> B with a fresh nonce and another normal cold restart. Wrong
+   confirmation, empty epoch and >128-character epoch must log rejected without
+   setters; unavailable game/wrapper must fail without effects. Do not force a
+   shutdown or claim crash durability. Record Unicode roundtrip explicitly.
+7. Inspect own/protected-key evidence before/after without publishing settings
+   dumps. The script never writes native/photo keys; stock menu activity may
+   still change native settings, so compare with the same control procedure.
+8. Repeat packaging/visibility/pre-load/cold-read checks separately for each
+   supported distribution channel. A REDkit test does not certify packaged
+   game or Mod Hub config support. All feature toggles off must leave the native
+   diagnostic settings entry reachable without loading a world.
+
+Do not turn a same-process read, group enumeration, compiled receipt, or a mock
+assertion into a passed durability or main-menu acceptance result. Keep failed,
+unknown and successful native observations separate. There is no automatic
+cleanup/reset command; removing the candidate does not imply profile key erasure.

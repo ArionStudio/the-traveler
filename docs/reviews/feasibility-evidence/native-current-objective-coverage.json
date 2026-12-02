@@ -1,0 +1,43 @@
+{
+  "format": "witcher-native-current-objective-coverage-v1",
+  "atUtc": "2026-10-06T17:17:52.688574+00:00",
+  "method": "Read-only local inspection of previously copied installed 5.00c journal/map sources. No native calls or game runtime.",
+  "sources": [
+    {
+      "file": "scripts/game/journal.ws",
+      "lines": "6-75,214-223,399",
+      "sha256": "db0c9586e6ec1d83a4b8bc2652fa66cd17cbb4bb859263a1b89cc11e1034ace1"
+    },
+    {
+      "file": "scripts/game/gui/menus/mapMenu.ws",
+      "lines": "439-496,558-642,648-704",
+      "sha256": "5da801b6ddeee1b2f5825098fac5ca2ee6801d0da005e042da8bc6c57f48a678"
+    },
+    {
+      "file": "scripts/game/commonMapManager.ws",
+      "lines": "34-48,123,135",
+      "sha256": "e64cabf2a1dc155fa81d7ae0207865cdb3f27d8a2fe4f4bd33e3c9243a90bb50"
+    }
+  ],
+  "observations": [
+    "Journal exposes typed quest/objective GUIDs, localized string IDs, quest type/world, objective world/counters/IsMutuallyExclusive and child map pin ID/radius. This supports identifying native known objectives, not full story graphs.",
+    "MapMenu.GetQuests uses activated quest entries and JS_Active. GetObjectives traverses quest phases and retains JS_Active objectives; list child order is not a prerequisite graph.",
+    "Native show-objective/show-quest operations use associated CJournalQuestMapPin IDs and a display-text fallback. Missing pins have fallback display data, not certified navigable coordinates.",
+    "CommonMapManager exposes current pin instances including position/radius/ID/GUID and world-scoped lookup. Exact journal-to-runtime-pin matching, activity visibility and multi-world behavior need runtime proof.",
+    "IsMutuallyExclusive exists, but a flag alone does not establish complete alternative grouping, consequences or deadlines. Multiple active objectives must not automatically become mandatory serial visits.",
+    "Native helper functions also maintain UI state. Use own read adapter with guards, not map-display/track handlers that can recenter or change selection. Preserve tracked quest unless explicit Follow.",
+    "Active journal goals are only current known information. Full future stages, board timing, consequences, cutoffs and safest path require authored verified content mappings; native goal enumeration does not replace whole-catalog audit."
+  ],
+  "nativeRuntimeTested": false,
+  "windowsFilesChanged": false,
+  "fullQuestCoverageProved": false,
+  "automaticRoutingProved": false,
+  "acceptedRoutingPolicy": {
+    "userAnswer": "Tak, uwzględniaj aktualny cel i pokaż brakujące dane (rekomendowane)",
+    "atUtc": "2026-10-06T17:33:27.155465+00:00",
+    "includeCurrentOnly": true,
+    "coverageLabel": "Niepełne dane misji",
+    "fullNativeTestsRun": false,
+    "record": "docs/plans/witcher-mod-working-decisions.json#acceptedRequirements.nativeCurrentObjectives"
+  }
+}

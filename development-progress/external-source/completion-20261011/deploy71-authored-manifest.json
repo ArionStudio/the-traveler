@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "files": [
+    {
+      "source": "/mnt/data/user/agent-state/the-traveler/completion-20261011/native71-authored-v1/source/planner_authored_catalogue.ws",
+      "path": "workspace/scripts/local/witcherplanner/planner_authored_catalogue.ws",
+      "sourceSHA256": "ce7b5bf587be48d21ab0ba784e47d3e979a7d9668335111537ad57b00d22e155",
+      "expectedBeforeSHA256": null,
+      "expectNew": true,
+      "utf8BOM": true
+    },
+    {
+      "source": "/mnt/data/user/agent-state/the-traveler/completion-20261011/native71-authored-v1/source/planner_deferral_bridge.ws",
+      "path": "workspace/scripts/local/witcherplanner/planner_deferral_bridge.ws",
+      "sourceSHA256": "05c74627e78a520c7be60b14e27fe07746a78eda2daaa16c84cf2d5292bd7cfd",
+      "expectedBeforeSHA256": "de904fe09f3b01be406749c1149c1cf4898f34d060411465f107085906dec052",
+      "expectNew": false,
+      "utf8BOM": true
+    },
+    {
+      "source": "/mnt/data/user/agent-state/the-traveler/completion-20261011/native71-authored-v1/source/planner_deferred_checkpoint.ws",
+      "path": "workspace/scripts/local/witcherplanner/planner_deferred_checkpoint.ws",
+      "sourceSHA256": "1919ac77f099b3a6f17644d5ea81cf2ef3f00a4d675b2e71bf4aa63d88ab6456",
+      "expectedBeforeSHA256": "90939848ced68b16f8da349e1e228f23dc1193d4eb38d9d5084bb34b728a5912",
+      "expectNew": false,
+      "utf8BOM": true
+    },
+    {
+      "source": "/mnt/data/user/agent-state/the-traveler/completion-20261011/native71-authored-v1/source/planner_ground_lookahead.ws",
+      "path": "workspace/scripts/local/witcherplanner/planner_ground_lookahead.ws",
+      "sourceSHA256": "321e6cabbaebdfdadf272867b800048018c1e64339182869daa00972a911f5e9",
+      "expectedBeforeSHA256": "c6771575ebca488fa275e0cd390f98d025a279c81c4433fbe9c604182e187eda",
+      "expectNew": false,
+      "utf8BOM": true
+    },
+    {
+      "source": "/mnt/data/user/agent-state/the-traveler/completion-20261011/native71-authored-v1/source/planner_ground_selected_origin.ws",
+      "path": "workspace/scripts/local/witcherplanner/planner_ground_selected_origin.ws",
+      "sourceSHA256": "64947215e07c68e38546188b72d74a036eb68dd7c4aaad323cd8dcef0c3406ec",
+      "expectedBeforeSHA256": "4d47b317bb792d4ae73c8815130b79da80ea4bcd87764690c63f16b4ff85161b",
+      "expectNew": false,
+      "utf8BOM": true
+    },
+    {
+      "source": "/mnt/data/user/agent-state/the-traveler/completion-20261011/native71-authored-v1/source/planner_ground_successor.ws",
+      "path": "workspace/scripts/local/witcherplanner/planner_ground_successor.ws",
+      "sourceSHA256": "8741db2d35b4c1c8909415137827daafbe04f3b24e3e13b7ca0c242efaa8808e",
+      "expectedBeforeSHA256": "096ecd623390abd3b15d0788c70c6d1eb5f608ddea4259daa6d219e7b98a1765",
+      "expectNew": false,
+      "utf8BOM": true
+    },
+    {
+      "source": "/mnt/data/user/agent-state/the-traveler/completion-20261011/native71-authored-v1/source/planner_region_visits.ws",
+      "path": "workspace/scripts/local/witcherplanner/planner_region_visits.ws",
+      "sourceSHA256": "a205f856de2672d9e1f97b271814fa8bb90f7019758165f8f5704be6a501a366",
+      "expectedBeforeSHA256": null,
+      "expectNew": true,
+      "utf8BOM": true
+    },
+    {
+      "source": "/mnt/data/user/agent-state/the-traveler/completion-20261011/import71-authored-v1/panel_worldmap.redswf",
+      "path": "workspace/gameplay/gui_new/swf/worldmap/panel_worldmap.redswf",
+      "sourceSHA256": "e8d25d8000a1c3c8bd4ddf2dd528237d7d47d04d92eeb1f9282cf9380062cda9",
+      "expectedBeforeSHA256": "245ffa66fe6a17606411fb69b08e3f834e31369e34413553e4d57524ea71fba7",
+      "expectNew": false,
+      "utf8BOM": false
+    },
+    {
+      "source": "/mnt/data/user/agent-state/the-traveler/completion-20261011/localization71-authored-v1/LocalEditorStringDataBaseW3_UTF8_mod.db",
+      "path": "LocalEditorStringDataBaseW3_UTF8_mod.db",
+      "sourceSHA256": "12e2a46f570bc5307d8707196c920fed9af5f69e56cd1f5d43c55d5c3e21b86e",
+      "expectedBeforeSHA256": "cbe51bf942838a2534c0d67061b39e4fcf0ca5e3b59c278dd6aadc64d5c2b1b8",
+      "expectNew": false,
+      "utf8BOM": false
+    }
+  ]
+}

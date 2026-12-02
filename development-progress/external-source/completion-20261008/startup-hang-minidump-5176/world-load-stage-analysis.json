@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "scope": "one accepted copied-editor main-thread world-load snapshot",
+  "process": {
+    "startUtc": "2026-10-08T21:50:02.1249560Z",
+    "pid": 5176,
+    "executable": "C:\\WitcherMod\\verification\\desktop-runner-v1\\runtime\\568ae3db125749a98cd6387147e5eaf9\\bin\\x64_RedKit\\editor.exe"
+  },
+  "observedAtUtc": "2026-10-08T22:36:05.9361231Z",
+  "dumpSHA256": "7acc810293043590269ffa68998fe6236d3bc5a8667fe4ad5bdbc14d8d9d5d1d",
+  "receiptPath": "/mnt/data/user/agent-state/the-traveler/completion-20261008/startup-hang-minidump-5176/world-load-receipt.json",
+  "receiptSHA256": "f0e2481e7f04a539616d64e10cc43ebd9713dfe7bebdc091ff51882087038328",
+  "unwindPath": "/mnt/data/user/agent-state/the-traveler/completion-20261008/startup-hang-minidump-5176/main-world-load-unwound.json",
+  "unwindSHA256": "e06b0dad641be31b1b0606ca8eda916b84c4b3f22bb679b839f684cb7b2f8b83",
+  "unwinderSourceSHA256": "ef9598347675524c77c3d53dc5b83e994cdad684e3f18e417b9cc15b38f5c9be",
+  "threadId": 24812,
+  "threadKernelMs": 22562.5,
+  "threadUserMs": 36078.125,
+  "syscall": {
+    "name": "NtCreateFile/ZwCreateFile",
+    "rva": "0x161864",
+    "exportRva": "0x161850",
+    "offset": "0x14",
+    "desiredAccess": "0x80100080"
+  },
+  "capturedStage": "CGame::StartGame -> CWorld::LoadStaticData -> helper::LoadAllLayers -> resource/dependency deserialization/import loading -> file-reader open -> CreateFileW -> NtCreateFile",
+  "filenameEvidence": {
+    "objectAttributesAddress": "0x1023fa638",
+    "objectAttributesLength": 48,
+    "rootDirectoryHandle": 0,
+    "unicodeStringAddress": "0x1023fa5f8",
+    "byteLength": 208,
+    "maximumLength": 210,
+    "bufferAddress": "0x12d7498b6a0",
+    "bufferBytesCaptured": false,
+    "filenameVerified": false
+  },
+  "unwindFrameCount": 20,
+  "unwindStopReason": "Epilog requires instruction simulation; stop",
+  "causeIdentified": false,
+  "costMeasuredPerFrame": false,
+  "shaderOrGPUWaitObservedOnMainThread": false,
+  "limitations": [
+    "This is a one-time main-thread snapshot; it cannot attribute the entire elapsed world-load duration to this one file open.",
+    "Nearest exported name GetDriveTypeW at internal KernelBase frame26217 is not a reliable function name and is not used.",
+    "Unwind stops conservatively at a jump in CGame::StartGame; no unsupported epilog or branch simulation is claimed.",
+    "The exact resource filename buffer is outside captured memory; later pointer reads would not authenticate this captured string.",
+    "Other threads and GPU state are not analyzed by this main-thread stage identification."
+  ]
+}

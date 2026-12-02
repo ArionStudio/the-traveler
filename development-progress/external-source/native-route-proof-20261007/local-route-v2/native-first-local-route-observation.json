@@ -1,0 +1,41 @@
+{
+  "atUtc": "2026-10-07T15:03:57.506763+00:00",
+  "screenshot": "/home/user/.t3/userdata/attachments/f376a793-9ace-4eef-a4f9-d3bda59fff28-a98bc92e-ffea-4a88-bdde-3916666cca4e.png",
+  "logEvidence": "/mnt/data/user/agent-state/the-traveler/native-route-proof-20261007/local-route-v2/native-first-local-route-log.txt",
+  "logSHA256": "5abd098255f8d30bef188226ac80c3c6a7d47eede1f5f4234a8d5de442d1a550",
+  "command": "traveler_probe_local_route(2,0)",
+  "world": "levels\\novigrad\\novigrad.w2w",
+  "status": "complete",
+  "points": [
+    {
+      "x": 801.562988,
+      "y": 1781.900024,
+      "z": 9.862042
+    },
+    {
+      "x": 803.562988,
+      "y": 1781.900024,
+      "z": 9.823882
+    },
+    {
+      "x": 805.562988,
+      "y": 1781.900024,
+      "z": 9.765099
+    }
+  ],
+  "nodeIds": [
+    12,
+    13,
+    14
+  ],
+  "lengthMeters": 4.001228,
+  "nativeCalls": 114,
+  "engineSeconds": 0.0,
+  "localMilliseconds": 1,
+  "nativeLocalRouteExecutionVerified": true,
+  "nativeDetourVerified": false,
+  "nativeLineObstacleRejectionVerified": false,
+  "floorIdentityVerified": false,
+  "fullGroundRoutingVerified": false,
+  "notes": "A native local path was returned after guarded source validates each used directed cardinal edge. This open-area path does not prove detours, floor identity, mounted traversal, map rendering or full-world routing. Engine clock remained unchanged while local clock advanced1ms in this invocation."
+}

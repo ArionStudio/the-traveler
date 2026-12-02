@@ -1,0 +1,62 @@
+{
+  "schemaVersion": 1,
+  "scope": "Immutable per-lifecycle validated created-save context and historical selection cache",
+  "package": "/tmp/witcher-audit/created-save-operation-cache-20261009-v1",
+  "runtimeManifestSHA256": "f6f910499cc4c1822136371c9047b56fee6234edeaa8654f69c16a7e491afb22",
+  "packagePinsSHA256": "18f28eefa2f1b67f9693b0b568257541d1d29fc43cba3dbfac3e4e3cff6a0d19",
+  "runtimeFiles": {
+    "bootstrap_chain.py": "110950dcdb76da9c049ea2dfd53aa5a3ed181a7873a864d0c4fa5776ebe5c9f7",
+    "created_save_chain.py": "c1b916e7401f28bea5447ffad6692e954faaf6518dbc2a035df91e3b825417c0",
+    "created_save_load.py": "db909e0ccdcc9c3876e3e1d11fba644fa428fe2dce3c5c3ed3176087ebc5c581",
+    "created_save_loader.py": "37a6f1df92108ef5b7cae2471758a9524f7a25d9861b460213f74646ff4ebc50",
+    "created_save_operation.py": "386b73053229c06f242b0084ba555438c9329ba0b45f76e31b2dd788d81b4698",
+    "isolated_cold_prepare.py": "63d5e9343f7dafd707943375f82c4272b96a014d74c5070d9c9d2239173fa3bc",
+    "isolated_relaunch.py": "a63b9e5fe999f241353d5a2c98486c3f9ab5a788e703c9fa9c04a0ece0a1fd38",
+    "lifecycle.py": "76e37de1c534e56337f97b93e526b15c2e329f09e40995dc42afd71dab6ea939"
+  },
+  "tests": {
+    "actualMutationCases": 10,
+    "seconds": 26.762,
+    "independentCases": 8,
+    "independentAgent": "/root/ui_data_review",
+    "approved": true
+  },
+  "wallTime": {
+    "contextBytes": 115873943,
+    "oldSeconds": 34.13672539894469,
+    "newFirstSeconds": 19.604208083008416,
+    "reuseSeconds": [
+      0.5080089650582522,
+      0.5066628210479394
+    ],
+    "nativeCalls": 0
+  },
+  "cProfile": {
+    "oldSeconds": [
+      81.8411709369393,
+      84.3516052979976,
+      81.90425009897444
+    ],
+    "newSeconds": [
+      45.40425697993487,
+      0.5271514799678698,
+      0.5548962510656565
+    ],
+    "oldFullManifestValidationCalls": 18,
+    "newFullManifestConstructions": 2
+  },
+  "guards": {
+    "fullContextRawSHAEachUse": true,
+    "allFourHistoricalRawPinsEachReuse": true,
+    "immutableIndependentSnapshots": true,
+    "currentSessionAndAttachmentUncached": true,
+    "currentNativeProcessProfileAndSavesUncached": true,
+    "currentPersonalIntegrityUncached": true,
+    "currentCutoffUncached": true
+  },
+  "ordinaryFullValidationAPIRetained": true,
+  "runningPackageChanged": false,
+  "nativeExecuted": false,
+  "newLoadVerified": false,
+  "diskDurabilityVerified": false
+}

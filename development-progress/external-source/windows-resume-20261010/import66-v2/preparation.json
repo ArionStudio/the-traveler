@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "preparedOnly": true,
+  "WindowsOperationsPerformed": false,
+  "operations": {
+    "worldmap": {
+      "operation": "import-traveler-combined66-v2-worldmap-20261010-e56768365ffd4d1d81cd2de20f521c07",
+      "scriptSHA256": "a8d06baf35cd60e94477d0a201805a6cd6403a1e5e9ea85ab607bbff64845473",
+      "sourceSHA256": "befd4cd3f95e0be0f61215c211e1234032f0a0ff2052f26a378a3cff6ef63d64",
+      "timeoutMs": 180000,
+      "deltaFromOriginal": [
+        "new operation identity",
+        "native timeout 60 to 180 seconds",
+        "deadline admission reserves full 180 seconds"
+      ]
+    },
+    "ingamemenu": {
+      "operation": "import-traveler-combined66-v2-ingamemenu-20261010-73851706998c439ab56c382cc2c58dab",
+      "scriptSHA256": "a40faad3d9cb1760b228c9f67e1e73ee682024b14124f87202a565bafbb2bd66",
+      "sourceSHA256": "84dced395b28fa30efbc279b1f780396dad8e592b6e4b40bd4d9428ec010b83e",
+      "timeoutMs": 180000,
+      "deltaFromOriginal": [
+        "new operation identity",
+        "native timeout 60 to 180 seconds",
+        "deadline admission reserves full 180 seconds"
+      ]
+    }
+  },
+  "supersedesFailedWorldmapOperation": "import-traveler-combined66-worldmap-20261010-e6c96f0e529e4dbbac474cacc1c75578",
+  "failedReceiptSHA256": "275222e2f0b2b71d40d4481344e3a61bc69c4cfbf9bf05efbc377a341078af47"
+}

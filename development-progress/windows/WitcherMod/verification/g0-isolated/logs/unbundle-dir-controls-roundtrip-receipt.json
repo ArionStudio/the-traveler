@@ -1,0 +1,11 @@
+{
+    "Name":  "unbundle-dir-controls-roundtrip",
+    "ProcessId":  15920,
+    "Executable":  "C:\\Users\\user\\Documents\\WitcherPlanner-Verification\\20261006-g0-isolated\\toolkit\\bin\\x64_RedKit\\wcc_lite.exe",
+    "Arguments":  "unbundle -dir=C:\\Users\\user\\Documents\\WitcherPlanner-Verification\\20261006-g0-isolated/outputs/packed-controls/ -outdir=C:\\Users\\user\\Documents\\WitcherPlanner-Verification\\20261006-g0-isolated/outputs/roundtrip-controls-final/ -agreetoterms -noasserts -noninteractivecrash -uncookDir C:\\Users\\user\\Documents\\WitcherPlanner-Verification\\20261006-g0-isolated/depot/ -workspaceDir C:\\Users\\user\\Documents\\WitcherPlanner-Verification\\20261006-g0-isolated/workspace/",
+    "StartedUtc":  "2026-10-06T19:56:18.9816732Z",
+    "EndedUtc":  "2026-10-06T19:56:29.5185859Z",
+    "Status":  "exited",
+    "ExitCode":  0,
+    "GameLaunchRequested":  false
+}

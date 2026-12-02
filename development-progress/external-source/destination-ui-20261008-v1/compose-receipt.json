@@ -1,0 +1,26 @@
+{
+  "kind": "private-native-planner-destination-actions",
+  "baseline": "/tmp/traveler-objective-endpoint-map-v6-final/source/ui/MapMenu.as",
+  "baselineSHA256": "2620c8b3fb68945391aa7cee5139ede6475497fb1691d079518b72c8071dfca7",
+  "output": "/tmp/traveler-destination-map-v7-response-final/source/ui/MapMenu.as",
+  "outputSHA256": "127022ff98cec8d5a0a720f0cc229464d2562bd3fc89b6908a0926509d093c85",
+  "changedMethods": [
+    "SetMapSettings",
+    "epInit",
+    "setCurrentArea",
+    "wjClose",
+    "wmBind",
+    "wmClose",
+    "wmDraw",
+    "wmHandleInput",
+    "wmInfo",
+    "wmRefreshHints",
+    "wmRowDetailsClick",
+    "wmRowDown",
+    "wmRowWheel"
+  ],
+  "allWpMethodsUnchanged": true,
+  "nativeRouteMethodsUnchanged": true,
+  "nativeRuntimeVerified": false,
+  "liveFilesChanged": false
+}

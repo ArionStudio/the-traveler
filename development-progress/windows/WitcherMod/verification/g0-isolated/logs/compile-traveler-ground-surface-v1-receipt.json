@@ -1,0 +1,11 @@
+{
+    "Name":  "compile-traveler-ground-surface-v1",
+    "ProcessId":  21604,
+    "Executable":  "C:\\WitcherMod\\verification\\g0-isolated\\toolkit\\bin\\x64_RedKit\\wcc_lite.exe",
+    "Arguments":  "compilescripts C:\\WitcherMod\\verification\\g0-isolated\\depot\\scripts -patch=C:\\WitcherMod\\verification\\native-map-slice-v1\\source\\traveler-ground-surface-v1 -out=C:\\WitcherMod\\verification\\native-map-slice-v1\\outputs\\traveler-ground-surface-v1\\ -agreetoterms -noninteractivecrash -uncookDir C:\\WitcherMod\\verification\\g0-isolated\\depot\\ -workspaceDir C:\\WitcherMod\\verification\\native-map-slice-v1\\workspace\\",
+    "StartedUtc":  "2026-10-07T14:25:03.7929625Z",
+    "EndedUtc":  "2026-10-07T14:25:22.9643371Z",
+    "Status":  "exited",
+    "ExitCode":  0,
+    "GameLaunchRequested":  false
+}

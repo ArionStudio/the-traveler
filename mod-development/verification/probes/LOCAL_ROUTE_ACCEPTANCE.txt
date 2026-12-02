@@ -1,0 +1,57 @@
+Krótka trasa lokalna — izolowana próba odczytu
+
+Plik: traveler_local_route.ws
+Polecenie: traveler_probe_local_route(dx : int, dy : int)
+dx i dy to całkowite indeksy -2..2; (0,0) jest odrzucane.
+Cel ma XY gracza + (2*dx, 2*dy) metrów w osiach ŚWIATA, nie kamery/postaci.
+Nie wymaga zadania, tagu ani zasobu ścieżki. Użytkownik sam wpisuje polecenie.
+
+Kontrola offline:
+  PYTHONDONTWRITEBYTECODE=1 python3 mod-development/verification/probes/verify_local_route_probe.py --native-source-root /tmp/witcher-feasibility-current/ground-route-full-imports
+Weryfikator używa pomocniczych klas sąsiednich verify_authored_path_probe.py
+i verify_ground_surface_probe.py. Sprawdza 11 pełnych sygnatur i SHA256 źródeł.
+Wykonuje rzeczywisty własny kod przez ograniczony translator z podstawionymi
+metodami, w tym objazd, kierunki, budżet, brak Z i rekonstrukcję. To nie jest VM
+REDkita, wykonanie natywnych zapytań ani dowód chodzenia Geralta.
+
+Przed wczytaniem wymagaj udanej, odrębnej kompilacji pełnego depot próby.
+Wczytywany jest tylko własny plik; Planer, czytnik ścieżek i próba powierzchni
+pozostają osobnymi źródłami. Ta instrukcja nie uruchamia ani nie wdraża gry.
+
+Ręczna akceptacja po kompilacji i kontrolowanym wczytaniu:
+1. W znanym otwartym miejscu wpisz traveler_probe_local_route(1,0).
+   Potwierdź LOCAL_ROUTE status=validated, prawidłowy świat, dx/dy, native_calls,
+   engine_seconds/local_ms; potem pełne LOCAL_ROUTE_POINT i status=complete.
+   Pierwszy punkt ma node=12 (środek), ostatni właściwy cel. XYZ zachowują
+   siatkę XY i rzeczywiście zwrócone Z. Polecenie niczego nie rysuje.
+2. Sprawdź krótki cel (-1,0) lub (0,1), potem (2,0). W znanym miejscu z małą
+   przeszkodą oczekuj objazdu po krawędziach siatki lub disconnected.
+   Brak wyniku nie jest zastępowany prostą linią ani wygładzany.
+3. Stań na miejscu ze zablokowanym środkiem/celowymi punktami, o ile taki stan
+   można uzyskać zwykłym sterowaniem. center_unavailable/target_unavailable
+   nie mogą emitować validated, complete ani LOCAL_ROUTE_POINT.
+4. Na moście/piętrze porównaj oryginalne Z z miejscem w grze. Każdy węzeł
+   wymaga ComputeZ w oryginalnym Z gracza ±1 m i CircleTest o promieniu 0.4 m.
+   Sąsiednie węzły mają zmianę Z do 0.6 m. Ten pas nie dowodzi właściwego piętra.
+5. (0,0), (3,0) i (0,-3) dają invalid_target bez zapytań nawigacyjnych.
+   time_budget/invalid_clock/call_cap lub invalid_reconstruction nie mogą
+   publikować częściowej trasy. Zegar silnika i osobny zegar milisekundowy
+   mają budżet 25 ms; zmierz ich postęp także podczas pauzy, zanim uznasz
+   limit czasu za potwierdzony natywnie. Cofnięcie/rollover lokalnego zegara
+   jest odrzucane przed odejmowaniem liczb całkowitych.
+
+Ograniczenia: stała siatka 5x5 co 2 m, do 25 Z + 25 okręgów + 80 skierowanych
+testów linii = 130 wywołań nawigacji. Limit liczby działa także przy zamrożonych
+zegarach. Oba kierunki krawędzi są sprawdzane osobno, wyłącznie dla poprawnych
+końców i kierunków kardynalnych; wszystkie flagi ignoreObstacles/noEndpointZ/
+filterObstacles mają false. Dijkstra ma do 25 iteracji, trasa do 25 unikalnych
+węzłów. Każda użyta krawędź wymaga rzeczywistego true z testu natywnego.
+
+Cała trasa jest w pamięci i zweryfikowana przed pierwszym XYZ w logu.
+Po ostatniej kontroli czasu publikowana jest cała lista; logowanie nie jest
+przerywane w połowie listy. Strażnik nie przerywa pojedynczego synchronicznego
+zapytania natywnego. Własny kod nie zmienia aktora, navQuery, dziennika,
+śledzenia, mapy, HUD, callbacków ani zapisów. Wszystkie wyniki pozostają
+local_only=true, read_only=true, ground_verified=false.
+Sukces jest kandydatem krótkiej trasy na lokalnym grafie nawigacji; nie dowodzi
+pełnego routingu dróg, dostępu przez drzwi, poprawnego piętra ani jazdy konnej.

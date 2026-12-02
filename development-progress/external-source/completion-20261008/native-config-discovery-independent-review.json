@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "evidence": {
+    "path": "/mnt/data/user/agent-state/the-traveler/completion-20261008/native-config-file-discovery.json",
+    "sha256": "f51dfce9af4fa774e5d97d1f9789835dd105754b34fef4ecd7635b8fa7895364"
+  },
+  "observedConfigFiles": 76,
+  "observedPcMatrixXml": 10,
+  "casefoldDuplicates": 0,
+  "observedDxFilelists": [],
+  "matrixPathSetting": "[InGameConfig]\r\nMatrixPath=\"r4game\\user_config_matrix\\\"",
+  "sourceRegistrationTestsPassed": 6,
+  "nativeGroupRegistered": false,
+  "nativeEffectiveCopiedConfigRootVerified": false,
+  "nativeDurabilityVerified": false,
+  "finding": "Existing staging requires observed dx11/dx12 lists; neither exists in this reported76-file installed config snapshot. This cannot prove registration for this loader.",
+  "nextProof": "Establish actual copied-editor XML/default loader behavior and effective group after cold launch; do not invent dx lists or treat fallback defaults as registration."
+}

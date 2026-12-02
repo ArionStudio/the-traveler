@@ -1,0 +1,167 @@
+{
+  "schemaVersion": 1,
+  "changedMethods": [
+    "handleEntrySelected",
+    "mgCancel",
+    "mgHome",
+    "mgInit"
+  ],
+  "baseSource": "/mnt/data/user/agent-state/the-traveler/checkpoint-text-editor-hold-20261009-v1/menu/scripts/red/game/witcher3/menus/mainmenu/IngameMenu.as",
+  "baseSourceSHA256": "37c6fc6d7adc13b4fdfa5022b7a4d26aa5fc5396e18c4bba1851004614e08737",
+  "requiredExistingSources": [
+    "planner_shared_preferences.ws",
+    "planner_checkpoint_state.ws",
+    "planner_run_preferences_bridge.ws",
+    "planner_checkpoint_library.ws",
+    "planner_management.ws",
+    "planner_text_scope.ws"
+  ],
+  "registration": "Register the_traveler_presets.xml using the observed native config discovery mechanism; preserve existing filelists.",
+  "sourceRunCopyAvailable": false,
+  "newRunProjection": "TravelerPresetNewRun returns copied run fields only; onboarding integration remains separate.",
+  "nativeWSCompiled": false,
+  "nativeImported": false,
+  "nativeRuntimeVerified": false,
+  "nativeDurabilityVerified": false,
+  "installed": false,
+  "localizationBaselineLineage": {
+    "snapshot": "/mnt/data/user/agent-state/the-traveler/checkpoint-library-20261009-v1/LocalEditorStringDataBaseW3_UTF8_mod.db",
+    "snapshotSHA256": "db442a2a36d696a7c3f7d9ef46cb5ad718f18c71be58b4ca92f4ee9103ec6ec1",
+    "installedDestination": "C:/WitcherMod/verification/desktop-runner-v1/project/traveler_automation/LocalEditorStringDataBaseW3_UTF8_mod.db",
+    "observation": "/mnt/data/user/agent-state/the-traveler/checkpoint-library-registration-native-20261009-v1/all54-after-install.json",
+    "observationSHA256": "d4e1e7b9d6f7e05b4108b57686455b0b37189daff074738831ac8ebe1991e63f",
+    "observedAtUtc": "2026-10-09T01:42:56.2109034+00:00",
+    "freshWindowsObservationPerformed": false
+  },
+  "localization": {
+    "kind": "private-native-presets-localization-v1",
+    "source": "/mnt/data/user/agent-state/the-traveler/checkpoint-library-20261009-v1/LocalEditorStringDataBaseW3_UTF8_mod.db",
+    "sourceSHA256": "db442a2a36d696a7c3f7d9ef46cb5ad718f18c71be58b4ca92f4ee9103ec6ec1",
+    "sourceUnchanged": true,
+    "candidate": "/tmp/traveler-settings-presets-ky6zbzmy/native-array-fix-v4/integration/localization/LocalEditorStringDataBaseW3_UTF8_mod.db",
+    "candidateSHA256": "4ce9c45018b36ad6fe528df00335e3db87ea494f1b914999fa4ea11490274afb",
+    "idSpace": 10000000,
+    "keys": {
+      "the_traveler_presets_apply_run": 10000147,
+      "the_traveler_presets_apply_run_confirm": 10000148,
+      "the_traveler_presets_apply_shared": 10000149,
+      "the_traveler_presets_apply_shared_confirm": 10000150,
+      "the_traveler_presets_copy_unavailable": 10000151,
+      "the_traveler_presets_delete": 10000152,
+      "the_traveler_presets_delete_confirm": 10000153,
+      "the_traveler_presets_duplicate_name": 10000154,
+      "the_traveler_presets_failed": 10000155,
+      "the_traveler_presets_name": 10000156,
+      "the_traveler_presets_rename": 10000157,
+      "the_traveler_presets_rename_confirm": 10000158,
+      "the_traveler_presets_run_scope": 10000159,
+      "the_traveler_presets_save": 10000160,
+      "the_traveler_presets_save_confirm": 10000161,
+      "the_traveler_presets_save_current": 10000162,
+      "the_traveler_presets_saved": 10000163,
+      "the_traveler_presets_scope": 10000164,
+      "the_traveler_presets_shared_scope": 10000165,
+      "the_traveler_presets_title": 10000166,
+      "the_traveler_presets_value_always": 10000167,
+      "the_traveler_presets_value_none": 10000168,
+      "the_traveler_presets_value_witcher_senses": 10000169,
+      "the_traveler_presets_world_route_mode": 10000170,
+      "the_traveler_presets_world_route_remembered_mode": 10000171
+    },
+    "languages": [
+      "AR",
+      "BR",
+      "CN",
+      "CZ",
+      "DE",
+      "EN",
+      "ES",
+      "ESMX",
+      "FR",
+      "HU",
+      "IT",
+      "JP",
+      "KR",
+      "PL",
+      "RU",
+      "TR",
+      "ZH"
+    ],
+    "newTextVersions": 425,
+    "existingRowsPreserved": {
+      "LANGUAGES": 18,
+      "STRING_INFO": 147,
+      "STRINGS": 3128
+    },
+    "integrityCheck": "ok",
+    "foreignKeyErrors": [],
+    "nativeLocalizationDatabaseFormat": true,
+    "nativeRenderingVerified": false,
+    "remoteCloneInstalled": false,
+    "originalProjectDatabaseChanged": false,
+    "liveFilesChanged": false,
+    "requiresColdCloneStart": true,
+    "translatedLanguages": [
+      "EN",
+      "PL"
+    ],
+    "englishFallbackLanguages": [
+      "DE",
+      "IT",
+      "FR",
+      "CZ",
+      "ES",
+      "ESMX",
+      "BR",
+      "RU",
+      "HU",
+      "TR",
+      "JP",
+      "KR",
+      "CN",
+      "ZH",
+      "AR"
+    ]
+  },
+  "files": [
+    {
+      "path": "bin/config/base/the_traveler_presets.ini",
+      "sha256": "be2222c60c5d6dac4f36954812dff8fdb4ae7abc59d6b1514f712b7ec93ee843",
+      "bytes": 1141
+    },
+    {
+      "path": "bin/config/r4game/user_config_matrix/pc/the_traveler_presets.xml",
+      "sha256": "b3febadec044e60ee801de6cc8a794afb3c23aa917562d593bb4ac6ff0eda3b1",
+      "bytes": 198
+    },
+    {
+      "path": "localization/LocalEditorStringDataBaseW3_UTF8_mod.db",
+      "sha256": "4ce9c45018b36ad6fe528df00335e3db87ea494f1b914999fa4ea11490274afb",
+      "bytes": 360448
+    },
+    {
+      "path": "scripts/red/game/witcher3/menus/mainmenu/IngameMenu.as",
+      "sha256": "006a35eb4d4fdcc7c6fffa784a3c111a55ce506e40b94b841a1c37cdb9404968",
+      "bytes": 171155
+    },
+    {
+      "path": "witcherscript/planner_settings_presets.ws",
+      "sha256": "772cb9da950c927a43d896ede019392379c6b9a7f527b738c071f2487f3ab7e6",
+      "bytes": 26096
+    }
+  ],
+  "candidateSWF": {
+    "path": "/tmp/traveler-settings-presets-ky6zbzmy/native-array-fix-v4/panel_ingamemenu.candidate.swf",
+    "sha256": "1d5d3089db6e293f49ca3f7c9537298e42f47946d35f8ea5749d55212655e5ca",
+    "ASCompiled": true,
+    "nativeImported": false
+  },
+  "reviewFixReport": "/tmp/traveler-settings-presets-ky6zbzmy/native-array-fix-v4/report.json",
+  "nativeCompatibilityFix": {
+    "reason": "WCC exit 1: [140] Only arrays coming from variables can be modified",
+    "change": "Store TravelerPresetSharedValues return value in a local array before calling Size().",
+    "actualSourceBehaviorUnchanged": true,
+    "v3OwnershipFixesPreserved": true,
+    "nativeRecompilePending": true
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "canonicalFile": "/home/user/projects/private/the-traveler/docs/plans/witcher-mod-working-decisions.json",
+  "canonicalSHA256": "a2eafbecab350ccba81ba3db6f7ef02b6e68ad7a880f6eb07d9cc3aa090ea22c",
+  "acceptedRequirementsCount": 68,
+  "completeRequirementsClaimed": false,
+  "priorities": [
+    {
+      "requirement": "manualRecalculation",
+      "priority": 1,
+      "missing": "Fresh new Known objectives have no proposed insertion/explicit atomic placement path; native Add appends.",
+      "smallestSlice": "Compare fresh Known exactpairs against fresh Selected, preview explicit insertion positions without writes, then one authenticated CAS insert-at command after player acceptance. Preserve all prior membership/order.",
+      "evidence": [
+        "source/TravelerManualSelection.as:command/add",
+        "source/PlannerManualSelection.as.inc",
+        "source/planner_manual_selection.ws"
+      ],
+      "limits": "Unknown prerequisites/costs remain unknown; do not claim a best placement from absent graph. Existing inferred catalogue order is not quest dependency order."
+    },
+    {
+      "requirement": "minimapLookahead",
+      "priority": 2,
+      "missing": "Verified current local corridor publishes a noncontent leg. Private selected adjacent-leg geometry does not establish actual grouped visits.",
+      "smallestSlice": "Connect existing verified lookahead geometry only after source-backed location/visit identity exists; native original markers remain visible.",
+      "limits": "No fake grouped visit ID, graph-wide route or transport visit count."
+    },
+    {
+      "requirement": "manualDependencyConflict/runGoals/cutoffAlerts",
+      "priority": 3,
+      "missing": "Authored mandatory dependency/choice/cutoff producers lack complete native activation/default and interception evidence.",
+      "smallestSlice": "Ground one known authored rule to actual native quest phase/fact state before a product rule consumer.",
+      "limits": "Labels/quest child order cannot establish prerequisites, goal feasibility, irreversible choice history or guaranteed pre-cutoff warning."
+    }
+  ],
+  "sourceCitationInterface": {
+    "implementationAuthorized": false,
+    "notSelectedForImplementation": true
+  },
+  "native59CurrentBlockers": [
+    "registered registry groups return truncated unquoted colon head and empty ready0",
+    "codec lexical boundary false despite literal and legacy roundtrips true"
+  ],
+  "WindowsOperationsPerformed": false
+}

@@ -1,0 +1,36 @@
+{
+  "receipt": {
+    "inputAttempted": true,
+    "completedIncrements": 3,
+    "id": "fb85b54e1e584115a67377c3104a320f",
+    "buttonOrKeyReleased": false,
+    "releaseAttempted": false,
+    "applicationEffectVerified": false,
+    "inputDispatched": true,
+    "cursorObservations": [],
+    "inputOutcomeUnknown": false,
+    "cursorObservationSchema": 1,
+    "cursorObservationTruncated": false,
+    "pointerMoveAttempted": true,
+    "pointerMoved": true,
+    "partialDispatched": false,
+    "elapsedMs": 305.37280000000004,
+    "cursorCoordinateSpace": "dpi-aware-screen-drift;physical-cursor-also-recorded",
+    "ok": true,
+    "workerPid": 24124,
+    "clientElapsedMs": 656.1685249907896
+  },
+  "clientElapsedSeconds": 1.1080024390248582,
+  "data": {
+    "x": 1098,
+    "y": 1966,
+    "notches": 3,
+    "intervalMs": 50
+  },
+  "rect": [
+    -10,
+    -10,
+    2170,
+    3790
+  ]
+}

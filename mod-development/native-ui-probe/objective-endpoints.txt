@@ -1,0 +1,75 @@
+NATIVE OBJECTIVE ENDPOINT ADAPTER — ISOLATED READ-ONLY CANDIDATE
+
+Owned files
+source/planner_objective_endpoints.ws
+verification/probes/traveler_objective_endpoints_probe.ws (relative to mod-development)
+test-objective-endpoints.py
+
+Local check
+python3 mod-development/native-ui-probe/test-objective-endpoints.py --mutations
+34 actual-source adapter/probe cases +7 behavioral mutations. Native API return
+values, clocks and script scheduling are mocked; there is no game execution.
+
+Native compile package
+Requires existing manual resolver/store, browser owner/details, saved checkpoint
+source, manual probe's bounded map finder and healthy owned test-map/session
+harness. Add the two new files; do not replace existing map/UI/collector files.
+Exact endpoint/probe sources compiled in official WCCv7: exit0,26898 patch
+code nodes, blob SHA de187d63713eab2e94b23af4f635550350d9dfe27729d5af49dc068d89389557.
+Four startup file assertions and139 scriptCompiledCode assertions remain in the
+compiler log. Native execution, bulk-query timing and geometry proof are pending.
+
+Explicit test
+Already open the verification clone's map and bound Planner in the healthy owned
+pause/save-lock harness. Then call, with a chosen fresh positive correlation token:
+traveler_probe_objective_endpoints(2401, 0, 0)
+
+The second argument is the native activated quest index. The third is the native
+phase-objective ordinal inside that quest. They are NOT filtered Known-list row
+indices. Negative/out-of-bound/unavailable ordinals fail without any geometry.
+The probe does not open menus, alter selection, add membership, track objectives,
+change progress/preferences, query navigation, move actors or write saves.
+
+Required proof
+TRAVELER_ENDPOINT summary has success/kind/count/reason/visited_pins/local_ms.
+Only successful wholly validated output may emit TRAVELER_ENDPOINT_POINT lines.
+Those retain original native XYZ and authored/native/visible radii separately.
+Validate an active native point marker, an authored search area when available,
+and no-pin/hidden/outside-world cases independently. No straight-line or player
+position fallback exists. Failed reads must emit zero XYZ lines.
+
+Meaning of endpoint categories
+point_marker: original native marker point; not proof of precise NPC/item/floor.
+search_area: one or more positive native radii; retain center/radii as region data,
+never silently promote the center into a precise target.
+no_pin: revealed active objective has no journal pin tag.
+no_visible_native_pin: no corresponding enabled known/discovered native instance.
+inactive_objective: revealed completed/failed/parent-inactive objective, no target.
+outside_current_world: mapped objective world differs from actual loaded world;
+no cross-world instance query or coordinates are produced.
+unmapped area or malformed data: explicit failure, not guessed world/coordinates.
+
+Snapshot limits
+Owner/generation, actual world/journal/manager identity and checkpoint load serial/
+revision are guarded through final publication. Complete opaque IDs are resolved
+by the existing bounded native GUID/parent/status reader. Caller catalogue nonce/
+context is echoed with catalogueCorrelationVerified=false: a future AS receiver
+must correlate it to its accepted fresh Known snapshot; this new isolated native
+reader does not claim to authenticate an accepted AS catalogue.
+
+Work bounds
+<=256 activated quests, <=4096 objectives/8192 hierarchy visits in shared resolver;
+<=128 objective children, <=8192 returned native instances, <=32 endpoints.
+Total elapsed local budget25ms, finite original |XYZ|<=1000000 and radii0..100000.
+A synchronous bulk native query cannot be interrupted by the budget check. Measure
+its actual latency before treating this adapter as an automatic planner refresh.
+No blanket stability/ground/safety claim follows from one native snapshot.
+
+Evidence
+Sources and exact native API seams:
+docs/reviews/feasibility-evidence/native-objective-endpoints.json
+Private test/compile follow-up:
+/mnt/data/user/agent-state/the-traveler/objective-endpoints-20261008-v1/report.json
+
+canNavigate=false and groundVerified=false remain permanent for this reader.
+This supplies native endpoint evidence, not a full journey or road route engine.

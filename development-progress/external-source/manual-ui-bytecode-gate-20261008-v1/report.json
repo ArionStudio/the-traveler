@@ -1,0 +1,41 @@
+{
+  "atUtc": "2026-10-08T04:57:35.459712+00:00",
+  "testsExitCode": 0,
+  "emittedCodeCases": 15,
+  "capturedArtifactCases": 2,
+  "sources": {
+    "mod-development/native-ui-probe/VerifyOwnedBytecode.java": "28056614ac887ff7649553fdd5e7b9723d6f4faa840540c923dd9667078bf7c4",
+    "mod-development/native-ui-probe/verify-owned-bytecode.py": "e3d53e6d3b97c07a569414e47db97fda600567d56a5ee605b5ca84e494f4ff6c",
+    "mod-development/native-ui-probe/test-bytecode-structure.py": "090b246130a7078972ac5050f3c132ac81d6f82f76f8b06d2d489d4a05535bcf",
+    "mod-development/native-ui-probe/BYTECODE-GATE.md": "6b3d31777f7842f3eb958e4febf5d9dd3b3c109a3892b4c2b95a18e5c3476411"
+  },
+  "originalDefect": {
+    "method": "TravelerManualSelection/iinit",
+    "offset": 3,
+    "operation": "setproperty",
+    "operandsAvailable": 1,
+    "operandsRequired": 2
+  },
+  "repairScope": {
+    "methods": 146,
+    "instructions": 11872,
+    "reachable": 11871
+  },
+  "limits": [
+    "structural depths/control flow only, no AVM2 value or trait typing",
+    "all protected instruction exceptional edges are conservative",
+    "constructor bytecode defect proven; exact native crash IP causal linkage not proved",
+    "no Flash, GUI, Windows input, deployment or native runtime execution by this task"
+  ],
+  "independentReview": {
+    "reviewer": "preview_context",
+    "emittedCodeCasesPassed": 15,
+    "originalArtifactRejected": true,
+    "concreteCFGLocalScopeDefectsFound": false,
+    "staleLazyV4AlsoRejected": true,
+    "scope": "Offline source/emitted structure; no native runtime proof",
+    "repaired146BodyCandidatePassed": true,
+    "repairedInstructions": 11872
+  },
+  "finalChange": "Test documentation clarified optional candidate read-only access; no executable behavior changed after final passed run."
+}

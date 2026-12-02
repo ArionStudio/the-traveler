@@ -1,0 +1,11 @@
+{
+    "Name":  "import-traveler-branch-plans57-ingamemenu-20261009-b4270e5f81a1446ca71e70addf7370b9",
+    "ProcessId":  6896,
+    "Executable":  "C:\\WitcherMod\\verification\\g0-isolated\\toolkit\\bin\\x64_RedKit\\wcc_lite.exe",
+    "Arguments":  "import -depot=local -file=C:/WitcherMod/verification/native-map-slice-v1/manual-candidates/import-traveler-branch-plans57-ingamemenu-20261009-b4270e5f81a1446ca71e70addf7370b9/source/panel_ingamemenu.swf -out=C:/WitcherMod/verification/native-map-slice-v1/manual-candidates/import-traveler-branch-plans57-ingamemenu-20261009-b4270e5f81a1446ca71e70addf7370b9/outputs/panel_ingamemenu.redswf -agreetoterms -noninteractivecrash -uncookDir C:/WitcherMod/verification/g0-isolated/depot/ -workspaceDir C:/WitcherMod/verification/native-map-slice-v1/manual-candidates/import-traveler-branch-plans57-ingamemenu-20261009-b4270e5f81a1446ca71e70addf7370b9/workspace/",
+    "StartedUtc":  "2026-10-09T14:27:55.0361794Z",
+    "EndedUtc":  "2026-10-09T14:28:12.4591054Z",
+    "Status":  "exited",
+    "ExitCode":  0,
+    "GameLaunchRequested":  false
+}

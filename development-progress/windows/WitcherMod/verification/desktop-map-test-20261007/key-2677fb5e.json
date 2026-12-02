@@ -1,0 +1,179 @@
+{
+    "Job":  "key-2677fb5e",
+    "AtUtc":  "2026-10-06T22:32:36.7551580Z",
+    "Success":  true,
+    "ProcessId":  25484,
+    "Screenshot":  "C:\\WitcherMod\\verification\\desktop-map-test-20261007\\key-2677fb5e.png",
+    "WindowTitle":  "the_traveler - The Witcher 3 REDkit - Build  (D3D12) 5.0.1044630  (Oct  1 2026)",
+    "Rect":  [
+                 -8,
+                 -8,
+                 2568,
+                 1400
+             ],
+    "Controls":  [
+                     {
+                         "Name":  "the_traveler - The Witcher 3 REDkit - Build  (D3D12) 5.0.1044630  (Oct  1 2026)",
+                         "Type":  "ControlType.Window",
+                         "Id":  "",
+                         "X":  -8,
+                         "Y":  -8,
+                         "Width":  2576,
+                         "Height":  1408
+                     },
+                     {
+                         "Name":  "",
+                         "Type":  "ControlType.Pane",
+                         "Id":  "-30870",
+                         "X":  0,
+                         "Y":  1369,
+                         "Width":  2560,
+                         "Height":  23
+                     },
+                     {
+                         "Name":  "control",
+                         "Type":  "ControlType.Pane",
+                         "Id":  "-30834",
+                         "X":  1,
+                         "Y":  44,
+                         "Width":  2558,
+                         "Height":  1324
+                     },
+                     {
+                         "Name":  "m_gamePanel",
+                         "Type":  "ControlType.Pane",
+                         "Id":  "-30880",
+                         "X":  6,
+                         "Y":  69,
+                         "Width":  2548,
+                         "Height":  1294
+                     },
+                     {
+                         "Name":  "",
+                         "Type":  "ControlType.Pane",
+                         "Id":  "-30879",
+                         "X":  16,
+                         "Y":  70,
+                         "Width":  1935,
+                         "Height":  34
+                     },
+                     {
+                         "Name":  "10 cm",
+                         "Type":  "ControlType.Pane",
+                         "Id":  "-31343",
+                         "X":  298,
+                         "Y":  76,
+                         "Width":  70,
+                         "Height":  23
+                     },
+                     {
+                         "Name":  "15°",
+                         "Type":  "ControlType.Pane",
+                         "Id":  "-31340",
+                         "X":  393,
+                         "Y":  76,
+                         "Width":  70,
+                         "Height":  23
+                     },
+                     {
+                         "Name":  "witcher3.redgame",
+                         "Type":  "ControlType.Pane",
+                         "Id":  "-31269",
+                         "X":  496,
+                         "Y":  76,
+                         "Width":  108,
+                         "Height":  23
+                     },
+                     {
+                         "Name":  "No snap",
+                         "Type":  "ControlType.Pane",
+                         "Id":  "-31329",
+                         "X":  803,
+                         "Y":  76,
+                         "Width":  120,
+                         "Height":  23
+                     },
+                     {
+                         "Name":  "",
+                         "Type":  "ControlType.Pane",
+                         "Id":  "-30877",
+                         "X":  923,
+                         "Y":  75,
+                         "Width":  50,
+                         "Height":  26
+                     },
+                     {
+                         "Name":  "EN",
+                         "Type":  "ControlType.Pane",
+                         "Id":  "-31270",
+                         "X":  1006,
+                         "Y":  76,
+                         "Width":  60,
+                         "Height":  23
+                     },
+                     {
+                         "Name":  "EMM_None",
+                         "Type":  "ControlType.Pane",
+                         "Id":  "-31375",
+                         "X":  1107,
+                         "Y":  76,
+                         "Width":  250,
+                         "Height":  23
+                     },
+                     {
+                         "Name":  "",
+                         "Type":  "ControlType.Pane",
+                         "Id":  "-30537",
+                         "X":  2444,
+                         "Y":  123,
+                         "Width":  109,
+                         "Height":  1239
+                     },
+                     {
+                         "Name":  "SceneExplorer",
+                         "Type":  "ControlType.Pane",
+                         "Id":  "-30536",
+                         "X":  2448,
+                         "Y":  207,
+                         "Width":  101,
+                         "Height":  1151
+                     },
+                     {
+                         "Name":  "",
+                         "Type":  "ControlType.Pane",
+                         "Id":  "-30521",
+                         "X":  16,
+                         "Y":  106,
+                         "Width":  73,
+                         "Height":  430
+                     },
+                     {
+                         "Name":  "panel",
+                         "Type":  "ControlType.Pane",
+                         "Id":  "-30519",
+                         "X":  91,
+                         "Y":  106,
+                         "Width":  2347,
+                         "Height":  1256
+                     },
+                     {
+                         "Name":  "panel",
+                         "Type":  "ControlType.Pane",
+                         "Id":  "-30518",
+                         "X":  91,
+                         "Y":  106,
+                         "Width":  2347,
+                         "Height":  1256
+                     },
+                     {
+                         "Name":  "control",
+                         "Type":  "ControlType.Pane",
+                         "Id":  "5380",
+                         "X":  2,
+                         "Y":  45,
+                         "Width":  2556,
+                         "Height":  24
+                     }
+                 ],
+    "ForegroundPid":  25484
+}

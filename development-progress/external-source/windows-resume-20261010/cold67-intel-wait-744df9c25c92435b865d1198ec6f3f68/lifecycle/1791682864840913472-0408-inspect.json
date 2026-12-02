@@ -1,0 +1,347 @@
+{
+  "id": "903b7170157f4b66a5dc4eb19e28184e",
+  "elapsedMs": 19471.504500000003,
+  "ok": true,
+  "controls": [
+    {
+      "id": "",
+      "name": "traveler_automation - The Witcher 3 REDkit - Build  (D3D12) 5.0.1044630  (Oct  1 2026)",
+      "rect": [
+        20,
+        40,
+        1600,
+        1000
+      ],
+      "isPassword": false,
+      "type": "ControlType.Window",
+      "nativeHandle": 591356
+    },
+    {
+      "id": "-30866",
+      "name": "",
+      "rect": [
+        28,
+        1009,
+        1584,
+        23
+      ],
+      "isPassword": false,
+      "type": "ControlType.Pane",
+      "nativeHandle": 788190
+    },
+    {
+      "id": "-30830",
+      "name": "control",
+      "rect": [
+        29,
+        92,
+        1582,
+        916
+      ],
+      "isPassword": false,
+      "type": "ControlType.Pane",
+      "nativeHandle": 393404
+    },
+    {
+      "id": "-30876",
+      "name": "m_gamePanel",
+      "rect": [
+        34,
+        117,
+        1572,
+        886
+      ],
+      "isPassword": false,
+      "type": "ControlType.Pane",
+      "nativeHandle": 787784
+    },
+    {
+      "id": "-30875",
+      "name": "",
+      "rect": [
+        44,
+        118,
+        1561,
+        34
+      ],
+      "isPassword": false,
+      "type": "ControlType.Pane",
+      "nativeHandle": 2295454
+    },
+    {
+      "id": "-31343",
+      "name": "10 cm",
+      "rect": [
+        326,
+        124,
+        70,
+        23
+      ],
+      "isPassword": false,
+      "type": "ControlType.Pane",
+      "nativeHandle": 327796
+    },
+    {
+      "id": "1001",
+      "name": "10 cm",
+      "rect": [
+        329,
+        127,
+        47,
+        17
+      ],
+      "isPassword": false,
+      "type": "ControlType.Pane",
+      "nativeHandle": 393904
+    },
+    {
+      "id": "-31340",
+      "name": "15°",
+      "rect": [
+        421,
+        124,
+        70,
+        23
+      ],
+      "isPassword": false,
+      "type": "ControlType.Pane",
+      "nativeHandle": 329074
+    },
+    {
+      "id": "1001",
+      "name": "15°",
+      "rect": [
+        424,
+        127,
+        47,
+        17
+      ],
+      "isPassword": false,
+      "type": "ControlType.Pane",
+      "nativeHandle": 264080
+    },
+    {
+      "id": "-31269",
+      "name": "novigrad_part1.redgame",
+      "rect": [
+        524,
+        124,
+        108,
+        23
+      ],
+      "isPassword": false,
+      "type": "ControlType.Pane",
+      "nativeHandle": 460582
+    },
+    {
+      "id": "-31329",
+      "name": "No snap",
+      "rect": [
+        831,
+        124,
+        120,
+        23
+      ],
+      "isPassword": false,
+      "type": "ControlType.Pane",
+      "nativeHandle": 1639038
+    },
+    {
+      "id": "-30873",
+      "name": "",
+      "rect": [
+        951,
+        123,
+        50,
+        26
+      ],
+      "isPassword": false,
+      "type": "ControlType.Pane",
+      "nativeHandle": 1836772
+    },
+    {
+      "id": "-31270",
+      "name": "EN",
+      "rect": [
+        1034,
+        124,
+        60,
+        23
+      ],
+      "isPassword": false,
+      "type": "ControlType.Pane",
+      "nativeHandle": 329070
+    },
+    {
+      "id": "-31375",
+      "name": "EMM_None",
+      "rect": [
+        1135,
+        124,
+        250,
+        23
+      ],
+      "isPassword": false,
+      "type": "ControlType.Pane",
+      "nativeHandle": 853548
+    },
+    {
+      "id": "-30533",
+      "name": "",
+      "rect": [
+        1496,
+        171,
+        109,
+        831
+      ],
+      "isPassword": false,
+      "type": "ControlType.Pane",
+      "nativeHandle": 657582
+    },
+    {
+      "id": "-30532",
+      "name": "SceneExplorer",
+      "rect": [
+        1500,
+        255,
+        101,
+        743
+      ],
+      "isPassword": false,
+      "type": "ControlType.Pane",
+      "nativeHandle": 1312992
+    },
+    {
+      "id": "-31025",
+      "name": "None",
+      "rect": [
+        1500,
+        255,
+        17,
+        23
+      ],
+      "isPassword": false,
+      "type": "ControlType.Pane",
+      "nativeHandle": 525002
+    },
+    {
+      "id": "-31024",
+      "name": "",
+      "rect": [
+        1519,
+        255,
+        24,
+        24
+      ],
+      "isPassword": false,
+      "type": "ControlType.Pane",
+      "nativeHandle": 983716
+    },
+    {
+      "id": "-31023",
+      "name": "",
+      "rect": [
+        1543,
+        255,
+        24,
+        24
+      ],
+      "isPassword": false,
+      "type": "ControlType.Pane",
+      "nativeHandle": 525662
+    },
+    {
+      "id": "-31022",
+      "name": "",
+      "rect": [
+        1572,
+        255,
+        24,
+        24
+      ],
+      "isPassword": false,
+      "type": "ControlType.Pane",
+      "nativeHandle": 460168
+    },
+    {
+      "id": "-30528",
+      "name": "panel",
+      "rect": [
+        1500,
+        279,
+        101,
+        719
+      ],
+      "isPassword": false,
+      "type": "ControlType.Pane",
+      "nativeHandle": 264522
+    },
+    {
+      "id": "-30517",
+      "name": "",
+      "rect": [
+        44,
+        154,
+        73,
+        430
+      ],
+      "isPassword": false,
+      "type": "ControlType.Pane",
+      "nativeHandle": 723142
+    },
+    {
+      "id": "-30515",
+      "name": "panel",
+      "rect": [
+        119,
+        154,
+        1371,
+        848
+      ],
+      "isPassword": false,
+      "type": "ControlType.Pane",
+      "nativeHandle": 67942
+    },
+    {
+      "id": "-30514",
+      "name": "panel",
+      "rect": [
+        119,
+        154,
+        1371,
+        848
+      ],
+      "isPassword": false,
+      "type": "ControlType.Pane",
+      "nativeHandle": 67944
+    },
+    {
+      "id": "",
+      "name": "EditorViewport",
+      "rect": [
+        119,
+        154,
+        1371,
+        848
+      ],
+      "isPassword": false,
+      "type": "ControlType.Pane",
+      "nativeHandle": 67946
+    },
+    {
+      "id": "5380",
+      "name": "control",
+      "rect": [
+        30,
+        93,
+        1580,
+        24
+      ],
+      "isPassword": false,
+      "type": "ControlType.Pane",
+      "nativeHandle": 460082
+    }
+  ],
+  "workerPid": 12172,
+  "clientElapsedMs": 19838.085317984223
+}

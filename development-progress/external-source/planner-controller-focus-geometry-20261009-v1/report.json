@@ -1,0 +1,124 @@
+{
+  "kind": "native-focus-ring-geometry-source-repair",
+  "baseline": "/tmp/witcher-audit/planner-tab-focus-deferrals-v2/source/ui/MapMenu.as",
+  "baselineSHA256": "c91f1e20f43f1476a665dc75d73a036a4a6131e0ebc6fd0137390af353b6a399",
+  "candidate": "/tmp/witcher-audit/planner-controller-focus-geometry-v1/source/ui/MapMenu.as",
+  "candidateSHA256": "6f9091923d19a9cfbd7d9c20b66bcc4fe6299d96cda8ad0926d454f661cf66aa",
+  "changedMethods": [
+    "cfDraw"
+  ],
+  "nativeObservation": {
+    "screenshot": "/mnt/data/user/agent-state/the-traveler/completion-20261008/cold-session-912dc4bc59bd4935923dd42ecfd9f6dc/lifecycle/33e18ed0287d45459ff8caa722e95d60.png",
+    "independentlyViewed": true,
+    "finding": "Known objectives footer selected correctly while white frame is displaced left"
+  },
+  "repair": "Measure resized native mcSelection bounds in wpPanel space and compensate its containing frame; native asset registration no longer assumed top-left",
+  "checks": {
+    "existingFocusControlCases": 26,
+    "geometryRegressionCases": 1,
+    "actionRegistrationScenarios": 15,
+    "oldSourceRegressionRejected": true,
+    "omittedCompensationMutantRejected": true,
+    "combinedChecks": 35,
+    "nativeTabChecks": 47,
+    "combinedMutantsRejected": 15,
+    "pythonCompilePassed": true,
+    "independentReviewPassed": true
+  },
+  "compiled": true,
+  "imported": true,
+  "deployed": false,
+  "nativeRenderingRepairVerified": false,
+  "archivedSources": {
+    "repair-controller-focus.py": "9e4e2e7eae817fc3c15e37415b53f3f0ba1d6149bb5968717230f57daf0f0d8b",
+    "MapMenu.as": "6f9091923d19a9cfbd7d9c20b66bcc4fe6299d96cda8ad0926d454f661cf66aa",
+    "test-controller-focus-geometry.py": "9fecc88ef747e475438759bcc92bf94514658410947123110c22adc285b7caa1"
+  },
+  "independentReview": {
+    "reviewer": "/root/ui_data_review",
+    "sourceSHA256": "9e4e2e7eae817fc3c15e37415b53f3f0ba1d6149bb5968717230f57daf0f0d8b",
+    "candidateSHA256": "6f9091923d19a9cfbd7d9c20b66bcc4fe6299d96cda8ad0926d454f661cf66aa",
+    "scope": "Exactly cfDraw; direct wpPanel child without frame scale/rotation writes; independently reran focused and combined tests",
+    "nativeRenderingVerified": false
+  },
+  "localScriptImportVerified": true,
+  "nativeResourceImportVerified": true,
+  "build": {
+    "artifact": "/mnt/data/user/agent-state/the-traveler/planner-controller-focus-geometry-20261009-v1/panel_worldmap.candidate.swf",
+    "artifactSHA256": "ccbc7fc0296c6197f9d23272d814595674a437dde619fbdfc2feeead15a2fccd",
+    "decompressionSucceeded": true,
+    "gate": {
+      "schemaVersion": 1,
+      "valid": true,
+      "methodsChecked": 332,
+      "instructionsChecked": 33539,
+      "reachableInstructions": 33534,
+      "exceptionMethods": 1,
+      "exceptionHandlersSupported": true,
+      "exceptionEdgesConservative": true,
+      "typeVerification": false,
+      "nativeRuntimeVerified": false,
+      "failureCount": 0,
+      "failures": [],
+      "artifact": "/tmp/witcher-audit/planner-controller-focus-geometry-v1/panel_worldmap.candidate.swf",
+      "artifactSHA256": "ccbc7fc0296c6197f9d23272d814595674a437dde619fbdfc2feeead15a2fccd",
+      "validatorSourceSHA256": "5a6907979f5ad256c389ff8e57acfa02a49b7d4fa6a6bfc87992f9cd7ec91915",
+      "ffdecJarSHA256": "2e368522ea8ae2b5644851a5dad3ead4053d978b247af3d4a3b1ae152817592d",
+      "ownedClasses": [
+        "TravelerJournalBrowser",
+        "TravelerManualSelection",
+        "TravelerRouteCandidateAdapter",
+        "TravelerRouteEligibility",
+        "TravelerNextDestination",
+        "TravelerDeferredStops"
+      ],
+      "ownedMapPrefixes": [
+        "wp",
+        "wm",
+        "wj",
+        "nd",
+        "rp",
+        "ep",
+        "rs",
+        "df",
+        "cf",
+        "pt",
+        "Configure",
+        "Request",
+        "Get",
+        "Open",
+        "ApplyTraveler"
+      ]
+    },
+    "assets": {
+      "nativeAssetTagsByteIdentical": 852,
+      "existingSupportClassesABCByteIdentical": 6,
+      "supportClasses": 6,
+      "MapMenuClasses": 1,
+      "nativeRuntimeVerified": false
+    },
+    "roundtrip": {
+      "actualEmittedMethod": "cfDraw",
+      "decompiledMethodExecuted": true,
+      "focusChecks": 27,
+      "geometryScenarios": 15,
+      "nativeRenderingVerified": false
+    },
+    "nativeObservation": "/mnt/data/user/agent-state/the-traveler/planner-controller-focus-geometry-20261009-v1/native-functional-and-defect-observation.json",
+    "ffdecVersion": "26.3.0",
+    "decompressedByteLength": 6134575,
+    "decompressedByteEqualityVerified": true,
+    "independentArtifactReviewPassed": true,
+    "independentArtifactReview": {
+      "reviewer": "/root/ui_data_review",
+      "gateRerun": true,
+      "assetsRerun": true,
+      "actualCfDrawRoundtripChecks": 27,
+      "geometryScenarios": 15,
+      "artifactSHA256": "ccbc7fc0296c6197f9d23272d814595674a437dde619fbdfc2feeead15a2fccd"
+    }
+  },
+  "nativeImportEvidence": "/mnt/data/user/agent-state/the-traveler/planner-controller-focus-geometry-20261009-v1/native-import-v1/native-import-evidence.json",
+  "nativeImportedBytecodeGate": "/mnt/data/user/agent-state/the-traveler/planner-controller-focus-geometry-20261009-v1/native-import-v1/imported-bytecode-gate.json",
+  "nativeImportedAssetCheck": "/mnt/data/user/agent-state/the-traveler/planner-controller-focus-geometry-20261009-v1/native-import-v1/imported-assets.json"
+}

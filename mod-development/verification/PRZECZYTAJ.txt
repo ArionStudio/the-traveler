@@ -1,0 +1,36 @@
+Testy offline na Linuksie
+
+python3 mod-development/verification/verify-offline.py
+
+Uruchamia testy automatyzacji, stanów Planera, dziennika, lokalizacji, ręcznego planu i prototypu tras. Wymaga Python 3, Node oraz Paramiko dla klienta automatyzacji. Nie łączy się z Windowsem, nie uruchamia REDkita ani nie podmienia plików gry. Opcje --suite automation, --suite planner i --suite routes wybierają część zestawu. --list pokazuje polecenia bez wykonania.
+
+Każda próba ma limit czasu. Niepowodzenia, brak narzędzia lub pozostawiony proces potomny powodują błąd całego przebiegu. Nowy katalog --output przechowuje report.json i osobny log każdej próby; domyślnie powstaje katalog tymczasowy. Raport zawiera skróty źródeł i odrzuca przebieg, podczas którego źródła się zmieniły. Wynik nie potwierdza renderowania, natywnej maszyny skryptowej ani wdrożenia.
+
+test-route-request-probe.py używa teraz rzeczywistych źródeł z repozytorium. Dodatkowy dowód zachowania wszystkich metod starszej mapy wymaga jawnego --baseline ze ścieżką do prywatnego oryginału; nie jest częścią standardowego wyniku offline.
+
+Starsze eksperymenty i dowody poniżej zachowują swój zakres oraz daty.
+
+Zestaw obejmuje także odczyt ujawnionych celów ze wszystkich aktywowanych misji, kontroler uzgadniania stanu i wspólne scenariusze obu warstw z ręcznym planem. test-journal-pipeline.py wykonuje rzeczywisty kod kolektora WS oraz klas AS3 po translacji składni; podmienione są wyłącznie granice natywnego API. Nie jest to uruchomienie tych języków w silniku gry. Raport linux-journal-integration.json opisuje zakres i pozostałą integrację natywną.
+
+Eksperyment tylko do odczytu lokalnych kopii save SAV3 v66. Nie jest nowym importerem ani działającym modem. Wymaga Python 3, liblz4.so.1 i BeautifulSoup dla parsera pinów oraz prywatnej kopii natywnego zasobu pinów. Nie zawiera zapisów ani źródeł gry.
+
+python3 mod-development/verification/verify-copied-save.py --white-orchard-pins /sciezka/do/kopii/game_hub_pins_prolog_village.w2em /sciezka/do/kopii/save.sav
+
+Domyślnie JSON trafia na stdout. Opcja --output zapisuje nowy raport .json; wybierz katalog poza instalacją i zapisami gry. Narzędzie nie nadpisuje istniejącego raportu. Poprawne parsowanie nie dowodzi prawidłowego znaczenia każdego faktu lub wyboru. Pełne porównanie z grą jest nadal wymagane.
+
+Audyt odwołań katalogu i reguł do prywatnego indeksu dziennika:
+python3 mod-development/verification/audit-planner-data.py --journals /sciezka/do/prywatnego/journals.json
+
+Wynik trafia na stdout. To kontrola struktury, nie potwierdzenie skutków decyzji. Plik native-probes.json opisuje 24 próby techniczne z warunkami sukcesu; żadnej z nich jeszcze nie wykonano w grze.
+
+Izolowane próby G0, 6 października 2026
+
+Faza narzędziowa zakończona. Minimalny skrypt i pełna kopia klasy MapMenu skompilowane. Import pełnego SWF do REDSWF wykonany dwukrotnie, z identycznym SHA256, bez -noasserts oraz -noerrors. Cook, pack i unbundle nowego zasobu przeszły; SHA256 po rozpakowaniu jest zgodne. Pięć atlasów DDS jest identycznych z kontrolą oryginalnej mapy. Metoda próbna jest obecna w natywnym REDSWF. Nie wykonano instalacji ani testów w grze.
+
+Przyczyną wcześniejszej awarii był brak engine/textures/texturegroups.xml w kopii narzędzi. Zniknięcie tylko tego pliku odtworzyło awarię; jego przywrócenie ją usunęło. Zachowaj oficjalny D3D12_0 oraz zasoby silnika w konfiguracji kopii WCC i ustaw TEMP/TMP w folderze weryfikacji.
+
+Powtarzalna ścieżka: import -depot=local -file=<kopia SWF> -out=<bezwzględna ścieżka REDSWF>; cook -platform=pc -file=<ścieżka zasobu depot> -outdir=<folder>; pack -dir=<folder samych cooked zasobów> -outdir=<folder paczki>; unbundle -dir=<folder paczki> -outdir=<folder porównania>. Globalne ścieżki uncookDir i workspaceDir wymagają osobnych tokenów. Raport zawiera dokładne argumenty.
+
+Nie traktuj kodu 0 jako wystarczającego dowodu importu. Swfimport zgłaszał błędy rejestracji nowych zasobów albo nie zapisywał pod istniejącą ścieżką tylko do odczytu. Udana ścieżka używa generic import z bezwzględnym wyjściem.
+
+Logi, skrypty prób i prywatne paczki są w Documents\WitcherPlanner-Verification. Nie kopiuj ich do gry: zawierają izolowany zasób kontrolny z nieużywaną metodą, a nie funkcje planera. Raport: docs/reviews/feasibility-evidence/isolated-redkit-g0-trials.json. Z 24 przypadków dwie części G0 mają wyniki narzędziowe; pozostałe 22 nie były uruchamiane. Całe G0 nadal wymaga testów natywnego działania i ładowania moda.

@@ -1,0 +1,104 @@
+{
+  "EN": {
+    "runSettingquestFocusMode": "Quest focus",
+    "questFocusNearby": "Fit nearby activities",
+    "questFocusTogether": "Keep mission stages together",
+    "questFocusHelp": "Applies when stage order and interruption rules are verified. Manual order is preserved."
+  },
+  "PL": {
+    "runSettingquestFocusMode": "Przebieg zadań",
+    "questFocusNearby": "Uwzględniaj pobliskie aktywności",
+    "questFocusTogether": "Trzymaj etapy zadania razem",
+    "questFocusHelp": "Działa przy potwierdzonej kolejności etapów i zasadach przerywania. Kolejność ręczna pozostaje bez zmian."
+  },
+  "DE": {
+    "runSettingquestFocusMode": "Quest-Fokus",
+    "questFocusNearby": "Nahe Aktivitäten einplanen",
+    "questFocusTogether": "Questschritte zusammenhalten",
+    "questFocusHelp": "Gilt bei bestätigter Schrittfolge und Unterbrechungsregeln. Die manuelle Reihenfolge bleibt erhalten."
+  },
+  "FR": {
+    "runSettingquestFocusMode": "Priorité des quêtes",
+    "questFocusNearby": "Intégrer les activités proches",
+    "questFocusTogether": "Regrouper les étapes de quête",
+    "questFocusHelp": "S’applique lorsque l’ordre des étapes et les règles d’interruption sont vérifiés. L’ordre manuel est conservé."
+  },
+  "IT": {
+    "runSettingquestFocusMode": "Priorità delle missioni",
+    "questFocusNearby": "Includi attività vicine",
+    "questFocusTogether": "Mantieni unite le fasi della missione",
+    "questFocusHelp": "Si applica con ordine delle fasi e regole di interruzione verificati. L’ordine manuale viene mantenuto."
+  },
+  "CZ": {
+    "runSettingquestFocusMode": "Zaměření úkolů",
+    "questFocusNearby": "Zařadit blízké aktivity",
+    "questFocusTogether": "Držet kroky úkolu pohromadě",
+    "questFocusHelp": "Platí při ověřeném pořadí kroků a pravidlech přerušení. Ruční pořadí zůstává zachováno."
+  },
+  "ES": {
+    "runSettingquestFocusMode": "Prioridad de misiones",
+    "questFocusNearby": "Incluir actividades cercanas",
+    "questFocusTogether": "Agrupar etapas de la misión",
+    "questFocusHelp": "Se aplica si el orden de las etapas y las reglas de interrupción están verificados. Se conserva el orden manual."
+  },
+  "ESMX": {
+    "runSettingquestFocusMode": "Prioridad de misiones",
+    "questFocusNearby": "Incluir actividades cercanas",
+    "questFocusTogether": "Agrupar etapas de la misión",
+    "questFocusHelp": "Se aplica si el orden de las etapas y las reglas de interrupción están verificados. Se conserva el orden manual."
+  },
+  "BR": {
+    "runSettingquestFocusMode": "Prioridade das missões",
+    "questFocusNearby": "Incluir atividades próximas",
+    "questFocusTogether": "Manter etapas da missão juntas",
+    "questFocusHelp": "Aplica-se quando a ordem das etapas e as regras de interrupção são verificadas. A ordem manual é preservada."
+  },
+  "RU": {
+    "runSettingquestFocusMode": "Приоритет заданий",
+    "questFocusNearby": "Включать ближайшие занятия",
+    "questFocusTogether": "Объединять этапы задания",
+    "questFocusHelp": "Применяется при проверенном порядке этапов и правилах прерывания. Ручной порядок сохраняется."
+  },
+  "HU": {
+    "runSettingquestFocusMode": "Küldetések kezelése",
+    "questFocusNearby": "Közeli tevékenységek beillesztése",
+    "questFocusTogether": "Küldetéslépések együtt tartása",
+    "questFocusHelp": "Ellenőrzött lépéssorrend és megszakítási szabályok esetén érvényes. A kézi sorrend megmarad."
+  },
+  "TR": {
+    "runSettingquestFocusMode": "Görev odağı",
+    "questFocusNearby": "Yakındaki etkinlikleri ekle",
+    "questFocusTogether": "Görev aşamalarını bir arada tut",
+    "questFocusHelp": "Aşama sırası ve kesinti kuralları doğrulandığında uygulanır. Elle belirlenen sıra korunur."
+  },
+  "JP": {
+    "runSettingquestFocusMode": "クエストの進め方",
+    "questFocusNearby": "近くの活動を組み込む",
+    "questFocusTogether": "クエストの段階をまとめる",
+    "questFocusHelp": "段階の順序と中断の条件が確認できる場合に適用します。手動の順序は維持されます。"
+  },
+  "KR": {
+    "runSettingquestFocusMode": "퀘스트 진행 방식",
+    "questFocusNearby": "주변 활동 포함",
+    "questFocusTogether": "퀘스트 단계 모아서 진행",
+    "questFocusHelp": "단계 순서와 중단 규칙이 확인된 경우 적용됩니다. 수동 순서는 유지됩니다."
+  },
+  "CN": {
+    "runSettingquestFocusMode": "任务侧重点",
+    "questFocusNearby": "穿插附近活动",
+    "questFocusTogether": "连续完成任务阶段",
+    "questFocusHelp": "确认阶段顺序和中断规则后才会应用。保留手动顺序。"
+  },
+  "ZH": {
+    "runSettingquestFocusMode": "任務側重點",
+    "questFocusNearby": "穿插附近活動",
+    "questFocusTogether": "連續完成任務階段",
+    "questFocusHelp": "確認階段順序和中斷規則後才會套用。保留手動順序。"
+  },
+  "AR": {
+    "runSettingquestFocusMode": "تركيز المهام",
+    "questFocusNearby": "إدراج الأنشطة القريبة",
+    "questFocusTogether": "إبقاء مراحل المهمة متتابعة",
+    "questFocusHelp": "يُطبّق عند التحقق من ترتيب المراحل وقواعد المقاطعة. يُحفظ الترتيب اليدوي."
+  }
+}

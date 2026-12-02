@@ -1,0 +1,97 @@
+{
+  "atUtc": "2026-10-06T16:35:48.089765+00:00",
+  "method": "Static read-only inspection of three previously acquired installed-game source copies, hashes checked against acquisition manifest; official REDkit quest-node documentation fetched. No current Windows operation or native execution.",
+  "scope": "Actual decision evidence invalidation and goal-variant replacement; not exhaustive quest fact mapping.",
+  "files": [
+    {
+      "relative": "scripts/game/facts.ws",
+      "length": 2302,
+      "sha256": "5dac2120120657b38e346612d4de48656ba107362c413c8076d3b493bfc85fe9",
+      "recordedOriginalModifiedUtc": "2026-10-05T16:21:49.8163117Z",
+      "verifiedAgainstPriorReadOnlyManifest": true
+    },
+    {
+      "relative": "scripts/game/r4Game.ws",
+      "length": 66319,
+      "sha256": "d800caaf40fff71901f7c056b2fa1397b573710563a27ef766e466d5a2469431",
+      "recordedOriginalModifiedUtc": "2026-10-05T16:22:00.2906152Z",
+      "verifiedAgainstPriorReadOnlyManifest": true
+    },
+    {
+      "relative": "scripts/game/journal.ws",
+      "length": 22526,
+      "sha256": "db0c9586e6ec1d83a4b8bc2652fa66cd17cbb4bb859263a1b89cc11e1034ace1",
+      "recordedOriginalModifiedUtc": "2026-10-05T16:21:59.1766298Z",
+      "verifiedAgainstPriorReadOnlyManifest": true
+    }
+  ],
+  "officialSource": {
+    "url": "https://cdprojektred.atlassian.net/wiki/spaces/W3REDkit/pages/6327742/HOW-TO%2BUse%2Bquest%2Bnodes",
+    "finding": "Official quest-node guidance identifies FactsDB Change as story/player-choice state machinery. It does not certify an exhaustive historical-choice ledger or universal script notification."
+  },
+  "findings": [
+    {
+      "source": "scripts/game/facts.ws",
+      "lines": [
+        14,
+        40
+      ],
+      "observed": "Imported FactsAdd/QuerySum/QuerySumSince/QueryLatestValue/DoesExist/Remove form a distinct FactsDB interface. FactsSet removes then adds; validity duration is part of the interface. No universal FactsDB subscription signature is exposed in this file.",
+      "implication": "Choose per-rule sum/latest/existence semantics and lifetime; no generic zero=opposite-choice assumption. Absence of a signature in this file is not proof engine subscriptions cannot exist elsewhere."
+    },
+    {
+      "source": "scripts/game/facts.ws",
+      "lines": [
+        72,
+        93
+      ],
+      "observed": "GameplayFacts add/set wrappers publish SEC_GameplayFact after calling a separate game store. Removal wrapper has a return before the following notification statement.",
+      "implication": "These wrappers do not prove coverage of native FactsDB mutations, engine quest-node changes or all removals. Do not infer a complete event stream or assert a runtime/compiler defect from this static observation."
+    },
+    {
+      "source": "scripts/game/r4Game.ws",
+      "lines": [
+        1705,
+        1717
+      ],
+      "observed": "Tutorial choice-line callbacks write dialog flags to GameplayFacts and add short-lived indicators with duration 1. Shown callbacks accept integer flags, not a stable per-quest decision/option ID.",
+      "implication": "A tutorial flag or choice-click cue is not independently a stable historical choice identity, official dialogue text localization key or final outcome proof."
+    },
+    {
+      "source": "scripts/game/r4Game.ws",
+      "lines": [
+        1726,
+        1835
+      ],
+      "observed": "GameplayFacts store operations and timed removal manipulate own arrays; query returns 0 when no matching name exists. Timed-removal path shown does not invoke the global GameplayFacts notification wrapper.",
+      "implication": "Generic event subscription and a zero value cannot certify final story choice. Removal/expiry and unknown coverage need separate audited semantics and lifecycle checks."
+    },
+    {
+      "source": "scripts/game/journal.ws",
+      "lines": [
+        211,
+        232
+      ],
+      "observed": "CJournalManager declares read entry-status and tag/string/GUID lookup APIs. This proves source signatures, not stable complete decision mapping, unloaded-save access or runtime readiness.",
+      "implication": "Resolve stable catalogue journal IDs and predicate coverage explicitly; do not confuse tracked quest selection or root completion with every story option."
+    }
+  ],
+  "proposedEngineeringContract": {
+    "typedEvidence": "Every decision rule declares audited source kind, stable IDs, query operator/value predicate, context and lifetime, completeness/absence semantics, supported build and refresh triggers. Source error/unknown remain distinct from false.",
+    "events": "Native notifications mark relevant observations dirty. Re-read audited authoritative predicates after coherent quest/dialogue state settles before changing branch/goal plans. Verify source-specific event coverage; bounded fallback sampling may refresh only needed rules, never every actor/world graph each frame.",
+    "latency": "Deadline warnings require separate validated timely triggers. Periodic sampling alone cannot promise catching a fast transient before a lockout. Unproved trigger coverage is a G1 blocker, not assumed success.",
+    "versions": "Attach load generation and observed/rule revisions. Reject old callbacks and solver commits after quickload or actual/player-plan changes.",
+    "ownership": "Mod reads story evidence, never calls story fact mutation functions to drive outcomes or repair missing history. Automatically adapting a goal modifies planner future plans only.",
+    "history": "Persistent evidence and audited outcome descriptions recover known past choices where possible. Temporary tutorial flags cannot reconstruct every existing save. Unknown evidence is never turned into completion, failure or actual branch divergence."
+  },
+  "futureNativeProbe": "G1-shared-evidence and G2-run-goals; 24 native probes all remain not-run.",
+  "nativeRuntimeTested": false,
+  "currentWindowsFilesChanged": false,
+  "productionAppChanged": false,
+  "remainingUnknowns": [
+    "Universal/source-specific event coverage and safe dialogue/quest settling callbacks on 5.00c.",
+    "Complete decision and cutoff source mapping, absence semantics and retention.",
+    "Unloaded old-save extraction and stable immutable snapshot linkage.",
+    "Observation latency/performance and automatic replacement in real runtime."
+  ]
+}

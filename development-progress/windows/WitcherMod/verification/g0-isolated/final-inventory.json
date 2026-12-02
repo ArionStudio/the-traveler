@@ -1,0 +1,1747 @@
+{
+    "AtUtc":  "2026-10-06T20:08:21.0294081Z",
+    "ProtectedFileCount":  39,
+    "Protected":  [
+                      {
+                          "Path":  "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3 REDkit\\bin\\x64_RedKit\\wcc_lite.exe",
+                          "Length":  150681040,
+                          "SHA256":  "37ac28519adc8bc234653fcf973ba76935096aea50003b0f3a03af4007788f7d",
+                          "HashUnchanged":  true,
+                          "LengthUnchanged":  true,
+                          "ModifiedUnchanged":  true
+                      },
+                      {
+                          "Path":  "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3 REDkit\\bin\\tools\\GFx4\\gfxexport_mult4fix.exe",
+                          "Length":  4830672,
+                          "SHA256":  "cebc71abb0700e0b80fe73cdf2779347998325e3d50263dca34e8aff33f910eb",
+                          "HashUnchanged":  true,
+                          "LengthUnchanged":  true,
+                          "ModifiedUnchanged":  true
+                      },
+                      {
+                          "Path":  "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3 REDkit\\r4data\\gameplay\\gui_new\\swf\\worldmap\\panel_worldmap.swf",
+                          "Length":  5143381,
+                          "SHA256":  "6cc55900503afa12c09b06f3c99f3146929f32ba9f229d3c2379b5617948c6c4",
+                          "HashUnchanged":  true,
+                          "LengthUnchanged":  true,
+                          "ModifiedUnchanged":  true
+                      },
+                      {
+                          "Path":  "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3 REDkit\\r4data\\gameplay\\gui_new\\swf\\worldmap\\panel_worldmap.redswf",
+                          "Length":  8941898,
+                          "SHA256":  "f7f3ab0934e01298e2ef1e50d41977e18395517cf5e6427e6a772c53337dd5fe",
+                          "HashUnchanged":  true,
+                          "LengthUnchanged":  true,
+                          "ModifiedUnchanged":  true
+                      },
+                      {
+                          "Path":  "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3 REDkit\\r4data\\scripts\\game\\gui\\menus\\mapMenu.ws",
+                          "Length":  66681,
+                          "SHA256":  "5da801b6ddeee1b2f5825098fac5ca2ee6801d0da005e042da8bc6c57f48a678",
+                          "HashUnchanged":  true,
+                          "LengthUnchanged":  true,
+                          "ModifiedUnchanged":  true
+                      },
+                      {
+                          "Path":  "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3\\bin\\x64_dx12\\witcher3.exe",
+                          "Length":  90674640,
+                          "SHA256":  "9406eccc12b68e08920931442ef6a57340e910d3e01f2082e88232487433fe51",
+                          "HashUnchanged":  true,
+                          "LengthUnchanged":  true,
+                          "ModifiedUnchanged":  true
+                      },
+                      {
+                          "Path":  "C:\\Program Files (x86)\\Steam\\steamapps\\appmanifest_292030.acf",
+                          "Length":  3807,
+                          "SHA256":  "ebe34ec90a9194ade8b0bcc62e6e0fc6fd642922c1db5a2b5d30ddb51b6b478f",
+                          "HashUnchanged":  true,
+                          "LengthUnchanged":  true,
+                          "ModifiedUnchanged":  true
+                      },
+                      {
+                          "Path":  "C:\\Program Files (x86)\\Steam\\steamapps\\appmanifest_2684660.acf",
+                          "Length":  977,
+                          "SHA256":  "89a78bfa047e777574ff1c0d90b860599fc5d6ab89e8d8587080144fa72ff4ed",
+                          "HashUnchanged":  true,
+                          "LengthUnchanged":  true,
+                          "ModifiedUnchanged":  true
+                      },
+                      {
+                          "Path":  "C:\\Users\\user\\Documents\\The Witcher 3\\customUserData.json",
+                          "Length":  99,
+                          "SHA256":  "18a5e2ede2233eb990549986bab8cba56a3ad4c047f9088f131f405a92be5339",
+                          "HashUnchanged":  true,
+                          "LengthUnchanged":  true,
+                          "ModifiedUnchanged":  true
+                      },
+                      {
+                          "Path":  "C:\\Users\\user\\Documents\\The Witcher 3\\dx12user.settings",
+                          "Length":  7209,
+                          "SHA256":  "a41d9e10e7104b9940d791334f8cf822946e0a0b6669442049614de66aa2687f",
+                          "HashUnchanged":  true,
+                          "LengthUnchanged":  true,
+                          "ModifiedUnchanged":  true
+                      },
+                      {
+                          "Path":  "C:\\Users\\user\\Documents\\The Witcher 3\\dx12user.settings.bak",
+                          "Length":  7209,
+                          "SHA256":  "a41d9e10e7104b9940d791334f8cf822946e0a0b6669442049614de66aa2687f",
+                          "HashUnchanged":  true,
+                          "LengthUnchanged":  true,
+                          "ModifiedUnchanged":  true
+                      },
+                      {
+                          "Path":  "C:\\Users\\user\\Documents\\The Witcher 3\\input.settings",
+                          "Length":  110989,
+                          "SHA256":  "42f6bbd1691ffaf1e636bd65c0788f48c99eb2eed3a4fc2c9ac9ad48b518eb11",
+                          "HashUnchanged":  true,
+                          "LengthUnchanged":  true,
+                          "ModifiedUnchanged":  true
+                      },
+                      {
+                          "Path":  "C:\\Users\\user\\Documents\\The Witcher 3\\profile.settings",
+                          "Length":  103,
+                          "SHA256":  "7d038f716036a135482ca5a15f6279119c44fdc073eb319457b840248773e15d",
+                          "HashUnchanged":  true,
+                          "LengthUnchanged":  true,
+                          "ModifiedUnchanged":  true
+                      },
+                      {
+                          "Path":  "C:\\Users\\user\\Documents\\The Witcher 3\\profile.settings.bak",
+                          "Length":  103,
+                          "SHA256":  "7d038f716036a135482ca5a15f6279119c44fdc073eb319457b840248773e15d",
+                          "HashUnchanged":  true,
+                          "LengthUnchanged":  true,
+                          "ModifiedUnchanged":  true
+                      },
+                      {
+                          "Path":  "C:\\Users\\user\\Documents\\The Witcher 3\\steam_autocloud.vdf",
+                          "Length":  52,
+                          "SHA256":  "f054970e048c2c3cdce0d06ef32b8f2f67b731a7fc1586fccde9df3205d4152e",
+                          "HashUnchanged":  true,
+                          "LengthUnchanged":  true,
+                          "ModifiedUnchanged":  true
+                      },
+                      {
+                          "Path":  "C:\\Users\\user\\Documents\\The Witcher 3\\user.settings",
+                          "Length":  4084,
+                          "SHA256":  "9ef00cd76a6fb75648cea76d53d1803815d48bc8255168888a92ef0a5a531cd1",
+                          "HashUnchanged":  true,
+                          "LengthUnchanged":  true,
+                          "ModifiedUnchanged":  true
+                      },
+                      {
+                          "Path":  "C:\\Users\\user\\Documents\\The Witcher 3\\gamesaves\\AutoSave_10034b_7ea49400_1551c4b.sav",
+                          "Length":  1149630,
+                          "SHA256":  "2be6c2c388aa212ab54edf0b257b16e6def94a8e37b9c0f159a0f8aa847b248f",
+                          "HashUnchanged":  true,
+                          "LengthUnchanged":  true,
+                          "ModifiedUnchanged":  true
+                      },
+                      {
+                          "Path":  "C:\\Users\\user\\Documents\\The Witcher 3\\gamesaves\\AutoSave_108d8d_7ea49400_14aee0b.sav",
+                          "Length":  1146429,
+                          "SHA256":  "3dde55e0f28c952058041b8059c9684efb1ee47a2a35204b0f16cbf337b79a42",
+                          "HashUnchanged":  true,
+                          "LengthUnchanged":  true,
+                          "ModifiedUnchanged":  true
+                      },
+                      {
+                          "Path":  "C:\\Users\\user\\Documents\\The Witcher 3\\gamesaves\\AutoSave_108d8d_7ea49400_1501846.sav",
+                          "Length":  1147804,
+                          "SHA256":  "05c3b454e59ebdef471842b39bd778bdb3ff3a49d5915920ff3f14ea3c383012",
+                          "HashUnchanged":  true,
+                          "LengthUnchanged":  true,
+                          "ModifiedUnchanged":  true
+                      },
+                      {
+                          "Path":  "C:\\Users\\user\\Documents\\The Witcher 3\\gamesaves\\CheckPoint_fa7a8_7ea49400_ebe1a3.sav",
+                          "Length":  1092696,
+                          "SHA256":  "670a0a053a9ec157a3b00089a545e5ee7474f93990a2e77a08bbcdb5a2a6e6f2",
+                          "HashUnchanged":  true,
+                          "LengthUnchanged":  true,
+                          "ModifiedUnchanged":  true
+                      },
+                      {
+                          "Path":  "C:\\Users\\user\\Documents\\The Witcher 3\\gamesaves\\CheckPoint_fa7a8_7ea49400_ed1819.sav",
+                          "Length":  1092647,
+                          "SHA256":  "9dbf97d7050715bafd2c9da122b982f457362a6049fa035c10f470d5449b691c",
+                          "HashUnchanged":  true,
+                          "LengthUnchanged":  true,
+                          "ModifiedUnchanged":  true
+                      },
+                      {
+                          "Path":  "C:\\Users\\user\\Documents\\The Witcher 3\\gamesaves\\CheckPoint_fa7a8_7ea49400_f03b9e.sav",
+                          "Length":  1098319,
+                          "SHA256":  "122ae9f0fe671d3277d07c4367bd3a164fd1252c584329ad8bb8704dcfb8ba92",
+                          "HashUnchanged":  true,
+                          "LengthUnchanged":  true,
+                          "ModifiedUnchanged":  true
+                      },
+                      {
+                          "Path":  "C:\\Users\\user\\Documents\\The Witcher 3\\gamesaves\\ManualSave_10034b_7ea49400_15683dd.sav",
+                          "Length":  1146854,
+                          "SHA256":  "ca4224a3be7703f13fc735e8dbacafc348cdc442f477cc1fa1fe8eccc932ffb9",
+                          "HashUnchanged":  true,
+                          "LengthUnchanged":  true,
+                          "ModifiedUnchanged":  true
+                      },
+                      {
+                          "Path":  "C:\\Users\\user\\Documents\\The Witcher 3\\gamesaves\\ManualSave_1004de_7e41a400_54da8dd.sav",
+                          "Length":  991158,
+                          "SHA256":  "00bbeaefc695c94d565d80647edf380147d5cdd254c651182a73d5d7a16821e5",
+                          "HashUnchanged":  true,
+                          "LengthUnchanged":  true,
+                          "ModifiedUnchanged":  true
+                      },
+                      {
+                          "Path":  "C:\\Users\\user\\Documents\\The Witcher 3\\gamesaves\\ManualSave_100b2c_7e616400_50c1426.sav",
+                          "Length":  2479245,
+                          "SHA256":  "8ffefcb2f553520100e684d0e75b966721f8edb45b1e64967f3b10c8091d4247",
+                          "HashUnchanged":  true,
+                          "LengthUnchanged":  true,
+                          "ModifiedUnchanged":  true
+                      },
+                      {
+                          "Path":  "C:\\Users\\user\\Documents\\The Witcher 3\\gamesaves\\ManualSave_103e40_7ea48c00_112a8fd.sav",
+                          "Length":  267970,
+                          "SHA256":  "5c0e7462a7838fd5f9f68699d3b4c58dfd603eb597c22bf05d2edb028c794922",
+                          "HashUnchanged":  true,
+                          "LengthUnchanged":  true,
+                          "ModifiedUnchanged":  true
+                      },
+                      {
+                          "Path":  "C:\\Users\\user\\Documents\\The Witcher 3\\gamesaves\\ManualSave_12a616_7ea49000_2061f3.sav",
+                          "Length":  1004324,
+                          "SHA256":  "3a4d1a38c2e796311bd4a6d8109c6f8f898cf5369d7eda82db6956271e4b64ab",
+                          "HashUnchanged":  true,
+                          "LengthUnchanged":  true,
+                          "ModifiedUnchanged":  true
+                      },
+                      {
+                          "Path":  "C:\\Users\\user\\Documents\\The Witcher 3\\gamesaves\\ManualSave_4dcec_7e60b000_e0a170.sav",
+                          "Length":  1182198,
+                          "SHA256":  "0b04f8240e113953fd8e20eabb5f607a96628d8ce0cce56c35183d005a5f944e",
+                          "HashUnchanged":  true,
+                          "LengthUnchanged":  true,
+                          "ModifiedUnchanged":  true
+                      },
+                      {
+                          "Path":  "C:\\Users\\user\\Documents\\The Witcher 3\\gamesaves\\ManualSave_4dcef_7e62ec00_4d004d0.sav",
+                          "Length":  2501109,
+                          "SHA256":  "8ccf0881502d80bacdc8b1204e6b554a14337d6e37ab8a2ae637a73c17808836",
+                          "HashUnchanged":  true,
+                          "LengthUnchanged":  true,
+                          "ModifiedUnchanged":  true
+                      },
+                      {
+                          "Path":  "C:\\Users\\user\\Documents\\The Witcher 3\\gamesaves\\ManualSave_52585_7e427400_20847b.sav",
+                          "Length":  1001562,
+                          "SHA256":  "91cf8938688791b53db6b558b299f823ba0a14c4abc6b4c77c5c9e464c99291f",
+                          "HashUnchanged":  true,
+                          "LengthUnchanged":  true,
+                          "ModifiedUnchanged":  true
+                      },
+                      {
+                          "Path":  "C:\\Users\\user\\Documents\\The Witcher 3\\gamesaves\\ManualSave_5258a_7e60c800_575463a.sav",
+                          "Length":  1379572,
+                          "SHA256":  "2a3ee5c75b538dece828a5737155c622b8224352585e1826f54270023eb389fb",
+                          "HashUnchanged":  true,
+                          "LengthUnchanged":  true,
+                          "ModifiedUnchanged":  true
+                      },
+                      {
+                          "Path":  "C:\\Users\\user\\Documents\\The Witcher 3\\gamesaves\\ManualSave_53db8_7ea48800_5f44ec7.sav",
+                          "Length":  161316,
+                          "SHA256":  "227a34506f2378e00cc7d49e0542c3f4ad4f9208505f74dd2803f3e97c44949b",
+                          "HashUnchanged":  true,
+                          "LengthUnchanged":  true,
+                          "ModifiedUnchanged":  true
+                      },
+                      {
+                          "Path":  "C:\\Users\\user\\Documents\\The Witcher 3\\gamesaves\\ManualSave_53db9_7e60a000_3cfd15f.sav",
+                          "Length":  250354,
+                          "SHA256":  "31f1e4f70902e5d83bc256d3a5a2be896461ec1eea2546bab28a809d2cdbb913",
+                          "HashUnchanged":  true,
+                          "LengthUnchanged":  true,
+                          "ModifiedUnchanged":  true
+                      },
+                      {
+                          "Path":  "C:\\Users\\user\\Documents\\The Witcher 3\\gamesaves\\ManualSave_55607_7ea49000_4a6621c.sav",
+                          "Length":  1028547,
+                          "SHA256":  "8edca93a072bf01bcbc1b5c1a3d68ea381db040dd989b4f1ceba03ef97761428",
+                          "HashUnchanged":  true,
+                          "LengthUnchanged":  true,
+                          "ModifiedUnchanged":  true
+                      },
+                      {
+                          "Path":  "C:\\Users\\user\\Documents\\The Witcher 3\\gamesaves\\ManualSave_75855_7e611400_4e112ed.sav",
+                          "Length":  2307821,
+                          "SHA256":  "f8061138a5da719ba8c056e10e36ab2d766f0ca823dfd1c47389b5820d915925",
+                          "HashUnchanged":  true,
+                          "LengthUnchanged":  true,
+                          "ModifiedUnchanged":  true
+                      },
+                      {
+                          "Path":  "C:\\Users\\user\\Documents\\The Witcher 3\\gamesaves\\ManualSave_835a6_7e616400_5463581.sav",
+                          "Length":  2498914,
+                          "SHA256":  "dfe2a4dab6215f8be076877b4caf6037a91e6544972c25d81067649a271050d0",
+                          "HashUnchanged":  true,
+                          "LengthUnchanged":  true,
+                          "ModifiedUnchanged":  true
+                      },
+                      {
+                          "Path":  "C:\\Users\\user\\Documents\\The Witcher 3\\gamesaves\\ManualSave_8559a_7e357400_3afd664.sav",
+                          "Length":  228346,
+                          "SHA256":  "07dc4c823c6284a6c4d555a9ead06bc4968c5b26a80c0943444bb06b07146796",
+                          "HashUnchanged":  true,
+                          "LengthUnchanged":  true,
+                          "ModifiedUnchanged":  true
+                      },
+                      {
+                          "Path":  "C:\\Users\\user\\Documents\\The Witcher 3\\gamesaves\\ManualSave_ffff8_7e60d400_380eb24.sav",
+                          "Length":  2156463,
+                          "SHA256":  "a1903a0704b87332c9e0e516be478e095684d78eca671b94f174744061b64244",
+                          "HashUnchanged":  true,
+                          "LengthUnchanged":  true,
+                          "ModifiedUnchanged":  true
+                      },
+                      {
+                          "Path":  "C:\\Users\\user\\Documents\\The Witcher 3\\gamesaves\\QuickSave_10034b_7ea49400_1564ee1.sav",
+                          "Length":  1148000,
+                          "SHA256":  "18e88a1cb5566f4559d367b8ed88b3e7691f077da8133d5931f65b8b9f4fa61c",
+                          "HashUnchanged":  true,
+                          "LengthUnchanged":  true,
+                          "ModifiedUnchanged":  true
+                      }
+                  ],
+    "Receipts":  [
+                     {
+                         "Name":  "compiler-help-batch-flags",
+                         "ProcessId":  29408,
+                         "Executable":  "C:\\Users\\user\\Documents\\WitcherPlanner-Verification\\20261006-g0-isolated\\toolkit\\bin\\x64_RedKit\\wcc_lite.exe",
+                         "Arguments":  "compilescripts -help -agreetoterms -noasserts -noerrors -noninteractivecrash -uncookDir C:\\Users\\user\\Documents\\WitcherPlanner-Verification\\20261006-g0-isolated/depot/ -workspaceDir C:\\Users\\user\\Documents\\WitcherPlanner-Verification\\20261006-g0-isolated/workspace/",
+                         "StartedUtc":  "2026-10-06T19:18:40.6042191Z",
+                         "EndedUtc":  "2026-10-06T19:19:40.7025546Z",
+                         "Status":  "timeout-owned-process-stopped",
+                         "ExitCode":  -1,
+                         "GameLaunchRequested":  false
+                     },
+                     {
+                         "Name":  "compiler-help-complete-bootstrap",
+                         "ProcessId":  25776,
+                         "Executable":  "C:\\Users\\user\\Documents\\WitcherPlanner-Verification\\20261006-g0-isolated\\toolkit\\bin\\x64_RedKit\\wcc_lite.exe",
+                         "Arguments":  "compilescripts -help -agreetoterms -noasserts -noerrors -noninteractivecrash -uncookDir C:\\Users\\user\\Documents\\WitcherPlanner-Verification\\20261006-g0-isolated/depot/ -workspaceDir C:\\Users\\user\\Documents\\WitcherPlanner-Verification\\20261006-g0-isolated/workspace/",
+                         "StartedUtc":  "2026-10-06T19:21:35.5310848Z",
+                         "EndedUtc":  "2026-10-06T19:22:01.1209478Z",
+                         "Status":  "exited",
+                         "ExitCode":  0,
+                         "GameLaunchRequested":  false
+                     },
+                     {
+                         "Name":  "compiler-help-configured",
+                         "ProcessId":  15988,
+                         "Executable":  "C:\\Users\\user\\Documents\\WitcherPlanner-Verification\\20261006-g0-isolated\\toolkit\\bin\\x64_RedKit\\wcc_lite.exe",
+                         "Arguments":  "compilescripts -help -agreetoterms -noassert -noninteractivecrash",
+                         "StartedUtc":  "2026-10-06T19:15:30.5351180Z",
+                         "EndedUtc":  "2026-10-06T19:16:30.5854596Z",
+                         "Status":  "timeout-owned-process-stopped",
+                         "ExitCode":  -1,
+                         "GameLaunchRequested":  false
+                     },
+                     {
+                         "Name":  "compiler-help-isolated-profile",
+                         "ProcessId":  29160,
+                         "Executable":  "C:\\Users\\user\\Documents\\WitcherPlanner-Verification\\20261006-g0-isolated\\toolkit\\bin\\x64_RedKit\\wcc_lite.exe",
+                         "Arguments":  "compilescripts -help -agreetoterms -silent -noassert -noninteractivecrash",
+                         "StartedUtc":  "2026-10-06T19:16:43.6964589Z",
+                         "EndedUtc":  "2026-10-06T19:17:43.7929336Z",
+                         "Status":  "timeout-owned-process-stopped",
+                         "ExitCode":  -1,
+                         "GameLaunchRequested":  false
+                     },
+                     {
+                         "Name":  "compiler-help-noninteractive",
+                         "ProcessId":  9896,
+                         "Executable":  "C:\\Users\\user\\Documents\\WitcherPlanner-Verification\\20261006-g0-isolated\\toolkit\\bin\\x64_RedKit\\wcc_lite.exe",
+                         "Arguments":  "compilescripts -help -agreetoterms -noassert -noninteractivecrash",
+                         "StartedUtc":  "2026-10-06T19:15:04.1266755Z",
+                         "EndedUtc":  "2026-10-06T19:15:04.3068963Z",
+                         "Status":  "exited",
+                         "ExitCode":  3,
+                         "GameLaunchRequested":  false
+                     },
+                     {
+                         "Name":  "compiler-help",
+                         "ProcessId":  26848,
+                         "Executable":  "C:\\Users\\user\\Documents\\WitcherPlanner-Verification\\20261006-g0-isolated\\toolkit\\bin\\x64_RedKit\\wcc_lite.exe",
+                         "Arguments":  "compilescripts -help",
+                         "StartedUtc":  "2026-10-06T19:13:05.2080155Z",
+                         "Status":  "running",
+                         "ExitCode":  null,
+                         "GameLaunchRequested":  false
+                     },
+                     {
+                         "Name":  "compiler-help-virtual-depot",
+                         "ProcessId":  29744,
+                         "Executable":  "C:\\Users\\user\\Documents\\WitcherPlanner-Verification\\20261006-g0-isolated\\toolkit\\bin\\x64_RedKit\\wcc_lite.exe",
+                         "Arguments":  "compilescripts -help -agreetoterms -silent -noassert -noninteractivecrash -uncookDir=C:\\Users\\user\\Documents\\WitcherPlanner-Verification\\20261006-g0-isolated/depot/ -workspaceDir=C:\\Users\\user\\Documents\\WitcherPlanner-Verification\\20261006-g0-isolated/workspace/",
+                         "StartedUtc":  "2026-10-06T19:17:25.0135527Z",
+                         "EndedUtc":  "2026-10-06T19:18:25.1165422Z",
+                         "Status":  "timeout-owned-process-stopped",
+                         "ExitCode":  -1,
+                         "GameLaunchRequested":  false
+                     },
+                     {
+                         "Name":  "compiler-help-with-caches",
+                         "ProcessId":  28892,
+                         "Executable":  "C:\\Users\\user\\Documents\\WitcherPlanner-Verification\\20261006-g0-isolated\\toolkit\\bin\\x64_RedKit\\wcc_lite.exe",
+                         "Arguments":  "compilescripts -help -agreetoterms -noasserts -noerrors -noninteractivecrash -uncookDir C:\\Users\\user\\Documents\\WitcherPlanner-Verification\\20261006-g0-isolated/depot/ -workspaceDir C:\\Users\\user\\Documents\\WitcherPlanner-Verification\\20261006-g0-isolated/workspace/",
+                         "StartedUtc":  "2026-10-06T19:19:44.0994053Z",
+                         "EndedUtc":  "2026-10-06T19:20:09.5724358Z",
+                         "Status":  "exited",
+                         "ExitCode":  -1073741819,
+                         "GameLaunchRequested":  false
+                     },
+                     {
+                         "Name":  "compiler-help-with-definitions",
+                         "ProcessId":  28612,
+                         "Executable":  "C:\\Users\\user\\Documents\\WitcherPlanner-Verification\\20261006-g0-isolated\\toolkit\\bin\\x64_RedKit\\wcc_lite.exe",
+                         "Arguments":  "compilescripts -help -agreetoterms -noasserts -noerrors -noninteractivecrash -uncookDir C:\\Users\\user\\Documents\\WitcherPlanner-Verification\\20261006-g0-isolated/depot/ -workspaceDir C:\\Users\\user\\Documents\\WitcherPlanner-Verification\\20261006-g0-isolated/workspace/",
+                         "StartedUtc":  "2026-10-06T19:20:54.3640362Z",
+                         "EndedUtc":  "2026-10-06T19:21:08.8031380Z",
+                         "Status":  "exited",
+                         "ExitCode":  -1073741819,
+                         "GameLaunchRequested":  false
+                     },
+                     {
+                         "Name":  "compiler-help-with-depot",
+                         "ProcessId":  26652,
+                         "Executable":  "C:\\Users\\user\\Documents\\WitcherPlanner-Verification\\20261006-g0-isolated\\toolkit\\bin\\x64_RedKit\\wcc_lite.exe",
+                         "Arguments":  "compilescripts -help",
+                         "StartedUtc":  "2026-10-06T19:14:01.8249564Z",
+                         "EndedUtc":  "2026-10-06T19:15:01.9178422Z",
+                         "Status":  "timeout-owned-process-stopped",
+                         "ExitCode":  -1,
+                         "GameLaunchRequested":  false
+                     },
+                     {
+                         "Name":  "cook-modified-map-strict",
+                         "ProcessId":  26976,
+                         "Executable":  "C:\\Users\\user\\Documents\\WitcherPlanner-Verification\\20261006-g0-isolated\\toolkit\\bin\\x64_RedKit\\wcc_lite.exe",
+                         "Arguments":  "cook -platform=pc -file=verification/modified_map/panel_worldmap.redswf -outdir=C:\\Users\\user\\Documents\\WitcherPlanner-Verification\\20261006-g0-isolated/outputs/cook-modified-map/ -agreetoterms -noninteractivecrash -uncookDir C:\\Users\\user\\Documents\\WitcherPlanner-Verification\\20261006-g0-isolated/depot/ -workspaceDir C:\\Users\\user\\Documents\\WitcherPlanner-Verification\\20261006-g0-isolated/workspace/",
+                         "StartedUtc":  "2026-10-06T20:06:18.4642429Z",
+                         "EndedUtc":  "2026-10-06T20:06:28.9834737Z",
+                         "Status":  "exited",
+                         "ExitCode":  0,
+                         "GameLaunchRequested":  false
+                     },
+                     {
+                         "Name":  "cook-original-redswf-control",
+                         "ProcessId":  24396,
+                         "Executable":  "C:\\Users\\user\\Documents\\WitcherPlanner-Verification\\20261006-g0-isolated\\toolkit\\bin\\x64_RedKit\\wcc_lite.exe",
+                         "Arguments":  "cook -platform=pc -file=gameplay/gui_new/swf/worldmap/panel_worldmap.redswf -outdir=C:\\Users\\user\\Documents\\WitcherPlanner-Verification\\20261006-g0-isolated/outputs/cook-original/ -agreetoterms -noasserts -noerrors -noninteractivecrash -uncookDir C:\\Users\\user\\Documents\\WitcherPlanner-Verification\\20261006-g0-isolated/depot/ -workspaceDir C:\\Users\\user\\Documents\\WitcherPlanner-Verification\\20261006-g0-isolated/workspace/",
+                         "StartedUtc":  "2026-10-06T19:51:36.2223549Z",
+                         "EndedUtc":  "2026-10-06T19:51:46.7231083Z",
+                         "Status":  "exited",
+                         "ExitCode":  0,
+                         "GameLaunchRequested":  false
+                     },
+                     {
+                         "Name":  "cook-original-redswf-strict",
+                         "ProcessId":  1920,
+                         "Executable":  "C:\\Users\\user\\Documents\\WitcherPlanner-Verification\\20261006-g0-isolated\\toolkit\\bin\\x64_RedKit\\wcc_lite.exe",
+                         "Arguments":  "cook -platform=pc -file=gameplay/gui_new/swf/worldmap/panel_worldmap.redswf -outdir=C:\\Users\\user\\Documents\\WitcherPlanner-Verification\\20261006-g0-isolated/outputs/cook-original-strict/ -agreetoterms -noasserts -noninteractivecrash -uncookDir C:\\Users\\user\\Documents\\WitcherPlanner-Verification\\20261006-g0-isolated/depot/ -workspaceDir C:\\Users\\user\\Documents\\WitcherPlanner-Verification\\20261006-g0-isolated/workspace/",
+                         "StartedUtc":  "2026-10-06T19:52:04.1530682Z",
+                         "EndedUtc":  "2026-10-06T19:52:14.6908487Z",
+                         "Status":  "exited",
+                         "ExitCode":  0,
+                         "GameLaunchRequested":  false
+                     },
+                     {
+                         "Name":  "cook-vector-imported-strict",
+                         "ProcessId":  26724,
+                         "Executable":  "C:\\Users\\user\\Documents\\WitcherPlanner-Verification\\20261006-g0-isolated\\toolkit\\bin\\x64_RedKit\\wcc_lite.exe",
+                         "Arguments":  "cook -platform=pc -file=verification/vector_control/blackscreen.redswf -outdir=C:\\Users\\user\\Documents\\WitcherPlanner-Verification\\20261006-g0-isolated/outputs/cook-vector-strict/ -agreetoterms -noasserts -noninteractivecrash -uncookDir C:\\Users\\user\\Documents\\WitcherPlanner-Verification\\20261006-g0-isolated/depot/ -workspaceDir C:\\Users\\user\\Documents\\WitcherPlanner-Verification\\20261006-g0-isolated/workspace/",
+                         "StartedUtc":  "2026-10-06T19:53:50.1547052Z",
+                         "EndedUtc":  "2026-10-06T19:54:00.6962266Z",
+                         "Status":  "exited",
+                         "ExitCode":  0,
+                         "GameLaunchRequested":  false
+                     },
+                     {
+                         "Name":  "dds-atlas-generic-import",
+                         "ProcessId":  5652,
+                         "Executable":  "C:\\Users\\user\\Documents\\WitcherPlanner-Verification\\20261006-g0-isolated\\toolkit\\bin\\x64_RedKit\\wcc_lite.exe",
+                         "Arguments":  "import -depot=local -file=C:\\Users\\user\\Documents\\WitcherPlanner-Verification\\20261006-g0-isolated/fixtures/problem-atlas.dds -out=verification/atlas-original.xbm -agreetoterms -noasserts -noerrors -noninteractivecrash -uncookDir C:\\Users\\user\\Documents\\WitcherPlanner-Verification\\20261006-g0-isolated/depot/ -workspaceDir C:\\Users\\user\\Documents\\WitcherPlanner-Verification\\20261006-g0-isolated/workspace/",
+                         "StartedUtc":  "2026-10-06T19:44:57.9235020Z",
+                         "EndedUtc":  "2026-10-06T19:45:08.3724929Z",
+                         "Status":  "exited",
+                         "ExitCode":  1,
+                         "GameLaunchRequested":  false
+                     },
+                     {
+                         "Name":  "dds-atlas-import-with-d3d12-sdk",
+                         "ProcessId":  26352,
+                         "Executable":  "C:\\Users\\user\\Documents\\WitcherPlanner-Verification\\20261006-g0-isolated\\toolkit\\bin\\x64_RedKit\\wcc_lite.exe",
+                         "Arguments":  "import -depot=local -file=C:\\Users\\user\\Documents\\WitcherPlanner-Verification\\20261006-g0-isolated/fixtures/problem-atlas.dds -out=verification/atlas-original.xbm -agreetoterms -noasserts -noerrors -noninteractivecrash -uncookDir C:\\Users\\user\\Documents\\WitcherPlanner-Verification\\20261006-g0-isolated/depot/ -workspaceDir C:\\Users\\user\\Documents\\WitcherPlanner-Verification\\20261006-g0-isolated/workspace/",
+                         "StartedUtc":  "2026-10-06T19:48:12.1443316Z",
+                         "EndedUtc":  "2026-10-06T19:49:12.4305571Z",
+                         "Status":  "timeout-owned-process-stopped",
+                         "ExitCode":  -1,
+                         "GameLaunchRequested":  false
+                     },
+                     {
+                         "Name":  "gfxexport-full-mapmenu-tga",
+                         "ProcessId":  25688,
+                         "Executable":  "C:\\Users\\user\\Documents\\WitcherPlanner-Verification\\20261006-g0-isolated\\toolkit\\bin\\tools\\GFx4\\gfxexport_mult4fix.exe",
+                         "Arguments":  "-i TGA -ndp -d C:\\Users\\user\\Documents\\WitcherPlanner-Verification\\20261006-g0-isolated/outputs/gfx-full-mapmenu -o C:\\Users\\user\\Documents\\WitcherPlanner-Verification\\20261006-g0-isolated/outputs/gfx-full-mapmenu C:\\Users\\user\\Documents\\WitcherPlanner-Verification\\20261006-g0-isolated/fixtures/panel_worldmap-mapmenu-probe.swf",
+                         "StartedUtc":  "2026-10-06T19:52:51.0661515Z",
+                         "EndedUtc":  "2026-10-06T19:52:51.5554621Z",
+                         "Status":  "exited",
+                         "ExitCode":  0,
+                         "GameLaunchRequested":  false
+                     },
+                     {
+                         "Name":  "gfxexport-help",
+                         "ProcessId":  9268,
+                         "Executable":  "C:\\Users\\user\\Documents\\WitcherPlanner-Verification\\20261006-g0-isolated\\toolkit\\bin\\tools\\GFx4\\gfxexport_mult4fix.exe",
+                         "Arguments":  "-help",
+                         "StartedUtc":  "2026-10-06T19:30:54.7887150Z",
+                         "EndedUtc":  "2026-10-06T19:30:54.8429342Z",
+                         "Status":  "exited",
+                         "ExitCode":  -1,
+                         "GameLaunchRequested":  false
+                     },
+                     {
+                         "Name":  "gfxexport-pin-probe-tga",
+                         "ProcessId":  27708,
+                         "Executable":  "C:\\Users\\user\\Documents\\WitcherPlanner-Verification\\20261006-g0-isolated\\toolkit\\bin\\tools\\GFx4\\gfxexport_mult4fix.exe",
+                         "Arguments":  "-i TGA -ndp -d \"C:\\Users\\user\\Documents\\WitcherPlanner-Verification\\20261006-g0-isolated\\outputs\\gfx-direct\" -o \"C:\\Users\\user\\Documents\\WitcherPlanner-Verification\\20261006-g0-isolated\\outputs\\gfx-direct\" \"C:\\Users\\user\\Documents\\WitcherPlanner-Verification\\20261006-g0-isolated\\ui-source\\worldmap\\panel_worldmap-pin-probe.swf\"",
+                         "StartedUtc":  "2026-10-06T19:31:08.5066947Z",
+                         "EndedUtc":  "2026-10-06T19:31:09.0186080Z",
+                         "Status":  "exited",
+                         "ExitCode":  0,
+                         "GameLaunchRequested":  false
+                     },
+                     {
+                         "Name":  "pack-cooked-controls",
+                         "ProcessId":  26240,
+                         "Executable":  "C:\\Users\\user\\Documents\\WitcherPlanner-Verification\\20261006-g0-isolated\\toolkit\\bin\\x64_RedKit\\wcc_lite.exe",
+                         "Arguments":  "pack -dir=C:\\Users\\user\\Documents\\WitcherPlanner-Verification\\20261006-g0-isolated\\package-staging/ -outdir=C:\\Users\\user\\Documents\\WitcherPlanner-Verification\\20261006-g0-isolated/outputs/packed-controls/ -agreetoterms -noasserts -noninteractivecrash -uncookDir C:\\Users\\user\\Documents\\WitcherPlanner-Verification\\20261006-g0-isolated/depot/ -workspaceDir C:\\Users\\user\\Documents\\WitcherPlanner-Verification\\20261006-g0-isolated/workspace/",
+                         "StartedUtc":  "2026-10-06T19:54:23.5026272Z",
+                         "EndedUtc":  "2026-10-06T19:54:33.9885618Z",
+                         "Status":  "exited",
+                         "ExitCode":  0,
+                         "GameLaunchRequested":  false
+                     },
+                     {
+                         "Name":  "pack-modified-map-strict",
+                         "ProcessId":  28008,
+                         "Executable":  "C:\\Users\\user\\Documents\\WitcherPlanner-Verification\\20261006-g0-isolated\\toolkit\\bin\\x64_RedKit\\wcc_lite.exe",
+                         "Arguments":  "pack -dir=C:\\Users\\user\\Documents\\WitcherPlanner-Verification\\20261006-g0-isolated\\modified-map-staging/ -outdir=C:\\Users\\user\\Documents\\WitcherPlanner-Verification\\20261006-g0-isolated/outputs/packed-modified-map/ -agreetoterms -noninteractivecrash -uncookDir C:\\Users\\user\\Documents\\WitcherPlanner-Verification\\20261006-g0-isolated/depot/ -workspaceDir C:\\Users\\user\\Documents\\WitcherPlanner-Verification\\20261006-g0-isolated/workspace/",
+                         "StartedUtc":  "2026-10-06T20:06:29.0186350Z",
+                         "EndedUtc":  "2026-10-06T20:06:39.5583404Z",
+                         "Status":  "exited",
+                         "ExitCode":  0,
+                         "GameLaunchRequested":  false
+                     },
+                     {
+                         "Name":  "planner-script-blob-callback-function",
+                         "ProcessId":  27976,
+                         "Executable":  "C:\\Users\\user\\Documents\\WitcherPlanner-Verification\\20261006-g0-isolated\\toolkit\\bin\\x64_RedKit\\wcc_lite.exe",
+                         "Arguments":  "compilescripts C:\\Users\\user\\Documents\\WitcherPlanner-Verification\\20261006-g0-isolated/depot/scripts -patch=C:\\Users\\user\\Documents\\WitcherPlanner-Verification\\20261006-g0-isolated/patch -out=C:\\Users\\user\\Documents\\WitcherPlanner-Verification\\20261006-g0-isolated/outputs/planner-verification.rsblob -agreetoterms -noasserts -noerrors -noninteractivecrash -uncookDir C:\\Users\\user\\Documents\\WitcherPlanner-Verification\\20261006-g0-isolated/depot/ -workspaceDir C:\\Users\\user\\Documents\\WitcherPlanner-Verification\\20261006-g0-isolated/workspace/",
+                         "StartedUtc":  "2026-10-06T19:23:28.2490897Z",
+                         "EndedUtc":  "2026-10-06T19:23:47.9142517Z",
+                         "Status":  "exited",
+                         "ExitCode":  1,
+                         "GameLaunchRequested":  false
+                     },
+                     {
+                         "Name":  "planner-script-blob-exact-base",
+                         "ProcessId":  28892,
+                         "Executable":  "C:\\Users\\user\\Documents\\WitcherPlanner-Verification\\20261006-g0-isolated\\toolkit\\bin\\x64_RedKit\\wcc_lite.exe",
+                         "Arguments":  "compilescripts C:\\Users\\user\\Documents\\WitcherPlanner-Verification\\20261006-g0-isolated/depot/scripts -patch=C:\\Users\\user\\Documents\\WitcherPlanner-Verification\\20261006-g0-isolated/patch -out=C:\\Users\\user\\Documents\\WitcherPlanner-Verification\\20261006-g0-isolated/outputs/planner-verification.rsblob -agreetoterms -noasserts -noerrors -noninteractivecrash -uncookDir C:\\Users\\user\\Documents\\WitcherPlanner-Verification\\20261006-g0-isolated/depot/ -workspaceDir C:\\Users\\user\\Documents\\WitcherPlanner-Verification\\20261006-g0-isolated/workspace/",
+                         "StartedUtc":  "2026-10-06T19:24:22.6754933Z",
+                         "EndedUtc":  "2026-10-06T19:24:41.6569780Z",
+                         "Status":  "exited",
+                         "ExitCode":  0,
+                         "GameLaunchRequested":  false
+                     },
+                     {
+                         "Name":  "planner-script-blob",
+                         "ProcessId":  26252,
+                         "Executable":  "C:\\Users\\user\\Documents\\WitcherPlanner-Verification\\20261006-g0-isolated\\toolkit\\bin\\x64_RedKit\\wcc_lite.exe",
+                         "Arguments":  "compilescripts C:\\Users\\user\\Documents\\WitcherPlanner-Verification\\20261006-g0-isolated/depot/scripts -patch=C:\\Users\\user\\Documents\\WitcherPlanner-Verification\\20261006-g0-isolated/patch -out=C:\\Users\\user\\Documents\\WitcherPlanner-Verification\\20261006-g0-isolated/outputs/planner-verification.rsblob -agreetoterms -noasserts -noerrors -noninteractivecrash -uncookDir C:\\Users\\user\\Documents\\WitcherPlanner-Verification\\20261006-g0-isolated/depot/ -workspaceDir C:\\Users\\user\\Documents\\WitcherPlanner-Verification\\20261006-g0-isolated/workspace/",
+                         "StartedUtc":  "2026-10-06T19:22:30.3962983Z",
+                         "EndedUtc":  "2026-10-06T19:22:50.2593370Z",
+                         "Status":  "exited",
+                         "ExitCode":  1,
+                         "GameLaunchRequested":  false
+                     },
+                     {
+                         "Name":  "planner-script-blob-repeat",
+                         "ProcessId":  9240,
+                         "Executable":  "C:\\Users\\user\\Documents\\WitcherPlanner-Verification\\20261006-g0-isolated\\toolkit\\bin\\x64_RedKit\\wcc_lite.exe",
+                         "Arguments":  "compilescripts C:\\Users\\user\\Documents\\WitcherPlanner-Verification\\20261006-g0-isolated/depot/scripts -patch=C:\\Users\\user\\Documents\\WitcherPlanner-Verification\\20261006-g0-isolated/patch -out=C:\\Users\\user\\Documents\\WitcherPlanner-Verification\\20261006-g0-isolated/outputs/planner-verification-repeat.rsblob -agreetoterms -noasserts -noerrors -noninteractivecrash -uncookDir C:\\Users\\user\\Documents\\WitcherPlanner-Verification\\20261006-g0-isolated/depot/ -workspaceDir C:\\Users\\user\\Documents\\WitcherPlanner-Verification\\20261006-g0-isolated/workspace/",
+                         "StartedUtc":  "2026-10-06T19:25:36.5852635Z",
+                         "EndedUtc":  "2026-10-06T19:25:55.5191998Z",
+                         "Status":  "exited",
+                         "ExitCode":  0,
+                         "GameLaunchRequested":  false
+                     },
+                     {
+                         "Name":  "ui-full-mapmenu-complete-engine-existing-path",
+                         "ProcessId":  30168,
+                         "Executable":  "C:\\Users\\user\\Documents\\WitcherPlanner-Verification\\20261006-g0-isolated\\toolkit\\bin\\x64_RedKit\\wcc_lite.exe",
+                         "Arguments":  "swfimport -fromAbsPath=C:\\Users\\user\\Documents\\WitcherPlanner-Verification\\20261006-g0-isolated/ui-source/full-mapmenu/ -toDepotPath=gameplay/gui_new/swf/worldmap/ -agreetoterms -noasserts -noerrors -noninteractivecrash -uncookDir C:\\Users\\user\\Documents\\WitcherPlanner-Verification\\20261006-g0-isolated/depot/ -workspaceDir C:\\Users\\user\\Documents\\WitcherPlanner-Verification\\20261006-g0-isolated/workspace/",
+                         "StartedUtc":  "2026-10-06T20:03:21.1729857Z",
+                         "EndedUtc":  "2026-10-06T20:03:32.6776320Z",
+                         "Status":  "exited",
+                         "ExitCode":  0,
+                         "GameLaunchRequested":  false
+                     },
+                     {
+                         "Name":  "ui-full-mapmenu-swfimport-sdk",
+                         "ProcessId":  14912,
+                         "Executable":  "C:\\Users\\user\\Documents\\WitcherPlanner-Verification\\20261006-g0-isolated\\toolkit\\bin\\x64_RedKit\\wcc_lite.exe",
+                         "Arguments":  "swfimport -fromAbsPath=C:\\Users\\user\\Documents\\WitcherPlanner-Verification\\20261006-g0-isolated/ui-source/full-mapmenu/ -toDepotPath=verification/full_mapmenu/ -agreetoterms -noasserts -noerrors -noninteractivecrash -uncookDir C:\\Users\\user\\Documents\\WitcherPlanner-Verification\\20261006-g0-isolated/depot/ -workspaceDir C:\\Users\\user\\Documents\\WitcherPlanner-Verification\\20261006-g0-isolated/workspace/",
+                         "StartedUtc":  "2026-10-06T19:53:25.0961505Z",
+                         "EndedUtc":  "2026-10-06T19:53:40.0786833Z",
+                         "Status":  "exited",
+                         "ExitCode":  -1073741819,
+                         "GameLaunchRequested":  false
+                     },
+                     {
+                         "Name":  "ui-full-mapmenu-texturegroups-restored",
+                         "ProcessId":  15084,
+                         "Executable":  "C:\\Users\\user\\Documents\\WitcherPlanner-Verification\\20261006-g0-isolated\\toolkit\\bin\\x64_RedKit\\wcc_lite.exe",
+                         "Arguments":  "swfimport -fromAbsPath=C:\\Users\\user\\Documents\\WitcherPlanner-Verification\\20261006-g0-isolated/ui-source/full-mapmenu/ -toDepotPath=verification/full_mapmenu_verified/ -agreetoterms -noasserts -noerrors -noninteractivecrash -uncookDir C:\\Users\\user\\Documents\\WitcherPlanner-Verification\\20261006-g0-isolated/depot/ -workspaceDir C:\\Users\\user\\Documents\\WitcherPlanner-Verification\\20261006-g0-isolated/workspace/",
+                         "StartedUtc":  "2026-10-06T20:04:31.8622973Z",
+                         "EndedUtc":  "2026-10-06T20:04:43.3844223Z",
+                         "Status":  "exited",
+                         "ExitCode":  0,
+                         "GameLaunchRequested":  false
+                     },
+                     {
+                         "Name":  "ui-generic-full-mapmenu-strict-corrected",
+                         "ProcessId":  28836,
+                         "Executable":  "C:\\Users\\user\\Documents\\WitcherPlanner-Verification\\20261006-g0-isolated\\toolkit\\bin\\x64_RedKit\\wcc_lite.exe",
+                         "Arguments":  "import -depot=local -file=C:\\Users\\user\\Documents\\WitcherPlanner-Verification\\20261006-g0-isolated/fixtures/panel_worldmap-mapmenu-probe.swf -out=C:\\Users\\user\\Documents\\WitcherPlanner-Verification\\20261006-g0-isolated/outputs/ui-generic-corrected/panel_worldmap.redswf -agreetoterms -noninteractivecrash -uncookDir C:\\Users\\user\\Documents\\WitcherPlanner-Verification\\20261006-g0-isolated/depot/ -workspaceDir C:\\Users\\user\\Documents\\WitcherPlanner-Verification\\20261006-g0-isolated/workspace/",
+                         "StartedUtc":  "2026-10-06T20:04:55.6367666Z",
+                         "EndedUtc":  "2026-10-06T20:05:41.0903387Z",
+                         "Status":  "exited",
+                         "ExitCode":  0,
+                         "GameLaunchRequested":  false
+                     },
+                     {
+                         "Name":  "ui-generic-full-mapmenu-strict-repeat",
+                         "ProcessId":  3244,
+                         "Executable":  "C:\\Users\\user\\Documents\\WitcherPlanner-Verification\\20261006-g0-isolated\\toolkit\\bin\\x64_RedKit\\wcc_lite.exe",
+                         "Arguments":  "import -depot=local -file=C:\\Users\\user\\Documents\\WitcherPlanner-Verification\\20261006-g0-isolated/fixtures/panel_worldmap-mapmenu-probe.swf -out=C:\\Users\\user\\Documents\\WitcherPlanner-Verification\\20261006-g0-isolated/outputs/ui-generic-corrected-repeat/panel_worldmap.redswf -agreetoterms -noninteractivecrash -uncookDir C:\\Users\\user\\Documents\\WitcherPlanner-Verification\\20261006-g0-isolated/depot/ -workspaceDir C:\\Users\\user\\Documents\\WitcherPlanner-Verification\\20261006-g0-isolated/workspace/",
+                         "StartedUtc":  "2026-10-06T20:07:21.3810375Z",
+                         "EndedUtc":  "2026-10-06T20:07:33.5165654Z",
+                         "Status":  "exited",
+                         "ExitCode":  0,
+                         "GameLaunchRequested":  false
+                     },
+                     {
+                         "Name":  "ui-generic-import-after-bootstrap",
+                         "ProcessId":  30704,
+                         "Executable":  "C:\\Users\\user\\Documents\\WitcherPlanner-Verification\\20261006-g0-isolated\\toolkit\\bin\\x64_RedKit\\wcc_lite.exe",
+                         "Arguments":  "import -depot=C:\\Users\\user\\Documents\\WitcherPlanner-Verification\\20261006-g0-isolated/depot/ -file=C:\\Users\\user\\Documents\\WitcherPlanner-Verification\\20261006-g0-isolated/fixtures/panel_worldmap-pin-probe.swf -out=gameplay/gui_new/swf/worldmap/planner_verification.redswf -agreetoterms -noasserts -noerrors -noninteractivecrash -uncookDir C:\\Users\\user\\Documents\\WitcherPlanner-Verification\\20261006-g0-isolated/depot/ -workspaceDir C:\\Users\\user\\Documents\\WitcherPlanner-Verification\\20261006-g0-isolated/workspace/",
+                         "StartedUtc":  "2026-10-06T19:43:03.9642362Z",
+                         "EndedUtc":  "2026-10-06T19:43:14.9180008Z",
+                         "Status":  "exited",
+                         "ExitCode":  -2147483645,
+                         "GameLaunchRequested":  false
+                     },
+                     {
+                         "Name":  "ui-generic-local-import",
+                         "ProcessId":  13116,
+                         "Executable":  "C:\\Users\\user\\Documents\\WitcherPlanner-Verification\\20261006-g0-isolated\\toolkit\\bin\\x64_RedKit\\wcc_lite.exe",
+                         "Arguments":  "import -depot=local -file=C:\\Users\\user\\Documents\\WitcherPlanner-Verification\\20261006-g0-isolated/fixtures/panel_worldmap-pin-probe.swf -out=gameplay/gui_new/swf/worldmap/planner_verification.redswf -agreetoterms -noasserts -noerrors -noninteractivecrash -uncookDir C:\\Users\\user\\Documents\\WitcherPlanner-Verification\\20261006-g0-isolated/depot/ -workspaceDir C:\\Users\\user\\Documents\\WitcherPlanner-Verification\\20261006-g0-isolated/workspace/",
+                         "StartedUtc":  "2026-10-06T19:43:36.8906725Z",
+                         "EndedUtc":  "2026-10-06T19:43:53.0899655Z",
+                         "Status":  "exited",
+                         "ExitCode":  -1073741819,
+                         "GameLaunchRequested":  false
+                     },
+                     {
+                         "Name":  "ui-generic-local-import-with-sdk",
+                         "ProcessId":  17244,
+                         "Executable":  "C:\\Users\\user\\Documents\\WitcherPlanner-Verification\\20261006-g0-isolated\\toolkit\\bin\\x64_RedKit\\wcc_lite.exe",
+                         "Arguments":  "import -depot=local -file=C:\\Users\\user\\Documents\\WitcherPlanner-Verification\\20261006-g0-isolated/ui-source/worldmap/panel_worldmap-pin-probe.swf -out=verification/panel_worldmap-pin-probe.redswf -agreetoterms -noasserts -noerrors -noninteractivecrash -uncookDir C:\\Users\\user\\Documents\\WitcherPlanner-Verification\\20261006-g0-isolated/depot/ -workspaceDir C:\\Users\\user\\Documents\\WitcherPlanner-Verification\\20261006-g0-isolated/workspace/",
+                         "StartedUtc":  "2026-10-06T19:50:29.8144537Z",
+                         "EndedUtc":  "2026-10-06T19:50:46.3864606Z",
+                         "Status":  "exited",
+                         "ExitCode":  -1073741819,
+                         "GameLaunchRequested":  false
+                     },
+                     {
+                         "Name":  "ui-opaque-alpha-import",
+                         "ProcessId":  29260,
+                         "Executable":  "C:\\Users\\user\\Documents\\WitcherPlanner-Verification\\20261006-g0-isolated\\toolkit\\bin\\x64_RedKit\\wcc_lite.exe",
+                         "Arguments":  "swfimport -fromAbsPath=C:\\Users\\user\\Documents\\WitcherPlanner-Verification\\20261006-g0-isolated/ui-source/opaque-alpha/ -toDepotPath=gameplay/gui_new/swf/verification_alpha/ -agreetoterms -noasserts -noerrors -noninteractivecrash -uncookDir C:\\Users\\user\\Documents\\WitcherPlanner-Verification\\20261006-g0-isolated/depot/ -workspaceDir C:\\Users\\user\\Documents\\WitcherPlanner-Verification\\20261006-g0-isolated/workspace/",
+                         "StartedUtc":  "2026-10-06T19:46:34.6043488Z",
+                         "EndedUtc":  "2026-10-06T19:46:45.0931668Z",
+                         "Status":  "exited",
+                         "ExitCode":  0,
+                         "GameLaunchRequested":  false
+                     },
+                     {
+                         "Name":  "ui-opaque-alpha-populated-import",
+                         "ProcessId":  22460,
+                         "Executable":  "C:\\Users\\user\\Documents\\WitcherPlanner-Verification\\20261006-g0-isolated\\toolkit\\bin\\x64_RedKit\\wcc_lite.exe",
+                         "Arguments":  "swfimport -fromAbsPath=C:\\Users\\user\\Documents\\WitcherPlanner-Verification\\20261006-g0-isolated/ui-source/opaque-alpha/ -toDepotPath=gameplay/gui_new/swf/verification_alpha/ -agreetoterms -noasserts -noerrors -noninteractivecrash -uncookDir C:\\Users\\user\\Documents\\WitcherPlanner-Verification\\20261006-g0-isolated/depot/ -workspaceDir C:\\Users\\user\\Documents\\WitcherPlanner-Verification\\20261006-g0-isolated/workspace/",
+                         "StartedUtc":  "2026-10-06T19:47:00.8916699Z",
+                         "EndedUtc":  "2026-10-06T19:47:16.4595676Z",
+                         "Status":  "exited",
+                         "ExitCode":  -1073741819,
+                         "GameLaunchRequested":  false
+                     },
+                     {
+                         "Name":  "ui-original-complete-engine-import",
+                         "ProcessId":  30620,
+                         "Executable":  "C:\\Users\\user\\Documents\\WitcherPlanner-Verification\\20261006-g0-isolated\\toolkit\\bin\\x64_RedKit\\wcc_lite.exe",
+                         "Arguments":  "swfimport -fromAbsPath=C:\\Users\\user\\Documents\\WitcherPlanner-Verification\\20261006-g0-isolated/ui-source/original-control/ -toDepotPath=verification/full_engine_control/ -agreetoterms -noasserts -noerrors -noninteractivecrash -uncookDir C:\\Users\\user\\Documents\\WitcherPlanner-Verification\\20261006-g0-isolated/depot/ -workspaceDir C:\\Users\\user\\Documents\\WitcherPlanner-Verification\\20261006-g0-isolated/workspace/",
+                         "StartedUtc":  "2026-10-06T20:02:28.2237553Z",
+                         "EndedUtc":  "2026-10-06T20:02:39.8905340Z",
+                         "Status":  "exited",
+                         "ExitCode":  0,
+                         "GameLaunchRequested":  false
+                     },
+                     {
+                         "Name":  "ui-original-control-swfimport",
+                         "ProcessId":  28960,
+                         "Executable":  "C:\\Users\\user\\Documents\\WitcherPlanner-Verification\\20261006-g0-isolated\\toolkit\\bin\\x64_RedKit\\wcc_lite.exe",
+                         "Arguments":  "swfimport -fromAbsPath=C:\\Users\\user\\Documents\\WitcherPlanner-Verification\\20261006-g0-isolated/ui-source/original-control/ -toDepotPath=gameplay/gui_new/swf/verification_original_control/ -agreetoterms -noasserts -noerrors -noninteractivecrash -uncookDir C:\\Users\\user\\Documents\\WitcherPlanner-Verification\\20261006-g0-isolated/depot/ -workspaceDir C:\\Users\\user\\Documents\\WitcherPlanner-Verification\\20261006-g0-isolated/workspace/",
+                         "StartedUtc":  "2026-10-06T19:31:25.7765294Z",
+                         "EndedUtc":  "2026-10-06T19:31:36.2744076Z",
+                         "Status":  "exited",
+                         "ExitCode":  0,
+                         "GameLaunchRequested":  false
+                     },
+                     {
+                         "Name":  "ui-original-import-with-d3d12-sdk",
+                         "ProcessId":  9860,
+                         "Executable":  "C:\\Users\\user\\Documents\\WitcherPlanner-Verification\\20261006-g0-isolated\\toolkit\\bin\\x64_RedKit\\wcc_lite.exe",
+                         "Arguments":  "swfimport -fromAbsPath=C:\\Users\\user\\Documents\\WitcherPlanner-Verification\\20261006-g0-isolated/ui-source/original-control/ -toDepotPath=gameplay/gui_new/swf/verification_original_control/ -agreetoterms -noasserts -noerrors -noninteractivecrash -uncookDir C:\\Users\\user\\Documents\\WitcherPlanner-Verification\\20261006-g0-isolated/depot/ -workspaceDir C:\\Users\\user\\Documents\\WitcherPlanner-Verification\\20261006-g0-isolated/workspace/",
+                         "StartedUtc":  "2026-10-06T19:47:44.4488579Z",
+                         "EndedUtc":  "2026-10-06T19:48:00.4029580Z",
+                         "Status":  "exited",
+                         "ExitCode":  -1073741819,
+                         "GameLaunchRequested":  false
+                     },
+                     {
+                         "Name":  "ui-original-populated-control-swfimport",
+                         "ProcessId":  28288,
+                         "Executable":  "C:\\Users\\user\\Documents\\WitcherPlanner-Verification\\20261006-g0-isolated\\toolkit\\bin\\x64_RedKit\\wcc_lite.exe",
+                         "Arguments":  "swfimport -fromAbsPath=C:\\Users\\user\\Documents\\WitcherPlanner-Verification\\20261006-g0-isolated/ui-source/original-control/ -toDepotPath=gameplay/gui_new/swf/verification_original_control/ -agreetoterms -noasserts -noerrors -noninteractivecrash -uncookDir C:\\Users\\user\\Documents\\WitcherPlanner-Verification\\20261006-g0-isolated/depot/ -workspaceDir C:\\Users\\user\\Documents\\WitcherPlanner-Verification\\20261006-g0-isolated/workspace/",
+                         "StartedUtc":  "2026-10-06T19:31:53.9505207Z",
+                         "EndedUtc":  "2026-10-06T19:32:10.2368250Z",
+                         "Status":  "exited",
+                         "ExitCode":  -1073741819,
+                         "GameLaunchRequested":  false
+                     },
+                     {
+                         "Name":  "ui-pin-probe-import",
+                         "ProcessId":  24996,
+                         "Executable":  "C:\\Users\\user\\Documents\\WitcherPlanner-Verification\\20261006-g0-isolated\\toolkit\\bin\\x64_RedKit\\wcc_lite.exe",
+                         "Arguments":  "import -depot=C:\\Users\\user\\Documents\\WitcherPlanner-Verification\\20261006-g0-isolated/depot -file=C:\\Users\\user\\Documents\\WitcherPlanner-Verification\\20261006-g0-isolated/fixtures/panel_worldmap-pin-probe.swf -out=gameplay/gui_new/swf/worldmap/planner_verification.redswf -agreetoterms -noasserts -noerrors -noninteractivecrash -uncookDir C:\\Users\\user\\Documents\\WitcherPlanner-Verification\\20261006-g0-isolated/depot/ -workspaceDir C:\\Users\\user\\Documents\\WitcherPlanner-Verification\\20261006-g0-isolated/workspace/",
+                         "StartedUtc":  "2026-10-06T19:26:20.8315567Z",
+                         "EndedUtc":  "2026-10-06T19:26:31.7591303Z",
+                         "Status":  "exited",
+                         "ExitCode":  -2147483645,
+                         "GameLaunchRequested":  false
+                     },
+                     {
+                         "Name":  "ui-pin-probe-swfimport-bin-cwd",
+                         "ProcessId":  29572,
+                         "Executable":  "C:\\Users\\user\\Documents\\WitcherPlanner-Verification\\20261006-g0-isolated\\toolkit\\bin\\x64_RedKit\\wcc_lite.exe",
+                         "Arguments":  "swfimport -fromAbsPath=C:\\Users\\user\\Documents\\WitcherPlanner-Verification\\20261006-g0-isolated/ui-source/worldmap/ -toDepotPath=gameplay/gui_new/swf/worldmap/ -agreetoterms -noasserts -noerrors -noninteractivecrash -uncookDir C:\\Users\\user\\Documents\\WitcherPlanner-Verification\\20261006-g0-isolated/depot/ -workspaceDir C:\\Users\\user\\Documents\\WitcherPlanner-Verification\\20261006-g0-isolated/workspace/",
+                         "StartedUtc":  "2026-10-06T19:28:47.2552097Z",
+                         "EndedUtc":  "2026-10-06T19:28:47.3850698Z",
+                         "Status":  "exited",
+                         "ExitCode":  3,
+                         "GameLaunchRequested":  false
+                     },
+                     {
+                         "Name":  "ui-pin-probe-swfimport",
+                         "ProcessId":  25008,
+                         "Executable":  "C:\\Users\\user\\Documents\\WitcherPlanner-Verification\\20261006-g0-isolated\\toolkit\\bin\\x64_RedKit\\wcc_lite.exe",
+                         "Arguments":  "swfimport -fromAbsPath=C:\\Users\\user\\Documents\\WitcherPlanner-Verification\\20261006-g0-isolated/ui-source/worldmap/ -toDepotPath=gameplay/gui_new/swf/worldmap/ -agreetoterms -noasserts -noerrors -noninteractivecrash -uncookDir C:\\Users\\user\\Documents\\WitcherPlanner-Verification\\20261006-g0-isolated/depot/ -workspaceDir C:\\Users\\user\\Documents\\WitcherPlanner-Verification\\20261006-g0-isolated/workspace/",
+                         "StartedUtc":  "2026-10-06T19:27:49.7701454Z",
+                         "EndedUtc":  "2026-10-06T19:28:06.1527056Z",
+                         "Status":  "exited",
+                         "ExitCode":  -1073741819,
+                         "GameLaunchRequested":  false
+                     },
+                     {
+                         "Name":  "ui-pin-probe-swfimport-resolved-gfx",
+                         "ProcessId":  15964,
+                         "Executable":  "C:\\Users\\user\\Documents\\WitcherPlanner-Verification\\20261006-g0-isolated\\toolkit\\bin\\x64_RedKit\\wcc_lite.exe",
+                         "Arguments":  "swfimport -fromAbsPath=C:\\Users\\user\\Documents\\WitcherPlanner-Verification\\20261006-g0-isolated/ui-source/worldmap/ -toDepotPath=gameplay/gui_new/swf/worldmap/ -agreetoterms -noasserts -noerrors -noninteractivecrash -uncookDir C:\\Users\\user\\Documents\\WitcherPlanner-Verification\\20261006-g0-isolated/depot/ -workspaceDir C:\\Users\\user\\Documents\\WitcherPlanner-Verification\\20261006-g0-isolated/workspace/",
+                         "StartedUtc":  "2026-10-06T19:29:08.0799655Z",
+                         "EndedUtc":  "2026-10-06T19:29:23.7914182Z",
+                         "Status":  "exited",
+                         "ExitCode":  -1073741819,
+                         "GameLaunchRequested":  false
+                     },
+                     {
+                         "Name":  "ui-texturegroups-absent-negative",
+                         "ProcessId":  29308,
+                         "Executable":  "C:\\Users\\user\\Documents\\WitcherPlanner-Verification\\20261006-g0-isolated\\toolkit\\bin\\x64_RedKit\\wcc_lite.exe",
+                         "Arguments":  "swfimport -fromAbsPath=C:\\Users\\user\\Documents\\WitcherPlanner-Verification\\20261006-g0-isolated/ui-source/original-control/ -toDepotPath=verification/texturegroups_negative/ -agreetoterms -noasserts -noerrors -noninteractivecrash -uncookDir C:\\Users\\user\\Documents\\WitcherPlanner-Verification\\20261006-g0-isolated/depot/ -workspaceDir C:\\Users\\user\\Documents\\WitcherPlanner-Verification\\20261006-g0-isolated/workspace/",
+                         "StartedUtc":  "2026-10-06T20:04:15.9834781Z",
+                         "EndedUtc":  "2026-10-06T20:04:31.8297429Z",
+                         "Status":  "exited",
+                         "ExitCode":  -1073741819,
+                         "GameLaunchRequested":  false
+                     },
+                     {
+                         "Name":  "ui-vector-control-swfimport",
+                         "ProcessId":  26436,
+                         "Executable":  "C:\\Users\\user\\Documents\\WitcherPlanner-Verification\\20261006-g0-isolated\\toolkit\\bin\\x64_RedKit\\wcc_lite.exe",
+                         "Arguments":  "swfimport -fromAbsPath=C:\\Users\\user\\Documents\\WitcherPlanner-Verification\\20261006-g0-isolated/ui-source/vector-control/ -toDepotPath=verification/vector_control/ -agreetoterms -noasserts -noerrors -noninteractivecrash -uncookDir C:\\Users\\user\\Documents\\WitcherPlanner-Verification\\20261006-g0-isolated/depot/ -workspaceDir C:\\Users\\user\\Documents\\WitcherPlanner-Verification\\20261006-g0-isolated/workspace/",
+                         "StartedUtc":  "2026-10-06T19:52:32.2792785Z",
+                         "EndedUtc":  "2026-10-06T19:52:42.7319254Z",
+                         "Status":  "exited",
+                         "ExitCode":  0,
+                         "GameLaunchRequested":  false
+                     },
+                     {
+                         "Name":  "unbundle-cooked-controls-roundtrip",
+                         "ProcessId":  29568,
+                         "Executable":  "C:\\Users\\user\\Documents\\WitcherPlanner-Verification\\20261006-g0-isolated\\toolkit\\bin\\x64_RedKit\\wcc_lite.exe",
+                         "Arguments":  "unbundle -indir=C:\\Users\\user\\Documents\\WitcherPlanner-Verification\\20261006-g0-isolated/outputs/packed-controls/ -outdir=C:\\Users\\user\\Documents\\WitcherPlanner-Verification\\20261006-g0-isolated/outputs/roundtrip-controls/ -agreetoterms -noasserts -noninteractivecrash -uncookDir C:\\Users\\user\\Documents\\WitcherPlanner-Verification\\20261006-g0-isolated/depot/ -workspaceDir C:\\Users\\user\\Documents\\WitcherPlanner-Verification\\20261006-g0-isolated/workspace/",
+                         "StartedUtc":  "2026-10-06T19:54:40.1393189Z",
+                         "EndedUtc":  "2026-10-06T19:54:50.6460560Z",
+                         "Status":  "exited",
+                         "ExitCode":  1,
+                         "GameLaunchRequested":  false
+                     },
+                     {
+                         "Name":  "unbundle-dir-controls-roundtrip",
+                         "ProcessId":  15920,
+                         "Executable":  "C:\\Users\\user\\Documents\\WitcherPlanner-Verification\\20261006-g0-isolated\\toolkit\\bin\\x64_RedKit\\wcc_lite.exe",
+                         "Arguments":  "unbundle -dir=C:\\Users\\user\\Documents\\WitcherPlanner-Verification\\20261006-g0-isolated/outputs/packed-controls/ -outdir=C:\\Users\\user\\Documents\\WitcherPlanner-Verification\\20261006-g0-isolated/outputs/roundtrip-controls-final/ -agreetoterms -noasserts -noninteractivecrash -uncookDir C:\\Users\\user\\Documents\\WitcherPlanner-Verification\\20261006-g0-isolated/depot/ -workspaceDir C:\\Users\\user\\Documents\\WitcherPlanner-Verification\\20261006-g0-isolated/workspace/",
+                         "StartedUtc":  "2026-10-06T19:56:18.9816732Z",
+                         "EndedUtc":  "2026-10-06T19:56:29.5185859Z",
+                         "Status":  "exited",
+                         "ExitCode":  0,
+                         "GameLaunchRequested":  false
+                     },
+                     {
+                         "Name":  "unbundle-modified-map-strict",
+                         "ProcessId":  28120,
+                         "Executable":  "C:\\Users\\user\\Documents\\WitcherPlanner-Verification\\20261006-g0-isolated\\toolkit\\bin\\x64_RedKit\\wcc_lite.exe",
+                         "Arguments":  "unbundle -dir=C:\\Users\\user\\Documents\\WitcherPlanner-Verification\\20261006-g0-isolated/outputs/packed-modified-map/ -outdir=C:\\Users\\user\\Documents\\WitcherPlanner-Verification\\20261006-g0-isolated/outputs/roundtrip-modified-map/ -agreetoterms -noninteractivecrash -uncookDir C:\\Users\\user\\Documents\\WitcherPlanner-Verification\\20261006-g0-isolated/depot/ -workspaceDir C:\\Users\\user\\Documents\\WitcherPlanner-Verification\\20261006-g0-isolated/workspace/",
+                         "StartedUtc":  "2026-10-06T20:06:39.5896014Z",
+                         "EndedUtc":  "2026-10-06T20:06:50.0559073Z",
+                         "Status":  "exited",
+                         "ExitCode":  0,
+                         "GameLaunchRequested":  false
+                     },
+                     {
+                         "Name":  "uncook-unbundleonly-controls-roundtrip",
+                         "ProcessId":  26364,
+                         "Executable":  "C:\\Users\\user\\Documents\\WitcherPlanner-Verification\\20261006-g0-isolated\\toolkit\\bin\\x64_RedKit\\wcc_lite.exe",
+                         "Arguments":  "uncook -indir=C:\\Users\\user\\Documents\\WitcherPlanner-Verification\\20261006-g0-isolated/outputs/packed-controls/ -outdir=C:\\Users\\user\\Documents\\WitcherPlanner-Verification\\20261006-g0-isolated/outputs/roundtrip-controls-valid/ -unbundleonly -agreetoterms -noasserts -noninteractivecrash -uncookDir C:\\Users\\user\\Documents\\WitcherPlanner-Verification\\20261006-g0-isolated/depot/ -workspaceDir C:\\Users\\user\\Documents\\WitcherPlanner-Verification\\20261006-g0-isolated/workspace/",
+                         "StartedUtc":  "2026-10-06T19:55:08.2925030Z",
+                         "EndedUtc":  "2026-10-06T19:56:08.5591873Z",
+                         "Status":  "timeout-owned-process-stopped",
+                         "ExitCode":  -1,
+                         "GameLaunchRequested":  false
+                     }
+                 ],
+    "Artifacts":  [
+                      {
+                          "Path":  "outputs\\cook-modified-map\\verification\\modified_map\\panel_worldmap.redswf",
+                          "Length":  3796444,
+                          "SHA256":  "acccf17110b4df8e04a5224e2031d391dcb167f8b42a74125b177dbc99a59144"
+                      },
+                      {
+                          "Path":  "outputs\\cook-original\\gameplay\\gui_new\\swf\\worldmap\\panel_worldmap.redswf",
+                          "Length":  3797987,
+                          "SHA256":  "30c8e28ab52783c69794e10b756c186a1f77b1481bf50cfaad06fd024d5f373d"
+                      },
+                      {
+                          "Path":  "outputs\\cook-original-strict\\gameplay\\gui_new\\swf\\worldmap\\panel_worldmap.redswf",
+                          "Length":  3797987,
+                          "SHA256":  "30c8e28ab52783c69794e10b756c186a1f77b1481bf50cfaad06fd024d5f373d"
+                      },
+                      {
+                          "Path":  "outputs\\cook-vector-strict\\verification\\vector_control\\blackscreen.redswf",
+                          "Length":  2667,
+                          "SHA256":  "5547bdc7393551540960cd886cfcdaca4a4aa618e9cb0e181291ab74277350f9"
+                      },
+                      {
+                          "Path":  "outputs\\gfx-direct\\panel_worldmap-pin-probe.gfx",
+                          "Length":  1404022,
+                          "SHA256":  "56b22470497ee105c201d28e903473de0c361c2c80a4b0d6d3be713256091103"
+                      },
+                      {
+                          "Path":  "outputs\\gfx-full-mapmenu\\panel_worldmap-mapmenu-probe.gfx",
+                          "Length":  1404921,
+                          "SHA256":  "29c14ca28d8c8013bd362b9b3e7afe2e255cdd296c92cd858114027e1b10f999"
+                      },
+                      {
+                          "Path":  "outputs\\packed-controls\\blob0.bundle",
+                          "Length":  1882762,
+                          "SHA256":  "dbf687952633334c9632c02c029ef13f75ba2070cb1a8896d61a646de04a5758"
+                      },
+                      {
+                          "Path":  "outputs\\packed-modified-map\\blob0.bundle",
+                          "Length":  1878400,
+                          "SHA256":  "12f7cc6d1286fabe92908ca438a320bfa60528be6d0761e92a46bf88991e52b9"
+                      },
+                      {
+                          "Path":  "outputs\\planner-verification-repeat.rsblob\\blob.rsblob",
+                          "Length":  327,
+                          "SHA256":  "3d587a1f79eb60c241f9e401d7ccd3fdb0c3f2b50747b271a23f80f728db6dd1"
+                      },
+                      {
+                          "Path":  "outputs\\planner-verification.rsblob\\blob.rsblob",
+                          "Length":  327,
+                          "SHA256":  "974c7c7e06c0fa43cdad4481aec893b6a3a5bd7e4d1288a9abefb33911a46b87"
+                      },
+                      {
+                          "Path":  "outputs\\roundtrip-controls-final\\gameplay\\gui_new\\swf\\worldmap\\panel_worldmap.redswf",
+                          "Length":  3797987,
+                          "SHA256":  "30c8e28ab52783c69794e10b756c186a1f77b1481bf50cfaad06fd024d5f373d"
+                      },
+                      {
+                          "Path":  "outputs\\roundtrip-controls-final\\verification\\vector_control\\blackscreen.redswf",
+                          "Length":  2667,
+                          "SHA256":  "5547bdc7393551540960cd886cfcdaca4a4aa618e9cb0e181291ab74277350f9"
+                      },
+                      {
+                          "Path":  "outputs\\roundtrip-modified-map\\verification\\modified_map\\panel_worldmap.redswf",
+                          "Length":  3796444,
+                          "SHA256":  "acccf17110b4df8e04a5224e2031d391dcb167f8b42a74125b177dbc99a59144"
+                      },
+                      {
+                          "Path":  "outputs\\ui-generic-corrected\\panel_worldmap.redswf",
+                          "Length":  8938639,
+                          "SHA256":  "2b5a02eeebab3009e95615ef655b405074fd5506f233bc36b215102c4b00b618"
+                      },
+                      {
+                          "Path":  "outputs\\ui-generic-corrected-repeat\\panel_worldmap.redswf",
+                          "Length":  8938639,
+                          "SHA256":  "2b5a02eeebab3009e95615ef655b405074fd5506f233bc36b215102c4b00b618"
+                      },
+                      {
+                          "Path":  "workspace\\workspace\\verification\\full_engine_control\\panel_worldmap.redswf",
+                          "Length":  8941950,
+                          "SHA256":  "7e19943b7421070a95d87a20f483a66b3ea064e36136bbce6624b589d29bc57d"
+                      },
+                      {
+                          "Path":  "workspace\\workspace\\verification\\full_mapmenu_verified\\panel_worldmap.redswf",
+                          "Length":  8938745,
+                          "SHA256":  "f4a07749905b39d17eaca183b2d4298f12cd5954e19d103b3e2a36e6366a093c"
+                      },
+                      {
+                          "Path":  "workspace\\workspace\\verification\\vector_control\\blackscreen.redswf",
+                          "Length":  4962,
+                          "SHA256":  "29927e37923fd44841663f96d14b0744e0c01a39e304e5fd75ed749c5846b5b4"
+                      },
+                      {
+                          "Path":  "toolkit\\r4data\\engine\\icons\\redgui\\checkicon.xbm",
+                          "Length":  2092,
+                          "SHA256":  "2a30b96c34c4f2ed4eac4c2d8aa08923dd5f41899a4743452c945b176976ca8c"
+                      },
+                      {
+                          "Path":  "toolkit\\r4data\\engine\\icons\\redgui\\collapseicon.xbm",
+                          "Length":  2317,
+                          "SHA256":  "9aa3f92c46fd658262e8dc3c060ad0fdfd7039fd7382445e5acb0f482e429637"
+                      },
+                      {
+                          "Path":  "toolkit\\r4data\\engine\\icons\\redgui\\downarrow.xbm",
+                          "Length":  2107,
+                          "SHA256":  "7da058bd9623e16f8a80d3e1ab2bc94ad9a376e2bca1e7a3eb4463e8c110d281"
+                      },
+                      {
+                          "Path":  "toolkit\\r4data\\engine\\icons\\redgui\\ErrorIcon.xbm",
+                          "Length":  7671,
+                          "SHA256":  "8c8ba269a936fa22eb6b814d013b87bead4e1d9421e18413418383810a9885bd"
+                      },
+                      {
+                          "Path":  "toolkit\\r4data\\engine\\icons\\redgui\\exiticon.xbm",
+                          "Length":  2759,
+                          "SHA256":  "94e2b1b7d96dcdbb1dd53769652279e101c37f305640f374f661f11232bdceb8"
+                      },
+                      {
+                          "Path":  "toolkit\\r4data\\engine\\icons\\redgui\\ExpandIcon.xbm",
+                          "Length":  2315,
+                          "SHA256":  "f2333edfc5e9d6fd27cc5f59dcc43134f7fea53c0d3c89768a7cc34bab312f10"
+                      },
+                      {
+                          "Path":  "toolkit\\r4data\\engine\\icons\\redgui\\helpicon.xbm",
+                          "Length":  2355,
+                          "SHA256":  "e4e822a668de6f2c20539d9f2b797293bcb55d92ced3222ed1b5bf938d7291e9"
+                      },
+                      {
+                          "Path":  "toolkit\\r4data\\engine\\icons\\redgui\\HourglassIcon.xbm",
+                          "Length":  7877,
+                          "SHA256":  "ca38f01948c271b20a6fd0ab867c0c07ca1686ba54ed8a577fda77ff7716c7d4"
+                      },
+                      {
+                          "Path":  "toolkit\\r4data\\engine\\icons\\redgui\\imageTest.xbm",
+                          "Length":  106453,
+                          "SHA256":  "706903feeb91199a33a8a2c3681ee80dbace50fd5aa1253e6c42aae081d3206e"
+                      },
+                      {
+                          "Path":  "toolkit\\r4data\\engine\\icons\\redgui\\informationicon.xbm",
+                          "Length":  7855,
+                          "SHA256":  "6ab8b0e84198671fd94d6ac4d16c81bb56b889661b9d9fa7f0d0f649d895866b"
+                      },
+                      {
+                          "Path":  "toolkit\\r4data\\engine\\icons\\redgui\\leftarrow.xbm",
+                          "Length":  2127,
+                          "SHA256":  "8861e4c83af2e3c41d04913309805cab159b44f71abad01c7cea5266aa1b4b2a"
+                      },
+                      {
+                          "Path":  "toolkit\\r4data\\engine\\icons\\redgui\\maximizeicon.xbm",
+                          "Length":  2457,
+                          "SHA256":  "107d05449dd28ad28723ac6f1c7917a080a4d18f463f6ffd6332e3fc0c23d8a4"
+                      },
+                      {
+                          "Path":  "toolkit\\r4data\\engine\\icons\\redgui\\MinimizeIcon.xbm",
+                          "Length":  2441,
+                          "SHA256":  "4701339432dd3da6f6cc842b3dcb6c158ec6393e83904dc691d8be054edbadad"
+                      },
+                      {
+                          "Path":  "toolkit\\r4data\\engine\\icons\\redgui\\MinusIcon.xbm",
+                          "Length":  2232,
+                          "SHA256":  "9549ed61c59d6ac538a41eed37b7fac8f200c91c4c5d7cbd7609cd8d445ec30c"
+                      },
+                      {
+                          "Path":  "toolkit\\r4data\\engine\\icons\\redgui\\PlayIcon.xbm",
+                          "Length":  2505,
+                          "SHA256":  "b42a4749ce2f432d4231c11499370a61880feed0d8d88f8c01773c928c42419d"
+                      },
+                      {
+                          "Path":  "toolkit\\r4data\\engine\\icons\\redgui\\PlusIcon.xbm",
+                          "Length":  2279,
+                          "SHA256":  "d5606e10df6e7a93039191d459996cfd510faaeb915e6a00275fa0078af3a200"
+                      },
+                      {
+                          "Path":  "toolkit\\r4data\\engine\\icons\\redgui\\rightarrow.xbm",
+                          "Length":  2126,
+                          "SHA256":  "41521ef0cfaa9ea899ecf93938a751188f235dced7d1f1f2f191bfecfafaa79c"
+                      },
+                      {
+                          "Path":  "toolkit\\r4data\\engine\\icons\\redgui\\StopIcon.xbm",
+                          "Length":  2401,
+                          "SHA256":  "512f87e2fda404f4ba77e2a0c4245c686950623d6f513aa2b29572a7b30f58cf"
+                      },
+                      {
+                          "Path":  "toolkit\\r4data\\engine\\icons\\redgui\\uparrow.xbm",
+                          "Length":  2105,
+                          "SHA256":  "f727194b0b8f7d46b3538c167e89089660a1df7df95f61792cb5cabdc1c04e24"
+                      },
+                      {
+                          "Path":  "toolkit\\r4data\\engine\\icons\\redgui\\WarningIcon.xbm",
+                          "Length":  7570,
+                          "SHA256":  "79f951ae48b69846ff203b178e1eb613118f23bb3e84ee20fedd988e58e9d07d"
+                      },
+                      {
+                          "Path":  "toolkit\\r4data\\engine\\icons\\redgui\\windowbackground.xbm",
+                          "Length":  5613336,
+                          "SHA256":  "bcb084b1bc864a43a29be7a355db9d23a09c689c63b90b17649df0b1f5a9026b"
+                      },
+                      {
+                          "Path":  "toolkit\\r4data\\engine\\icons\\redgui\\WindowBackground2.xbm",
+                          "Length":  5677669,
+                          "SHA256":  "3f674ac2c708d55a476553059e4206460424aa1bf896572d4f5eaaadaa6d6659"
+                      },
+                      {
+                          "Path":  "toolkit\\r4data\\engine\\icons\\redgui\\cursors\\arrowcursor.xbm",
+                          "Length":  2634,
+                          "SHA256":  "30a8d76b485353c3ffdba74cb604fef550e0ed93a1a555a79228e66bcde0cddd"
+                      },
+                      {
+                          "Path":  "toolkit\\r4data\\engine\\icons\\redgui\\cursors\\backslashresizecursor.xbm",
+                          "Length":  2677,
+                          "SHA256":  "4312e30774879dbfd266b079733cb916ec19609f4d745dce31e3bad7e4ed2be5"
+                      },
+                      {
+                          "Path":  "toolkit\\r4data\\engine\\icons\\redgui\\cursors\\handcursor.xbm",
+                          "Length":  2391,
+                          "SHA256":  "18614f3e873397ee89ab9364792d75414873f8cb4b7cce52fcc1a5aa2d56c98b"
+                      },
+                      {
+                          "Path":  "toolkit\\r4data\\engine\\icons\\redgui\\cursors\\horizontalresizecursor.xbm",
+                          "Length":  2093,
+                          "SHA256":  "039eafa5cb8fbf854b29bd483f7dd436c8bf2bfe1c053382eb5ba5ac05644436"
+                      },
+                      {
+                          "Path":  "toolkit\\r4data\\engine\\icons\\redgui\\cursors\\movecursor.xbm",
+                          "Length":  2161,
+                          "SHA256":  "a0bc969b430651bbf662898513c1864c3605ca9a9f8a1dd48ca3f2a1a77d314e"
+                      },
+                      {
+                          "Path":  "toolkit\\r4data\\engine\\icons\\redgui\\cursors\\slashresizecursor.xbm",
+                          "Length":  2106,
+                          "SHA256":  "2471b7e40c306935eb48d52132401dbb362e7051df11e66712edbd23426de2f2"
+                      },
+                      {
+                          "Path":  "toolkit\\r4data\\engine\\icons\\redgui\\cursors\\textcursor.xbm",
+                          "Length":  2138,
+                          "SHA256":  "9c5fee33017f378d75ab28f707091bda61afdfa205e7aab17bede244f4a3f720"
+                      },
+                      {
+                          "Path":  "toolkit\\r4data\\engine\\icons\\redgui\\cursors\\verticalresizecursor.xbm",
+                          "Length":  2110,
+                          "SHA256":  "23380d791b8d316af2efda8acbfaa0fd8def083dcb7b845e17206d139b254752"
+                      },
+                      {
+                          "Path":  "toolkit\\r4data\\engine\\icons\\redgui\\cursors\\waitcursor.xbm",
+                          "Length":  2643,
+                          "SHA256":  "a05df5ab0c342dd7d631d97c1ef29320ec4fa5c1b7cf94e9b9c20f3c7791d3ed"
+                      },
+                      {
+                          "Path":  "toolkit\\r4data\\engine\\icons\\redgui\\gameworld\\Layer.xbm",
+                          "Length":  2557,
+                          "SHA256":  "2f62fc59e0d48f11c0222eb71ab2029ad486cef0a97bd635e51e9dbb281ab465"
+                      },
+                      {
+                          "Path":  "toolkit\\r4data\\engine\\icons\\redgui\\gameworld\\LayerGroup.xbm",
+                          "Length":  2301,
+                          "SHA256":  "8a3660496be759ac7bc9889c2906347f9160f8308efc1c9c25febf7907b13fe1"
+                      },
+                      {
+                          "Path":  "toolkit\\r4data\\engine\\icons\\redgui\\gameworld\\LayerGroupVisibled.xbm",
+                          "Length":  2538,
+                          "SHA256":  "717de657fe505e88b4e177ec8f8ea660176259f930cbfa325d87b60c0b532a27"
+                      },
+                      {
+                          "Path":  "toolkit\\r4data\\engine\\icons\\redgui\\gameworld\\LayerVisibled.xbm",
+                          "Length":  2356,
+                          "SHA256":  "d7da4174d928982e77df267ffe749e6ca298728c6f9a9df9eb8483d4eaa0edca"
+                      },
+                      {
+                          "Path":  "toolkit\\r4data\\engine\\icons\\redgui\\gameworld\\World.xbm",
+                          "Length":  2463,
+                          "SHA256":  "28a1f2aa3e6d7f70624cf3330a8e30495da53269b44f2c3dba6ace106e310cd3"
+                      },
+                      {
+                          "Path":  "toolkit\\r4data\\engine\\icons\\redgui\\reviewmarkerdebugwindow\\add.xbm",
+                          "Length":  2480,
+                          "SHA256":  "e01486b43cf37005faf2a66feeaeaf83f96ef26873aba31409cd3735c2a6af75"
+                      },
+                      {
+                          "Path":  "toolkit\\r4data\\engine\\icons\\redgui\\reviewmarkerdebugwindow\\arrow_down.xbm",
+                          "Length":  2748,
+                          "SHA256":  "d9bdab688790cf64db0869e94242682cb04ce9a51b2558887dcdb579fb821667"
+                      },
+                      {
+                          "Path":  "toolkit\\r4data\\engine\\icons\\redgui\\reviewmarkerdebugwindow\\eye.xbm",
+                          "Length":  2627,
+                          "SHA256":  "80db37b1bc4b579eacaa0e875986846d4da7c2f4d02e9ac861944446e9730d55"
+                      },
+                      {
+                          "Path":  "toolkit\\r4data\\engine\\icons\\redgui\\reviewmarkerdebugwindow\\filter.xbm",
+                          "Length":  2656,
+                          "SHA256":  "fe8fbeeefcabaa18e1ef7813f34fc62e241d59227198835802ce6891074bdfcb"
+                      },
+                      {
+                          "Path":  "toolkit\\r4data\\engine\\icons\\redgui\\reviewmarkerdebugwindow\\free_camera.xbm",
+                          "Length":  2411,
+                          "SHA256":  "01a58fdfbc1baa0991455c9d469224a5f6730cb66d8ce294612b0f7fb2e05686"
+                      },
+                      {
+                          "Path":  "toolkit\\r4data\\engine\\icons\\redgui\\reviewmarkerdebugwindow\\move.xbm",
+                          "Length":  2549,
+                          "SHA256":  "990dd3c3a4a3f65c31c0310d39077d798756d331bbbba3c5d266216cca349a51"
+                      },
+                      {
+                          "Path":  "toolkit\\r4data\\engine\\icons\\redgui\\reviewmarkerdebugwindow\\properties.xbm",
+                          "Length":  2399,
+                          "SHA256":  "2aea6098613b67718e95095475ade48c211be180470d19dc44aba44d0d16bc30"
+                      },
+                      {
+                          "Path":  "toolkit\\r4data\\engine\\icons\\redgui\\reviewmarkerdebugwindow\\refresh.xbm",
+                          "Length":  2394,
+                          "SHA256":  "a948fe8f165830a5c4371b389b38a55ce89f412807e2d9d477b463962014b6ea"
+                      },
+                      {
+                          "Path":  "toolkit\\r4data\\engine\\icons\\redgui\\reviewmarkerdebugwindow\\reset_filters.xbm",
+                          "Length":  2841,
+                          "SHA256":  "4af520ae69ef0cbcc971ce508d5081ba0abbaf982059c94bbeacf4dedefbdc63"
+                      },
+                      {
+                          "Path":  "toolkit\\r4data\\engine\\materials\\render\\dissolve_billboards.xbm",
+                          "Length":  1742,
+                          "SHA256":  "4daeaf2486bc466c3ada9656588bdd894097246f3ea500a9a43c521452c51efe"
+                      },
+                      {
+                          "Path":  "toolkit\\r4data\\engine\\reference_level\\level_assets\\additional_dependencies\\bruxa\\h_01__bruxa\\hair__bruxa_d01.xbm",
+                          "Length":  5693600,
+                          "SHA256":  "b15697aaf5af0793f9b80f5008bea9ee88f06aa901192a3ada583b006429e463"
+                      },
+                      {
+                          "Path":  "toolkit\\r4data\\engine\\reference_level\\level_assets\\additional_dependencies\\bruxa\\h_01__bruxa\\h_01__bruxa_a01.xbm",
+                          "Length":  19652367,
+                          "SHA256":  "f8e041707b2846763bbdfe89fcfc90a687317fbadcc5762a479d0065ee699e7a"
+                      },
+                      {
+                          "Path":  "toolkit\\r4data\\engine\\reference_level\\level_assets\\additional_dependencies\\bruxa\\h_01__bruxa\\h_01__bruxa_d01.xbm",
+                          "Length":  19653332,
+                          "SHA256":  "24962d6f535b837512fc9b3f2c11ef990d100f097f7181075c2d1122806e2e2f"
+                      },
+                      {
+                          "Path":  "toolkit\\r4data\\engine\\reference_level\\level_assets\\additional_dependencies\\bruxa\\h_01__bruxa\\h_01__bruxa_d01_toxic.xbm",
+                          "Length":  17512396,
+                          "SHA256":  "f0013bc1d42056973c07923c0f0137db663ca40bcbe310f40fd515a4dcb87935"
+                      },
+                      {
+                          "Path":  "toolkit\\r4data\\engine\\reference_level\\level_assets\\additional_dependencies\\bruxa\\h_01__bruxa\\h_01__bruxa_mask.xbm",
+                          "Length":  17504195,
+                          "SHA256":  "f885fad00485ccd3be6a1238c14f09e6661b609ea081f99bbb1205e6bce465e8"
+                      },
+                      {
+                          "Path":  "toolkit\\r4data\\engine\\reference_level\\level_assets\\additional_dependencies\\bruxa\\h_01__bruxa\\h_01__bruxa_n01.xbm",
+                          "Length":  22495987,
+                          "SHA256":  "827be22b1079867fc73067e231b2c3e206a6ce3db7e2c6336d1e9ceb17fa0bd4"
+                      },
+                      {
+                          "Path":  "toolkit\\r4data\\engine\\reference_level\\level_assets\\additional_dependencies\\bruxa\\h_01__bruxa\\h_02__bruxa_a01.xbm",
+                          "Length":  19644146,
+                          "SHA256":  "5ce5cb8ade09dd831288cbf96c6797385824cc7f52b7b46a01a9a74953b22fdb"
+                      },
+                      {
+                          "Path":  "toolkit\\r4data\\engine\\reference_level\\level_assets\\additional_dependencies\\bruxa\\h_01__bruxa\\h_02__bruxa_d01.xbm",
+                          "Length":  19642462,
+                          "SHA256":  "2efe627df5212d5461ad4484d62a548dfb60fb202481b7a45a3627356793c537"
+                      },
+                      {
+                          "Path":  "toolkit\\r4data\\engine\\reference_level\\level_assets\\additional_dependencies\\bruxa\\h_01__bruxa\\h_02__bruxa_n01.xbm",
+                          "Length":  22473976,
+                          "SHA256":  "2270a9853d3b37ce4874f9e6146ee4316d76041fe40b40bac41a7aa231caf7de"
+                      },
+                      {
+                          "Path":  "toolkit\\r4data\\engine\\reference_level\\level_assets\\additional_dependencies\\bruxa\\model\\i_03__bruxa_a01.xbm",
+                          "Length":  4922667,
+                          "SHA256":  "046a98cd35daa3659d49af6d2138422dc3a72fb01eb7d3d5d8c7d47250f47f03"
+                      },
+                      {
+                          "Path":  "toolkit\\r4data\\engine\\reference_level\\level_assets\\additional_dependencies\\bruxa\\model\\i_03__bruxa_d01.xbm",
+                          "Length":  4964945,
+                          "SHA256":  "16930a53946282518ef8ace18a15b8e1048bc3c1fb7dc05ebecbc4c5671686d3"
+                      },
+                      {
+                          "Path":  "toolkit\\r4data\\engine\\reference_level\\level_assets\\additional_dependencies\\bruxa\\model\\i_03__bruxa_n01.xbm",
+                          "Length":  5679681,
+                          "SHA256":  "82d33c007d08f30633466d9a6c6391a4ab07ccd716e05412cb876f6b31d4f923"
+                      },
+                      {
+                          "Path":  "toolkit\\r4data\\engine\\reference_level\\level_assets\\additional_dependencies\\bruxa\\model\\t_01__bruxa_a01.xbm",
+                          "Length":  19636270,
+                          "SHA256":  "e5885f9cdc406d3faa918b76f51ef21177ee12715811114380e1328755bc4657"
+                      },
+                      {
+                          "Path":  "toolkit\\r4data\\engine\\reference_level\\level_assets\\additional_dependencies\\bruxa\\model\\t_01__bruxa_d01.xbm",
+                          "Length":  19679638,
+                          "SHA256":  "cf0011d86021912bdcdce9a0318b6abbc687e76e1964803eb26b1c0071b3d9ec"
+                      },
+                      {
+                          "Path":  "toolkit\\r4data\\engine\\reference_level\\level_assets\\additional_dependencies\\bruxa\\model\\t_01__bruxa_d01_censored.xbm",
+                          "Length":  19678775,
+                          "SHA256":  "dafb914374f720cd5e03c06195c925df7a0b6677c70b554921f653c8ff777523"
+                      },
+                      {
+                          "Path":  "toolkit\\r4data\\engine\\reference_level\\level_assets\\additional_dependencies\\bruxa\\model\\t_01__bruxa_d01_toxic.xbm",
+                          "Length":  19648605,
+                          "SHA256":  "7a4948c0debbe2ce92474cd25f8eb223f72fe809e5a1a2f56ff1084c54449dc3"
+                      },
+                      {
+                          "Path":  "toolkit\\r4data\\engine\\reference_level\\level_assets\\additional_dependencies\\bruxa\\model\\t_01__bruxa_mask.xbm",
+                          "Length":  19632630,
+                          "SHA256":  "8d434004ea1651647d17d272a29ab90902b06c855c539dadde3c4504fe776391"
+                      },
+                      {
+                          "Path":  "toolkit\\r4data\\engine\\reference_level\\level_assets\\additional_dependencies\\bruxa\\model\\t_01__bruxa_n01.xbm",
+                          "Length":  22496559,
+                          "SHA256":  "cc96ea995e02b026d7759006f4cdbfc7b2d3418f109ec1baa6d4a9debfb1c53b"
+                      },
+                      {
+                          "Path":  "toolkit\\r4data\\engine\\reference_level\\level_assets\\additional_dependencies\\bruxa\\model\\t_01__bruxa_n01_censored.xbm",
+                          "Length":  22452743,
+                          "SHA256":  "3f7873ca369fbdbb3b792117c3ad47a814b41b6012c7ceb01bf41a44b1af4042"
+                      },
+                      {
+                          "Path":  "toolkit\\r4data\\engine\\reference_level\\level_assets\\additional_dependencies\\bruxa\\model\\t_02__bruxa_n01.xbm",
+                          "Length":  22469877,
+                          "SHA256":  "e92c2f2412cbe6b1ce1c8e50cb33cd654b54e99c0ac4e9a34ac550a102f273d9"
+                      },
+                      {
+                          "Path":  "toolkit\\r4data\\engine\\reference_level\\level_assets\\apex\\resources\\engine_checker_destruction.xbm",
+                          "Length":  4918216,
+                          "SHA256":  "693e0c37012495d2a84467d05f74f99e2277343448fe67e415ec4c8347405bca"
+                      },
+                      {
+                          "Path":  "toolkit\\r4data\\engine\\reference_level\\level_assets\\dynamic_decals\\glow_01.xbm",
+                          "Length":  306794,
+                          "SHA256":  "70fcc93b2b75b1b6f12c0fddf16da7e40c6df8beb8e8b2eaded0c00bf44191e0"
+                      },
+                      {
+                          "Path":  "toolkit\\r4data\\engine\\reference_level\\level_assets\\dynamic_decals\\spawned_decal_1.xbm",
+                          "Length":  4904384,
+                          "SHA256":  "c11f651c1476d59cfea0d61c5cb695020cea093e807af393fdb422515d8e20bb"
+                      },
+                      {
+                          "Path":  "toolkit\\r4data\\engine\\reference_level\\level_assets\\level_blockout\\engine_checker_purple.xbm",
+                          "Length":  4918508,
+                          "SHA256":  "c9f06b8428e2f4c69ed1b1bd3f5d547aa71282740c7da1343b9e66656d0867b0"
+                      },
+                      {
+                          "Path":  "toolkit\\r4data\\engine\\reference_level\\level_assets\\level_blockout\\path_texture.xbm",
+                          "Length":  4906036,
+                          "SHA256":  "b6f369a05184453bef5136728d83ff7254af29de2a4e96789f182f92dade9c42"
+                      },
+                      {
+                          "Path":  "toolkit\\r4data\\engine\\reference_level\\level_assets\\level_blockout\\path_texture_blue.xbm",
+                          "Length":  4907514,
+                          "SHA256":  "b912da84ae6d35a7bebdc6f93f013ecbe0f788d3cb1dc93c005526af61d04763"
+                      },
+                      {
+                          "Path":  "toolkit\\r4data\\engine\\reference_level\\level_assets\\level_blockout\\path_texture_n.xbm",
+                          "Length":  5606023,
+                          "SHA256":  "80aec7ba2393574a6c75277e8984ac862cd250f6dd965247c7d1b9e0d9329b34"
+                      },
+                      {
+                          "Path":  "toolkit\\r4data\\engine\\reference_level\\level_assets\\level_blockout\\path_texture_red.xbm",
+                          "Length":  4906156,
+                          "SHA256":  "d6f22731115ce25109132385350c657448856261866577690815143e77d5e2e6"
+                      },
+                      {
+                          "Path":  "toolkit\\r4data\\engine\\reference_level\\level_assets\\static_decals\\static_decal.xbm",
+                          "Length":  4924922,
+                          "SHA256":  "5533a37ae172552b605ba3e338c8a19f9e71057ca84d59bdf9a59b224a061533"
+                      },
+                      {
+                          "Path":  "toolkit\\r4data\\engine\\reference_level\\level_assets\\temporary\\pbr\\detailmap_leather_01.xbm",
+                          "Length":  1399109,
+                          "SHA256":  "01c60ddb9587d4a22332276c883b31e36e1e937889dcbff92e887958bcf0ee09"
+                      },
+                      {
+                          "Path":  "toolkit\\r4data\\engine\\reference_level\\level_assets\\temporary\\pbr\\eye_d02.xbm",
+                          "Length":  1093342,
+                          "SHA256":  "9747cb165bbae7a0f5ca9059e3e186f4982c012577eb48582b6a080fdad56de6"
+                      },
+                      {
+                          "Path":  "toolkit\\r4data\\engine\\reference_level\\level_assets\\temporary\\pbr\\eye_detailmap.xbm",
+                          "Length":  350503,
+                          "SHA256":  "7b327039b0869f5f3990e5c6e763759c8db927626a9330243e711d3c36309ffb"
+                      },
+                      {
+                          "Path":  "toolkit\\r4data\\engine\\reference_level\\level_assets\\temporary\\pbr\\eye_n01.xbm",
+                          "Length":  1137055,
+                          "SHA256":  "5b361d5ab1c28da50546d46f815a43325b4bc8dad9587cff9b24e947e49bbe3a"
+                      },
+                      {
+                          "Path":  "toolkit\\r4data\\engine\\reference_level\\level_assets\\temporary\\pbr\\hair_long_02_d01.xbm",
+                          "Length":  2797225,
+                          "SHA256":  "ff73b4d961bcf8965080992dd64abf9d2025dd1e2d51aa920b85514d38060ace"
+                      },
+                      {
+                          "Path":  "toolkit\\r4data\\engine\\reference_level\\level_assets\\temporary\\pbr\\hair_long_02_n01.xbm",
+                          "Length":  2797227,
+                          "SHA256":  "37f3ed0ea35d7ae005d6a63445e7f2b357b02ac3017d06998fbb80cab8b18365"
+                      },
+                      {
+                          "Path":  "toolkit\\r4data\\engine\\reference_level\\level_assets\\temporary\\pbr\\woman_average__body_a.xbm",
+                          "Length":  19574445,
+                          "SHA256":  "d79b240d3c6785e2d1a97e51ce3acb57c009034d0a173fc5b954a5f19ed9d49a"
+                      },
+                      {
+                          "Path":  "toolkit\\r4data\\engine\\reference_level\\level_assets\\temporary\\pbr\\woman_average__body_d.xbm",
+                          "Length":  19574535,
+                          "SHA256":  "d9114c7b40706e093a20b43387e5bb0a1ae96a320473fc84c3edb5b4adad3d87"
+                      },
+                      {
+                          "Path":  "toolkit\\r4data\\engine\\reference_level\\level_assets\\temporary\\pbr\\woman_average__body_n.xbm",
+                          "Length":  19574531,
+                          "SHA256":  "fe90636027d071fa2e5a409acb45b192649efefc6b292a60dc4168baccc8fe2c"
+                      },
+                      {
+                          "Path":  "toolkit\\r4data\\engine\\reference_level\\world\\engine_checker.xbm",
+                          "Length":  4917014,
+                          "SHA256":  "57b7dc90aa7714c46537bd31ec7326e89cba99be4da47f740e5ce2a4f22ffa0b"
+                      },
+                      {
+                          "Path":  "toolkit\\r4data\\engine\\swf\\videodebughud.redswf",
+                          "Length":  4569,
+                          "SHA256":  "6f1b44cc770c39e0cb4675e2a500fd0c938b8aee434c6e14ae818792dbcec303"
+                      },
+                      {
+                          "Path":  "toolkit\\r4data\\engine\\swf\\videoplayer.redswf",
+                          "Length":  7077,
+                          "SHA256":  "76733613431aed6fe72c8d8ad029bd041b16c5bb375d03fa4fbeae2dd88a5707"
+                      },
+                      {
+                          "Path":  "toolkit\\r4data\\engine\\textures\\BlueNoiseTexture.xbm",
+                          "Length":  750508,
+                          "SHA256":  "af3483437d558dd19f9bce87f81aea7b6a739c82f78f8281d258e53c6201f4d8"
+                      },
+                      {
+                          "Path":  "toolkit\\r4data\\engine\\textures\\bokeh.xbm",
+                          "Length":  38746,
+                          "SHA256":  "ccfa76177b6edb2ac59c9f6776fac3052559a0a8e8c25e2691562c0bd1879193"
+                      },
+                      {
+                          "Path":  "toolkit\\r4data\\engine\\textures\\environment_brdf_lut.xbm",
+                          "Length":  1071389,
+                          "SHA256":  "da0052bf59e53731c6b7154f2392e1272df1810713103a4745236bb5c51b04df"
+                      },
+                      {
+                          "Path":  "toolkit\\r4data\\engine\\textures\\normals_best_fit.xbm",
+                          "Length":  2097940,
+                          "SHA256":  "a847a39cee63317db744aed88de01e301ca98aea8ac519664e72ce82158e3c38"
+                      },
+                      {
+                          "Path":  "toolkit\\r4data\\engine\\textures\\brushes\\brush.xbm",
+                          "Length":  1398501,
+                          "SHA256":  "3247be22d71ed3850ac0eabcbb4cef94b39805d14be641ee4e4deebd57148f7f"
+                      },
+                      {
+                          "Path":  "toolkit\\r4data\\engine\\textures\\brushes\\brush_32f.xbm",
+                          "Length":  1398501,
+                          "SHA256":  "3247be22d71ed3850ac0eabcbb4cef94b39805d14be641ee4e4deebd57148f7f"
+                      },
+                      {
+                          "Path":  "toolkit\\r4data\\engine\\textures\\brushes\\brush_hard.xbm",
+                          "Length":  1398506,
+                          "SHA256":  "69ef293a607d3dd7464810ccc32d9f34c43ce4ba1f029b78d225a48c324b7a74"
+                      },
+                      {
+                          "Path":  "toolkit\\r4data\\engine\\textures\\brushes\\brush_rgba8.xbm",
+                          "Length":  1398455,
+                          "SHA256":  "e79a16865d1cc1b3129e77d78bdb654a8152c7f2fdbd6b8f4e8b5eb031aa77d9"
+                      },
+                      {
+                          "Path":  "toolkit\\r4data\\engine\\textures\\brushes\\circle.xbm",
+                          "Length":  349931,
+                          "SHA256":  "c0b8060e404313b7c7655728c19c7e9dc27403f110c24595f503bb177273b06b"
+                      },
+                      {
+                          "Path":  "toolkit\\r4data\\engine\\textures\\brushes\\dopefish.xbm",
+                          "Length":  1398764,
+                          "SHA256":  "10433a17cc1825a1ea947598b2bd56302d41015aee1b604b80e5d68152c1241a"
+                      },
+                      {
+                          "Path":  "toolkit\\r4data\\engine\\textures\\brushes\\heightmapbrush.xbm",
+                          "Length":  349960,
+                          "SHA256":  "7a30362674c98718ec2f9fff107c98d2b9283beb3cfbc1df6bbeb0a6b0cd5094"
+                      },
+                      {
+                          "Path":  "toolkit\\r4data\\engine\\textures\\brushes\\heightmapbrush3.xbm",
+                          "Length":  349979,
+                          "SHA256":  "3936d922b78694d0dd5a58e50c71dff8b67ed88c6bd49bc4b5c0e2751409380f"
+                      },
+                      {
+                          "Path":  "toolkit\\r4data\\engine\\textures\\brushes\\heightmapbrushsmooth.xbm",
+                          "Length":  1398576,
+                          "SHA256":  "3d77e25bdbbb6d932e2caa5dfa4814356f6a504d0f8440ff042f2f67eb8f2792"
+                      },
+                      {
+                          "Path":  "toolkit\\r4data\\engine\\textures\\cubes\\env\\env_xn.xbm",
+                          "Length":  87698,
+                          "SHA256":  "8d58897760fcdc9ba43df3050a8c0519c1e3373249ccab1a64d238df7d721153"
+                      },
+                      {
+                          "Path":  "toolkit\\r4data\\engine\\textures\\cubes\\env\\env_xp.xbm",
+                          "Length":  87698,
+                          "SHA256":  "890256264814daec45815376370a5e6ca6b8edfc5f02c5512235b47858605854"
+                      },
+                      {
+                          "Path":  "toolkit\\r4data\\engine\\textures\\cubes\\env\\env_yn.xbm",
+                          "Length":  87698,
+                          "SHA256":  "e990cb9fa8a94b117593356158199ed3042db716d65aca965a02a00597e76010"
+                      },
+                      {
+                          "Path":  "toolkit\\r4data\\engine\\textures\\cubes\\env\\env_yp.xbm",
+                          "Length":  87698,
+                          "SHA256":  "6b7d651e3281f78964c67ba63de9e97754323789a4d752fdc79ff497bafae9b5"
+                      },
+                      {
+                          "Path":  "toolkit\\r4data\\engine\\textures\\cubes\\env\\env_zn.xbm",
+                          "Length":  87698,
+                          "SHA256":  "2acf264d38c4126f9a60ebb30ae8cbd7c21cb51e58ec2afb0b84f35f0a778156"
+                      },
+                      {
+                          "Path":  "toolkit\\r4data\\engine\\textures\\cubes\\env\\env_zp.xbm",
+                          "Length":  87698,
+                          "SHA256":  "516905cf520f288746d4cf1d2fb0d373e22625deff1af40d6c9f76898a6d0095"
+                      },
+                      {
+                          "Path":  "toolkit\\r4data\\engine\\textures\\editor\\black.xbm",
+                          "Length":  865,
+                          "SHA256":  "2ba1d6b968821477d27ef61e90237ebc684fb6aeb90a309f14e0ef02927df208"
+                      },
+                      {
+                          "Path":  "toolkit\\r4data\\engine\\textures\\editor\\blue_d01.xbm",
+                          "Length":  20513,
+                          "SHA256":  "5858d3300a4dd688c87249dc6b5fddacb2cd0d8a5cf4cf423a8ff37de694d9ca"
+                      },
+                      {
+                          "Path":  "toolkit\\r4data\\engine\\textures\\editor\\checker_d.xbm",
+                          "Length":  4910950,
+                          "SHA256":  "306b6aa8d91b974d4396dc2866272dc524b53ace550e76da1d8f474efff751a9"
+                      },
+                      {
+                          "Path":  "toolkit\\r4data\\engine\\textures\\editor\\checker_h.xbm",
+                          "Length":  1225440,
+                          "SHA256":  "b0ccad663f489855f7428d22f3a4051290b9b407a376b34a7b2502f29fcb5f11"
+                      },
+                      {
+                          "Path":  "toolkit\\r4data\\engine\\textures\\editor\\checker_n.xbm",
+                          "Length":  1227504,
+                          "SHA256":  "53113946e553391caea57df20109753ed717b7ffcad0ebad998a28c3c210a73d"
+                      },
+                      {
+                          "Path":  "toolkit\\r4data\\engine\\textures\\editor\\collision.xbm",
+                          "Length":  319116,
+                          "SHA256":  "d5946b83bff1d1aec633d16debccdec51a2b5fdc3f8a3afe1e957179824c22e5"
+                      },
+                      {
+                          "Path":  "toolkit\\r4data\\engine\\textures\\editor\\debug.xbm",
+                          "Length":  78709,
+                          "SHA256":  "b14bba902aa80078aefe4a85865349175effff4946a42601b9ba2c1cfdde7f7a"
+                      },
+                      {
+                          "Path":  "toolkit\\r4data\\engine\\textures\\editor\\grey.xbm",
+                          "Length":  2027,
+                          "SHA256":  "dd3c4adab42485c905cc17425467059e43cacf22ebf53ed61d5c7d16f9678775"
+                      },
+                      {
+                          "Path":  "toolkit\\r4data\\engine\\textures\\editor\\normal.xbm",
+                          "Length":  760,
+                          "SHA256":  "2b711d1bc4c0fcbb16e7b084bf2669586368eb499e9376d5825d66c9735e3f0f"
+                      },
+                      {
+                          "Path":  "toolkit\\r4data\\engine\\textures\\editor\\normalblend.xbm",
+                          "Length":  872,
+                          "SHA256":  "af68f74d4f3f46a55c3408bd5bdbae201df40407bc7578f161c3a4390ea3f7cc"
+                      },
+                      {
+                          "Path":  "toolkit\\r4data\\engine\\textures\\editor\\red_d01.xbm",
+                          "Length":  20512,
+                          "SHA256":  "ebe51d5badce84e522c290337fb1584f96725c56ba2ab1f53b17482d250168e2"
+                      },
+                      {
+                          "Path":  "toolkit\\r4data\\engine\\textures\\editor\\white.xbm",
+                          "Length":  2042,
+                          "SHA256":  "c073f8d5386742b8ca39c449e4a167082c49879a6c33a465eb761ccd6594d133"
+                      },
+                      {
+                          "Path":  "toolkit\\r4data\\engine\\textures\\icons\\actionpointicon.xbm",
+                          "Length":  20001,
+                          "SHA256":  "7937a86e8047f8d685e4e232e4e7cb292f5daebe701dceb5c140159eee809613"
+                      },
+                      {
+                          "Path":  "toolkit\\r4data\\engine\\textures\\icons\\aimicon.xbm",
+                          "Length":  77967,
+                          "SHA256":  "fa4f93e71c87b16c3fe6971bb5348653fb624f8d5283c45f77b4fd844caf008c"
+                      },
+                      {
+                          "Path":  "toolkit\\r4data\\engine\\textures\\icons\\birds_manager.xbm",
+                          "Length":  77364,
+                          "SHA256":  "994d281abba4c2dca865d6c414766558e46800d2ae737b74fadaa78210036d04"
+                      },
+                      {
+                          "Path":  "toolkit\\r4data\\engine\\textures\\icons\\birds_swarm.xbm",
+                          "Length":  77357,
+                          "SHA256":  "6f8fdbc369c3dd61367a8397824fc5568b051478a7f08971afd2459e110467f8"
+                      },
+                      {
+                          "Path":  "toolkit\\r4data\\engine\\textures\\icons\\cameraicon.xbm",
+                          "Length":  77356,
+                          "SHA256":  "9e1d41ad2c5b766c03fb590aa92f2c62ffe27823234f256e01b7e5f9c27b9183"
+                      },
+                      {
+                          "Path":  "toolkit\\r4data\\engine\\textures\\icons\\dimmericon.xbm",
+                          "Length":  77356,
+                          "SHA256":  "c015910d69410a4dbf9ea2a292b402c1b194d6cfd969878a5cf5909d971b08ea"
+                      },
+                      {
+                          "Path":  "toolkit\\r4data\\engine\\textures\\icons\\lighticon.xbm",
+                          "Length":  77355,
+                          "SHA256":  "97b2392e5af2b44a51ffd73ff955c6152aadb7f3f8905b18a842fa8c05741248"
+                      },
+                      {
+                          "Path":  "toolkit\\r4data\\engine\\textures\\icons\\lightpointicon.xbm",
+                          "Length":  77360,
+                          "SHA256":  "25b9deae3a318dfd43bf91309b31d81596bc97b41ab4ca0d01e0edd6bf094773"
+                      },
+                      {
+                          "Path":  "toolkit\\r4data\\engine\\textures\\icons\\lightspoticon.xbm",
+                          "Length":  77359,
+                          "SHA256":  "d04e3848ec363cd8107e0b9df4aac031e166a9f9a5c450e839f13b807f10fa94"
+                      },
+                      {
+                          "Path":  "toolkit\\r4data\\engine\\textures\\icons\\meshicon.xbm",
+                          "Length":  77354,
+                          "SHA256":  "6892f6b3df73bba7194b6743a24e1de69af096f34238e9c6c34e867b98fad209"
+                      },
+                      {
+                          "Path":  "toolkit\\r4data\\engine\\textures\\icons\\particleIcon.xbm",
+                          "Length":  88042,
+                          "SHA256":  "e85f3079c871cef64b0a1a9e6ecec60712923a5d8a879c7c9c78ad0615468762"
+                      },
+                      {
+                          "Path":  "toolkit\\r4data\\engine\\textures\\icons\\sceneicon.xbm",
+                          "Length":  77355,
+                          "SHA256":  "d13863ce30b1e73843b906fc6f1f49a70056300b8a524c915369d5de7854a14e"
+                      },
+                      {
+                          "Path":  "toolkit\\r4data\\engine\\textures\\icons\\sloticon.xbm",
+                          "Length":  77354,
+                          "SHA256":  "f7abd79c5a746b57dffb25e12abe660ca9490628dcf478ff11dfef3abfad55ad"
+                      },
+                      {
+                          "Path":  "toolkit\\r4data\\engine\\textures\\icons\\soundicon.xbm",
+                          "Length":  77355,
+                          "SHA256":  "73c6d5146b6703b3337c42f4223f39f0744517a052edb7593f1052a6753a8a98"
+                      },
+                      {
+                          "Path":  "toolkit\\r4data\\engine\\textures\\icons\\vertexicon.xbm",
+                          "Length":  77356,
+                          "SHA256":  "db909f7720a62c5bc28e41342b29feeb31541f5ac0cfa69c139fe2867d9d6cee"
+                      },
+                      {
+                          "Path":  "toolkit\\r4data\\engine\\textures\\icons\\waypointicon.xbm",
+                          "Length":  77358,
+                          "SHA256":  "4637990897a50d6711896a67a516bb73994e9dec09b1a884d62aa44deaf5f695"
+                      },
+                      {
+                          "Path":  "toolkit\\r4data\\engine\\textures\\icons\\witcher.xbm",
+                          "Length":  2447373,
+                          "SHA256":  "4a71d5f8e590d736615d479f7905a5f52a22573f6407ad5e8cfac9c3b5811736"
+                      },
+                      {
+                          "Path":  "toolkit\\r4data\\engine\\textures\\icons\\markers\\default_sticker_texture.xbm",
+                          "Length":  77328,
+                          "SHA256":  "a0ff829e76f23e01d3f95ff71e82ab9ff7c5841390bac223d6995f250c69aa34"
+                      },
+                      {
+                          "Path":  "toolkit\\r4data\\engine\\textures\\icons\\markers\\poi\\communityMarker.xbm",
+                          "Length":  2529,
+                          "SHA256":  "448a8311fa6db35e2360e493e2fa39170ebec6e71bca73e7e50a3acfd17b0a66"
+                      },
+                      {
+                          "Path":  "toolkit\\r4data\\engine\\textures\\icons\\markers\\poi\\cutsceneMarker.xbm",
+                          "Length":  2627,
+                          "SHA256":  "991387f4bc62c34f95ab81b519338fc6aa8839ff325be36adc2d99cb47ad624f"
+                      },
+                      {
+                          "Path":  "toolkit\\r4data\\engine\\textures\\icons\\markers\\poi\\dungeonMarker.xbm",
+                          "Length":  2579,
+                          "SHA256":  "1478b5750867a5de8937c692d8a8d1653a9119fbe9aa760002967013a378ed6c"
+                      },
+                      {
+                          "Path":  "toolkit\\r4data\\engine\\textures\\icons\\markers\\poi\\gameplayMarker.xbm",
+                          "Length":  2682,
+                          "SHA256":  "55355d32c75c615235bad7a6f3a045b9091a90cc0b9e14400ea60c30becd63c4"
+                      },
+                      {
+                          "Path":  "toolkit\\r4data\\engine\\textures\\icons\\markers\\poi\\harborMarker.xbm",
+                          "Length":  2634,
+                          "SHA256":  "d04e6ee1175f1b4948781d1143089e67a4d8df27c013154271fbaebb7cc9752f"
+                      },
+                      {
+                          "Path":  "toolkit\\r4data\\engine\\textures\\icons\\markers\\poi\\interiorMarker.xbm",
+                          "Length":  2573,
+                          "SHA256":  "c1534f0a56e1dee6687cd045a396af380bc391008d0d82888c727dbaf0799890"
+                      },
+                      {
+                          "Path":  "toolkit\\r4data\\engine\\textures\\icons\\markers\\poi\\landmarkMarker.xbm",
+                          "Length":  2523,
+                          "SHA256":  "b241e3b8f435294675d263113829202566c6061dc44dd03e4cbcd93105422dbe"
+                      },
+                      {
+                          "Path":  "toolkit\\r4data\\engine\\textures\\icons\\markers\\poi\\moodMarker.xbm",
+                          "Length":  2508,
+                          "SHA256":  "6f19d050e9150d65e6b6893eaccb9bd534cf2ee074754fcd5d921f1f99ebb356"
+                      },
+                      {
+                          "Path":  "toolkit\\r4data\\engine\\textures\\icons\\markers\\poi\\questMarker.xbm",
+                          "Length":  2629,
+                          "SHA256":  "78a1eb3c35edebb92c1e1add986604cc810c7d7c2e42794ba0432e859d036b2e"
+                      },
+                      {
+                          "Path":  "toolkit\\r4data\\engine\\textures\\icons\\markers\\poi\\roadSignMarker.xbm",
+                          "Length":  2596,
+                          "SHA256":  "58b5cc2f492c9f6055b34452a4ecaf06361808bef0e77af9646c1f23942dc2f6"
+                      },
+                      {
+                          "Path":  "toolkit\\r4data\\engine\\textures\\icons\\markers\\poi\\settlementMarker.xbm",
+                          "Length":  2557,
+                          "SHA256":  "91fd2127d39abdc45dbfa7a116c31a3c617495a2c66edf0172553f809908c0b1"
+                      },
+                      {
+                          "Path":  "toolkit\\r4data\\engine\\textures\\icons\\markers\\poi\\sideQuestMarker.xbm",
+                          "Length":  2617,
+                          "SHA256":  "1825b956aaccb92cdb3bd3a7b987dbe5b53134c16c800204a7c3b4ef4e9d3cc9"
+                      },
+                      {
+                          "Path":  "toolkit\\r4data\\engine\\thumbnails\\thumbnail_plane_diffuse.xbm",
+                          "Length":  4894065,
+                          "SHA256":  "42fa428874c8399eb10c2f15379d5e527ded469b0afb3746cb909528e8e37fff"
+                      },
+                      {
+                          "Path":  "toolkit\\r4data\\gameplay\\gui_new\\swf\\worldmap\\panel_worldmap.redswf",
+                          "Length":  8941898,
+                          "SHA256":  "f7f3ab0934e01298e2ef1e50d41977e18395517cf5e6427e6a772c53337dd5fe"
+                      },
+                      {
+                          "Path":  "toolkit\\r4data\\items\\weapons\\additional\\model\\wildhunt_axe_01_n01.xbm",
+                          "Length":  2578233,
+                          "SHA256":  "63e2a2880b135aa7402ef50244126f194af78e792b12abbc9cde79ecb12910e9"
+                      },
+                      {
+                          "Path":  "toolkit\\r4data\\items\\weapons\\additional\\model\\wildhunt_halberd_01_n01.xbm",
+                          "Length":  2589531,
+                          "SHA256":  "f74d5582667e9113ea2222764c584c36323917b825e7025049bd6187cfcdd857"
+                      },
+                      {
+                          "Path":  "toolkit\\r4data\\items\\weapons\\additional\\model\\wildhunt_hammer_01_n01.xbm",
+                          "Length":  2594064,
+                          "SHA256":  "00c5e255ccbacef100efa42210d1933ea05b5e55b453d01c3e4478bcb6762309"
+                      },
+                      {
+                          "Path":  "toolkit\\r4data\\items\\weapons\\additional\\model\\wildhunt_spear_01_n01.xbm",
+                          "Length":  2584747,
+                          "SHA256":  "b2ccb4f948c270e07d31fba2a7248db90dd14efd8452754c380f11daf3c81554"
+                      },
+                      {
+                          "Path":  "toolkit\\r4data\\verification\\modified_map\\panel_worldmap.redswf",
+                          "Length":  8938639,
+                          "SHA256":  "2b5a02eeebab3009e95615ef655b405074fd5506f233bc36b215102c4b00b618"
+                      },
+                      {
+                          "Path":  "toolkit\\r4data\\verification\\vector_control\\blackscreen.redswf",
+                          "Length":  4962,
+                          "SHA256":  "29927e37923fd44841663f96d14b0744e0c01a39e304e5fd75ed749c5846b5b4"
+                      },
+                      {
+                          "Path":  "toolkit\\bin\\verification\\atlas-original.xbm",
+                          "Length":  27047270,
+                          "SHA256":  "2b684b19fd046802a0dcb04ef62fd4ee9e9270841b416e4d694b17a1284a5932"
+                      },
+                      {
+                          "Path":  "fixtures\\panel_worldmap-original.redswf",
+                          "Length":  8941898,
+                          "SHA256":  "f7f3ab0934e01298e2ef1e50d41977e18395517cf5e6427e6a772c53337dd5fe"
+                      }
+                  ],
+    "ActiveProcesses":  [
+
+                        ],
+    "NewGameProfileRootFiles":  [
+
+                                ],
+    "CopiedUiSha256":  "813d92834e69cc901220f3fdb34fc20acf485bdb0a3dd8c6a21d89660001778f"
+}

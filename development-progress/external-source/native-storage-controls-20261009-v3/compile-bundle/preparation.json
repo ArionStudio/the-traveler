@@ -1,0 +1,32 @@
+{
+  "schemaVersion": 1,
+  "operation": "native-storage-controls60-20261009-c8728bc68aa64e4c81cf7919db80898c",
+  "windowsRoot": "C:/WitcherMod/verification/native-storage-controls60-20261009-c8728bc68aa64e4c81cf7919db80898c",
+  "sourceCount": 60,
+  "sourceManifestSHA256": "87d000d6847a52321e7d70e7938a498694c3cb1eccca6e87088b2e12ad9b8e48",
+  "runnerSHA256": "9c8e87ccee48e3b79f11a02c56f9f5bec8549aadc19b2af508fbdd2619d19f77",
+  "compileScriptSHA256": "4da4c977ea201849f42bd44e48d94d4b2e2b99a96ee4398735803b2d814864b4",
+  "priorLocalBundle": "/tmp/witcher-audit/run-preferences-copy60-20261009-v6",
+  "priorCompileRoot": "C:/WitcherMod/verification/run-preferences-copy60-20261009-3c4d13cef83244a7a1200f2f34d59575",
+  "priorRunnerRoot": "C:/WitcherMod/verification/run-preferences-copy60-20261009-3c4d13cef83244a7a1200f2f34d59575",
+  "sourceBytesUnchanged": false,
+  "bothRuntimeRootsRebound": true,
+  "nativeExecuted": false,
+  "remoteAttemptChanged": false,
+  "unchangedSourceCount": 58,
+  "substitutions": {
+    "planner_checkpoint_library.ws": {
+      "beforeSHA256": "a526ac417a8e7cd9c2f7de089fb08676d63b72c02cffbfbd0c044c9825f83baf",
+      "nativeBOMSHA256": "73a01a03218a75f5c2cc37f8cd4c27544a4805849e44151cff117d23b90bb123",
+      "logicalSHA256": "ea61fa000030e4298e0156e9282c5e32e528b8739f69ab59e9eeacfeb9fa3fb4"
+    },
+    "traveler_registry_status.ws": {
+      "beforeSHA256": "28f2d308b4d3b99348ba2333503b6f4152fe0a4029808881bcfc9d16346143de",
+      "nativeBOMSHA256": "1181a50f6842573b7a90158f08426b3e84e2e3986a8217d1ade28f865e0e5919",
+      "logicalSHA256": "a4d7b9e1cd626a5d8994a400a53a7708c30e19a95ba84aeda4b0c6ba3f238b71"
+    }
+  },
+  "nativeCompiled": false,
+  "nativeControlRuntimeVerified": false,
+  "UIOrConfigurationIncluded": false
+}

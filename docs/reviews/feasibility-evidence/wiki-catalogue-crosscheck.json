@@ -1,0 +1,2104 @@
+{
+  "format": "witcher-wiki-crosscheck-v1",
+  "atUtc": "2026-10-06T17:28:27.231306+00:00",
+  "targetGameVersion": "5.00c",
+  "scope": "Additional community-wiki research and complete existing-citation inventory; selected high-risk claim comparison. Not a complete semantic content audit.",
+  "sourcePolicy": {
+    "communityWiki": "Witcher Wiki / Fandom; community content labelled CC-BY-SA on inspected indexed pages. Not labelled an official CDPR quest encyclopedia.",
+    "officialTechnicalWiki": "https://cdprojektred.atlassian.net/wiki/spaces/W3REDkit/overview",
+    "primaryNamesAndObservedState": "Current installed native string IDs, journal, quest graph, item IDs, FactsDB and exact loaded save generation.",
+    "wikiUse": "Discover omissions, supplement practical help, compare dependencies/choices/rewards/cutoffs. Link each added claim to its exact article; record conflicts and version limitations.",
+    "retrievalLimitation": "Fandom direct retrieval blocked by robots.txt. Used search-index excerpts, generally crawled 3–4 months earlier. Did not bypass robots, fetch revision IDs, download full wiki or claim article freshness.",
+    "publication": "Short paraphrases and per-claim links only; no copied complete walkthroughs or native journal prose. Content adaptation/license/assets review remains before distributing reproduced wiki material.",
+    "precedence": "Wiki assertions cannot override positive native completion evidence or manufacture past choices. Static corroboration is separate from validation of automatic rules on 5.00c.",
+    "linkPlacement": "Source links in step/help/choice or deadline details and research records, subject to spoiler visibility; ordinary map markers need not carry long URLs."
+  },
+  "counts": {
+    "questRecords": 452,
+    "pointRecords": 1647,
+    "existingWikiUrlStrings": 118,
+    "recordsWithExistingWikiLinks": 143,
+    "scopeIndexReferences": 12,
+    "indexExcerptsAvailable": 11,
+    "selectedClaimChecks": 22,
+    "distinctClaimSourcePages": 21,
+    "claimsByStatus": {
+      "source-conflict": 2,
+      "native-verification-needed": 12,
+      "catalogue-conflict": 3,
+      "catalogue-aligned-static": 3,
+      "coverage-gap": 2
+    },
+    "fullWikiArticleAuditCompleted": false,
+    "nativeRuleValidationCompleted": false
+  },
+  "sourceHashes": {
+    "app/src/world.json": "7365473d4865067400c24ca0d403f6a8ed64507af43397bd9d0a309d13cf6ed8"
+  },
+  "scopeIndices": [
+    {
+      "id": "base-main",
+      "url": "https://witcher.fandom.com/wiki/The_Witcher_3_main_quests",
+      "scope": "Zadania główne podstawki",
+      "indexedExcerptRetrieved": true,
+      "completeListReconciled": false
+    },
+    {
+      "id": "base-side",
+      "url": "https://witcher.fandom.com/wiki/The_Witcher_3_secondary_quests",
+      "scope": "Zadania poboczne podstawki, także nieoznaczone",
+      "indexedExcerptRetrieved": true,
+      "completeListReconciled": false
+    },
+    {
+      "id": "base-contracts",
+      "url": "https://witcher.fandom.com/wiki/The_Witcher_3_contracts",
+      "scope": "Zlecenia podstawki i darmowych DLC",
+      "indexedExcerptRetrieved": true,
+      "completeListReconciled": false
+    },
+    {
+      "id": "base-treasure",
+      "url": "https://witcher.fandom.com/wiki/The_Witcher_3_treasure_hunts",
+      "scope": "Poszukiwania skarbów i rynsztunku",
+      "indexedExcerptRetrieved": true,
+      "completeListReconciled": false
+    },
+    {
+      "id": "hos",
+      "url": "https://witcher.fandom.com/wiki/Hearts_of_Stone_quests",
+      "scope": "Serca z Kamienia: główne, poboczne, skarby",
+      "indexedExcerptRetrieved": true,
+      "completeListReconciled": false
+    },
+    {
+      "id": "baw",
+      "url": "https://witcher.fandom.com/wiki/Blood_and_Wine_quests",
+      "scope": "Krew i Wino: główne, poboczne, zlecenia, skarby",
+      "indexedExcerptRetrieved": true,
+      "completeListReconciled": false
+    },
+    {
+      "id": "decisions",
+      "url": "https://witcher.fandom.com/wiki/The_Witcher_3_decision_checklist",
+      "scope": "Przegląd wyborów i ich skutków",
+      "indexedExcerptRetrieved": true,
+      "completeListReconciled": false
+    },
+    {
+      "id": "gear",
+      "url": "https://witcher.fandom.com/wiki/The_Witcher_3_witcher_gear",
+      "scope": "Rynsztunek, schematy i nagrody bez osobnego zadania",
+      "indexedExcerptRetrieved": true,
+      "completeListReconciled": false
+    },
+    {
+      "id": "gwent",
+      "url": "https://witcher.fandom.com/wiki/Collect_%27Em_All",
+      "scope": "Kolekcja Gwinta podstawki i utracone okazje",
+      "indexedExcerptRetrieved": true,
+      "completeListReconciled": false
+    },
+    {
+      "id": "gwent-players",
+      "url": "https://witcher.fandom.com/wiki/Gwent_players",
+      "scope": "Gracze Gwinta: lista do dalszej weryfikacji",
+      "indexedExcerptRetrieved": false,
+      "completeListReconciled": false
+    },
+    {
+      "id": "achievements",
+      "url": "https://witcher.fandom.com/wiki/The_Witcher_3_achievements",
+      "scope": "Osiągnięcia podstawki i dodatków",
+      "indexedExcerptRetrieved": true,
+      "completeListReconciled": false
+    },
+    {
+      "id": "boards",
+      "url": "https://witcher.fandom.com/wiki/Notice_board",
+      "scope": "Tablice i ponowne pojawianie się informacji",
+      "indexedExcerptRetrieved": true,
+      "completeListReconciled": false
+    }
+  ],
+  "claimChecks": [
+    {
+      "id": "lena-boundary",
+      "label": "Na łożu śmierci: sprzeczne punkty odcięcia",
+      "wikiClaim": "Infobox wymienia Imperial Audience, a treść wskazuje zakończenie Lilac and Gooseberries i wyjazd z prologu.",
+      "sources": [
+        {
+          "url": "https://witcher.fandom.com/wiki/On_Death%27s_Bed",
+          "kind": "community-wiki",
+          "retrieval": "search-index-excerpt",
+          "checkedAtUtc": "2026-10-06T17:28:27.231306+00:00",
+          "articleRevisionId": null,
+          "currentGameVersionVerified": false
+        }
+      ],
+      "matchedQuestKeys": [
+        "quest-42"
+      ],
+      "catalogueObservation": "Katalog ma już regułę przed wyjazdem i link. Wiki nie rozstrzyga dokładnego momentu blokady.",
+      "requiredFollowup": "Zweryfikować konkretny węzeł/warunek 5.00c. Późniejszy los Leny nie może cofać faktycznie ukończonego zadania.",
+      "status": "source-conflict",
+      "nativeRuntimeValidated": false,
+      "productionDataChanged": false,
+      "nativeRecordEvidence": [
+        {
+          "key": "quest-42",
+          "guid": "da94cd0c432b1ff98fe93c9479b4b234",
+          "nativeFile": "gameplay\\journal\\quests\\q002healingwoman.journal",
+          "type": "side",
+          "region": "WO",
+          "level": 2,
+          "requiresAny": [],
+          "saveState": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "skull-pickup",
+      "label": "Kryształowa czaszka: odebranie i oddanie osobno",
+      "wikiClaim": "Niepodniesiona czaszka znika po The Beast of White Orchard. Oddanie Yennefer ma osobne, późniejsze okazje.",
+      "sources": [
+        {
+          "url": "https://witcher.fandom.com/wiki/Crystal_skull",
+          "kind": "community-wiki",
+          "retrieval": "search-index-excerpt",
+          "checkedAtUtc": "2026-10-06T17:28:27.231306+00:00",
+          "articleRevisionId": null,
+          "currentGameVersionVerified": false
+        }
+      ],
+      "matchedQuestKeys": [],
+      "catalogueObservation": "Nie znaleziono dedykowanego rekordu przedmiotu po nazwie ani q001_crystal_skull w world.json. To nie dowodzi braku w innych warstwach aplikacji.",
+      "requiredFollowup": "Zmapować q001_crystal_skull, zebranie, przekazanie i usunięcie ze świata. Brak w obecnym ekwipunku nie dowodzi pominięcia.",
+      "status": "native-verification-needed",
+      "nativeRuntimeValidated": false,
+      "productionDataChanged": false,
+      "nativeRecordEvidence": []
+    },
+    {
+      "id": "viper-base",
+      "label": "Żmija: schematy podstawki",
+      "wikiClaim": "Podstawowe poszukiwanie dotyczy dwóch schematów mieczy w Białym Sadzie. Dokumenty prowadzą między dwiema lokalizacjami.",
+      "sources": [
+        {
+          "url": "https://witcher.fandom.com/wiki/Scavenger_Hunt%3A_Viper_School_Gear",
+          "kind": "community-wiki",
+          "retrieval": "search-index-excerpt",
+          "checkedAtUtc": "2026-10-06T17:28:27.231306+00:00",
+          "articleRevisionId": null,
+          "currentGameVersionVerified": false
+        }
+      ],
+      "matchedQuestKeys": [
+        "quest-85"
+      ],
+      "catalogueObservation": "Rekord ma GUID i saveState JS_Success w zapisanym snapshotcie; pięć checkpointów nie jest pięcioma wymaganymi schematami.",
+      "requiredFollowup": "Sprawdzić stan bieżącego zapisu, licznik 0/2 i kolejność pozyskania dokumentów. Snapshot katalogu nie jest dowodem działania importera.",
+      "status": "native-verification-needed",
+      "nativeRuntimeValidated": false,
+      "productionDataChanged": false,
+      "nativeRecordEvidence": [
+        {
+          "key": "quest-85",
+          "guid": "aa5d86a4401e48117c74b6ac7a80cbb3",
+          "nativeFile": "gameplay\\journal\\quests\\th1001viper.journal",
+          "type": "treasure",
+          "region": "WO",
+          "level": 6,
+          "requiresAny": [
+            "quest-2"
+          ],
+          "saveState": "JS_Success"
+        }
+      ]
+    },
+    {
+      "id": "viper-hos",
+      "label": "Żmija: osobne nagrody dodatku",
+      "wikiClaim": "Pancerz kupuje się od Mignole na aukcji; schemat stalowego miecza jest w skarbcu. Srebrny miecz jest gotową nagrodą w świecie O’Dimma. Brak osobnego zadania dla tego zestawu.",
+      "sources": [
+        {
+          "url": "https://witcher.fandom.com/wiki/Viper_School_Gear",
+          "kind": "community-wiki",
+          "retrieval": "search-index-excerpt",
+          "checkedAtUtc": "2026-10-06T17:28:27.231306+00:00",
+          "articleRevisionId": null,
+          "currentGameVersionVerified": false
+        }
+      ],
+      "matchedQuestKeys": [
+        "quest-320"
+      ],
+      "catalogueObservation": "Samo zaliczenie poszukiwania z Białego Sadu nie potwierdza zebrania wyposażenia dodatku.",
+      "requiredFollowup": "Osobne reguły dostępności sklepu, skarbca i alternatywnego finału. Rozdzielić przedmiot od schematu i postęp zadania od kolekcji.",
+      "status": "native-verification-needed",
+      "nativeRuntimeValidated": false,
+      "productionDataChanged": false,
+      "nativeRecordEvidence": [
+        {
+          "key": "quest-320",
+          "guid": "b554fbe941969ab77123a48a258002c0",
+          "nativeFile": "dlc\\ep1\\journal\\quests\\q603bank.journal",
+          "type": "main",
+          "region": "VE",
+          "level": 34,
+          "requiresAny": [
+            "quest-308"
+          ],
+          "saveState": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "cave-direct-start",
+      "label": "Jaskinia Snów: alternatywne rozpoczęcie",
+      "wikiClaim": "Po The King is Dead – Long Live the King można zgłosić się bezpośrednio do Niebieskiego Lugosa; skierowanie z Stranger in a Strange Land jest opcjonalną drogą.",
+      "sources": [
+        {
+          "url": "https://witcher.fandom.com/wiki/The_Cave_of_Dreams",
+          "kind": "community-wiki",
+          "retrieval": "search-index-excerpt",
+          "checkedAtUtc": "2026-10-06T17:28:27.231306+00:00",
+          "articleRevisionId": null,
+          "currentGameVersionVerified": false
+        }
+      ],
+      "matchedQuestKeys": [
+        "quest-183",
+        "quest-184"
+      ],
+      "catalogueObservation": "quest-183.requiresAny zawiera wyłącznie quest-184. Katalog traktuje opcjonalne skierowanie jako jedyny poprzednik.",
+      "requiredFollowup": "Zweryfikować natywny warunek aktywacji. Zastąpić pojedynczy wymagany poprzednik rzeczywistymi alternatywami dopiero po potwierdzeniu.",
+      "status": "catalogue-conflict",
+      "nativeRuntimeValidated": false,
+      "productionDataChanged": false,
+      "nativeRecordEvidence": [
+        {
+          "key": "quest-183",
+          "guid": "c15e13414a1d0af2bcca85ad001c5aea",
+          "nativeFile": "gameplay\\journal\\quests\\sq209weregildb.journal",
+          "type": "side",
+          "region": "SK",
+          "level": 14,
+          "requiresAny": [
+            "quest-184"
+          ],
+          "saveState": "unknown"
+        },
+        {
+          "key": "quest-184",
+          "guid": "5a628afb4d9faebd6c403a9a066b4ac2",
+          "nativeFile": "gameplay\\journal\\quests\\sq209weregild.journal",
+          "type": "side",
+          "region": "SK",
+          "level": 14,
+          "requiresAny": [
+            "quest-211"
+          ],
+          "saveState": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "cave-cutoff",
+      "label": "Jaskinia Snów: ostrzeżenie i blokada",
+      "wikiClaim": "Wiki mówi o konieczności ukończenia przed zakończeniem King’s Gambit.",
+      "sources": [
+        {
+          "url": "https://witcher.fandom.com/wiki/The_Cave_of_Dreams",
+          "kind": "community-wiki",
+          "retrieval": "search-index-excerpt",
+          "checkedAtUtc": "2026-10-06T17:28:27.231306+00:00",
+          "articleRevisionId": null,
+          "currentGameVersionVerified": false
+        }
+      ],
+      "matchedQuestKeys": [
+        "quest-183",
+        "quest-219"
+      ],
+      "catalogueObservation": "Katalog ustawia boundaryState started i wiąże wiele checkpointów Królewskiego gambitu. Wczesne ostrzeżenie nie jest dowodem już zaistniałej blokady.",
+      "requiredFollowup": "Odróżnić zalecany moment ostrzeżenia od rzeczywistego nieodwracalnego wydarzenia w grafie 5.00c.",
+      "status": "catalogue-conflict",
+      "nativeRuntimeValidated": false,
+      "productionDataChanged": false,
+      "nativeRecordEvidence": [
+        {
+          "key": "quest-183",
+          "guid": "c15e13414a1d0af2bcca85ad001c5aea",
+          "nativeFile": "gameplay\\journal\\quests\\sq209weregildb.journal",
+          "type": "side",
+          "region": "SK",
+          "level": 14,
+          "requiresAny": [
+            "quest-184"
+          ],
+          "saveState": "unknown"
+        },
+        {
+          "key": "quest-219",
+          "guid": "b5130ae1468a21710b7bd3b03fbe5499",
+          "nativeFile": "gameplay\\journal\\quests\\q206berserkers.journal",
+          "type": "side",
+          "region": "SK",
+          "level": 18,
+          "requiresAny": [
+            "quest-214",
+            "quest-213"
+          ],
+          "saveState": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "flesh-boundary",
+      "label": "Szemrane interesy: konkretny etap innego zadania",
+      "wikiClaim": "Rozmowa z Lambertem w Seven Cats Inn podczas Following the Thread zamyka dostęp.",
+      "sources": [
+        {
+          "url": "https://witcher.fandom.com/wiki/Flesh_for_Sale",
+          "kind": "community-wiki",
+          "retrieval": "search-index-excerpt",
+          "checkedAtUtc": "2026-10-06T17:28:27.231306+00:00",
+          "articleRevisionId": null,
+          "currentGameVersionVerified": false
+        }
+      ],
+      "matchedQuestKeys": [
+        "quest-133",
+        "quest-141"
+      ],
+      "catalogueObservation": "Katalog ma opis tego etapu i link; reguła jest bardziej szczegółowa niż samo ukończenie całego zadania.",
+      "requiredFollowup": "Potwierdzić mapowanie checkpointu rozmowy i pozytywny/negatywny stan po obu stronach granicy.",
+      "status": "catalogue-aligned-static",
+      "nativeRuntimeValidated": false,
+      "productionDataChanged": false,
+      "nativeRecordEvidence": [
+        {
+          "key": "quest-133",
+          "guid": "75ce57004b1f1bbe069237ae6d20ca0f",
+          "nativeFile": "gameplay\\journal\\quests\\mq2020fleshforcash.journal",
+          "type": "side",
+          "region": "SK",
+          "level": 12,
+          "requiresAny": [
+            "quest-206"
+          ],
+          "saveState": "unknown"
+        },
+        {
+          "key": "quest-141",
+          "guid": "23ebf49c4cd2bfb5a2d8fb94b27040a6",
+          "nativeFile": "gameplay\\journal\\quests\\sq106killbill.journal",
+          "type": "side",
+          "region": "VE",
+          "level": 11,
+          "requiresAny": [
+            "quest-206"
+          ],
+          "saveState": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "cosplay-proximity",
+      "label": "Rekonstrukcja: odejście od zdarzenia",
+      "wikiClaim": "Zdarzenie może zniknąć po odejściu bez rozpoczęcia; po zgodzie trzeba niezwłocznie podjąć śledztwo.",
+      "sources": [
+        {
+          "url": "https://witcher.fandom.com/wiki/Extreme_Cosplay",
+          "kind": "community-wiki",
+          "retrieval": "search-index-excerpt",
+          "checkedAtUtc": "2026-10-06T17:28:27.231306+00:00",
+          "articleRevisionId": null,
+          "currentGameVersionVerified": false
+        }
+      ],
+      "matchedQuestKeys": [
+        "quest-373"
+      ],
+      "catalogueObservation": "Katalog zawiera safetyWarnings, ale brak deadlines dla tego zadania.",
+      "requiredFollowup": "Potrzebny zweryfikowany warunek obszaru/fazy, nie tylko opis ostrzeżenia. Nie wymyślać promienia ani czasu.",
+      "status": "coverage-gap",
+      "nativeRuntimeValidated": false,
+      "productionDataChanged": false,
+      "nativeRecordEvidence": [
+        {
+          "key": "quest-373",
+          "guid": "a3b5e68e4d28eb216582b68d446da6ba",
+          "nativeFile": "dlc\\bob\\journal\\quests\\mq7007gargoyles.journal",
+          "type": "side",
+          "region": "TO",
+          "level": 40,
+          "requiresAny": [
+            "quest-333"
+          ],
+          "saveState": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "warble-deadline",
+      "label": "Pieśń rycerskiego serca: etap szturmu",
+      "wikiClaim": "Spotkanie z kapitanem de la Tour w Capture the Castle jest punktem odcięcia.",
+      "sources": [
+        {
+          "url": "https://witcher.fandom.com/wiki/The_Warble_of_a_Smitten_Knight",
+          "kind": "community-wiki",
+          "retrieval": "search-index-excerpt",
+          "checkedAtUtc": "2026-10-06T17:28:27.231306+00:00",
+          "articleRevisionId": null,
+          "currentGameVersionVerified": false
+        }
+      ],
+      "matchedQuestKeys": [
+        "quest-335",
+        "quest-403"
+      ],
+      "catalogueObservation": "Katalog ma regułę, dwa checkpointy i dokładny link.",
+      "requiredFollowup": "Potwierdzić właściwy z dwóch checkpointów i obsługę już ukończonego zadania.",
+      "status": "catalogue-aligned-static",
+      "nativeRuntimeValidated": false,
+      "productionDataChanged": false,
+      "nativeRecordEvidence": [
+        {
+          "key": "quest-335",
+          "guid": "ad9e547a40323aeb87ad21ae8ae49f72",
+          "nativeFile": "dlc\\bob\\journal\\quests\\sq701tournament.journal",
+          "type": "side",
+          "region": "TO",
+          "level": 35,
+          "requiresAny": [
+            "quest-333"
+          ],
+          "saveState": "unknown"
+        },
+        {
+          "key": "quest-403",
+          "guid": "b0e1312043a56e4483d0f5a0ee26759e",
+          "nativeFile": "dlc\\bob\\journal\\quests\\q703allforone.journal",
+          "type": "main",
+          "region": "TO",
+          "level": 47,
+          "requiresAny": [
+            "quest-392"
+          ],
+          "saveState": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "warble-choice",
+      "label": "Pieśń rycerskiego serca: moment wyboru metody",
+      "wikiClaim": "Według opisu wiki późniejszy rytuał realizuje wariant ustalony wcześniej przez ujawnienie lub zachowanie tajemnicy.",
+      "sources": [
+        {
+          "url": "https://witcher.fandom.com/wiki/The_Warble_of_a_Smitten_Knight",
+          "kind": "community-wiki",
+          "retrieval": "search-index-excerpt",
+          "checkedAtUtc": "2026-10-06T17:28:27.231306+00:00",
+          "articleRevisionId": null,
+          "currentGameVersionVerified": false
+        }
+      ],
+      "matchedQuestKeys": [
+        "quest-335"
+      ],
+      "catalogueObservation": "Katalog modeluje tajemnicę oraz metodę jako dwie decyzje, z jednostronnym requires przy wariancie transfer.",
+      "requiredFollowup": "Sprawdzić rzeczywiste wybory w scenach. Drzewo nie może proponować niezależnego przełączenia wariantu, gdy gra już je ustaliła.",
+      "status": "catalogue-conflict",
+      "nativeRuntimeValidated": false,
+      "productionDataChanged": false,
+      "nativeRecordEvidence": [
+        {
+          "key": "quest-335",
+          "guid": "ad9e547a40323aeb87ad21ae8ae49f72",
+          "nativeFile": "dlc\\bob\\journal\\quests\\sq701tournament.journal",
+          "type": "side",
+          "region": "TO",
+          "level": 35,
+          "requiresAny": [
+            "quest-333"
+          ],
+          "saveState": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "gwent-base-goal",
+      "label": "Gwint: kolekcja podstawki i dodatków",
+      "wikiClaim": "Collect ’Em All i Card Collector dotyczą podstawki; karty dodatków nie są wymagane do tego osiągnięcia.",
+      "sources": [
+        {
+          "url": "https://witcher.fandom.com/wiki/Collect_%27Em_All",
+          "kind": "community-wiki",
+          "retrieval": "search-index-excerpt",
+          "checkedAtUtc": "2026-10-06T17:28:27.231306+00:00",
+          "articleRevisionId": null,
+          "currentGameVersionVerified": false
+        },
+        {
+          "url": "https://witcher.fandom.com/wiki/Card_Collector",
+          "kind": "community-wiki",
+          "retrieval": "search-index-excerpt",
+          "checkedAtUtc": "2026-10-06T17:28:27.231306+00:00",
+          "articleRevisionId": null,
+          "currentGameVersionVerified": false
+        }
+      ],
+      "matchedQuestKeys": [],
+      "catalogueObservation": "Cele pełnej kolekcji i osiągnięcia mają różny zakres. Porównanie nie waliduje jeszcze całej listy kart.",
+      "requiredFollowup": "Oddzielić wymagania osiągnięcia, kolekcję z dodatkami i duplikaty. Nie wymagać kart dodatków do Card Collector.",
+      "status": "native-verification-needed",
+      "nativeRuntimeValidated": false,
+      "productionDataChanged": false,
+      "nativeRecordEvidence": []
+    },
+    {
+      "id": "gwent-ball",
+      "label": "Gwint: turniej podczas balu",
+      "wikiClaim": "Przy balu dostępne są trzy rundy z kartami. Pominięcie zwycięstw może zablokować Collect ’Em All.",
+      "sources": [
+        {
+          "url": "https://witcher.fandom.com/wiki/A_Matter_of_Life_and_Death_%28The_Witcher_3%29",
+          "kind": "community-wiki",
+          "retrieval": "search-index-excerpt",
+          "checkedAtUtc": "2026-10-06T17:28:27.231306+00:00",
+          "articleRevisionId": null,
+          "currentGameVersionVerified": false
+        }
+      ],
+      "matchedQuestKeys": [
+        "quest-145"
+      ],
+      "catalogueObservation": "Opis romansu i ukończenie misji nie są samodzielnym dowodem odebrania wszystkich kart.",
+      "requiredFollowup": "Wizytę podzielić na działania i kontrolować zdobyte karty/wygrane przed zamknięciem okazji.",
+      "status": "native-verification-needed",
+      "nativeRuntimeValidated": false,
+      "productionDataChanged": false,
+      "nativeRecordEvidence": [
+        {
+          "key": "quest-145",
+          "guid": "df5c103243cfd052056742b15e8c57b0",
+          "nativeFile": "gameplay\\journal\\quests\\sq301triss.journal",
+          "type": "side",
+          "region": "VE",
+          "level": 12,
+          "requiresAny": [
+            "guide-skarbhrabiegoreuvena",
+            "guide-poetawopaach"
+          ],
+          "saveState": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "gwent-reward",
+      "label": "Gwint: wybór nagrody u Zoltana",
+      "wikiClaim": "Lista kart do pominięcia wskazuje A Dangerous Game i wybór kart jako nagrody.",
+      "sources": [
+        {
+          "url": "https://witcher.fandom.com/wiki/Collect_%27Em_All",
+          "kind": "community-wiki",
+          "retrieval": "search-index-excerpt",
+          "checkedAtUtc": "2026-10-06T17:28:27.231306+00:00",
+          "articleRevisionId": null,
+          "currentGameVersionVerified": false
+        }
+      ],
+      "matchedQuestKeys": [
+        "quest-147"
+      ],
+      "catalogueObservation": "Katalog posiada decyzję zoltan-reward.",
+      "requiredFollowup": "Sprawdzić różnicę między wynikiem misji, faktyczną nagrodą i ewentualnymi innymi drogami zdobycia kart. Nie zakładać nieodwracalności wyłącznie z checklisty.",
+      "status": "native-verification-needed",
+      "nativeRuntimeValidated": false,
+      "productionDataChanged": false,
+      "nativeRecordEvidence": [
+        {
+          "key": "quest-147",
+          "guid": "4eaa1ca7489117629c84e0b02ea2f154",
+          "nativeFile": "gameplay\\journal\\quests\\sq310dangerousgame.journal",
+          "type": "side",
+          "region": "VE",
+          "level": 12,
+          "requiresAny": [
+            "guide-poetawopaach"
+          ],
+          "saveState": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "gwent-lugos-fallback",
+      "label": "Gwint: pojedynek i karta Lugosa",
+      "wikiClaim": "Strona opisuje utratę możliwości gry z Lugosem oraz późniejszy cel zdobycia jego karty przez przeszukanie.",
+      "sources": [
+        {
+          "url": "https://witcher.fandom.com/es/wiki/Gwynt%3A_estilo_de_Skellige",
+          "kind": "community-wiki",
+          "retrieval": "search-index-excerpt",
+          "checkedAtUtc": "2026-10-06T17:28:27.231306+00:00",
+          "articleRevisionId": null,
+          "currentGameVersionVerified": false
+        }
+      ],
+      "matchedQuestKeys": [
+        "quest-16"
+      ],
+      "catalogueObservation": "SafetyWarning już wspomina kartę w siedzibie. To nie jest pełne potwierdzenie przełączania celów ani zachowania na 5.00c.",
+      "requiredFollowup": "Osobno oznaczać niedostępny mecz i nadal możliwą kartę, zachowując natywne flagi/cel alternatywny.",
+      "status": "native-verification-needed",
+      "nativeRuntimeValidated": false,
+      "productionDataChanged": false,
+      "nativeRecordEvidence": [
+        {
+          "key": "quest-16",
+          "guid": "72ba3a674cfd722a0a378284f4e41bc2",
+          "nativeFile": "gameplay\\journal\\quests\\cgskellige.journal",
+          "type": "gwent",
+          "region": "SK",
+          "level": 0,
+          "requiresAny": [
+            "quest-212",
+            "quest-262"
+          ],
+          "saveState": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "notice-revisit",
+      "label": "Tablice: nowe informacje podczas postępu",
+      "wikiClaim": "Nowe ogłoszenia mogą pojawiać się po wydarzeniach; ten sam quest bywa na kilku tablicach, a po rozpoczęciu ogłoszenia znikają z pozostałych.",
+      "sources": [
+        {
+          "url": "https://witcher.fandom.com/wiki/Notice_board",
+          "kind": "community-wiki",
+          "retrieval": "search-index-excerpt",
+          "checkedAtUtc": "2026-10-06T17:28:27.231306+00:00",
+          "articleRevisionId": null,
+          "currentGameVersionVerified": false
+        }
+      ],
+      "matchedQuestKeys": [],
+      "catalogueObservation": "Już odwiedzona tablica nie jest automatycznie wyczerpana na całe przejście.",
+      "requiredFollowup": "Wizyta grupuje obecnie dostępne działania; nowe ogłoszenie tworzy nową czynność. Deduplikować zadanie, zachować ręczną kolejność.",
+      "status": "native-verification-needed",
+      "nativeRuntimeValidated": false,
+      "productionDataChanged": false,
+      "nativeRecordEvidence": []
+    },
+    {
+      "id": "dark-legacy-item",
+      "label": "Mroczne dziedzictwo: zachowany przedmiot",
+      "wikiClaim": "Figurka orła kupiona podczas aukcji otwiera A Dark Legacy po rozmontowaniu.",
+      "sources": [
+        {
+          "url": "https://witcher.fandom.com/wiki/Open_Sesame%21_%28Hearts_of_Stone%29",
+          "kind": "community-wiki",
+          "retrieval": "search-index-excerpt",
+          "checkedAtUtc": "2026-10-06T17:28:27.231306+00:00",
+          "articleRevisionId": null,
+          "currentGameVersionVerified": false
+        }
+      ],
+      "matchedQuestKeys": [
+        "quest-355",
+        "quest-320"
+      ],
+      "catalogueObservation": "Reguła już ostrzega o figurce w ekwipunku, ale mówi wprost, że odczyt jej nie sprawdza.",
+      "requiredFollowup": "Nie oznaczać zadania jako utraconego tylko dlatego, że aukcja zakończona i dziennik nieaktywny. Potrzebny stan przedmiotu/dokumentu.",
+      "status": "coverage-gap",
+      "nativeRuntimeValidated": false,
+      "productionDataChanged": false,
+      "nativeRecordEvidence": [
+        {
+          "key": "quest-355",
+          "guid": "b4a3b28249f6618ff20046849fdde92b",
+          "nativeFile": "dlc\\ep1\\journal\\quests\\ep1poi26b.journal",
+          "type": "treasure",
+          "region": "VE",
+          "level": 37,
+          "requiresAny": [
+            "quest-320"
+          ],
+          "saveState": "unknown"
+        },
+        {
+          "key": "quest-320",
+          "guid": "b554fbe941969ab77123a48a258002c0",
+          "nativeFile": "dlc\\ep1\\journal\\quests\\q603bank.journal",
+          "type": "main",
+          "region": "VE",
+          "level": 34,
+          "requiresAny": [
+            "quest-308"
+          ],
+          "saveState": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "reason-prerequisites",
+      "label": "Racja stanu: sprzeczne wymagania poradników",
+      "wikiClaim": "Opis osiągnięcia wymaga trzech ukończonych zadań spiskowych, lecz notatka An Eye for an Eye dopuszcza porażkę dwóch z nich przy spełnieniu pozostałych warunków.",
+      "sources": [
+        {
+          "url": "https://witcher.fandom.com/wiki/Assassin_of_Kings",
+          "kind": "community-wiki",
+          "retrieval": "search-index-excerpt",
+          "checkedAtUtc": "2026-10-06T17:28:27.231306+00:00",
+          "articleRevisionId": null,
+          "currentGameVersionVerified": false
+        },
+        {
+          "url": "https://witcher.fandom.com/wiki/An_Eye_for_an_Eye",
+          "kind": "community-wiki",
+          "retrieval": "search-index-excerpt",
+          "checkedAtUtc": "2026-10-06T17:28:27.231306+00:00",
+          "articleRevisionId": null,
+          "currentGameVersionVerified": false
+        }
+      ],
+      "matchedQuestKeys": [
+        "quest-301"
+      ],
+      "catalogueObservation": "SafetyWarning katalogu już rozróżnia te warianty. Nie można budować twardych wymagań celu tylko z uproszczonej listy osiągnięcia.",
+      "requiredFollowup": "Rozstrzygnąć warunki FactsDB i grafu dla aktualnej wersji, uwzględnić wymagane etapy zamiast samych statusów całych misji.",
+      "status": "source-conflict",
+      "nativeRuntimeValidated": false,
+      "productionDataChanged": false,
+      "nativeRecordEvidence": [
+        {
+          "key": "quest-301",
+          "guid": "05511846450f2a65e7f695ad31df9e94",
+          "nativeFile": "gameplay\\journal\\quests\\mq3035_emhyr.journal",
+          "type": "side",
+          "region": "VE",
+          "level": 30,
+          "requiresAny": [
+            "guide-najciemniejjestpodlatarnia"
+          ],
+          "saveState": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "last-wish-cutoff",
+      "label": "Ostatnie życzenie: odebranie Umy",
+      "wikiClaim": "Odebranie Umy we Wrońcach podczas Ugly Baby zamyka niewykonane The Last Wish.",
+      "sources": [
+        {
+          "url": "https://witcher.fandom.com/wiki/The_Last_Wish_%28quest%29?page=1",
+          "kind": "community-wiki",
+          "retrieval": "search-index-excerpt",
+          "checkedAtUtc": "2026-10-06T17:28:27.231306+00:00",
+          "articleRevisionId": null,
+          "currentGameVersionVerified": false
+        }
+      ],
+      "matchedQuestKeys": [
+        "quest-200",
+        "quest-229"
+      ],
+      "catalogueObservation": "Katalog ma konkretną regułę i wskazanie checkpointów.",
+      "requiredFollowup": "Zweryfikować etap odebrania, nie sam moment pojawienia się zadania Ugly Baby.",
+      "status": "catalogue-aligned-static",
+      "nativeRuntimeValidated": false,
+      "productionDataChanged": false,
+      "nativeRecordEvidence": [
+        {
+          "key": "quest-200",
+          "guid": "038c9de149ce76b68b594897daa76b87",
+          "nativeFile": "gameplay\\journal\\quests\\sq202yen.journal",
+          "type": "side",
+          "region": "SK",
+          "level": 15,
+          "requiresAny": [
+            "quest-174"
+          ],
+          "saveState": "unknown"
+        },
+        {
+          "key": "quest-229",
+          "guid": "ca9f7d30404727defa4173b3c7766a6a",
+          "nativeFile": "gameplay\\journal\\quests\\q401_konsylium.journal",
+          "type": "main",
+          "region": "KM",
+          "level": 19,
+          "requiresAny": [
+            "quest-174"
+          ],
+          "saveState": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "king-power-place",
+      "label": "Królewski gambit: miejsce mocy zależne od ścieżki",
+      "wikiClaim": "Ścieżka Cerys udostępnia miejsce mocy w przejściu z piwnicy; pozostałe ścieżki go nie otwierają.",
+      "sources": [
+        {
+          "url": "https://witcher.fandom.com/wiki/King%27s_Gambit",
+          "kind": "community-wiki",
+          "retrieval": "search-index-excerpt",
+          "checkedAtUtc": "2026-10-06T17:28:27.231306+00:00",
+          "articleRevisionId": null,
+          "currentGameVersionVerified": false
+        }
+      ],
+      "matchedQuestKeys": [
+        "quest-219"
+      ],
+      "catalogueObservation": "Decyzja skellige-ruler istnieje. Sam wybór władcy nie dowodzi, że dostęp do miejsca mocy jest już odwzorowany.",
+      "requiredFollowup": "Powiązać warunek miejsca z etapem ścieżki, uwzględnić je w celach pełnego przejścia i ostrzeżeniach bez ujawniania fabuły.",
+      "status": "native-verification-needed",
+      "nativeRuntimeValidated": false,
+      "productionDataChanged": false,
+      "nativeRecordEvidence": [
+        {
+          "key": "quest-219",
+          "guid": "b5130ae1468a21710b7bd3b03fbe5499",
+          "nativeFile": "gameplay\\journal\\quests\\q206berserkers.journal",
+          "type": "side",
+          "region": "SK",
+          "level": 18,
+          "requiresAny": [
+            "quest-214",
+            "quest-213"
+          ],
+          "saveState": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "nextgen-coverage",
+      "label": "Zawartość next-gen: nie zgubić polskich rekordów",
+      "wikiClaim": "In the Eternal Fire’s Shadow dodano w patchu 4.0 i prowadzi do poszukiwań zapomnianego rynsztunku.",
+      "sources": [
+        {
+          "url": "https://witcher.fandom.com/wiki/In_the_Eternal_Fire%27s_Shadow",
+          "kind": "community-wiki",
+          "retrieval": "search-index-excerpt",
+          "checkedAtUtc": "2026-10-06T17:28:27.231306+00:00",
+          "articleRevisionId": null,
+          "currentGameVersionVerified": false
+        }
+      ],
+      "matchedQuestKeys": [
+        "guide-wcieniuwiecznegoognia",
+        "native-d63764c3403a50d1f934239b29e9b1b3"
+      ],
+      "catalogueObservation": "Oba polskie rekordy są w katalogu, ale english jest puste. Dopasowanie wyłącznie angielską nazwą dałoby fałszywy brak.",
+      "requiredFollowup": "Wiązać przez nativeFile/GUID/string ID i zweryfikowany alias; kontrolować treści darmowych DLC i next-gen osobno.",
+      "status": "native-verification-needed",
+      "nativeRuntimeValidated": false,
+      "productionDataChanged": false,
+      "nativeRecordEvidence": [
+        {
+          "key": "guide-wcieniuwiecznegoognia",
+          "guid": "fd4e11974dcd14162125a1be1730d62a",
+          "nativeFile": "gameplay\\journal\\quests\\mq1060devilspit.journal",
+          "type": "side",
+          "region": "VE",
+          "level": 15,
+          "requiresAny": [],
+          "saveState": "JS_Success"
+        },
+        {
+          "key": "native-d63764c3403a50d1f934239b29e9b1b3",
+          "guid": "d63764c3403a50d1f934239b29e9b1b3",
+          "nativeFile": "gameplay\\journal\\quests\\mq1060_armor_upgrades.journal",
+          "type": "treasure",
+          "region": "KM",
+          "level": 20,
+          "requiresAny": [],
+          "saveState": "JS_Active"
+        }
+      ]
+    },
+    {
+      "id": "hos-geography",
+      "label": "Geografia zadania a ikona dziennika",
+      "wikiClaim": "Wiki zauważa ikonę Velen w dzienniku zadań Hearts of Stone mimo lokacji na obszarze Novigradu.",
+      "sources": [
+        {
+          "url": "https://witcher.fandom.com/wiki/Hearts_of_Stone_quests",
+          "kind": "community-wiki",
+          "retrieval": "search-index-excerpt",
+          "checkedAtUtc": "2026-10-06T17:28:27.231306+00:00",
+          "articleRevisionId": null,
+          "currentGameVersionVerified": false
+        }
+      ],
+      "matchedQuestKeys": [
+        "quest-320"
+      ],
+      "catalogueObservation": "Nie należy utożsamiać ikony dziennika z regionem każdego checkpointu. Klucz do zagadki ma obecnie region WZ w katalogu.",
+      "requiredFollowup": "Klasyfikować region i podregion na podstawie świata/położenia etapu, zachowując oficjalne nazwy i ikony jako osobną informację.",
+      "status": "native-verification-needed",
+      "nativeRuntimeValidated": false,
+      "productionDataChanged": false,
+      "nativeRecordEvidence": [
+        {
+          "key": "quest-320",
+          "guid": "b554fbe941969ab77123a48a258002c0",
+          "nativeFile": "dlc\\ep1\\journal\\quests\\q603bank.journal",
+          "type": "main",
+          "region": "VE",
+          "level": 34,
+          "requiresAny": [
+            "quest-308"
+          ],
+          "saveState": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "ngplus-history",
+      "label": "NG+: kolekcje nie dziedziczą ukończenia",
+      "wikiClaim": "NG+ nie zachowuje schematów rzemieślniczych i zebranej kolekcji Gwinta poza startową talią.",
+      "sources": [
+        {
+          "url": "https://witcher.fandom.com/wiki/New_Game_%2B",
+          "kind": "community-wiki",
+          "retrieval": "search-index-excerpt",
+          "checkedAtUtc": "2026-10-06T17:28:27.231306+00:00",
+          "articleRevisionId": null,
+          "currentGameVersionVerified": false
+        }
+      ],
+      "matchedQuestKeys": [],
+      "catalogueObservation": "Archiwalna wiedza o wyborach nie oznacza posiadania rzeczy w nowym runie.",
+      "requiredFollowup": "Nowy NG+ ma oddzielny postęp i aktualne poziomy. Opcjonalna wiedza archiwalna nie kopiuje kolekcji ani wykonanych czynności.",
+      "status": "native-verification-needed",
+      "nativeRuntimeValidated": false,
+      "productionDataChanged": false,
+      "nativeRecordEvidence": []
+    }
+  ],
+  "existingCitationInventory": [
+    {
+      "url": "https://witcher.fandom.com/wiki/A_Dangerous_Game",
+      "linkedRecordIds": [
+        "quest-147"
+      ],
+      "pageCheckedThisPass": false,
+      "allLinkedClaimsVerified": false,
+      "status": "existing-citation-not-fetched-this-pass"
+    },
+    {
+      "url": "https://witcher.fandom.com/wiki/A_Favor_for_a_Friend",
+      "linkedRecordIds": [
+        "quest-88"
+      ],
+      "pageCheckedThisPass": false,
+      "allLinkedClaimsVerified": false,
+      "status": "existing-citation-not-fetched-this-pass"
+    },
+    {
+      "url": "https://witcher.fandom.com/wiki/A_Final_Kindness",
+      "linkedRecordIds": [
+        "quest-144"
+      ],
+      "pageCheckedThisPass": false,
+      "allLinkedClaimsVerified": false,
+      "status": "existing-citation-not-fetched-this-pass"
+    },
+    {
+      "url": "https://witcher.fandom.com/wiki/A_Frying_Pan%2C_Spick_and_Span",
+      "linkedRecordIds": [
+        "quest-20"
+      ],
+      "pageCheckedThisPass": false,
+      "allLinkedClaimsVerified": false,
+      "status": "existing-citation-not-fetched-this-pass"
+    },
+    {
+      "url": "https://witcher.fandom.com/wiki/A_Matter_of_Life_and_Death",
+      "linkedRecordIds": [
+        "quest-145"
+      ],
+      "pageCheckedThisPass": false,
+      "allLinkedClaimsVerified": false,
+      "status": "existing-citation-not-fetched-this-pass"
+    },
+    {
+      "url": "https://witcher.fandom.com/wiki/A_Mysterious_Passenger",
+      "linkedRecordIds": [
+        "native-449136a0441ee01cbac32d885ba3012f"
+      ],
+      "pageCheckedThisPass": false,
+      "allLinkedClaimsVerified": false,
+      "status": "existing-citation-not-fetched-this-pass"
+    },
+    {
+      "url": "https://witcher.fandom.com/wiki/A_Portrait_of_the_Witcher_as_an_Old_Man",
+      "linkedRecordIds": [
+        "quest-395"
+      ],
+      "pageCheckedThisPass": false,
+      "allLinkedClaimsVerified": false,
+      "status": "existing-citation-not-fetched-this-pass"
+    },
+    {
+      "url": "https://witcher.fandom.com/wiki/A_Walk_on_the_Waterfront",
+      "linkedRecordIds": [
+        "quest-142"
+      ],
+      "pageCheckedThisPass": false,
+      "allLinkedClaimsVerified": false,
+      "status": "existing-citation-not-fetched-this-pass"
+    },
+    {
+      "url": "https://witcher.fandom.com/wiki/A_Warm_Welcome",
+      "linkedRecordIds": [
+        "quest-26"
+      ],
+      "pageCheckedThisPass": false,
+      "allLinkedClaimsVerified": false,
+      "status": "existing-citation-not-fetched-this-pass"
+    },
+    {
+      "url": "https://witcher.fandom.com/wiki/An_Eye_for_an_Eye",
+      "linkedRecordIds": [
+        "quest-148"
+      ],
+      "pageCheckedThisPass": true,
+      "allLinkedClaimsVerified": false,
+      "status": "selected-claim-crosschecked"
+    },
+    {
+      "url": "https://witcher.fandom.com/wiki/An_Unpaid_Debt",
+      "linkedRecordIds": [
+        "quest-197"
+      ],
+      "pageCheckedThisPass": false,
+      "allLinkedClaimsVerified": false,
+      "status": "existing-citation-not-fetched-this-pass"
+    },
+    {
+      "url": "https://witcher.fandom.com/wiki/At_the_Mercy_of_Strangers",
+      "linkedRecordIds": [
+        "quest-27"
+      ],
+      "pageCheckedThisPass": false,
+      "allLinkedClaimsVerified": false,
+      "status": "existing-citation-not-fetched-this-pass"
+    },
+    {
+      "url": "https://witcher.fandom.com/wiki/Berengar%27s_Blade",
+      "linkedRecordIds": [
+        "quest-280"
+      ],
+      "pageCheckedThisPass": false,
+      "allLinkedClaimsVerified": false,
+      "status": "existing-citation-not-fetched-this-pass"
+    },
+    {
+      "url": "https://witcher.fandom.com/wiki/Beyond_Hill_and_Dale...",
+      "linkedRecordIds": [
+        "quest-407"
+      ],
+      "pageCheckedThisPass": false,
+      "allLinkedClaimsVerified": false,
+      "status": "existing-citation-not-fetched-this-pass"
+    },
+    {
+      "url": "https://witcher.fandom.com/wiki/Big_Feet_to_Fill%3A_The_Second_Group",
+      "linkedRecordIds": [
+        "quest-347"
+      ],
+      "pageCheckedThisPass": false,
+      "allLinkedClaimsVerified": false,
+      "status": "existing-citation-not-fetched-this-pass"
+    },
+    {
+      "url": "https://witcher.fandom.com/wiki/Bitter_Harvest",
+      "linkedRecordIds": [
+        "quest-104"
+      ],
+      "pageCheckedThisPass": false,
+      "allLinkedClaimsVerified": false,
+      "status": "existing-citation-not-fetched-this-pass"
+    },
+    {
+      "url": "https://witcher.fandom.com/wiki/Black_Pearl_%28quest%29",
+      "linkedRecordIds": [
+        "quest-160"
+      ],
+      "pageCheckedThisPass": false,
+      "allLinkedClaimsVerified": false,
+      "status": "existing-citation-not-fetched-this-pass"
+    },
+    {
+      "url": "https://witcher.fandom.com/wiki/Blood_on_the_Battlefield",
+      "linkedRecordIds": [
+        "quest-235"
+      ],
+      "pageCheckedThisPass": false,
+      "allLinkedClaimsVerified": false,
+      "status": "existing-citation-not-fetched-this-pass"
+    },
+    {
+      "url": "https://witcher.fandom.com/wiki/Brave_Fools_Die_Young",
+      "linkedRecordIds": [
+        "quest-23"
+      ],
+      "pageCheckedThisPass": false,
+      "allLinkedClaimsVerified": false,
+      "status": "existing-citation-not-fetched-this-pass"
+    },
+    {
+      "url": "https://witcher.fandom.com/wiki/Brothers_In_Arms",
+      "linkedRecordIds": [
+        "native-ef8415f648a57c62555ac2bb2c4492d5"
+      ],
+      "pageCheckedThisPass": false,
+      "allLinkedClaimsVerified": false,
+      "status": "existing-citation-not-fetched-this-pass"
+    },
+    {
+      "url": "https://witcher.fandom.com/wiki/Call_of_the_Wild",
+      "linkedRecordIds": [
+        "quest-201"
+      ],
+      "pageCheckedThisPass": false,
+      "allLinkedClaimsVerified": false,
+      "status": "existing-citation-not-fetched-this-pass"
+    },
+    {
+      "url": "https://witcher.fandom.com/wiki/Caravan_Attack",
+      "linkedRecordIds": [
+        "quest-70"
+      ],
+      "pageCheckedThisPass": false,
+      "allLinkedClaimsVerified": false,
+      "status": "existing-citation-not-fetched-this-pass"
+    },
+    {
+      "url": "https://witcher.fandom.com/wiki/Contract%3A_Devil_by_the_Well",
+      "linkedRecordIds": [
+        "quest-38"
+      ],
+      "pageCheckedThisPass": false,
+      "allLinkedClaimsVerified": false,
+      "status": "existing-citation-not-fetched-this-pass"
+    },
+    {
+      "url": "https://witcher.fandom.com/wiki/Coronation",
+      "linkedRecordIds": [
+        "quest-220"
+      ],
+      "pageCheckedThisPass": false,
+      "allLinkedClaimsVerified": false,
+      "status": "existing-citation-not-fetched-this-pass"
+    },
+    {
+      "url": "https://witcher.fandom.com/wiki/Crime_and_Punishment",
+      "linkedRecordIds": [
+        "quest-218"
+      ],
+      "pageCheckedThisPass": false,
+      "allLinkedClaimsVerified": false,
+      "status": "existing-citation-not-fetched-this-pass"
+    },
+    {
+      "url": "https://witcher.fandom.com/wiki/Crystal_skull",
+      "linkedRecordIds": [
+        "extra:WO:poi:3:0"
+      ],
+      "pageCheckedThisPass": true,
+      "allLinkedClaimsVerified": false,
+      "status": "selected-claim-crosschecked"
+    },
+    {
+      "url": "https://witcher.fandom.com/wiki/Dead_Man%27s_Party",
+      "linkedRecordIds": [
+        "quest-317"
+      ],
+      "pageCheckedThisPass": false,
+      "allLinkedClaimsVerified": false,
+      "status": "existing-citation-not-fetched-this-pass"
+    },
+    {
+      "url": "https://witcher.fandom.com/wiki/Deadly_Crossing",
+      "linkedRecordIds": [
+        "quest-425",
+        "quest-46",
+        "quest-47"
+      ],
+      "pageCheckedThisPass": false,
+      "allLinkedClaimsVerified": false,
+      "status": "existing-citation-not-fetched-this-pass"
+    },
+    {
+      "url": "https://witcher.fandom.com/wiki/Death_By_Fire",
+      "linkedRecordIds": [
+        "quest-121"
+      ],
+      "pageCheckedThisPass": false,
+      "allLinkedClaimsVerified": false,
+      "status": "existing-citation-not-fetched-this-pass"
+    },
+    {
+      "url": "https://witcher.fandom.com/wiki/Drunken_Rabble",
+      "linkedRecordIds": [
+        "quest-28"
+      ],
+      "pageCheckedThisPass": false,
+      "allLinkedClaimsVerified": false,
+      "status": "existing-citation-not-fetched-this-pass"
+    },
+    {
+      "url": "https://witcher.fandom.com/wiki/Duck%2C_Duck%2C_Goosed%21",
+      "linkedRecordIds": [
+        "quest-408"
+      ],
+      "pageCheckedThisPass": false,
+      "allLinkedClaimsVerified": false,
+      "status": "existing-citation-not-fetched-this-pass"
+    },
+    {
+      "url": "https://witcher.fandom.com/wiki/Equine_Phantoms",
+      "linkedRecordIds": [
+        "quest-399"
+      ],
+      "pageCheckedThisPass": false,
+      "allLinkedClaimsVerified": false,
+      "status": "existing-citation-not-fetched-this-pass"
+    },
+    {
+      "url": "https://witcher.fandom.com/wiki/Extreme_Cosplay",
+      "linkedRecordIds": [
+        "quest-373"
+      ],
+      "pageCheckedThisPass": true,
+      "allLinkedClaimsVerified": false,
+      "status": "selected-claim-crosschecked"
+    },
+    {
+      "url": "https://witcher.fandom.com/wiki/Face_Me_if_You_Dare%21",
+      "linkedRecordIds": [
+        "quest-110",
+        "quest-111",
+        "quest-112"
+      ],
+      "pageCheckedThisPass": false,
+      "allLinkedClaimsVerified": false,
+      "status": "existing-citation-not-fetched-this-pass"
+    },
+    {
+      "url": "https://witcher.fandom.com/wiki/Faithful_Friend",
+      "linkedRecordIds": [
+        "quest-10"
+      ],
+      "pageCheckedThisPass": false,
+      "allLinkedClaimsVerified": false,
+      "status": "existing-citation-not-fetched-this-pass"
+    },
+    {
+      "url": "https://witcher.fandom.com/wiki/Fake_Papers",
+      "linkedRecordIds": [
+        "quest-106"
+      ],
+      "pageCheckedThisPass": false,
+      "allLinkedClaimsVerified": false,
+      "status": "existing-citation-not-fetched-this-pass"
+    },
+    {
+      "url": "https://witcher.fandom.com/wiki/Farting_Trolls",
+      "linkedRecordIds": [
+        "quest-209"
+      ],
+      "pageCheckedThisPass": false,
+      "allLinkedClaimsVerified": false,
+      "status": "existing-citation-not-fetched-this-pass"
+    },
+    {
+      "url": "https://witcher.fandom.com/wiki/Father_Knows_Worst",
+      "linkedRecordIds": [
+        "quest-345"
+      ],
+      "pageCheckedThisPass": false,
+      "allLinkedClaimsVerified": false,
+      "status": "existing-citation-not-fetched-this-pass"
+    },
+    {
+      "url": "https://witcher.fandom.com/wiki/Feet_as_Cold_as_Ice",
+      "linkedRecordIds": [
+        "quest-400"
+      ],
+      "pageCheckedThisPass": false,
+      "allLinkedClaimsVerified": false,
+      "status": "existing-citation-not-fetched-this-pass"
+    },
+    {
+      "url": "https://witcher.fandom.com/wiki/Flesh_for_Sale",
+      "linkedRecordIds": [
+        "quest-133"
+      ],
+      "pageCheckedThisPass": true,
+      "allLinkedClaimsVerified": false,
+      "status": "selected-claim-crosschecked"
+    },
+    {
+      "url": "https://witcher.fandom.com/wiki/Fools%27_Gold",
+      "linkedRecordIds": [
+        "guide-zotogupcow"
+      ],
+      "pageCheckedThisPass": false,
+      "allLinkedClaimsVerified": false,
+      "status": "existing-citation-not-fetched-this-pass"
+    },
+    {
+      "url": "https://witcher.fandom.com/wiki/For_Fame_and_Glory",
+      "linkedRecordIds": [
+        "quest-195"
+      ],
+      "pageCheckedThisPass": false,
+      "allLinkedClaimsVerified": false,
+      "status": "existing-citation-not-fetched-this-pass"
+    },
+    {
+      "url": "https://witcher.fandom.com/wiki/Free_Spirit",
+      "linkedRecordIds": [
+        "quest-452",
+        "quest-453"
+      ],
+      "pageCheckedThisPass": false,
+      "allLinkedClaimsVerified": false,
+      "status": "existing-citation-not-fetched-this-pass"
+    },
+    {
+      "url": "https://witcher.fandom.com/wiki/Geralt_of_Rivia_%28gwent_card%29",
+      "linkedRecordIds": [
+        "quest-17"
+      ],
+      "pageCheckedThisPass": false,
+      "allLinkedClaimsVerified": false,
+      "status": "existing-citation-not-fetched-this-pass"
+    },
+    {
+      "url": "https://witcher.fandom.com/wiki/Get_Junior",
+      "linkedRecordIds": [
+        "guide-ganginovigradu"
+      ],
+      "pageCheckedThisPass": false,
+      "allLinkedClaimsVerified": false,
+      "status": "existing-citation-not-fetched-this-pass"
+    },
+    {
+      "url": "https://witcher.fandom.com/wiki/Goodness%2C_Gracious%2C_Great_Balls_of_Granite%21",
+      "linkedRecordIds": [
+        "quest-340"
+      ],
+      "pageCheckedThisPass": false,
+      "allLinkedClaimsVerified": false,
+      "status": "existing-citation-not-fetched-this-pass"
+    },
+    {
+      "url": "https://witcher.fandom.com/wiki/Gwent%3A_Old_Pals",
+      "linkedRecordIds": [
+        "quest-15"
+      ],
+      "pageCheckedThisPass": false,
+      "allLinkedClaimsVerified": false,
+      "status": "existing-citation-not-fetched-this-pass"
+    },
+    {
+      "url": "https://witcher.fandom.com/wiki/Gwent%3A_Skellige_Style",
+      "linkedRecordIds": [
+        "quest-16"
+      ],
+      "pageCheckedThisPass": false,
+      "allLinkedClaimsVerified": false,
+      "status": "existing-citation-not-fetched-this-pass"
+    },
+    {
+      "url": "https://witcher.fandom.com/wiki/Harassing_a_Troll",
+      "linkedRecordIds": [
+        "quest-43"
+      ],
+      "pageCheckedThisPass": false,
+      "allLinkedClaimsVerified": false,
+      "status": "existing-citation-not-fetched-this-pass"
+    },
+    {
+      "url": "https://witcher.fandom.com/wiki/Haunted_House_%28quest%29",
+      "linkedRecordIds": [
+        "quest-92"
+      ],
+      "pageCheckedThisPass": false,
+      "allLinkedClaimsVerified": false,
+      "status": "existing-citation-not-fetched-this-pass"
+    },
+    {
+      "url": "https://witcher.fandom.com/wiki/Hazardous_Goods",
+      "linkedRecordIds": [
+        "quest-29"
+      ],
+      "pageCheckedThisPass": false,
+      "allLinkedClaimsVerified": false,
+      "status": "existing-citation-not-fetched-this-pass"
+    },
+    {
+      "url": "https://witcher.fandom.com/wiki/High_Stakes",
+      "linkedRecordIds": [
+        "quest-277"
+      ],
+      "pageCheckedThisPass": false,
+      "allLinkedClaimsVerified": false,
+      "status": "existing-citation-not-fetched-this-pass"
+    },
+    {
+      "url": "https://witcher.fandom.com/wiki/Highway_Robbery",
+      "linkedRecordIds": [
+        "quest-48"
+      ],
+      "pageCheckedThisPass": false,
+      "allLinkedClaimsVerified": false,
+      "status": "existing-citation-not-fetched-this-pass"
+    },
+    {
+      "url": "https://witcher.fandom.com/wiki/Highwayman%27s_Cache",
+      "linkedRecordIds": [
+        "quest-30"
+      ],
+      "pageCheckedThisPass": false,
+      "allLinkedClaimsVerified": false,
+      "status": "existing-citation-not-fetched-this-pass"
+    },
+    {
+      "url": "https://witcher.fandom.com/wiki/In_Wolf's_Clothing",
+      "linkedRecordIds": [
+        "quest-199"
+      ],
+      "pageCheckedThisPass": false,
+      "allLinkedClaimsVerified": false,
+      "status": "existing-citation-not-fetched-this-pass"
+    },
+    {
+      "url": "https://witcher.fandom.com/wiki/It_Takes_Three_to_Tango",
+      "linkedRecordIds": [
+        "quest-25"
+      ],
+      "pageCheckedThisPass": false,
+      "allLinkedClaimsVerified": false,
+      "status": "existing-citation-not-fetched-this-pass"
+    },
+    {
+      "url": "https://witcher.fandom.com/wiki/Karmic_Justice",
+      "linkedRecordIds": [
+        "quest-100"
+      ],
+      "pageCheckedThisPass": false,
+      "allLinkedClaimsVerified": false,
+      "status": "existing-citation-not-fetched-this-pass"
+    },
+    {
+      "url": "https://witcher.fandom.com/wiki/King%27s_Gambit",
+      "linkedRecordIds": [
+        "quest-219"
+      ],
+      "pageCheckedThisPass": true,
+      "allLinkedClaimsVerified": false,
+      "status": "selected-claim-crosschecked"
+    },
+    {
+      "url": "https://witcher.fandom.com/wiki/King's_Gambit",
+      "linkedRecordIds": [
+        "quest-219"
+      ],
+      "pageCheckedThisPass": true,
+      "allLinkedClaimsVerified": false,
+      "status": "selected-claim-crosschecked"
+    },
+    {
+      "url": "https://witcher.fandom.com/wiki/La_Cage_au_Fou",
+      "linkedRecordIds": [
+        "quest-366"
+      ],
+      "pageCheckedThisPass": false,
+      "allLinkedClaimsVerified": false,
+      "status": "existing-citation-not-fetched-this-pass"
+    },
+    {
+      "url": "https://witcher.fandom.com/wiki/Looters",
+      "linkedRecordIds": [
+        "quest-427",
+        "quest-428",
+        "quest-71"
+      ],
+      "pageCheckedThisPass": false,
+      "allLinkedClaimsVerified": false,
+      "status": "existing-citation-not-fetched-this-pass"
+    },
+    {
+      "url": "https://witcher.fandom.com/wiki/Magic_Lamp",
+      "linkedRecordIds": [
+        "quest-78"
+      ],
+      "pageCheckedThisPass": false,
+      "allLinkedClaimsVerified": false,
+      "status": "existing-citation-not-fetched-this-pass"
+    },
+    {
+      "url": "https://witcher.fandom.com/wiki/Magic_Lamp_%28quest%29",
+      "linkedRecordIds": [
+        "quest-78"
+      ],
+      "pageCheckedThisPass": false,
+      "allLinkedClaimsVerified": false,
+      "status": "existing-citation-not-fetched-this-pass"
+    },
+    {
+      "url": "https://witcher.fandom.com/wiki/Man%27s_Best_Friend",
+      "linkedRecordIds": [
+        "quest-50"
+      ],
+      "pageCheckedThisPass": false,
+      "allLinkedClaimsVerified": false,
+      "status": "existing-citation-not-fetched-this-pass"
+    },
+    {
+      "url": "https://witcher.fandom.com/wiki/Master_Armorers",
+      "linkedRecordIds": [
+        "manual-Master Armorers"
+      ],
+      "pageCheckedThisPass": false,
+      "allLinkedClaimsVerified": false,
+      "status": "existing-citation-not-fetched-this-pass"
+    },
+    {
+      "url": "https://witcher.fandom.com/wiki/Missing_in_Action",
+      "linkedRecordIds": [
+        "quest-19"
+      ],
+      "pageCheckedThisPass": false,
+      "allLinkedClaimsVerified": false,
+      "status": "existing-citation-not-fetched-this-pass"
+    },
+    {
+      "url": "https://witcher.fandom.com/wiki/Mutual_of_Beauclair%27s_Wild_Kingdom",
+      "linkedRecordIds": [
+        "quest-401"
+      ],
+      "pageCheckedThisPass": false,
+      "allLinkedClaimsVerified": false,
+      "status": "existing-citation-not-fetched-this-pass"
+    },
+    {
+      "url": "https://witcher.fandom.com/wiki/Mutual_of_Beauclair's_Wild_Kingdom",
+      "linkedRecordIds": [
+        "quest-401"
+      ],
+      "pageCheckedThisPass": false,
+      "allLinkedClaimsVerified": false,
+      "status": "existing-citation-not-fetched-this-pass"
+    },
+    {
+      "url": "https://witcher.fandom.com/wiki/Never_Trust_Children",
+      "linkedRecordIds": [
+        "quest-187",
+        "quest-188"
+      ],
+      "pageCheckedThisPass": false,
+      "allLinkedClaimsVerified": false,
+      "status": "existing-citation-not-fetched-this-pass"
+    },
+    {
+      "url": "https://witcher.fandom.com/wiki/Now_or_Never",
+      "linkedRecordIds": [
+        "quest-163",
+        "quest-237"
+      ],
+      "pageCheckedThisPass": false,
+      "allLinkedClaimsVerified": false,
+      "status": "existing-citation-not-fetched-this-pass"
+    },
+    {
+      "url": "https://witcher.fandom.com/wiki/Of_Sheers_and_a_Witcher_I_Sing",
+      "linkedRecordIds": [
+        "quest-396"
+      ],
+      "pageCheckedThisPass": false,
+      "allLinkedClaimsVerified": false,
+      "status": "existing-citation-not-fetched-this-pass"
+    },
+    {
+      "url": "https://witcher.fandom.com/wiki/On_Death%27s_Bed",
+      "linkedRecordIds": [
+        "quest-42"
+      ],
+      "pageCheckedThisPass": true,
+      "allLinkedClaimsVerified": false,
+      "status": "selected-claim-crosschecked"
+    },
+    {
+      "url": "https://witcher.fandom.com/wiki/Open_Sesame%21_%28Hearts_of_Stone%29",
+      "linkedRecordIds": [
+        "quest-320",
+        "quest-325",
+        "quest-355"
+      ],
+      "pageCheckedThisPass": true,
+      "allLinkedClaimsVerified": false,
+      "status": "selected-claim-crosschecked"
+    },
+    {
+      "url": "https://witcher.fandom.com/wiki/Out_On_Your_Arse%21",
+      "linkedRecordIds": [
+        "quest-181"
+      ],
+      "pageCheckedThisPass": false,
+      "allLinkedClaimsVerified": false,
+      "status": "existing-citation-not-fetched-this-pass"
+    },
+    {
+      "url": "https://witcher.fandom.com/wiki/Paperchase",
+      "linkedRecordIds": [
+        "quest-339"
+      ],
+      "pageCheckedThisPass": false,
+      "allLinkedClaimsVerified": false,
+      "status": "existing-citation-not-fetched-this-pass"
+    },
+    {
+      "url": "https://witcher.fandom.com/wiki/Pomp_and_Strange_Circumstance",
+      "linkedRecordIds": [
+        "quest-416"
+      ],
+      "pageCheckedThisPass": false,
+      "allLinkedClaimsVerified": false,
+      "status": "existing-citation-not-fetched-this-pass"
+    },
+    {
+      "url": "https://witcher.fandom.com/wiki/Possession",
+      "linkedRecordIds": [
+        "quest-214"
+      ],
+      "pageCheckedThisPass": false,
+      "allLinkedClaimsVerified": false,
+      "status": "existing-citation-not-fetched-this-pass"
+    },
+    {
+      "url": "https://witcher.fandom.com/wiki/Precious_Cargo",
+      "linkedRecordIds": [
+        "quest-36"
+      ],
+      "pageCheckedThisPass": false,
+      "allLinkedClaimsVerified": false,
+      "status": "existing-citation-not-fetched-this-pass"
+    },
+    {
+      "url": "https://witcher.fandom.com/wiki/Racists_of_Novigrad",
+      "linkedRecordIds": [
+        "quest-31",
+        "quest-94"
+      ],
+      "pageCheckedThisPass": false,
+      "allLinkedClaimsVerified": false,
+      "status": "existing-citation-not-fetched-this-pass"
+    },
+    {
+      "url": "https://witcher.fandom.com/wiki/Reason_of_State",
+      "linkedRecordIds": [
+        "quest-301"
+      ],
+      "pageCheckedThisPass": false,
+      "allLinkedClaimsVerified": false,
+      "status": "existing-citation-not-fetched-this-pass"
+    },
+    {
+      "url": "https://witcher.fandom.com/wiki/Siren%27s_Call",
+      "linkedRecordIds": [
+        "quest-164"
+      ],
+      "pageCheckedThisPass": false,
+      "allLinkedClaimsVerified": false,
+      "status": "existing-citation-not-fetched-this-pass"
+    },
+    {
+      "url": "https://witcher.fandom.com/wiki/Something_Ends%2C_Something_Begins_%28quest%29",
+      "linkedRecordIds": [
+        "quest-10"
+      ],
+      "pageCheckedThisPass": false,
+      "allLinkedClaimsVerified": false,
+      "status": "existing-citation-not-fetched-this-pass"
+    },
+    {
+      "url": "https://witcher.fandom.com/wiki/Stranger_in_a_Strange_Land",
+      "linkedRecordIds": [
+        "quest-184"
+      ],
+      "pageCheckedThisPass": false,
+      "allLinkedClaimsVerified": false,
+      "status": "existing-citation-not-fetched-this-pass"
+    },
+    {
+      "url": "https://witcher.fandom.com/wiki/Strangers_in_the_Night_%28The_Witcher_3%29",
+      "linkedRecordIds": [
+        "quest-165"
+      ],
+      "pageCheckedThisPass": false,
+      "allLinkedClaimsVerified": false,
+      "status": "existing-citation-not-fetched-this-pass"
+    },
+    {
+      "url": "https://witcher.fandom.com/wiki/Strumpet_in_Distress",
+      "linkedRecordIds": [
+        "quest-32"
+      ],
+      "pageCheckedThisPass": false,
+      "allLinkedClaimsVerified": false,
+      "status": "existing-citation-not-fetched-this-pass"
+    },
+    {
+      "url": "https://witcher.fandom.com/wiki/Suspicious_Shakedown",
+      "linkedRecordIds": [
+        "quest-33"
+      ],
+      "pageCheckedThisPass": false,
+      "allLinkedClaimsVerified": false,
+      "status": "existing-citation-not-fetched-this-pass"
+    },
+    {
+      "url": "https://witcher.fandom.com/wiki/Take_What_You_Want",
+      "linkedRecordIds": [
+        "guide-bierzcochcesz"
+      ],
+      "pageCheckedThisPass": false,
+      "allLinkedClaimsVerified": false,
+      "status": "existing-citation-not-fetched-this-pass"
+    },
+    {
+      "url": "https://witcher.fandom.com/wiki/Tesham_Mutna",
+      "linkedRecordIds": [
+        "quest-415"
+      ],
+      "pageCheckedThisPass": false,
+      "allLinkedClaimsVerified": false,
+      "status": "existing-citation-not-fetched-this-pass"
+    },
+    {
+      "url": "https://witcher.fandom.com/wiki/The_Battle_of_Kaer_Morhen",
+      "linkedRecordIds": [
+        "quest-257"
+      ],
+      "pageCheckedThisPass": false,
+      "allLinkedClaimsVerified": false,
+      "status": "existing-citation-not-fetched-this-pass"
+    },
+    {
+      "url": "https://witcher.fandom.com/wiki/The_Cave_of_Dreams",
+      "linkedRecordIds": [
+        "quest-183"
+      ],
+      "pageCheckedThisPass": true,
+      "allLinkedClaimsVerified": false,
+      "status": "selected-claim-crosschecked"
+    },
+    {
+      "url": "https://witcher.fandom.com/wiki/The_Flame_of_Hatred",
+      "linkedRecordIds": [
+        "quest-34"
+      ],
+      "pageCheckedThisPass": false,
+      "allLinkedClaimsVerified": false,
+      "status": "existing-citation-not-fetched-this-pass"
+    },
+    {
+      "url": "https://witcher.fandom.com/wiki/The_Four_Faces_of_Hemdall",
+      "linkedRecordIds": [
+        "quest-215"
+      ],
+      "pageCheckedThisPass": false,
+      "allLinkedClaimsVerified": false,
+      "status": "existing-citation-not-fetched-this-pass"
+    },
+    {
+      "url": "https://witcher.fandom.com/wiki/The_Isle_of_Mists_%28quest%29",
+      "linkedRecordIds": [
+        "quest-107",
+        "quest-143",
+        "quest-145",
+        "quest-146",
+        "quest-147",
+        "quest-148",
+        "quest-182",
+        "quest-185",
+        "quest-186",
+        "quest-208",
+        "quest-213",
+        "quest-214",
+        "quest-219",
+        "quest-245",
+        "quest-246",
+        "quest-247",
+        "quest-248",
+        "quest-69",
+        "quest-79",
+        "quest-80",
+        "quest-81",
+        "quest-82",
+        "quest-83",
+        "quest-99"
+      ],
+      "pageCheckedThisPass": false,
+      "allLinkedClaimsVerified": false,
+      "status": "existing-citation-not-fetched-this-pass"
+    },
+    {
+      "url": "https://witcher.fandom.com/wiki/The_Last_Wish",
+      "linkedRecordIds": [
+        "quest-200"
+      ],
+      "pageCheckedThisPass": false,
+      "allLinkedClaimsVerified": false,
+      "status": "existing-citation-not-fetched-this-pass"
+    },
+    {
+      "url": "https://witcher.fandom.com/wiki/The_Last_Wish_%28quest%29",
+      "linkedRecordIds": [
+        "quest-200"
+      ],
+      "pageCheckedThisPass": true,
+      "allLinkedClaimsVerified": false,
+      "status": "selected-claim-crosschecked"
+    },
+    {
+      "url": "https://witcher.fandom.com/wiki/The_Lord_of_Undvik",
+      "linkedRecordIds": [
+        "quest-213"
+      ],
+      "pageCheckedThisPass": false,
+      "allLinkedClaimsVerified": false,
+      "status": "existing-citation-not-fetched-this-pass"
+    },
+    {
+      "url": "https://witcher.fandom.com/wiki/The_Most_Truest_of_Basilisks",
+      "linkedRecordIds": [
+        "quest-123"
+      ],
+      "pageCheckedThisPass": false,
+      "allLinkedClaimsVerified": false,
+      "status": "existing-citation-not-fetched-this-pass"
+    },
+    {
+      "url": "https://witcher.fandom.com/wiki/The_Night_of_Long_Fangs",
+      "linkedRecordIds": [
+        "quest-405"
+      ],
+      "pageCheckedThisPass": false,
+      "allLinkedClaimsVerified": false,
+      "status": "existing-citation-not-fetched-this-pass"
+    },
+    {
+      "url": "https://witcher.fandom.com/wiki/The_Nithing",
+      "linkedRecordIds": [
+        "quest-177"
+      ],
+      "pageCheckedThisPass": false,
+      "allLinkedClaimsVerified": false,
+      "status": "existing-citation-not-fetched-this-pass"
+    },
+    {
+      "url": "https://witcher.fandom.com/wiki/The_Nobleman_Statuette",
+      "linkedRecordIds": [
+        "quest-180"
+      ],
+      "pageCheckedThisPass": false,
+      "allLinkedClaimsVerified": false,
+      "status": "existing-citation-not-fetched-this-pass"
+    },
+    {
+      "url": "https://witcher.fandom.com/wiki/The_Perks_of_Being_a_Jailbird",
+      "linkedRecordIds": [
+        "quest-419"
+      ],
+      "pageCheckedThisPass": false,
+      "allLinkedClaimsVerified": false,
+      "status": "existing-citation-not-fetched-this-pass"
+    },
+    {
+      "url": "https://witcher.fandom.com/wiki/The_Price_of_Passage",
+      "linkedRecordIds": [
+        "quest-430"
+      ],
+      "pageCheckedThisPass": false,
+      "allLinkedClaimsVerified": false,
+      "status": "existing-citation-not-fetched-this-pass"
+    },
+    {
+      "url": "https://witcher.fandom.com/wiki/The_Soldier_Statuette",
+      "linkedRecordIds": [
+        "quest-179"
+      ],
+      "pageCheckedThisPass": false,
+      "allLinkedClaimsVerified": false,
+      "status": "existing-citation-not-fetched-this-pass"
+    },
+    {
+      "url": "https://witcher.fandom.com/wiki/The_Suffering_of_Young_Francois",
+      "linkedRecordIds": [
+        "quest-345"
+      ],
+      "pageCheckedThisPass": false,
+      "allLinkedClaimsVerified": false,
+      "status": "existing-citation-not-fetched-this-pass"
+    },
+    {
+      "url": "https://witcher.fandom.com/wiki/The_Warble_of_a_Smitten_Knight",
+      "linkedRecordIds": [
+        "quest-335",
+        "quest-429"
+      ],
+      "pageCheckedThisPass": true,
+      "allLinkedClaimsVerified": false,
+      "status": "selected-claim-crosschecked"
+    },
+    {
+      "url": "https://witcher.fandom.com/wiki/There_Can_Be_Only_One",
+      "linkedRecordIds": [
+        "native-9b2e88ec4b392bac79f657965fb2376c",
+        "quest-424"
+      ],
+      "pageCheckedThisPass": false,
+      "allLinkedClaimsVerified": false,
+      "status": "existing-citation-not-fetched-this-pass"
+    },
+    {
+      "url": "https://witcher.fandom.com/wiki/Twisted_Firestarter",
+      "linkedRecordIds": [
+        "quest-37"
+      ],
+      "pageCheckedThisPass": false,
+      "allLinkedClaimsVerified": false,
+      "status": "existing-citation-not-fetched-this-pass"
+    },
+    {
+      "url": "https://witcher.fandom.com/wiki/Ugly_Baby",
+      "linkedRecordIds": [
+        "quest-141"
+      ],
+      "pageCheckedThisPass": false,
+      "allLinkedClaimsVerified": false,
+      "status": "existing-citation-not-fetched-this-pass"
+    },
+    {
+      "url": "https://witcher.fandom.com/wiki/Warehouse_of_Woe",
+      "linkedRecordIds": [
+        "quest-162"
+      ],
+      "pageCheckedThisPass": false,
+      "allLinkedClaimsVerified": false,
+      "status": "existing-citation-not-fetched-this-pass"
+    },
+    {
+      "url": "https://witcher.fandom.com/wiki/Where_Children_Toil%2C_Toys_Waste_Away",
+      "linkedRecordIds": [
+        "quest-367"
+      ],
+      "pageCheckedThisPass": false,
+      "allLinkedClaimsVerified": false,
+      "status": "existing-citation-not-fetched-this-pass"
+    },
+    {
+      "url": "https://witcher.fandom.com/wiki/Where_the_Cat_and_Wolf_Play...",
+      "linkedRecordIds": [
+        "guide-jakkotzwilkiem"
+      ],
+      "pageCheckedThisPass": false,
+      "allLinkedClaimsVerified": false,
+      "status": "existing-citation-not-fetched-this-pass"
+    },
+    {
+      "url": "https://witcher.fandom.com/wiki/Wine_Wars%3A_Belgaard",
+      "linkedRecordIds": [
+        "quest-353",
+        "quest-354"
+      ],
+      "pageCheckedThisPass": false,
+      "allLinkedClaimsVerified": false,
+      "status": "existing-citation-not-fetched-this-pass"
+    },
+    {
+      "url": "https://witcher.fandom.com/wiki/Wine_Wars%3A_Consorting",
+      "linkedRecordIds": [
+        "quest-378"
+      ],
+      "pageCheckedThisPass": false,
+      "allLinkedClaimsVerified": false,
+      "status": "existing-citation-not-fetched-this-pass"
+    },
+    {
+      "url": "https://witcher.fandom.com/wiki/Wine_Wars%3A_The_Deus_in_the_Machina",
+      "linkedRecordIds": [
+        "quest-390"
+      ],
+      "pageCheckedThisPass": false,
+      "allLinkedClaimsVerified": false,
+      "status": "existing-citation-not-fetched-this-pass"
+    },
+    {
+      "url": "https://witcher.fandom.com/wiki/Witch_Hunter_Raids",
+      "linkedRecordIds": [
+        "quest-237"
+      ],
+      "pageCheckedThisPass": false,
+      "allLinkedClaimsVerified": false,
+      "status": "existing-citation-not-fetched-this-pass"
+    },
+    {
+      "url": "https://witcher.fandom.com/wiki/Woe_is_Me",
+      "linkedRecordIds": [
+        "quest-166"
+      ],
+      "pageCheckedThisPass": false,
+      "allLinkedClaimsVerified": false,
+      "status": "existing-citation-not-fetched-this-pass"
+    },
+    {
+      "url": "https://witcher.fandom.com/wiki/Worthy_of_Trust",
+      "linkedRecordIds": [
+        "quest-35"
+      ],
+      "pageCheckedThisPass": false,
+      "allLinkedClaimsVerified": false,
+      "status": "existing-citation-not-fetched-this-pass"
+    },
+    {
+      "url": "https://witcher.fandom.com/wiki/Yustianna_Disturbed",
+      "linkedRecordIds": [
+        "quest-271"
+      ],
+      "pageCheckedThisPass": false,
+      "allLinkedClaimsVerified": false,
+      "status": "existing-citation-not-fetched-this-pass"
+    }
+  ],
+  "completionGate": [
+    "Reconcile all native journal/quest graph records against category indices; inventory matched, missing, duplicate/alias, removed/debug and unverifiable entries. A serialized record count is not a distinct-mission count.",
+    "Audit each main/side/contract/treasure/hidden event, free DLC and next-gen addition plus both expansions; split mutually exclusive quest paths.",
+    "Audit items/diagrams/cards/unique rewards and optional opportunities with no journal quest, not just quest-title lists.",
+    "Audit each choice option, precursor, dependent quest, exact cutoff stage, proximity/time-sensitive phase, alternate reward source and permanently inaccessible location.",
+    "Map every rule to positive native evidence and negative/alternative/older-save cases for 5.00c. Keep succeeded, failed, blocked, not-yet-unlocked, conditional and unknown separate.",
+    "Audit map locations/services/signposts/notice boards/POIs and level/routing data separately. Wiki indices do not certify native pin coverage or terrain paths.",
+    "Attach field-level source URLs and inspected-date/version/uncertainty. Preserve official localization by IDs; never use English title matching alone.",
+    "Obtain missing article content/revision evidence through allowed accessible sources or user-supplied export, respecting robots. Inaccessible/partial entries remain gaps, not passes.",
+    "No claim that everything is covered until unresolved inventory and semantics are reported and resolved, and required paired native validations have run."
+  ],
+  "implementationAuthorized": false,
+  "applicationChanged": false,
+  "windowsFilesChanged": false,
+  "nativeToolsExecuted": false,
+  "nativeModCompiled": false,
+  "nativeModTested": false
+}

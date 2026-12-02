@@ -1,0 +1,9 @@
+[
+  "java",
+  "-cp",
+  "/tmp/witcher-audit/ffdec/ffdec-cli.jar:/tmp/witcher-audit/onboarding-avm2-v4/gate",
+  "MutateLibraryUnowned",
+  "/tmp/witcher-audit/onboarding-avm2-v4/panel_ingamemenu.candidate.swf",
+  "/tmp/witcher-audit/onboarding-avm2-v4/opcode.mutant.swf",
+  "opcode"
+]

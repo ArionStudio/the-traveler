@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "subjectKey": "quest-42",
+  "subjectTitle": "On Death's Bed",
+  "claim": {
+    "id": "lena-boundary",
+    "label": "Na \u0142o\u017cu \u015bmierci: sprzeczne punkty odci\u0119cia",
+    "wikiClaim": "Infobox wymienia Imperial Audience, a tre\u015b\u0107 wskazuje zako\u0144czenie Lilac and Gooseberries i wyjazd z prologu.",
+    "sources": [
+      {
+        "url": "https://witcher.fandom.com/wiki/On_Death%27s_Bed",
+        "kind": "community-wiki",
+        "retrieval": "search-index-excerpt",
+        "checkedAtUtc": "2026-10-06T17:28:27.231306+00:00",
+        "articleRevisionId": null,
+        "currentGameVersionVerified": false
+      }
+    ],
+    "matchedQuestKeys": [
+      "quest-42"
+    ],
+    "catalogueObservation": "Katalog ma ju\u017c regu\u0142\u0119 przed wyjazdem i link. Wiki nie rozstrzyga dok\u0142adnego momentu blokady.",
+    "requiredFollowup": "Zweryfikowa\u0107 konkretny w\u0119ze\u0142/warunek 5.00c. P\u00f3\u017aniejszy los Leny nie mo\u017ce cofa\u0107 faktycznie uko\u0144czonego zadania.",
+    "status": "source-conflict",
+    "nativeRuntimeValidated": false,
+    "productionDataChanged": false,
+    "nativeRecordEvidence": [
+      {
+        "key": "quest-42",
+        "guid": "da94cd0c432b1ff98fe93c9479b4b234",
+        "nativeFile": "gameplay\\journal\\quests\\q002healingwoman.journal",
+        "type": "side",
+        "region": "WO",
+        "level": 2,
+        "requiresAny": [],
+        "saveState": "unknown"
+      }
+    ]
+  },
+  "evidenceFile": "docs/reviews/feasibility-evidence/wiki-catalogue-crosscheck.json",
+  "evidenceSHA256": "2cf132583ce344d9bccd6713bf79b05cc74261bae301037fc3eaba947c51a4f2",
+  "coverage": "One subject article; no cutoff prose or future-branch metadata projected",
+  "nativeVerified": false,
+  "qrDisplayVerified": false,
+  "externalOpenVerified": false
+}

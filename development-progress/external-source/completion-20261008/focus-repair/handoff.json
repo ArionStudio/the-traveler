@@ -1,0 +1,21 @@
+{
+  "recordedAtUtc": "2026-10-08T17:31:01.109158+00:00",
+  "scope": "focus diagnostics and requireForeground race fix",
+  "installedWorkerSHA256": "66804fc8245c8c7a3075b7721dd6f9d5c17101ce15249c7c98fc83610cf03628",
+  "localTestsPassed": 74,
+  "nativeHandlerCasesPassed": 9,
+  "nativeHandlerActivationBoundaryMocked": true,
+  "realActivationSucceeded": true,
+  "historicalFailureCauseProven": false,
+  "inputStoppedReason": "External foreground observed: FancyZones Editor PID7980 HWND3019794",
+  "editorPid": 22448,
+  "editorStartedUtc": "2026-10-08T17:10:25.8378143Z",
+  "editorWindow": 10947178,
+  "editorState": "Welcome",
+  "lifecycleDirectory": "/mnt/data/user/agent-state/the-traveler/completion-20261008/cold-session-78935117fe1f4371bbfd895e664b5ab9/lifecycle",
+  "resumeMarkerCreated": false,
+  "nextAction": "After renewed Windows handoff, reload isolated_lifecycle and low_preset_gate. Reconcile exact current process and resume_confirmed_welcome with one freshly authorized focus, before_fixture_load=low_preset_gate.gate. Preserve prior focus failure receipts and project reservation.",
+  "resumeDeadlineUtc": "2026-10-08T19:00:00Z",
+  "runtimeGraphicsVerified": false,
+  "combinedPlannerInstalled": false
+}

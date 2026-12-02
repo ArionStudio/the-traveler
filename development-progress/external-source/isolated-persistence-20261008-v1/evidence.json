@@ -1,0 +1,179 @@
+{
+  "schemaVersion": 1,
+  "kind": "copied-runtime-only-checkpoint-persistence-trial",
+  "createdAtUtc": "2026-10-08T11:13:36.465729+00:00",
+  "sources": {
+    "mod-development/verification/desktop-runner/traveler_isolated_persistence.ws": "af9ee1bd23fe418452cc57277683d2a0e3bf0521db0a8e19f131260d53d7937f",
+    "mod-development/verification/desktop-runner/test_isolated_persistence_ws.py": "9c48084a5f64a9b3fd28edd3258af1bd425ab6ca65cae46662af473be46112d1",
+    "mod-development/verification/desktop-runner/isolated_persistence.py": "e5082709f7f1092bbe7496139455f407219f2a217ac7d184cc1b479dc379dce6",
+    "mod-development/verification/desktop-runner/test_isolated_persistence.py": "28477ae4b4a0c53992edf799c1eb8baabab4124e8484a104877158241a44668a"
+  },
+  "tests": {
+    "actualWS": 27,
+    "mutations": 6,
+    "actualWSBrokerAndRawReaderAndCLI": 26
+  },
+  "independentReview": {
+    "nativeSource": true,
+    "originalDriver": true,
+    "largeRawLogReaderPending": false,
+    "largeRawLogReader": true,
+    "allocatorRepairPending": false,
+    "allocatorRepair": true,
+    "initialSchema1CLI": true
+  },
+  "nativeCompiled": true,
+  "nativeSaveReloadTested": false,
+  "saveDurabilityProven": false,
+  "windowsOperationsByAuthor": false,
+  "installationPolicy": "Verification project patch only after copied native isolation proof and normalclose; installed-editor launch blocked until exact harness removal. Never ordinary project/base r4data installation.",
+  "protocol": [
+    "fresh initial Welcome authorization or historical exact durable isolated attachment",
+    "current copied process/exeSHA/native Root/Base/Save/settings paths and raw bounded log source proof",
+    "fresh protected Begin + reviewed empty console + stock new-manual allocator sentinel -1",
+    "arm complete <=255 native manual-save baseline and exact checkpoint/order/preferences memo",
+    "one native Save only, own-lock-only release while pause retained",
+    "native Manual started then successful completion; own relock before stock callback; exactly one new native filename and all baseline identities preserved",
+    "personal membership/bytesSHA unchanged, old owned files preserved, exact new native save filename/hash",
+    "one Load of exact created nativeSaveInfo",
+    "new loadSerial + exact schema/revision/manual order/preferences +applied GUI selection match"
+  ],
+  "limitations": [
+    "Native has no filesystemRoot/executable/SaveDirectory introspection; broker supplies external authority.",
+    "Savecallbacks are type-only; single-flight and exclusive desktop required.",
+    "Unsaved memo and pause/lock continuity across load remain runtime gates; loss fails closed, no force/rebind/unlock.",
+    "Captured native raw log is a fixed-at-read-start snapshot; append growth is explicit prefix/no full-current-file claim; interior source atomicity not proven.",
+    "One saved fixture trial does not establish all-save compatibility or checkpoint-history/run-association UI.",
+    "Cold relaunch schema2 explicitly does not authorize save trials; current broker requires initial schema1 authority/historical exact schema1 attachment and rejects schema2."
+  ],
+  "nativeCompileAttempt": {
+    "version": "v15",
+    "outcome": "accepted official isolated WCC, not error-free startup or native durability proof"
+  },
+  "updatedAtUtc": "2026-10-08T11:34:58.571265+00:00",
+  "nativeCompileHistory": {
+    "v14": {
+      "archive": "/mnt/data/user/agent-state/the-traveler/checkpoint-integration-20261008-v14-persistence",
+      "artifacts": {
+        "compile-checkpoint-integration-v14-persistence-receipt.json": {
+          "sha256": "9733ccaca174c180e19d0b7ba6b9046cee472e8988773ddb79c88905bfdbab81",
+          "bytes": 795
+        },
+        "compile-checkpoint-integration-v14-persistence-stdout.txt": {
+          "sha256": "dfe2c46aa7513b3c3a90f595db8dd529796b0588f66d128effac72f1116f168c",
+          "bytes": 88976
+        },
+        "compile-checkpoint-integration-v14-persistence-stderr.txt": {
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "bytes": 0
+        },
+        "compile-source-hashes.json": {
+          "sha256": "3369e594dcb55a46a76c2e36879e04a3df9622d3025ff60f8cbcc709f888702b",
+          "bytes": 3010
+        },
+        "blob.rsblob": {
+          "sha256": "27e3e933581c9a8fd6fc5032f6bfdea0b7efa43c7239b28e8c75dd1c17710a48",
+          "bytes": 142048
+        }
+      },
+      "exitCode": 0,
+      "source": "0035a247fd7ab8ad2d49f3e0b09e1e702737d90b5b7ba64aa8e50f749b2b67cc",
+      "sourceCount": 21,
+      "scriptCompiledCodeAssertions": 190,
+      "successBlobReceipt": true,
+      "patchCodeNodes": 35068,
+      "scope": "Previous positive-empty-slot candidate accepted; allocator repair changes need fresh WCC. Known isolated initialization errors/assertions retained, no error-free compilation claim."
+    },
+    "v15": {
+      "archive": "/mnt/data/user/agent-state/the-traveler/checkpoint-integration-20261008-v15-persistence",
+      "artifacts": {
+        "compile-checkpoint-integration-v15-persistence-receipt.json": {
+          "sha256": "5de1be6ddb9beda6ca47cdc22d3cd121c22484eff25fee40609bf59174d3ab29",
+          "bytes": 795
+        },
+        "compile-checkpoint-integration-v15-persistence-stdout.txt": {
+          "sha256": "5dfc1a1504ea28197060dee6f45a1eacd7a1a34c5f901742a6a12459ecf8ef20",
+          "bytes": 89226
+        },
+        "compile-checkpoint-integration-v15-persistence-stderr.txt": {
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "bytes": 0
+        },
+        "compile-source-hashes.json": {
+          "sha256": "4b6065f799bf4608977c385ac1facf3c75eb945298ca867e1f766d008b786898",
+          "bytes": 3010
+        },
+        "blob.rsblob": {
+          "sha256": "8e02adfb03b894d7c834d7e902892b7a5a8a410bb3e510218e088c1d89149a86",
+          "bytes": 143519
+        }
+      },
+      "exitCode": 0,
+      "source": "af9ee1bd23fe418452cc57277683d2a0e3bf0521db0a8e19f131260d53d7937f",
+      "sourceCount": 21,
+      "scriptCompiledCodeAssertions": 192,
+      "successBlobReceipt": true,
+      "patchCodeNodes": 35498,
+      "scope": "Final native allocator accepted; initialization/assertion noise retained. No editor launch/deployment/save/load trial."
+    }
+  },
+  "allocatorEvidence": {
+    "signature": {
+      "path": "/tmp/witcher-feasibility-current/ground-route-full-imports/scripts/game/commonGame.ws",
+      "line": 106,
+      "sha256": "38e17aa1dcba7a7c86cba504e19bbcac3014fcff425db1f2be78242c5350cffa",
+      "api": "ListSavedGames(out array<SSavegameInfo>,optional saveType:int):bool"
+    },
+    "stockNewSave": {
+      "path": "/tmp/witcher-feasibility-current/scripts/game/gui/main_menu/ingameMenu.ws",
+      "line": 3552,
+      "sha256": "7ff28bec9cea34b55364160df7f2929dcee0aa2e7a5c7530cc77449405e50516",
+      "call": "executeSave(type,-1) \u2192 SaveGame(type,slot)"
+    },
+    "identity": "Native filename unique; native slotIndex retained as opaque metadata, no nonnegative/unique assumption."
+  },
+  "protectionContinuityAssessment": {
+    "nativeGuaranteed": false,
+    "testFields": "Unsaved; no test-session load wrapper; old-world handle mismatch rejects without rebind/release.",
+    "checkpointLifecycle": "OnGameStarting/OnGameStarted restores saved state; does not establish CR4Game/CWorld/pause/save-lock survival.",
+    "afterLoadRequired": "Fresh test status schema2 native pause+save-lock+current-world health, then matching checkpoint protected token probe. Saved comparison alone is insufficient.",
+    "onLoss": "Normal close owned copied process. Preserve created-file/baseline proofs. No fabricated memo, release old handles, Begin adoption or forced pause repair. Cold fresh protection requires separate readonly restored-state broker for another verification."
+  },
+  "approvedFirstProcessOrder": [
+    "inert probe in verification project only; ordinary installed-editor presence guard active",
+    "complete pristine copied runtime, owned config overlays only afterward",
+    "copied Welcome loads no project; fresh schema1 nativepaths/settings/PID proof",
+    "immediate attach records historical exact initial proof+timestamp",
+    "same process opens verificationproject+fixture; no rebinding/redating Welcome",
+    "fresh protected Begin, real selected list+runprefs capture",
+    "fresh native/OS/filesystem inspection and oneuse consoleproof each allocator save/load stage"
+  ],
+  "operatorCLI": {
+    "module": "mod-development/verification/desktop-runner/isolated_persistence.py",
+    "stages": [
+      "arm",
+      "save",
+      "load",
+      "verify",
+      "status",
+      "abort"
+    ],
+    "requiredAuthorization": [
+      "--authorize-isolated-save-trial",
+      "--exclusive-desktop",
+      "--not-after"
+    ],
+    "requiredArchivedInputs": [
+      "--manifest",
+      "--owner",
+      "--bootstrap-proof",
+      "--fixture-spec",
+      "--fixture-receipt",
+      "--copy-receipt"
+    ],
+    "freshInput": "--console-proof required per one-shotstage;historical Welcome neverredated",
+    "arm": "--token positive31bit --session-token originalprotectedBegin --slot -1",
+    "restoration": "Existing schema1 isolated_lifecycle.load_attached only; no launch,load-fixture,deploy or arbitraryconsoleexec",
+    "scopeReceipt": "Explicitoperatorauthorization recorded; filesystemIsolationClaimed/saveDurabilityClaimed=false"
+  }
+}

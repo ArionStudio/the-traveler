@@ -1,0 +1,63 @@
+{
+  "format": "witcher-native-search-area-evidence-v1",
+  "atUtc": "2026-10-06T13:35:53.283878+00:00",
+  "scope": "Static copied source inspection; no game/editor execution.",
+  "sources": [
+    {
+      "file": "scripts/game/commonMapManager.ws",
+      "sha256": "e64cabf2a1dc155fa81d7ae0207865cdb3f27d8a2fe4f4bd33e3c9243a90bb50"
+    },
+    {
+      "file": "scripts/game/gui/menus/mapMenu.ws",
+      "sha256": "5da801b6ddeee1b2f5825098fac5ca2ee6801d0da005e042da8bc6c57f48a678"
+    },
+    {
+      "file": "r4data/gameplay/gui_new/actionscript/red/game/witcher3/data/StaticMapPinData.as",
+      "sha256": "d91bdd79afcfaac7cc8b7c8ab38f662f3f581d6893f8688aa06db94a300512cd"
+    },
+    {
+      "file": "r4data/gameplay/gui_new/actionscript/red/game/witcher3/menus/worldmap/HubMap.as",
+      "sha256": "4c1b664fab16525be2b9fcc4dc220631b8ede52c5069085b77c8fa21b18e21a3"
+    },
+    {
+      "file": "r4data/gameplay/gui_new/actionscript/red/game/witcher3/menus/worldmap/StaticMapPinDescribed.as",
+      "sha256": "496f618c1a4364cb0c5b2821eeb47a203aca42b0067b860bbfee4b2afee313e3"
+    },
+    {
+      "file": "r4data/gameplay/gui_new/actionscript/red/game/witcher3/hud/modules/minimap2/CommonMap.as",
+      "sha256": "3e0b3c5386b773d9ba92e46e51a951174c5e6438999b8df681659f865a2426ae"
+    },
+    {
+      "file": "r4data/gameplay/gui_new/actionscript/red/game/witcher3/hud/modules/minimap2/MapPin.as",
+      "sha256": "77d4294fbc64780ff90a4c25fb9b9972c7a8e32318144e5e2552865272412c52"
+    }
+  ],
+  "observations": [
+    "SCommonMapPinInstance imports position,radius,visibleRadius and native known/discovered/highlight state. World-map serialization sends visibleRadius as radius.",
+    "StaticMapPinData contains posX,posY,radius and quest/journal identifiers. HubMap maintains an area pin canvas and recalculates radius scaling with native zoom.",
+    "StaticMapPinDescribed chooses a native radial-circle symbol frame depending on quest/regular and special Blood and Wine types.",
+    "CommonMap.AddMapPin gives minimap pins radius and quest status, shows native radius when nonzero, and normally suppresses an ordinary quest point icon for area pins.",
+    "Minimap MapPin.UpdatePinRadiusColor selects mcRadiusQuest, mcRadiusRegular and special quest variants. SetRadiusScale uses native minimap coefficients.",
+    "Native map pin collections and display callbacks are not a dedicated planner namespace; symbol availability does not prove safe mutation or arbitrary quest-area registration."
+  ],
+  "acceptedProductBehaviour": [
+    "Use an existing native quest search area without duplicating/replacing it; guide to it.",
+    "If no native area exists, provide an area using the same native-style functionality to indicate where the target may be."
+  ],
+  "proposedContract": [
+    "Accepted distinction: preserve an exactly known target point when only path/reachability is unknown. Use an evidence-bounded native-style search area only for uncertain target position; keep original native areas unchanged.",
+    "Additional planner areas are display-only, owned separately and sourced from verified quest clues/possible positions/known bounds, with evidence and world/interior context. Do not mutate game discovery, quest radius or tracked quest to obtain a circle.",
+    "If available evidence cannot bound an area, report unknown rather than invent a radius or draw a whole region as supposedly useful guidance. This is an evidence limit, not a completed target.",
+    "Guide toward a verified accessible approach/entry to the area; circle centre or nearest geometric edge alone is not a navigability proof.",
+    "Entering an area starts local searching; arrival does not complete the quest/activity. Native objective/actual evidence drives completion and subsequent guidance.",
+    "Native and planner area identity/type stay distinguishable in map details/legend without duplicating the visible native shape. Knowledge/reveal policies remain in force.",
+    "Apply the accepted five content-visit window; an area representing a content visit counts once, its transport/approach does not add visits. Original markers remain."
+  ],
+  "notProven": [
+    "Owned search-area rendering/import and native-mask/zoom/floor/coexistence behaviour.",
+    "Which native quest areas remain available without changing tracked quest.",
+    "Safe usable target/entry geometry and reliable evidence bounds for every eligible action."
+  ],
+  "nativeRuntimeTested": false,
+  "updatedAtUtc": "2026-10-06T13:45:59.064205+00:00"
+}

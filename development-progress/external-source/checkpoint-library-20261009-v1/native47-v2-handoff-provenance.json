@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "kind": "compile-helper-handoff-provenance-discrepancy",
+  "createdUtc": "2026-10-09T01:22:58.932929+00:00",
+  "sourceManifestUnchanged": true,
+  "compileArgumentsPointToNewRoot": true,
+  "preCorrectionHelper": {
+    "archive": "/mnt/data/user/agent-state/the-traveler/checkpoint-library-20261009-v1/native47-v2-handed-over-run-tool.ps1",
+    "SHA256": "586f7d92cf6b478460eeb39ea5a1af5c47c429b985b10eb5658a86edca5e15df",
+    "receiptLogReservationTempRoot": "checkpoint-library-world-selected-native-20261009-f5ee5f5c557d43ad8ee1fee4b4f8542b"
+  },
+  "correctedLocalHelperSHA256": "b597a208ace7af468a4bc55628d92da79a563a4ebd9731bc29d2995f4a653136",
+  "actualUploadedHelperSHA256": null,
+  "actualUploadedHelperReadbackPending": true,
+  "parentReportedExecutionAlreadyStarted": true,
+  "parentExecutionSession": 66627,
+  "nativeOperationName": "compile-library-world-selected-v2",
+  "nativeExecutionResultPending": true,
+  "noReplayRequested": true,
+  "lateCorrectionReason": "helper backslash root retained old operation root; final check happened after handoff"
+}

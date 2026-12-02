@@ -1,0 +1,7 @@
+[
+  "java",
+  "-cp",
+  "/tmp/witcher-audit/ffdec/ffdec-cli.jar:/tmp/witcher-audit/native-save-quest-focus-menu-linux-20261010-v1/gate",
+  "VerifyAllMenu",
+  "/tmp/witcher-audit/native-save-quest-focus-menu-linux-20261010-v1/panel_ingamemenu.candidate.swf"
+]

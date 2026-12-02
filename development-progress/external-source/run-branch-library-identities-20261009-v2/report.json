@@ -1,0 +1,195 @@
+{
+  "kind": "private-route55-library-identities-v2",
+  "baseline": "/tmp/witcher-audit/route-changes-ui-20261009-v3",
+  "nativeSources": 55,
+  "nativeSourceSubstitutions": [
+    "planner_checkpoint_library.ws"
+  ],
+  "other54NativeSourcesByteIdentical": true,
+  "routeMapByteIdentical": true,
+  "menuSourceSHA256": "0f2191a18c278f7c335dc86ced7c0a71fa880509e6a3455d1e66b03236f798fd",
+  "menuSWFSHA256": "3c63d05cabb5d2b8ce07b9e827a46ea30f3b23b53c072997d7dc9a12fdc44459",
+  "DBSourceSHA256": "47bae857a4ba950e15f3aa23e5e3d7a7247fe7fbf7127c25102a70bfd142267c",
+  "DBSHA256": "d88a3ec94675d9b1a0ab81d3420f2f6a9479acdce4047b286412fdda146f75dd",
+  "groupsLocalization": {
+    "newKeys": 7,
+    "languages": 17,
+    "newTextVersions": 119,
+    "allPriorRowsPreserved": true,
+    "lookupVerified": true
+  },
+  "libraryMenuGate": {
+    "schemaVersion": 1,
+    "valid": true,
+    "methodsChecked": 211,
+    "instructionsChecked": 17987,
+    "reachableInstructions": 17980,
+    "exceptionMethods": 2,
+    "exceptionHandlersSupported": true,
+    "exceptionEdgesConservative": true,
+    "typeVerification": false,
+    "nativeRuntimeVerified": false,
+    "failureCount": 0,
+    "failures": []
+  },
+  "libraryMenuPreservation": {
+    "unmodifiedMenuMethodsRecursiveReferencesEquivalent": 187,
+    "addedOwnedLibraryMethods": 7,
+    "nativeRuntimeVerified": false
+  },
+  "nativeWSCompiled": false,
+  "nativeImported": false,
+  "nativeInstalled": false,
+  "nativeRuntimeVerified": false,
+  "diskDurabilityVerified": false,
+  "limitations": [
+    "Explicit planner metadata group IDs, not native save byte identity or verified decision ancestry",
+    "Loaded-checkpoint association remains separate names-only metadata",
+    "Actual divergence detection and branch plan cloning not implemented",
+    "Official WCC, native import/readback and controls/config durability pending",
+    "Library v1 cannot read v2 ten-field written records. Pair v2 menu/native source; preserve the v2 native-config registry before any future downgrade. No automatic downgrade migration is implemented."
+  ],
+  "schemaVersion": 1,
+  "recordedAtUtc": "2026-10-09T13:06:17.580248+00:00",
+  "archive": "/mnt/data/user/agent-state/the-traveler/run-branch-library-identities-20261009-v2",
+  "status": "private-source-and-compiled-AS-verified-native-gates-pending",
+  "sourceRegenerationExact": true,
+  "changedMenuMethods": [
+    "lbText",
+    "lbCancel",
+    "lbFrame",
+    "lbCopy",
+    "lbPack",
+    "lbValidateRow",
+    "lbReceive",
+    "lbHome",
+    "lbDetail",
+    "lbSelect"
+  ],
+  "nativeGeneratedSHA256": "0287e5504469d1ad4619d306127ace951385ca2a2d86746c8b7bae0368711e6f",
+  "sourcePeerReview": {
+    "reviewer": "/root/preview_context",
+    "nativeSHA256": "0287e5504469d1ad4619d306127ace951385ca2a2d86746c8b7bae0368711e6f",
+    "menuSourceSHA256": "0f2191a18c278f7c335dc86ced7c0a71fa880509e6a3455d1e66b03236f798fd",
+    "approved": true
+  },
+  "artifactPeerReviewPending": false,
+  "debugNormalization": {
+    "restoredAnnotations": 202,
+    "opcodesAllowed": [
+      239,
+      240,
+      241
+    ],
+    "nonDebugChangesAllowed": false,
+    "normalizerSHA256": "67f35b9b6d9b28776684932d225208746644c6c95447cfb94a9fd9e607bb75eb",
+    "constantPoolOriginalPrefixChecked": true,
+    "signatureBodyExceptionInstructionShapeChecked": true,
+    "mutatedUnownedOpcodeRejectedWithoutOutput": true,
+    "mutatedUnownedMaxStackRejectedWithoutOutput": true
+  },
+  "nativeAssetPreservation": {
+    "nativeAssetTagsByteIdentical": 1003,
+    "unownedNativeBodiesByteIdentical": 4525,
+    "unownedNativeBodiesMethodReferencesEquivalent": 4525,
+    "structuralGate": {
+      "schemaVersion": 1,
+      "valid": true,
+      "methodsChecked": 206,
+      "instructionsChecked": 17847,
+      "reachableInstructions": 17840,
+      "exceptionMethods": 2,
+      "exceptionHandlersSupported": true,
+      "exceptionEdgesConservative": true,
+      "typeVerification": false,
+      "nativeRuntimeVerified": false,
+      "failureCount": 0,
+      "failures": []
+    }
+  },
+  "tests": {
+    "native": {
+      "actualSourceCases": 19,
+      "mutantsRejected": 7,
+      "command": [
+        "python3",
+        "mod-development/native-ui-probe/test-library-identities.py",
+        "--mutations"
+      ]
+    },
+    "ui": {
+      "actualSourceCases": 10,
+      "actualNativeTextEditorApplyFilterPipeline": 1,
+      "mutantsRejected": 7,
+      "command": [
+        "python3",
+        "mod-development/native-ui-probe/test-library-identities-ui.py",
+        "--mutations"
+      ]
+    },
+    "localization": {
+      "actualSQLiteTests": 4,
+      "command": [
+        "python3",
+        "mod-development/native-ui-probe/test-group-localization.py"
+      ]
+    },
+    "executedLocally": true,
+    "passed": true,
+    "testSourceSHA256": {
+      "test-library-identities.py": "c76ea84455bf8e5b9688e5dc387c8acc40921fbe721be7fd84fa2b9b0cd77ad6",
+      "test-library-identities-ui.py": "dae5e65268a0aa0cc117ad56d193789f12a43c5ff4acd33ab28f1af3e01c5283",
+      "test-group-localization.py": "22502d8d98cf776bb46cf8cd9b70cad1d6fbda11491610794de48c46a957286c"
+    }
+  },
+  "identityScope": "Explicit stable planner metadata grouping IDs scoped to the native-config library. No native save-byte identity, user choice history or ancestry proof.",
+  "integration": {
+    "privateCombinedPackage": "/tmp/witcher-audit/route-library-identities-20261009-v2",
+    "nativeReplaceOnce": "source/planner_checkpoint_library.ws",
+    "doNotCompileSeparately": "candidate-source/planner_library_groups.ws is already appended to generated Library source",
+    "preserveOtherNativeSourceCount": 54,
+    "pairSchema2MenuAndNativeSource": true,
+    "registration": "Existing the_traveler_library 131 native config keys unchanged",
+    "nextGates": [
+      "Official native combined WCC type/linkage compile",
+      "Official SWF import and strict imported ABC equality/structure/readback",
+      "Native keyboard/controller/text-edit/create/move/filter traversal",
+      "Native config disk durability and cold reads"
+    ],
+    "remainingAcceptedFunctionality": [
+      "Verified actual decision divergence and ancestry",
+      "Loaded checkpoint branch-ID association/default filtering",
+      "Branch plan/preferences copying and lifecycle",
+      "Immutable native checkpoint byte identity where metadata matches overwritten bytes"
+    ]
+  },
+  "baseline54DeploymentManifest": {
+    "path": "/mnt/data/user/agent-state/the-traveler/combined54-install-20261009-v3/manifest.json",
+    "SHA256": "03f9ca1518d207bbb88d6f41f2b781c56fcfe280a44de4bffae6458d35748d9c"
+  },
+  "artifactPeerReview": {
+    "reviewer": "/root/preview_context",
+    "approved": true,
+    "normalizerRecompiled": true,
+    "finalSWFBytesReproducedSHA256": "3c63d05cabb5d2b8ce07b9e827a46ea30f3b23b53c072997d7dc9a12fdc44459",
+    "debugAnnotationsRestored": 202,
+    "mutatedOpcodeAndBodyMetadataRejectedBeforeOutput": true,
+    "combinedPackagePeerReviewPending": false
+  },
+  "nativeEncoding": {
+    "generatedLibraryUTF8BOM": false,
+    "other54NativeSourcesExactBaselineBytes": true,
+    "allSourcesHaveBOMClaim": false,
+    "officialCompileStageMustPinItsExactBytes": true
+  },
+  "combinedPackagePeerReview": {
+    "reviewer": "/root/preview_context",
+    "approved": true,
+    "manifestSHA256": "8266cd11d050b38eb0424479f0de9bd01572b0fba5a2f14dfedd080ccc9e70e3",
+    "pinnedFilesVerified": 134,
+    "nativeMemberSetExact": 55,
+    "other54NativeSourcesUnchanged": true,
+    "allPriorDBRowsPreserved": true,
+    "new17LanguageLookupsVerified": 119
+  }
+}

@@ -1,0 +1,10 @@
+{
+    "Name":  "compile-installed-planner25-v1",
+    "Executable":  "C:\\WitcherMod\\verification\\g0-isolated\\toolkit\\bin\\x64_RedKit\\wcc_lite.exe",
+    "GameLaunchRequested":  false,
+    "ProcessId":  27428,
+    "StartedUtc":  "2026-10-08T21:40:17.4504849Z",
+    "Status":  "exited",
+    "ExitCode":  0,
+    "Arguments":  "compilescripts C:/WitcherMod/verification/g0-isolated/depot/scripts -patch=C:/WitcherMod/verification/installed-planner-25-source-20261008-v1-b42a0f902e834c50955aaef4075fe18d/source -out=C:/WitcherMod/verification/installed-planner-25-source-20261008-v1-b42a0f902e834c50955aaef4075fe18d/outputs/v1/ -agreetoterms -noninteractivecrash -uncookDir C:/WitcherMod/verification/g0-isolated/depot/ -workspaceDir C:/WitcherMod/verification/installed-planner-25-source-20261008-v1-b42a0f902e834c50955aaef4075fe18d/workspace/"
+}

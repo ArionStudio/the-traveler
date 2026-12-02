@@ -1,0 +1,16 @@
+{
+  "device": "desktop-clarke",
+  "kind": "knowledge",
+  "subject": "windows-redkit:clock-skew-after-boot",
+  "text": "Windows host WINDOWS-PC at windows-pc reported UTC two hours behind synchronized Linux and Microsoft HTTP Date on 2026-10-08. Existing running w32time was unsynchronized with Local CMOS Clock. w32tm /resync succeeded and UTC readback matched Linux. Before REDkit automation, compare UTC if native freshness checks reject newly collected evidence. Permanent cause was not established.",
+  "value": {
+    "host": "windows-pc",
+    "platform": "Windows",
+    "observedSkewSeconds": -7200,
+    "recovery": "w32tm /resync",
+    "permanentCauseVerified": false
+  },
+  "source": "native DateTime.UtcNow, w32tm status, Linux timedatectl and Microsoft HTTP Date readback",
+  "tool": "desktop-runner",
+  "ttl": 604800
+}

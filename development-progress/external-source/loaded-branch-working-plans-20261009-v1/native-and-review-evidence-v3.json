@@ -1,0 +1,61 @@
+{
+  "schemaVersion": 1,
+  "scope": "Reviewed private branch-plan 57 package, official native compilation/import and isolated overlay guard fixture; product runtime and disk persistence remain separate.",
+  "peerSourceAndPackageApproved": true,
+  "nativeCompileVerified": true,
+  "nativeImportedABCVerified": true,
+  "nativeProductRuntimeVerified": false,
+  "diskDurabilityVerified": false,
+  "compile": {
+    "sourceCount": 57,
+    "listReadyDiagnosticSubstitution": "235ce98866d44d683e0bd4fd3adef9f2fa1ec49938afc067916c1813f8417063",
+    "exitCode": 0,
+    "compilerErrorLines": 0,
+    "scriptCompiledCodeAssertionLines": 496,
+    "allErrorTaggedLines": 522,
+    "warningLines": 362,
+    "cleanLog": false
+  },
+  "importedABC": {
+    "mapMethods": 424,
+    "mapInstructions": 39322,
+    "menuMethods": 217,
+    "menuInstructions": 19698,
+    "failures": 0,
+    "structuralOnly": true
+  },
+  "eightOverlayFixture": {
+    "nativeCasesPassed": 29,
+    "actualExtractedGuard": true,
+    "configInventoryMocked": true,
+    "editorLaunchPerformed": false,
+    "desktopInputPerformed": false
+  },
+  "references": [
+    {
+      "path": "/mnt/data/user/agent-state/the-traveler/branch-plans57-listready-native-20261009-v1/compile-branch-plans57-listready-receipt.json",
+      "sha256": "8ba7f90c0a312223da408374c6c2eaf14570b47a87297ef0a410d6549ab55c08",
+      "bytes": 770
+    },
+    {
+      "path": "/mnt/data/user/agent-state/the-traveler/branch-plans57-listready-native-20261009-v1/report.json",
+      "sha256": "ee8d580c009bd9f0ad847bbfcf8d2e92190cac156693d2023650a8539185fc67",
+      "bytes": 1684
+    },
+    {
+      "path": "/mnt/data/user/agent-state/the-traveler/branch-plans57-listready-native-20261009-v1/blob.rsblob",
+      "sha256": "4be3a81e9179796749e0454e86f31fb52bc1d28189d1bbe67cb0e470d9afc62f",
+      "bytes": 418480
+    },
+    {
+      "path": "/mnt/data/user/agent-state/the-traveler/branch-plans57-import-pair-20261009-bd248f6346b847e88b9489962a87bf66/post-import-gate-results.json",
+      "sha256": "49ca76c6473ea6e827023f3456d3c91ce7fa208e572aba3a36ef746e9ad33dca",
+      "bytes": 3727
+    },
+    {
+      "path": "/mnt/data/user/agent-state/the-traveler/completion-20261008/branch-eight-native-20261009-v1/report.json",
+      "sha256": "4550d69b7ae5655a107a1a970fa8f86d68b44ae03fbedbae1188e240f3292985",
+      "bytes": 1341
+    }
+  ]
+}

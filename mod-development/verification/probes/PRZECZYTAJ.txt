@@ -1,0 +1,77 @@
+Natywne zapytanie o geometrię, izolowana próba
+
+traveler_path_query.ws zawiera własny kod próby. Nie jest częścią aktualnego
+adaptera Planera. Dwa polecenia konsoli wykonują się tylko na żądanie.
+Nie zmieniają dziennika, śledzenia zadania, pozycji gracza, zapisów ani mapy/HUD.
+Wynik jest diagnostyką geometrii objętościowej, nie potwierdzoną drogą Geralta.
+
+Sprawdzone deklaracje i ograniczenia:
+- theGame.GetVolumePathManager().GetPath(start, end, out array<Vector>)
+  zwraca punkty. Źródła używają go przy lataniu/pływaniu NPC.
+  Udany wynik nie dowodzi przechodniości po ziemi ani na koniu.
+- theGame.GetWorld().NavigationLineTest(start, end, radius) sprawdza odcinek.
+  Nie znajduje objazdu. Promień próby wynosi 0.4 m, zgodnie z natywnym
+  wywołaniem gracza; poprawność tego promienia dla wszystkich trybów nie jest potwierdzona.
+- CNavigationReachabilityQueryInterface.TestActorsList przyjmuje aktorów
+  i zwraca asynchroniczny stan, dystans oraz encję. Nie udostępnia punktów
+  dowolnego celu mapy. Nie używamy istniejącego navQuery gracza.
+- CR4HudModuleMinimap2.AddMapPath przekazuje natywne originXY i offsety XY;
+  DeleteMapPaths usuwa podane ID. Próba nie wywołuje żadnej z tych metod.
+  Oddzielna własność ID i aktualizacji nadal wymaga dowodu przed rysowaniem.
+
+Własna praca ma limit jednego GetPath, do 30 m między końcami i do 64 punktów.
+Odrzucamy również niepoprawne liczby i punkty oddalone od startu o ponad 60 m
+przed dodatkowymi testami odcinków.
+Zbyt duży, pusty lub nieudany wynik zostaje oznaczony jako brak użytecznego
+kandydata. Nie dopisujemy prostej linii ani punktów zastępczych.
+Wewnętrzny czas natywnego GetPath i liczba alokowanych przez niego punktów
+nie mają udowodnionego limitu w tej deklaracji. Test ręczny zaczyna się od
+krótkiego odcinka; log zapisuje czas synchronicznego zapytania.
+
+Odczyt offline źródeł:
+  python3 mod-development/verification/probes/verify_path_probe.py --native-source-root /tmp/witcher-feasibility-current
+Prywatne źródła kopii są w /tmp/witcher-feasibility-current/scripts.
+Raport podaje symbole, linie i SHA256. Nie publikuje treści plików gry.
+Ten odczyt nie jest kompilacją. Na work znaleziono Windows wcc_lite.exe,
+ale nie ma Wine ani lokalnego środowiska jego uruchomienia.
+
+Plan kompilacji przed testem:
+1. Utwórz nowy prywatny katalog izolowanej próby z kopią aktualnego pełnego
+   depot skryptów REDkita. Nie używaj plików live projektu ani gry jako wyjścia.
+2. Dodaj tylko traveler_path_query.ws do scripts/local/travelerprobes.
+3. Użyj istniejącego, ograniczonego czasowo run-tool.ps1 z unikalną nazwą:
+   compilescripts <probeDepot>/scripts -out=<privateOutput>/ -agreetoterms -noninteractivecrash -uncookDir <probeDepot>/ -workspaceDir <privateWorkspace>/
+4. Sprawdź receipt, kod 0 i log bez błędów tego pliku. Nie pakuj kopii vanilla.
+   Brak kompilacji oznacza, że kandydat nie jest jeszcze gotowy do ładowania.
+5. Po przeglądzie wprowadź tylko własny plik próby do uzgodnionego projektu
+   testowego. Użytkownik normalnie zatrzymuje grę/otwiera edytor. Bez F7.
+   Nie ingeruj w działający v22 ani w główny adapter na potrzeby tej próby.
+
+Dokładny przebieg ręczny po udanej kompilacji i kontrolowanym wczytaniu:
+1. W znanym otwartym miejscu uruchom traveler_probe_position(). Zapisz
+   POSITION, world i xyz. Jeśli kanał TheTravelerProbe nie pojawia się w logu,
+   najpierw wyjaśnij logowanie; brak logu nie jest wynikiem zapytania.
+2. Przejdź ręcznie 2-5 m do celu, ponownie uruchom traveler_probe_position(),
+   zanotuj jego world/xyz i wróć ręcznie do punktu początkowego.
+3. Uruchom traveler_probe_path('<dokładne world z POSITION>', x, y, z),
+   podając liczby celu z punktu 2. Nie kopiuj współrzędnych z innego regionu.
+4. Sprawdź query_returned, native point_count, czas, POINT i SEGMENT oraz
+   start_gap/end_gap. Nawet wszystkie nav_line=true nie są pełnym dowodem
+   przejścia Geralta. Żaden komunikat nie powinien mieć ground_verified=true.
+5. Powtórz po obu stronach znanej ściany/ogrodzenia z odległością do 30 m.
+   Porównaj bezpośredni test z geometrią objazdu. Sprawdź każdy punkt w grze
+   bez automatycznego przesuwania gracza. Przelot przez ścianę obala kandydata
+   jako ground solver; nie projektuj go na ziemię jako pozornej poprawki.
+6. Osobno sprawdź most/wodę i wejście/piętra ze zbliżonym XY. Zachowaj Z
+   i pełny świat w danych. Lot/pływanie oraz zmiana piętra nie są chodzeniem.
+7. Podaj inną nazwę świata, odległość >30 m i powtórzony punkt startowy.
+   Oczekuj world_mismatch/span_rejected bez query_returned i bez renderowania.
+8. Przed i po sprawdź tę samą misję/cel w dzienniku, piny i minimapę.
+   Nie zapisuj gry dla tej próby. Użytkownik sam wybiera polecenia i steruje grą.
+
+Warunek pierwszej akceptacji: polecenia są widoczne po kompilacji, natywny
+GetPath zwraca mierzalny wynik i kanał logu dostarcza komplet punktów albo
+jednoznaczny brak kandydata. To dowód dostępności API, nie gotowy routing.
+Następny oddzielny warunek: rozstrzygnąć, czy wynik jest użyteczny dla ruchu
+po ziemi. Dopiero potem można projektować własny renderer i obsługę życia
+trasy. Ta próba nie uruchamia ani nie zamyka gry i nie została wykonana.

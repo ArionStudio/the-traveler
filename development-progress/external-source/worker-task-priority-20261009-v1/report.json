@@ -1,0 +1,74 @@
+{
+  "sourceSHA256": "2692c9f27794b1f57b0a8625c891815ec9a82b995b3007074fbd56be5e29c999",
+  "focusedTestsPassed": 5,
+  "nativeTaskSettingsExecutionVerified": true,
+  "windowsContacted": false,
+  "nativeFixture": "/mnt/data/user/agent-state/the-traveler/worker-task-priority-20261009-v1/native-regression.ps1",
+  "independentSourceReviewPassed": true,
+  "testSHA256": "934b061d82b39829acf85cc826c41d4aa79c131823420b78938145667141a887",
+  "priorityDocumentation": "https://learn.microsoft.com/en-us/windows/win32/taskschd/tasksettings-priority",
+  "nativeFixtureChecks": 9,
+  "actualTaskInstallationVerified": true,
+  "taskPriority": 4,
+  "nativeFixtureEvidence": {
+    "path": "/mnt/data/user/agent-state/the-traveler/worker-task-priority-20261009-v1/native-regression-result.json",
+    "sha256": "258cb4dced02ce6be9e7703d99247d2e395ca838054ee964f1dc57fd1d39b106"
+  },
+  "installationEvidence": {
+    "path": "/mnt/data/user/agent-state/the-traveler/worker-task-priority-20261009-v1/installation.json",
+    "sha256": "85d21ba2b91ed740fe2e8a69ea69a770a57cb19e0dcbfd8c4c2c323fae343b76"
+  },
+  "installedWorkerSHA256": "d07852e5405e8e3849a3ad3cb8c461ac0b7dd604a9f5290b3d0b17a6e5878bbf",
+  "priorityNormalizationEvidence": {
+    "path": "/mnt/data/user/agent-state/the-traveler/completion-20261008/startup-hang-minidump-5176/priority-normalization.json",
+    "sha256": "e1bbe4265c1df9ef36e493559e570c91345eb5dda865f06f97bfe0de27daf0e0"
+  },
+  "priorityNormalization": {
+    "pid": 5176,
+    "startUtc": "2026-10-08T21:50:02.1249560Z",
+    "setMemoryStatus": 0,
+    "after": {
+      "ioQueryStatus": 0,
+      "mainWindow": 0,
+      "ioPriority": 2,
+      "priority": "Normal",
+      "memoryPriority": 5,
+      "memoryQueryStatus": 0,
+      "cpu": 11.53125
+    },
+    "before": {
+      "ioQueryStatus": 0,
+      "mainWindow": 0,
+      "ioPriority": 1,
+      "priority": "BelowNormal",
+      "memoryPriority": 2,
+      "memoryQueryStatus": 0,
+      "cpu": 11.53125
+    },
+    "setIoStatus": 0,
+    "observedAt": "2026-10-08T22:28:02.9748215Z",
+    "path": "C:\\WitcherMod\\verification\\desktop-runner-v1\\runtime\\568ae3db125749a98cd6387147e5eaf9\\bin\\x64_RedKit\\editor.exe"
+  },
+  "rootReportedObservations": {
+    "projectWindowObservedByUtc": "2026-10-08T22:31Z",
+    "timePrecision": "minute",
+    "workerPid": 14520,
+    "workerCpuPriority": "Normal",
+    "taskPriority": 4,
+    "independentlyReobservedByReporter": false
+  },
+  "causality": {
+    "prioritySlowScanContribution": "likely; measured before/after followed by project window",
+    "freshLaunchPriorityAndLoadTimeVerified": false,
+    "allStartupIssuesResolved": false,
+    "gameplayCrashesResolved": false
+  },
+  "deviceMemory": {
+    "knowledgeRecordId": "218c1e60-a10e-5f47-af9d-c9922e52a957",
+    "candidateInferenceRecordId": "926b93f9-fc66-5ee7-aa89-3af2eceeb25b",
+    "saved": true,
+    "externalTarget": "user@windows-pc",
+    "storedOnDevice": "work",
+    "remoteSyncPerformed": false
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "kind": "append_only_report_field_correction",
+  "frozenPackage": "/tmp/witcher-audit/run-preferences-copy60-20261009-v6",
+  "frozenPackageManifestSHA256": "2f57d8c4ba0e8695a0cf0017d9fbe14a6bb6317f56deacc32dfc92679ed10788",
+  "field": "report.json/sourceManifestSHA256",
+  "oldValue": "3b55b7f182add39561b4b309fecb16ded8d760da0c0ffa6d28c48aecb7e7dc0f",
+  "correctValue": "53719b37b5dae6a1afaf771d7310e72353adb1101c90e3bb480b3b224a62e190",
+  "executionSources": [
+    "native-staged-source-hashes.json",
+    "preparation.json",
+    "compile.ps1"
+  ],
+  "actualManifestPinnedByCompile": true,
+  "frozenPackageMutated": false,
+  "nativeExecuted": false,
+  "archivalQuotedDefaultTestIsNotStandalone": true,
+  "canonicalQuotedDefaultTestCommand": [
+    "/tmp/witcher-audit/dump-env/bin/python",
+    "/home/user/projects/private/the-traveler/mod-development/native-ui-probe/test-registry-default-quotes.py"
+  ],
+  "canonicalRegistryProbeTestCommand": [
+    "python3",
+    "/home/user/projects/private/the-traveler/mod-development/native-ui-probe/test-registry-status.py",
+    "--mutations"
+  ]
+}

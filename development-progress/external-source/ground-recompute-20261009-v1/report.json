@@ -1,0 +1,149 @@
+{
+  "schemaVersion": 1,
+  "createdUtc": "2026-10-09T00:19:08.821447+00:00",
+  "scope": "Same actually accepted objective/pin background FOOT corridor recompute. Not automatic queue selection.",
+  "sources": [
+    {
+      "path": "/home/user/projects/private/the-traveler/mod-development/native-ui-probe/source/planner_ground_recompute.ws",
+      "sha256": "c0da1412175e7337bf0429f196049e8a007295936925ef9e5f3fc0a7e8ec12b7",
+      "bytes": 9992
+    },
+    {
+      "path": "/home/user/projects/private/the-traveler/mod-development/native-ui-probe/source/planner_ground_background_step.ws",
+      "sha256": "89dd7032320ccc891559f5f25eae4008fcb9f9ce3f852c3e2197b212b52bd336",
+      "bytes": 8264
+    },
+    {
+      "path": "/home/user/projects/private/the-traveler/mod-development/native-ui-probe/generate-ground-background-step.py",
+      "sha256": "302bfb4bd9e4c600378c768b0323f600e77010bbb68c1d64745b8e2e4726b9ef",
+      "bytes": 1719
+    },
+    {
+      "path": "/home/user/projects/private/the-traveler/mod-development/native-ui-probe/test-ground-recompute.py",
+      "sha256": "25ed631fb6732097b5cd18b5ea4f16a1fa482a178687a60cc45a2f38a330cc4b",
+      "bytes": 13922
+    },
+    {
+      "path": "/home/user/projects/private/the-traveler/mod-development/native-ui-probe/source/planner_ground_route_bridge.ws",
+      "sha256": "cf05b9e665ce864395188e4195bcec3be3bbd9e0cbc0876d3b686ef589b6beb6",
+      "bytes": 15449
+    },
+    {
+      "path": "/home/user/projects/private/the-traveler/mod-development/native-ui-probe/test-ground-route-bridge.py",
+      "sha256": "4b45ead3c41891d7b56dbdff9897fa0c9d07c4071ed2c2a4c0c1e86a7b480bdd",
+      "bytes": 12661
+    }
+  ],
+  "invocation": [
+    "Existing Map terminal publish calls real Game.TravelerGroundGuidanceAccept. New wrapper retains that exact accepted native target.",
+    "Existing HUD publisher calls real Game.TravelerGroundGuidanceRead. New wrapper starts/steps bounded actual streamed search only after prior fresh reader returns inactive.",
+    "Separate terminal poll checks actual current-player circle/directed segment plus exact native objective/pin/status, then accepts native geometry; next HUD poll revalidates and publishes original XYZ."
+  ],
+  "bounds": {
+    "navReadsPerReaderPoll": 4,
+    "minimumSearchStepIntervalMs": 16,
+    "searchLifetimeMs": 120000,
+    "freshOriginRestartBound": 3,
+    "forwardMetres": 2048,
+    "lateralMetres": 6,
+    "nodes": 3591,
+    "searchSteps": 8192,
+    "searchNavReads": 24000,
+    "publishedPoints": 64,
+    "geometryLeaseMs": 15000,
+    "queriesUnpreemptible": true,
+    "nativeLatencyVerified": false
+  },
+  "ordering": {
+    "selectedMembershipAndOrderModified": false,
+    "completionInferredAtMarker": false,
+    "nearestObjectiveSelection": false,
+    "automaticDestinationAdvanceImplemented": false,
+    "actualNextSeam": "PlannerDestination.ndFrame -> fresh actual route projection -> TravelerNextDestination.select -> exact endpoint read -> Ground Begin",
+    "currentGoalUnavailableBehavior": "Reject/clear guidance. Require fresh authenticated selected destination handoff, never enumerate catalogue as a queue."
+  },
+  "sourceChecks": {
+    "actualSourceCases": 17,
+    "mutationControls": 8,
+    "actualProducerHudASPipelineIncluded": true,
+    "generatedSearchReverseParity": true,
+    "nativeWrapperOneReferenceAudit": true,
+    "nativeAPIs": [
+      {
+        "file": "/tmp/witcher-feasibility-current/ground-route-full-imports/scripts/engine/game.ws",
+        "symbol": "GetWorld",
+        "line": 155,
+        "sha256": "bd08072a0d58b33cde9ee67d32193491989a4a4becaaa3988868e69262137af4"
+      },
+      {
+        "file": "/tmp/witcher-feasibility-current/ground-route-full-imports/scripts/engine/node.ws",
+        "symbol": "GetWorldPosition",
+        "line": 24,
+        "sha256": "ff72fe14c92add35d54442caa71fd5ffe5823f92156e048b3b20c63fa153b659"
+      },
+      {
+        "file": "/tmp/witcher-feasibility-current/ground-route-full-imports/scripts/core/math.ws",
+        "symbol": "AbsF",
+        "line": 97,
+        "sha256": "e4c280fb193cc1e8c3f25f332b611d55c33bbec39535661cdc607accaf63920b"
+      },
+      {
+        "file": "/tmp/witcher-feasibility-current/ground-route-full-imports/scripts/engine/world.ws",
+        "symbol": "NavigationComputeZ",
+        "line": 74,
+        "sha256": "543a33b221ede62447c90d2db2a6e818dc56f7b83d3b3c77fd1d2340f9fc133c"
+      },
+      {
+        "file": "/tmp/witcher-feasibility-current/ground-route-full-imports/scripts/engine/world.ws",
+        "symbol": "NavigationCircleTest",
+        "line": 47,
+        "sha256": "543a33b221ede62447c90d2db2a6e818dc56f7b83d3b3c77fd1d2340f9fc133c"
+      },
+      {
+        "file": "/tmp/witcher-feasibility-current/ground-route-full-imports/scripts/engine/world.ws",
+        "symbol": "NavigationLineTest",
+        "line": 43,
+        "sha256": "543a33b221ede62447c90d2db2a6e818dc56f7b83d3b3c77fd1d2340f9fc133c"
+      },
+      {
+        "file": "/tmp/witcher-feasibility-current/ground-route-full-imports/scripts/engine/game.ws",
+        "symbol": "GetLocalTimeAsMilliseconds",
+        "line": 79,
+        "sha256": "bd08072a0d58b33cde9ee67d32193491989a4a4becaaa3988868e69262137af4"
+      },
+      {
+        "file": "/tmp/witcher-feasibility-current/ground-route-full-imports/scripts/core/math.ws",
+        "symbol": "VecDistance2D",
+        "line": 368,
+        "sha256": "e4c280fb193cc1e8c3f25f332b611d55c33bbec39535661cdc607accaf63920b"
+      },
+      {
+        "file": "/tmp/witcher-feasibility-current/ground-route-full-imports/scripts/core/math.ws",
+        "symbol": "VecDistance",
+        "line": 362,
+        "sha256": "e4c280fb193cc1e8c3f25f332b611d55c33bbec39535661cdc607accaf63920b"
+      }
+    ],
+    "testLog": "/mnt/data/user/agent-state/the-traveler/ground-recompute-20261009-v1/offline-test.log"
+  },
+  "priorNativeCompile": {
+    "report": "/mnt/data/user/agent-state/the-traveler/completion-native-compile-20261009-v1/report.json",
+    "sha256": "9fb436b0a8ae1e273d04deeddb19d65a8db4a9ca199ee9553d60f6ced5dd11a3",
+    "scope": "Frozen37 sources. Old b70 bridge compiled there; corrected cf05 and new2 sources not included."
+  },
+  "currentNativeCompileVerified": false,
+  "nativeRuntimeVerified": false,
+  "deployed": false,
+  "independentReview": {
+    "agent": "/root/preview_context",
+    "approved": true,
+    "scope": "Final c0da recompute/89dd generated Step/25ed focused test. Independently reran17 actual cases+8mutation controls, bounded source review."
+  },
+  "limitations": [
+    "Only one actually accepted exact objective/pin is retained, including an explicit eligible Known objective outside persisted Selected membership. No full itinerary/content-visit claim.",
+    "Original native source targets and world/checkpoint identity must remain valid. Changed target/pin, completion, unavailable parent, load, death or unsupported navigation stops refresh.",
+    "The search is a directed bounded local FOOT corridor, not global/world transport, horse/boat costs, verified quest prerequisites or optimal whole-journey runtime routing.",
+    "World and navigation snapshots are not atomic; next HUD reader independently rechecks current segment and native objective before publishing.",
+    "Background begins after successful native accepted initial geometry; closing Map before initial completion does not invent a target or success."
+  ]
+}

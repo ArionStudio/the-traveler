@@ -1,0 +1,50 @@
+{
+  "source": "https://cdprojektred.atlassian.net/wiki/rest/api/content/1189412865?expand=body.storage,version",
+  "title": "HOW-TO: Quest Scripts / Scripted Conditions",
+  "version": {
+    "by": {
+      "type": "known",
+      "accountId": "626f7e246a38370069dc9482",
+      "accountType": "atlassian",
+      "email": "",
+      "publicName": "Player",
+      "profilePicture": {
+        "path": "/wiki/aa-avatar/626f7e246a38370069dc9482",
+        "width": 48,
+        "height": 48,
+        "isDefault": false
+      },
+      "displayName": "Player",
+      "isExternalCollaborator": false,
+      "isGuest": false,
+      "locale": "en_GB",
+      "accountStatus": "active",
+      "_expandable": {
+        "operations": "",
+        "personalSpace": ""
+      },
+      "_links": {
+        "self": "https://cdprojektred.atlassian.net/wiki/rest/api/user?accountId=626f7e246a38370069dc9482"
+      }
+    },
+    "when": "2026-10-05T09:58:03.595Z",
+    "friendlyWhen": "yesterday at 11:58 am",
+    "message": "",
+    "number": 1,
+    "minorEdit": false,
+    "ncsStepVersion": "87",
+    "ncsStepVersionSource": "ncs-ack",
+    "confRev": "confluence$content$1189412865.44",
+    "contentTypeModified": false,
+    "_expandable": {
+      "collaborators": "",
+      "content": "/rest/api/content/1189412865"
+    },
+    "_links": {
+      "self": "https://cdprojektred.atlassian.net/wiki/rest/api/content/1189412865/version/1"
+    }
+  },
+  "retrievedTextSha256": "4c8127de0e27089e079b88f6eef857372aa51e67fb584b69599a748b8370c6ed",
+  "fullTextStoredPrivately": true,
+  "checkedAtUtc": "2026-10-06T11:48:34.261007+00:00"
+}

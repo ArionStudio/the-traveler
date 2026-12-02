@@ -1,0 +1,173 @@
+{
+  "schemaVersion": 1,
+  "createdAtUtc": "2026-10-08T09:06:11.472169+00:00",
+  "purpose": "Grounded native acquired-objective -> original current-world marker endpoint read-only adapter; not journey/road geometry.",
+  "nativeSourceEvidence": [
+    {
+      "path": "/tmp/witcher-feasibility-current/scripts/game/commonMapManager.ws",
+      "sha256": "e64cabf2a1dc155fa81d7ae0207865cdb3f27d8a2fe4f4bd33e3c9243a90bb50",
+      "lines": [
+        34,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        123,
+        833
+      ]
+    },
+    {
+      "path": "/tmp/witcher-feasibility-current/scripts/game/journal.ws",
+      "sha256": "db0c9586e6ec1d83a4b8bc2652fa66cd17cbb4bb859263a1b89cc11e1034ace1",
+      "lines": [
+        35,
+        38,
+        49,
+        51,
+        52
+      ]
+    },
+    {
+      "path": "/tmp/witcher-feasibility-current/scripts/game/gui/menus/mapMenu.ws",
+      "sha256": "5da801b6ddeee1b2f5825098fac5ca2ee6801d0da005e042da8bc6c57f48a678",
+      "lines": [
+        1004,
+        1011,
+        1104,
+        1105,
+        1109,
+        1116,
+        1118,
+        1122
+      ]
+    }
+  ],
+  "findings": [
+    "SCommonMapPinInstance supplies original Vector position, typed tag/guid, authored/native visible radii and known/discovered/disabled fields.",
+    "Stock MapMenu queries pins using manager world path, emits original pin.position.X/Y and visibleRadius; no planner-pixel mapping is involved.",
+    "Stock native quest-pin handling joins pin.guid through journal.GetEntryByGuid to CJournalQuestObjective then obtains parent quest.",
+    "CJournalQuestMapPin supplies native tag/radius; CJournalQuestObjective supplies native area and parent quest.",
+    "GetWorldPathFromAreaType searches native area descriptors and returns actual worldPath or empty; unresolved areas must not be guessed."
+  ],
+  "ownedSource": [
+    {
+      "path": "mod-development/native-ui-probe/source/planner_objective_endpoints.ws",
+      "sha256": "6c394bb5e1dcd0d52b8b5cdb9f2ca057573da7cdd28f26a4f21346c28425f686"
+    },
+    {
+      "path": "mod-development/verification/probes/traveler_objective_endpoints_probe.ws",
+      "sha256": "764b5d9750e313ea0c9715dc88989876b82b8d96d9fc26210160973908b11b15"
+    },
+    {
+      "path": "mod-development/native-ui-probe/test-objective-endpoints.py",
+      "sha256": "10e84cb0123de2088f5c670aa3ab9b726ff140d05134a1de051c2e5c2b7b1324"
+    }
+  ],
+  "bounds": {
+    "activatedQuests": 256,
+    "hierarchyVisits": 8192,
+    "allResolvedObjectives": 4096,
+    "nativeBulkPins": 8192,
+    "objectiveChildPins": 128,
+    "endpoints": 32,
+    "totalLocalMilliseconds": 25,
+    "coordinatesAbsXYZMax": 1000000,
+    "radiusMax": 100000
+  },
+  "sourceTests": {
+    "actualAdapterAndProbeCases": 34,
+    "mutationControls": 7,
+    "passed": true,
+    "nativeAPIsMocked": true,
+    "underlyingNativeResolverActualSource": true,
+    "clockFinalVersionRace": "red-before-green-after with mutation control",
+    "probeClockVersionRace": "Final probe elapsed read is followed by pure captured game/checkpoint/browser identity guard; stale diagnostics emit zero XYZ."
+  },
+  "contract": {
+    "identity": "Complete opaque quest:/journal: native names; existing typed-tag/GUID/parent/status resolver.",
+    "snapshot": "Exact active browser owner/generation and current checkpoint loadSerial/revision guarded before reads and after final native elapsed clock.",
+    "catalogue": "Caller request/context echoed; catalogueCorrelationVerified=false because no accepted AS catalogue registry is available to this new isolated native method.",
+    "scope": "Current actual world only. outside_current_world gives no XYZ; unmapped native area is rejected.",
+    "geometry": "point_marker preserves original native XYZ; any positive authored/native/visible radius conservatively reports search_area and preserves all three radii separately. This is marker representation, not an exact NPC/item location or traversable floor.",
+    "publication": "Whole read validated before copying candidate geometry. Any failure returns empty endpoints and probe emits no XYZ.",
+    "sideEffects": "No actor/nav/menu/tracking/quest/save/prefs/membership writes. Explicit probe only; no automatic handlers."
+  },
+  "probe": "traveler_probe_objective_endpoints(token:int,questOrdinal:int,objectiveOrdinal:int)",
+  "probeOrdinals": "Native activated quest index and phase-objective index inside that quest, not filtered Known-list row.",
+  "runtimeGates": [
+    "Official WCC v7 compiled exact original endpoint/probe hashes and native cycle23 returned no_pin plus one original point; new UI publisher/receiver remains pending.",
+    "Measure one native bulk GetMapPinInstances call and full read; synchronous calls cannot be preempted by the25ms post-call guard.",
+    "Prove actual quest/objectiveWorld mapping on fixture; AN_Everywhere/unmapped areas intentionally fail closed.",
+    "Verify original native marker XYZ/radii vs visible point/search-area; keep groundVerified/canNavigate=false.",
+    "Future native/AS publication must match accepted Known snapshot and independently fence freshness; current standalone method honestly labels catalogue correlation unverified.",
+    "Same-count/native pin movements during synchronous read are not fully re-enumerated; engine scheduling/stability remains runtime proof, not global consistency guarantee."
+  ],
+  "nativeCompileVerified": true,
+  "nativeRuntimeVerified": true,
+  "groundVerified": false,
+  "canNavigate": false,
+  "liveFilesChanged": false,
+  "nativeCompilation": {
+    "status": "official_WCC_complete_package_pass",
+    "receiptPath": "/mnt/data/user/agent-state/the-traveler/checkpoint-integration-20261008-v7/compile-checkpoint-integration-v7-receipt.json",
+    "receiptSHA256": "5fbc1e42b48b8b1fd9e87c919dd110ebdc9c1717e525befa9b29bfb2ef911dd5",
+    "sourceManifestPath": "/mnt/data/user/agent-state/the-traveler/checkpoint-integration-20261008-v7/compile-source-hashes.json",
+    "sourceManifestSHA256": "dc580e8b41a10a01cd21b093e49edb9f9f21930c70af19ccc819117d628a91ff",
+    "sourceHashes": {
+      "mod-development/native-ui-probe/source/planner_objective_endpoints.ws": "6c394bb5e1dcd0d52b8b5cdb9f2ca057573da7cdd28f26a4f21346c28425f686",
+      "mod-development/verification/probes/traveler_objective_endpoints_probe.ws": "764b5d9750e313ea0c9715dc88989876b82b8d96d9fc26210160973908b11b15"
+    },
+    "exitCode": 0,
+    "generatedCodeNodes": 26898,
+    "scriptErrorLines": 0,
+    "compilerAssertionLines": 143,
+    "blobSHA256": "de187d63713eab2e94b23af4f635550350d9dfe27729d5af49dc068d89389557",
+    "stderrBytes": 0,
+    "nativeRuntimeVerified": false,
+    "assertionCaveat": "Four startup file assertions and139 scriptCompiledCode.cpp assertions are recorded; exit0/blob success is not zero-warning/native runtime acceptance.",
+    "baseGeneratedCodeNodes": 1366489,
+    "scriptCompiledCodeAssertionLines": 139,
+    "startupFileAssertionLines": 4
+  },
+  "updatedAtUtc": "2026-10-08T10:01:21.791495+00:00",
+  "nativeRuntimeScope": "Standalone frozen reader only: one no-pin and one exact current-world point marker; not new AS publisher/receiver or full-game coverage.",
+  "nativeRuntimeFixtureEvidence": [
+    {
+      "path": "/mnt/data/user/agent-state/the-traveler/completion-20261008/cycle23/endpoint-0-0.log",
+      "sha256": "0191b3ff8e1fe77d7f25abcbea8e6eb939e333eff50af797f281e1e3aaf4d8cf"
+    },
+    {
+      "path": "/mnt/data/user/agent-state/the-traveler/completion-20261008/cycle23/endpoint-1-0.log",
+      "sha256": "d91a12e37b97faede63fc7cd29febff4cbcc79ae70f9621c77ac7a8e7b516b99"
+    }
+  ],
+  "nativeRuntimeFixtureResults": [
+    {
+      "request": 2313,
+      "kind": "no_pin",
+      "count": 0,
+      "visitedPins": 0,
+      "localMilliseconds": 0
+    },
+    {
+      "request": 2314,
+      "kind": "native_markers",
+      "count": 1,
+      "visitedPins": 483,
+      "localMilliseconds": 0,
+      "originalPoint": {
+        "x": 642.154541,
+        "y": 1841.893799,
+        "z": 10.107275
+      },
+      "radii": [
+        0,
+        0,
+        0
+      ]
+    }
+  ]
+}

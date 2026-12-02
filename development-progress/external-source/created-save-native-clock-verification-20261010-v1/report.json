@@ -1,0 +1,85 @@
+{
+  "schemaVersion": 1,
+  "createdAtUtc": "2026-10-10T14:37:55.022415+00:00",
+  "candidate": "/mnt/data/user/agent-state/the-traveler/created-save-list-client-clock-v10",
+  "manifestSHA256": "c518f3a015476780ee8f0adb7ff8e9f86efdd59ca0fd32c182e77a1362868447",
+  "allRuntimePinsVerified": 11,
+  "parentManifestSHA256": "eb189de71a2882a4e854026754a424e70b20c987f8bd98464aa68c73bdac9ca9",
+  "changedRuntimeFiles": {
+    "isolated_cold_prepare.py": {
+      "before": "78b4da7bbf97ea7674be2d37c62a6a27c853caf92456b30678aa365df82d4545",
+      "after": "656dfc36d54f9a1d04cec04a0ac361300c1cf2a6cf6844163227e7529ccaaec9"
+    },
+    "isolated_relaunch.py": {
+      "before": "6fe293e0aea4db4601a25bb3ff4cdc2325f51135fcebdc54c6d844de823d5bcd",
+      "after": "c0ea72cd81067a6d8be6739df2d1fc400dd9e21337ed5f47266ddd5b79adf2bf"
+    },
+    "isolated_persistence.py": {
+      "before": "8f2806153129b0ceaf2ea35251d9897f7dd3af80454415b124e060a16c471960",
+      "after": "9a4b3b6550a510e3cb13ae9aa4470a9e84d082ee630a37fe5dc8a588a6992899"
+    },
+    "worker.ps1": {
+      "before": "9639e72d70c03b1a06898b0543f6b5e99dc5739453a47c330a1d400f3e2ddb13",
+      "after": "7a8e726a65dd9a54ca15c01c29a3fa752feffcc3daaacc6897c07b60dc3e1cdb"
+    }
+  },
+  "linuxChecks": [
+    {
+      "name": "absence",
+      "cases": 19,
+      "path": "/mnt/data/user/agent-state/the-traveler/created-save-list-client-clock-v10/checks/absence.stderr",
+      "sha256": "f5d1a2311a573a448230fe5d8196cce53216b04e43f98e55263e6c08996013f6"
+    },
+    {
+      "name": "freshness",
+      "cases": 32,
+      "path": "/mnt/data/user/agent-state/the-traveler/created-save-list-client-clock-v10/checks/freshness.stderr",
+      "sha256": "543fdab5c02b1b33f28471c766a778bfa74c7251371eacabe2889bb9bdfcaa8e"
+    },
+    {
+      "name": "pipeline",
+      "cases": 65,
+      "path": "/mnt/data/user/agent-state/the-traveler/created-save-list-client-clock-v10/checks/pipeline.stderr",
+      "sha256": "d7f4bea3efdd76afc9738265376e3652580aee87cded3207705109d0b81e31a2"
+    },
+    {
+      "name": "bridge-coordinator",
+      "cases": 1,
+      "path": "/mnt/data/user/agent-state/the-traveler/created-save-list-client-clock-v10/checks/bridge-coordinator.stderr",
+      "sha256": "d6b8a972f9fb800dbcac9acf733850193b7d55e65df9ea5f6c143f73cd098645"
+    }
+  ],
+  "nativeGuardCheck": {
+    "path": "/mnt/data/user/agent-state/the-traveler/windows-resume-20261010/native-clock-guard-v10/result.txt",
+    "sha256": "784106e725acd7b36156657dae6d886519809a49a9d95344dc9a71e41bbe38c4",
+    "cases": 27,
+    "performedBy": "root",
+    "actualWorkerGuardExecuted": true,
+    "processEnumerationMocked": true,
+    "editorLaunched": false,
+    "inputDispatched": false
+  },
+  "review": {
+    "agent": "/root/footprint_review",
+    "sourceAndPinsReviewed": true,
+    "supportedBlocker": false,
+    "scope": "current Windows UTC behind client UTC retry"
+  },
+  "behavior": {
+    "rawClientReceiptAndAttachmentTimestampsPreserved": true,
+    "rawNativeObservedTimestampPreserved": true,
+    "nativeOutboxAndStartedRecordsBoundByRequestAndAttempt": true,
+    "unchangedMaximumAgeSeconds": 120,
+    "historicalBridgeNotReusableForFreshLaunch": true,
+    "exactLiveEditorAbsenceOrCurrentOwnerRequired": true,
+    "profileFilesAndDirectoriesBound": true,
+    "clientDigestNotClaimedAsNativeWireHash": true
+  },
+  "limitations": [
+    "Shared PS/C# notAfterUtc enforcement still compares client deadline with native UTC; root retains strict client cutoff.",
+    "Legacy Python attachment/forced-termination producer and WER cross-clock semantics are unchanged; this does not establish arbitrary reverse-skew recovery.",
+    "Actual native launch and subsequent Welcome/loaded-save behavior are separate runtime gates."
+  ],
+  "remoteActionsByThisAgent": false,
+  "frozenV9Changed": false
+}

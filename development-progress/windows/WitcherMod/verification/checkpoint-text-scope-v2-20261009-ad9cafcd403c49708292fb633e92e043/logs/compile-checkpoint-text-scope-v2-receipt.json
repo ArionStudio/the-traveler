@@ -1,0 +1,10 @@
+{
+    "Name":  "compile-checkpoint-text-scope-v2",
+    "Executable":  "C:\\WitcherMod\\verification\\g0-isolated\\toolkit\\bin\\x64_RedKit\\wcc_lite.exe",
+    "GameLaunchRequested":  false,
+    "ProcessId":  27080,
+    "StartedUtc":  "2026-10-09T06:58:40.4584660Z",
+    "Status":  "exited",
+    "ExitCode":  1,
+    "Arguments":  "compilescripts C:/WitcherMod/verification/g0-isolated/depot/scripts -patch=C:/WitcherMod/verification/checkpoint-text-scope-v2-20261009-ad9cafcd403c49708292fb633e92e043/source -out=C:/WitcherMod/verification/checkpoint-text-scope-v2-20261009-ad9cafcd403c49708292fb633e92e043/outputs/v1/ -agreetoterms -noninteractivecrash -uncookDir C:/WitcherMod/verification/g0-isolated/depot/ -workspaceDir C:/WitcherMod/verification/checkpoint-text-scope-v2-20261009-ad9cafcd403c49708292fb633e92e043/workspace/"
+}

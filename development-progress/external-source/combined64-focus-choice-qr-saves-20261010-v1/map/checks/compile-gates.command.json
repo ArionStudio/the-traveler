@@ -1,0 +1,10 @@
+[
+  "javac",
+  "-cp",
+  "/tmp/witcher-audit/ffdec/ffdec-cli.jar",
+  "/tmp/witcher-audit/combined-focus-choice-qr64-linux-20261010-v2/gate/MutateInsertionArtifact.java",
+  "/tmp/witcher-audit/combined-focus-choice-qr64-linux-20261010-v2/gate/VerifyAllMap.java",
+  "/tmp/witcher-audit/combined-focus-choice-qr64-linux-20261010-v2/gate/VerifyCombinedAssets.java",
+  "/tmp/witcher-audit/combined-focus-choice-qr64-linux-20261010-v2/gate/VerifyManagement.java",
+  "/tmp/witcher-audit/combined-focus-choice-qr64-linux-20261010-v2/gate/VerifyOwnedBytecode.java"
+]

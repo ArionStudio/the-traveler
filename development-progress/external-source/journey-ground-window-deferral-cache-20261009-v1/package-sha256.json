@@ -1,0 +1,353 @@
+{
+  "schemaVersion": 1,
+  "files": {
+    "MapMenu.as": {
+      "sha256": "a42f4786df8dca9411c421a0da1542ddda0f1873a8f8c8e45f1fd9e205b58e3b",
+      "bytes": 330849
+    },
+    "README.md": {
+      "sha256": "286949aa56e687d04bb89aa33cc9c0302be3a2c28611959aac502ef3ccfb041e",
+      "bytes": 1392
+    },
+    "cache-tests.log": {
+      "sha256": "4bd8b01252a1b2e2c2ab5ddfbad02f541131da35ad2e6d002ae15dad46ffbbab",
+      "bytes": 754
+    },
+    "gate/VerifyAllMap.class": {
+      "sha256": "5b10c8aab2840b760e663c724b2051547034cf543dcab956ac7cdf922e0c4838",
+      "bytes": 1383
+    },
+    "gate/VerifyAllMap.java": {
+      "sha256": "38de1c3b5213072c307a0985e22a3fd621154a496ea5411d525a391762cbb71a",
+      "bytes": 372
+    },
+    "gate/VerifyDeferralCacheAssets.class": {
+      "sha256": "6c0cd8ca01bb9b2087ccfffb3575814564789dc233f6b7de4afea6ee76b4b069",
+      "bytes": 11299
+    },
+    "gate/VerifyDeferralCacheAssets.java": {
+      "sha256": "6068c27372dab8a22506f2834855d62c68aca01af4b7f4153c84ef4c47f7b021",
+      "bytes": 7882
+    },
+    "gate/VerifyEditorClosures.class": {
+      "sha256": "bc15b8060c2b296e1ae264efdeecef1049c22987ac2b862218907ebce800a94e",
+      "bytes": 4016
+    },
+    "gate/VerifyEditorClosures.java": {
+      "sha256": "1774c157e82891bcef28b018de0a75318c86474bb1dfef1d27832a97763fbffb",
+      "bytes": 1135
+    },
+    "gate/VerifyManagement$Ref.class": {
+      "sha256": "887501a922cba22e35a53c9416d7dbf2d4a80cd73efdca05f1a9e2ac842caec5",
+      "bytes": 1637
+    },
+    "gate/VerifyManagement.class": {
+      "sha256": "c80e6797dca30b72bcb8c39e3243ea8507d0bbb058a89ad3690e466c511901ed",
+      "bytes": 14803
+    },
+    "gate/VerifyManagement.java": {
+      "sha256": "950f21511efd4a4f434926bfcfea4efc9c8c258b53cf918304cba9b00a2dc333",
+      "bytes": 9324
+    },
+    "gate/VerifyOwnedBytecode$Failure.class": {
+      "sha256": "5144c804416b3a4ff75b22f62053a222129c1f65f9bbb5d877fed5584cb1bac9",
+      "bytes": 470
+    },
+    "gate/VerifyOwnedBytecode$Report.class": {
+      "sha256": "3ad0a5b46119450f7217fed70e307467e1817a94e67eb2f08f7488d20f0ed86b",
+      "bytes": 1027
+    },
+    "gate/VerifyOwnedBytecode$State.class": {
+      "sha256": "db51f06138cde9783a9028d9bf6dcbf3960408f0517707fff38d46232cbaab06",
+      "bytes": 375
+    },
+    "gate/VerifyOwnedBytecode.class": {
+      "sha256": "811bdac2af13a0d624ebee714b815eb86dcaf82b2e70f60a0c6ed9b2c05cda8f",
+      "bytes": 15737
+    },
+    "gate/VerifyOwnedBytecode.java": {
+      "sha256": "5a6907979f5ad256c389ff8e57acfa02a49b7d4fa6a6bfc87992f9cd7ec91915",
+      "bytes": 12398
+    },
+    "native-incident-reconciliation.json": {
+      "sha256": "f7b0d3e35a6898060a2744fe0c9bd98ecb13031093131a9ee44e2e324005f21c",
+      "bytes": 4787
+    },
+    "native-log-snapshot-metadata.json": {
+      "sha256": "9dd84dab504e9b7e8cbc6ab377fd2eb30d948f99db5692fba8d2e3f65efa8872",
+      "bytes": 582
+    },
+    "native-staged-source-hashes.json": {
+      "sha256": "6774f47ae37b64b13e1e819d1184391b6eca2d94d017fdf6ed5a0519d867d09c",
+      "bytes": 5563
+    },
+    "original-frozen-report.json": {
+      "sha256": "0f597356e1bd9c9890d8873ee5b44feaa272b954ad1424f7cc7429a54322f9f1",
+      "bytes": 4871
+    },
+    "panel_ingamemenu.candidate.swf": {
+      "sha256": "1d5d3089db6e293f49ca3f7c9537298e42f47946d35f8ea5749d55212655e5ca",
+      "bytes": 4038183
+    },
+    "panel_worldmap.candidate.swf": {
+      "sha256": "e51669defab0eb5ee56589fae43f746d65d906a76e45665c73a48a000269593c",
+      "bytes": 5224605
+    },
+    "presets-integration/bin/config/base/the_traveler_presets.ini": {
+      "sha256": "be2222c60c5d6dac4f36954812dff8fdb4ae7abc59d6b1514f712b7ec93ee843",
+      "bytes": 1141
+    },
+    "presets-integration/bin/config/r4game/user_config_matrix/pc/the_traveler_presets.xml": {
+      "sha256": "b3febadec044e60ee801de6cc8a794afb3c23aa917562d593bb4ac6ff0eda3b1",
+      "bytes": 198
+    },
+    "presets-integration/localization/LocalEditorStringDataBaseW3_UTF8_mod.db": {
+      "sha256": "4ce9c45018b36ad6fe528df00335e3db87ea494f1b914999fa4ea11490274afb",
+      "bytes": 360448
+    },
+    "presets-integration/manifest.json": {
+      "sha256": "d23d5b520d88fc235bed97126eb9168a2ee34191771f1ea68fce3fc152c3cb46",
+      "bytes": 6302
+    },
+    "presets-integration/scripts/red/game/witcher3/menus/mainmenu/IngameMenu.as": {
+      "sha256": "006a35eb4d4fdcc7c6fffa784a3c111a55ce506e40b94b841a1c37cdb9404968",
+      "bytes": 171155
+    },
+    "presets-integration/witcherscript/planner_settings_presets.ws": {
+      "sha256": "772cb9da950c927a43d896ede019392379c6b9a7f527b738c071f2487f3ab7e6",
+      "bytes": 26096
+    },
+    "report.json": {
+      "sha256": "6b9591d2dc7cb654de9e2003d84e96e9ecaca00f9ccc8748cb352e5deb545f2e",
+      "bytes": 6155
+    },
+    "reviewed-source/repair-deferral-cache.py": {
+      "sha256": "8adccefc4b97674b615771205b63f6b313deae1d4591083185015bb94000546e",
+      "bytes": 6510
+    },
+    "reviewed-source/test-deferral-cache.py": {
+      "sha256": "4ec0eeb942860e61d750a6707ba85d37292a6174bdc19d1e4e0cdef4c91a527e",
+      "bytes": 9703
+    },
+    "scripts/red/game/witcher3/menus/worldmap/MapMenu.as": {
+      "sha256": "a42f4786df8dca9411c421a0da1542ddda0f1873a8f8c8e45f1fd9e205b58e3b",
+      "bytes": 330849
+    },
+    "source/planner_checkpoint_library.ws": {
+      "sha256": "c67cf3bac27f39f8812e851615bfc5943a7a17719901efd1ac17afda42b54da9",
+      "bytes": 32283
+    },
+    "source/planner_checkpoint_overview.ws": {
+      "sha256": "fb0ec79050e345a492f3ad8a380c678a09849e77f0088c174ee231a50867dc69",
+      "bytes": 20970
+    },
+    "source/planner_checkpoint_state.ws": {
+      "sha256": "8ef7cecbeab472ed49eaea6a984635cc594047a832f5924afd7dfee4dff58fd0",
+      "bytes": 22551
+    },
+    "source/planner_deferral_bridge.ws": {
+      "sha256": "de904fe09f3b01be406749c1149c1cf4898f34d060411465f107085906dec052",
+      "bytes": 13168
+    },
+    "source/planner_deferred_checkpoint.ws": {
+      "sha256": "90939848ced68b16f8da349e1e228f23dc1193d4eb38d9d5084bb34b728a5912",
+      "bytes": 15586
+    },
+    "source/planner_ground_background_step.ws": {
+      "sha256": "2601064df051db6d02108e3f512946cc842e35d3cb4feb364b9bd73ee90cbcc8",
+      "bytes": 8267
+    },
+    "source/planner_ground_guidance.ws": {
+      "sha256": "05a67a1438fc13311f6c31c47efd561239925ff686f64eab7bc987a4da36e784",
+      "bytes": 9228
+    },
+    "source/planner_ground_lookahead.ws": {
+      "sha256": "dc9f1ed92d7f909aa12b2f7ff6ef6ba88aecd86d4771e3d308e3bee2d3f3490e",
+      "bytes": 18275
+    },
+    "source/planner_ground_lookahead_search.ws": {
+      "sha256": "ffc998331f82daa33988642486aed816b197b9dc4ebb230f3f41f0d72e7d499b",
+      "bytes": 12531
+    },
+    "source/planner_ground_recompute.ws": {
+      "sha256": "0813663e3a885d89e97d43828cd8aec3b5ff78de119ff2ba406f8d868e8d237b",
+      "bytes": 9995
+    },
+    "source/planner_ground_route_bridge.ws": {
+      "sha256": "cb8595f00c4b376af779f022cfb77a73fcf81f95d70fc78a851712419a60d00d",
+      "bytes": 15452
+    },
+    "source/planner_ground_search.ws": {
+      "sha256": "8dcdc66e29049f283309fd1ea1320c4f957ee1d207e7a2cedd958c7cd21aecc0",
+      "bytes": 11511
+    },
+    "source/planner_ground_selected_origin.ws": {
+      "sha256": "4d47b317bb792d4ae73c8815130b79da80ea4bcd87764690c63f16b4ff85161b",
+      "bytes": 16681
+    },
+    "source/planner_ground_successor.ws": {
+      "sha256": "096ecd623390abd3b15d0788c70c6d1eb5f608ddea4259daa6d219e7b98a1765",
+      "bytes": 17822
+    },
+    "source/planner_ground_successor_search.ws": {
+      "sha256": "b5c127e74b19149e4a24a61c3d5907d0ede5dfa0d7f8e3081614aac0f64faadb",
+      "bytes": 13629
+    },
+    "source/planner_journal_browser_owner.ws": {
+      "sha256": "14f859b37ab0c084782713b73f8bf0e801647772fcee05500d7d2ee70acc94bb",
+      "bytes": 9361
+    },
+    "source/planner_journal_catalogue.ws": {
+      "sha256": "53b23bf3449f9d055bf27a981298735ca58bbd06896fb15500d44b7b6bf40f0f",
+      "bytes": 17330
+    },
+    "source/planner_journey_ground_window.ws": {
+      "sha256": "63901f13327eca72af601748045145c06af2bcbb4c497bc5bbf3a1e149fa364c",
+      "bytes": 8238
+    },
+    "source/planner_management.ws": {
+      "sha256": "d2dffe7c896c754a1f30c0afb4b3b2437c0fb66d26f95c4c2a4ddfa490a956fd",
+      "bytes": 7581
+    },
+    "source/planner_manual_selection.ws": {
+      "sha256": "e2687a8291cd75b89ee5910b4935e464a1238710aad20bb2f2018133d2053c06",
+      "bytes": 22794
+    },
+    "source/planner_manual_selection_bridge.ws": {
+      "sha256": "0871ac2216ea5874ac8c2e7db0d4745906f93a9a7f6a71c84fa2573be9156e5b",
+      "bytes": 15837
+    },
+    "source/planner_map_focus.ws": {
+      "sha256": "6c7760dbbec1647e45574fb066ce8ee4884a7420f603fd119ce528f4c00914ab",
+      "bytes": 7576
+    },
+    "source/planner_minimap_guidance.ws": {
+      "sha256": "0a9a60cb4f421c06ad0ae5a366d8b4fd88eb74bc52a707556fa6ed6335b48528",
+      "bytes": 11867
+    },
+    "source/planner_native_tab.ws": {
+      "sha256": "b7fbbb555183f00e40d824fe9de87f3f0bcebdb1d2aa1f68207f5b4f2beff953",
+      "bytes": 6736
+    },
+    "source/planner_objective_details.ws": {
+      "sha256": "3dc8bfa6b43ccab9cacd4b0451ddfa1c536d22e5d5599bc72c82aa62821ef8c5",
+      "bytes": 16763
+    },
+    "source/planner_objective_endpoint_bridge.ws": {
+      "sha256": "bf0e836c6cbaa7b31b3bae7feb36a77360c94368aef39654b5e5f9c4bc3ff338",
+      "bytes": 5666
+    },
+    "source/planner_objective_endpoints.ws": {
+      "sha256": "e50688a6740cdeea05273139bdb775b26920f1706640b095549754ec2ae93b96",
+      "bytes": 12030
+    },
+    "source/planner_objective_follow.ws": {
+      "sha256": "67c41f6f98fc4fc4a74f9bdacb6da76004d1d7d8d6ab9788425742fafac12d66",
+      "bytes": 17087
+    },
+    "source/planner_route_policy.ws": {
+      "sha256": "6ee38a741777279b3c9ee95b63842846d4b30ea25d177322562442eb0b72de63",
+      "bytes": 8024
+    },
+    "source/planner_run_preferences_bridge.ws": {
+      "sha256": "6816046e4f51b79a25e8df08d176887e6f27806fd609fa515b37aa966f3dcc13",
+      "bytes": 12478
+    },
+    "source/planner_settings_presets.ws": {
+      "sha256": "66df953b9a4b53cf96f8902b90827cba4c3cca607bbcc5c843666ad36e580d2e",
+      "bytes": 26099
+    },
+    "source/planner_shared_preferences.ws": {
+      "sha256": "001d84dbde2e95874b0bbf7f87dead91b8fef2858bef43b8f7125326028acce5",
+      "bytes": 9952
+    },
+    "source/planner_streamed_ground_search.ws": {
+      "sha256": "b1961b36c79aa2918f0ca8ce285394e146a0a2eb960d41227d217dad850ad474",
+      "bytes": 12266
+    },
+    "source/planner_text_scope.ws": {
+      "sha256": "fb692bb6718b04958cfd07217b9d59b75edae141a314604e275c40872bad18dc",
+      "bytes": 3080
+    },
+    "source/planner_world_route_product.ws": {
+      "sha256": "00da339add8a3546060326e6913443723f692ae9ba08df6122dc7ac18a847d48",
+      "bytes": 257
+    },
+    "source/planner_world_route_trail.ws": {
+      "sha256": "7c1a028922e39a19ac07db54c8b68736e4e32aa668cdd60c22ca80ffcf9e1039",
+      "bytes": 14543
+    },
+    "source/traveler_authored_path.ws": {
+      "sha256": "71e5c4820d22d70462ccb305af86b6da46fab6ea0da22878bd67c3b5b8529bab",
+      "bytes": 5329
+    },
+    "source/traveler_checkpoint_probe.ws": {
+      "sha256": "56ffbf5d48956bde9049a8135640c8878e3a5afe093c2160e7fff4860dd7e62f",
+      "bytes": 8609
+    },
+    "source/traveler_ground_surface.ws": {
+      "sha256": "461ae8bc85be44543b0ee7e22e8e13c23487b46336c1ef1bb0a9c8dcdadf74ce",
+      "bytes": 5764
+    },
+    "source/traveler_input_state.ws": {
+      "sha256": "7e28880d1d324cbe70f007856973549c2a18b2d14c27fd7e325862b8bcca1797",
+      "bytes": 5653
+    },
+    "source/traveler_isolated_persistence.ws": {
+      "sha256": "d495fe3f8f967e8cbcfcddc45740f470d00fb05ee5335b0b35a7ed9ae2caa016",
+      "bytes": 22869
+    },
+    "source/traveler_journal_catalogue_probe.ws": {
+      "sha256": "4c8abcc3012d2e52edd4c253bd241beb981a077e9a7ee10158acd98bbb83537c",
+      "bytes": 1581
+    },
+    "source/traveler_local_route.ws": {
+      "sha256": "eed6a02f90f4007981dc85043e663ddf607059040cfafb1e8ff3761142c4f2f6",
+      "bytes": 12282
+    },
+    "source/traveler_manual_selection_probe.ws": {
+      "sha256": "cac1b8cd1c55d4e702ee4fd5014454030d47dbb1a252a2d172538fcaa72060de",
+      "bytes": 17380
+    },
+    "source/traveler_map_route_bridge.ws": {
+      "sha256": "4267ac3511f1f24aa7e15682fd1b3cdb6f8feb6f952ec616d5c1b54b19921512",
+      "bytes": 21312
+    },
+    "source/traveler_map_route_corridor_library.ws": {
+      "sha256": "de960065ffee6a07efa7d4f303971764067e9e345fa9209ef3c48d53badda7e4",
+      "bytes": 15866
+    },
+    "source/traveler_map_route_library.ws": {
+      "sha256": "b807c037dee8fc7b8385207619fc6236bf946bbe83834328a8fa4c0fa02d260d",
+      "bytes": 11103
+    },
+    "source/traveler_objective_endpoints_probe.ws": {
+      "sha256": "03c4432636e2a99600686c5c8a0e863e8b1d39d7533ece49a87461b6e44ac078",
+      "bytes": 6747
+    },
+    "source/traveler_objective_follow_probe.ws": {
+      "sha256": "b32347f575f776b317154ae4c4ac0fc09892aed59fe99a411c297cfd0376b52f",
+      "bytes": 3128
+    },
+    "source/traveler_route_policy_probe.ws": {
+      "sha256": "166d67d0927fd1add82b93800c016586ffa26d2c58730f6e30408d64c41657c3",
+      "bytes": 2674
+    },
+    "source/traveler_selected_endpoint_probe.ws": {
+      "sha256": "e28349ed7fccbcd2d02344838ebea8b3bcb0b6f34e896743ec1e19202912f3be",
+      "bytes": 2602
+    },
+    "source/traveler_test_map_lifecycle.ws": {
+      "sha256": "94ba7bec77b8a9d86122cb55f9da7498402d798c5cca4137f007b0635d0fec8f",
+      "bytes": 17356
+    },
+    "source/traveler_test_session.ws": {
+      "sha256": "3d1961b984474cc160da89467cfce501e07e04fcc8c7fbec0386aaa669336a43",
+      "bytes": 11473
+    },
+    "source/traveler_world_trail_trial.ws": {
+      "sha256": "97bf5f89c9291f7f1176325e64eb239bbd9baa2bfff671dea84f4cce50e7598d",
+      "bytes": 4192
+    }
+  }
+}

@@ -1,0 +1,542 @@
+{
+  "id": "346972e800164c4f9198f66b2b37204f",
+  "elapsedMs": 92.0854,
+  "ok": true,
+  "controls": [
+    {
+      "id": "",
+      "name": "Welcome",
+      "rect": [
+        930,
+        277,
+        700,
+        800
+      ],
+      "isPassword": false,
+      "type": "ControlType.Window",
+      "nativeHandle": 596510
+    },
+    {
+      "id": "-30918",
+      "name": "The Witcher 3 REDkit",
+      "rect": [
+        953,
+        323,
+        308,
+        38
+      ],
+      "isPassword": false,
+      "type": "ControlType.Pane",
+      "nativeHandle": 1705872
+    },
+    {
+      "id": "-30916",
+      "name": "<A HREF=\"https://cdprojektred.atlassian.net/\">Documentation</A>",
+      "rect": [
+        953,
+        371,
+        83,
+        15
+      ],
+      "isPassword": false,
+      "type": "ControlType.Pane",
+      "nativeHandle": 394204
+    },
+    {
+      "id": "-30915",
+      "name": "<A HREF=\"https://forums.cdprojektred.com/index.php?forums/mods-the-witcher-3.69/\">CDPR Forums</A>",
+      "rect": [
+        1046,
+        371,
+        73,
+        15
+      ],
+      "isPassword": false,
+      "type": "ControlType.Pane",
+      "nativeHandle": 334518
+    },
+    {
+      "id": "-30914",
+      "name": "<A HREF=\"http://discord.gg/thewitcher\">Discord</A>",
+      "rect": [
+        1129,
+        371,
+        40,
+        15
+      ],
+      "isPassword": false,
+      "type": "ControlType.Pane",
+      "nativeHandle": 459220
+    },
+    {
+      "id": "-30913",
+      "name": "",
+      "rect": [
+        1567,
+        323,
+        40,
+        40
+      ],
+      "isPassword": false,
+      "type": "ControlType.Pane",
+      "nativeHandle": 203402
+    },
+    {
+      "id": "-30912",
+      "name": "m_stepPanel1",
+      "rect": [
+        948,
+        411,
+        332,
+        10
+      ],
+      "isPassword": false,
+      "type": "ControlType.Pane",
+      "nativeHandle": 203404
+    },
+    {
+      "id": "-30911",
+      "name": "m_stepPanel2",
+      "rect": [
+        1280,
+        411,
+        332,
+        10
+      ],
+      "isPassword": false,
+      "type": "ControlType.Pane",
+      "nativeHandle": 395466
+    },
+    {
+      "id": "-30910",
+      "name": "First time setup",
+      "rect": [
+        953,
+        426,
+        327,
+        16
+      ],
+      "isPassword": false,
+      "type": "ControlType.Pane",
+      "nativeHandle": 395374
+    },
+    {
+      "id": "-30909",
+      "name": "Create project",
+      "rect": [
+        1280,
+        426,
+        327,
+        16
+      ],
+      "isPassword": false,
+      "type": "ControlType.Pane",
+      "nativeHandle": 329944
+    },
+    {
+      "id": "-30908",
+      "name": "m_book",
+      "rect": [
+        948,
+        467,
+        664,
+        539
+      ],
+      "isPassword": false,
+      "type": "ControlType.Pane",
+      "nativeHandle": 264410
+    },
+    {
+      "id": "-30906",
+      "name": "WelcomePanel",
+      "rect": [
+        948,
+        467,
+        664,
+        539
+      ],
+      "isPassword": false,
+      "type": "ControlType.Pane",
+      "nativeHandle": 329950
+    },
+    {
+      "id": "-30905",
+      "name": "New project",
+      "rect": [
+        963,
+        482,
+        92,
+        20
+      ],
+      "isPassword": false,
+      "type": "ControlType.Pane",
+      "nativeHandle": 329874
+    },
+    {
+      "id": "-30904",
+      "name": "Name *",
+      "rect": [
+        963,
+        507,
+        41,
+        16
+      ],
+      "isPassword": false,
+      "type": "ControlType.Pane",
+      "nativeHandle": 460822
+    },
+    {
+      "id": "-30903",
+      "name": "MyProject1",
+      "rect": [
+        963,
+        528,
+        634,
+        23
+      ],
+      "isPassword": false,
+      "type": "ControlType.Pane",
+      "nativeHandle": 268716
+    },
+    {
+      "id": "-30902",
+      "name": "Location *",
+      "rect": [
+        963,
+        561,
+        55,
+        16
+      ],
+      "isPassword": false,
+      "type": "ControlType.Pane",
+      "nativeHandle": 268918
+    },
+    {
+      "id": "-31011",
+      "name": "m_dirPickerLocation",
+      "rect": [
+        963,
+        587,
+        634,
+        23
+      ],
+      "isPassword": false,
+      "type": "ControlType.Pane",
+      "nativeHandle": 203378
+    },
+    {
+      "id": "-30901",
+      "name": "c:\\witchermod\\project",
+      "rect": [
+        963,
+        587,
+        554,
+        23
+      ],
+      "isPassword": false,
+      "type": "ControlType.Pane",
+      "nativeHandle": 203376
+    },
+    {
+      "id": "-30900",
+      "name": "Browse",
+      "rect": [
+        1522,
+        587,
+        75,
+        23
+      ],
+      "isPassword": false,
+      "type": "ControlType.Pane",
+      "nativeHandle": 203184
+    },
+    {
+      "id": "-30899",
+      "name": "Project will be created in: \"c:\\witchermod\\project\\myproject1\\myproject1.w3edit\"",
+      "rect": [
+        963,
+        620,
+        434,
+        16
+      ],
+      "isPassword": false,
+      "type": "ControlType.Pane",
+      "nativeHandle": 268728
+    },
+    {
+      "id": "-30898",
+      "name": "Recent projects",
+      "rect": [
+        963,
+        666,
+        121,
+        20
+      ],
+      "isPassword": false,
+      "type": "ControlType.Pane",
+      "nativeHandle": 203202
+    },
+    {
+      "id": "-30897",
+      "name": "Open existing project",
+      "rect": [
+        963,
+        958,
+        163,
+        20
+      ],
+      "isPassword": false,
+      "type": "ControlType.Pane",
+      "nativeHandle": 203196
+    },
+    {
+      "id": "-31012",
+      "name": "m_filePickerOpenProject",
+      "rect": [
+        1517,
+        963,
+        75,
+        23
+      ],
+      "isPassword": false,
+      "type": "ControlType.Pane",
+      "nativeHandle": 268734
+    },
+    {
+      "id": "-30896",
+      "name": "Browse",
+      "rect": [
+        1517,
+        963,
+        75,
+        23
+      ],
+      "isPassword": false,
+      "type": "ControlType.Pane",
+      "nativeHandle": 203194
+    },
+    {
+      "id": "-30894",
+      "name": "panel",
+      "rect": [
+        958,
+        711,
+        644,
+        222
+      ],
+      "isPassword": false,
+      "type": "ControlType.Pane",
+      "nativeHandle": 268700
+    },
+    {
+      "id": "-30893",
+      "name": "panel",
+      "rect": [
+        963,
+        716,
+        634,
+        62
+      ],
+      "isPassword": false,
+      "type": "ControlType.Pane",
+      "nativeHandle": 203200
+    },
+    {
+      "id": "-30892",
+      "name": "",
+      "rect": [
+        963,
+        732,
+        30,
+        30
+      ],
+      "isPassword": false,
+      "type": "ControlType.Pane",
+      "nativeHandle": 203182
+    },
+    {
+      "id": "-30891",
+      "name": "traveler_automation",
+      "rect": [
+        1003,
+        726,
+        116,
+        16
+      ],
+      "isPassword": false,
+      "type": "ControlType.Pane",
+      "nativeHandle": 203166
+    },
+    {
+      "id": "-30890",
+      "name": "c:\\witchermod\\verifi ... op-runner-v1\\project\\traveler_automation",
+      "rect": [
+        1003,
+        752,
+        349,
+        16
+      ],
+      "isPassword": false,
+      "type": "ControlType.Pane",
+      "nativeHandle": 395468
+    },
+    {
+      "id": "-30889",
+      "name": "panel",
+      "rect": [
+        963,
+        788,
+        634,
+        62
+      ],
+      "isPassword": false,
+      "type": "ControlType.Pane",
+      "nativeHandle": 460824
+    },
+    {
+      "id": "-30888",
+      "name": "",
+      "rect": [
+        963,
+        804,
+        30,
+        30
+      ],
+      "isPassword": false,
+      "type": "ControlType.Pane",
+      "nativeHandle": 201380
+    },
+    {
+      "id": "-30887",
+      "name": "the_traveler",
+      "rect": [
+        1003,
+        798,
+        70,
+        16
+      ],
+      "isPassword": false,
+      "type": "ControlType.Pane",
+      "nativeHandle": 201388
+    },
+    {
+      "id": "-30886",
+      "name": "c:\\witchermod\\project\\the_traveler",
+      "rect": [
+        1003,
+        824,
+        187,
+        16
+      ],
+      "isPassword": false,
+      "type": "ControlType.Pane",
+      "nativeHandle": 201386
+    },
+    {
+      "id": "-30885",
+      "name": "panel",
+      "rect": [
+        963,
+        860,
+        634,
+        62
+      ],
+      "isPassword": false,
+      "type": "ControlType.Pane",
+      "nativeHandle": 201384
+    },
+    {
+      "id": "-30884",
+      "name": "",
+      "rect": [
+        963,
+        876,
+        30,
+        30
+      ],
+      "isPassword": false,
+      "type": "ControlType.Pane",
+      "nativeHandle": 201654
+    },
+    {
+      "id": "-30883",
+      "name": "the_traveler",
+      "rect": [
+        1003,
+        870,
+        70,
+        16
+      ],
+      "isPassword": false,
+      "type": "ControlType.Pane",
+      "nativeHandle": 203098
+    },
+    {
+      "id": "-30882",
+      "name": "c:\\witchermod\\project\\the_traveler",
+      "rect": [
+        1003,
+        896,
+        187,
+        16
+      ],
+      "isPassword": false,
+      "type": "ControlType.Pane",
+      "nativeHandle": 203102
+    },
+    {
+      "id": "-30907",
+      "name": "* Field required",
+      "rect": [
+        953,
+        1031,
+        81,
+        16
+      ],
+      "isPassword": false,
+      "type": "ControlType.Pane",
+      "nativeHandle": 203330
+    },
+    {
+      "id": "-30979",
+      "name": "Back",
+      "rect": [
+        1402,
+        1031,
+        75,
+        23
+      ],
+      "isPassword": false,
+      "type": "ControlType.Pane",
+      "nativeHandle": 399910
+    },
+    {
+      "id": "-30980",
+      "name": "Create new project",
+      "rect": [
+        1487,
+        1031,
+        120,
+        23
+      ],
+      "isPassword": false,
+      "type": "ControlType.Pane",
+      "nativeHandle": 329948
+    },
+    {
+      "id": "",
+      "name": "",
+      "rect": [
+        1605,
+        1052,
+        17,
+        17
+      ],
+      "isPassword": false,
+      "type": "ControlType.Pane",
+      "nativeHandle": 264254
+    }
+  ],
+  "workerPid": 17748,
+  "clientElapsedMs": 493.0408779764548
+}

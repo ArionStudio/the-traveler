@@ -1,0 +1,108 @@
+{
+  "kind": "clone-cycle14-preparation",
+  "recordedAtUtc": "2026-10-08T04:37:19.428730+00:00",
+  "readyForScopedTrial": true,
+  "nativeRuntimeAccepted": false,
+  "originalProjectFilesChangedByImport": false,
+  "helper": {
+    "sourceSHA256": "372c9d860835493c0987cb3cf6b0b74e4589d3488d0354d9ef966bbfcc1e4a15",
+    "officialWCCExitCode": 0,
+    "patchCodeNodes": 3665,
+    "compileEvidence": {
+      "path": "/mnt/data/user/agent-state/the-traveler/native-map-lifecycle-20261008-v1/compile-evidence-v4.json",
+      "sha256": "26fbb7afce56e778d80665315b07eed97588fde59cc4936c7ed9f4b8fc72c3bb",
+      "bytes": 1853
+    },
+    "runtimeAccepted": false
+  },
+  "manualUI": {
+    "swf": {
+      "path": "/mnt/data/user/agent-state/the-traveler/manual-selection-ui-20261008-v1/candidate-v3/panel_worldmap.candidate.swf",
+      "sha256": "2ca58dedefc25ddc91038a0057a4c6c2eb414683c1b181d668c4704549943c91",
+      "bytes": 5169056
+    },
+    "redswf": {
+      "path": "/mnt/data/user/agent-state/the-traveler/manual-selection-ui-20261008-v1/candidate-v3/panel_worldmap.redswf",
+      "sha256": "a7bdedbff835e62975eca81d17d33c52118a4146083e3188fbcb34ba869e92d7",
+      "bytes": 8993015
+    },
+    "gfx": {
+      "path": "/mnt/data/user/agent-state/the-traveler/manual-selection-ui-20261008-v1/candidate-v3/panel_worldmap.gfx",
+      "sha256": "b9e691455c1a8ca526acc2bf335652e8bf508a3d49ec240766e174c57753b31f",
+      "bytes": 619908
+    },
+    "nativeImportExitCode": 0,
+    "abcCarrierTagsByteIdentical": 2,
+    "manualTraits": 52,
+    "supportClasses": 2,
+    "supportBodies": 57,
+    "nativeRenderingAccepted": false,
+    "nativeRuntimeAccepted": false,
+    "buildReceipt": {
+      "path": "/mnt/data/user/agent-state/the-traveler/manual-selection-ui-20261008-v1/candidate-v3/build-receipt.json",
+      "sha256": "934d8ad50c7074f4bc2d5f5d125b9be2fe799860475d6d1dfef7df813b474c06",
+      "bytes": 2122
+    },
+    "nativeImportEvidence": {
+      "path": "/mnt/data/user/agent-state/the-traveler/manual-selection-ui-20261008-v1/candidate-v3/native-import-evidence.json",
+      "sha256": "70b9ab1f12b04cd1b9bf788cb0326166faa2f377e5cee8c050420498569ea88d",
+      "bytes": 2864
+    },
+    "independentReadback": {
+      "path": "/mnt/data/user/agent-state/the-traveler/manual-selection-ui-20261008-v1/candidate-v3/native-readback-independent.json",
+      "sha256": "e18f57a03406b9dc37df2d93ad71aa8b131b43280dbea0cb6a7a44760dd92e56",
+      "bytes": 1024
+    }
+  },
+  "localization": {
+    "SHA256": "9f92a090b55fa08a3838f32509e6fe1f19d05f0035f208e9d53307742af41fdc",
+    "textLanguages": 17,
+    "newManualKeys": 15,
+    "totalOwnedKeys": 34,
+    "allLanguageNativeLookupSourceVerified": true,
+    "allLanguageRenderingAccepted": false
+  },
+  "cloneInstallation": {
+    "receipt": {
+      "path": "/mnt/data/user/agent-state/the-traveler/windows-resume-20261008/clone-manual-ui-v3-deploy/receipt.json",
+      "sha256": "3dc810f63bf79dc4d599228109dbb34c835be71087741949af43409dc996a0a9",
+      "bytes": 4148
+    },
+    "complete": true,
+    "verifiedFiles": 3,
+    "editorAbsentVerified": true,
+    "verificationCloneOnly": true
+  },
+  "relativeWorker": {
+    "compileEvidence": {
+      "path": "/mnt/data/user/agent-state/the-traveler/windows-resume-20261008/worker-relative-native-compile.json",
+      "sha256": "adbba650f1774aed21b5b18f0e92e5b52286f8b70fd301d81917f8a3693fb138",
+      "bytes": 340
+    },
+    "sourceSHA256": "4505e2d71ae89f6660189d5c375cf82e3a4bebcd8a52da850cbcab5d5e728994",
+    "powerShellParsed": true,
+    "nativeCSharpCompiled": true,
+    "relativeExecutorMockVerified": true,
+    "inputInjectedByCompilation": false,
+    "sourceChecksIndependentlyPassed": 50,
+    "installedNormally": "Root-reported; compile receipt establishes no live input execution.",
+    "nativeRelativeDragAccepted": false,
+    "preciseMapPanAccepted": false
+  },
+  "offlinePlanner": {
+    "report": {
+      "path": "/mnt/data/user/agent-state/the-traveler/planner-journal-browser-ui-20261008-v4/planner-offline-20261008-0419-report.json",
+      "sha256": "ac2cc25fe452e33f8f681dbb10e59398988b65043a948fa7e39b4bb314e15862",
+      "bytes": 19812
+    },
+    "suites": 15,
+    "passed": true,
+    "sourceChangedDuringRun": false,
+    "nativeRuntimeProof": false
+  },
+  "limitations": [
+    "Cycle14 is in progress; no manual UI/relative-input/final-helper runtime acceptance yet.",
+    "Native successful compiler/import receipts retain bootstrap/native assertion caveats.",
+    "Clone installation and byte-identical ABC readback do not prove rendering or gameplay behavior."
+  ]
+}

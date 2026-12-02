@@ -1,0 +1,45 @@
+{
+  "v9ScriptCount": 531,
+  "v15ScriptCount": 531,
+  "addedScripts": [],
+  "removedScripts": [],
+  "changedScripts": [
+    "red/game/witcher3/menus/worldmap/MapMenu.pcode"
+  ],
+  "unchangedScripts": 530,
+  "v9MethodCount": 130,
+  "v15MethodCount": 135,
+  "addedMapMethods": [
+    "wpActivateMouse",
+    "wpBackClick",
+    "wpEnsurePanel",
+    "wpFocusSelected",
+    "wpOpenDetailsClick"
+  ],
+  "changedMapMethods": [
+    "tryShowingAPinFromList",
+    "wpConfirm",
+    "wpDraw",
+    "wpDrawPreservingScroll",
+    "wpFocusResult",
+    "wpInit",
+    "wpLayoutHints",
+    "wpReceiveSnapshot",
+    "wpRowClick",
+    "wpRowOver",
+    "wpSetText",
+    "wpShow",
+    "wpUpdatePlacement"
+  ],
+  "nativeMapConstructorAfterSuperIdentical": true,
+  "anonymousIndicesV9": [
+    "5857"
+  ],
+  "anonymousIndicesV15": [
+    "5862"
+  ],
+  "comparison": "Fully qualified script/trait identity; resolved symbolic property/method targets; ignore debug metadata and normalize branch offsets by first occurrence",
+  "anonymousComparatorBodyIdentical": true,
+  "anonymousComparatorMaxStack": 3,
+  "anonymousComparatorLocalCount": 9
+}

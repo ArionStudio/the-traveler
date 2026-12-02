@@ -1,0 +1,412 @@
+{
+  "attemptId": "4c88f0b2fe504a9593ff75990064aae6",
+  "closedSession": {
+    "beforeFixtureLoadRequired": true,
+    "fixture": "C:/WitcherMod/verification/desktop-runner-v1/baseline/gamesaves/AutoSave_11eed1_7ea49800_4ee2eca.sav",
+    "gameCloseFocusAttempted": true,
+    "isolatedExecutable": "C:/WitcherMod/verification/desktop-runner-v1/runtime/568ae3db125749a98cd6387147e5eaf9/bin/x64_RedKit/editor.exe",
+    "isolatedExecutableSHA256": "422cebbcefde36375908cdd78d097a4672ef26f28494b2f1dc09b66b7a72aa46",
+    "isolatedManifestSHA256": "0ecca3619fb591aaf1fdb333529c2ec0ded33bff46aa61fa52694508a9b05829",
+    "isolatedOperationId": "568ae3db125749a98cd6387147e5eaf9",
+    "isolatedProofSHA256": "128a548cd9cc7522cbf58348d8cae3f5fadeea4e23efa10882886176638dd56e",
+    "isolatedRelaunchAttemptId": "3f48043aee324f73bfe53dd870484e1f",
+    "isolatedRelaunchSpecSHA256": "7bad85ab3c48a812747ae0ec92af9efad3f12dc45851baf96f202f5f96602f8f",
+    "isolatedRequireProtectionHeld": true,
+    "isolatedSaveRoot": "C:/Users/user/Documents/TheTraveler-Verification-568ae3db125749a98cd6387147e5eaf9/gamesaves",
+    "isolatedSaveTrialAuthorized": false,
+    "notAfterUtc": "2026-10-09T22:00:00Z",
+    "pid": 28996,
+    "project": "C:/WitcherMod/verification/desktop-runner-v1/project/traveler_automation/traveler_automation.w3edit",
+    "projectFocusAttempted": true,
+    "startedUtc": "2026-10-09T07:39:01.7268083Z",
+    "startupFocusAttempted": true,
+    "state": "closed",
+    "viewportActivationAttempted": true
+  },
+  "configFiles": [
+    {
+      "bytes": 97,
+      "path": "bin/config/base/audio.ini",
+      "regular": true,
+      "reparsePoint": false,
+      "sha256": "bb5db573d4be4263b2254adccee46c4fad9e15c7deb09492de282237472bc4c2"
+    },
+    {
+      "bytes": 192,
+      "path": "bin/config/base/dlc.ini",
+      "regular": true,
+      "reparsePoint": false,
+      "sha256": "da68206c99189841425139ce6d8435c06017b58139d8449360024f5c77086ca9"
+    },
+    {
+      "bytes": 53,
+      "path": "bin/config/base/engine.ini",
+      "regular": true,
+      "reparsePoint": false,
+      "sha256": "393501c1e03571c4f98504b70a32ade6488fdd55adb9340bb03b946d3666614b"
+    },
+    {
+      "bytes": 556,
+      "path": "bin/config/base/freecamera.ini",
+      "regular": true,
+      "reparsePoint": false,
+      "sha256": "37e74c0b052dc28cf1d3fdc442036003dfade4a5dd482038df044d017a8c7521"
+    },
+    {
+      "bytes": 2130,
+      "path": "bin/config/base/gameplay.ini",
+      "regular": true,
+      "reparsePoint": false,
+      "sha256": "0ca89b1293511421030ff89f981430c6b63b4b6ff08be49ef7841d0153db003a"
+    },
+    {
+      "bytes": 811,
+      "path": "bin/config/base/gc.ini",
+      "regular": true,
+      "reparsePoint": false,
+      "sha256": "1be9254cdf2ab6431ed227bbb28c3c0440505d78fc587cb3af56d928666329f6"
+    },
+    {
+      "bytes": 30,
+      "path": "bin/config/base/general.ini",
+      "regular": true,
+      "reparsePoint": false,
+      "sha256": "a9750eeabb62948d661a3ec785c82919eb4075dad9de6e35aaf9a4a1bc9f86b2"
+    },
+    {
+      "bytes": 206,
+      "path": "bin/config/base/hidden.ini",
+      "regular": true,
+      "reparsePoint": false,
+      "sha256": "6919e785f5441faf82f8e09bec7e67f8014bd280e68acd748d36c585ef45a572"
+    },
+    {
+      "bytes": 755,
+      "path": "bin/config/base/hud.ini",
+      "regular": true,
+      "reparsePoint": false,
+      "sha256": "35931c131c2e5e81c43ee50e5730537ee6a435190e1f206687da3acbd2b942bd"
+    },
+    {
+      "bytes": 328,
+      "path": "bin/config/base/localization.ini",
+      "regular": true,
+      "reparsePoint": false,
+      "sha256": "ec248a3b628a28323422eeb378be5d1bc6c1c7c68a40169ca5beb830fa62c8b6"
+    },
+    {
+      "bytes": 368,
+      "path": "bin/config/base/profiler.ini",
+      "regular": true,
+      "reparsePoint": false,
+      "sha256": "c090f8558bffaf5d15c499327a306b6023a89124c0a92eacb3ac19f10f34b8af"
+    },
+    {
+      "bytes": 2290,
+      "path": "bin/config/base/rendering.ini",
+      "regular": true,
+      "reparsePoint": false,
+      "sha256": "47c3424a432c06c4e1326ed5d807d9367e10df34de5b0d7e4b82cc36d6182a00"
+    },
+    {
+      "bytes": 3067,
+      "path": "bin/config/base/resources.ini",
+      "regular": true,
+      "reparsePoint": false,
+      "sha256": "7cd70c22f8c41c2a4498aa9ac90a0c5f28bd508304be78a41d432d095ddf3d71"
+    },
+    {
+      "bytes": 2169,
+      "path": "bin/config/base/the_traveler_library.ini",
+      "regular": true,
+      "reparsePoint": false,
+      "sha256": "9e2d8ac58554f661c83206cd71eb6d66191c4eaba88cd29b9029ec69e3c9d65a"
+    },
+    {
+      "bytes": 561,
+      "path": "bin/config/base/the_traveler_shared.ini",
+      "regular": true,
+      "reparsePoint": false,
+      "sha256": "475db674af610f019ef66e660181f6ba0cf8b65aed6f53e3b83673cc5672d278"
+    },
+    {
+      "bytes": 63,
+      "path": "bin/config/base/visuals.ini",
+      "regular": true,
+      "reparsePoint": false,
+      "sha256": "749aba1b59f4eed3fe4990504324bb039be32099d72352e271ed9a2380a7705a"
+    },
+    {
+      "bytes": 1189,
+      "path": "bin/config/r4game/user_config_matrix/pc/audio.xml",
+      "regular": true,
+      "reparsePoint": false,
+      "sha256": "e768b00aa67528fea52d0676f726ba2cd4dc7775de56d389eaa57060054a0e23"
+    },
+    {
+      "bytes": 2978,
+      "path": "bin/config/r4game/user_config_matrix/pc/display.xml",
+      "regular": true,
+      "reparsePoint": false,
+      "sha256": "6e5bdaed016b8dcc9ffe16e7e8a0fe19a659ea78f9acaa40d594e93e2485ce32"
+    },
+    {
+      "bytes": 26319,
+      "path": "bin/config/r4game/user_config_matrix/pc/gameplay.xml",
+      "regular": true,
+      "reparsePoint": false,
+      "sha256": "f72cb57e60bb8e3e83e7dd94e31a5452e5a9b25434739cddb630019ee325f133"
+    },
+    {
+      "bytes": 336,
+      "path": "bin/config/r4game/user_config_matrix/pc/gamma.xml",
+      "regular": true,
+      "reparsePoint": false,
+      "sha256": "5350b519a0bf20a5b09f4fc98481ee7ffbb97b0c3a2b171c7a9aa0c6a242bdd5"
+    },
+    {
+      "bytes": 54063,
+      "path": "bin/config/r4game/user_config_matrix/pc/graphics.xml",
+      "regular": true,
+      "reparsePoint": false,
+      "sha256": "bed2d938803828f82aa47c262053f7401016a74206a4e3c08ff077fd2bd7c522"
+    },
+    {
+      "bytes": 748,
+      "path": "bin/config/r4game/user_config_matrix/pc/hdr.xml",
+      "regular": true,
+      "reparsePoint": false,
+      "sha256": "9bb047a728b4f3a6cec129dfb643302ea1ddddc1a53021c5081d2a92291840eb"
+    },
+    {
+      "bytes": 1327,
+      "path": "bin/config/r4game/user_config_matrix/pc/hidden.xml",
+      "regular": true,
+      "reparsePoint": false,
+      "sha256": "d540ed920761fc6614365eac332683153aa7027b459ffb8dd40e7b80e9cbc9b4"
+    },
+    {
+      "bytes": 3881,
+      "path": "bin/config/r4game/user_config_matrix/pc/hud.xml",
+      "regular": true,
+      "reparsePoint": false,
+      "sha256": "a173c5cd61265c00c4c98846eac39b0959fcd896f03544e111e8a91dcaa3db04"
+    },
+    {
+      "bytes": 10612,
+      "path": "bin/config/r4game/user_config_matrix/pc/input.xml",
+      "regular": true,
+      "reparsePoint": false,
+      "sha256": "05ece96524090442817b10c3f76d4c015ed4cae0d99eae80987ae1faac4361fb"
+    },
+    {
+      "bytes": 707,
+      "path": "bin/config/r4game/user_config_matrix/pc/localization.xml",
+      "regular": true,
+      "reparsePoint": false,
+      "sha256": "123d672484e4b7082afa25f830f6cd1a24dda7cf0df9f7e6d4531482ca904de5"
+    },
+    {
+      "bytes": 269,
+      "path": "bin/config/r4game/user_config_matrix/pc/the_traveler_library.xml",
+      "regular": true,
+      "reparsePoint": false,
+      "sha256": "86d64419aeabca047d079d970680c83660045a3ab53b1feab7854a1d8c9c106f"
+    },
+    {
+      "bytes": 365,
+      "path": "bin/config/r4game/user_config_matrix/pc/the_traveler_shared.xml",
+      "regular": true,
+      "reparsePoint": false,
+      "sha256": "aae737c502b4b56ad27ed648f850219e7004a141b3b25058e68492a1c39cd112"
+    }
+  ],
+  "documentsRoot": "C:/Users/user/Documents",
+  "exclusiveDesktop": true,
+  "executable": "C:/WitcherMod/verification/desktop-runner-v1/runtime/568ae3db125749a98cd6387147e5eaf9/bin/x64_RedKit/editor.exe",
+  "executableBytes": 198202320,
+  "executableSHA256": "422cebbcefde36375908cdd78d097a4672ef26f28494b2f1dc09b66b7a72aa46",
+  "freshNativeSettingsReadVerified": false,
+  "gameconfBytes": 343,
+  "gameconfSHA256": "b4a8e84535f033995b92ab8c0d21de2201d0cb907893959c1e87e7db213da305",
+  "initialProof": {
+    "diskDurabilityVerified": false,
+    "logObservation": {
+      "modifiedUtc": "2026-10-08T14:07:18.1627189Z",
+      "path": "C:/WitcherMod/verification/desktop-runner-v1/runtime/568ae3db125749a98cd6387147e5eaf9/bin/editor.log",
+      "pid": 21984,
+      "readAfterLaunch": true,
+      "sha256": "228eee8a980fbbb46513f1d8f9aef5b25bd475b2f01d115649fc76aaff59c3ba",
+      "startedUtc": "2026-10-08T14:07:17.5007129Z"
+    },
+    "manifestSHA256": "0ecca3619fb591aaf1fdb333529c2ec0ded33bff46aa61fa52694508a9b05829",
+    "nativeLogSHA256": "228eee8a980fbbb46513f1d8f9aef5b25bd475b2f01d115649fc76aaff59c3ba",
+    "nativePathsVerified": true,
+    "observedAtUtc": "2026-10-08T14:13:04.196280Z",
+    "personalIntegrityReceiptSHA256": "ae470da72499c03fb7bbdb99b045f1be960bf0cafe9abde864f25575906a9afe",
+    "personalIntegrityVerified": true,
+    "process": {
+      "executable": "C:/WitcherMod/verification/desktop-runner-v1/runtime/568ae3db125749a98cd6387147e5eaf9/bin/x64_RedKit/editor.exe",
+      "executableSHA256": "422cebbcefde36375908cdd78d097a4672ef26f28494b2f1dc09b66b7a72aa46",
+      "pid": 21984,
+      "startedUtc": "2026-10-08T14:07:17.5007129Z"
+    },
+    "schemaVersion": 1,
+    "settingsPathsVerified": true,
+    "welcomeOnly": true
+  },
+  "initialProofSHA256": "05d068af55d73a89714f8a81490bf8c104d850e77ee612dd331ed0ad6b98d008",
+  "manifestSHA256": "0ecca3619fb591aaf1fdb333529c2ec0ded33bff46aa61fa52694508a9b05829",
+  "normalClose": {
+    "cleanCloseVerified": true,
+    "editorAbsentObserved": true,
+    "forcedTermination": false,
+    "manifestSHA256": "0ecca3619fb591aaf1fdb333529c2ec0ded33bff46aa61fa52694508a9b05829",
+    "observedAtUtc": "2026-10-09T09:51:58.444817Z",
+    "operationId": "568ae3db125749a98cd6387147e5eaf9",
+    "previousProcess": {
+      "executable": "C:/WitcherMod/verification/desktop-runner-v1/runtime/568ae3db125749a98cd6387147e5eaf9/bin/x64_RedKit/editor.exe",
+      "executableSHA256": "422cebbcefde36375908cdd78d097a4672ef26f28494b2f1dc09b66b7a72aa46",
+      "pid": 28996,
+      "startedUtc": "2026-10-09T07:39:01.7268083Z"
+    },
+    "resultSHA256": "15d8c5f9ea195af94e54bf4b708609a8b461dcef9b3273e717f0700d3d15b03d",
+    "schemaVersion": 1,
+    "state": "closed"
+  },
+  "normalCloseSHA256": "52b06183dba31514a838c06663323c4b85c62d4e9399cb938fabac4595763e56",
+  "notAfterUtc": "2026-10-09T22:00:00Z",
+  "operationId": "568ae3db125749a98cd6387147e5eaf9",
+  "previousProcess": {
+    "executable": "C:/WitcherMod/verification/desktop-runner-v1/runtime/568ae3db125749a98cd6387147e5eaf9/bin/x64_RedKit/editor.exe",
+    "executableSHA256": "422cebbcefde36375908cdd78d097a4672ef26f28494b2f1dc09b66b7a72aa46",
+    "pid": 28996,
+    "startedUtc": "2026-10-09T07:39:01.7268083Z"
+  },
+  "profileDirectories": [
+    "gamesaves"
+  ],
+  "profileFiles": [
+    {
+      "bytes": 3432,
+      "path": "dx12user.settings",
+      "regular": true,
+      "reparsePoint": false,
+      "sha256": "6b1b5f67cb66fa02ea42d784f884c383c8b81cfe999727bd9019dd4aed1dbbc7"
+    },
+    {
+      "bytes": 7778,
+      "path": "editoruser.settings",
+      "regular": true,
+      "reparsePoint": false,
+      "sha256": "073dce62c5feb62d252b725d3b2de7ca267af51fd1af6ff20701f63bf0486a43"
+    },
+    {
+      "bytes": 7778,
+      "path": "editoruser.settings.bak",
+      "regular": true,
+      "reparsePoint": false,
+      "sha256": "073dce62c5feb62d252b725d3b2de7ca267af51fd1af6ff20701f63bf0486a43"
+    },
+    {
+      "bytes": 7407,
+      "path": "editoruser.settings.before-graphics-seed-20261008",
+      "regular": true,
+      "reparsePoint": false,
+      "sha256": "949d7bb6186b9cd37e0e21d4bf5757f34ad3a1d0733147f75daa55fd5c8e5b06"
+    },
+    {
+      "bytes": 7763,
+      "path": "editoruser.settings.before-hassetup-4b6256a10c0f41f0b4210c907e6f3cc7",
+      "regular": true,
+      "reparsePoint": false,
+      "sha256": "b1241677e5263d5fd78855300d04af91ee36641fa731c3e516e9347c4d9b1c4e"
+    },
+    {
+      "bytes": 7407,
+      "path": "editoruser.settings.before-rt-experiment-20261008",
+      "regular": true,
+      "reparsePoint": false,
+      "sha256": "949d7bb6186b9cd37e0e21d4bf5757f34ad3a1d0733147f75daa55fd5c8e5b06"
+    },
+    {
+      "bytes": 841212,
+      "path": "gamesaves/AutoSave_11eed1_7ea49800_4ee2eca.sav",
+      "regular": true,
+      "reparsePoint": false,
+      "sha256": "62f9da20b321bc738afe44ea48ad9a15db2a37fb618763ac1f5f1961e1ee952c"
+    },
+    {
+      "bytes": 110989,
+      "path": "input.settings",
+      "regular": true,
+      "reparsePoint": false,
+      "sha256": "65960ac3d3d110c4d9b028b8e6ed952c61d63e2c4d66463be299d6e2f535794d"
+    },
+    {
+      "bytes": 65,
+      "path": "profile.settings",
+      "regular": true,
+      "reparsePoint": false,
+      "sha256": "07f343f056af43fedd247a02b51bff1cd416a13105d7efde18c131d99d98cd61"
+    },
+    {
+      "bytes": 65,
+      "path": "profile.settings.bak",
+      "regular": true,
+      "reparsePoint": false,
+      "sha256": "07f343f056af43fedd247a02b51bff1cd416a13105d7efde18c131d99d98cd61"
+    },
+    {
+      "bytes": 3432,
+      "path": "user.settings",
+      "regular": true,
+      "reparsePoint": false,
+      "sha256": "6b1b5f67cb66fa02ea42d784f884c383c8b81cfe999727bd9019dd4aed1dbbc7"
+    }
+  ],
+  "profileObservedAtUtc": "2026-10-09T09:52:01.9076519Z",
+  "profileRoot": "C:/Users/user/Documents/TheTraveler-Verification-568ae3db125749a98cd6387147e5eaf9",
+  "projectProbe": {
+    "bytes": 22869,
+    "path": "C:/WitcherMod/verification/desktop-runner-v1/project/traveler_automation/workspace/scripts/local/travelerprobes/traveler_isolated_persistence.ws",
+    "present": true,
+    "sha256": "d495fe3f8f967e8cbcfcddc45740f470d00fb05ee5335b0b35a7ed9ae2caa016"
+  },
+  "runtimeOverlays": [
+    {
+      "bytes": 2169,
+      "path": "bin/config/base/the_traveler_library.ini",
+      "regular": true,
+      "reparsePoint": false,
+      "sha256": "9e2d8ac58554f661c83206cd71eb6d66191c4eaba88cd29b9029ec69e3c9d65a"
+    },
+    {
+      "bytes": 561,
+      "path": "bin/config/base/the_traveler_shared.ini",
+      "regular": true,
+      "reparsePoint": false,
+      "sha256": "475db674af610f019ef66e660181f6ba0cf8b65aed6f53e3b83673cc5672d278"
+    },
+    {
+      "bytes": 269,
+      "path": "bin/config/r4game/user_config_matrix/pc/the_traveler_library.xml",
+      "regular": true,
+      "reparsePoint": false,
+      "sha256": "86d64419aeabca047d079d970680c83660045a3ab53b1feab7854a1d8c9c106f"
+    },
+    {
+      "bytes": 365,
+      "path": "bin/config/r4game/user_config_matrix/pc/the_traveler_shared.xml",
+      "regular": true,
+      "reparsePoint": false,
+      "sha256": "aae737c502b4b56ad27ed648f850219e7004a141b3b25058e68492a1c39cd112"
+    }
+  ],
+  "runtimeRoot": "C:/WitcherMod/verification/desktop-runner-v1/runtime/568ae3db125749a98cd6387147e5eaf9",
+  "saveRoot": "C:/Users/user/Documents/TheTraveler-Verification-568ae3db125749a98cd6387147e5eaf9/gamesaves",
+  "saveTrialAuthorized": false,
+  "schemaVersion": 1,
+  "settingsEvidencePolicy": "initial_native_paths_plus_exact_current_title_and_profile_ancestry",
+  "wholeRuntimeUnchangedVerified": false
+}

@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 1,
+  "kind": "native-click-only-tab-layout-repair",
+  "baselineSHA256": "eca0bca24de9feddd55540a76fc88a071e7be598e1ba85d4654208153489bbbb",
+  "sourceSHA256": "8130c8f0877ad2e9028a1a0a391feafd9615d76254a036492c620a6769afaf6e",
+  "candidateSWFSHA256": "f1426258a06c0ce67a290cf6e3e54fe1cbd3072f1837112173ff8b5e24249990",
+  "changedMethods": [
+    "rsDraw",
+    "wmDraw"
+  ],
+  "newMethods": [
+    "rsLayoutTabs"
+  ],
+  "allOtherMethodsByteIdentical": true,
+  "nativeFormatterUnchanged": true,
+  "nativeRouteMethodsUnchanged": true,
+  "ffdecCompileExitCode": 0,
+  "structureGate": {
+    "valid": true,
+    "methodsChecked": 265,
+    "instructionsChecked": 25541,
+    "failureCount": 0,
+    "typeVerification": false,
+    "nativeRuntimeVerified": false
+  },
+  "assetAudit": {
+    "valid": true,
+    "nativeNonABCTagsByteIdentical": 852,
+    "allPreexistingSupportABCByteIdentical": true
+  },
+  "regression": {
+    "actualComposedControlFlow": true,
+    "nativeHintWidths": [
+      80,
+      175,
+      350
+    ],
+    "matchingSummaryInfoFooterPositions": true,
+    "oldLateLayoutMutationRejected": true,
+    "nativeGeometryBoundaryMocked": true
+  },
+  "settingsCases": 20,
+  "actualWSSettingsPipelines": 5,
+  "settingsMutants": 8,
+  "liveFilesChanged": false,
+  "nativeVisualFitVerified": false,
+  "controllerEntryAndActionsVerified": false,
+  "independentReview": {
+    "reviewer": "/root/ui_data_review",
+    "outcome": "approved_source_only",
+    "actualComposedNativeWidthCases": 3,
+    "lateLayoutMutantRejected": true,
+    "settingsActualAS": 20,
+    "actualWSPipelines": 5,
+    "settingsMutants": 8,
+    "exactMethodDiffVerified": true,
+    "nativeRenderingVerified": false
+  },
+  "sources": {
+    "mod-development/native-ui-probe/source/PlannerRunPreferences.as.inc": "a3b45fab087b63697e6ce7984682dae9cadc2a839f851a66fc4aeae5f0559c95",
+    "mod-development/native-ui-probe/compose-run-preferences.py": "914e64e6f069cdd7483b30bff9c8287c5a1c642c3f90d3550c4f8c607d25cbee",
+    "mod-development/native-ui-probe/refresh-input-actions.py": "ab1e6cb2d142d3db8e996c20573900f91ab2da42a907289bfeb21c5058cc500b",
+    "mod-development/native-ui-probe/test-click-action-layout.py": "0f9fe542eab32d9c95248dbc13d54c68fa9350ab7d55a282689864e4c42d2b89"
+  }
+}

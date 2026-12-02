@@ -1,0 +1,228 @@
+{
+  "schemaVersion": 1,
+  "kind": "bounded-native-quest-graph-authoring-extraction",
+  "createdUtc": "2026-10-09T11:02:15.756777+00:00",
+  "sourceManifest": "/tmp/witcher-cutoff-graphs/source-manifest.json",
+  "sourceManifestSHA256": "401e1efe9a86b0e3794ae8623a418308a52eacee12c56ecb5554468e0ca3a278",
+  "rows": [
+    {
+      "relative": "quests/part_1/q302_mafia.w2phase",
+      "sourceSHA256": "4dc03f54e8f58561c33fd40020d613ba34f40790493c401b1fbfb625c0d63194",
+      "evidence": "/tmp/witcher-audit/quest-graph-authoring-evidence-v1/dca3ade94fab95a5.json",
+      "evidenceSHA256": "ccffa23d569822a643814bf38ba37b5ca3ddcd0505d087e35646106d87f9f81d",
+      "journalSetters": 62,
+      "sceneChoices": 0,
+      "structuralFailurePaths": 47,
+      "archiveEvidence": "/mnt/data/user/agent-state/the-traveler/quest-authoring-evidence-20261009-v2/evidence/dca3ade94fab95a5.json"
+    },
+    {
+      "relative": "quests/part_1/q303_treasure.w2phase",
+      "sourceSHA256": "31882f56c7582e2c56350f2f316b73faad791caed87d88b6e83c5c355444d29e",
+      "evidence": "/tmp/witcher-audit/quest-graph-authoring-evidence-v1/2df372881ca65d83.json",
+      "evidenceSHA256": "1e3417fedb51291827e280a0147c8900157c15bda5671e2b77624c4483167249",
+      "journalSetters": 80,
+      "sceneChoices": 0,
+      "structuralFailurePaths": 2,
+      "archiveEvidence": "/mnt/data/user/agent-state/the-traveler/quest-authoring-evidence-20261009-v2/evidence/2df372881ca65d83.json"
+    },
+    {
+      "relative": "quests/part_3/q310_pregeels_new.w2phase",
+      "sourceSHA256": "335eec3f8ad9bff0bbc5768fe5ee9ea2859523ed114c35965df413b4bd190a2a",
+      "evidence": "/tmp/witcher-audit/quest-graph-authoring-evidence-v1/7fcf483fb2fdc6dd.json",
+      "evidenceSHA256": "6daadda76dae5f5fcf533d912e0446652907003e24c924ad94f0c3eecb908b1f",
+      "journalSetters": 126,
+      "sceneChoices": 0,
+      "structuralFailurePaths": 21,
+      "archiveEvidence": "/mnt/data/user/agent-state/the-traveler/quest-authoring-evidence-20261009-v2/evidence/7fcf483fb2fdc6dd.json"
+    },
+    {
+      "relative": "quests/sidequests/no_mans_land/sq106_killbill.w2phase",
+      "sourceSHA256": "44afcbbcaaa86a8ec18e7112c0fda4ea02e13309a99f379420fc54a88edde60e",
+      "evidence": "/tmp/witcher-audit/quest-graph-authoring-evidence-v1/f160ff39a6139b9c.json",
+      "evidenceSHA256": "63d22dfb1ceada4f73cc3e400e660a5292f2b3b2a5e9d22f1b043f3a4c6633c6",
+      "journalSetters": 44,
+      "sceneChoices": 0,
+      "structuralFailurePaths": 1,
+      "archiveEvidence": "/mnt/data/user/agent-state/the-traveler/quest-authoring-evidence-20261009-v2/evidence/f160ff39a6139b9c.json"
+    },
+    {
+      "relative": "quests/minor_quests/novigrad/mq3005_bad_alley.w2phase",
+      "sourceSHA256": "fd8a8098928edf5a0a8283a9f2159023306be9ecc708d1bb0af511ba0289d3ee",
+      "evidence": "/tmp/witcher-audit/quest-graph-authoring-evidence-v1/a57d15394939bbd3.json",
+      "evidenceSHA256": "fc5869058c66c46ada356c46bbb94fc8da32324c4564e422d4780c05ae59d951",
+      "journalSetters": 5,
+      "sceneChoices": 0,
+      "structuralFailurePaths": 1,
+      "archiveEvidence": "/mnt/data/user/agent-state/the-traveler/quest-authoring-evidence-20261009-v2/evidence/a57d15394939bbd3.json"
+    },
+    {
+      "relative": "quests/minor_quests/novigrad/mq3012_jade_statuettes.w2phase",
+      "sourceSHA256": "729039822f7a222a77ed9637267effe8433a7bcf0023845d54f99bd5281af586",
+      "evidence": "/tmp/witcher-audit/quest-graph-authoring-evidence-v1/13bbb123b50c2dfa.json",
+      "evidenceSHA256": "973590e12f50f7fa078e905ef601a091898729820d741c24923b79314622cfb6",
+      "journalSetters": 17,
+      "sceneChoices": 0,
+      "structuralFailurePaths": 8,
+      "archiveEvidence": "/mnt/data/user/agent-state/the-traveler/quest-authoring-evidence-20261009-v2/evidence/13bbb123b50c2dfa.json"
+    },
+    {
+      "relative": "quests/minor_quests/skellige/mq2020_flesh_for_cash_business.w2phase",
+      "sourceSHA256": "fa86472b73ef57838dd39c3f4dcb3aa9dc9676319907ac9cd5ed5d6132e7008b",
+      "evidence": "/tmp/witcher-audit/quest-graph-authoring-evidence-v1/0822d3845425c44f.json",
+      "evidenceSHA256": "947806e144d77280fe467a946c893d68de4250d0ff20b046e9dac747a7022423",
+      "journalSetters": 15,
+      "sceneChoices": 0,
+      "structuralFailurePaths": 3,
+      "archiveEvidence": "/mnt/data/user/agent-state/the-traveler/quest-authoring-evidence-20261009-v2/evidence/0822d3845425c44f.json"
+    },
+    {
+      "relative": "quests/part_1/part_1_sidequests.w2phase",
+      "sourceSHA256": "e7536ee89c75ef29bb5f90d961eff6ce2a7d7be7142c1d0cb959781a3a72e271",
+      "evidence": "/tmp/witcher-audit/quest-graph-authoring-evidence-v1/bc5e721c9c5f5ee3.json",
+      "evidenceSHA256": "4de6e321df363f8379833f726e95bb094158c192bb2fee65632b9a65c16957c6",
+      "journalSetters": 9,
+      "sceneChoices": 0,
+      "structuralFailurePaths": 3,
+      "archiveEvidence": "/mnt/data/user/agent-state/the-traveler/quest-authoring-evidence-20261009-v2/evidence/bc5e721c9c5f5ee3.json"
+    },
+    {
+      "relative": "quests/main_npcs/default_dialogues/triss_default.w2scene",
+      "sourceSHA256": "4bf87fe5b8dd9d5b6735c61ff19131f1e6347272712b951e6a6e14d5a82c163d",
+      "unavailable": "Name FNV mismatch"
+    },
+    {
+      "relative": "quests/part_3/q210_precanaris.w2phase",
+      "sourceSHA256": "324362b1593b70d123a3e34dfe1ab147a729553c1aeb1461766a8af72e402f34",
+      "evidence": "/tmp/witcher-audit/quest-graph-authoring-evidence-v1/a6700364db9f6edc.json",
+      "evidenceSHA256": "bd410663c164733d7af6cbf21f625d58aa9368e369ebe3f8799bb4f320e4b1c2",
+      "journalSetters": 105,
+      "sceneChoices": 0,
+      "structuralFailurePaths": 0,
+      "archiveEvidence": "/mnt/data/user/agent-state/the-traveler/quest-authoring-evidence-20261009-v2/evidence/a6700364db9f6edc.json"
+    },
+    {
+      "relative": "quests/part_1/quest_files/q302_mafia/phases/cleaver.w2phase",
+      "sourceSHA256": "0f01ec7798fb5966133dd4cf062ab18f4d1f6f4441a7d0691b0c5e871e6f8ddf",
+      "evidence": "/tmp/witcher-audit/quest-graph-authoring-evidence-v1/8c530374e53b7e6f.json",
+      "evidenceSHA256": "42d91aadf52ab5bb85c2cd70b36fe87ae4a49e60cfeda6a3efa3a11104355749",
+      "journalSetters": 20,
+      "sceneChoices": 0,
+      "structuralFailurePaths": 23,
+      "archiveEvidence": "/mnt/data/user/agent-state/the-traveler/quest-authoring-evidence-20261009-v2/evidence/8c530374e53b7e6f.json"
+    },
+    {
+      "relative": "quests/part_1/quest_files/q302_mafia/phases/camp.w2phase",
+      "sourceSHA256": "8ce4e789eff0cc13d10c54e7b4fda911e5898dd80656c5ce9abd99bcf50cdf62",
+      "evidence": "/tmp/witcher-audit/quest-graph-authoring-evidence-v1/d1710b0e77b2ed82.json",
+      "evidenceSHA256": "a05f304b5c507ff66f09a18687f2033bce3284beed0bcf87b8a5748aeebf304b",
+      "journalSetters": 0,
+      "sceneChoices": 0,
+      "structuralFailurePaths": 0,
+      "archiveEvidence": "/mnt/data/user/agent-state/the-traveler/quest-authoring-evidence-20261009-v2/evidence/d1710b0e77b2ed82.json"
+    },
+    {
+      "relative": "quests/part_1/quest_files/q303_treasure/phases/q303_triss_outside_outpost.w2phase",
+      "sourceSHA256": "ed3cae846b97203c56bb371aac7ae47be29bf73e579618895f579ac2f43e907c",
+      "evidence": "/tmp/witcher-audit/quest-graph-authoring-evidence-v1/c3f4d55b68e706bd.json",
+      "evidenceSHA256": "61e42f211776c07c87421fdd53e98b832572bfc1e72f6dc8005a50c338776a1b",
+      "journalSetters": 0,
+      "sceneChoices": 0,
+      "structuralFailurePaths": 0,
+      "archiveEvidence": "/mnt/data/user/agent-state/the-traveler/quest-authoring-evidence-20261009-v2/evidence/c3f4d55b68e706bd.json"
+    },
+    {
+      "relative": "quests/sidequests/no_mans_land/quest_files/sq106_killbill/scenes/sq106_04_lambert_before_vienne.w2scene",
+      "sourceSHA256": "d3434a70fb0769075bbe8ad19bd246d47d3f79046b9fb35e9621534f5ed7455e",
+      "evidence": "/tmp/witcher-audit/quest-graph-authoring-evidence-v1/5dfad6a606fa729c.json",
+      "evidenceSHA256": "cdb4438c7de4400f488555126b24d523b313305525c05d78f619bbe9cad084e8",
+      "journalSetters": 0,
+      "sceneChoices": 4,
+      "structuralFailurePaths": 0,
+      "archiveEvidence": "/mnt/data/user/agent-state/the-traveler/quest-authoring-evidence-20261009-v2/evidence/5dfad6a606fa729c.json"
+    },
+    {
+      "relative": "quests/sidequests/no_mans_land/quest_files/sq106_killbill/phases/sq106_hammond.w2phase",
+      "sourceSHA256": "af1c1ae0b68d1f47f57c9d3f0a58cbe1e8bb141de6557c65a6b7c0ae8122f055",
+      "evidence": "/tmp/witcher-audit/quest-graph-authoring-evidence-v1/d9f8940279f3bd73.json",
+      "evidenceSHA256": "96d1654a769f95d9d8c0c45cf88bc183072149aa459936b05b0e003497963b40",
+      "journalSetters": 16,
+      "sceneChoices": 0,
+      "structuralFailurePaths": 0,
+      "archiveEvidence": "/mnt/data/user/agent-state/the-traveler/quest-authoring-evidence-20261009-v2/evidence/d9f8940279f3bd73.json"
+    }
+  ],
+  "semanticValidationComplete": false,
+  "runtimeVerified": false,
+  "mandatoryPrerequisitesProduced": 0,
+  "automaticCutoffRulesProduced": 0,
+  "actualDecisionOutcomeRulesProduced": 0,
+  "noWindowsActions": true,
+  "source": {
+    "quest_graph_evidence.py": {
+      "repo": "/home/user/projects/private/the-traveler/mod-development/native-ui-probe/quest_graph_evidence.py",
+      "sha256": "51ec9d73339a1f2eaceced8bca44597ed5ed645e77a72ef81f98c17cbd7f0c28",
+      "bytes": 15517,
+      "archive": "/mnt/data/user/agent-state/the-traveler/quest-authoring-evidence-20261009-v2/source/quest_graph_evidence.py"
+    },
+    "test-quest-graph-evidence.py": {
+      "repo": "/home/user/projects/private/the-traveler/mod-development/native-ui-probe/test-quest-graph-evidence.py",
+      "sha256": "0e9ce7d02fd92d6ec68cfad04b8283d3042ee5915ef272a43540f2dede422fc1",
+      "bytes": 10812,
+      "archive": "/mnt/data/user/agent-state/the-traveler/quest-authoring-evidence-20261009-v2/source/test-quest-graph-evidence.py"
+    },
+    "QUEST-GRAPH-EVIDENCE.md": {
+      "repo": "/home/user/projects/private/the-traveler/mod-development/native-ui-probe/QUEST-GRAPH-EVIDENCE.md",
+      "sha256": "0f8d532a220430f1c0ce87f9a1d891c8d96aae448ded4d5e8ed21a1824535c36",
+      "bytes": 5919,
+      "archive": "/mnt/data/user/agent-state/the-traveler/quest-authoring-evidence-20261009-v2/source/QUEST-GRAPH-EVIDENCE.md"
+    }
+  },
+  "sharedReader": {
+    "path": "/home/user/projects/private/the-traveler/mod-development/native-ui-probe/prepare-world-trail-assets.py",
+    "sha256": "04b634d55ef0d60a83625aa14ef46620f243c0464ff52def30cdc655d1d8b1bc",
+    "modified": false,
+    "primarySchema": "WolvenKit-7 c3c1c2028177de37c97a2706412b499a5c04cbf4"
+  },
+  "checks": {
+    "rawBinaryCLIAndNegativeCases": 16,
+    "passed": 16,
+    "privateActualSourceCases": 2,
+    "pyCompilePassed": true,
+    "independentReviewPending": false,
+    "nativeEngineExecution": false,
+    "omittedPendingBudgetMutationRejected": true,
+    "independentReviewApproved": true
+  },
+  "bounds": {
+    "sourceBytes": 16777216,
+    "exports": 32768,
+    "propertiesPerSupportedNode": 256,
+    "arrayPointers": 4096,
+    "journalPathNodes": 32,
+    "traceDepth": 8,
+    "traceIterations": 4096,
+    "traces": 512,
+    "processedAndQueuedTraceEntries": 4096
+  },
+  "sourceRawCopiedIntoRepository": false,
+  "supersedesReport": {
+    "path": "/mnt/data/user/agent-state/the-traveler/quest-authoring-evidence-20261009-v1/report.json",
+    "sha256": "e9efa7181cb17b4bc2eadc1d3302809640014024cf9ef132e0e7425d865eab64",
+    "reason": "Independent review pending-queue allocation repair"
+  },
+  "reviewRepair": {
+    "finding": "Reverse traversal could enqueue excessive branches before processed-node bound",
+    "correction": "Check processed+queued capacity before every enqueue; reject excess without evidence output",
+    "actualRawDenseGraphExports": 12298,
+    "pendingQueueMaximum": 4095,
+    "mutationPendingQueue": 4096
+  },
+  "independentReview": {
+    "agent": "/root/ui_data_review",
+    "reviewedSourceSHA256": "51ec9d73339a1f2eaceced8bca44597ed5ed645e77a72ef81f98c17cbd7f0c28",
+    "checks": 16,
+    "findingRepaired": "Pending reverse-traversal allocation cap checked before append",
+    "nativeSemanticCertification": false,
+    "message": "Independently reran16 cases including actual12,298-export dense CRC graph; no remaining bounded-source blocker"
+  }
+}

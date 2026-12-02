@@ -1,0 +1,14 @@
+{
+  "ABCTagsByteIdentical": 8,
+  "sourceSHA256": "b840c3f8687e34d14835d7efa2152b0550323698b565895c3641a7fc62375911",
+  "gfxSHA256": "afceebe3944f645e14afe1357ce7b4ae0b24aa96c6fa1b53cff73659bcf07b1e",
+  "nativeRuntimeVerified": false,
+  "command": [
+    "java",
+    "-cp",
+    "/tmp/witcher-audit/ffdec/ffdec-cli.jar:/mnt/data/user/agent-state/the-traveler/completion-20261011/import71-authored-v1",
+    "VerifyImportedABC",
+    "/mnt/data/user/agent-state/the-traveler/completion-20261011/import71-authored-v1/panel_worldmap.candidate.swf",
+    "/mnt/data/user/agent-state/the-traveler/completion-20261011/import71-authored-v1/panel_worldmap.gfx"
+  ]
+}

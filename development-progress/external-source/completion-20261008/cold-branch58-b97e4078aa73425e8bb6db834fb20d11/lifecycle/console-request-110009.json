@@ -1,0 +1,11 @@
+{
+  "operation": "status",
+  "sourceToken": "test-session-paused-v2",
+  "requestToken": 110009,
+  "persistenceToken": 210001,
+  "command": "traveler_test_status(110009)",
+  "inputIds": [
+    "dbfbac9859964ad18311eee2aaf4bbf6",
+    "a7c01ffb44f443a38fd4681128ac001b"
+  ]
+}

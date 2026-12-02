@@ -1,0 +1,20 @@
+[
+    {
+        "Source":  "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3 REDkit\\r4data\\engine",
+        "Target":  "C:\\Users\\user\\Documents\\WitcherPlanner-Verification\\20261006-g0-isolated\\toolkit\\r4data\\engine",
+        "ExitCode":  1,
+        "Files":  2275
+    },
+    {
+        "Source":  "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3 REDkit\\r4data\\game",
+        "Target":  "C:\\Users\\user\\Documents\\WitcherPlanner-Verification\\20261006-g0-isolated\\toolkit\\r4data\\game",
+        "ExitCode":  0,
+        "Files":  50
+    },
+    {
+        "Source":  "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3 REDkit\\r4data\\items",
+        "Target":  "C:\\Users\\user\\Documents\\WitcherPlanner-Verification\\20261006-g0-isolated\\toolkit\\r4data\\items",
+        "ExitCode":  1,
+        "Files":  1919
+    }
+]

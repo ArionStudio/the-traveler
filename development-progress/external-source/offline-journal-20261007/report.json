@@ -1,0 +1,229 @@
+{
+  "atUtc": "2026-10-07T21:15:21.917433+00:00",
+  "suite": "all",
+  "passed": true,
+  "sourceChangedDuringRun": false,
+  "sources": {
+    "mod-development/native-ui-probe/CompileItinerary.java": "803b0467c31e401da4c8f1fe1d094d103a077bd209301d60787e2d4d4242a630",
+    "mod-development/native-ui-probe/build-review.json": "91d1d6d57252ffa2ea6680511401f91e3b7a8adf448eee36548912e209a8b976",
+    "mod-development/native-ui-probe/build.ps1": "4abb78627923a83704d0655124ff905a7d952671736fb8589cdd316f108ff888",
+    "mod-development/native-ui-probe/compose-route-probe.py": "4357521b8979ae83d6f4cd54ce31bb055c8b0f293e79e897c4a05fb927014a9f",
+    "mod-development/native-ui-probe/compose.py": "b5588209dab58038c77fa94ce01806ed71daf16d563c1e81ba236cf763f31eed",
+    "mod-development/native-ui-probe/game-baseline-check.json": "84c661890e09a5cc99f40508caf5f075b777b44c20cead8ce4f88cc7fbe47be2",
+    "mod-development/native-ui-probe/generate-localization.py": "9eff5eee8e9f59d4e62110cf881cbf38356f12863d82944593e6c475ea11482e",
+    "mod-development/native-ui-probe/project-staging.json": "29eb5ca980a2f497b1737a0d9e9f7e821542428d85a9fa3e78c9803cce80f00f",
+    "mod-development/native-ui-probe/run-tool.ps1": "45f11e8d30310c441aec49bdbf50d04296272b7e2841acfe8f9cd9a1ea2277ef",
+    "mod-development/native-ui-probe/source/PlannerMapActionBar.as.inc": "61227c6e0df4eaf39c168d906b0f4658d6af371b2fd44a5493a9f252a6c5554c",
+    "mod-development/native-ui-probe/source/PlannerMapLocalization.as.inc": "b5c378061456a5a69e8fd862f108c2260a4dc469af6ae13f798b1e6d04b1ba04",
+    "mod-development/native-ui-probe/source/PlannerMapSlice.as.inc": "63186a4e872affa97a054ebcff1364a0212e3767d537faeeb4a0e4711d568508",
+    "mod-development/native-ui-probe/source/PlannerRouteDisplayProbe.as.inc": "5cfe70df0ed692ac5f244b6c8444351057252a267c58e8913bca4eaddfa0bff1",
+    "mod-development/native-ui-probe/source/PlannerRouteRequestProbe.as.inc": "fb62e7b4ab2ce21bc6619e715c9da852b8ca848cb5e4c5c0a4450086e01603d6",
+    "mod-development/native-ui-probe/source/TravelerItinerary.as": "48dbe69b54d9c4844624ac0dcd9829abf3af0ced54c9b171bc3b6c60a8f4644e",
+    "mod-development/native-ui-probe/source/TravelerJournalSession.as": "109244481a789779dc634fbd3f5415325f8ec5ee5710b1c78b00af51c24aac1c",
+    "mod-development/native-ui-probe/source/planner-locales.json": "f0044e25e019a5b967d91f66116ac6c6ca66dc65ea47b4e7892aff456e100c6c",
+    "mod-development/native-ui-probe/source/planner_journal_catalogue.ws": "27596073d6406c7bab849cae444a8b6c69fee261556d8bdd2f6a4724724ef479",
+    "mod-development/native-ui-probe/source/planner_map_focus.ws": "a7610d7b0e8b9fce06e7f54b416da8bc91f7d0b394257f0de6bb0537e5eb7802",
+    "mod-development/native-ui-probe/source-methods-check.json": "3fe7388f1bd19496667bc00557e700181deec12cbc721560fc379ac0a5b938d0",
+    "mod-development/native-ui-probe/static-check.json": "8b99c4ad70f337105f5a37cb2c22e0314791fbf5f118237b1237b2c92a077dc3",
+    "mod-development/native-ui-probe/test-itinerary.py": "cfeb033e54b973eaf3b4b21cc79b74f13a99bbf8adf82e8afb792fcb905b9108",
+    "mod-development/native-ui-probe/test-journal-adapter.py": "8da03fec45cc237724b570e54dfe7b07caed41be43136618dd90fe8071b12605",
+    "mod-development/native-ui-probe/test-journal-catalogue.py": "e031a3c5630bcde08edcd7219ab7b64e0c1495b7a4cd13320cfd6dd16275b05b",
+    "mod-development/native-ui-probe/test-journal-pipeline.py": "d28a44801a199dbe61afe99266c7b408424fd1d94de9bbf4e5e3a78cecf66fc1",
+    "mod-development/native-ui-probe/test-journal-session.py": "bd4350c71f865b3fc2df54b4ee47084212aa917535ba2b3ca3d6aa30cf1e5482",
+    "mod-development/native-ui-probe/test-localization.py": "df56bf932e4aad9f6c755e04e823e2315b148a1a9bcceefa11e1321e67bca022",
+    "mod-development/native-ui-probe/test-projection.py": "51deee889223aad619a1bae93b3f7f27eff6c819028a8b83a937bff5be509b95",
+    "mod-development/native-ui-probe/test-route-display-probe.py": "e088f7174b1cbf1a748bc10fa1b82a895eed20c737ac9e2d9e34ec241a058bf9",
+    "mod-development/native-ui-probe/test-route-request-probe.py": "16e790761a5a9409c4e8f2bcedd0435df6b8be06cb8fea94b89f9228ded9d199",
+    "mod-development/native-ui-probe/verify-ui-assets.py": "b1c7fa2a828ec57566c5c935a8a3f368c0e0ac3812d16fc4f5cae4e0ccff8153",
+    "mod-development/verification/audit-planner-data.py": "f5f487c9776cc861ffc9cc7ae34acc49198d0fd8ffe74352734b8e521f19b2d8",
+    "mod-development/verification/desktop-runner/client.py": "75b10f2268598be5e95d00ffe33800a741d010bb891e106205910f2d28d936af",
+    "mod-development/verification/desktop-runner/install.py": "fa8bd0a58d22e7378a70c5567efa51fa05b71b4942cf974b57848013bdf22d06",
+    "mod-development/verification/desktop-runner/lifecycle.py": "23e8dacbfb8d2013344ae0f49db54f1eaaaedbbab1ff64a9b5d23f065ecc22de",
+    "mod-development/verification/desktop-runner/test_client.py": "798ba2f1632d9fa47feade6fb9e1241be7b96086fdfdd2e098e1b44179c1d87d",
+    "mod-development/verification/desktop-runner/test_lifecycle.py": "698ab0d49d71101ea899a17d12ab6138db622e122f66a9290be15fff9e87fe48",
+    "mod-development/verification/desktop-runner/traveler_test_session.ws": "722e95803040fb45b7ef5758e26d920185187ac64f88e3ee6be0d4b5588affd9",
+    "mod-development/verification/desktop-runner/worker.ps1": "3ad91d4f280f06c10fd8070ed194125432bd4589c55019d01fcef4978faa8082",
+    "mod-development/verification/native-probes.json": "58ae25ed3fc1045a2254187cd1bd451269185afd3ef7a9719c85ea7e5399e513",
+    "mod-development/verification/probes/main-menu-registration-evidence.json": "1ac0ea22e6f910bd3efdefb599f9435fae57e6885ff14311e0b569918f1eedde",
+    "mod-development/verification/probes/traveler_authored_path.ws": "a80e2c933702359848ae37ce06b03952c5abf0c2cb0fdf056551f99168fab2f6",
+    "mod-development/verification/probes/traveler_ground_surface.ws": "cc29cc04f2dbee5eb575ff37197df12ca214b6499e831142de8169f7c7a1211e",
+    "mod-development/verification/probes/traveler_local_route.ws": "9967cf5269eab2e401467821444eced3fc5c42f8e333273a41e27886b14ba0b5",
+    "mod-development/verification/probes/traveler_map_route_bridge.ws": "de7c76d8b8958a4e81b1552384a35972aff0d4029f1d5d01859a5872d4c63756",
+    "mod-development/verification/probes/traveler_map_route_corridor_library.ws": "266db435fc015aa49f996cb0df53ef2052387622e10fd4d7ae1d7a5b3203ecc2",
+    "mod-development/verification/probes/traveler_map_route_library.ws": "c0fadb2e3c0f65c5242427f45f1328219804f6d7ccffa32819eb462b85dd9752",
+    "mod-development/verification/probes/traveler_path_query.ws": "59c0c0b0091ccfa116bdf1c331dff86c2b7d4c4f253b2c04b0b97f03a7eb1e17",
+    "mod-development/verification/probes/traveler_profile_preferences.ws": "aeb02e185bb93ae2e291f656028394a7b9b685d4aab729a4b496b54445510462",
+    "mod-development/verification/probes/verify_authored_path_probe.py": "7304f4faa9b879742b441dc52ecb4c6dda4c377c7e0493c886701ce25ab2fe0d",
+    "mod-development/verification/probes/verify_ground_surface_probe.py": "5c26be27b8b5ec987f248682fa198c8fc44fc915ff9f4bd014057a9b482022d7",
+    "mod-development/verification/probes/verify_local_route_probe.py": "0419422064fd7855b633f08cf8c25e99392620c67921f2615a502a87757fce71",
+    "mod-development/verification/probes/verify_map_route_bridge.py": "35a5030ac2abc8d06d64d579c5b5a880e7806b39a909050112ff4194b2b599f6",
+    "mod-development/verification/probes/verify_map_route_corridor.py": "babf001e147f42db14a2d42ba40d40fe3eb093e3301a7c5a6b05d16db329c6fa",
+    "mod-development/verification/probes/verify_path_probe.py": "61356265f1b468d454a6cbc42cc07900405ce176292eab237f6450afec751186",
+    "mod-development/verification/probes/verify_profile_probe.py": "5abe4ba2f3fde66563220ef0ddbd9190236633af8e6870ddbec20558942777f6",
+    "mod-development/verification/remote-redkit/control.py": "20814b4d51ccf28989556f4ac0f9e32d645438ed044bd0c5dea059780a2b5b0e",
+    "mod-development/verification/remote-redkit/test_control.py": "ff94d3f145b5d23f5f703afa4d1e537b023ea4e6d7d20cff07d8e773a8931c06",
+    "mod-development/verification/remote-redkit/worker.ps1": "0488bc52996602aa6a9b21151a15906313bfb854fbac613608be283e7f4259e8",
+    "mod-development/verification/test_offline.py": "b589a9cfea72637141a9fbf1cacf64bd9111d1f930bd5048731736ca5e9e97fc",
+    "mod-development/verification/verify-copied-save.py": "f86d9230952053ce1d531a0d4e14ff36e164abde38e0dc054f269fdcde7144ce",
+    "mod-development/verification/verify-offline.py": "570f0790e614a239c636acaa03a018e5942d6edd2e8401f871803f408c14a284",
+    "source/ui/MapMenu.as": "f89f456652af7f1f7c5664326c7f18de2dd482e6352cbbd1c779cc13c9703050"
+  },
+  "checks": [
+    {
+      "name": "desktop-runner",
+      "status": "passed",
+      "exitCode": 0,
+      "elapsedSeconds": 0.214,
+      "command": [
+        "/usr/bin/python3",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "/home/user/projects/private/the-traveler/mod-development/verification/desktop-runner",
+        "-p",
+        "test_*.py"
+      ],
+      "log": "/mnt/data/user/agent-state/the-traveler/offline-journal-20261007/desktop-runner.log"
+    },
+    {
+      "name": "offline-runner",
+      "status": "passed",
+      "exitCode": 0,
+      "elapsedSeconds": 2.789,
+      "command": [
+        "/usr/bin/python3",
+        "/home/user/projects/private/the-traveler/mod-development/verification/test_offline.py"
+      ],
+      "log": "/mnt/data/user/agent-state/the-traveler/offline-journal-20261007/offline-runner.log"
+    },
+    {
+      "name": "planner-ui-state",
+      "status": "passed",
+      "exitCode": 0,
+      "elapsedSeconds": 0.115,
+      "command": [
+        "/usr/bin/python3",
+        "/home/user/projects/private/the-traveler/mod-development/native-ui-probe/test-projection.py"
+      ],
+      "log": "/mnt/data/user/agent-state/the-traveler/offline-journal-20261007/planner-ui-state.log"
+    },
+    {
+      "name": "journal-adapter",
+      "status": "passed",
+      "exitCode": 0,
+      "elapsedSeconds": 0.275,
+      "command": [
+        "/usr/bin/python3",
+        "/home/user/projects/private/the-traveler/mod-development/native-ui-probe/test-journal-adapter.py",
+        "--verify-mutations"
+      ],
+      "log": "/mnt/data/user/agent-state/the-traveler/offline-journal-20261007/journal-adapter.log"
+    },
+    {
+      "name": "localization",
+      "status": "passed",
+      "exitCode": 0,
+      "elapsedSeconds": 0.114,
+      "command": [
+        "/usr/bin/python3",
+        "/home/user/projects/private/the-traveler/mod-development/native-ui-probe/test-localization.py"
+      ],
+      "log": "/mnt/data/user/agent-state/the-traveler/offline-journal-20261007/localization.log"
+    },
+    {
+      "name": "manual-itinerary",
+      "status": "passed",
+      "exitCode": 0,
+      "elapsedSeconds": 0.364,
+      "command": [
+        "/usr/bin/python3",
+        "/home/user/projects/private/the-traveler/mod-development/native-ui-probe/test-itinerary.py",
+        "--mutations"
+      ],
+      "log": "/mnt/data/user/agent-state/the-traveler/offline-journal-20261007/manual-itinerary.log"
+    },
+    {
+      "name": "journal-catalogue",
+      "status": "passed",
+      "exitCode": 0,
+      "elapsedSeconds": 0.767,
+      "command": [
+        "/usr/bin/python3",
+        "/home/user/projects/private/the-traveler/mod-development/native-ui-probe/test-journal-catalogue.py",
+        "--mutations"
+      ],
+      "log": "/mnt/data/user/agent-state/the-traveler/offline-journal-20261007/journal-catalogue.log"
+    },
+    {
+      "name": "journal-session",
+      "status": "passed",
+      "exitCode": 0,
+      "elapsedSeconds": 0.114,
+      "command": [
+        "/usr/bin/python3",
+        "/home/user/projects/private/the-traveler/mod-development/native-ui-probe/test-journal-session.py"
+      ],
+      "log": "/mnt/data/user/agent-state/the-traveler/offline-journal-20261007/journal-session.log"
+    },
+    {
+      "name": "journal-pipeline",
+      "status": "passed",
+      "exitCode": 0,
+      "elapsedSeconds": 0.114,
+      "command": [
+        "/usr/bin/python3",
+        "/home/user/projects/private/the-traveler/mod-development/native-ui-probe/test-journal-pipeline.py"
+      ],
+      "log": "/mnt/data/user/agent-state/the-traveler/offline-journal-20261007/journal-pipeline.log"
+    },
+    {
+      "name": "route-display",
+      "status": "passed",
+      "exitCode": 0,
+      "elapsedSeconds": 0.114,
+      "command": [
+        "/usr/bin/python3",
+        "/home/user/projects/private/the-traveler/mod-development/native-ui-probe/test-route-display-probe.py"
+      ],
+      "log": "/mnt/data/user/agent-state/the-traveler/offline-journal-20261007/route-display.log"
+    },
+    {
+      "name": "route-request",
+      "status": "passed",
+      "exitCode": 0,
+      "elapsedSeconds": 0.114,
+      "command": [
+        "/usr/bin/python3",
+        "/home/user/projects/private/the-traveler/mod-development/native-ui-probe/test-route-request-probe.py"
+      ],
+      "log": "/mnt/data/user/agent-state/the-traveler/offline-journal-20261007/route-request.log"
+    },
+    {
+      "name": "route-corridor",
+      "status": "passed",
+      "exitCode": 0,
+      "elapsedSeconds": 0.666,
+      "command": [
+        "/usr/bin/python3",
+        "/home/user/projects/private/the-traveler/mod-development/verification/probes/verify_map_route_corridor.py"
+      ],
+      "log": "/mnt/data/user/agent-state/the-traveler/offline-journal-20261007/route-corridor.log"
+    },
+    {
+      "name": "route-bridge",
+      "status": "passed",
+      "exitCode": 0,
+      "elapsedSeconds": 0.265,
+      "command": [
+        "/usr/bin/python3",
+        "/home/user/projects/private/the-traveler/mod-development/verification/probes/verify_map_route_bridge.py"
+      ],
+      "log": "/mnt/data/user/agent-state/the-traveler/offline-journal-20261007/route-bridge.log"
+    }
+  ],
+  "windowsContacted": false,
+  "nativeRuntimeVerified": false,
+  "nativeCompilationVerified": false,
+  "limits": "Actual owned logic executed with fixtures; does not prove native VM, renderer, gameplay, or deployment."
+}

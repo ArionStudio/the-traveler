@@ -1,0 +1,56 @@
+{
+  "candidate_only": true,
+  "no_deployment_gui_or_native_writes": true,
+  "source_hashes": {
+    "planner_journal_catalogue.ws": "23efaa3237430a9e49809d234cdd6ef306085e3185921866eb249a2d34706dcd",
+    "planner_objective_details.ws": "859e1601a0dae1662bcba626c5934c5a1522aca438fb8b8f20c3df771417b566",
+    "planner_journal_browser_owner.ws": "5b4511dbf87db507121fca8a2ecadd59249f48907f48f4e6ac3e6fd8f6bbf9e8",
+    "traveler_journal_catalogue_probe.ws": "45af722a5e5c635034b83ad017d05a3a0f2f4a0792a61780284de6118a4a483c"
+  },
+  "receipt": {
+    "Name": "compile-journal-upfront-diagnostics-v1",
+    "Executable": "C:\\WitcherMod\\verification\\g0-isolated\\toolkit\\bin\\x64_RedKit\\wcc_lite.exe",
+    "GameLaunchRequested": false,
+    "ProcessId": 12180,
+    "StartedUtc": "2026-10-08T01:04:03.4154441Z",
+    "Status": "exited",
+    "ExitCode": 0,
+    "Arguments": "compilescripts C:\\WitcherMod\\verification\\g0-isolated\\depot\\scripts -patch=C:\\WitcherMod\\verification\\journal-upfront-diagnostics-20261008-v1\\source -out=C:\\WitcherMod\\verification\\journal-upfront-diagnostics-20261008-v1\\outputs\\v1\\ -agreetoterms -noninteractivecrash -uncookDir C:\\WitcherMod\\verification\\g0-isolated\\depot\\ -workspaceDir C:\\WitcherMod\\verification\\journal-upfront-diagnostics-20261008-v1\\workspace\\"
+  },
+  "script_errors": [],
+  "bootstrap_error_lines_before_parse": 28,
+  "metadata_assert_lines": 23,
+  "generated_nodes": [
+    "1366489",
+    "6179"
+  ],
+  "artifacts": [
+    {
+      "FullName": "C:\\WitcherMod\\verification\\journal-upfront-diagnostics-20261008-v1\\outputs\\v1\\blob.rsblob",
+      "Length": 24474
+    }
+  ],
+  "blob_bytes": 24474,
+  "blob_sha256": "26bc6d420fd65e86e1897ad37a1149efe60593af032a6f38b7db4268a2ceb385",
+  "network_bind_errors": [
+    "[2026.10.08 03:04:03][Error][Net] Failed to bind on port 37000 (Error code: 10048)",
+    "[2026.10.08 03:04:03][Error][Core] Failed to initialize service handler at port 37010"
+  ],
+  "actual_source_tests": 44,
+  "behavioral_mutations": 11,
+  "independent_review_passed": true,
+  "diagnostic_contract": {
+    "prefix": "TRAVELER_JOURNAL_BROWSER",
+    "max_chars_observed_test_bound": 600,
+    "native_only_submission_markers_not_rendered_claims": true,
+    "no_quest_tags_titles_prose": true,
+    "detail_success_receipts": 5,
+    "focus_submission_receipts": 6,
+    "counts": "raw activated/scanned, -1 unqueried",
+    "no_game_journal_tracking_logic_change": true
+  },
+  "test_hashes": {
+    "test-objective-details.py": "33ac3914c7ab1905dce4901fb00bba71e2a121f3765a63ce7abb1de941dd3a68",
+    "test-journal-catalogue.py": "07eb8309688f9cceb40638548be14fb9e241ce5794ece768453b5add045eefba"
+  }
+}

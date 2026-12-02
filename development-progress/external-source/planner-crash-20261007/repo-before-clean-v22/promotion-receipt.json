@@ -1,0 +1,29 @@
+{
+  "atUtc": "2026-10-07T13:07:08.676109+00:00",
+  "files": {
+    "mod-development/native-ui-probe/source/PlannerMapSlice.as.inc": {
+      "beforeSha256": "05dff9494b94f27bbb32d2dd3188549a105e2adbff2a798b71c30ef7abcab3cb",
+      "afterSha256": "79e98e0378e20ce351e10460ad8fab917bb4f22c6f36e23a75a7cf82b77c2d9b"
+    },
+    "mod-development/native-ui-probe/test-projection.py": {
+      "beforeSha256": "90b698b677875ab789c057a443ecce7968ca1429c6365c44d8d6725782f1cd42",
+      "afterSha256": "bb8716bf3d3cd6895d0aa93b2cbd9c6f6e0033ea873fca060394dd75d322e9cf"
+    },
+    "source/ui/MapMenu.as": {
+      "beforeSha256": "6daef5ec423c512ae796c1f803539227c76c36b397400ad19a0d0ff907598d8e",
+      "afterSha256": "f423a300b1a22292c8c5b3437e3985a57d817e264ddb98b918f36ac1674bc2b4"
+    },
+    "source/ui/panel_worldmap.swf": {
+      "beforeSha256": "0d490944d7881c443e34055a08fab3de5a3a48bd097fbc1c5923a412371e7008",
+      "afterSha256": "bcdd1ac641e1801f4f11138fd216afc0efd342b32ae8a0c38ed38d4cb622c44d"
+    },
+    "workspace/gameplay/gui_new/swf/worldmap/panel_worldmap.redswf": {
+      "beforeSha256": "6b874af2e23a1b169bdf31b6bb36a68e9e81377849aa7a5db5416702760b34ca",
+      "afterSha256": "853d4a6fbed1601e8075f2b3c907e0611e3a115b16c3ae42f4262886fe3c3096"
+    }
+  },
+  "cleanCandidate": 22,
+  "nativeVerifiedDiagnosticVersion": 21,
+  "nativeCleanVersionVerified": false,
+  "scope": "UI files and owned behavioral checks only; no journal adapter/translation/settings/git mutations"
+}

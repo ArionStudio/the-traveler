@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "operation": "import-traveler-combined66-intel-map-two-fixes-20261010-3a4eb03951904a60a7109ef593db6657",
+  "command": [
+    "python3",
+    "/mnt/data/user/agent-state/the-traveler/windows-resume-20261010/import66-intel-map-two-fixes/worldmap/import-candidate.py",
+    "--protected-baseline",
+    "/mnt/data/user/agent-state/the-traveler/windows-resume-20261010/import66-intel-map-two-fixes/expected-protected-before.json",
+    "--not-after",
+    "2026-10-10T21:30:00Z"
+  ],
+  "sourcePackage": "/mnt/data/user/agent-state/the-traveler/native-ui-two-fixes66-linux-20261010-v1",
+  "sourceManifestSHA256": "c4e27d1076473a5d926518972f1fecb5b9b8e831e49cc0b0f2c2d4f07c0badff",
+  "sourceSHA256": "8f12eeb89db806e1fbcb03eeafde301bda3dde63bc25f6eb3dae5d007b82b00c",
+  "scriptSHA256": "e7182c737ae5367ae5c6f4c6d6a606a21239ac96c53f94e434b41700a5026f91",
+  "baselineScriptSHA256": "e263fa8cf639a05b0714cc8da329845315177f4a55ed0bb10eb042069ff513e4",
+  "helperSHA256": "cf8e710daa42480ec76248a79cfc1a1d70fc83e49eef3f2f43a9b5cf39e36bac",
+  "wccSHA256": "37ac28519adc8bc234653fcf973ba76935096aea50003b0f3a03af4007788f7d",
+  "protectedBaselineSHA256": "c30771da2d6b9dcf9a01b67ddafd7713482cdb71d54b7b049464de8433d8cd11",
+  "expectedProtectedBefore": {
+    "C:/WitcherMod/project/the_traveler/the_traveler.w3edit": "292da4a24c339d2c16fbb2aaae72206e5518a9a6ae451abc712e7b2c2107fcc1",
+    "C:/WitcherMod/verification/desktop-runner-v1/project/traveler_automation/workspace/gameplay/gui_new/swf/mainmenu/panel_ingamemenu.redswf": "a5e2e5bef37b1a25a679f42ffc0b894588a048f94a193129fd6f236403034ec6",
+    "C:/WitcherMod/verification/desktop-runner-v1/project/traveler_automation/workspace/gameplay/gui_new/swf/worldmap/panel_worldmap.redswf": "1122c1a55b90a6d1a9449f952faa0cdfb5b4f613044c0b1bbd09cc6c94c6a8cb",
+    "C:/WitcherMod/project/the_traveler/workspace/gameplay/gui_new/swf/worldmap/panel_worldmap.redswf": "001231609222a6451ace6a381f25a4adc29b6fb27416de902cea83686c44b1fd",
+    "C:/WitcherMod/project/the_traveler/LocalEditorStringDataBaseW3_UTF8_mod.db": "a65a60009f8b0a1daba326e0e9ad5f3c5a795e8c255da102a539cc6c964dc7c9"
+  },
+  "targetResource": "panel_worldmap.redswf",
+  "argumentsFlag": "-useGpuByVendorId=3",
+  "timeoutMs": 60000,
+  "officialExit0Required": true,
+  "editorClosedRequired": true,
+  "menuScriptUnchanged": {
+    "path": "/mnt/data/user/agent-state/the-traveler/windows-resume-20261010/import66-intel/ingamemenu/import-candidate.py",
+    "sha256": "09b1b01f031da7384dfaf50b40a381257aa629e70e25455ad259a92277ac66a0"
+  },
+  "changesToReviewedHelper": [
+    "Fresh operation name and isolated output paths",
+    "Exact fixed Map SWF source pin"
+  ],
+  "WindowsOperationsPerformed": false,
+  "installedFilesChanged": false,
+  "nativeRuntimeVerified": false
+}

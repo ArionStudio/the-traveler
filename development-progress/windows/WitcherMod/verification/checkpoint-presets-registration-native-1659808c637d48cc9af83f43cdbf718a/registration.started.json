@@ -1,0 +1,22 @@
+{
+    "runtimeOperationId":  "568ae3db125749a98cd6387147e5eaf9",
+    "startedUtc":  "2026-10-09T12:39:12.0013062+00:00",
+    "files":  [
+                  {
+                      "source":  "C:/WitcherMod/verification/checkpoint-presets-registration-native-1659808c637d48cc9af83f43cdbf718a/the_traveler_presets.ini",
+                      "destination":  "C:/WitcherMod/verification/desktop-runner-v1/runtime/568ae3db125749a98cd6387147e5eaf9/bin/config/base/the_traveler_presets.ini",
+                      "sha256":  "be2222c60c5d6dac4f36954812dff8fdb4ae7abc59d6b1514f712b7ec93ee843",
+                      "bytes":  1141
+                  },
+                  {
+                      "source":  "C:/WitcherMod/verification/checkpoint-presets-registration-native-1659808c637d48cc9af83f43cdbf718a/the_traveler_presets.xml",
+                      "destination":  "C:/WitcherMod/verification/desktop-runner-v1/runtime/568ae3db125749a98cd6387147e5eaf9/bin/config/r4game/user_config_matrix/pc/the_traveler_presets.xml",
+                      "sha256":  "b3febadec044e60ee801de6cc8a794afb3c23aa917562d593bb4ac6ff0eda3b1",
+                      "bytes":  198
+                  }
+              ],
+    "replayAllowed":  false,
+    "operationId":  "1659808c637d48cc9af83f43cdbf718a",
+    "schemaVersion":  1,
+    "runtimeRoot":  "C:/WitcherMod/verification/desktop-runner-v1/runtime/568ae3db125749a98cd6387147e5eaf9"
+}

@@ -1,0 +1,37 @@
+{
+  "Status": "installed",
+  "AtUtc": "2026-10-07T16:08:19.1965119Z",
+  "FilesReplaced": 3,
+  "FilesAdded": 0,
+  "Rows": [
+    {
+      "relative": "source/ui/MapMenu.as",
+      "local": "/mnt/data/user/agent-state/the-traveler/native-route-proof-20261007/map-route-ui-v6/MapMenu.as",
+      "source": "C:/WitcherMod/verification/native-map-slice-v1/source/traveler-map-route-package-v5/MapMenu.as",
+      "old": "9aded0d46f977ad11bedc3194eb6bfaa19f81f888a4b9de9c188a448a8607420",
+      "new": "f89f456652af7f1f7c5664326c7f18de2dd482e6352cbbd1c779cc13c9703050"
+    },
+    {
+      "relative": "source/ui/panel_worldmap.swf",
+      "local": "/mnt/data/user/agent-state/the-traveler/native-route-proof-20261007/map-route-ui-v6/panel_worldmap.swf",
+      "source": "C:/WitcherMod/verification/native-map-slice-v1/source/traveler-map-route-package-v5/panel_worldmap.swf",
+      "old": "3bf4c44f8cebfe2f704cad1d441e3c34163d85ce9066e399299bb695b2f7117b",
+      "new": "b6009574fab29f0c169fc50d0e037db23c2d8aafe28310b6708ab703c73f18d9"
+    },
+    {
+      "relative": "workspace/gameplay/gui_new/swf/worldmap/panel_worldmap.redswf",
+      "local": "/mnt/data/user/agent-state/the-traveler/native-route-proof-20261007/map-route-ui-v6/panel_worldmap.redswf",
+      "source": "C:/WitcherMod/verification/native-map-slice-v1/source/traveler-map-route-package-v5/panel_worldmap.redswf",
+      "old": "c4a218548513ba00c00d55c3e6599eed50b8673cb879eaaf11f12af07364e3f3",
+      "new": "001231609222a6451ace6a381f25a4adc29b6fb27416de902cea83686c44b1fd"
+    }
+  ],
+  "ProtectedFilesCount": 10,
+  "ProtectedFilesUnchanged": true,
+  "EditorProcessAbsent": true,
+  "Backup": "C:/WitcherMod/verification/native-map-slice-v1/backups/map-route-package-v5-20261007T160818Z",
+  "GameLaunched": false,
+  "GUIControlled": false,
+  "NativeRenderingVerified": false,
+  "RemoteReadbacksVerified": 3
+}

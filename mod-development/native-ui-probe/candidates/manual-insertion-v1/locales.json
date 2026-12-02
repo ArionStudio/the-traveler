@@ -1,0 +1,155 @@
+{
+  "EN": {
+    "insertionOffer": "Suggest position",
+    "insertionPosition": "Insert at {0} of {1}",
+    "insertionAccept": "Confirm insertion",
+    "insertionCancel": "Cancel",
+    "insertionSameQuest": "Suggested after the same quest. Existing order is preserved.",
+    "insertionEnd": "Suggested at the end. Existing order is preserved.",
+    "insertionUnknown": "Prerequisites and journey cost are unknown."
+  },
+  "PL": {
+    "insertionOffer": "Zaproponuj pozycję",
+    "insertionPosition": "Wstaw na pozycji {0} z {1}",
+    "insertionAccept": "Potwierdź wstawienie",
+    "insertionCancel": "Anuluj",
+    "insertionSameQuest": "Propozycja po celach tego samego zadania. Dotychczasowa kolejność pozostaje.",
+    "insertionEnd": "Propozycja na końcu. Dotychczasowa kolejność pozostaje.",
+    "insertionUnknown": "Wymagania wstępne i koszt podróży są nieznane."
+  },
+  "DE": {
+    "insertionOffer": "Position vorschlagen",
+    "insertionPosition": "An Position {0} von {1} einfügen",
+    "insertionAccept": "Einfügen bestätigen",
+    "insertionCancel": "Abbrechen",
+    "insertionSameQuest": "Vorschlag nach derselben Quest. Die bisherige Reihenfolge bleibt erhalten.",
+    "insertionEnd": "Vorschlag am Ende. Die bisherige Reihenfolge bleibt erhalten.",
+    "insertionUnknown": "Voraussetzungen und Reiseaufwand sind unbekannt."
+  },
+  "FR": {
+    "insertionOffer": "Proposer une position",
+    "insertionPosition": "Insérer à la position {0} sur {1}",
+    "insertionAccept": "Confirmer l’insertion",
+    "insertionCancel": "Annuler",
+    "insertionSameQuest": "Proposition après la même quête. L’ordre existant est conservé.",
+    "insertionEnd": "Proposition à la fin. L’ordre existant est conservé.",
+    "insertionUnknown": "Les prérequis et le coût du trajet sont inconnus."
+  },
+  "IT": {
+    "insertionOffer": "Suggerisci posizione",
+    "insertionPosition": "Inserisci alla posizione {0} di {1}",
+    "insertionAccept": "Conferma inserimento",
+    "insertionCancel": "Annulla",
+    "insertionSameQuest": "Proposta dopo la stessa missione. L’ordine esistente viene mantenuto.",
+    "insertionEnd": "Proposta alla fine. L’ordine esistente viene mantenuto.",
+    "insertionUnknown": "Prerequisiti e costo del viaggio sono sconosciuti."
+  },
+  "CZ": {
+    "insertionOffer": "Navrhnout pozici",
+    "insertionPosition": "Vložit na pozici {0} z {1}",
+    "insertionAccept": "Potvrdit vložení",
+    "insertionCancel": "Zrušit",
+    "insertionSameQuest": "Návrh za stejný úkol. Dosavadní pořadí zůstane zachováno.",
+    "insertionEnd": "Návrh na konec. Dosavadní pořadí zůstane zachováno.",
+    "insertionUnknown": "Předpoklady a náklady cesty nejsou známé."
+  },
+  "ES": {
+    "insertionOffer": "Sugerir posición",
+    "insertionPosition": "Insertar en la posición {0} de {1}",
+    "insertionAccept": "Confirmar inserción",
+    "insertionCancel": "Cancelar",
+    "insertionSameQuest": "Propuesta después de la misma misión. Se conserva el orden existente.",
+    "insertionEnd": "Propuesta al final. Se conserva el orden existente.",
+    "insertionUnknown": "Se desconocen los requisitos previos y el coste del viaje."
+  },
+  "ESMX": {
+    "insertionOffer": "Sugerir posición",
+    "insertionPosition": "Insertar en la posición {0} de {1}",
+    "insertionAccept": "Confirmar inserción",
+    "insertionCancel": "Cancelar",
+    "insertionSameQuest": "Propuesta después de la misma misión. Se conserva el orden existente.",
+    "insertionEnd": "Propuesta al final. Se conserva el orden existente.",
+    "insertionUnknown": "Se desconocen los requisitos previos y el costo del viaje."
+  },
+  "BR": {
+    "insertionOffer": "Sugerir posição",
+    "insertionPosition": "Inserir na posição {0} de {1}",
+    "insertionAccept": "Confirmar inserção",
+    "insertionCancel": "Cancelar",
+    "insertionSameQuest": "Sugestão após a mesma missão. A ordem existente é preservada.",
+    "insertionEnd": "Sugestão no final. A ordem existente é preservada.",
+    "insertionUnknown": "Os pré-requisitos e o custo da viagem são desconhecidos."
+  },
+  "RU": {
+    "insertionOffer": "Предложить позицию",
+    "insertionPosition": "Вставить на позицию {0} из {1}",
+    "insertionAccept": "Подтвердить вставку",
+    "insertionCancel": "Отмена",
+    "insertionSameQuest": "Предложение после того же задания. Прежний порядок сохраняется.",
+    "insertionEnd": "Предложение в конце. Прежний порядок сохраняется.",
+    "insertionUnknown": "Предварительные условия и стоимость пути неизвестны."
+  },
+  "HU": {
+    "insertionOffer": "Hely javaslata",
+    "insertionPosition": "Beszúrás ide: {0}/{1}",
+    "insertionAccept": "Beszúrás megerősítése",
+    "insertionCancel": "Mégse",
+    "insertionSameQuest": "Javaslat ugyanazon küldetés után. A meglévő sorrend megmarad.",
+    "insertionEnd": "Javaslat a végére. A meglévő sorrend megmarad.",
+    "insertionUnknown": "Az előfeltételek és az út költsége ismeretlen."
+  },
+  "TR": {
+    "insertionOffer": "Konum öner",
+    "insertionPosition": "{1} içinde {0}. konuma ekle",
+    "insertionAccept": "Eklemeyi onayla",
+    "insertionCancel": "İptal",
+    "insertionSameQuest": "Aynı görevden sonra önerilir. Mevcut sıra korunur.",
+    "insertionEnd": "Sona eklenmesi önerilir. Mevcut sıra korunur.",
+    "insertionUnknown": "Ön koşullar ve yolculuk maliyeti bilinmiyor."
+  },
+  "JP": {
+    "insertionOffer": "挿入位置を提案",
+    "insertionPosition": "{1}項目中{0}番目に挿入",
+    "insertionAccept": "挿入を確定",
+    "insertionCancel": "キャンセル",
+    "insertionSameQuest": "同じクエストの後に提案。現在の順序は保持されます。",
+    "insertionEnd": "末尾に提案。現在の順序は保持されます。",
+    "insertionUnknown": "前提条件と移動コストは不明です。"
+  },
+  "KR": {
+    "insertionOffer": "위치 제안",
+    "insertionPosition": "전체 {1}개 중 {0}번째에 삽입",
+    "insertionAccept": "삽입 확인",
+    "insertionCancel": "취소",
+    "insertionSameQuest": "같은 퀘스트 뒤를 제안합니다. 기존 순서는 유지됩니다.",
+    "insertionEnd": "끝에 추가할 것을 제안합니다. 기존 순서는 유지됩니다.",
+    "insertionUnknown": "선행 조건과 이동 비용은 알 수 없습니다."
+  },
+  "ZH": {
+    "insertionOffer": "建議位置",
+    "insertionPosition": "插入第 {0} 項，共 {1} 項",
+    "insertionAccept": "確認插入",
+    "insertionCancel": "取消",
+    "insertionSameQuest": "建議放在同一任務之後。保留既有順序。",
+    "insertionEnd": "建議放在最後。保留既有順序。",
+    "insertionUnknown": "先決條件與旅程成本未知。"
+  },
+  "CN": {
+    "insertionOffer": "建议位置",
+    "insertionPosition": "插入第 {0} 项，共 {1} 项",
+    "insertionAccept": "确认插入",
+    "insertionCancel": "取消",
+    "insertionSameQuest": "建议放在同一任务之后。保留现有顺序。",
+    "insertionEnd": "建议放在最后。保留现有顺序。",
+    "insertionUnknown": "先决条件与旅程成本未知。"
+  },
+  "AR": {
+    "insertionOffer": "اقتراح موضع",
+    "insertionPosition": "إدراج في الموضع {0} من {1}",
+    "insertionAccept": "تأكيد الإدراج",
+    "insertionCancel": "إلغاء",
+    "insertionSameQuest": "اقتراح بعد المهمة نفسها. يبقى الترتيب الحالي محفوظًا.",
+    "insertionEnd": "اقتراح في النهاية. يبقى الترتيب الحالي محفوظًا.",
+    "insertionUnknown": "المتطلبات السابقة وتكلفة الرحلة غير معروفة."
+  }
+}

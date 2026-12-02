@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "archive": "/mnt/data/user/agent-state/the-traveler/combined66-choice-diagnostics-20261010-v1",
+  "archiveManifestSHA256": "965f219a3eab5c05515607c9154d9da8ef4928999ded64e969022edfa063ad6d",
+  "nativeManifestSHA256": "641900457c6a89bdc7eed1bd6ac7b4193f87c163d9399870075e5f267a9e91d6",
+  "nativeSourceCount": 66,
+  "databaseSHA256": "cbe51bf942838a2534c0d67061b39e4fcf0ca5e3b59c278dd6aadc64d5c2b1b8",
+  "operations": {
+    "worldmap": {
+      "operation": "import-traveler-combined66-worldmap-20261010-e6c96f0e529e4dbbac474cacc1c75578",
+      "source": "/mnt/data/user/agent-state/the-traveler/windows-resume-20261010/import66/worldmap/panel_worldmap.candidate.swf",
+      "sourceSHA256": "befd4cd3f95e0be0f61215c211e1234032f0a0ff2052f26a378a3cff6ef63d64",
+      "scriptSHA256": "90c48bcbb6023f93369dcfb189fefbfe6ae1fb64b7c6e1bc7ee666e28d5a7dca"
+    },
+    "ingamemenu": {
+      "operation": "import-traveler-combined66-ingamemenu-20261010-984046b6a32841718c7a541f4d4e6cf4",
+      "source": "/mnt/data/user/agent-state/the-traveler/windows-resume-20261010/import66/ingamemenu/panel_ingamemenu.candidate.swf",
+      "sourceSHA256": "84dced395b28fa30efbc279b1f780396dad8e592b6e4b40bd4d9428ec010b83e",
+      "scriptSHA256": "0acb520119ce1cade1fc83d08a746ceedfd4f049c3a19864b7b692e78daf6669"
+    }
+  },
+  "preparedOnLinuxOnly": true,
+  "WindowsOperationsPerformed": false
+}

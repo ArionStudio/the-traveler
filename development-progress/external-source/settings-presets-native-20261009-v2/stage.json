@@ -1,0 +1,276 @@
+{
+  "remote": "C:/WitcherMod/verification/checkpoint-settings-presets-20261009-6bd437e575a64d2bada73cd5a4c97ef5",
+  "files": [
+    {
+      "path": "C:/WitcherMod/verification/checkpoint-settings-presets-20261009-6bd437e575a64d2bada73cd5a4c97ef5/compile.ps1",
+      "sha256": "5ef0f3884be8a4b4f038fd95b42f289f057ce8e3a07e38ae8e0dc865f26ee909",
+      "phase": "readback_verified"
+    },
+    {
+      "path": "C:/WitcherMod/verification/checkpoint-settings-presets-20261009-6bd437e575a64d2bada73cd5a4c97ef5/run-tool.ps1",
+      "sha256": "1bf9956337d6622580fa6ee2cbd44d36d962718a21b6c43a9e98b288c11331c5",
+      "phase": "readback_verified"
+    },
+    {
+      "path": "C:/WitcherMod/verification/checkpoint-settings-presets-20261009-6bd437e575a64d2bada73cd5a4c97ef5/native-staged-source-hashes.json",
+      "sha256": "ff76d19cb6309d50de0197523612bdd6d3bd5ca38203e5bf4e8c2f1e703e5edd",
+      "phase": "readback_verified"
+    },
+    {
+      "path": "C:/WitcherMod/verification/checkpoint-settings-presets-20261009-6bd437e575a64d2bada73cd5a4c97ef5/source/planner_checkpoint_library.ws",
+      "sha256": "c67cf3bac27f39f8812e851615bfc5943a7a17719901efd1ac17afda42b54da9",
+      "phase": "readback_verified"
+    },
+    {
+      "path": "C:/WitcherMod/verification/checkpoint-settings-presets-20261009-6bd437e575a64d2bada73cd5a4c97ef5/source/planner_checkpoint_overview.ws",
+      "sha256": "fb0ec79050e345a492f3ad8a380c678a09849e77f0088c174ee231a50867dc69",
+      "phase": "readback_verified"
+    },
+    {
+      "path": "C:/WitcherMod/verification/checkpoint-settings-presets-20261009-6bd437e575a64d2bada73cd5a4c97ef5/source/planner_checkpoint_state.ws",
+      "sha256": "8ef7cecbeab472ed49eaea6a984635cc594047a832f5924afd7dfee4dff58fd0",
+      "phase": "readback_verified"
+    },
+    {
+      "path": "C:/WitcherMod/verification/checkpoint-settings-presets-20261009-6bd437e575a64d2bada73cd5a4c97ef5/source/planner_deferral_bridge.ws",
+      "sha256": "de904fe09f3b01be406749c1149c1cf4898f34d060411465f107085906dec052",
+      "phase": "readback_verified"
+    },
+    {
+      "path": "C:/WitcherMod/verification/checkpoint-settings-presets-20261009-6bd437e575a64d2bada73cd5a4c97ef5/source/planner_deferred_checkpoint.ws",
+      "sha256": "90939848ced68b16f8da349e1e228f23dc1193d4eb38d9d5084bb34b728a5912",
+      "phase": "readback_verified"
+    },
+    {
+      "path": "C:/WitcherMod/verification/checkpoint-settings-presets-20261009-6bd437e575a64d2bada73cd5a4c97ef5/source/planner_ground_background_step.ws",
+      "sha256": "2601064df051db6d02108e3f512946cc842e35d3cb4feb364b9bd73ee90cbcc8",
+      "phase": "readback_verified"
+    },
+    {
+      "path": "C:/WitcherMod/verification/checkpoint-settings-presets-20261009-6bd437e575a64d2bada73cd5a4c97ef5/source/planner_ground_guidance.ws",
+      "sha256": "05a67a1438fc13311f6c31c47efd561239925ff686f64eab7bc987a4da36e784",
+      "phase": "readback_verified"
+    },
+    {
+      "path": "C:/WitcherMod/verification/checkpoint-settings-presets-20261009-6bd437e575a64d2bada73cd5a4c97ef5/source/planner_ground_recompute.ws",
+      "sha256": "0813663e3a885d89e97d43828cd8aec3b5ff78de119ff2ba406f8d868e8d237b",
+      "phase": "readback_verified"
+    },
+    {
+      "path": "C:/WitcherMod/verification/checkpoint-settings-presets-20261009-6bd437e575a64d2bada73cd5a4c97ef5/source/planner_ground_route_bridge.ws",
+      "sha256": "cb8595f00c4b376af779f022cfb77a73fcf81f95d70fc78a851712419a60d00d",
+      "phase": "readback_verified"
+    },
+    {
+      "path": "C:/WitcherMod/verification/checkpoint-settings-presets-20261009-6bd437e575a64d2bada73cd5a4c97ef5/source/planner_ground_search.ws",
+      "sha256": "8dcdc66e29049f283309fd1ea1320c4f957ee1d207e7a2cedd958c7cd21aecc0",
+      "phase": "readback_verified"
+    },
+    {
+      "path": "C:/WitcherMod/verification/checkpoint-settings-presets-20261009-6bd437e575a64d2bada73cd5a4c97ef5/source/planner_ground_selected_origin.ws",
+      "sha256": "4d47b317bb792d4ae73c8815130b79da80ea4bcd87764690c63f16b4ff85161b",
+      "phase": "readback_verified"
+    },
+    {
+      "path": "C:/WitcherMod/verification/checkpoint-settings-presets-20261009-6bd437e575a64d2bada73cd5a4c97ef5/source/planner_ground_successor.ws",
+      "sha256": "096ecd623390abd3b15d0788c70c6d1eb5f608ddea4259daa6d219e7b98a1765",
+      "phase": "readback_verified"
+    },
+    {
+      "path": "C:/WitcherMod/verification/checkpoint-settings-presets-20261009-6bd437e575a64d2bada73cd5a4c97ef5/source/planner_ground_successor_search.ws",
+      "sha256": "b5c127e74b19149e4a24a61c3d5907d0ede5dfa0d7f8e3081614aac0f64faadb",
+      "phase": "readback_verified"
+    },
+    {
+      "path": "C:/WitcherMod/verification/checkpoint-settings-presets-20261009-6bd437e575a64d2bada73cd5a4c97ef5/source/planner_journal_browser_owner.ws",
+      "sha256": "14f859b37ab0c084782713b73f8bf0e801647772fcee05500d7d2ee70acc94bb",
+      "phase": "readback_verified"
+    },
+    {
+      "path": "C:/WitcherMod/verification/checkpoint-settings-presets-20261009-6bd437e575a64d2bada73cd5a4c97ef5/source/planner_journal_catalogue.ws",
+      "sha256": "53b23bf3449f9d055bf27a981298735ca58bbd06896fb15500d44b7b6bf40f0f",
+      "phase": "readback_verified"
+    },
+    {
+      "path": "C:/WitcherMod/verification/checkpoint-settings-presets-20261009-6bd437e575a64d2bada73cd5a4c97ef5/source/planner_management.ws",
+      "sha256": "d2dffe7c896c754a1f30c0afb4b3b2437c0fb66d26f95c4c2a4ddfa490a956fd",
+      "phase": "readback_verified"
+    },
+    {
+      "path": "C:/WitcherMod/verification/checkpoint-settings-presets-20261009-6bd437e575a64d2bada73cd5a4c97ef5/source/planner_manual_selection.ws",
+      "sha256": "e2687a8291cd75b89ee5910b4935e464a1238710aad20bb2f2018133d2053c06",
+      "phase": "readback_verified"
+    },
+    {
+      "path": "C:/WitcherMod/verification/checkpoint-settings-presets-20261009-6bd437e575a64d2bada73cd5a4c97ef5/source/planner_manual_selection_bridge.ws",
+      "sha256": "0871ac2216ea5874ac8c2e7db0d4745906f93a9a7f6a71c84fa2573be9156e5b",
+      "phase": "readback_verified"
+    },
+    {
+      "path": "C:/WitcherMod/verification/checkpoint-settings-presets-20261009-6bd437e575a64d2bada73cd5a4c97ef5/source/planner_map_focus.ws",
+      "sha256": "6c7760dbbec1647e45574fb066ce8ee4884a7420f603fd119ce528f4c00914ab",
+      "phase": "readback_verified"
+    },
+    {
+      "path": "C:/WitcherMod/verification/checkpoint-settings-presets-20261009-6bd437e575a64d2bada73cd5a4c97ef5/source/planner_minimap_guidance.ws",
+      "sha256": "0a9a60cb4f421c06ad0ae5a366d8b4fd88eb74bc52a707556fa6ed6335b48528",
+      "phase": "readback_verified"
+    },
+    {
+      "path": "C:/WitcherMod/verification/checkpoint-settings-presets-20261009-6bd437e575a64d2bada73cd5a4c97ef5/source/planner_native_tab.ws",
+      "sha256": "b7fbbb555183f00e40d824fe9de87f3f0bcebdb1d2aa1f68207f5b4f2beff953",
+      "phase": "readback_verified"
+    },
+    {
+      "path": "C:/WitcherMod/verification/checkpoint-settings-presets-20261009-6bd437e575a64d2bada73cd5a4c97ef5/source/planner_objective_details.ws",
+      "sha256": "3dc8bfa6b43ccab9cacd4b0451ddfa1c536d22e5d5599bc72c82aa62821ef8c5",
+      "phase": "readback_verified"
+    },
+    {
+      "path": "C:/WitcherMod/verification/checkpoint-settings-presets-20261009-6bd437e575a64d2bada73cd5a4c97ef5/source/planner_objective_endpoint_bridge.ws",
+      "sha256": "bf0e836c6cbaa7b31b3bae7feb36a77360c94368aef39654b5e5f9c4bc3ff338",
+      "phase": "readback_verified"
+    },
+    {
+      "path": "C:/WitcherMod/verification/checkpoint-settings-presets-20261009-6bd437e575a64d2bada73cd5a4c97ef5/source/planner_objective_endpoints.ws",
+      "sha256": "e50688a6740cdeea05273139bdb775b26920f1706640b095549754ec2ae93b96",
+      "phase": "readback_verified"
+    },
+    {
+      "path": "C:/WitcherMod/verification/checkpoint-settings-presets-20261009-6bd437e575a64d2bada73cd5a4c97ef5/source/planner_objective_follow.ws",
+      "sha256": "67c41f6f98fc4fc4a74f9bdacb6da76004d1d7d8d6ab9788425742fafac12d66",
+      "phase": "readback_verified"
+    },
+    {
+      "path": "C:/WitcherMod/verification/checkpoint-settings-presets-20261009-6bd437e575a64d2bada73cd5a4c97ef5/source/planner_route_policy.ws",
+      "sha256": "6ee38a741777279b3c9ee95b63842846d4b30ea25d177322562442eb0b72de63",
+      "phase": "readback_verified"
+    },
+    {
+      "path": "C:/WitcherMod/verification/checkpoint-settings-presets-20261009-6bd437e575a64d2bada73cd5a4c97ef5/source/planner_run_preferences_bridge.ws",
+      "sha256": "6816046e4f51b79a25e8df08d176887e6f27806fd609fa515b37aa966f3dcc13",
+      "phase": "readback_verified"
+    },
+    {
+      "path": "C:/WitcherMod/verification/checkpoint-settings-presets-20261009-6bd437e575a64d2bada73cd5a4c97ef5/source/planner_settings_presets.ws",
+      "sha256": "66df953b9a4b53cf96f8902b90827cba4c3cca607bbcc5c843666ad36e580d2e",
+      "phase": "readback_verified"
+    },
+    {
+      "path": "C:/WitcherMod/verification/checkpoint-settings-presets-20261009-6bd437e575a64d2bada73cd5a4c97ef5/source/planner_shared_preferences.ws",
+      "sha256": "001d84dbde2e95874b0bbf7f87dead91b8fef2858bef43b8f7125326028acce5",
+      "phase": "readback_verified"
+    },
+    {
+      "path": "C:/WitcherMod/verification/checkpoint-settings-presets-20261009-6bd437e575a64d2bada73cd5a4c97ef5/source/planner_streamed_ground_search.ws",
+      "sha256": "b1961b36c79aa2918f0ca8ce285394e146a0a2eb960d41227d217dad850ad474",
+      "phase": "readback_verified"
+    },
+    {
+      "path": "C:/WitcherMod/verification/checkpoint-settings-presets-20261009-6bd437e575a64d2bada73cd5a4c97ef5/source/planner_text_scope.ws",
+      "sha256": "fb692bb6718b04958cfd07217b9d59b75edae141a314604e275c40872bad18dc",
+      "phase": "readback_verified"
+    },
+    {
+      "path": "C:/WitcherMod/verification/checkpoint-settings-presets-20261009-6bd437e575a64d2bada73cd5a4c97ef5/source/planner_world_route_product.ws",
+      "sha256": "00da339add8a3546060326e6913443723f692ae9ba08df6122dc7ac18a847d48",
+      "phase": "readback_verified"
+    },
+    {
+      "path": "C:/WitcherMod/verification/checkpoint-settings-presets-20261009-6bd437e575a64d2bada73cd5a4c97ef5/source/planner_world_route_trail.ws",
+      "sha256": "7c1a028922e39a19ac07db54c8b68736e4e32aa668cdd60c22ca80ffcf9e1039",
+      "phase": "readback_verified"
+    },
+    {
+      "path": "C:/WitcherMod/verification/checkpoint-settings-presets-20261009-6bd437e575a64d2bada73cd5a4c97ef5/source/traveler_authored_path.ws",
+      "sha256": "71e5c4820d22d70462ccb305af86b6da46fab6ea0da22878bd67c3b5b8529bab",
+      "phase": "readback_verified"
+    },
+    {
+      "path": "C:/WitcherMod/verification/checkpoint-settings-presets-20261009-6bd437e575a64d2bada73cd5a4c97ef5/source/traveler_checkpoint_probe.ws",
+      "sha256": "56ffbf5d48956bde9049a8135640c8878e3a5afe093c2160e7fff4860dd7e62f",
+      "phase": "readback_verified"
+    },
+    {
+      "path": "C:/WitcherMod/verification/checkpoint-settings-presets-20261009-6bd437e575a64d2bada73cd5a4c97ef5/source/traveler_ground_surface.ws",
+      "sha256": "461ae8bc85be44543b0ee7e22e8e13c23487b46336c1ef1bb0a9c8dcdadf74ce",
+      "phase": "readback_verified"
+    },
+    {
+      "path": "C:/WitcherMod/verification/checkpoint-settings-presets-20261009-6bd437e575a64d2bada73cd5a4c97ef5/source/traveler_input_state.ws",
+      "sha256": "7e28880d1d324cbe70f007856973549c2a18b2d14c27fd7e325862b8bcca1797",
+      "phase": "readback_verified"
+    },
+    {
+      "path": "C:/WitcherMod/verification/checkpoint-settings-presets-20261009-6bd437e575a64d2bada73cd5a4c97ef5/source/traveler_isolated_persistence.ws",
+      "sha256": "d495fe3f8f967e8cbcfcddc45740f470d00fb05ee5335b0b35a7ed9ae2caa016",
+      "phase": "readback_verified"
+    },
+    {
+      "path": "C:/WitcherMod/verification/checkpoint-settings-presets-20261009-6bd437e575a64d2bada73cd5a4c97ef5/source/traveler_journal_catalogue_probe.ws",
+      "sha256": "4c8abcc3012d2e52edd4c253bd241beb981a077e9a7ee10158acd98bbb83537c",
+      "phase": "readback_verified"
+    },
+    {
+      "path": "C:/WitcherMod/verification/checkpoint-settings-presets-20261009-6bd437e575a64d2bada73cd5a4c97ef5/source/traveler_local_route.ws",
+      "sha256": "eed6a02f90f4007981dc85043e663ddf607059040cfafb1e8ff3761142c4f2f6",
+      "phase": "readback_verified"
+    },
+    {
+      "path": "C:/WitcherMod/verification/checkpoint-settings-presets-20261009-6bd437e575a64d2bada73cd5a4c97ef5/source/traveler_manual_selection_probe.ws",
+      "sha256": "cac1b8cd1c55d4e702ee4fd5014454030d47dbb1a252a2d172538fcaa72060de",
+      "phase": "readback_verified"
+    },
+    {
+      "path": "C:/WitcherMod/verification/checkpoint-settings-presets-20261009-6bd437e575a64d2bada73cd5a4c97ef5/source/traveler_map_route_bridge.ws",
+      "sha256": "4267ac3511f1f24aa7e15682fd1b3cdb6f8feb6f952ec616d5c1b54b19921512",
+      "phase": "readback_verified"
+    },
+    {
+      "path": "C:/WitcherMod/verification/checkpoint-settings-presets-20261009-6bd437e575a64d2bada73cd5a4c97ef5/source/traveler_map_route_corridor_library.ws",
+      "sha256": "de960065ffee6a07efa7d4f303971764067e9e345fa9209ef3c48d53badda7e4",
+      "phase": "readback_verified"
+    },
+    {
+      "path": "C:/WitcherMod/verification/checkpoint-settings-presets-20261009-6bd437e575a64d2bada73cd5a4c97ef5/source/traveler_map_route_library.ws",
+      "sha256": "b807c037dee8fc7b8385207619fc6236bf946bbe83834328a8fa4c0fa02d260d",
+      "phase": "readback_verified"
+    },
+    {
+      "path": "C:/WitcherMod/verification/checkpoint-settings-presets-20261009-6bd437e575a64d2bada73cd5a4c97ef5/source/traveler_objective_endpoints_probe.ws",
+      "sha256": "03c4432636e2a99600686c5c8a0e863e8b1d39d7533ece49a87461b6e44ac078",
+      "phase": "readback_verified"
+    },
+    {
+      "path": "C:/WitcherMod/verification/checkpoint-settings-presets-20261009-6bd437e575a64d2bada73cd5a4c97ef5/source/traveler_objective_follow_probe.ws",
+      "sha256": "b32347f575f776b317154ae4c4ac0fc09892aed59fe99a411c297cfd0376b52f",
+      "phase": "readback_verified"
+    },
+    {
+      "path": "C:/WitcherMod/verification/checkpoint-settings-presets-20261009-6bd437e575a64d2bada73cd5a4c97ef5/source/traveler_route_policy_probe.ws",
+      "sha256": "166d67d0927fd1add82b93800c016586ffa26d2c58730f6e30408d64c41657c3",
+      "phase": "readback_verified"
+    },
+    {
+      "path": "C:/WitcherMod/verification/checkpoint-settings-presets-20261009-6bd437e575a64d2bada73cd5a4c97ef5/source/traveler_selected_endpoint_probe.ws",
+      "sha256": "e28349ed7fccbcd2d02344838ebea8b3bcb0b6f34e896743ec1e19202912f3be",
+      "phase": "readback_verified"
+    },
+    {
+      "path": "C:/WitcherMod/verification/checkpoint-settings-presets-20261009-6bd437e575a64d2bada73cd5a4c97ef5/source/traveler_test_map_lifecycle.ws",
+      "sha256": "94ba7bec77b8a9d86122cb55f9da7498402d798c5cca4137f007b0635d0fec8f",
+      "phase": "readback_verified"
+    },
+    {
+      "path": "C:/WitcherMod/verification/checkpoint-settings-presets-20261009-6bd437e575a64d2bada73cd5a4c97ef5/source/traveler_test_session.ws",
+      "sha256": "3d1961b984474cc160da89467cfce501e07e04fcc8c7fbec0386aaa669336a43",
+      "phase": "readback_verified"
+    },
+    {
+      "path": "C:/WitcherMod/verification/checkpoint-settings-presets-20261009-6bd437e575a64d2bada73cd5a4c97ef5/source/traveler_world_trail_trial.ws",
+      "sha256": "97bf5f89c9291f7f1176325e64eb239bbd9baa2bfff671dea84f4cce50e7598d",
+      "phase": "readback_verified"
+    }
+  ],
+  "compileSubmitted": true
+}

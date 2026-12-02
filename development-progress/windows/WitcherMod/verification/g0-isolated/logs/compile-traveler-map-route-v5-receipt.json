@@ -1,0 +1,11 @@
+{
+    "Name":  "compile-traveler-map-route-v5",
+    "ProcessId":  27088,
+    "Executable":  "C:\\WitcherMod\\verification\\g0-isolated\\toolkit\\bin\\x64_RedKit\\wcc_lite.exe",
+    "Arguments":  "compilescripts C:\\WitcherMod\\verification\\g0-isolated\\depot\\scripts -patch=C:\\WitcherMod\\verification\\native-map-slice-v1\\source\\traveler-map-route-v5 -out=C:\\WitcherMod\\verification\\native-map-slice-v1\\outputs\\traveler-map-route-v5\\ -agreetoterms -noninteractivecrash -uncookDir C:\\WitcherMod\\verification\\g0-isolated\\depot\\ -workspaceDir C:\\WitcherMod\\verification\\native-map-slice-v1\\workspace\\",
+    "StartedUtc":  "2026-10-07T16:20:44.5319398Z",
+    "EndedUtc":  "2026-10-07T16:21:03.4801442Z",
+    "Status":  "exited",
+    "ExitCode":  0,
+    "GameLaunchRequested":  false
+}

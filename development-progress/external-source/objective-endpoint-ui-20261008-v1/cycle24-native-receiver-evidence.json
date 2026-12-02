@@ -1,0 +1,111 @@
+{
+  "schemaVersion": 1,
+  "createdAtUtc": "2026-10-08T10:42:11.402816+00:00",
+  "scope": "Verification clone cycle24, two explicitly selected native objectives only.",
+  "observer": "Root drove native session; child independently checked immutable local receipt chain/source hashes.",
+  "nativePublisherCompile": {
+    "exitCode": 0,
+    "receipt": {
+      "path": "/mnt/data/user/agent-state/the-traveler/checkpoint-integration-20261008-v8/compile-checkpoint-integration-v8-receipt.json",
+      "sha256": "8d93b5876047b69c4850239b274cb0b195649f080459f0af1722b9d38275bd6a"
+    },
+    "sourceManifest": {
+      "path": "/mnt/data/user/agent-state/the-traveler/checkpoint-integration-20261008-v8/compile-source-hashes.json",
+      "sha256": "4f7a6a44bddfd8018edd8493eff2bcfc9db4471a6f10f44cbf774e50d1450f25"
+    },
+    "blob": {
+      "path": "/mnt/data/user/agent-state/the-traveler/checkpoint-integration-20261008-v8/blob.rsblob",
+      "sha256": "b19c6501671826c7398c127eeba332207c28639b0931d784cf82f115b597e6a7"
+    },
+    "stderrBytes": 0,
+    "scriptErrorLines": 0,
+    "assertionLines": 145
+  },
+  "nativeImport": {
+    "exitCode": 0,
+    "sourceSWFSHA256": "8c95df4fafb7b3379cf38de67f7436a55c7fd3c099abb655c17cc26c08a96896",
+    "receipt": {
+      "path": "/mnt/data/user/agent-state/the-traveler/completion-20261008/native-ui-v3/native-import-evidence.json",
+      "sha256": "581384930e2c2434960c7adc24a48308a0e6b59dd747a5745527fd01185d9922"
+    },
+    "abcReadback": {
+      "path": "/mnt/data/user/agent-state/the-traveler/completion-20261008/native-ui-v3/abc-readback.txt",
+      "sha256": "bbc9b6b6356f5156f4e52005733e6d5cbd2ae0df8b2ba190b19e729b4ba63e22"
+    },
+    "importedStructuralGate": {
+      "path": "/mnt/data/user/agent-state/the-traveler/completion-20261008/native-ui-v3/imported-gate.json",
+      "sha256": "4002bfbd604cfe66f161f8dcaca047a6adae174956bf1078609f85c1ba8ed361"
+    },
+    "redswfSHA256": "13c7b80511d502bb8bf39d76184308907af95dac6114009607abf4f117d96a33"
+  },
+  "cloneDeployment": {
+    "path": "/mnt/data/user/agent-state/the-traveler/completion-20261008/deploy-v3/receipt.json",
+    "sha256": "93503e5d72026d590c4d32cd507b7f206e773586c2aa2ca8830afaa918dfbf21"
+  },
+  "trials": [
+    {
+      "request": 2413,
+      "kind": "no_pin",
+      "count": 0,
+      "nativeSuccess": true,
+      "ownedASReceiverAccepted": true,
+      "receiptChain": [
+        "queued",
+        "dispatch",
+        "native request",
+        "published",
+        "received",
+        "accepted"
+      ],
+      "evidence": {
+        "path": "/mnt/data/user/agent-state/the-traveler/completion-20261008/cycle24/selected-endpoint-no-pin.log",
+        "sha256": "38bd5fa3f0e708b298896aa52c8e3eb68fb42a4f531d753466cda28db02f2b4f"
+      }
+    },
+    {
+      "request": 2414,
+      "kind": "native_markers",
+      "count": 1,
+      "nativeSuccess": true,
+      "ownedASReceiverAccepted": true,
+      "receiptChain": [
+        "queued",
+        "dispatch",
+        "native request",
+        "published",
+        "received",
+        "accepted"
+      ],
+      "evidence": {
+        "path": "/mnt/data/user/agent-state/the-traveler/completion-20261008/cycle24/selected-endpoint-point.log",
+        "sha256": "c70a345efcde2e4c4261c90f51ec3afc1e3ab89db5895dd757aa62cf561fcb47"
+      }
+    }
+  ],
+  "knownStartHelpRootVisualObservation": "Root reported existing localized help readable before Begin with console overlay; compact live prose remains below it. No independent screenshot fit claim by this child.",
+  "finish": {
+    "receipt": {
+      "path": "/mnt/data/user/agent-state/the-traveler/completion-20261008/cycle24/finish-result.json",
+      "sha256": "f1e9b9e6357b086c9eb44022216cec51a1a111fd2570ee63ea6559cc81818961"
+    },
+    "state": "closed",
+    "cleanCloseVerified": true,
+    "smokeVerified": false
+  },
+  "saveIntegrity": {
+    "evidence": {
+      "path": "/mnt/data/user/agent-state/the-traveler/windows-resume-20261008/after-completion-cycle24-save-integrity.json",
+      "sha256": "ff68e78a67705ad08ac972c07909ea46800fbf9d6f804b04e7cb68375902e6db"
+    },
+    "baselineFiles": 71,
+    "preservedSteamExtras": 9,
+    "allExpectedUnchanged": true,
+    "differences": 0,
+    "unexpectedExtras": 0
+  },
+  "groundVerified": false,
+  "canNavigate": false,
+  "crossWorldOrGlobalGeometryVerified": false,
+  "movingPinFreshnessVerified": false,
+  "noNativeWarningClaim": true
+}

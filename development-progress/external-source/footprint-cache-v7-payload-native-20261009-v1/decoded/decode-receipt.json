@@ -1,0 +1,110 @@
+{
+  "schemaVersion": 1,
+  "kind": "footprint_cache_resident_bound_decode",
+  "nativeReceiptSHA256": "46125869d90484498c308a309881493ed825a930e2733efd4460e48302e36521",
+  "rows": [
+    {
+      "side": "left",
+      "depotName": "environment\\textures_tileable\\decals\\human\\human_footprint_shoe_left_mud.xbm",
+      "cacheKey": "569c9fec",
+      "sourceCache": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3\\content\\content0\\texture.cache",
+      "tableSHA256": "768867262da894f7aa70256f6f64729e896809258f2374aaac390ac4c02e1aaa",
+      "tableRowSHA256": "0914b5dc140ed4b4fa2ab9c09ce84eae81fd86a3923aa61e42d86d7aa165e568",
+      "originalCookedSHA256": "076216c080207732f8cdfe3e1d62bc9f1e66eed01ab0b9665601684f08ad283f",
+      "residentTailMatched": true,
+      "residentTailSHA256": "241028a08c9164477a7921d1db91ff3145ae1de201c3c4a71d36a4fbb9a56e06",
+      "fullBC1Bytes": 43704,
+      "fullBC1SHA256": "2ba04bee67d69592bca1e6626b567735d55c9fb479583c2ec2c4c06de48abb35",
+      "packets": [
+        {
+          "path": "payloads/cache0-left-mip3.bin",
+          "sha256": "edfd853f260c052eb6f21bb65ad173da2939bf2cb40d09365d028ba7bbc4d7ef",
+          "decodedBytes": 32768,
+          "decodedSHA256": "6040766327ec9f24a9b64dd3c682212cf0c83bbc66b04d7686fd60e3f3ca6c58"
+        },
+        {
+          "path": "payloads/cache0-left-mip2.bin",
+          "sha256": "6dd4705536e4fb3f30315e659659772be2eef6737a6f86b692241a948ff370e2",
+          "decodedBytes": 8192,
+          "decodedSHA256": "03b31f47ac5497b857b07a81a484fd23fe3e8477492537d18324e10d78606f59"
+        },
+        {
+          "path": "payloads/cache0-left-mip1.bin",
+          "sha256": "59d1b72f63176945486dd1f44f471f4ed179ebcdc331a17f3019fe34f54afcd0",
+          "decodedBytes": 2048,
+          "decodedSHA256": "218f7f524b49ec49b5bd8f0d82b2221ba675022668237d5bf05fbb4d8d1eaae6"
+        },
+        {
+          "path": "payloads/cache0-left-mip0.bin",
+          "sha256": "6c2d898f87e74c0db2a6e91d8c4281921e14647dae36e131f312e727f8fefb60",
+          "decodedBytes": 696,
+          "decodedSHA256": "241028a08c9164477a7921d1db91ff3145ae1de201c3c4a71d36a4fbb9a56e06"
+        }
+      ]
+    },
+    {
+      "side": "right",
+      "depotName": "environment\\textures_tileable\\decals\\human\\human_footprint_shoe_right_mud.xbm",
+      "cacheKey": "4838523b",
+      "sourceCache": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3\\content\\content0\\texture.cache",
+      "tableSHA256": "768867262da894f7aa70256f6f64729e896809258f2374aaac390ac4c02e1aaa",
+      "tableRowSHA256": "3f8d25327d0eaa0fbd0dc8b3a2f59820a3a698e32a9974798f47f8b503a9df6c",
+      "originalCookedSHA256": "0d9417893a6bd63e475a108aee599d127bae5abae43505078e490bca76200e29",
+      "residentTailMatched": true,
+      "residentTailSHA256": "b00d6d378c5a5ab8119600f3bbe3d61f505595b2d4ecaf4b965a1162a82a9a97",
+      "fullBC1Bytes": 43704,
+      "fullBC1SHA256": "2027de88a4278ee73372c43860ae87c1f8690903dd98fc5bdd442f60f3f33b30",
+      "packets": [
+        {
+          "path": "payloads/cache0-right-mip3.bin",
+          "sha256": "00e8f1ebf874f025c1204e9182797d8af7a7c551c23f2d3b14d7848062b93f86",
+          "decodedBytes": 32768,
+          "decodedSHA256": "bdeefad0dcd78df4ae5a100d32b6e8bb729ea7d24c54fe041cbc8c0e30780e48"
+        },
+        {
+          "path": "payloads/cache0-right-mip2.bin",
+          "sha256": "7c13cb9944fbaa164dcf8e63db45a913083eee67649db67317429fb1c5d39539",
+          "decodedBytes": 8192,
+          "decodedSHA256": "3e375a118ac234c0566f7133484ddfee3e0e4349070bd964e1a47acc79425433"
+        },
+        {
+          "path": "payloads/cache0-right-mip1.bin",
+          "sha256": "e1a5fef57bbe99daf460a8d97deff2d7e233c3d5997145aab92cd3e48163647f",
+          "decodedBytes": 2048,
+          "decodedSHA256": "7904c55f695993cb8f7c234fe963678c541e1ff645b853bb1ce49260b79b8143"
+        },
+        {
+          "path": "payloads/cache0-right-mip0.bin",
+          "sha256": "5c548bc9d096239a4ca0c1dd5b20f04b3e47ac88d7dc6eb1dedc2331f36666d9",
+          "decodedBytes": 696,
+          "decodedSHA256": "b00d6d378c5a5ab8119600f3bbe3d61f505595b2d4ecaf4b965a1162a82a9a97"
+        }
+      ]
+    }
+  ],
+  "selectedCachePayloadsInflated": true,
+  "originalResidentTailMatched": true,
+  "originalUpperMipAuthorshipVerified": false,
+  "footerChecksumVerified": false,
+  "nativeTextureParserVerified": false,
+  "nativeCookVerified": false,
+  "nativeRenderVerified": false,
+  "outputs": {
+    "left.bc1": {
+      "bytes": 43704,
+      "sha256": "2ba04bee67d69592bca1e6626b567735d55c9fb479583c2ec2c4c06de48abb35"
+    },
+    "left.dds": {
+      "bytes": 43832,
+      "sha256": "a77d21e8e46236492a5627674bb82b54b06b121b42aeb08da80e4c340d59507e"
+    },
+    "right.bc1": {
+      "bytes": 43704,
+      "sha256": "2027de88a4278ee73372c43860ae87c1f8690903dd98fc5bdd442f60f3f33b30"
+    },
+    "right.dds": {
+      "bytes": 43832,
+      "sha256": "4275145b4b40b436bf6b7ddebbce62d30719d4f1b1cd649ad56a356226f7bf27"
+    }
+  }
+}

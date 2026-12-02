@@ -1,0 +1,170 @@
+{
+  "kind": "ingamemenu",
+  "purpose": "isolated_diagnostic_runtime_probe_only",
+  "redswfSHA256": "a5e2e5bef37b1a25a679f42ffc0b894588a048f94a193129fd6f236403034ec6",
+  "redswfBytes": 34429673,
+  "gfxSHA256": "19aa01062449e7acbe7e99dd9679b7430b7c00d6e0344083786b92facbf9a2f6",
+  "gfxBytes": 359089,
+  "sourceSWFSHA256": "84dced395b28fa30efbc279b1f780396dad8e592b6e4b40bd4d9428ec010b83e",
+  "exactReviewedSourceEmbedded": true,
+  "allOrderedABCsExact": true,
+  "abcCount": 1,
+  "cr2wVersion": 164,
+  "crcBoundsAndCompleteConsumptionPassed": true,
+  "embeddedTextureCount": 24,
+  "texturePayloadsAndNonlinkagePropertiesExactPrior": true,
+  "resourceNonlinkagePropertiesExactPrior": true,
+  "priorNativeSHA256": "347a03f62622ffd3d4fbe242a24d527f44157f2797fe8b09eb161904bcc751ec",
+  "priorReceipt": "/tmp/witcher-audit/insertion61-library-readability-official-import-v2/ingamemenu/import-traveler-insertion61-ingamemenu-20261009-35d9671a6c4247f9b28a0466f3e691f7-receipt.json",
+  "textureReferencesComplete": true,
+  "externalImports": 0,
+  "externalBuffers": 0,
+  "resourceLinkage": "panel-ingamemenu{7c0fcf23}.gfx",
+  "textures": [
+    {
+      "name": "panel-ingamemenu{7c0fcf23}_i1.dds",
+      "payloadBytes": 1024108,
+      "payloadSHA256": "9d76d55bd8e7d3b94aa68fe59551debd573bb60056511f9dc42e4c843a23f814"
+    },
+    {
+      "name": "panel-ingamemenu{7c0fcf23}_i2.dds",
+      "payloadBytes": 1048604,
+      "payloadSHA256": "34fd4174214a11a77781e65235001bf258d1d9e9af50a21da70bbaf666e7bf02"
+    },
+    {
+      "name": "panel-ingamemenu{7c0fcf23}_i3.dds",
+      "payloadBytes": 1040412,
+      "payloadSHA256": "e542673b0ad0a67a71578107c01c52213dcdb1924c786bae917e824cf9cf8854"
+    },
+    {
+      "name": "panel-ingamemenu{7c0fcf23}_i7.dds",
+      "payloadBytes": 979932,
+      "payloadSHA256": "2399aff14564402730c729f577b46f87e8b2b2cefff0213a5d8b20cb238d7b26"
+    },
+    {
+      "name": "panel-ingamemenu{7c0fcf23}_i4c.dds",
+      "payloadBytes": 1164124,
+      "payloadSHA256": "086cd6ec448ec545ba55dd45516d07492f613d997a613ef2b2a2240488ceeeba"
+    },
+    {
+      "name": "panel-ingamemenu{7c0fcf23}_i67.dds",
+      "payloadBytes": 23900,
+      "payloadSHA256": "f4b684f7a6b50355835d22c3a71f3cb126cc1beb2fa921ae79950a72969372db"
+    },
+    {
+      "name": "panel-ingamemenu{7c0fcf23}_i97.dds",
+      "payloadBytes": 847196,
+      "payloadSHA256": "05fcd44aa2022282b0aeaab19786c22b991e2337f040632a15125de13fb6040a"
+    },
+    {
+      "name": "panel-ingamemenu{7c0fcf23}_ife.dds",
+      "payloadBytes": 1948,
+      "payloadSHA256": "3f08bef3cf7bc7ee1bc802e1f6ddf5fd304f9ed724c2fe67bb7ef7ea5487fb60"
+    },
+    {
+      "name": "panel-ingamemenu{7c0fcf23}_i12a.dds",
+      "payloadBytes": 1028124,
+      "payloadSHA256": "c97008b6e7eae3108b6110e34b9ece5a8545821f32c375c7e8985c2c22a9e0e6"
+    },
+    {
+      "name": "panel-ingamemenu{7c0fcf23}_i12c.dds",
+      "payloadBytes": 1028124,
+      "payloadSHA256": "87481d2acfd9611ba0a71d8041788b9a017304499c2e1e16ae17a541fdc6a324"
+    },
+    {
+      "name": "panel-ingamemenu{7c0fcf23}_i130.dds",
+      "payloadBytes": 1028124,
+      "payloadSHA256": "2cecd6f4d2a057719180eee42d67d65ebeecf12dd22bd90d828cb3f788ee301f"
+    },
+    {
+      "name": "panel-ingamemenu{7c0fcf23}_i134.dds",
+      "payloadBytes": 1028124,
+      "payloadSHA256": "959eac0e438b544b00eda7f11dc4185131739c2163ea2326aa1af375d26e7011"
+    },
+    {
+      "name": "panel-ingamemenu{7c0fcf23}_i136.dds",
+      "payloadBytes": 1028124,
+      "payloadSHA256": "0f6e8d48cad1027a46c0a35b186e4f7a9da5d2e0a046074fad1ba033af31be4c"
+    },
+    {
+      "name": "panel-ingamemenu{7c0fcf23}_i193.dds",
+      "payloadBytes": 8294428,
+      "payloadSHA256": "d45fecd979f51d2176985d9d4c3a40e8ff71d44cd80edc90877219bb1e039c39"
+    },
+    {
+      "name": "panel-ingamemenu{7c0fcf23}_i1a2.dds",
+      "payloadBytes": 710108,
+      "payloadSHA256": "ea2cd4927444b36012b4e95280f9b160d7ee2047fd74644aee972b513ab1e39c"
+    },
+    {
+      "name": "panel-ingamemenu{7c0fcf23}_i1fb.dds",
+      "payloadBytes": 815388,
+      "payloadSHA256": "1d0e0424988c4929b9ae6a28bcbf63ac2dfbf358b0cd7744034709a7d9141149"
+    },
+    {
+      "name": "panel-ingamemenu{7c0fcf23}_i264.dds",
+      "payloadBytes": 2073628,
+      "payloadSHA256": "2c177d0d0e5b2c7f55ce5c464dc6516f934a4e42474fa8c668ab79c921899ad5"
+    },
+    {
+      "name": "panel-ingamemenu{7c0fcf23}_i271.dds",
+      "payloadBytes": 2073628,
+      "payloadSHA256": "4b5fb3f874f19d3a82b921c0ac33d58fac269a450c91925a0d3da027dea9e6a4"
+    },
+    {
+      "name": "panel-ingamemenu{7c0fcf23}_i2b6.dds",
+      "payloadBytes": 432028,
+      "payloadSHA256": "d7f5c7643468d3ae9108d10403a5d5092a19b4f1257acc9a9c173b9c77eda769"
+    },
+    {
+      "name": "panel-ingamemenu{7c0fcf23}_i2bb.dds",
+      "payloadBytes": 1032220,
+      "payloadSHA256": "3c2494e46a74034d76b8ad8ab10de7b53a28ac3583e86cd01f7f25b5db133179"
+    },
+    {
+      "name": "panel-ingamemenu{7c0fcf23}_i2bf.dds",
+      "payloadBytes": 1028124,
+      "payloadSHA256": "5d846b3bb8b2b6b7842b2ff2fc5898677199ff4d4437482ae53472f8fbe34346"
+    },
+    {
+      "name": "panel-ingamemenu{7c0fcf23}_i327.dds",
+      "payloadBytes": 965980,
+      "payloadSHA256": "603340d2425635a61def540f7ca3be4c80f31806c6c99b85d41d1f7979ce9566"
+    },
+    {
+      "name": "panel-ingamemenu{7c0fcf23}_i325.dds",
+      "payloadBytes": 880428,
+      "payloadSHA256": "cd3dc1f93c6aa646ad505a6cc2be15622397fe481f195d5b0c4142eae23da30e"
+    },
+    {
+      "name": "panel-ingamemenu{7c0fcf23}_i324.dds",
+      "payloadBytes": 434844,
+      "payloadSHA256": "93543cac455baf84c3e4241124f0ea0363bdf5df4553bdec7c9bec21103064c4"
+    }
+  ],
+  "opaqueGFXSuffix": {
+    "currentBytes": 2622,
+    "priorBytes": 1381,
+    "currentSHA256": "afbae4cbe739acdef524b177cd3cae891006cfc9c96c8b2dabf6fd6f2eaa2f84",
+    "priorSHA256": "93db7a4b41aa6da97e378dae181313860ac6b7345bde554be12f6d62bd8266d8",
+    "semanticallyVerified": false
+  },
+  "threeCRCMutantsRejected": true,
+  "failedImportReceipt": "/mnt/data/user/agent-state/the-traveler/windows-resume-20261010/import66-deterministic/ingamemenu/import-traveler-combined66-deterministic-ingamemenu-20261010-81453f72701d4922b2dab7cab660e758-receipt.json",
+  "failedImportReceiptSHA256": "9641c8d310b267d4104b60303ce41c9cd5f303b3ac0c3ef58775176521d38b87",
+  "failedImportStatus": "timeout-owned-process-stopped",
+  "failedImportExitCode": -1,
+  "successfulOfficialImport": false,
+  "productionEligible": false,
+  "nativeRuntimeVerified": false,
+  "diagnosticProbeStructurallySupported": true,
+  "windowsCalls": false,
+  "readerSHA256": "04b634d55ef0d60a83625aa14ef46620f243c0464ff52def30cdc655d1d8b1bc",
+  "versionAdapter": "Only existing version allowlist extends through164; all CRC/table/body rules retained.",
+  "limitations": [
+    "Failed process receipt stays failed; no promotion to successful import.",
+    "Loader and rendering behavior remain unverified.",
+    "GFx bytes beyond declared movie length remain opaque; this convention also exists in the prior successful resource.",
+    "This report authorizes no filesystem installation by itself."
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "scope": "Text editing retains Planner destination before any native-tab wrapper mutation",
+  "observedSession": "2d865bcdf06c4c178e6d3710f09021b2",
+  "failureEvidence": [
+    "text-edit-failure-tail.log",
+    "lifecycle/dccff569ad034a458df89815be28063d.png"
+  ],
+  "reproduction": "Open checkpoint run-name field and type Run fng native 19. Field disappears, Meditation tab becomes selected, map remains. Slower abc followed by n also tested separately.",
+  "change": "Early current-child text-scope refusal inside planner_native_tab OnRequestMenu before serial/active/publication changes; existing inner native guard retained.",
+  "checks": {
+    "annotationOrders": 2,
+    "destinationsPerOrder": 3,
+    "originalFailingWrapperRejected": true,
+    "nativeScopeCases": 12,
+    "textEditorCases": 18,
+    "wccExitCode": 0,
+    "installedFilesVerified": 1
+  },
+  "nativeRuntimeVerified": true,
+  "saveLoadVerified": false,
+  "libraryColdDurabilityVerified": false,
+  "originalProjectModified": false,
+  "deploymentReceipt": "deployment/receipt.json",
+  "activeSession": "3f48043aee324f73bfe53dd870484e1f",
+  "nativeRuntimeVerificationScope": "Single-line checkpoint run, branch and title editing, cancellation, first-press reopen and explicit metadata Apply only; excludes multiline note and save/load durability.",
+  "runtimeResults": {
+    "session": "3f48043aee324f73bfe53dd870484e1f",
+    "processId": 28996,
+    "singleLineReservedLettersStayedInPlanner": true,
+    "cancelPreservedPriorDraft": true,
+    "firstPressReopen": true,
+    "runBranchTitleAccepted": true,
+    "explicitMetadataApplyObserved": true,
+    "orderedTwoStopListObserved": true,
+    "multilineNoteVerified": false,
+    "preferenceApplied": false,
+    "deferralTested": false,
+    "gameSaveLoadTested": false,
+    "normalCloseVerified": true,
+    "closeFailure": "Local lifecycle refused input after 10:00 Warsaw authorization cutoff. Test remained open and paused at cutoff.",
+    "nativeLog": "../completion-20261008/cold-session-3f48043aee324f73bfe53dd870484e1f/native-edit-log-tail.txt",
+    "candidateNoteFix": "../checkpoint-text-editor-hold-20261009-v1/report.json",
+    "desktopRenewal": "../completion-20261008/cold-session-3f48043aee324f73bfe53dd870484e1f/lifecycle/desktop-renewals/e2c3fb323409410da52d70930ba75c4c.json",
+    "normalCloseAfterRenewal": true
+  }
+}

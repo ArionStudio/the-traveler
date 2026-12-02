@@ -1,0 +1,32 @@
+{
+  "schemaVersion": 1,
+  "sourceToken": "native-storage-controls-v1",
+  "packageManifestSHA256": "fa3a641da5ab33b8de8987a66799bb0ab825b212f369aebb6f2a1e5d615f0900",
+  "sourceReviewApproved": true,
+  "reviewer": "preview_context",
+  "pythonTests": 9,
+  "actualLoweredCodecWriterProbeCases": 14,
+  "meaningfulMutants": 6,
+  "matchedAMD64CharacterInputs": 70,
+  "nativeCodeEmulationBoundariesStubbed": [
+    "VM integer reader",
+    "string allocation",
+    "strlen",
+    "memcpy",
+    "string move",
+    "destructor"
+  ],
+  "nativeWindowsExecuted": false,
+  "officialCompileVerified": false,
+  "nativeControlDeliveryVerified": false,
+  "nativeUTF8RoundtripVerified": false,
+  "diskDurabilityVerified": false,
+  "active60SourceChanged": false,
+  "storageVersion": "v2",
+  "unsupportedControlsRejected": true,
+  "nulNativeSupportVerified": false,
+  "logicalSourceHashes": {
+    "planner_checkpoint_library.ws": "fb2dae2132c19a6e02d35c6a23ded10c0b4851c5af97dbd50887838fd087c56d",
+    "traveler_registry_status.ws": "e4f557195bf768b3b433e430d4f37ebe23d8b57bad69a08e9bc6f6f55893d08c"
+  }
+}

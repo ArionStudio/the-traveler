@@ -1,0 +1,703 @@
+{
+    "schemaVersion":  1,
+    "kind":  "world_route_archive_index_trial",
+    "operationId":  "15e67b0e08c14de79ad459f150d54cb3",
+    "createdUtc":  "2026-10-09T14:06:26.1230726Z",
+    "gameContent":  "C:/Program Files (x86)/Steam/steamapps/common/The Witcher 3/content",
+    "directories":  181,
+    "files":  1610,
+    "bundles":  31,
+    "tableBytes":  111224176,
+    "rows":  [
+                 {
+                     "archive":  "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3\\content\\content0\\bundles\\blob.bundle",
+                     "headerSHA256":  "4fbccf56e5c9cb4cb5fb2141dc6b8a05f4d566e6d265012d860b436a283eb443",
+                     "tableSHA256":  "6faba211bdfcad00fb8b653e41aba427d6deb8098b2ca60cbd525670329a674d",
+                     "archiveBytes":  808065136,
+                     "lastWriteUtcTicks":  639270689747975974,
+                     "entryCount":  33103,
+                     "tableBytes":  10063312,
+                     "archiveSizeLow":  808065136,
+                     "headerWord12":  0,
+                     "layout":  "POTATO70_v5_304_observed",
+                     "wholeArchiveHashVerified":  false,
+                     "payloadRead":  false,
+                     "matches":  [
+
+                                 ]
+                 },
+                 {
+                     "archive":  "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3\\content\\content0\\bundles\\bob.bundle",
+                     "headerSHA256":  "0783ab667ee51fd3d6b28b91d2088ba527927004e94c0951c96adada1f35212e",
+                     "tableSHA256":  "6d3652f2e962258d905cd7cfbd4ebe9f8d3b4e3b3173f0be8c6674c552ff0d42",
+                     "archiveBytes":  536802176,
+                     "lastWriteUtcTicks":  639270689747975974,
+                     "entryCount":  38465,
+                     "tableBytes":  11693360,
+                     "archiveSizeLow":  536802176,
+                     "headerWord12":  0,
+                     "layout":  "POTATO70_v5_304_observed",
+                     "wholeArchiveHashVerified":  false,
+                     "payloadRead":  false,
+                     "matches":  [
+                                     {
+                                         "depotPath":  "environment/textures_tileable/decals/human/human_footprint_shoe_left_mud.xbm",
+                                         "offset":  185524416,
+                                         "compressedBytes":  1354,
+                                         "bytes":  1354,
+                                         "compression":  0,
+                                         "crc32":  2799371284,
+                                         "entryIndex":  21173,
+                                         "payloadOffsetVerified":  true
+                                     },
+                                     {
+                                         "depotPath":  "environment/textures_tileable/decals/human/human_footprint_shoe_right_mud.xbm",
+                                         "offset":  185525776,
+                                         "compressedBytes":  1354,
+                                         "bytes":  1354,
+                                         "compression":  0,
+                                         "crc32":  2999674528,
+                                         "entryIndex":  21174,
+                                         "payloadOffsetVerified":  true
+                                     }
+                                 ]
+                 },
+                 {
+                     "archive":  "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3\\content\\content0\\bundles\\buffers.bundle",
+                     "headerSHA256":  "aab9b38ad2d606562feb14f4984dc28dce6330baf32fdc87b341e40a3de72092",
+                     "tableSHA256":  "9ed9843abe8a5e5606b94f1be7577ca52e9487f8430198b18fd2b964389df202",
+                     "archiveBytes":  7640468800,
+                     "lastWriteUtcTicks":  639270689747975974,
+                     "entryCount":  113012,
+                     "tableBytes":  34355648,
+                     "archiveSizeLow":  3345501504,
+                     "headerWord12":  1,
+                     "layout":  "POTATO70_v5_304_observed",
+                     "wholeArchiveHashVerified":  false,
+                     "payloadRead":  false,
+                     "matches":  [
+
+                                 ]
+                 },
+                 {
+                     "archive":  "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3\\content\\content0\\bundles\\bumpers.bundle",
+                     "headerSHA256":  "4e1e0a38bc98b7bd21d5d2ef6c8a466a639f95980654e46ba021fecf88aca2f2",
+                     "tableSHA256":  "47961dbace0c597a08c8d0c3e150dd56e331eac5c38b836d8134edbdbdcdea6a",
+                     "archiveBytes":  1557921792,
+                     "lastWriteUtcTicks":  639270689747975974,
+                     "entryCount":  27,
+                     "tableBytes":  8208,
+                     "archiveSizeLow":  1557921792,
+                     "headerWord12":  0,
+                     "layout":  "POTATO70_v5_304_observed",
+                     "wholeArchiveHashVerified":  false,
+                     "payloadRead":  false,
+                     "matches":  [
+
+                                 ]
+                 },
+                 {
+                     "archive":  "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3\\content\\content0\\bundles\\dlc0.bundle",
+                     "headerSHA256":  "3a0974f873649763c5f8b5654ec419346b4a71629343255019d8b3efbc3bc3fe",
+                     "tableSHA256":  "41a9ed952ede0a9b511f17080f7b3f4acf1e1d006de498e12f480a2306786de2",
+                     "archiveBytes":  34810976,
+                     "lastWriteUtcTicks":  639270689747975974,
+                     "entryCount":  5848,
+                     "tableBytes":  1777792,
+                     "archiveSizeLow":  34810976,
+                     "headerWord12":  0,
+                     "layout":  "POTATO70_v5_304_observed",
+                     "wholeArchiveHashVerified":  false,
+                     "payloadRead":  false,
+                     "matches":  [
+                                     {
+                                         "depotPath":  "environment/textures_tileable/decals/human/human_footprint_shoe_left_mud.xbm",
+                                         "offset":  24934576,
+                                         "compressedBytes":  1354,
+                                         "bytes":  1354,
+                                         "compression":  0,
+                                         "crc32":  2799371284,
+                                         "entryIndex":  4536,
+                                         "payloadOffsetVerified":  true
+                                     },
+                                     {
+                                         "depotPath":  "environment/textures_tileable/decals/human/human_footprint_shoe_right_mud.xbm",
+                                         "offset":  24935936,
+                                         "compressedBytes":  1354,
+                                         "bytes":  1354,
+                                         "compression":  0,
+                                         "crc32":  2999674528,
+                                         "entryIndex":  4537,
+                                         "payloadOffsetVerified":  true
+                                     }
+                                 ]
+                 },
+                 {
+                     "archive":  "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3\\content\\content0\\bundles\\ep1.bundle",
+                     "headerSHA256":  "f7c537850bea0a3a86503ccfaf2327c33aee656dcf72ebab48e1046e5e34bd4c",
+                     "tableSHA256":  "3b9ffb740e9f8e93579c4a26a50832c189413e84839514afd6ab7f9ea8c6bf26",
+                     "archiveBytes":  261457200,
+                     "lastWriteUtcTicks":  639270689747985974,
+                     "entryCount":  19123,
+                     "tableBytes":  5813392,
+                     "archiveSizeLow":  261457200,
+                     "headerWord12":  0,
+                     "layout":  "POTATO70_v5_304_observed",
+                     "wholeArchiveHashVerified":  false,
+                     "payloadRead":  false,
+                     "matches":  [
+                                     {
+                                         "depotPath":  "environment/textures_tileable/decals/human/human_footprint_shoe_left_mud.xbm",
+                                         "offset":  85716288,
+                                         "compressedBytes":  1354,
+                                         "bytes":  1354,
+                                         "compression":  0,
+                                         "crc32":  2799371284,
+                                         "entryIndex":  11988,
+                                         "payloadOffsetVerified":  true
+                                     },
+                                     {
+                                         "depotPath":  "environment/textures_tileable/decals/human/human_footprint_shoe_right_mud.xbm",
+                                         "offset":  85717648,
+                                         "compressedBytes":  1354,
+                                         "bytes":  1354,
+                                         "compression":  0,
+                                         "crc32":  2999674528,
+                                         "entryIndex":  11989,
+                                         "payloadOffsetVerified":  true
+                                     }
+                                 ]
+                 },
+                 {
+                     "archive":  "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3\\content\\content0\\bundles\\movies.bundle",
+                     "headerSHA256":  "7a973b91aa312a78b1ccd2c30cc9d5a61db34af5b39559b11c325c51915d1bc6",
+                     "tableSHA256":  "4a29745635b325a5d2ab125db757e107db82be29a0cdc84f6688580144eb2202",
+                     "archiveBytes":  7680309920,
+                     "lastWriteUtcTicks":  639267875022339698,
+                     "entryCount":  1236,
+                     "tableBytes":  375744,
+                     "archiveSizeLow":  3385342624,
+                     "headerWord12":  1,
+                     "layout":  "POTATO70_v5_304_observed",
+                     "wholeArchiveHashVerified":  false,
+                     "payloadRead":  false,
+                     "matches":  [
+
+                                 ]
+                 },
+                 {
+                     "archive":  "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3\\content\\content0\\bundles\\r4gui.bundle",
+                     "headerSHA256":  "8628a124b3803f0ccf7519b78ea51616086ec1802978dad8c6688df40d54e746",
+                     "tableSHA256":  "45443c5d21b54755bdaf8897975448372c1b4b5600e1b7945c1361dee260e969",
+                     "archiveBytes":  77460016,
+                     "lastWriteUtcTicks":  639270689747985974,
+                     "entryCount":  89,
+                     "tableBytes":  27056,
+                     "archiveSizeLow":  77460016,
+                     "headerWord12":  0,
+                     "layout":  "POTATO70_v5_304_observed",
+                     "wholeArchiveHashVerified":  false,
+                     "payloadRead":  false,
+                     "matches":  [
+
+                                 ]
+                 },
+                 {
+                     "archive":  "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3\\content\\content0\\bundles\\r4items.bundle",
+                     "headerSHA256":  "41ee0159a8cf698ac3102ab0b973a20cbedf74ff66a9a30486737d1749067053",
+                     "tableSHA256":  "de4407dd19e744d5637afd9ed38df4f31837178f2cd265cdc3700dac73013fff",
+                     "archiveBytes":  26614240,
+                     "lastWriteUtcTicks":  639270689747985974,
+                     "entryCount":  7071,
+                     "tableBytes":  2149584,
+                     "archiveSizeLow":  26614240,
+                     "headerWord12":  0,
+                     "layout":  "POTATO70_v5_304_observed",
+                     "wholeArchiveHashVerified":  false,
+                     "payloadRead":  false,
+                     "matches":  [
+
+                                 ]
+                 },
+                 {
+                     "archive":  "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3\\content\\content0\\bundles\\startup.bundle",
+                     "headerSHA256":  "156fdeb0df1450d50d3c52b18a660f0a31eb9e98b871c523f4297e8a744d9680",
+                     "tableSHA256":  "c17548e68ece22af9ffc48f8068403c974173a30f53519bd5fc72374075c575b",
+                     "archiveBytes":  104316577,
+                     "lastWriteUtcTicks":  639270689747985974,
+                     "entryCount":  5906,
+                     "tableBytes":  1795424,
+                     "archiveSizeLow":  104316577,
+                     "headerWord12":  0,
+                     "layout":  "POTATO70_v5_304_observed",
+                     "wholeArchiveHashVerified":  false,
+                     "payloadRead":  false,
+                     "matches":  [
+
+                                 ]
+                 },
+                 {
+                     "archive":  "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3\\content\\content0\\bundles\\world_bob_runtime.bundle",
+                     "headerSHA256":  "8fe7a73a13cde7a0530ed0532a1db51426d2581e2edbc9080217f8f0fd2b93f8",
+                     "tableSHA256":  "a72cf11e36f1a7fb531197e181ecdd0bc1e7a3f80bd96ab3c72eac0df0b4272b",
+                     "archiveBytes":  356884000,
+                     "lastWriteUtcTicks":  639267875022349781,
+                     "entryCount":  8068,
+                     "tableBytes":  2452672,
+                     "archiveSizeLow":  356884000,
+                     "headerWord12":  0,
+                     "layout":  "POTATO70_v5_304_observed",
+                     "wholeArchiveHashVerified":  false,
+                     "payloadRead":  false,
+                     "matches":  [
+
+                                 ]
+                 },
+                 {
+                     "archive":  "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3\\content\\content0\\bundles\\world_bob_startup.bundle",
+                     "headerSHA256":  "50fee58fd011d6ee89955b034308ec0873c58825b7d969943695e777036ddd67",
+                     "tableSHA256":  "6520ae8a199ef72d0944dd98607b218d81a0a2663cdbf6cebe21793ef5dc3c8e",
+                     "archiveBytes":  160121305,
+                     "lastWriteUtcTicks":  639270689747985974,
+                     "entryCount":  25592,
+                     "tableBytes":  7779968,
+                     "archiveSizeLow":  160121305,
+                     "headerWord12":  0,
+                     "layout":  "POTATO70_v5_304_observed",
+                     "wholeArchiveHashVerified":  false,
+                     "payloadRead":  false,
+                     "matches":  [
+                                     {
+                                         "depotPath":  "environment/textures_tileable/decals/human/human_footprint_shoe_left_mud.xbm",
+                                         "offset":  85925947,
+                                         "compressedBytes":  1354,
+                                         "bytes":  1354,
+                                         "compression":  0,
+                                         "crc32":  2799371284,
+                                         "entryIndex":  11187,
+                                         "payloadOffsetVerified":  true
+                                     },
+                                     {
+                                         "depotPath":  "environment/textures_tileable/decals/human/human_footprint_shoe_right_mud.xbm",
+                                         "offset":  85927301,
+                                         "compressedBytes":  1354,
+                                         "bytes":  1354,
+                                         "compression":  0,
+                                         "crc32":  2999674528,
+                                         "entryIndex":  11188,
+                                         "payloadOffsetVerified":  true
+                                     }
+                                 ]
+                 },
+                 {
+                     "archive":  "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3\\content\\content0\\bundles\\world_island_of_mist_runtime.bundle",
+                     "headerSHA256":  "f3de1cc4a09ad5057948df5935726c3b137edaa24daf3f82718e921f6a5b7602",
+                     "tableSHA256":  "161746eb337442b1268a3b98e6e151ea83324e322954e7bfbad02e8dafb086b8",
+                     "archiveBytes":  16854336,
+                     "lastWriteUtcTicks":  639267875022359776,
+                     "entryCount":  275,
+                     "tableBytes":  83600,
+                     "archiveSizeLow":  16854336,
+                     "headerWord12":  0,
+                     "layout":  "POTATO70_v5_304_observed",
+                     "wholeArchiveHashVerified":  false,
+                     "payloadRead":  false,
+                     "matches":  [
+
+                                 ]
+                 },
+                 {
+                     "archive":  "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3\\content\\content0\\bundles\\world_island_of_mist_startup.bundle",
+                     "headerSHA256":  "776bdcc138bb7ea8ffdbe918416f0bb08d64e2f3a0ddb514827d91cf0f317359",
+                     "tableSHA256":  "f2c3518f1bc82e9d6a53dc0943d97cf27cd855c002005364bdaa300be5673a5d",
+                     "archiveBytes":  14697801,
+                     "lastWriteUtcTicks":  639270689747985974,
+                     "entryCount":  2307,
+                     "tableBytes":  701328,
+                     "archiveSizeLow":  14697801,
+                     "headerWord12":  0,
+                     "layout":  "POTATO70_v5_304_observed",
+                     "wholeArchiveHashVerified":  false,
+                     "payloadRead":  false,
+                     "matches":  [
+
+                                 ]
+                 },
+                 {
+                     "archive":  "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3\\content\\content0\\bundles\\world_kaer_morhen_runtime.bundle",
+                     "headerSHA256":  "4dc0c70db6d579e7ca2332d11837bd52f40d99b4c38bd7b16d76d4a78bc5c414",
+                     "tableSHA256":  "a975ea0d2c079749c2a6b402c341c88245ff1202c66e73885b73268e17d4b56b",
+                     "archiveBytes":  232913552,
+                     "lastWriteUtcTicks":  639267875022359776,
+                     "entryCount":  2158,
+                     "tableBytes":  656032,
+                     "archiveSizeLow":  232913552,
+                     "headerWord12":  0,
+                     "layout":  "POTATO70_v5_304_observed",
+                     "wholeArchiveHashVerified":  false,
+                     "payloadRead":  false,
+                     "matches":  [
+
+                                 ]
+                 },
+                 {
+                     "archive":  "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3\\content\\content0\\bundles\\world_kaer_morhen_startup.bundle",
+                     "headerSHA256":  "47219691a8c7ccd09f5333c76f972ce573dfb7ed637221e9d07c3566c144952c",
+                     "tableSHA256":  "141fee4085736230e1d9ed289ccaec4d04194b92c32536efa3399e893b7fe37c",
+                     "archiveBytes":  25305424,
+                     "lastWriteUtcTicks":  639270689747985974,
+                     "entryCount":  6130,
+                     "tableBytes":  1863520,
+                     "archiveSizeLow":  25305424,
+                     "headerWord12":  0,
+                     "layout":  "POTATO70_v5_304_observed",
+                     "wholeArchiveHashVerified":  false,
+                     "payloadRead":  false,
+                     "matches":  [
+                                     {
+                                         "depotPath":  "environment/textures_tileable/decals/human/human_footprint_shoe_left_mud.xbm",
+                                         "offset":  15848320,
+                                         "compressedBytes":  1354,
+                                         "bytes":  1354,
+                                         "compression":  0,
+                                         "crc32":  2799371284,
+                                         "entryIndex":  2784,
+                                         "payloadOffsetVerified":  true
+                                     },
+                                     {
+                                         "depotPath":  "environment/textures_tileable/decals/human/human_footprint_shoe_right_mud.xbm",
+                                         "offset":  15849674,
+                                         "compressedBytes":  1354,
+                                         "bytes":  1354,
+                                         "compression":  0,
+                                         "crc32":  2999674528,
+                                         "entryIndex":  2785,
+                                         "payloadOffsetVerified":  true
+                                     }
+                                 ]
+                 },
+                 {
+                     "archive":  "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3\\content\\content0\\bundles\\world_novigrad_runtime.bundle",
+                     "headerSHA256":  "ad89de2a53f8fb9907a3b13eee1ee632fc2ad8108e29012561d6b27186ead7f7",
+                     "tableSHA256":  "dc4a6d15933a3bedafacb46b3321d095ec1e2cfcc8a3d2e4f656b44745476c8c",
+                     "archiveBytes":  616304208,
+                     "lastWriteUtcTicks":  639267875022369775,
+                     "entryCount":  12399,
+                     "tableBytes":  3769296,
+                     "archiveSizeLow":  616304208,
+                     "headerWord12":  0,
+                     "layout":  "POTATO70_v5_304_observed",
+                     "wholeArchiveHashVerified":  false,
+                     "payloadRead":  false,
+                     "matches":  [
+
+                                 ]
+                 },
+                 {
+                     "archive":  "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3\\content\\content0\\bundles\\world_novigrad_startup.bundle",
+                     "headerSHA256":  "0c6a1b6d92b905e84d5af89d21076cecc773f5d7472ee6ef81a6fb1139f0c917",
+                     "tableSHA256":  "3b490fa80799385e08caa4e00e51b1aa36c18a1f84397a6790336c445be73337",
+                     "archiveBytes":  155644621,
+                     "lastWriteUtcTicks":  639270689747985974,
+                     "entryCount":  33933,
+                     "tableBytes":  10315632,
+                     "archiveSizeLow":  155644621,
+                     "headerWord12":  0,
+                     "layout":  "POTATO70_v5_304_observed",
+                     "wholeArchiveHashVerified":  false,
+                     "payloadRead":  false,
+                     "matches":  [
+                                     {
+                                         "depotPath":  "environment/textures_tileable/decals/human/human_footprint_shoe_left_mud.xbm",
+                                         "offset":  61333479,
+                                         "compressedBytes":  1354,
+                                         "bytes":  1354,
+                                         "compression":  0,
+                                         "crc32":  2799371284,
+                                         "entryIndex":  9887,
+                                         "payloadOffsetVerified":  true
+                                     },
+                                     {
+                                         "depotPath":  "environment/textures_tileable/decals/human/human_footprint_shoe_right_mud.xbm",
+                                         "offset":  61334833,
+                                         "compressedBytes":  1354,
+                                         "bytes":  1354,
+                                         "compression":  0,
+                                         "crc32":  2999674528,
+                                         "entryIndex":  9888,
+                                         "payloadOffsetVerified":  true
+                                     }
+                                 ]
+                 },
+                 {
+                     "archive":  "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3\\content\\content0\\bundles\\world_prolog_village_runtime.bundle",
+                     "headerSHA256":  "60695e51927a68eeedaec3be4088e2ff59f0d986c5e7313928bc7c6c1e2fe50c",
+                     "tableSHA256":  "86a5f8ad704a1474a70c28f189fd32d7d684a24afb5d17f50fc0773a188a41ca",
+                     "archiveBytes":  59851680,
+                     "lastWriteUtcTicks":  639267875022379776,
+                     "entryCount":  1853,
+                     "tableBytes":  563312,
+                     "archiveSizeLow":  59851680,
+                     "headerWord12":  0,
+                     "layout":  "POTATO70_v5_304_observed",
+                     "wholeArchiveHashVerified":  false,
+                     "payloadRead":  false,
+                     "matches":  [
+
+                                 ]
+                 },
+                 {
+                     "archive":  "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3\\content\\content0\\bundles\\world_prolog_village_startup.bundle",
+                     "headerSHA256":  "b761e3f608f4cc931d0e28586baa5804c2d68f585e2718710227dc20506d746f",
+                     "tableSHA256":  "5a7eea1d803a1a183e68105a44a6766255f4994380f027da35fa31d4ce7dc481",
+                     "archiveBytes":  32813402,
+                     "lastWriteUtcTicks":  639270689747995971,
+                     "entryCount":  7164,
+                     "tableBytes":  2177856,
+                     "archiveSizeLow":  32813402,
+                     "headerWord12":  0,
+                     "layout":  "POTATO70_v5_304_observed",
+                     "wholeArchiveHashVerified":  false,
+                     "payloadRead":  false,
+                     "matches":  [
+                                     {
+                                         "depotPath":  "environment/textures_tileable/decals/human/human_footprint_shoe_left_mud.xbm",
+                                         "offset":  20615802,
+                                         "compressedBytes":  1354,
+                                         "bytes":  1354,
+                                         "compression":  0,
+                                         "crc32":  2799371284,
+                                         "entryIndex":  3186,
+                                         "payloadOffsetVerified":  true
+                                     },
+                                     {
+                                         "depotPath":  "environment/textures_tileable/decals/human/human_footprint_shoe_right_mud.xbm",
+                                         "offset":  20617156,
+                                         "compressedBytes":  1354,
+                                         "bytes":  1354,
+                                         "compression":  0,
+                                         "crc32":  2999674528,
+                                         "entryIndex":  3187,
+                                         "payloadOffsetVerified":  true
+                                     }
+                                 ]
+                 },
+                 {
+                     "archive":  "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3\\content\\content0\\bundles\\world_prolog_village_winter_runtime.bundle",
+                     "headerSHA256":  "d4930d7da476696e48cd09956d468d120d1c7c0173b13681b8aa5d1715547b81",
+                     "tableSHA256":  "8f0e0e044dd9801237cb23bfc0d97508a4bb9bed9f18fbc36c60bb71c0621769",
+                     "archiveBytes":  45957360,
+                     "lastWriteUtcTicks":  639267875022389782,
+                     "entryCount":  1815,
+                     "tableBytes":  551760,
+                     "archiveSizeLow":  45957360,
+                     "headerWord12":  0,
+                     "layout":  "POTATO70_v5_304_observed",
+                     "wholeArchiveHashVerified":  false,
+                     "payloadRead":  false,
+                     "matches":  [
+
+                                 ]
+                 },
+                 {
+                     "archive":  "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3\\content\\content0\\bundles\\world_prolog_village_winter_startup.bundle",
+                     "headerSHA256":  "9ab92d6eea44f6569b24a96ee67dd7bae99527310e394b3afea338c62dc64995",
+                     "tableSHA256":  "47fce904475f484f24a64422f0a8dafbb4c57596a2c247c91b85f2862fbddaad",
+                     "archiveBytes":  26093457,
+                     "lastWriteUtcTicks":  639270689747995971,
+                     "entryCount":  4945,
+                     "tableBytes":  1503280,
+                     "archiveSizeLow":  26093457,
+                     "headerWord12":  0,
+                     "layout":  "POTATO70_v5_304_observed",
+                     "wholeArchiveHashVerified":  false,
+                     "payloadRead":  false,
+                     "matches":  [
+
+                                 ]
+                 },
+                 {
+                     "archive":  "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3\\content\\content0\\bundles\\world_skellige_runtime.bundle",
+                     "headerSHA256":  "c553d8abd3437ca4dc3d7f12253740bb6c15a160c589411cd20ea56f7019c766",
+                     "tableSHA256":  "40c735cbceceb7d205e4add9a7adff1936cbe9c3cdf573877cfcfa1964ba6285",
+                     "archiveBytes":  184628288,
+                     "lastWriteUtcTicks":  639267875022389782,
+                     "entryCount":  6639,
+                     "tableBytes":  2018256,
+                     "archiveSizeLow":  184628288,
+                     "headerWord12":  0,
+                     "layout":  "POTATO70_v5_304_observed",
+                     "wholeArchiveHashVerified":  false,
+                     "payloadRead":  false,
+                     "matches":  [
+
+                                 ]
+                 },
+                 {
+                     "archive":  "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3\\content\\content0\\bundles\\world_skellige_startup.bundle",
+                     "headerSHA256":  "e019650b25434ac05559108a4de599664817bb0d6f3d2fe30b822223a78b9cd7",
+                     "tableSHA256":  "8e387911518d012f53df090ae8806370dfbda7c98b883c13df3a2cab41e6a9a9",
+                     "archiveBytes":  90663867,
+                     "lastWriteUtcTicks":  639270689747995971,
+                     "entryCount":  19031,
+                     "tableBytes":  5785424,
+                     "archiveSizeLow":  90663867,
+                     "headerWord12":  0,
+                     "layout":  "POTATO70_v5_304_observed",
+                     "wholeArchiveHashVerified":  false,
+                     "payloadRead":  false,
+                     "matches":  [
+                                     {
+                                         "depotPath":  "environment/textures_tileable/decals/human/human_footprint_shoe_left_mud.xbm",
+                                         "offset":  40242778,
+                                         "compressedBytes":  1354,
+                                         "bytes":  1354,
+                                         "compression":  0,
+                                         "crc32":  2799371284,
+                                         "entryIndex":  6749,
+                                         "payloadOffsetVerified":  true
+                                     },
+                                     {
+                                         "depotPath":  "environment/textures_tileable/decals/human/human_footprint_shoe_right_mud.xbm",
+                                         "offset":  40244132,
+                                         "compressedBytes":  1354,
+                                         "bytes":  1354,
+                                         "compression":  0,
+                                         "crc32":  2999674528,
+                                         "entryIndex":  6750,
+                                         "payloadOffsetVerified":  true
+                                     }
+                                 ]
+                 },
+                 {
+                     "archive":  "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3\\content\\content0\\bundles\\world_the_spiral_runtime.bundle",
+                     "headerSHA256":  "0889766c753e45bd4ed945388a353deb6d48765d25a42625e36ca5aa57f962f2",
+                     "tableSHA256":  "056a9fb03d6ab1002bf38ed7720a64e26bc49ca823ab5b1fa2f89c07b9da6c3c",
+                     "archiveBytes":  286624944,
+                     "lastWriteUtcTicks":  639267875022402702,
+                     "entryCount":  1959,
+                     "tableBytes":  595536,
+                     "archiveSizeLow":  286624944,
+                     "headerWord12":  0,
+                     "layout":  "POTATO70_v5_304_observed",
+                     "wholeArchiveHashVerified":  false,
+                     "payloadRead":  false,
+                     "matches":  [
+
+                                 ]
+                 },
+                 {
+                     "archive":  "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3\\content\\content0\\bundles\\world_the_spiral_startup.bundle",
+                     "headerSHA256":  "24dba492dfcbd02e6ad95e79ce1abc734eca2be1682aa2821a1745c1448be886",
+                     "tableSHA256":  "b8bdaa389b994cb9292db06a7a8831ed3804e3d83e57d82e6147787b66327d90",
+                     "archiveBytes":  18044032,
+                     "lastWriteUtcTicks":  639270689747995971,
+                     "entryCount":  3075,
+                     "tableBytes":  934800,
+                     "archiveSizeLow":  18044032,
+                     "headerWord12":  0,
+                     "layout":  "POTATO70_v5_304_observed",
+                     "wholeArchiveHashVerified":  false,
+                     "payloadRead":  false,
+                     "matches":  [
+
+                                 ]
+                 },
+                 {
+                     "archive":  "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3\\content\\content0\\bundles\\world_world_runtime.bundle",
+                     "headerSHA256":  "f52c37be33685425800414d19b4506f7bfeababada355612b64a6c1bd21b4347",
+                     "tableSHA256":  "506139bc6476783e8bf863d40e0df9e42b4cec0dca0c0c29671cbcde22958c87",
+                     "archiveBytes":  3274128,
+                     "lastWriteUtcTicks":  639267875022402702,
+                     "entryCount":  230,
+                     "tableBytes":  69920,
+                     "archiveSizeLow":  3274128,
+                     "headerWord12":  0,
+                     "layout":  "POTATO70_v5_304_observed",
+                     "wholeArchiveHashVerified":  false,
+                     "payloadRead":  false,
+                     "matches":  [
+
+                                 ]
+                 },
+                 {
+                     "archive":  "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3\\content\\content0\\bundles\\world_world_startup.bundle",
+                     "headerSHA256":  "0b42dd79f460c0a72537b98aaaaed033fe7764b09d392746a43e9c9758e732cd",
+                     "tableSHA256":  "c66c91206314fd3da3e4641bd695e2c7d90a9fc01fbb594d4d68b8f9856555ce",
+                     "archiveBytes":  3777206,
+                     "lastWriteUtcTicks":  639270689747995971,
+                     "entryCount":  1657,
+                     "tableBytes":  503728,
+                     "archiveSizeLow":  3777206,
+                     "headerWord12":  0,
+                     "layout":  "POTATO70_v5_304_observed",
+                     "wholeArchiveHashVerified":  false,
+                     "payloadRead":  false,
+                     "matches":  [
+
+                                 ]
+                 },
+                 {
+                     "archive":  "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3\\content\\content0\\bundles\\world_wyzima_castle_runtime.bundle",
+                     "headerSHA256":  "b389510b7fcf5ab969aeb99fa477a7e98ea2f267915ea061a148db7ae44c2969",
+                     "tableSHA256":  "7b730ace2edb5122665b5b69bee6b9902230b5399d6f73a1140bb5f3ea044352",
+                     "archiveBytes":  7252336,
+                     "lastWriteUtcTicks":  639267875022402702,
+                     "entryCount":  264,
+                     "tableBytes":  80256,
+                     "archiveSizeLow":  7252336,
+                     "headerWord12":  0,
+                     "layout":  "POTATO70_v5_304_observed",
+                     "wholeArchiveHashVerified":  false,
+                     "payloadRead":  false,
+                     "matches":  [
+
+                                 ]
+                 },
+                 {
+                     "archive":  "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3\\content\\content0\\bundles\\world_wyzima_castle_startup.bundle",
+                     "headerSHA256":  "e47742905b982076e4d8bb57cc1e2fe19966adef725295385c55a48ddcc8b938",
+                     "tableSHA256":  "98a3ea86fdc6f73327e7143b1226a7abe98deef38ea3b202f7921f3fc9cb2b7c",
+                     "archiveBytes":  4003061,
+                     "lastWriteUtcTicks":  639270689747995971,
+                     "entryCount":  2275,
+                     "tableBytes":  691600,
+                     "archiveSizeLow":  4003061,
+                     "headerWord12":  0,
+                     "layout":  "POTATO70_v5_304_observed",
+                     "wholeArchiveHashVerified":  false,
+                     "payloadRead":  false,
+                     "matches":  [
+
+                                 ]
+                 },
+                 {
+                     "archive":  "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3\\content\\content0\\bundles\\xml.bundle",
+                     "headerSHA256":  "bb4d518d0042792794164850dd30755100320c5b48bd939e5ad452cdb17be756",
+                     "tableSHA256":  "b5803bd17aa904461c2895d3f8d44b4ebaef3b4f4c93185f20bab19b0869912a",
+                     "archiveBytes":  850704,
+                     "lastWriteUtcTicks":  639270689747995971,
+                     "entryCount":  220,
+                     "tableBytes":  66880,
+                     "archiveSizeLow":  850704,
+                     "headerWord12":  0,
+                     "layout":  "POTATO70_v5_304_observed",
+                     "wholeArchiveHashVerified":  false,
+                     "payloadRead":  false,
+                     "matches":  [
+
+                                 ]
+                 }
+             ],
+    "unsupported":  [
+
+                    ],
+    "allEnumeratedBundlesParsed":  true,
+    "matchingEntries":  16,
+    "archiveWholeHashVerified":  false,
+    "archiveSnapshotAtomic":  false,
+    "duplicateSelectionResolved":  false,
+    "extraction":  false,
+    "stockWritten":  false,
+    "nativeResourceParserVerified":  false
+}

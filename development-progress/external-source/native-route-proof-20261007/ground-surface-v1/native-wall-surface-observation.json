@@ -1,0 +1,22 @@
+{
+  "atUtc": "2026-10-07T14:47:28.300642+00:00",
+  "screenshot": "/home/user/.t3/userdata/attachments/f376a793-9ace-4eef-a4f9-d3bda59fff28-ffc8270e-7e14-4c60-9bd8-886ed1c22bce.png",
+  "logEvidence": "/mnt/data/user/agent-state/the-traveler/native-route-proof-20261007/ground-surface-v1/native-wall-surface-log.txt",
+  "logSHA256": "8e68bbe7dda8866189c7c2184ac763a3e4ae0bb065205286ea4f654387e7213e",
+  "command": "traveler_probe_ground_surface()",
+  "world": "levels\\novigrad\\novigrad.w2w",
+  "originalPosition": {
+    "x": 794.530579,
+    "y": 1774.849365,
+    "z": 9.511185
+  },
+  "nativeCenterHeight": 9.487358,
+  "status": "circle_blocked",
+  "centerCircleRejectionVerified": true,
+  "noLineCallLogged": true,
+  "centerFailureStoppedSamples": true,
+  "lineObstacleRejectionVerified": false,
+  "floorIdentityVerified": false,
+  "groundRouteVerified": false,
+  "notes": "Native circle query rejects current center near the wall. No segment was tested; this does not prove line rejection across the wall."
+}

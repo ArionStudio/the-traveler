@@ -1,0 +1,511 @@
+{
+  "hits": [
+    {
+      "relative": "core\\resource.ws",
+      "line": 16,
+      "hint": "import final function GetPath() : string;"
+    },
+    {
+      "relative": "engine\\appearanceComponent.ws",
+      "line": 17,
+      "hint": "function GetAppearanceNames2( path : string, output : array< name> )"
+    },
+    {
+      "relative": "engine\\pathComponent.ws",
+      "line": 13,
+      "hint": "import final function GetClosestPointOnPath   ( point : Vector, optional epsilon : float  ) : Vector;"
+    },
+    {
+      "relative": "engine\\pathComponent.ws",
+      "line": 14,
+      "hint": "import final function GetClosestPointOnPathExt( point : Vector, out edgeIdx : int, out edgeAlpha : float,"
+    },
+    {
+      "relative": "engine\\pathComponent.ws",
+      "line": 17,
+      "hint": "import final function GetFirstPointOnPathInRangeExt( point : Vector, range : float, out edgeIdx : int, out edgeAlpha : float, out outDir : Vector, optional epsilon : float  ) : Vector;"
+    },
+    {
+      "relative": "engine\\pathComponent.ws",
+      "line": 19,
+      "hint": "import final function GetDistanceToPath( point : Vector, optional epsilon : float  ) : float;"
+    },
+    {
+      "relative": "engine\\pathComponent.ws",
+      "line": 21,
+      "hint": "import final function GetNextPointOnPath( point : Vector, distance : float, out isEndOfPath : bool, optional epsilon : float  ) : Vector;"
+    },
+    {
+      "relative": "engine\\pathComponent.ws",
+      "line": 22,
+      "hint": "import final function GetNextPointOnPathExt( out edgeIdx : int, out edgeAlpha : float, distance : float, out isEndOfPath : bool, optional epsilon : float  ) : Vector;"
+    },
+    {
+      "relative": "engine\\pathComponent.ws",
+      "line": 24,
+      "hint": "import final function GetPathTimePoint(currentTime : float): Vector;"
+    },
+    {
+      "relative": "engine\\world.ws",
+      "line": 80,
+      "hint": "import final function GetDepotPath() : string;"
+    },
+    {
+      "relative": "game\\commonGame.ws",
+      "line": 90,
+      "hint": "import final function LoadGameInit( info : SSavegameInfo, isFromDeathScreen : bool );"
+    },
+    {
+      "relative": "game\\commonGame.ws",
+      "line": 106,
+      "hint": "import final function ListSavedGames( out fileNames : array< SSavegameInfo >, optional saveType : int  ) : bool;"
+    },
+    {
+      "relative": "game\\commonGame.ws",
+      "line": 107,
+      "hint": "import final function GetRecentListSG( out fileNames : array< SSavegameInfo > ) : bool;"
+    },
+    {
+      "relative": "game\\commonGame.ws",
+      "line": 109,
+      "hint": "import final function GetDisplayNameForSavedGame( savegame : SSavegameInfo ) : string;"
+    },
+    {
+      "relative": "game\\commonGame.ws",
+      "line": 124,
+      "hint": "import final function DeleteSavedGame( savegame : SSavegameInfo ) : void;"
+    },
+    {
+      "relative": "game\\commonGame.ws",
+      "line": 132,
+      "hint": "import final function GetSaveInSlot( type : ESaveGameType, slot : int, out info : SSavegameInfo ) : bool;"
+    },
+    {
+      "relative": "game\\commonGame.ws",
+      "line": 242,
+      "hint": "import final function ScheduleWorldChangeToMapPin( worldPath : string, mapPinName : name );"
+    },
+    {
+      "relative": "game\\commonGame.ws",
+      "line": 243,
+      "hint": "import final function ScheduleWorldChangeToPosition( worldPath : string, position : Vector, rotation : EulerAngles );"
+    },
+    {
+      "relative": "game\\commonGame.ws",
+      "line": 254,
+      "hint": "import final function ImportSave( savegameInfo : SSavegameInfo ) : bool;"
+    },
+    {
+      "relative": "game\\commonGame.ws",
+      "line": 257,
+      "hint": "import final function ListW2SavedGames( out savedGames : array< SSavegameInfo > ) : bool;"
+    },
+    {
+      "relative": "game\\commonGame.ws",
+      "line": 272,
+      "hint": "import final function RequestScreenshotData( save : SSavegameInfo );"
+    },
+    {
+      "relative": "game\\commonMapManager.ws",
+      "line": 123,
+      "hint": "import final function GetMapPinInstances( worldPath : string ) : array< SCommonMapPinInstance >;"
+    },
+    {
+      "relative": "game\\commonMapManager.ws",
+      "line": 135,
+      "hint": "import final function GetEntityMapPins( worldPath : string ) : array< SEntityMapPinInfo >;"
+    },
+    {
+      "relative": "game\\commonMapManager.ws",
+      "line": 587,
+      "hint": "function  GetAreaMappinsFileName( out filePath : string )"
+    },
+    {
+      "relative": "game\\commonMapManager.ws",
+      "line": 769,
+      "hint": "function GetAreaFromWorldPath( worldPath : string, optional noWinterPrologVillage : bool ) : name"
+    },
+    {
+      "relative": "game\\commonMapManager.ws",
+      "line": 833,
+      "hint": "function GetWorldPathFromAreaType( areaType : name ) : string"
+    },
+    {
+      "relative": "game\\commonMapManager.ws",
+      "line": 1072,
+      "hint": "function GetFastTravelPointPosition( worldPath : string, entityName : name, landOnly : bool, out position : Vector, out rotation : EulerAngles ) : bool"
+    },
+    {
+      "relative": "game\\definitionsManager.ws",
+      "line": 36,
+      "hint": "import final function GetItemIconPath( itemName : name ) : string ;"
+    },
+    {
+      "relative": "game\\inGameConfigWrapper.ws",
+      "line": 45,
+      "hint": "import final function WriteIniFile(iniFileName : string, key : string, newValue : string);"
+    },
+    {
+      "relative": "game\\journal.ws",
+      "line": 134,
+      "hint": "import final function GetImagePath() : string;"
+    },
+    {
+      "relative": "game\\journal.ws",
+      "line": 151,
+      "hint": "import final function GetImagePath() : string;"
+    },
+    {
+      "relative": "game\\journal.ws",
+      "line": 169,
+      "hint": "import final function GetImagePath() : string;"
+    },
+    {
+      "relative": "game\\journal.ws",
+      "line": 170,
+      "hint": "import final function GetVideoPath() : string;"
+    },
+    {
+      "relative": "game\\journal.ws",
+      "line": 428,
+      "hint": "public function GetInitialEntriesPathAndFilename( epIndex: int ) : string"
+    },
+    {
+      "relative": "game\\r4Game.ws",
+      "line": 6,
+      "hint": "import struct SSavegameInfo"
+    },
+    {
+      "relative": "game\\r4Game.ws",
+      "line": 272,
+      "hint": "import final function GetVolumePathManager() : CVolumePathManager;"
+    },
+    {
+      "relative": "game\\r4Game.ws",
+      "line": 630,
+      "hint": "import final function StartNewGamePlus( save : SSavegameInfo ) : ENewGamePlusStatus;"
+    },
+    {
+      "relative": "game\\r4Game.ws",
+      "line": 2666,
+      "hint": "var currentSave\t: SSavegameInfo;"
+    },
+    {
+      "relative": "game\\r4Game.ws",
+      "line": 2667,
+      "hint": "var saveGames\t: array< SSavegameInfo >;"
+    },
+    {
+      "relative": "game\\temp.ws",
+      "line": 10997,
+      "hint": "exec function ClearAndStopCanFindPathEnemiesListUpdate( flag : bool )"
+    },
+    {
+      "relative": "game\\temp.ws",
+      "line": 11330,
+      "hint": "var saves : array< SSavegameInfo >;"
+    },
+    {
+      "relative": "game\\ai\\volumePathManager.ws",
+      "line": 8,
+      "hint": "import function GetPath( start : Vector, end : Vector, out resultPath : array<Vector>, optional maxHeight : float ) : bool;"
+    },
+    {
+      "relative": "game\\ai\\volumePathManager.ws",
+      "line": 9,
+      "hint": "import function GetPointAlongPath( start : Vector, end : Vector, distAlongPath : float, optional maxHeight : float ) : Vector;"
+    },
+    {
+      "relative": "game\\behavior_tree\\tasks\\movement\\btTaskMove.ws",
+      "line": 223,
+      "hint": "if( theGame.GetVolumePathManager().IsPathfindingNeeded( npcPosition, movePos ) )"
+    },
+    {
+      "relative": "game\\behavior_tree\\tasks\\movement\\btTaskMove.ws",
+      "line": 225,
+      "hint": "positionOnPath = theGame.GetVolumePathManager().GetPointAlongPath( npcPosition, movePos, 2.0f );"
+    },
+    {
+      "relative": "game\\behavior_tree\\tasks\\movement\\btTaskMove.ws",
+      "line": 495,
+      "hint": "movePos = theGame.GetVolumePathManager().GetPointAlongPath( npcPosition, targetPosition + Vector( 0.0f, 0.0f, 1.5f ), 2.0f, waterLevel - 4 );"
+    },
+    {
+      "relative": "game\\behavior_tree\\tasks\\movement\\VolumetricMove.ws",
+      "line": 31,
+      "hint": "if( theGame.GetVolumePathManager().IsPathfindingNeeded( currentPosition, targetPosition ) )"
+    },
+    {
+      "relative": "game\\behavior_tree\\tasks\\movement\\VolumetricMove.ws",
+      "line": 34,
+      "hint": "if ( theGame.GetVolumePathManager().GetPath( currentPosition, targetPosition, path ) )"
+    },
+    {
+      "relative": "game\\components\\inventoryComponent.ws",
+      "line": 276,
+      "hint": "import final function GetItemIconPathByUniqueID( itemUniqueId : SItemUniqueId ) : string;"
+    },
+    {
+      "relative": "game\\components\\inventoryComponent.ws",
+      "line": 279,
+      "hint": "import final function GetItemIconPathByName( itemName : CName ) : string;"
+    },
+    {
+      "relative": "game\\components\\movingAgentComponent.ws",
+      "line": 64,
+      "hint": "import final function GetPathPointInDistance( distance : float, out position : Vector ) : bool;"
+    },
+    {
+      "relative": "game\\gameplay\\ability\\PlayerAbilityManager.ws",
+      "line": 2155,
+      "hint": "public final function GetPathPointsSpent(skillPath : ESkillPath) : int"
+    },
+    {
+      "relative": "game\\gameplay\\ability\\PlayerAbilityManager.ws",
+      "line": 2193,
+      "hint": "public final function GetSkillIconPath(skill : ESkill) : string"
+    },
+    {
+      "relative": "game\\gameplay\\ability\\PlayerAbilityManager.ws",
+      "line": 2198,
+      "hint": "public final function GetSkillSubPathType(skill : ESkill) : ESkillSubPath"
+    },
+    {
+      "relative": "game\\gameplay\\ability\\PlayerAbilityManager.ws",
+      "line": 2203,
+      "hint": "public final function GetSkillPathType(skill : ESkill) : ESkillPath"
+    },
+    {
+      "relative": "game\\gameplay\\effects\\gameEffectManager.ws",
+      "line": 70,
+      "hint": "public function GetPathForEffectIconTypeName(type : name) : string"
+    },
+    {
+      "relative": "game\\gameplay\\effects\\gameEffectManager.ws",
+      "line": 103,
+      "hint": "public function GetEffectIconPath( effect : EEffectType ) : string"
+    },
+    {
+      "relative": "game\\gameplay\\effects\\effects\\baseEffect.ws",
+      "line": 760,
+      "hint": "public function GetIcon() : string\t\t\t\t\t\t\t\t\t{return iconPath;}"
+    },
+    {
+      "relative": "game\\gameplay\\effects\\executors\\effectExecutor.ws",
+      "line": 15,
+      "hint": "public function GetEffectIconPath() : string {return \"\";}"
+    },
+    {
+      "relative": "game\\gameplay\\effects\\executors\\effectExecutor.ws",
+      "line": 39,
+      "hint": "public final function GetEffectIconPath() : string"
+    },
+    {
+      "relative": "game\\gameplay\\effects\\executors\\effectExecutor.ws",
+      "line": 182,
+      "hint": "public function GetEffectIconPath() : string"
+    },
+    {
+      "relative": "game\\gui\\r4guimanager.ws",
+      "line": 1336,
+      "hint": "var saveGames\t\t: array< SSavegameInfo >;"
+    },
+    {
+      "relative": "game\\gui\\r4guimanager.ws",
+      "line": 1337,
+      "hint": "var currentSave\t\t: SSavegameInfo;"
+    },
+    {
+      "relative": "game\\gui\\hud\\modules\\hudModuleJournalUpdate.ws",
+      "line": 180,
+      "hint": "private function GetCategoryItemPath( itemName : name ) : string"
+    },
+    {
+      "relative": "game\\gui\\hud\\modules\\hudModuleJournalUpdate.ws",
+      "line": 907,
+      "hint": "function GetEntryIconPath( journalEntry : CJournalBase ) : string"
+    },
+    {
+      "relative": "game\\gui\\main_menu\\ingameMenu.ws",
+      "line": 219,
+      "hint": "private var m_lastRequestedSaveInfo : SSavegameInfo;"
+    },
+    {
+      "relative": "game\\gui\\main_menu\\ingameMenu.ws",
+      "line": 3519,
+      "hint": "var saves : array< SSavegameInfo >;"
+    },
+    {
+      "relative": "game\\gui\\main_menu\\ingameMenu.ws",
+      "line": 3520,
+      "hint": "var currentSave : SSavegameInfo;"
+    },
+    {
+      "relative": "game\\gui\\main_menu\\ingameMenu.ws",
+      "line": 3578,
+      "hint": "var saveGameRef : SSavegameInfo;"
+    },
+    {
+      "relative": "game\\gui\\main_menu\\ingameMenu.ws",
+      "line": 3579,
+      "hint": "var saveGames\t: array< SSavegameInfo >;"
+    },
+    {
+      "relative": "game\\gui\\main_menu\\ingameMenu.ws",
+      "line": 3630,
+      "hint": "private function CheckModdedSave( saveGameRef : SSavegameInfo, allowModCheck : bool ) : bool"
+    },
+    {
+      "relative": "game\\gui\\main_menu\\ingameMenu.ws",
+      "line": 3716,
+      "hint": "public function LoadSaveRequested(saveSlotRef : SSavegameInfo) : void"
+    },
+    {
+      "relative": "game\\gui\\main_menu\\ingameMenu.ws",
+      "line": 3741,
+      "hint": "var savesToImport : array< SSavegameInfo >;"
+    },
+    {
+      "relative": "game\\gui\\main_menu\\ingameMenu.ws",
+      "line": 3801,
+      "hint": "var saveGameRef \t: SSavegameInfo;"
+    },
+    {
+      "relative": "game\\gui\\main_menu\\ingameMenu.ws",
+      "line": 3802,
+      "hint": "var saveGames\t\t: array< SSavegameInfo >;"
+    },
+    {
+      "relative": "game\\gui\\main_menu\\ingameMenu.ws",
+      "line": 4012,
+      "hint": "var saves : array< SSavegameInfo >;"
+    },
+    {
+      "relative": "game\\gui\\main_menu\\ingameMenu.ws",
+      "line": 4013,
+      "hint": "var currentSave : SSavegameInfo;"
+    },
+    {
+      "relative": "game\\gui\\main_menu\\ingameMenu.ws",
+      "line": 4295,
+      "hint": "var savesToImport : array< SSavegameInfo >;"
+    },
+    {
+      "relative": "game\\gui\\main_menu\\ingameMenu.ws",
+      "line": 4320,
+      "hint": "var currentSave\t: SSavegameInfo;"
+    },
+    {
+      "relative": "game\\gui\\main_menu\\ingameMenu.ws",
+      "line": 4526,
+      "hint": "var targetSaveInfo \t: SSavegameInfo;"
+    },
+    {
+      "relative": "game\\gui\\main_menu\\ingameMenu.ws",
+      "line": 4527,
+      "hint": "var saveGames\t\t: array< SSavegameInfo >;"
+    },
+    {
+      "relative": "game\\gui\\main_menu\\ingamemenu\\igmPopups.ws",
+      "line": 9,
+      "hint": "public var saveSlotRef : SSavegameInfo;"
+    },
+    {
+      "relative": "game\\gui\\main_menu\\ingamemenu\\igmStructureCreator.ws",
+      "line": 587,
+      "hint": "var savesToImport : array< SSavegameInfo >;"
+    },
+    {
+      "relative": "game\\gui\\main_menu\\ingamemenu\\igmStructureCreator.ws",
+      "line": 702,
+      "hint": "var savedGamesList\t: array< SSavegameInfo >;"
+    },
+    {
+      "relative": "game\\gui\\main_menu\\ingamemenu\\igmUtilities.ws",
+      "line": 18,
+      "hint": "var currentSave\t\t: SSavegameInfo;"
+    },
+    {
+      "relative": "game\\gui\\main_menu\\ingamemenu\\igmUtilities.ws",
+      "line": 20,
+      "hint": "var saveGames\t\t: array< SSavegameInfo >;"
+    },
+    {
+      "relative": "game\\gui\\main_menu\\ingamemenu\\igmUtilities.ws",
+      "line": 41,
+      "hint": "saveDisplayName = theGame.GetDisplayNameForSavedGame(currentSave);"
+    },
+    {
+      "relative": "game\\gui\\main_menu\\ingamemenu\\igmUtilities.ws",
+      "line": 73,
+      "hint": "saveDisplayName = theGame.GetDisplayNameForSavedGame(currentSave);"
+    },
+    {
+      "relative": "game\\gui\\main_menu\\ingamemenu\\igmUtilities.ws",
+      "line": 98,
+      "hint": "var saveGames : array< SSavegameInfo >;"
+    },
+    {
+      "relative": "game\\gui\\main_menu\\ingamemenu\\igmUtilities.ws",
+      "line": 99,
+      "hint": "var currentSave\t\t: SSavegameInfo;"
+    },
+    {
+      "relative": "game\\gui\\main_menu\\ingamemenu\\igmUtilities.ws",
+      "line": 111,
+      "hint": "saveDisplayName = theGame.GetDisplayNameForSavedGame(currentSave);"
+    },
+    {
+      "relative": "game\\gui\\menus\\glossaryBestiaryMenu.ws",
+      "line": 395,
+      "hint": "private function TryGetSignData(signName : name, out localizationKey : string, out iconPath : string):void"
+    },
+    {
+      "relative": "game\\movement\\navigationReachabilityQueryInterface.ws",
+      "line": 6,
+      "hint": "import class CNavigationReachabilityQueryInterface extends IScriptable"
+    },
+    {
+      "relative": "game\\player\\playerWitcher.ws",
+      "line": 8410,
+      "hint": "public function GetCompanionNPCIconPath() : string"
+    },
+    {
+      "relative": "game\\player\\playerWitcher.ws",
+      "line": 8420,
+      "hint": "public function GetCompanionNPCIconPath2() : string"
+    },
+    {
+      "relative": "game\\player\\playerWitcher.ws",
+      "line": 9085,
+      "hint": "public final function GetSkillPathType(skill : ESkill) : ESkillPath"
+    },
+    {
+      "relative": "game\\player\\r4Player.ws",
+      "line": 451,
+      "hint": "import final function GetTemplatePathAndAppearance( out templatePath : string, out appearance : name );"
+    },
+    {
+      "relative": "game\\player\\r4Player.ws",
+      "line": 5884,
+      "hint": "function AddCanFindPathEnemyToList( actor : CActor, add : bool )"
+    },
+    {
+      "relative": "game\\player\\r4Player.ws",
+      "line": 5902,
+      "hint": "public function ClearCanFindPathEnemiesList( dt : float, id : int )"
+    },
+    {
+      "relative": "game\\player\\r4Player.ws",
+      "line": 6400,
+      "hint": "private function CanFindPathToTarget( out unableToPathFind : bool, optional forcedTarget : CNewNPC ) : bool"
+    }
+  ],
+  "toolCandidates": [
+    "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3\\bin\\x64_dx12\\d3dcompiler_47.dll",
+    "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3\\bin\\x64_dx12\\dxcompiler.dll",
+    "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3\\bin\\x64_dx12\\D3D12_0\\D3D12StateObjectCompiler.dll",
+    "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3\\bin\\x64_dx12\\D3D12_0\\D3D12StateObjectCompiler.exe"
+  ],
+  "freeSpaceC": 585903308800
+}

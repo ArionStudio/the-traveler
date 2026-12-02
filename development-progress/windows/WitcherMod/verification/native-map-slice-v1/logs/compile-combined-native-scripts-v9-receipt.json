@@ -1,0 +1,8 @@
+{
+    "Name":  "compile-combined-native-scripts-v9",
+    "ProcessId":  20140,
+    "StartedUtc":  "2026-10-06T20:54:03.7556602Z",
+    "Status":  "exited",
+    "ExitCode":  0,
+    "Arguments":  "compilescripts C:\\WitcherMod\\verification\\native-map-slice-v1\\outputs\\combined-script-input -out=C:\\WitcherMod\\verification\\native-map-slice-v1/outputs/combined-script-compile/ -agreetoterms -noninteractivecrash -uncookDir C:\\WitcherMod\\verification\\g0-isolated\\depot/ -workspaceDir C:\\WitcherMod\\verification\\native-map-slice-v1/workspace/"
+}

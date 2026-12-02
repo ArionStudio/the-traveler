@@ -1,0 +1,21 @@
+{
+  "format": "witcher-redkit-install-observation-v1",
+  "atUtc": "2026-10-06T12:17:42.473323+00:00",
+  "method": "Read-only SSH; manifest and directory existence only.",
+  "manifestDetected": true,
+  "downloadDirectoryDetected": true,
+  "fields": {
+    "appid": "2684660",
+    "StateFlags": "1026",
+    "buildid": "0",
+    "TargetBuildID": "25651183",
+    "SizeOnDisk": "0",
+    "BytesToDownload": "60347577760",
+    "BytesToStage": "110675483297",
+    "BytesDownloaded": "0",
+    "BytesStaged": "0"
+  },
+  "installedEditorVerified": false,
+  "manifestFreshness": "Manifest byte counters may not match live download UI; no claim download has zero live progress.",
+  "gameSteamFilesChanged": false
+}

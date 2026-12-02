@@ -1,0 +1,30 @@
+{
+  "candidate_only": true,
+  "no_gui_or_project_deployment": true,
+  "source_sha256": "5269b5e34edd3a00b900a651ed29fa60a829de00bcd4f4fa827d80190561221c",
+  "tests_sha256": "12dd9275f077b5981750c9b456fc436451158870d94558f0e0d1a1de930f5b6f",
+  "actual_source_tests": 23,
+  "mutation_controls": 5,
+  "receipt": {
+    "Name": "compile-objective-details-v1",
+    "Executable": "C:\\WitcherMod\\verification\\g0-isolated\\toolkit\\bin\\x64_RedKit\\wcc_lite.exe",
+    "GameLaunchRequested": false,
+    "ProcessId": 11492,
+    "StartedUtc": "2026-10-08T00:15:38.8157504Z",
+    "Status": "exited",
+    "ExitCode": 0,
+    "Arguments": "compilescripts C:\\WitcherMod\\verification\\g0-isolated\\depot\\scripts -patch=C:\\WitcherMod\\verification\\objective-details-20261008-v1\\source -out=C:\\WitcherMod\\verification\\objective-details-20261008-v1\\outputs\\v1\\ -agreetoterms -noninteractivecrash -uncookDir C:\\WitcherMod\\verification\\g0-isolated\\depot\\ -workspaceDir C:\\WitcherMod\\verification\\objective-details-20261008-v1\\workspace\\"
+  },
+  "bootstrap_error_lines_before_first_parse": 26,
+  "script_error_lines": 0,
+  "metadata_assert_lines": 5,
+  "generated_code_nodes": [
+    "1366489",
+    "2395"
+  ],
+  "blob_bytes": 9308,
+  "blob_sha256": "b822a672b72cb5859d053422a78905e6e8c0f8f8f8b3a7e9a2411c1211508188",
+  "actual_pin_resolution_centering_verified": false,
+  "snapshot_context_caller_owned": true,
+  "identity_scope": "bounded activated quests and their objectives"
+}

@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "files": [
+    {
+      "source": "/mnt/data/user/agent-state/the-traveler/completion-20261011/native69-next-window20-v1/source/planner_journey_ground_window.ws",
+      "path": "workspace/scripts/local/witcherplanner/planner_journey_ground_window.ws",
+      "sourceSHA256": "682743a4d109eb4d90198b57c42086aa78d86961c4a7b6cbbc84280b877d76cd",
+      "expectedBeforeSHA256": "64df9ea0a10213c23c10f167ed8808b9bb10def2342fee2b3005da6e76aa378f",
+      "expectNew": false,
+      "utf8BOM": true
+    },
+    {
+      "source": "/mnt/data/user/agent-state/the-traveler/completion-20261011/import69-next-window20-v1/panel_worldmap.redswf",
+      "path": "workspace/gameplay/gui_new/swf/worldmap/panel_worldmap.redswf",
+      "sourceSHA256": "245ffa66fe6a17606411fb69b08e3f834e31369e34413553e4d57524ea71fba7",
+      "expectedBeforeSHA256": "62aca9b9531b5868d1c7b54b167a4a9fa1170acb400bfb39f5538a5e7d24ee66",
+      "expectNew": false,
+      "utf8BOM": false
+    }
+  ]
+}

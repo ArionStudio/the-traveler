@@ -1,0 +1,210 @@
+{
+  "status": "native_resource_mapping_structurally_proven_not_runtime_registered",
+  "resources": [
+    {
+      "private_copy": "/tmp/witcher-feasibility-current/main-menu-registration/guirsrc/r4default.guiconfig",
+      "bytes": 6591,
+      "sha256": "6a6fa1cba73dc689570daff3a13f2be06776cc898caa298b781c9ab52bdd113d",
+      "format": "CR2W",
+      "version": 164,
+      "export_class": "CGuiConfigResource",
+      "chunk_offset": 5162,
+      "chunk_size": 1429,
+      "parsed_chunk_exact_end": true,
+      "menu_count": 51,
+      "parsed_array_exact_end": true,
+      "entries_without_explicit_resource": [
+        {
+          "array_index": 10,
+          "menuName": "CharacterSkillsMenu"
+        }
+      ],
+      "selected_mappings": [
+        {
+          "array_index": 1,
+          "menuName": "MapMenu",
+          "menuResource": "gameplay\\gui_new\\guirsrc\\r4map.menu",
+          "name_property_offset": 5234,
+          "resource_property_offset": 5244,
+          "import_index_one_based": 3
+        },
+        {
+          "array_index": 16,
+          "menuName": "CommonMainMenu",
+          "menuResource": "gameplay\\gui_new\\guirsrc\\r4commonmainmenu.menu",
+          "name_property_offset": 5569,
+          "resource_property_offset": 5579,
+          "import_index_one_based": 17
+        },
+        {
+          "array_index": 19,
+          "menuName": "IngameMenu",
+          "menuResource": "gameplay\\gui_new\\guirsrc\\r4ingamemenu.menu",
+          "name_property_offset": 5638,
+          "resource_property_offset": 5648,
+          "import_index_one_based": 20
+        }
+      ]
+    },
+    {
+      "private_copy": "/tmp/witcher-feasibility-current/main-menu-registration/guirsrc/r4commonmainmenu.menu",
+      "bytes": 1006,
+      "sha256": "df3b0ca8df7d496fc8c4a59cf38f59725df6e6a26a127428367c74b3c2c57454",
+      "format": "CR2W",
+      "version": 159,
+      "export_class": "CMenuResource",
+      "chunk_offset": 884,
+      "chunk_size": 47,
+      "parsed_chunk_exact_end": true,
+      "menuClass": {
+        "type": "CName",
+        "value": "CR4CommonMainMenu",
+        "property_offset": 885,
+        "value_index": 4
+      },
+      "menuFlashSwf": {
+        "type": "soft:CSwfResource",
+        "value": "gameplay\\gui_new\\swf\\mainmenu\\panel_common_mainmenu.redswf",
+        "property_offset": 895,
+        "value_index": 1
+      }
+    },
+    {
+      "private_copy": "/tmp/witcher-feasibility-current/main-menu-registration/guirsrc/r4ingamemenu.menu",
+      "bytes": 884,
+      "sha256": "0d6f718886a05a24aa9acaa65c6f0b922965cc6d54dc6364d81fac0a8303e230",
+      "format": "CR2W",
+      "version": 159,
+      "export_class": "CMenuResource",
+      "chunk_offset": 792,
+      "chunk_size": 47,
+      "parsed_chunk_exact_end": true,
+      "menuClass": {
+        "type": "CName",
+        "value": "CR4IngameMenu",
+        "property_offset": 793,
+        "value_index": 4
+      },
+      "menuFlashSwf": {
+        "type": "soft:CSwfResource",
+        "value": "gameplay\\gui_new\\swf\\mainmenu\\panel_ingamemenu.redswf",
+        "property_offset": 803,
+        "value_index": 1
+      }
+    }
+  ],
+  "native_api_evidence": [
+    {
+      "private_copy": "/tmp/witcher-feasibility-current/main-menu-registration/game/commonGame.ws",
+      "sha256": "38e17aa1dcba7a7c86cba504e19bbcac3014fcff425db1f2be78242c5350cffa",
+      "symbols": [
+        {
+          "symbol": "import final function RequestMenu(",
+          "line": 246
+        },
+        {
+          "symbol": "import final function CloseMenu(",
+          "line": 247
+        }
+      ]
+    },
+    {
+      "private_copy": "/tmp/witcher-feasibility-current/main-menu-registration/game/gui/flashScriptImports.ws",
+      "sha256": "22aa58104e73265ea9897c33815588ddb40b881ad085a292c535d4be766395e4",
+      "symbols": [
+        {
+          "symbol": "import abstract class CMenu",
+          "line": 23
+        },
+        {
+          "symbol": "import final function RequestSubMenu(",
+          "line": 29
+        },
+        {
+          "symbol": "import final function GetMenuName(",
+          "line": 28
+        }
+      ]
+    },
+    {
+      "private_copy": "/tmp/witcher-feasibility-current/main-menu-registration/game/gui/menus/menu.ws",
+      "sha256": "0c0b7fb04e4a6b9fd4b2cf433b352e6ff41097411fd207d205b71e56a31257fa",
+      "symbols": [
+        {
+          "symbol": "import class CR4Menu extends CMenu",
+          "line": 6
+        },
+        {
+          "symbol": "import function GetSubMenu(",
+          "line": 8
+        }
+      ]
+    },
+    {
+      "private_copy": "/tmp/witcher-feasibility-current/main-menu-registration/game/gui/menus/menuBase.ws",
+      "sha256": "e930a1173dce0b9acc9c9c9867547ffa61dc943834eb461c6c8d14a01662d11d",
+      "symbols": [
+        {
+          "symbol": "class CR4MenuBase extends CR4Menu",
+          "line": 31
+        },
+        {
+          "symbol": "event  OnConfigUI()",
+          "line": 87
+        }
+      ]
+    },
+    {
+      "private_copy": "/tmp/witcher-feasibility-current/main-menu-registration/game/gui/commonMainMenu.ws",
+      "sha256": "e3e8ea1cf84dd48cca157a6b36ce2823d4e4a9dd7f5d0f5b6f631c01caa8bd5d",
+      "symbols": [
+        {
+          "symbol": "class CR4CommonMainMenu extends CR4CommonMainMenuBase",
+          "line": 6
+        },
+        {
+          "symbol": "theGame.RequestMenu('CommonMainMenu')",
+          "line": 12
+        }
+      ]
+    }
+  ],
+  "supported_native_route": [
+    "CGuiConfigResource.menus array entry: menuName -> soft CMenuResource",
+    "CMenuResource.menuClass: own compiled WitcherScript menu class name",
+    "CMenuResource.menuFlashSwf: soft CSwfResource",
+    "native RequestMenu or RequestSubMenu receives registered menuName"
+  ],
+  "negative_search": {
+    "scope": "installed REDkit r4data/scripts *.ws registration declarations, copied native GUI APIs, bin/config *.ini and *.xml",
+    "found_script_registration_api": false,
+    "found_text_config_mapping": false,
+    "limitation": "Bounded source search cannot prove native C++ has no other interfaces."
+  },
+  "candidate_compileable_class_scope": {
+    "base": "CR4Menu (native CMenu)",
+    "event": "OnConfigUI",
+    "own_behavior": "Only namespaced diagnostic LogChannel; no world/session/settings mutations",
+    "offline_can_prove": "Class and event compile against official native definitions",
+    "runtime_requires": [
+      "own CMenuResource mapping to compiled class and safe SWF",
+      "menuName added using actual native resource authoring/import path",
+      "active CGuiConfigResource loader/startup selection confirmed",
+      "fresh main-menu invocation before any world load, event trace, reachable exit"
+    ],
+    "not_proven": "A compiled class alone is not menu registration or pre-load availability."
+  },
+  "remaining_unknowns": [
+    "which startup object selects active r4default.guiconfig",
+    "supported native resource append/import workflow preserving all existing entries",
+    "config conflict resolution and packaging for each distribution channel",
+    "new menu instance/main-menu navigation/resource lifecycle acceptance"
+  ],
+  "actions": {
+    "remote_reads_only": true,
+    "live_resource_writes": false,
+    "gui_actions": false,
+    "repository_source_edits": false,
+    "new_candidate_compilation": false
+  }
+}

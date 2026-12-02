@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "linuxPreparedOnly": true,
+  "windowsCallsPerformed": false,
+  "testCases": 9,
+  "independentReview": "onboarding_finish: no confirmed blocker; 8-case run before supplemental validator hash guard",
+  "helperSHA256": "a61a807b17804689c368dc489f95ce079f002a6a4598e2d4dce54742f9ec3689",
+  "validatorSHA256": "e46ab2172d9494b28918013139e83d2d1c34dbca30b5eec46b5a29f710465975",
+  "testsSHA256": "4563a242ef4eed58cd629b1d12c73913f158c5ec52dccd038fd980cf5700519a",
+  "load": "import importlib.util\nspec=importlib.util.spec_from_file_location('freeze66', '/mnt/data/user/agent-state/the-traveler/windows-resume-20261010/freeze-save-evidence-v1/freeze.py')\nfreeze66=importlib.util.module_from_spec(spec);spec.loader.exec_module(freeze66)",
+  "afterArmBeforeSave": "before_path=freeze66.freeze_before_save(broker,directory/'state-before-save.json')",
+  "afterAcceptedSaveBeforeLoad": "archive_id=uuid.uuid4().hex\nfrozen=freeze66.freeze_after_save(life,broker,save_result,before_save_path=before_path,output_dir=directory/('successful-save-'+archive_id),archive_id=archive_id,timeout=120)",
+  "result": "frozen[\"selectionPath\"] names validated selection.json for later v12 cold restart; no cold restoration claim",
+  "failure": "Failure leaves fresh partial directory and failure.json; never repeats Save or sends input. A later read-only archive attempt needs a new UUID/output. Existing exact before-Save snapshot can be reused if its identity still matches."
+}

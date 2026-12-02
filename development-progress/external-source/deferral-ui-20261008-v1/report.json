@@ -1,0 +1,267 @@
+{
+  "schemaVersion": 1,
+  "kind": "private-native-planner-activity-deferrals-v1",
+  "createdUtc": "2026-10-08T15:50:49.872458+00:00",
+  "sourceFiles": [
+    {
+      "path": "/home/user/projects/private/the-traveler/mod-development/native-ui-probe/source/PlannerDeferrals.as.inc",
+      "sha256": "2a1c68fc604b5a3f2beaff621734c938d540500839406307c85ef8aa9e6297f1",
+      "archive": "/mnt/data/user/agent-state/the-traveler/deferral-ui-20261008-v1/source/source/PlannerDeferrals.as.inc"
+    },
+    {
+      "path": "/home/user/projects/private/the-traveler/mod-development/native-ui-probe/compose-deferrals.py",
+      "sha256": "417c6fd84f8fa5677252da514025e15fce162bd917f909d53ed694df0ee8814f",
+      "archive": "/mnt/data/user/agent-state/the-traveler/deferral-ui-20261008-v1/source/compose-deferrals.py"
+    },
+    {
+      "path": "/home/user/projects/private/the-traveler/mod-development/native-ui-probe/test-deferral-ui.py",
+      "sha256": "d59e083b889f6e2b6057cf00868ef1bd21db36dc89036716fb5dd0f57b29d06e",
+      "archive": "/mnt/data/user/agent-state/the-traveler/deferral-ui-20261008-v1/source/test-deferral-ui.py"
+    },
+    {
+      "path": "/home/user/projects/private/the-traveler/mod-development/native-ui-probe/test-deferral-pipeline.py",
+      "sha256": "73181cb93812ecc04546bb45e5c5b9356ce93cd0546026f599a287647ed4a19f",
+      "archive": "/mnt/data/user/agent-state/the-traveler/deferral-ui-20261008-v1/source/test-deferral-pipeline.py"
+    },
+    {
+      "path": "/home/user/projects/private/the-traveler/mod-development/native-ui-probe/test-deferral-layout.py",
+      "sha256": "edaac05ef297ff4cf5494e32c502fb84a6903ede8a01f51a102d60b9b5578b59",
+      "archive": "/mnt/data/user/agent-state/the-traveler/deferral-ui-20261008-v1/source/test-deferral-layout.py"
+    },
+    {
+      "path": "/home/user/projects/private/the-traveler/mod-development/native-ui-probe/source/planner-deferral-locales.json",
+      "sha256": "d4315db490d52e2944c79211b22ca48af375503a68704ab66a41b4dd01586ecf",
+      "archive": "/mnt/data/user/agent-state/the-traveler/deferral-ui-20261008-v1/source/source/planner-deferral-locales.json"
+    },
+    {
+      "path": "/home/user/projects/private/the-traveler/mod-development/native-ui-probe/prepare-deferral-localization.py",
+      "sha256": "550950241cdc3e43e337ce23d20ffc5836042516ad1d262b693cca1e143aab1d",
+      "archive": "/mnt/data/user/agent-state/the-traveler/deferral-ui-20261008-v1/source/prepare-deferral-localization.py"
+    },
+    {
+      "path": "/home/user/projects/private/the-traveler/mod-development/native-ui-probe/test-deferral-localization.py",
+      "sha256": "ed79cc6f2629cd4f9b66bc99d4d7798d99efb6358b86d9c983afeacb875d853b",
+      "archive": "/mnt/data/user/agent-state/the-traveler/deferral-ui-20261008-v1/source/test-deferral-localization.py"
+    }
+  ],
+  "baseline": {
+    "kind": "private-planner-deferrals",
+    "baseline": "/tmp/traveler-click-only-ui-v9/source/ui/MapMenu.as",
+    "baselineSHA256": "8130c8f0877ad2e9028a1a0a391feafd9615d76254a036492c620a6769afaf6e",
+    "output": "/tmp/witcher-audit/planner-deferrals-v3/source/ui/MapMenu.as",
+    "outputSHA256": "1a27d42da3e90cd128f863c3eb549212966bb76a39bc43cf8791dc5304576702",
+    "changedMethods": [
+      "closeMenu",
+      "ndCancel",
+      "ndDrawDetails",
+      "ndFrame",
+      "ndInit",
+      "ndReset",
+      "wmDraw",
+      "wmInfo",
+      "wmSetListRow"
+    ],
+    "allWpMethodsUnchanged": true,
+    "routeDrawingUnchanged": true,
+    "nativeRuntimeVerified": false,
+    "diskDurabilityVerified": false,
+    "liveFilesChanged": false
+  },
+  "candidate": {
+    "privateDirectory": "/tmp/witcher-audit/planner-deferrals-v3",
+    "SWF": "/tmp/witcher-audit/planner-deferrals-v3/panel_worldmap.candidate.swf",
+    "SWFSHA256": "257d7eb724be75140db992bd21851e970439a62d6d8403b5e07cf6fe1f85376f",
+    "MapMenuSHA256": "1a27d42da3e90cd128f863c3eb549212966bb76a39bc43cf8791dc5304576702",
+    "compiler": "local FFDec ActionScript compiler",
+    "compileExitCode": 0,
+    "supportAdded": "TravelerDeferredStops",
+    "archive": "/mnt/data/user/agent-state/the-traveler/deferral-ui-20261008-v1/candidate-v3"
+  },
+  "tests": [
+    {
+      "name": "ui",
+      "command": [
+        "python3",
+        "mod-development/native-ui-probe/test-deferral-ui.py",
+        "--mutations"
+      ],
+      "exitCode": 0,
+      "cases": 25,
+      "mutationControls": 10,
+      "output": "/mnt/data/user/agent-state/the-traveler/deferral-ui-20261008-v1/ui-tests.txt"
+    },
+    {
+      "name": "pipeline",
+      "command": [
+        "python3",
+        "mod-development/native-ui-probe/test-deferral-pipeline.py"
+      ],
+      "exitCode": 0,
+      "cases": 3,
+      "mutationControls": 0,
+      "output": "/mnt/data/user/agent-state/the-traveler/deferral-ui-20261008-v1/pipeline-tests.txt"
+    },
+    {
+      "name": "layout",
+      "command": [
+        "python3",
+        "mod-development/native-ui-probe/test-deferral-layout.py",
+        "--candidate",
+        "/tmp/witcher-audit/planner-deferrals-v3/source/ui/MapMenu.as",
+        "--mutations"
+      ],
+      "exitCode": 0,
+      "cases": 4,
+      "mutationControls": 1,
+      "output": "/mnt/data/user/agent-state/the-traveler/deferral-ui-20261008-v1/layout-tests.txt"
+    },
+    {
+      "name": "localization",
+      "command": [
+        "python3",
+        "mod-development/native-ui-probe/test-deferral-localization.py"
+      ],
+      "exitCode": 0,
+      "cases": 6,
+      "mutationControls": 0,
+      "output": "/mnt/data/user/agent-state/the-traveler/deferral-ui-20261008-v1/localization-tests.txt"
+    }
+  ],
+  "structuralBytecodeGate": {
+    "schemaVersion": 1,
+    "valid": true,
+    "methodsChecked": 297,
+    "instructionsChecked": 28984,
+    "reachableInstructions": 28983,
+    "exceptionMethods": 0,
+    "exceptionHandlersSupported": true,
+    "exceptionEdgesConservative": true,
+    "typeVerification": false,
+    "nativeRuntimeVerified": false,
+    "failureCount": 0,
+    "failures": [],
+    "artifact": "/tmp/witcher-audit/planner-deferrals-v3/panel_worldmap.candidate.swf",
+    "artifactSHA256": "257d7eb724be75140db992bd21851e970439a62d6d8403b5e07cf6fe1f85376f",
+    "validatorSourceSHA256": "5a6907979f5ad256c389ff8e57acfa02a49b7d4fa6a6bfc87992f9cd7ec91915",
+    "ffdecJarSHA256": "2e368522ea8ae2b5644851a5dad3ead4053d978b247af3d4a3b1ae152817592d",
+    "ownedClasses": [
+      "TravelerJournalBrowser",
+      "TravelerManualSelection",
+      "TravelerRouteCandidateAdapter",
+      "TravelerRouteEligibility",
+      "TravelerNextDestination",
+      "TravelerDeferredStops"
+    ],
+    "ownedMapPrefixes": [
+      "wp",
+      "wm",
+      "wj",
+      "nd",
+      "rp",
+      "ep",
+      "rs",
+      "df"
+    ]
+  },
+  "assetAudit": {
+    "nativeAssetTagsByteIdentical": 852,
+    "existingSupportClassesABCByteIdentical": 5,
+    "supportClasses": 6,
+    "MapMenuClasses": 1,
+    "nativeRuntimeVerified": false
+  },
+  "localization": {
+    "kind": "private-native-deferral-localization-v1",
+    "source": "/mnt/data/user/agent-state/the-traveler/run-preferences-ui-20261008-v1/LocalEditorStringDataBaseW3_UTF8_mod.db",
+    "sourceSHA256": "d64740e615be2bdc03cdbd444826c947809de457e9c88a86743f28b3a651c43d",
+    "sourceUnchanged": true,
+    "candidate": "/tmp/witcher-audit/planner-deferral-localization-v1/LocalEditorStringDataBaseW3_UTF8_mod.db",
+    "candidateSHA256": "2d7eef8b3b14efa5f9b58115d03bff0ba0d7c980acb499da71c1bc9871a67b40",
+    "idSpace": 10000000,
+    "keys": {
+      "the_traveler_planner_deferralApplied": 10000086,
+      "the_traveler_planner_deferralBadge": 10000087,
+      "the_traveler_planner_deferralFailed": 10000088,
+      "the_traveler_planner_deferralLevel": 10000089,
+      "the_traveler_planner_deferralLevelInfo": 10000090,
+      "the_traveler_planner_deferralManual": 10000091,
+      "the_traveler_planner_deferralManualInfo": 10000092,
+      "the_traveler_planner_deferralPending": 10000093,
+      "the_traveler_planner_deferralRefresh": 10000094,
+      "the_traveler_planner_deferralRestore": 10000095,
+      "the_traveler_planner_deferralWarning": 10000096
+    },
+    "languages": [
+      "AR",
+      "BR",
+      "CN",
+      "CZ",
+      "DE",
+      "EN",
+      "ES",
+      "ESMX",
+      "FR",
+      "HU",
+      "IT",
+      "JP",
+      "KR",
+      "PL",
+      "RU",
+      "TR",
+      "ZH"
+    ],
+    "newTextVersions": 187,
+    "existingRowsPreserved": {
+      "LANGUAGES": 18,
+      "STRING_INFO": 86,
+      "STRINGS": 2091
+    },
+    "integrityCheck": "ok",
+    "foreignKeyErrors": [],
+    "nativeLocalizationDatabaseFormat": true,
+    "nativeRenderingVerified": false,
+    "remoteCloneInstalled": false,
+    "originalProjectDatabaseChanged": false,
+    "liveFilesChanged": false,
+    "requiresColdCloneStart": true
+  },
+  "semantics": {
+    "activityOnly": true,
+    "manualOrderPreserved": true,
+    "completionUnchanged": true,
+    "defaultTrackingUnchanged": true,
+    "explicitMetadataMutationOnly": true,
+    "nativeReadsAndCancelsDeferredToOwnFrame": true,
+    "nativeReceiveNeverDispatchesAnotherNativeRequest": true,
+    "nextRequiresFreshPolicyAndMatchingDeferralCheckpoint": true,
+    "manualRestoreUnresolvedRetainedPairSupported": true,
+    "greaterNativePlayerLevelReturnsGuidanceWithoutAutomaticNativeWrite": true,
+    "forcedAndPrerequisiteUnknownsPreserved": true,
+    "regionVisitProducerVerified": false,
+    "wholeVisitSupported": false,
+    "canNavigate": false
+  },
+  "nativeBackend": {
+    "source": "/home/user/projects/private/the-traveler/mod-development/native-ui-probe/source/planner_deferral_bridge.ws",
+    "sourceSHA256": "4b25f16fb91d49d1c158c1300dcc1a3230384691e26266b6ac22db4b8755744c",
+    "checkpointSHA256": "2002f125701517730442fb9bb55d3410cd084d5e9a8fadfbf2992865623f8a5b",
+    "officialWCC": "root reported v24 exit0,26sources,225 CompiledCode assertions,251 Error-tag lines and362 warnings; source review/tests separate from runtime",
+    "compilerRecordIndependentlyInspectedByThisAgent": false
+  },
+  "pending": [
+    "native resource import/readback",
+    "native inline mouse hit/render and localized height/wrapping",
+    "native manual defer/restore and Next flow",
+    "real next-level return",
+    "controller standard-focus candidate binding/visual test",
+    "save/load disk durability",
+    "region/whole-visit model and grounded route navigation"
+  ],
+  "nativeUIRuntimeVerified": false,
+  "diskDurabilityVerified": false,
+  "installedV9Changed": false,
+  "originalProjectDatabaseChanged": false,
+  "remoteActionsPerformed": false,
+  "fullyCompleteAcceptedRequirements": 0,
+  "supersedesPrivateCandidate": "/tmp/witcher-audit/planner-deferrals-v2"
+}

@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "actualFailureArchive": "/mnt/data/user/agent-state/the-traveler/native-storage-codec59-native-20261009-v2",
+  "failurePhase": "before_WCC",
+  "failure": "CreateNew reservation collided because runner root still referenced prior d0c26 attempt",
+  "nativeSourceFailure": false,
+  "priorRemoteAttemptChanged": false,
+  "failed59bBundle": "/tmp/witcher-audit/native-storage-codec59-20261009-b12bdad1fcdd4c05ba25496d4d03119c",
+  "new59cBundle": "/tmp/witcher-audit/native-storage-codec59-20261009-7893af52142a46aeaf6bec3dc82e6107",
+  "new59cSourceManifestSHA256": "744122a23864176926065d0211e972c9172888477b4d6eff59ef2d7d6a3cd60a",
+  "new59cRunnerSHA256": "ce7c8720ed535b0175b2e594565e1b61f922cd336c6cec95aa87328c2c712c3b",
+  "sourceBytesUnchanged": true,
+  "generator": "mod-development/native-ui-probe/candidates/native-storage-codec-v2/prepare-wcc-bundle.py",
+  "generatorSHA256": "1c53c9ec27aab49fa490fce7811a6f34aa29986b13f3f554d8a58760443ab318",
+  "focusedTests": 8,
+  "independentReview": "ui_data_review, actual-template source approval",
+  "scope": "Trusted current C:-literal WCC templates; not a generic arbitrary-PowerShell path sanitizer",
+  "complete60OldV2MustNotRun": true,
+  "complete60NewV3": "/tmp/witcher-audit/run-preferences-copy60-20261009-v3",
+  "complete60NewV3ManifestSHA256": "c430bf2f94940d97f7591930a8dcce2699fbb343278736add5de9c83cf0d00de",
+  "nativeCompileOrDeploymentPerformedByAgent": false
+}

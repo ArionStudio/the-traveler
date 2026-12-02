@@ -1,0 +1,197 @@
+{
+  "kind": "native-cycle13-scoped-evidence",
+  "recordedAtUtc": "2026-10-08T04:33:50.497221+00:00",
+  "fullyAccepted": false,
+  "nativeScenarioFinished": true,
+  "actor": "Root performed Windows operations and visual review; child audited local receipts and two native captures only.",
+  "editorIdentity": {
+    "pid": 9728,
+    "startedUtc": "2026-10-08T04:16:24.7671458Z",
+    "project": "C:/WitcherMod/verification/desktop-runner-v1/project/traveler_automation/traveler_automation.w3edit",
+    "fixture": "C:/WitcherMod/verification/desktop-runner-v1/baseline/gamesaves/AutoSave_11eed1_7ea49800_4ee2eca.sav",
+    "state": "closed",
+    "notAfterUtc": "2026-10-08T08:00:00Z",
+    "startupFocusAttempted": true,
+    "projectFocusAttempted": true,
+    "viewportActivationAttempted": true,
+    "gameCloseFocusAttempted": true
+  },
+  "workerPid": 24980,
+  "workerSourceSHA256": "26a73ea99dd6a6d5149fb6cff9e5e63a0c6ce1533e0d64eb30971fb049bcaf96",
+  "structuralNativeMapHelper": {
+    "deployedSourceSHA256": "e2121af735667a82e9ada1d75197190607708f4b332e10b3a9df5d808c870d26",
+    "currentFrozenSourceSHA256": "372c9d860835493c0987cb3cf6b0b74e4589d3488d0354d9ef966bbfcc1e4a15",
+    "currentFrozenSourceCompiled": false,
+    "currentFrozenSourceRuntimeVerified": false,
+    "fixtureSequencePassed": true,
+    "scope": "One Novigrad clone fixture, console open, exact helper-owned map token1310; no keyboard readiness, automatic visual classifier or general popup catalogue claim.",
+    "nativePopupCauseFixtureVerified": true,
+    "popupObservation": {
+      "category": "overlay",
+      "nativeSubtype": "CR4OverlayPopup",
+      "visible": true,
+      "alpha": 100,
+      "blocking": false,
+      "scans": [
+        "open_initial",
+        "open_final",
+        "close_initial",
+        "close_final"
+      ]
+    },
+    "open": {
+      "request": 1310,
+      "nativeRequested": true,
+      "nativeConfigurationAndMapTimerEnd": true,
+      "capture": {
+        "path": "/mnt/data/user/agent-state/the-traveler/windows-resume-20261008/cycle13/73b2a08f5afa45b8aafc6ff3e7963015.png",
+        "sha256": "8c443c0e24de286e88ab0b972a5c419ad904d9046c3d5d764c8dce541129aa12",
+        "bytes": 4178432
+      },
+      "rootVisualMapVerified": true,
+      "childVisualMapVerified": true
+    },
+    "status": {
+      "request": 1311,
+      "configured": true,
+      "capture": {
+        "path": "/mnt/data/user/agent-state/the-traveler/windows-resume-20261008/cycle13/8b2c4eff597c416593d300bac7dd4fa4.png",
+        "sha256": "1786ecc660c4712b213c83dc6cc341f2ad5cde1ddafd5fa28740327ffa54caf9",
+        "bytes": 4184484
+      },
+      "rootVisualMapVerified": true
+    },
+    "close": {
+      "request": 1312,
+      "accepted": true,
+      "phase": "closing",
+      "capture": {
+        "path": "/mnt/data/user/agent-state/the-traveler/windows-resume-20261008/cycle13/3c2a61c248814ae0b10d4b9a78e97dd0.png",
+        "sha256": "a6aae13bf6300ec19f55f5737ac534201cef0462a7518e7ea397ed08f9a659fe",
+        "bytes": 4635501
+      },
+      "rootVisualGameplayVerified": true,
+      "childVisualGameplayVerified": true
+    },
+    "closedStatus": {
+      "request": 1313,
+      "phase": "closed",
+      "configured": false,
+      "capture": {
+        "path": "/mnt/data/user/agent-state/the-traveler/windows-resume-20261008/cycle13/dd43befa068d4314b4e03d6cbc2246d3.png",
+        "sha256": "57252320324f72d545baa553062205f5968410221bd12fd8ea4f935e3a67fb5e",
+        "bytes": 4650256
+      },
+      "rootVisualGameplayVerified": true
+    },
+    "readyClaim": false,
+    "renderClaim": false,
+    "keyboardClaim": false,
+    "logs": {
+      "native-map-open.log": {
+        "path": "/mnt/data/user/agent-state/the-traveler/planner-journal-browser-ui-20261008-v4/cycle13-partial-snapshots/native-map-open.log",
+        "sha256": "48632d11b744849d86895ccc57bb214f514a61b61a25ae558b0c21fdb0ceb689",
+        "bytes": 17708
+      },
+      "native-map-status.log": {
+        "path": "/mnt/data/user/agent-state/the-traveler/planner-journal-browser-ui-20261008-v4/cycle13-partial-snapshots/native-map-status.log",
+        "sha256": "525008a4870e93bf1d72dd3044227db5ed381b510dbbccd17701782dc0a2d3be",
+        "bytes": 630
+      },
+      "native-map-close.log": {
+        "path": "/mnt/data/user/agent-state/the-traveler/planner-journal-browser-ui-20261008-v4/cycle13-partial-snapshots/native-map-close.log",
+        "sha256": "e995602f91cc481c938cd463dd630be02af754d6af286e505a0065d99b1dba6f",
+        "bytes": 2821
+      },
+      "native-map-closed-status.log": {
+        "path": "/mnt/data/user/agent-state/the-traveler/planner-journal-browser-ui-20261008-v4/cycle13-partial-snapshots/native-map-closed-status.log",
+        "sha256": "3020fe402358cfb829bfc6ed54698716b580ef4a76c2c8a3bf58eb23dccd1736",
+        "bytes": 628
+      },
+      "browser-route-native.log": {
+        "path": "/mnt/data/user/agent-state/the-traveler/planner-journal-browser-ui-20261008-v4/cycle13-partial-snapshots/browser-route-native.log",
+        "sha256": "7de683a520e496d2fd4e4fa5977fa627289e0a5e7b2c91a2cf31fa63650a8157",
+        "bytes": 3412
+      }
+    },
+    "closeWarning": "[Error][Gui] Call to gui event 'OnCloseMenu' ('MapMenu' extra) failed",
+    "closeWarningAudit": "Owned helper uses stock HideMenu as CommonMenu does; HideMenu invokes animation or OnCloseMenu and stock MapMenu handles parent close. Normal gameplay and later exact root absence were observed. Cause of failed event is unresolved; no error-free or own-defect conclusion."
+  },
+  "cursorObservation": {
+    "receipt": {
+      "path": "/mnt/data/user/agent-state/the-traveler/windows-resume-20261008/cycle13/drag-native.json",
+      "sha256": "57712dc82f755fa0b92a45bfb1305a6d92567d9a8d8cabdff3cd8ce6eafe23b9",
+      "bytes": 8076
+    },
+    "count": 18,
+    "sameSpaceAndPhysicalAvailable": true,
+    "awarePhysicalMatchedAtSamples": true,
+    "maximumAbsDriftX": 1,
+    "maximumAbsDriftY": 0,
+    "positionsStableAcrossNineWaitPairs": true,
+    "cursorRecenteringObserved": false,
+    "completedIncrements": 8,
+    "workerElapsedMs": 740.3591,
+    "clientElapsedMs": 1427.1577440667897,
+    "buttonReleased": true,
+    "rootOversizedMapPanObserved": true,
+    "capture": {
+      "path": "/mnt/data/user/agent-state/the-traveler/windows-resume-20261008/cycle13/05a7b466b9de4165a018915125cc0ad1.png",
+      "sha256": "b43b6c14b65fad2dcf6eb6191a7b290d408a569e2942e1f2e8fd1ec0babbfb2c",
+      "bytes": 3959290
+    },
+    "preciseMapPanAccepted": false,
+    "scope": "Sparse bounded observations show no recentering at these sample points. They do not exclude motion between samples or establish proportional map drag."
+  },
+  "localRoute": {
+    "token": 1,
+    "generation": 2,
+    "status": "ok",
+    "pointCount": 8,
+    "nativeCalls": 122,
+    "localMs": 1,
+    "lengthMetres": 14.024821,
+    "receiveFrameAttachedDrawReceipts": true,
+    "groundVerified": false,
+    "fullRoutingAccepted": false,
+    "proof": {
+      "path": "/mnt/data/user/agent-state/the-traveler/planner-journal-browser-ui-20261008-v4/cycle13-partial-snapshots/browser-route-native.log",
+      "sha256": "7de683a520e496d2fd4e4fa5977fa627289e0a5e7b2c91a2cf31fa63650a8157",
+      "bytes": 3412
+    }
+  },
+  "cleanup": {
+    "endRequest": 1304,
+    "ownedPauseReleased": true,
+    "ownedSaveLockReleased": true,
+    "nativeGamePausedAtEnd": false,
+    "nativeSavesLockedAtEnd": false,
+    "endReceipt": {
+      "path": "/mnt/data/user/agent-state/the-traveler/windows-resume-20261008/cycle13/1791433624964667177-0010-console-receipt.json",
+      "sha256": "5e6859de3c1cb2fe1ad115ae86ee3839e46eb92bfe7f509bf38b130f2a7c0559",
+      "bytes": 762
+    },
+    "normalEditorCloseVerified": true,
+    "closeReceipt": {
+      "path": "/mnt/data/user/agent-state/the-traveler/windows-resume-20261008/cycle13/1791433660986509646-0044-close-complete.json",
+      "sha256": "536f230c8a3a94ad6dba05fbf56af80b55fb86b8ea94e03f3e0a3f4e3950c5ba",
+      "bytes": 79
+    },
+    "protectedBaselineSaveCount": 71,
+    "protectedBaselineHashesUnchanged": true,
+    "extraSaveRelatedFiles": 9,
+    "extrasExactSameAsCycle12": true,
+    "extraOrigin": "Same9 exact Steam Cloud downloads previously reconciled against App292030 log in cycle12; preserved. No new extra names in cycle13.",
+    "saveManifest": {
+      "path": "/mnt/data/user/agent-state/the-traveler/windows-resume-20261008/after-cycle13-saves.json",
+      "sha256": "853ccb84cdd3567970bec15d98a65d831c3f26e87c5797cd97ca56f6657040e8",
+      "bytes": 402
+    }
+  },
+  "caveats": [
+    "Fixture-scoped evidence; no five-cold/twenty-full-reload or complete-product acceptance.",
+    "Native close-event warning and prior localization/bootstrap assertions retained.",
+    "Current372 helper correction is source-only; cycle13 executed earlier e212-v3.",
+    "Native manual UI, dependency-certified itinerary, floor-safe routing, durable run/load identity, precise pan and final original INI restoration retain separate gates."
+  ]
+}

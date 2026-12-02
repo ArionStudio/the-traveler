@@ -1,0 +1,401 @@
+{
+  "schemaVersion": 1,
+  "kind": "private-native-checkpoint-library-v1",
+  "createdUtc": "2026-10-09T01:04:44.777147+00:00",
+  "status": "implemented_compiled_privately_native_gates_pending",
+  "source": {
+    "source/planner_checkpoint_library.ws": {
+      "repo": "/home/user/projects/private/the-traveler/mod-development/native-ui-probe/source/planner_checkpoint_library.ws",
+      "sha256": "cc50dea596a83e3f749af7167615c21ab1e9f27ad75c03d6d2d4010d0723e1e2",
+      "bytes": 32233
+    },
+    "source/PlannerCheckpointLibrary.as.inc": {
+      "repo": "/home/user/projects/private/the-traveler/mod-development/native-ui-probe/source/PlannerCheckpointLibrary.as.inc",
+      "sha256": "46a6c6c6e2c29f5a526e7371a279e3f7a8b155ef5ab87dd338911ecc43303e94",
+      "bytes": 20664
+    },
+    "source/planner-library-locales.json": {
+      "repo": "/home/user/projects/private/the-traveler/mod-development/native-ui-probe/source/planner-library-locales.json",
+      "sha256": "545b8b5974065d8c426d4eb89760ffe655b1133f90b17bd0f0e17a305b8fd158",
+      "bytes": 11949
+    },
+    "compose-checkpoint-library.py": {
+      "repo": "/home/user/projects/private/the-traveler/mod-development/native-ui-probe/compose-checkpoint-library.py",
+      "sha256": "be15427fa84e9c850e98728cf5c86b008a91b45f337b3b76669b512fcc7201c1",
+      "bytes": 2450
+    },
+    "test-checkpoint-library.py": {
+      "repo": "/home/user/projects/private/the-traveler/mod-development/native-ui-probe/test-checkpoint-library.py",
+      "sha256": "d86b5e4c2de9d4ac123914b85878b2dcd1cfff79b1d2d2587e5c8e0f0bb798b8",
+      "bytes": 21773
+    },
+    "test-checkpoint-library-ui.py": {
+      "repo": "/home/user/projects/private/the-traveler/mod-development/native-ui-probe/test-checkpoint-library-ui.py",
+      "sha256": "be54159e641075e67be028113e747bed5c247a9b3aab0dbd289e93f9dca409f8",
+      "bytes": 16045
+    },
+    "prepare-checkpoint-library-registration.py": {
+      "repo": "/home/user/projects/private/the-traveler/mod-development/native-ui-probe/prepare-checkpoint-library-registration.py",
+      "sha256": "639b23bd63e302d10ed0194b7faf8d6936fd28988895496eb4def12fabd72f7b",
+      "bytes": 4871
+    },
+    "test-checkpoint-library-registration.py": {
+      "repo": "/home/user/projects/private/the-traveler/mod-development/native-ui-probe/test-checkpoint-library-registration.py",
+      "sha256": "6abca402e82d67f65ff866837863e1e7e19f9be0ed8473b29ed9b8ad2e8f8238",
+      "bytes": 2280
+    },
+    "prepare-library-localization.py": {
+      "repo": "/home/user/projects/private/the-traveler/mod-development/native-ui-probe/prepare-library-localization.py",
+      "sha256": "bb023f26da03b511148ebd9e26d2aef5bb976a1c1cfec40b369dc67dea2f3ed3",
+      "bytes": 1412
+    },
+    "test-library-localization.py": {
+      "repo": "/home/user/projects/private/the-traveler/mod-development/native-ui-probe/test-library-localization.py",
+      "sha256": "27c873e89aae3342bedcd685cf9dd978d2a25fc12138ef516d1423e930c4f3d2",
+      "bytes": 3665
+    },
+    "CHECKPOINT-LIBRARY.md": {
+      "repo": "/home/user/projects/private/the-traveler/mod-development/native-ui-probe/CHECKPOINT-LIBRARY.md",
+      "sha256": "a57513be79ea19af16ed78d4d4d1a37dc775a0c8b2478c9ffc5891e1db37902a",
+      "bytes": 10400
+    },
+    "config/checkpoint-library/bin/config/base/the_traveler_library.ini": {
+      "repo": "/home/user/projects/private/the-traveler/mod-development/native-ui-probe/config/checkpoint-library/bin/config/base/the_traveler_library.ini",
+      "sha256": "9e2d8ac58554f661c83206cd71eb6d66191c4eaba88cd29b9029ec69e3c9d65a",
+      "bytes": 2169
+    },
+    "config/checkpoint-library/bin/config/r4game/user_config_matrix/pc/the_traveler_library.xml": {
+      "repo": "/home/user/projects/private/the-traveler/mod-development/native-ui-probe/config/checkpoint-library/bin/config/r4game/user_config_matrix/pc/the_traveler_library.xml",
+      "sha256": "86d64419aeabca047d079d970680c83660045a3ab53b1feab7854a1d8c9c106f",
+      "bytes": 269
+    }
+  },
+  "artifact": {
+    "path": "/mnt/data/user/agent-state/the-traveler/checkpoint-library-20261009-v1/panel_ingamemenu.candidate.swf",
+    "sha256": "189875bba54fcb2f6fd1e67df1f54712af7adaa5a731e118972f542da2e1e867",
+    "composedSourceSHA256": "51bb17a30b38f1ec7874616d8b14f68b55650ea0271e15749af14f3dffae10f1",
+    "emittedSourceSHA256": "9f1ee4aafdd584cfecfac597ee06d700ea68eb244ce55228455097faa59e50d2",
+    "baseSource": "/tmp/witcher-audit/main-menu-management-v3/scripts/red/game/witcher3/menus/mainmenu/IngameMenu.as",
+    "changedExistingMethods": [
+      "mgInit",
+      "mgHome",
+      "mgCancel",
+      "handleEntrySelected"
+    ],
+    "gate": {
+      "nativeAssetTagsByteIdentical": 1003,
+      "unownedNativeBodiesByteIdentical": 4523,
+      "unownedNativeBodiesMethodReferencesEquivalent": 4525,
+      "structuralGate": {
+        "schemaVersion": 1,
+        "valid": true,
+        "methodsChecked": 167,
+        "instructionsChecked": 12375,
+        "reachableInstructions": 12369,
+        "exceptionMethods": 2,
+        "exceptionHandlersSupported": true,
+        "exceptionEdgesConservative": true,
+        "typeVerification": false,
+        "nativeRuntimeVerified": false,
+        "failureCount": 0,
+        "failures": []
+      }
+    }
+  },
+  "localization": {
+    "kind": "private-native-checkpoint-library-localization-v1",
+    "source": "/mnt/data/user/agent-state/the-traveler/checkpoint-routing-20261009-v1/LocalEditorStringDataBaseW3_UTF8_mod.db",
+    "sourceSHA256": "4461df179c394ea3e998a14b94d1d2d5bdfc014932200127e8c51b278a696e9f",
+    "sourceUnchanged": true,
+    "candidate": "/tmp/witcher-audit/checkpoint-library-v1/LocalEditorStringDataBaseW3_UTF8_mod.db",
+    "candidateSHA256": "db442a2a36d696a7c3f7d9ef46cb5ad718f18c71be58b4ca92f4ee9103ec6ec1",
+    "idSpace": 10000135,
+    "keys": {
+      "the_traveler_library_confirm_forget": 10000135,
+      "the_traveler_library_confirm_replace": 10000136,
+      "the_traveler_library_confirm_unassign": 10000137,
+      "the_traveler_library_detached": 10000138,
+      "the_traveler_library_editing": 10000139,
+      "the_traveler_library_empty": 10000140,
+      "the_traveler_library_explicit_grouping": 10000141,
+      "the_traveler_library_forget": 10000142,
+      "the_traveler_library_history_unavailable": 10000143,
+      "the_traveler_library_library": 10000144,
+      "the_traveler_library_open_load": 10000145,
+      "the_traveler_library_unassigned": 10000146
+    },
+    "languages": [
+      "AR",
+      "BR",
+      "CN",
+      "CZ",
+      "DE",
+      "EN",
+      "ES",
+      "ESMX",
+      "FR",
+      "HU",
+      "IT",
+      "JP",
+      "KR",
+      "PL",
+      "RU",
+      "TR",
+      "ZH"
+    ],
+    "newTextVersions": 204,
+    "existingRowsPreserved": {
+      "LANGUAGES": 18,
+      "STRING_INFO": 135,
+      "STRINGS": 2924
+    },
+    "integrityCheck": "ok",
+    "foreignKeyErrors": [],
+    "nativeLocalizationDatabaseFormat": true,
+    "nativeRenderingVerified": false,
+    "remoteCloneInstalled": false,
+    "originalProjectDatabaseChanged": false,
+    "liveFilesChanged": false,
+    "requiresColdCloneStart": true
+  },
+  "registration": {
+    "schemaVersion": 1,
+    "sourceToken": "checkpoint-library-registration-v1",
+    "phase": "staged",
+    "group": "the_traveler_library",
+    "fields": 131,
+    "registryRecordsBound": 64,
+    "registryBanks": 2,
+    "discovery": {
+      "mode": "observed_directory_candidate",
+      "observationSHA256": "f51dfce9af4fa774e5d97d1f9789835dd105754b34fef4ecd7635b8fa7895364",
+      "completeListingDeclared": true,
+      "observedFiles": 76,
+      "matrixPath": "r4game/user_config_matrix/",
+      "nativeAutomaticXMLDiscoveryVerified": false,
+      "filelistsCreated": false
+    },
+    "files": [
+      {
+        "path": "bin/config/base/the_traveler_library.ini",
+        "sha256": "9e2d8ac58554f661c83206cd71eb6d66191c4eaba88cd29b9029ec69e3c9d65a",
+        "bytes": 2169
+      },
+      {
+        "path": "bin/config/r4game/user_config_matrix/pc/the_traveler_library.xml",
+        "sha256": "86d64419aeabca047d079d970680c83660045a3ab53b1feab7854a1d8c9c106f",
+        "bytes": 269
+      }
+    ],
+    "nativeSaveBytesWritten": false,
+    "originalSaveMembershipWritten": false,
+    "registryColdDurabilityVerified": false,
+    "nativeGroupRegistered": false,
+    "nativeEffectiveConfigRootVerified": false,
+    "profileFilesWritten": false,
+    "coldRestartRequired": true
+  },
+  "nativeBundle": {
+    "path": "/mnt/data/user/agent-state/the-traveler/checkpoint-library-20261009-v1/native41",
+    "localCompileRoot": "/tmp/witcher-audit/checkpoint-library-native-20261009-acae3a6a52d14658a419757b92a9b506",
+    "manifestSHA256": "17705b2d9d0f9c47bfa33c8e1edab864ffd0d45f49e82cb63d607a9a42454596",
+    "sourceCount": 41,
+    "baseline40ByteIdentical": true,
+    "newSourceBOMSHA256": "4baf8292b5951cede5419095e0ce7616eb9aa5fbf09f01fc7ef0aaa265dff3ad",
+    "nativeWCCVerified": false
+  },
+  "checks": [
+    {
+      "name": "native",
+      "exitCode": 0,
+      "cases": 28,
+      "mutants": 9,
+      "log": "/mnt/data/user/agent-state/the-traveler/checkpoint-library-20261009-v1/checks/native.log",
+      "logSHA256": "8d1f98da063810056541357aad7697339f24547119ec1478c7d09bd1fa4f5d91"
+    },
+    {
+      "name": "ui",
+      "exitCode": 0,
+      "cases": 16,
+      "mutants": 7,
+      "log": "/mnt/data/user/agent-state/the-traveler/checkpoint-library-20261009-v1/checks/ui.log",
+      "logSHA256": "0f9a2a11ce50e9239e71d551fe9900534daf38279e1cbf645fc62e522558a63c"
+    },
+    {
+      "name": "registration",
+      "exitCode": 0,
+      "cases": 5,
+      "mutants": 0,
+      "log": "/mnt/data/user/agent-state/the-traveler/checkpoint-library-20261009-v1/checks/registration.log",
+      "logSHA256": "01a9685662dd091542f57d04ab773327f3b73808b6e936ae22a8c54a52bb647c"
+    },
+    {
+      "name": "localization",
+      "exitCode": 0,
+      "cases": 6,
+      "mutants": 0,
+      "log": "/mnt/data/user/agent-state/the-traveler/checkpoint-library-20261009-v1/checks/localization.log",
+      "logSHA256": "ef007a87449f75fb93da01bdbc5323ffa6ead467bda57d7b568ee8678b18175b"
+    }
+  ],
+  "actualNativeToASPipelineCases": 1,
+  "actualEmittedCases": 16,
+  "independentReview": {
+    "nativeCoreAndDiagnosticsApprovedBy": "journal_adapter",
+    "nativeMenuFinalOwnershipFixPending": false,
+    "uiArtifactLocalizationRegistrationPending": false,
+    "nativeAndUIArtifactApprovedBy": "ui_data_review",
+    "localizationRegistrationIndependentReviewPending": false,
+    "scope": "native28+9; UI16+pipeline+7; emitted16; repeated asset/structural gate",
+    "localizationRegistrationApprovedBy": "ui_data_review"
+  },
+  "bounds": {
+    "registryRows": 64,
+    "nativeSaveEnumeration": 512,
+    "noteUnits": 2048,
+    "encodedTotalUnits": 262144
+  },
+  "claims": {
+    "nativeCompileVerified": true,
+    "nativeImportVerified": false,
+    "installed": false,
+    "nativeConfigGroupDiscoveryVerified": false,
+    "nativeRawStringCapacityVerified": false,
+    "nativeRenderingVerified": false,
+    "nativeKeyboardDeliveryVerified": false,
+    "registryColdDurabilityVerified": false,
+    "saveByteIdentityVerified": false,
+    "causalBranchesVerified": false,
+    "decisionHistoryAvailable": false,
+    "currentOrLastLoadedIdentityKnown": false,
+    "saveFilesWritten": false,
+    "windowsActionsPerformed": false
+  },
+  "acceptedRequirements": {
+    "namedRunSaveLibrary": "explicit grouping/notes implemented privately; history/comparison/default-loaded-preview pending",
+    "saveOrganization": "explicit hierarchy only; automatic new-run and causal branch evidence pending",
+    "unassignedSaves": "unassigned/native Load remains available; no automatic attachment",
+    "runOverview": "current/last loaded identity unavailable; no guess",
+    "branchCreationTiming": "no actual choice divergence detector",
+    "wholeRequirementsCompleted": 0
+  },
+  "nativeCompleteBundle": {
+    "path": "/mnt/data/user/agent-state/the-traveler/checkpoint-library-20261009-v1/native47-v2",
+    "localRoot": "/tmp/witcher-audit/checkpoint-library-world-selected-native-20261009-705dd0ea855a47dfb012396f9e2b2a18",
+    "sourceCount": 47,
+    "sourceBytes": 559460,
+    "manifestSHA256": "81afba867dbde9c59798299193950e209aa34dff429a2ff8628b2438b3379f4a",
+    "baseline40UnchangedCount": 39,
+    "guideVariantReverseByteExact": true,
+    "installedExtraReadbackReceipt": "/mnt/data/user/agent-state/the-traveler/installed-extra-sources-20261009-v1/receipt.json",
+    "nativeCompileVerified": true,
+    "installed": false,
+    "nativeCompilerExitCode": 1,
+    "typeCheckingOfNewLibraryNotProven": true,
+    "compilerFailure": "world-trail name-literal resource paths rejected before successful type checking",
+    "supersedesFailedNativeCompile": true,
+    "helperProvenance": {
+      "receipt": "/mnt/data/user/agent-state/the-traveler/checkpoint-library-20261009-v1/native47-v2-handoff-provenance.json",
+      "actualUploadedVersionPending": true,
+      "preCorrectionHelperSHA256": "586f7d92cf6b478460eeb39ea5a1af5c47c429b985b10eb5658a86edca5e15df",
+      "correctedLocalHelperSHA256": "b597a208ace7af468a4bc55628d92da79a563a4ebd9731bc29d2995f4a653136"
+    },
+    "independentLocalReview": {
+      "approvedBy": "ui_data_review",
+      "scope": "final corrected local47 source membership/hash map, only two Trail load calls changed; helper roots corrected locally",
+      "doesNotProveActualUploadedHelper": true
+    },
+    "rootReportedNativeResult": {
+      "processId": 7596,
+      "exitCode": 0,
+      "startedUtc": "2026-10-09T01:21:41Z",
+      "sourceOutputRoot": "/tmp/witcher-audit/checkpoint-library-world-selected-native-20261009-705dd0ea855a47dfb012396f9e2b2a18",
+      "actualUploadedHelperSHA256": "586f7d92cf6b478460eeb39ea5a1af5c47c429b985b10eb5658a86edca5e15df",
+      "logsRoot": "checkpoint-library-world-selected-native-20261009-f5ee5f5c557d43ad8ee1fee4b4f8542b",
+      "logsReadbackPending": true
+    }
+  },
+  "native41SupersededForNextCompleteCompile": true,
+  "failedNativeCompleteBundle": {
+    "path": "/mnt/data/user/agent-state/the-traveler/checkpoint-library-20261009-v1/native47-v2",
+    "localRoot": "/tmp/witcher-audit/checkpoint-library-world-selected-native-20261009-705dd0ea855a47dfb012396f9e2b2a18",
+    "sourceCount": 47,
+    "sourceBytes": 559460,
+    "manifestSHA256": "81afba867dbde9c59798299193950e209aa34dff429a2ff8628b2438b3379f4a",
+    "baseline40UnchangedCount": 39,
+    "guideVariantReverseByteExact": true,
+    "installedExtraReadbackReceipt": "/mnt/data/user/agent-state/the-traveler/installed-extra-sources-20261009-v1/receipt.json",
+    "nativeCompileVerified": false,
+    "installed": false,
+    "nativeCompilerExitCode": 1,
+    "typeCheckingOfNewLibraryNotProven": true,
+    "compilerFailure": "world-trail name-literal resource paths rejected before successful type checking",
+    "supersedesFailedNativeCompile": true,
+    "compileEvidence": [
+      {
+        "path": "/mnt/data/user/agent-state/the-traveler/checkpoint-library-20261009-v1/native47/compile-library-world-selected-v1-receipt.json",
+        "sha256": "023f638958d48f1c630a0563f1d504cb64f1621df66e53af045e14a597e39b31"
+      },
+      {
+        "path": "/mnt/data/user/agent-state/the-traveler/checkpoint-library-20261009-v1/native47/compile-library-world-selected-v1-stdout.txt",
+        "sha256": "c2a16f91ef2f12f3d4f3c470dc94c3bca1bd536b719ab6af30f64e65a4ca9f00"
+      },
+      {
+        "path": "/mnt/data/user/agent-state/the-traveler/checkpoint-library-20261009-v1/native47/compile-library-world-selected-v1-stderr.txt",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "path": "/mnt/data/user/agent-state/the-traveler/checkpoint-library-20261009-v1/native47/invocation-stdout.txt",
+        "sha256": "5d7a560ce82a2e33656ca606a50dd2851d0f2d9292cc39cd3baf3d9def3ac6fc"
+      },
+      {
+        "path": "/mnt/data/user/agent-state/the-traveler/checkpoint-library-20261009-v1/native47/invocation-stderr.txt",
+        "sha256": "5312cc4b71002d41c67e6148181338f91e75246d2f8183d7bd86934e281287e1"
+      }
+    ]
+  },
+  "nativeNextBundle": {
+    "schemaVersion": 1,
+    "kind": "frozen-local-complete49-compile-readiness",
+    "localRoot": "/tmp/witcher-audit/checkpoint-library-world-selected-native-20261009-3431ba0695b64263a3eb03852c0542b0",
+    "files": {
+      "bundle.json": "0514a6d68ec8c5e32dd51e9c31a3543784f1c13fdfa6ffffaccf4261eee889a8",
+      "native-staged-source-hashes.json": "bc80dbeae6fae0f96d4e18dd68c2e002be84bdf0f91c1bab521a65980eae5304",
+      "compile.ps1": "5d4e744e852ae3542979ed7f1407d16399a5708b6bbf9f0706de073cf96f1263",
+      "run-tool.ps1": "403614982a56f422277dd7777abb7d437c50e048eafcea98ff9102be5b0fcb5f"
+    },
+    "sourceCount": 49,
+    "sourceBytes": 590911,
+    "baseline47ByteExact": true,
+    "sourceMembershipHashValidated": true,
+    "uniqueHelperRootsValidated": true,
+    "nativeExecutionVerified": true,
+    "postHandoffMutationsPermitted": false,
+    "archive": "/mnt/data/user/agent-state/the-traveler/checkpoint-library-20261009-v1/native49",
+    "nativeResult": {
+      "report": "/mnt/data/user/agent-state/the-traveler/completion-native-compile-20261009-v4/report.json",
+      "reportSHA256": "f486a286f94bf59fe40cd4b7fa276fd9cc25c1515f40f1a40f4531b2732c6b13",
+      "exitCode": 0,
+      "generatedNodesRootReported": 88517,
+      "sourceCount": 49,
+      "scriptOrWccErrors": [],
+      "totalErrorTaggedLines": 422,
+      "warningsAndEngineAssertionsRemain": true,
+      "runtimeVerified": false
+    }
+  },
+  "nativeCompileScope": "exact final49 native WCC accepted, zero Script/CoreScript/WCC compile errors;422 Error-tag baseline/assert lines retained, not warning-free",
+  "installationPlan": {
+    "path": "/mnt/data/user/agent-state/the-traveler/checkpoint-library-20261009-v1/installation-v3/installation-plan.json",
+    "runnable": false,
+    "nativeUIImportRequired": true,
+    "nativePreflightRequired": true,
+    "sourceCount": 49,
+    "packageRows": 54,
+    "privateDirectory": "/tmp/witcher-audit/checkpoint-library-installation-20261009-8f2eded64ab948058e2856ae819bdfea",
+    "preflightSHA256": "f077421d2ff0462d904da42c5eb794193e199a8f1507d1b5b47af0c6784bf7d8",
+    "planSHA256": "0c0e5705d9246123764a10bbc90f79a6b22addabfd76fc7e712f32ee71dacaf9",
+    "independentSourceAndPathReviewApprovedBy": "ui_data_review"
+  },
+  "runtimeOverlayGuardReport": "/mnt/data/user/agent-state/the-traveler/checkpoint-library-20261009-v1/runtime-overlays-v1/report.json"
+}

@@ -1,0 +1,38 @@
+{
+  "receipt": {
+    "Name": "compile-journal-catalogue-probe-v1",
+    "Executable": "C:\\WitcherMod\\verification\\g0-isolated\\toolkit\\bin\\x64_RedKit\\wcc_lite.exe",
+    "GameLaunchRequested": false,
+    "ProcessId": 18472,
+    "StartedUtc": "2026-10-07T23:38:16.6599957Z",
+    "Status": "exited",
+    "ExitCode": 0,
+    "Arguments": "compilescripts C:\\WitcherMod\\verification\\g0-isolated\\depot\\scripts -patch=C:\\WitcherMod\\verification\\journal-catalogue-probe-20261008-v1\\source -out=C:\\WitcherMod\\verification\\journal-catalogue-probe-20261008-v1\\outputs\\v1\\ -agreetoterms -noninteractivecrash -uncookDir C:\\WitcherMod\\verification\\g0-isolated\\depot\\ -workspaceDir C:\\WitcherMod\\verification\\journal-catalogue-probe-20261008-v1\\workspace\\"
+  },
+  "sourceHashes": {
+    "mod-development/native-ui-probe/source/planner_journal_catalogue.ws": "5bcae8dd17998538307597240ec393248b6618ca12c89042bf1b51f34628ca89",
+    "mod-development/verification/probes/traveler_journal_catalogue_probe.ws": "45af722a5e5c635034b83ad017d05a3a0f2f4a0792a61780284de6118a4a483c",
+    "mod-development/native-ui-probe/test-journal-catalogue.py": "75a0be396a2fd16c9ef0716f4d9c2e02f2e30cc18fc0376dbbc6c136106f0f01"
+  },
+  "blobBytes": 8872,
+  "blobSha256": "f0d274cafa40a28aa5771f8606f28c3bc71beb994106dc3b88e965c7a77dc1e9",
+  "symbols": {
+    "traveler_probe_journal_catalogue": true,
+    "traveler_journal_catalogue_find_map": true,
+    "OnPlannerRequestJournalCatalogue": true,
+    "TravelerCatalogueReceiptContext": true,
+    "TRAVELER_JOURNAL|request=": true
+  },
+  "scriptErrors": 0,
+  "bootstrapErrors": 26,
+  "metadataAsserts": 5,
+  "tests": {
+    "collector": 45,
+    "probe": 4,
+    "mutations": 5
+  },
+  "runtimeLoaded": false,
+  "deployed": false,
+  "directEventInvocationAcceptedByOfficialCompiler": true,
+  "runCommandWithAlreadyOpenMap": "traveler_probe_journal_catalogue(101)"
+}

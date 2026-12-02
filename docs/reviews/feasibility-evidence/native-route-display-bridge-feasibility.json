@@ -1,0 +1,13 @@
+{
+  "kind": "native-route-display-bridge-feasibility-v1",
+  "privateEvidence": "/mnt/data/user/agent-state/the-traveler/native-route-proof-20261007/route-display-bridge-v1/bridge-feasibility.json",
+  "evidenceSHA256": "64d7edacf5347ed726a236291bbd02a0a12f180859d280686fec4780d6cefd23",
+  "finding": "InvokeSelf* uses primitive SFlashArg values and returns void. The supported structured-data seam is SetFlashObject/SetFlashArray with registered GameEvent callback.",
+  "proposedHandshake": "Explicit owned AS request carries primitive request/session identity, map generation and actual native image key. WS validates map/world context before object-pushing route XYZ; AS rejects stale/session-mismatched data and consumes on a later owned frame.",
+  "perInstanceGenerationOnly": true,
+  "ownershipMarkerIsProvenance": false,
+  "driverImplemented": false,
+  "nativeRenderingVerified": false,
+  "liveProjectChanged": false,
+  "sourceFilesArchived": 7
+}

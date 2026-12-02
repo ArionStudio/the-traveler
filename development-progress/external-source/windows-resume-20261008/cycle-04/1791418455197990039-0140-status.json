@@ -1,0 +1,46 @@
+{
+  "foreground": 203272,
+  "windows": [
+    {
+      "hwnd": 203272,
+      "pid": 16264,
+      "startedUtc": "2026-10-08T00:12:30.0200156Z",
+      "title": "Error",
+      "enabled": true,
+      "minimized": false,
+      "rect": [
+        751,
+        1764,
+        1387,
+        1939
+      ]
+    },
+    {
+      "hwnd": 460362,
+      "pid": 16264,
+      "startedUtc": "2026-10-08T00:12:30.0200156Z",
+      "title": "Welcome",
+      "enabled": false,
+      "minimized": false,
+      "rect": [
+        643,
+        1390,
+        1518,
+        2390
+      ]
+    }
+  ],
+  "id": "0f92f66b4a894a618c88c5e8bd5f5bdf",
+  "ok": true,
+  "elapsedMs": 66.9479,
+  "workerPid": 16848,
+  "editorProcesses": [
+    {
+      "pid": 16264,
+      "startedUtc": "2026-10-08T00:12:30.0200156Z",
+      "session": 1
+    }
+  ],
+  "session": 1,
+  "clientElapsedMs": 412.8894789610058
+}

@@ -1,0 +1,117 @@
+{
+  "atUtc": "2026-10-06T14:40:32.910143+00:00",
+  "method": "Static native AS/WS source inspection and official REDkit DLC mounter documentation; read-only only. No UI compilation, authoring import, installation or native screen run.",
+  "sources": [
+    {
+      "relative": "scripts/game/gui/main_menu/ingameMenu.ws",
+      "lines": "577-586,803-883",
+      "sha256": "7ff28bec9cea34b55364160df7f2929dcee0aa2e7a5c7530cc77449405e50516",
+      "bytes": 163906
+    },
+    {
+      "relative": "profile-storage/content/content0/scripts/game/gui/r4guimanager.ws",
+      "lines": "1126-1135,1365-1374",
+      "sha256": "5d3b3c9259364c15a071a55f2fd7d90185cba1dbe0c065ae9b9e50d307748312",
+      "bytes": 51952
+    },
+    {
+      "relative": "redkit/r4data/gameplay/gui_new/actionscript/red/game/witcher3/controls/W3ScrollingList.as",
+      "lines": "54,519-546",
+      "sha256": "84bed5db5037923cc605a9cf345f4a2a3a07da932ab8468219441d54ae202410",
+      "bytes": 25243
+    },
+    {
+      "relative": "redkit/r4data/gameplay/gui_new/actionscript/red/game/witcher3/modules/CollapsableTabbedListModule.as",
+      "lines": "44,587-629",
+      "sha256": "34ee97f20ab99f3cededd9cc86dfaab0d87fbb439ea29fd48f9a60c4c4b13621",
+      "bytes": 18926
+    },
+    {
+      "relative": "redkit/r4data/gameplay/gui_new/actionscript/red/game/witcher3/menus/modmenu/W3TextInput.as",
+      "lines": "38,64,92-93,127,233-244,556-557,628",
+      "sha256": "fffb313cdd1479a3dfb922515376a4425352f66a93384e38a6473d010ac1724f",
+      "bytes": 25939
+    },
+    {
+      "relative": "scripts/game/gui/menus/modmenu_states/modMenuStates.ws",
+      "lines": "559-580,594-643",
+      "sha256": "698cffd2b031f25c539a135986d637d96ed62cc809c2b2ee172a67ea0199f882",
+      "bytes": 16050
+    }
+  ],
+  "officialReferences": [
+    {
+      "url": "https://cdprojektred.atlassian.net/wiki/spaces/W3REDkit/pages/6328346/DLC%2BMods",
+      "claim": "Scaleform-content DLC mounter can register resources from a separate DLC path. Does not by itself prove new arbitrary menu registration, compatible live insertion or UI build pipeline."
+    }
+  ],
+  "findings": [
+    {
+      "finding": "Native scrolling/tabbed list components contain controller/keyboard navigation and selection handling. Reuse patterns/components after integration tests, not an assumption that a custom hierarchy/list works out of the box.",
+      "sources": [
+        "redkit/r4data/gameplay/gui_new/actionscript/red/game/witcher3/controls/W3ScrollingList.as",
+        "redkit/r4data/gameplay/gui_new/actionscript/red/game/witcher3/modules/CollapsableTabbedListModule.as"
+      ]
+    },
+    {
+      "finding": "Native W3TextInput has multiline-related code and default textField.maxChars=50; virtual keyboard state has PC handling and cursor ownership specialised for CR4ModMenu. Long notes need adapted limits/editor and cursor/focus lifecycle in planner, not blind copying or truncation.",
+      "sources": [
+        "redkit/r4data/gameplay/gui_new/actionscript/red/game/witcher3/menus/modmenu/W3TextInput.as",
+        "scripts/game/gui/menus/modmenu_states/modMenuStates.ws"
+      ]
+    },
+    {
+      "finding": "RequestMenu/RequestSubMenu used for existing menus, and parent visibility restored on child close. Source calls prove a stack/navigation pattern, not registration of a new planner root/menu resource.",
+      "sources": [
+        "scripts/game/gui/main_menu/ingameMenu.ws",
+        "profile-storage/content/content0/scripts/game/gui/r4guimanager.ws"
+      ]
+    },
+    {
+      "finding": "Reusing native Mods/store text widgets does not make the publishing/account screen the right place for planner settings or notes. Separate planner feature access and native Mods distribution."
+    },
+    {
+      "finding": "CR4IngameMenu reads config wrapper then distinguishes CR4CommonMainMenuBase from in-game parent and activates native mainMenu/inGame tags. Existing UI supports separate pre-load and session settings context; no proof of planner menu registration or independent archive persistence.",
+      "source": "scripts/game/gui/main_menu/ingameMenu.ws",
+      "lines": "305-342"
+    },
+    {
+      "finding": "Common main menu enters native main-menu state and uses configuration before handing to IngameMenu. Its HUD update checks for null; planner must separately guard absent player/world/session.",
+      "source": "profile-storage/content/content0/scripts/game/gui/commonMainMenuBase.ws",
+      "lines": "6-60,91-105"
+    }
+  ],
+  "unknowns": [
+    "New menu/resource/definition registration on installed 5.00c and source-to-REDSWF cook/import path.",
+    "Custom UI native symbols and parent/child return/focus/pause ownership; no scene/input leak.",
+    "Long Unicode/IME notes and controller virtual keyboard in map, pause and pre-load contexts.",
+    "Can limited existing-menu extensions and isolated resources coexist with other worldmap/HUD/load-menu mods; script annotations do not automatically merge Flash resource edits.",
+    "Independent registry/metadata/file export and pre-load archive access remain G3 gated."
+  ],
+  "nativeRuntimeTested": false,
+  "productionAppChanged": false,
+  "windowsFilesChanged": false,
+  "updatedAtUtc": "2026-10-06T14:51:55.709347+00:00",
+  "resourceInventory": {
+    "scopedDefinitionCandidates": 84,
+    "rootFiles": 86,
+    "menuRegistrationProved": false,
+    "note": "Scoped installed REDkit file-name scan and gameplay resource XML text inspection did not resolve custom menu registration. Not exhaustive native depot audit; does not prove unsupported."
+  },
+  "additionalReadOnlySearch": {
+    "actualScriptSymbolSearch": [
+      "RegisterMenu",
+      "MenuDefinition",
+      "GuiDefinition",
+      "GuiConfig",
+      "ScaleformContentDLCMounter",
+      "ResourceDefinitionsDLCMounter"
+    ],
+    "matches": 0,
+    "interpretation": "No matches in installed loose game WitcherScript sources. Not proof that menu registration is impossible; engine native API/definitions and prepared depot may contain mechanism.",
+    "resourceXml": "Installed REDkit gameplay/globals/resources/gameplay.xml checked for mainmenu/mapmenu/redgui/redswf, no targeted menu references found. SHA c0eb1540bca7d6dc8ec85b5c69dd144f8c4520ce05a125fe0b2c17159d8044ea. Resource/depot inspection remains partial.",
+    "officialUiTutorial": "https://www.youtube.com/watch?v=xngLUpXj2Hs",
+    "officialIndex": "https://cdprojektred.atlassian.net/wiki/spaces/W3REDkit/pages/28737537/Video%2Btutorials",
+    "tutorialScope": "Official index/API confirms UI Modding video link. Transcript/exact new-menu recipe not recovered, video not watched or executed; no new registration/build proof claimed."
+  }
+}

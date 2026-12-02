@@ -1,0 +1,98 @@
+Jawne żądanie krótkiej trasy — prywatny kandydat UI
+
+Fragmenty własne: source/PlannerRouteRequestProbe.as.inc i
+source/PlannerRouteDisplayProbe.as.inc. compose-route-probe.py przyjmuje
+prywatną kopię istniejącego v23 MapMenu.as; wynik zapisuje tylko pod /tmp.
+Kompozycja sprawdza identyczność wszystkich 35 metod wp*, bez zmian formatowania.
+Nie wdraża pliku ani nie uruchamia gry. Nie publikuje pełnego źródła MapMenu.
+
+Kontrola offline:
+  PYTHONDONTWRITEBYTECODE=1 python3 mod-development/native-ui-probe/test-route-request-probe.py
+  PYTHONDONTWRITEBYTECODE=1 python3 mod-development/native-ui-probe/test-route-display-probe.py
+Testy wykonują rzeczywiste własne metody AS po ograniczonym usunięciu typów;
+mockują natywne eventy, grafikę i drzewo wyświetlania. Nie są wykonaniem AVM2.
+
+Kontrakt z własnym mostem WS:
+- Publiczne RequestTravelerRouteProbe(token:int, worldPath:String, dx:int, dy:int,
+  mapSize:Number, textureSize:int, imagePath:String). Parametry mapy pochodzą
+  z bieżącego m_shownArea w WS, nie z zapamiętanej kolejności callbacków.
+  Poprawne jawne żądanie konfiguruje wyłącznie własną projekcję/nakładkę;
+  nie wywołuje natywnego SetMapSettings i nie zmienia pan/zoom.
+- CALL OnTravelerRouteProbeRequest(token, generation, imagePath, worldPath, dx, dy).
+- Binding map.traveler.route.probe: token, generation, imagePath, worldPath,
+  status i points:Array. Tylko status="ok" daje 2–25 oryginalnych rekordów
+  {x:Number,y:Number,z:Number,source:"the-traveler-owned-fixture"}.
+- CALL OnTravelerRouteProbeCancel(token) zwalnia wyłącznie własny pasujący
+  kontekst WS. Przeterminowane/obce odpowiedzi nie anulują nowszego żądania.
+  Świeży token odrzucony przed CALL również jest jawnie anulowany.
+- CALL OnTravelerRouteProbeRejected(token, reason) podaje jedną konkretną
+  przyczynę odrzucenia świeżego żądania: inactive, stage_unavailable,
+  wrong_layer, loading, invalid_world, invalid_target, invalid_map_size,
+  invalid_texture_size, invalid_image_path, invalid_clock albo
+  map_configuration_unavailable. Stare/reused tokeny nie odrzucają ani
+  nie anulują bieżącego żądania.
+
+Akceptacja ręczna po osobnej kompilacji/importowaniu i kontrolowanym wczytaniu:
+1. Użytkownik otwiera istniejącą mapę. Samo otwarcie/configUI/SetMapSettings
+   rejestruje binding; nie żąda obliczenia trasy ani nie rysuje próbnej geometrii.
+2. Na już otwartej mapie wywołuje własne traveler_probe_map_route(2,0).
+   Jawne parametry mapy naprawiają przypadek inicjalizacji: natywne
+   OnConfigUI wywołuje SetMapSettings przed rejestracją map.current.area.id;
+   późniejszy cache callback obszaru unieważnia wcześniejsze ustawienia.
+   Test odtwarza rzeczywiste seamy z prywatnie złożonego MapMenu, a żądanie
+   ponownie ustala poprawną własną generację/projekcję bez automatycznego query.
+   Most WS odpowiada za natywny świat/mapę, monotoniczny token i solver.
+3. Odpowiedź jest kopiowana i sprawdzana przed projekcją. Dopiero kolejny własny
+   ENTER_FRAME przekazuje komplet do display probe. Nowe żądanie usuwa stare.
+4. Sprawdza widoczną złotą linię i dwa małe złote punkty na jej rzeczywistych
+   końcach. Punkty nie tworzą nowych współrzędnych ani połączeń.
+   Przesuwanie/powiększanie i maska mapy mają nadal należeć do natywnej mapy.
+   Screenshot użytkownika potwierdza widoczny wynik; same polecenia grafiki
+   lub log display_submitted nie potwierdzają natywnego renderowania.
+5. Zmiana obszaru/settings/reinitializacja/zamknięcie/unload usuwa własną
+   nakładkę, kolejkę i własny listener oczekiwania. Stara odpowiedź nie wraca.
+   Odpowiedź po ponad 2 s lub cofnięciu/wrap getTimer jest odrzucana.
+
+Ten fragment zachowuje natywne pan/zoom/projekcję, piny i typografię Planera.
+Nie prowadzi postaci, nie uruchamia mapy ani nie zapisuje gry. Widoczna krótka
+trasa pozostaje lokalnym kandydatem; jej wyświetlenie nie dowodzi pełnego
+routingu dróg, poprawnego piętra, przejścia przez drzwi ani jazdy konnej.
+
+Diagnostyka odbioru i wyświetlania (kandydat; natywny wynik nadal wymaga próby):
+- trace("TRAVELER_ROUTE_UI|token=...|stage=...") emituje maksymalnie 16 wpisów
+  na jawne żądanie. Niezmienione klatki nie dodają logów. Nowe żądanie zeruje
+  limit; brak żądania nie uruchamia logowania ani obliczeń nawigacji.
+- Kolejność udanej publikacji: request_dispatched, receive_called,
+  received_matching, queued,
+  frame_consumed, display_attached, draw_commands_issued. Samo received_matching
+  nie oznacza walidacji współrzędnych; queued oznacza skopiowaną poprawną tablicę.
+- receive_called loguje wejście po guardzie reentrancy, przed odczytem getterów:
+  pending, typeof data, test Array. Brak dalszego received_matching może oznaczać
+  odrzucenie typów/identyfikatorów; receive_ignored podaje invalid_identity_type_or_value
+  i typy token/generation albo foreign_identity. Nie serializuje danych i nie
+  zmienia trasy/kolejki przy obcej odpowiedzi.
+- received_matching podaje typ records, test Array i liczbę punktów. To pozwala
+  rozpoznać niezgodny wrapper Flash, bez logowania obiektów ani całej geometrii.
+- draw_commands_issued podaje skończone granice projekcji, viewport i jedynie
+  konserwatywne przecięcie AABB, widoczność/alpha własnego root i line oraz hub,
+  a także przypisanie własnej maski. display_attached podaje indeksy root/pin/crosshair
+  oraz placement=above-native-markers. Próba v6 wstawia wyłącznie własny root jako
+  ostatnie dziecko HubMap, nad pinami i celownikiem, żeby sprawdzić zasłanianie.
+  Kolejność, grafika i maski natywnych dzieci pozostają bez zmian. Geometria,
+  projekcja i własna maska są takie same jak w v5. To warstwa diagnostyczna;
+  kolejność docelowej nakładki wymaga osobnej decyzji po wyniku natywnym.
+  Przecięcie AABB nie dowodzi widocznych pikseli ani dokładnego przecięcia linii.
+  Ten log nie potwierdza natywnego renderowania, działania GPU czy przodków UI.
+- clear/rejected podaje powód przerwania. map_settings/current_area/reinitialize
+  identyfikuje natywny callback unieważniający żądanie; freshness oznacza
+  istniejący limit/czas, driver_context oznacza istniejącą kontrolę sesji.
+  Nie zmieniono limitu 2 s ani ustawień renderowania. Zmieniono tylko pozycję
+  własnej nakładki w kolejności dzieci HubMap, zgodnie z opisem próby v6 powyżej.
+- Publiczne GetTravelerRouteProbeStatus():String zwraca ostatni ograniczony
+  opis etapu także po wyczerpaniu limitu trace; nie uruchamia query ani frame.
+- Audyt prywatnego HubMap.pcode: WorldXToMapX (linie 8059–8101) i
+  WorldYToMapY (8103–8146) potwierdzają skalę 2*textureSize/mapSize i negację Y.
+  Natywne zerowanie alpha na 711–727 dotyczy mcLodContainer,
+  mcGradientContainer i mcHubMapPinContainer, nie własnego root jako rodzeństwa.
+  Pan/zoom przenosi mcHubMapContainer oraz pin container (6620–6645).
+  Hierarchia i widoczność rzeczywistego timeline nadal są bramką próby natywnej.

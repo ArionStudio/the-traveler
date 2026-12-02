@@ -1,0 +1,35 @@
+{
+  "read_only_analysis": true,
+  "no_code_config_gui_or_native_mutations": true,
+  "full_log": "/mnt/data/user/agent-state/the-traveler/localization-cache-cycle07-20261008/editor-0.log",
+  "full_log_bytes": 11436530,
+  "full_log_sha256": "c18a16347388b2c5391d8bd16bb00e96e55c20fde0ba629be9849ca3d166a690",
+  "request": 702,
+  "collector_receipt": "[2026.10.08 03:05:46][Info][Script_TheTravelerProbe] TRAVELER_JOURNAL|request=702|context=native-probe:702|result=ok|quests=6|objectives=8|visited=104|local_ms=3",
+  "assertion": "localizationCache.cpp:168 (m_usedCacheSize <= MAX_CACHE_SIZE)",
+  "assertions_total_captured": 1936,
+  "assertions_before_probe_second": 1932,
+  "assertions_probe_second_before_receipt": 3,
+  "assertions_after_receipt": 1,
+  "first_assertion": "[2026.10.08 03:02:30][Error][Assert] [E:\\Main.Lava\\dev\\src\\common\\engine\\localizationCache.cpp:168] ( m_usedCacheSize <= MAX_CACHE_SIZE ). ",
+  "preprobe_map_console_assertions": 10,
+  "context": "/mnt/data/user/agent-state/the-traveler/localization-cache-cycle07-20261008/editor-0-probe-context.txt",
+  "baseline_comparison": {
+    "cycle05_fresh_load": 1920,
+    "cycle06_fresh_load": 1922,
+    "cycle07_fresh_load": 1922
+  },
+  "native_import_source": "/tmp/witcher-feasibility-current/ground-route-full-imports/scripts/game/localizedContent.ws",
+  "native_import_source_sha256": "1ecf895e7710cf283f372ee6ea8b48e8cc99f9571a30eaa5b11bd3c7c3956686",
+  "exported_signatures": [
+    "GetLocStringById(stringId:int):string",
+    "GetLocStringByKey(stringKey:string):string",
+    "GetLocStringByKeyExt(stringKey:string):string"
+  ],
+  "no_exported_bypass_flag_or_nocache_variant_found": true,
+  "installed_config_files_scanned": 62,
+  "localization_cache_config_matches": 0,
+  "finding": "Cache assertion occurs before collector success in this verification configuration, including earlier cycles. Three additional assertions are immediately probe-correlated; causation versus already-saturated native cache is not isolated. Successful collector receipt is execution evidence, not a clean or error-free run.",
+  "next_diagnostic_if_needed": "Compare matched cold fixture before/after a bounded title-lookup diagnostic, logging numeric stringId/ordinal only; do not modify native cache capacity or invent bypass flags.",
+  "fixture_loading_assertions": 1922
+}

@@ -1,0 +1,107 @@
+{
+  "schemaVersion": 1,
+  "kind": "world_route_native_parser_candidates",
+  "primarySchema": "https://github.com/WolvenKit/WolvenKit-7/tree/c3c1c2028177de37c97a2706412b499a5c04cbf4",
+  "files": [
+    {
+      "path": "gameplay/the_traveler/world_route/traveler_route_left.w2ent",
+      "size": 2295,
+      "sha256": "9a254b024f0820eb75dff5a4d151a93d3a85dc0df5f605c7cc006d8a801faef5"
+    },
+    {
+      "path": "gameplay/the_traveler/world_route/traveler_route_right.w2ent",
+      "size": 2299,
+      "sha256": "1585102426ad0eadd20e5ad2ba2bfb8a8c99077c3c0ccdbce77c1735e6ac9da3"
+    },
+    {
+      "path": "fx/the_traveler/world_route/traveler_route_mist.w2p",
+      "size": 3557,
+      "sha256": "09855e15f45848a019b72653989e387ecc09a4d0d8c1bc554760092c8a741433"
+    }
+  ],
+  "stockParticleSHA256": "eeaf96b0b50b1ab314ef0e79f29e0f9d43a450b749fde7410e85e3b79fc651f9",
+  "nativeParserVerified": false,
+  "nativeDependencyResolutionVerified": false,
+  "nativeRenderVerified": false,
+  "questGraphCopied": false,
+  "nativeOnlyEntityClasses": true,
+  "initialVisibilityFlags": [],
+  "initiallyEnabledVerified": false,
+  "initialVisibilityVerified": false,
+  "automaticProductActivation": false,
+  "nextContentVerified": false,
+  "remoteRoot": "C:/WitcherMod/verification/world-route-native-parser-20261009-1f20ee2ddbd846f1a5c736301ff358f6",
+  "resourceWorkspace": "C:/WitcherMod/verification/world-route-native-parser-20261009-1f20ee2ddbd846f1a5c736301ff358f6/workspace",
+  "fixedCookOperationNames": [
+    "cook-worldtrail-mist",
+    "cook-worldtrail-left",
+    "cook-worldtrail-right"
+  ],
+  "immediateExternalDependencies": [
+    {
+      "path": "environment/textures_tileable/decals/human/human_footprint_shoe_left_mud.xbm",
+      "sha256": null,
+      "preparedDepotPresent": false
+    },
+    {
+      "path": "environment/textures_tileable/decals/human/human_footprint_shoe_right_mud.xbm",
+      "sha256": null,
+      "preparedDepotPresent": false
+    },
+    {
+      "path": "fx/environment/chimney_smoke/chimney_smoke_mat1.w2mi",
+      "sha256": "39d1485168ca07d89597256a9d4f38a53a299f0b630a1a6233b9ffdc0d58a451",
+      "source": "C:/Program Files (x86)/Steam/steamapps/common/The Witcher 3 REDkit/r4data/fx/environment/chimney_smoke/chimney_smoke_mat1.w2mi",
+      "preparedDepotPresent": false
+    }
+  ],
+  "nativeClassRegistrationNeeded": false,
+  "recursiveDependencyClosureVerified": false,
+  "toolHelperProvenance": "/tmp/witcher-audit/completion-integration-20261009-db088e97294941f4bc125dcf43aeae33/run-tool.ps1",
+  "dependenciesPrepared": false,
+  "nativePSParseVerified": false,
+  "nativeCSharpCompileVerified": false,
+  "scripts": {
+    "cook.ps1": "d2d5bdca8a36d33ec2710efdf6be6a8c9bbb4ad7db70847b741a114d5ed8bc90",
+    "run-tool.ps1": "b20d6a8593af44be297d06d4276b31829d5a0ba458bd6213d15fa82bcdb729c5",
+    "prepare-dependencies.ps1": "6c2b84c213bf8f15a6e9692f861e9c931f8b7f89a8b6cc6b4ceddedfb2193bca",
+    "test-metadata-native.ps1": "a874a0d754240e53153e092c3d8f5f9dab961a025034cc12a1aaace05eb642d7",
+    "capture-output.ps1": "3c75b319d006f9d55c0c62c672ef1b5167636854393d298fdd4ab16545340649"
+  },
+  "commands": [
+    "powershell.exe -NoLogo -NoProfile -ExecutionPolicy Bypass -File C:/WitcherMod/verification/world-route-native-parser-20261009-1f20ee2ddbd846f1a5c736301ff358f6/test-metadata-native.ps1",
+    "powershell.exe -NoLogo -NoProfile -ExecutionPolicy Bypass -File C:/WitcherMod/verification/world-route-native-parser-20261009-1f20ee2ddbd846f1a5c736301ff358f6/prepare-dependencies.ps1 -NotAfterUtc NEW_AUTHORIZED_UTC_CUTOFF",
+    "powershell.exe -NoLogo -NoProfile -ExecutionPolicy Bypass -File C:/WitcherMod/verification/world-route-native-parser-20261009-1f20ee2ddbd846f1a5c736301ff358f6/cook.ps1 -Stage mist -NotAfterUtc SAME_AUTHORIZED_UTC_CUTOFF",
+    "powershell.exe -NoLogo -NoProfile -ExecutionPolicy Bypass -File C:/WitcherMod/verification/world-route-native-parser-20261009-1f20ee2ddbd846f1a5c736301ff358f6/cook.ps1 -Stage left -NotAfterUtc SAME_AUTHORIZED_UTC_CUTOFF",
+    "powershell.exe -NoLogo -NoProfile -ExecutionPolicy Bypass -File C:/WitcherMod/verification/world-route-native-parser-20261009-1f20ee2ddbd846f1a5c736301ff358f6/cook.ps1 -Stage right -NotAfterUtc SAME_AUTHORIZED_UTC_CUTOFF"
+  ],
+  "bounds": {
+    "resourceCount": 64,
+    "copiedBytes": 268435456,
+    "perResourceBytes": 67108864,
+    "textureDirectories": 8,
+    "toolTimeMs": 180000,
+    "metadataTableBytes": 1048576,
+    "nativeIOPreemptible": false,
+    "outputFiles": 4096,
+    "outputTotalBytes": 536870912,
+    "perOutputBytes": 268435456,
+    "outputDirectories": 4096
+  },
+  "automaticOutputSHAReadback": true,
+  "previousAttemptPreserved": "C:/WitcherMod/verification/world-route-native-parser-20261009-0521f4a5f3874faa8707002b46544914",
+  "dependencyExtractionStages": [
+    "uncook -unbundleonly exact folder",
+    "uncook -uncookonly owned extracted folder"
+  ],
+  "nativeExtractionFlagsVerified": false,
+  "toolOutputGuard": {
+    "pollMs": 250,
+    "files": 4096,
+    "directories": 4096,
+    "perFileBytes": 67108864,
+    "totalBytes": 268435456,
+    "stoppedProcessScope": "only WCC process created by this operation",
+    "nativeIOPreemptible": false
+  }
+}

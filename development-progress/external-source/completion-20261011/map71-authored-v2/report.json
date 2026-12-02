@@ -1,0 +1,61 @@
+{
+  "schemaVersion": 1,
+  "source": "/mnt/data/user/agent-state/the-traveler/completion-20261011/native71-authored-v1",
+  "base": "/mnt/data/user/agent-state/the-traveler/completion-20261011/map70-region-visits-v2",
+  "sourceSHA256": "11d2a366564e86c8f867f1b9da38b078ab9b378a54b104da89a7a18c74f188ac",
+  "inputSWFSHA256": "0410487a56dde37e04752e4bfaca73f0949c4ab2368159ff0938e467d73fe42b",
+  "candidateSHA256": "b840c3f8687e34d14835d7efa2152b0550323698b565895c3641a7fc62375911",
+  "changedMethods": [
+    "cfActions",
+    "cfActivate",
+    "wjInit",
+    "wjSelectCurrent",
+    "wpClose",
+    "wpHandleInput",
+    "wpUpdatePlacement"
+  ],
+  "addedMethods": [
+    "acActivate",
+    "acBack",
+    "acClick",
+    "acClose",
+    "acCurrent",
+    "acDraw",
+    "acEntryClick",
+    "acEnvelopeRows",
+    "acFrame",
+    "acHandleInput",
+    "acInit",
+    "acOpen",
+    "acOpenQuest",
+    "acReceive",
+    "acRequest",
+    "acVisibleActions"
+  ],
+  "preservation": {
+    "assetsByteIdentical": 852,
+    "unchangedABCsByteIdentical": 7,
+    "unchangedBodiesEquivalent": 5747,
+    "unchangedBodiesByteIdentical": 5504,
+    "debugSourcePositionOperandChanges": 1030,
+    "serializedTypeAliases": 3,
+    "addedMethods": 16,
+    "nativeRuntimeVerified": false
+  },
+  "structure": {
+    "schemaVersion": 1,
+    "valid": true,
+    "methodsChecked": 519,
+    "instructionsChecked": 51940,
+    "reachableInstructions": 51928,
+    "exceptionMethods": 3,
+    "exceptionHandlersSupported": true,
+    "exceptionEdgesConservative": true,
+    "typeVerification": false,
+    "nativeRuntimeVerified": false,
+    "failureCount": 0,
+    "failures": []
+  },
+  "compilerSHA256": "2e368522ea8ae2b5644851a5dad3ead4053d978b247af3d4a3b1ae152817592d",
+  "nativeRuntimeVerified": false
+}

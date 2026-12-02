@@ -1,0 +1,16 @@
+{
+  "base": "/tmp/witcher-audit/checkpoint-overview-v3/source/ui/MapMenu.as",
+  "changedAfterMetadata": {
+    "journey": [
+      "rpReceive",
+      "rpCancel"
+    ],
+    "ground": [
+      "epCancel",
+      "epInit",
+      "epReceive"
+    ]
+  },
+  "source": "/tmp/witcher-audit/planner-metadata-journey-ground-v1/source/ui/MapMenu.as",
+  "nativeRuntimeVerified": false
+}

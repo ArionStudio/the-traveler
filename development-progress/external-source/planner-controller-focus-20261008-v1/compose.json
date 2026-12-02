@@ -1,0 +1,16 @@
+{
+  "baseline": "/tmp/witcher-audit/planner-native-tab-v1/MapMenu.as",
+  "baselineSHA256": "48acb15eb06dc2e4d81cc42d88767abb38c00a34a276931e91d0abcd6be64b84",
+  "outputSHA256": "d87b3b36b0c13cff52e430d0131e841507873df6764d34f5ef8b823611a0f4af",
+  "changedMethods": [
+    "wpHandleInput",
+    "wmHandleInput",
+    "wpClose",
+    "wmBind",
+    "wpDraw",
+    "wpLayoutHints"
+  ],
+  "typedFormatterAndManualCASBodiesUnchanged": true,
+  "nativeTabAndInputReservationPreserved": true,
+  "nativeRuntimeVerified": false
+}

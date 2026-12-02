@@ -1,0 +1,91 @@
+NEXT / FOLLOW — TARGETED NATIVE ACCEPTANCE (ROOT CONTROLLER ONLY)
+
+Use the reviewed new candidate, eight native destination keys in every game
+language, new Follow handler/probe, and the existing healthy protected session.
+Reserve desktop focus, fresh exact process/window geometry and a complete save
+backup. Do not replay an uncertain key/console request. This checklist is not an
+acceptance result; archive each actual screenshot and fresh receipt before the
+next input. Native/API errors and clipped copy stay visible in the report.
+
+1. Establish the actual Planner baseline
+Open map/Planner and capture Known. Verify current-device N/R2 Next glyph and
+localized label, existing native row/prose layout, and readable existing Start
+guidance before Begin. No automatic Follow, membership Begin/Add or route query
+may occur. Record the game's tracked quest banner (the current fixture commonly
+shows Envoys, Wineboys; inspect the current banner instead of assuming it).
+
+2. Create the two-stop list explicitly through the native UI
+Begin only from the reviewed empty state. Add two visible active goals, e.g.
+Visit Triss / Pyres of Novigrad and a current Ciri goal without a marker. Move
+Triss first using the existing approved order controls; record exact two titles,
+order, selectedCount, epoch/revision and checkpoint revision. Do not infer the
+native quest/objective identity from a UI ordinal. Read the checkpoint with a
+fresh one-use token:
+traveler_checkpoint_probe(PROTECTED_BEGIN_TOKEN, FRESH_REQUEST_TOKEN)
+Require result=ok, count=2, selected_count=2, selection_matches=true. This is
+in-memory equality only; do not label it disk durability.
+
+3. Next in Selected must preserve order and tracking
+Press N once from Selected, release it and await the correlated operation.
+Expected fresh trace chain: next_requested -> one catalogue dispatch/accepted
+snapshot -> route policy queued/dispatch/projected (two rows) -> existing
+qualified Details/focus -> endpoint queued/dispatch/native published/AS accepted
+-> destination_selected/finished. Visit Triss should have its original native
+point, not a transformed Planner pixel or made-up coordinate. Inspect native
+Details and focused pin. No TRAVELER_OBJECTIVE_FOLLOW begin/effects may occur.
+Read checkpoint again with a new token: count/order/epoch/checkpoint revision
+must match the baseline; the read may reconcile genuine native completion but
+must not mutate membership. Back to list: the same two rows/order remain. Close
+Planner: the original tracked quest banner remains unchanged.
+
+4. No marker is still a current acquired goal
+Explicitly move the active no-pin Ciri goal first, then take a NEW checkpoint
+baseline (the user move legitimately changes revision). N should open that
+goal's genuine Details and accept kind=no_pin,count=0 with truthful localized
+no-marker feedback. It must not silently choose Triss, generate XYZ or claim a
+route. A new checkpoint read and list capture must preserve this new order and
+version. Native search-area/outside-region/hidden-marker variants require real
+fixtures; if none is present mark those gates untested.
+
+5. Explicit Follow is the only tracking action
+Manually open active Visit Triss Details. Follow must be labeled F/native X only
+there; Known/Selected list X keeps Add/Remove. Read protected native status with
+fresh token if needed:
+traveler_objective_follow_status(PROTECTED_BEGIN_TOKEN, FRESH_REQUEST_TOKEN)
+Press F once and release. Require follow_begin -> follow_queued -> later-frame
+follow_dispatch, then native effects_observed and publish_submitted, and UI
+finished reason=native_follow_observed. Success requires trackSubmitted,
+highlightSubmitted, highlightAccepted, trackObserved and highlightObserved
+all true for the matching exact pair/catalogue/checkpoint. Confirm the native
+tracked quest/highlight from fresh stock UI and the status parent_matches=true.
+The status bool alone does not establish target identity; correlate it with the
+native Follow envelope/log and visible requested quest. Selected membership,
+order and checkpoint revision stay unchanged. Do not restore tracking by an
+automatic rollback; any restoration is another explicit user action.
+
+6. Repetition, cancellation and rejection
+Hold one Next/Follow key briefly in the owned healthy session and inspect fresh
+logs: one begin/request, no repeated effects. A completed request must not call
+native Cancel recursively in its publication stack. Native Configure must wait
+for a later frame before Request; no multiple-Flash-events warning should recur.
+Start Next then immediately use a normal Planner navigation/Back/close action:
+the older pending action cannot later move selection/focus or Follow. Reopen:
+fresh owner/generation and catalogue are required. A policy timeout/rejection
+must give truthful blocked feedback and no endpoint/focus/Follow submission.
+If no practical native timing/failed-policy fixture is available, mark that
+rejection gate source-tested only; never fabricate a native pass. Genuine
+completed/unavailable earlier stops also require a real fixture; do not change
+quest facts/status merely to satisfy this checklist.
+
+7. Device and visual gates
+Review mouse action-row clicks, keyboard release behavior and current-controller
+glyphs separately. The source test does not prove native mouse/controller input.
+Native Details must show Next/Follow with no stray list details glyphs, no clipped
+label/help/body and no stock F quest-tracker fallback. Preserve stock pan/zoom and
+existing route rendering. No new global navigation/road/floor proof follows.
+
+8. Protected finish
+Use the existing prepare_close path and normal lifecycle close; retain the save
+lock/pause through disposal. Require cleanCloseVerified and compare all expected
+personal save hashes/extra membership to the prelaunch snapshot. Record any
+Steam or test changes accurately. No manual End/unlock while the game is alive.

@@ -1,0 +1,30 @@
+{
+  "offlineCases": 19,
+  "cases": [
+    "Exact helper, uploader and combined66 SWF pins",
+    "Helper accepts only exact operation, source, output and timeout",
+    "Helper rejects active WCC or changed source before process start",
+    "Successful process start is inside owned cleanup lifecycle",
+    "No affinity, foreign PID kill or global configuration",
+    "Async output and bounded final capture",
+    "Requested CPU, thread, module and affinity sampling timeline",
+    "Unconfirmed stop is never reported stopped",
+    "Exact baseline and110 second cutoff reserve before remote binding",
+    "Changed local helper rejected before transport binding",
+    "Actual receipt gates accept exited0 and reject6 malformed, timedout or incomplete receipts",
+    "C# sampler exactly embedded and pinned",
+    "Read-only process rights and bounded thread rights",
+    "Opened process creation, image and thread-owner identity checks",
+    "Explicit X64 CONTROL layout, alignment and original allocation release",
+    "Fixed256-byte stack read with actual byte count and error",
+    "Exactly one matching resume in finally for every successful suspend",
+    "Resume failure publishes evidence then triggers owned process cleanup",
+    "Top3 CPU plus earliest-created thread, with raw RIP module offset"
+  ],
+  "WindowsOperationsPerformed": false,
+  "PowerShellRuntimeExecuted": false,
+  "sha256": {
+    "helper": "ca0ca90da6f0dd7cae9e4a2ee166c32a4cd527508ed936ba1531318419ea93b4",
+    "uploader": "395c69fdaef111f8cca1e48ed8725fc3b04048a489266ec69d0b649371e2e6a0"
+  }
+}

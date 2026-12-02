@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "token": 208001,
+  "nativeSnapshotPath": "/mnt/data/user/agent-state/the-traveler/completion-20261008/cold-session-3a253ff1ec90457fb419f37db3b4c297/persistence-arm208001-full-native.log",
+  "nativeSnapshotSHA256": "ed26e03d544a1391bed6c00e6af7dfc38fcd653c9f88fac0d372ade3af3db9de",
+  "stateBeforeSHA256": "02bda1567fdf625b4fa7f3f5b0a87c5661bea00f9f91fa7873f8e9af479c39c1",
+  "healthBeforeSHA256": "571a573dd3015c8e0325f8b63141f594e094a8eea616843ffb95976f99074465",
+  "beginCursor": {
+    "generation": 0,
+    "offset": 7479420,
+    "head": "403a68367f22b54dd6590ad8e234d314a0163f46ccafddb472820658bbdc27ac",
+    "head_length": 128,
+    "partial": ""
+  },
+  "armCursor": {
+    "generation": 0,
+    "offset": 7504371,
+    "head": "403a68367f22b54dd6590ad8e234d314a0163f46ccafddb472820658bbdc27ac",
+    "head_length": 128,
+    "partial": ""
+  },
+  "inputDispatched": false,
+  "saveSubmitted": false,
+  "healthTimestampRenewed": false
+}

@@ -1,0 +1,37 @@
+{
+  "format": "witcher-focused-choice-source-check-v1",
+  "atUtc": "2026-10-06T12:24:13.120705+00:00",
+  "sourceScope": "Previously cached journal and Polish string resources; current-depot version match not yet proved.",
+  "sourceHashes": {
+    "journals.json": "ba6ab4463dcf4e671659c1c16147308dea665df19ddb1028cd97c36c719a5228",
+    "polish-strings.json": "75afaa8f23e514e8392f65e500a0d33827ca906f1fec26b54e13f00e8303d704"
+  },
+  "findings": [
+    {
+      "guid": "2dd2ccd546c3b0d4515d1385bb09115a",
+      "class": "CJournalQuestObjective",
+      "file": "gameplay\\journal\\quests\\giant.journal",
+      "nativeIndex": 106,
+      "localizedStringId": 417289,
+      "localizedTextAvailable": true,
+      "finding": "Localized objective is freeing Vigi, despite internal baseName referring to Hjalmar. Internal names alone cannot establish an actor mismatch.",
+      "semanticNativeRuntimeValidated": false
+    },
+    {
+      "guid": "f6f7da814bb1ca70184d33bb91b73fed",
+      "class": "CJournalQuestDescriptionEntry",
+      "file": "gameplay\\journal\\quests\\mq2051unfinishedbusiness.journal",
+      "nativeIndex": 4,
+      "localizedStringId": 1051827,
+      "localizedTextAvailable": true,
+      "finding": "Localized start description records Simun helping release Geralt and later demanding repayment. It does not explicitly state that Geralt accepted the repayment request; journal activation graph remains needed.",
+      "semanticNativeRuntimeValidated": false
+    }
+  ],
+  "next": [
+    "Obtain native activation graph and before/after/opposite-option fixtures for Simun debt acceptance.",
+    "Do not remove Vigi rule because of the misleading internal objective name; verify successful objective timing."
+  ],
+  "nativeRuntimeTested": false,
+  "productionReaderChanged": false
+}

@@ -1,0 +1,138 @@
+{
+  "pid": 28476,
+  "readOnly": true,
+  "moduleBase": 140700699590656,
+  "symbols": {
+    "GGameRva": "0xbee8d50",
+    "GDebugConsoleRva": "0xbef7248",
+    "GInputDeviceManagerRva": "0xbefbb98",
+    "CGameOnViewportInputRva": "0x282bbb0",
+    "CDebugConsoleOnViewportInputRva": "0x2c243f0",
+    "CGameUnstopRva": "0x282efb0",
+    "KeyboardDInputUpdateRva": "0x1b80330"
+  },
+  "consoleSnapshotUtc": "2026-10-07T18:45:31.4332435Z",
+  "console": {
+    "visible": 1,
+    "shift": 0,
+    "control": 0,
+    "lastKey": 0,
+    "gameCheatFlag": 2,
+    "minimumCheatFlag": 1
+  },
+  "backendSnapshotUtc": "2026-10-07T18:56:14.6443586Z",
+  "backend": {
+    "targetHwnd": 1577038,
+    "directInputCount": 2,
+    "rawInputCount": 0,
+    "editorFlag": 1
+  },
+  "keyboardSnapshotUtc": "2026-10-07T18:57:34.6402378Z",
+  "keyboard": {
+    "primaryAddress": 1872893953392,
+    "primaryVTableRva": "0x668d500",
+    "interfaceVTableRva": "0x668d538",
+    "captureMode": 1,
+    "blocked": false,
+    "reset": false,
+    "targetHwnd": 1577038
+  },
+  "mappingSnapshotUtc": "2026-10-07T18:58:13.9307849Z",
+  "mapping": {
+    "41": 192,
+    "50": 77,
+    "28": 13,
+    "14": 8
+  },
+  "gameGateSnapshotUtc": "2026-10-07T18:52:29.9627071Z",
+  "gameGate": {
+    "offset0x118": 1,
+    "offset0x119": 0,
+    "evidence": "CGame::OnViewportInput consumes first pressed input while flag118!=0 and flag119==0; sets119=1. CGame::Tick calls vtable slot0x2d8 when119!=0. Live slot resolves CGame::Unstop, which clears118 and119 after its active-game/stopped/resume guards."
+  },
+  "limits": [
+    "Native symbols/offsets are specific to the current editor binary/build.",
+    "DirectInput cached state alone does not establish gameplay input delivery.",
+    "Controlled latest sample demonstrates the normal OEM3 toggle in captureMode2/stopped0.",
+    "No process mutation or runtime callback execution."
+  ],
+  "nextReadOnlySampler": "sample-input-route-readonly.py",
+  "resolution": {
+    "conclusion": "Foreground interference prevented stable native viewport/game input capture. A protected desktop focus interval restored native gameplay input and the normal OEM3 console toggle.",
+    "controlledSuccessEvidence": {
+      "file": "/tmp/witcher-audit/desktop-map-test/native-input-route-live-state.json",
+      "sha256": "b44bdc5d5831eb58db8871c5b6ab43670620ac29ff03b241cf3e65c73b80ab47",
+      "changes": [
+        {
+          "keyboardOem3": 0,
+          "stopped": 0,
+          "resumeRequested": 0,
+          "visible": 1,
+          "utc": "2026-10-07T19:09:22.6234912Z",
+          "lastKey": 0,
+          "keyboardCapture": 2,
+          "control": 0,
+          "ms": 3,
+          "keyboardBlocked": 0,
+          "keyboardM": 0,
+          "shift": 0
+        },
+        {
+          "keyboardOem3": 1,
+          "stopped": 0,
+          "resumeRequested": 0,
+          "visible": 0,
+          "utc": "2026-10-07T19:09:26.7963504Z",
+          "lastKey": 0,
+          "keyboardCapture": 2,
+          "control": 0,
+          "ms": 4175,
+          "keyboardBlocked": 0,
+          "keyboardM": 0,
+          "shift": 0
+        },
+        {
+          "keyboardOem3": 0,
+          "stopped": 0,
+          "resumeRequested": 0,
+          "visible": 0,
+          "utc": "2026-10-07T19:09:27.3249417Z",
+          "lastKey": 0,
+          "keyboardCapture": 2,
+          "control": 0,
+          "ms": 4704,
+          "keyboardBlocked": 0,
+          "keyboardM": 0,
+          "shift": 0
+        }
+      ]
+    },
+    "parentReportedPriorComparison": {
+      "source": "Parent observed synchronized earlier sampler and foreground worker receipts; earlier sample file was overwritten by latest controlled run.",
+      "directInputCachedOem3": "1 at19:03:47.123 to0 at19:03:47.621 UTC",
+      "directInputCachedM": "1 at19:03:49.978 to0 at19:03:50.507 UTC",
+      "consoleLastKey": 0,
+      "gameStopped": 1,
+      "resumeRequested": 0,
+      "keyboardCaptureMode": 1,
+      "foregroundDrift": "0.7 seconds after focusing REDkit HWND1577038 foreground HWND66668 belonged to Helium user work dashboard; earlier focus drift to T3Nightly."
+    },
+    "nativeProof": {
+      "consoleToggle": "CDebugConsole::OnViewportInput RVA0x2c243f0: EKey192/action1 withShift0 andControl0 toggles visible byte+0x79.",
+      "inputModes": "CInputDeviceManagerWin32::OnGameInputMode RVA0x1b7d880 calls SetCaptureMode(bool+1); false=1, true=2.",
+      "resumeGate": "Game primary+0x118 stopped,+0x119 resumeRequested; stopped input press setsresumeRequested; CGame::Tick dispatchesUnstop; Unstop clearsbothflags."
+    },
+    "automationRequirement": [
+      "Treat the Windows desktop as an exclusive input resource during a bounded runtime test.",
+      "Check foreground REDkit HWND/PID and correct viewport focus immediately before each input and during held-key intervals.",
+      "On unexpected foreground drift, abort the batch, release only keys the worker holds, preserve evidence and require reacquiring the exclusive focus interval before retry.",
+      "Do not use background DirectInput cached state as proof of gameplay event delivery.",
+      "Do not force foreground repeatedly while the user is actively working; a dedicated desktop/session or user-agreed short exclusive interval is needed."
+    ],
+    "limits": [
+      "No process-memory writes, debugger, native callback invocation, or GUI input by this investigator.",
+      "This proves successful console routing under protected focus; it does not prove all future map/nav tests or user-session coexistence.",
+      "Windows desktop/session isolation options have not been validated."
+    ]
+  }
+}

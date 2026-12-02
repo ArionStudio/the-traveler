@@ -1,0 +1,148 @@
+{
+  "atUtc": "2026-10-06T14:07:42.114268+00:00",
+  "method": "Read-only native installed-script inventory and private source copies. Static declaration/call-site audit; official REDkit documentation search. No game/editor/compiler or settings/save mutations.",
+  "nativeRuntimeTested": false,
+  "sources": [
+    {
+      "relative": "scripts/engine/world.ws",
+      "bytes": 3960,
+      "sha256": "543a33b221ede62447c90d2db2a6e818dc56f7b83d3b3c77fd1d2340f9fc133c"
+    },
+    {
+      "relative": "scripts/engine/physicsTraceManager.ws",
+      "bytes": 2919,
+      "sha256": "22a7587dca785556aeee0a405a717d4775dc2692e753858d4cceccd4c53dca67"
+    },
+    {
+      "relative": "scripts/engine/pathComponent.ws",
+      "bytes": 1605,
+      "sha256": "ac73ba2bedff6ad3e47e1c2eea2de4dd625a8bc2a548342a63c82f38eea67189"
+    },
+    {
+      "relative": "scripts/engine/CParticleComponent.ws",
+      "bytes": 1041,
+      "sha256": "2bbd58100bf646ea8bd0abc0b07eca6408fbb6f0df60663dfed8b65f00dc77df"
+    },
+    {
+      "relative": "scripts/engine/entity.ws",
+      "bytes": 14581,
+      "sha256": "a94b54d5c704df86dccf08539836f83ec8de90f395b74abb036b1c2668210bf7"
+    },
+    {
+      "relative": "scripts/engine/visualDebug.ws",
+      "bytes": 3128,
+      "sha256": "b728cff7c30fcc9bb71845eb683e928f96c756d9c2fb000945d8c4ec91a0ec6b"
+    },
+    {
+      "relative": "scripts/game/ai/volumePathManager.ws",
+      "bytes": 715,
+      "sha256": "c2d5fa7645a73305d87cd688878ca8e7c04ccadd884ee43a02f595b50dc8bd98"
+    },
+    {
+      "relative": "scripts/game/components/ai/scentComponent.ws",
+      "bytes": 2418,
+      "sha256": "ff96a4fc88841367af04b4449cd2f2c284ee8ce23e04114b1681f530f9cf2a60"
+    },
+    {
+      "relative": "scripts/game/behavior_tree/tasks/movement/btTaskMove.ws",
+      "bytes": 21770,
+      "sha256": "19435920f6fcede07eb604eed19babb30245fcc60b4e48eca077e91561dfea6d"
+    },
+    {
+      "relative": "scripts/game/behavior_tree/tasks/movement/VolumetricMove.ws",
+      "bytes": 5808,
+      "sha256": "e9fcaf676d0db9fee7161fe15c146b9dd090465ccee615fbd8d6db7be0b1a8f4"
+    },
+    {
+      "relative": "scripts/game/gui/menus/photomodeMenu.ws",
+      "bytes": 142936,
+      "sha256": "21f586891a43c40cdd2ac34a1abe7e0ab63589c862e13ca6bb30d6924f610910"
+    }
+  ],
+  "officialSources": [
+    {
+      "url": "https://cdprojektred.atlassian.net/wiki/spaces/W3REDkit/pages/6328716/TOOL%2BEntity%2Btemplate%2Beditor",
+      "title": "TOOL: Entity template editor",
+      "updatedAt": "2024-04-16",
+      "finding": "Official editor exposes entity effects and ParticleEditor properties/curves. This is an authoring route, not proof of dynamic ground route rendering on current build."
+    }
+  ],
+  "observations": [
+    {
+      "source": "scripts/engine/world.ws",
+      "lines": "18-20,74-89",
+      "finding": "Imports StaticTrace with hit position/normal, NavigationComputeZ with vertical bounds, PhysicsCorrectZ, and GetTraceManager. These are native surface/contact candidates, not arbitrary traversable path generation."
+    },
+    {
+      "source": "scripts/engine/physicsTraceManager.ws",
+      "lines": "10-16,31-40",
+      "finding": "Ray hit includes position, normal, distance and component. Native sync/async raycasts accept arbitrary Vector origins/endpoints and collision-group filters; async completion queried by opaque ID. Correct surface/floor choice and ownership after load remain untested."
+    },
+    {
+      "source": "scripts/engine/entity.ws",
+      "lines": "432-462",
+      "finding": "Native entity helper uses downward/upward StaticTrace to snap a component to geometry. Existing failure handling is entity-local and should not be copied as route-sample validity."
+    },
+    {
+      "source": "scripts/game/gui/menus/photomodeMenu.ws",
+      "lines": "3353-3360",
+      "finding": "Photo mode calls GetTraceManager().RayCastSync to query world surface. Shows a real native call site, not route completeness or gameplay performance proof."
+    },
+    {
+      "source": "scripts/game/ai/volumePathManager.ws",
+      "lines": "6-10",
+      "finding": "CVolumePathManager.GetPath accepts start/end vectors and returns array<Vector>. Must distinguish this from the actor-list reachability query already audited."
+    },
+    {
+      "source": "scripts/game/behavior_tree/tasks/movement/btTaskMove.ws",
+      "lines": "124,223-225,418,495",
+      "finding": "Observed point-along-volume-path usage belongs to FlyPursueTarget and UnderwaterPursueTarget classes. This is not evidence of Geralt ground/horse traversal."
+    },
+    {
+      "source": "scripts/game/behavior_tree/tasks/movement/VolumetricMove.ws",
+      "lines": "6,21,29-37,45-52",
+      "finding": "GetPath returns vector points in volumetric NPC task with fly variables. Do not surface-project a flying path and claim it is a ground navigation solution."
+    },
+    {
+      "source": "scripts/engine/pathComponent.ws",
+      "lines": "6-27",
+      "finding": "Existing authored path component offers point iteration, closest points and path position sampling. Authored path geometry may help known segments; it does not prove a complete connected road graph or arbitrary runtime route constructor."
+    },
+    {
+      "source": "scripts/engine/CParticleComponent.ws",
+      "lines": "6-26",
+      "finding": "Native particle resource declarations expose LOD/auto-hide, rendering-plane and visibleThroughWalls properties. Existing asset and owned resource/placement pipeline still need verification; do not assume arbitrary runtime polyline shader inputs."
+    },
+    {
+      "source": "scripts/engine/visualDebug.ws",
+      "lines": "6,104-113",
+      "finding": "Debug renderer offers DrawLine and related debug primitives. It is not selected as a production rendering dependency; availability/visibility/shipping behaviour is not proven."
+    },
+    {
+      "source": "scripts/game/components/ai/scentComponent.ws",
+      "lines": "6-23,71-91",
+      "finding": "W3ScentComponent is AI food-attraction/detection, not the player Witcher Senses trail renderer. Filename similarity must not drive renderer selection."
+    }
+  ],
+  "designConsequences": [
+    "Separate travel validity, surface placement and visual rendering. A ground contact ray does not prove that the path from previous point can be walked or ridden.",
+    "Candidate pipeline: verified current-world traversable geometry -> bounded surface/floor-aware sample queries -> owned native template/particle rendering -> cleanup by route/world/load generation. Each stage needs its own native proof.",
+    "Use narrow evidence-backed vertical ranges and expected corridor/floor; never select highest/lowest hit universally across bridges, roof, water and cave floors. Collision filters must be tested, not assumed. Missing samples do not imply unreachable target.",
+    "Do not flatten/project CVolumePathManager airborne/underwater output into an allegedly certified Geralt route. Do not move the player or spawn dummy quest actors to create path evidence.",
+    "Owned renderer uses bounded nearby segment resources with cache/LOD; next-content-visit logical extent does not require instantiating its entire distant path. Exact range/budget derives from native performance tests, not a new content-visit count.",
+    "Keep original native clues/quest markers and discovery unchanged. Reuse verified asset style or own derivative template through REDkit rather than activating clue gameplay. Always means independent of senses, not automatically visible through walls.",
+    "Async surface results keyed to current route/world/load generation; old completion cannot recreate effects after off, new save, teleport or world unload. Native cancellation/disposal semantics still unverified."
+  ],
+  "notProven": [
+    "Geralt/horse traversable route geometry across arbitrary targets.",
+    "Owned dynamic native line or trail renderer, resource cleanup and effect asset coverage on 5.00c.",
+    "Vertical/floor selection accuracy and navigation restrictions in dynamic quest worlds.",
+    "Bounded raycast/effect pool performance and asynchronous lifecycle."
+  ],
+  "plannedVerification": [
+    "Bridge above water and cave beneath same XY; roof versus ground; interior floors and entrances.",
+    "Flying/underwater volume path contrasted with validated Geralt path; no false shortcut.",
+    "Missing/pending trace results, collision filter gaps and route generation changes.",
+    "Native effect visibility/clue coexistence, disable/load/world cleanup, WQHD baseline frame-time/memory budget."
+  ]
+}

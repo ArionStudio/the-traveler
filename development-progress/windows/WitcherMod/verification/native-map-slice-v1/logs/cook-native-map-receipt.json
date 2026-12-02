@@ -1,0 +1,8 @@
+{
+    "Name":  "cook-native-map",
+    "ProcessId":  30692,
+    "StartedUtc":  "2026-10-06T20:52:00.2668602Z",
+    "Status":  "exited",
+    "ExitCode":  0,
+    "Arguments":  "cook -platform=pc -file=verification/native_map_slice/panel_worldmap.redswf -outdir=C:\\WitcherMod\\verification\\native-map-slice-v1/outputs/cooked/ -agreetoterms -noninteractivecrash -uncookDir C:\\WitcherMod\\verification\\g0-isolated\\depot/ -workspaceDir C:\\WitcherMod\\verification\\native-map-slice-v1/workspace/"
+}

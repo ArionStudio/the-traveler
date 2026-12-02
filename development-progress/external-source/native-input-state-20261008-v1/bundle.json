@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "scope": "private-native-input-state-diagnostic",
+  "createdUtc": "2026-10-08T20:52:10.777168+00:00",
+  "remoteRoot": "C:/WitcherMod/verification/input-state-20261008-v1-58df215e9cb04fd0ada302c82120ca0f",
+  "sourceCount": 3,
+  "sources": {
+    "mod-development/verification/desktop-runner/traveler_test_session.ws": "d350e8d96b1cdaa6e1227142e2d864864bb376c370b7ef57a7e2db91c0ab7b44",
+    "mod-development/verification/desktop-runner/traveler_test_map_lifecycle.ws": "372c9d860835493c0987cb3cf6b0b74e4589d3488d0354d9ef966bbfcc1e4a15",
+    "mod-development/verification/desktop-runner/traveler_input_state.ws": "27156f5dd87ff0a0f2a5c9a6f4c12cf1a1caba9f23f7b07688b9230faa62f2fb"
+  },
+  "nativeStagedSHA256": {
+    "traveler_test_session.ws": "3d1961b984474cc160da89467cfce501e07e04fcc8c7fbec0386aaa669336a43",
+    "traveler_test_map_lifecycle.ws": "94ba7bec77b8a9d86122cb55f9da7498402d798c5cca4137f007b0635d0fec8f",
+    "traveler_input_state.ws": "7e28880d1d324cbe70f007856973549c2a18b2d14c27fd7e325862b8bcca1797"
+  },
+  "baseNativeDependenciesUnchanged": {
+    "traveler_test_session.ws": "3d1961b984474cc160da89467cfce501e07e04fcc8c7fbec0386aaa669336a43",
+    "traveler_test_map_lifecycle.ws": "94ba7bec77b8a9d86122cb55f9da7498402d798c5cca4137f007b0635d0fec8f"
+  },
+  "command": "powershell -NoProfile -ExecutionPolicy Bypass -File C:/WitcherMod/verification/input-state-20261008-v1-58df215e9cb04fd0ada302c82120ca0f/compile.ps1",
+  "consoleCommand": "traveler_probe_input_state(<fresh-positive-request>,<exact-claimed-map-token>)",
+  "focusedChecks": 18,
+  "nativeCompilationVerified": false,
+  "remoteExecutionPerformed": false,
+  "installed": false,
+  "nativeInputVerified": false,
+  "nativeCursorVerified": false,
+  "frozenCombinedInstallationChanged": false,
+  "settersHooksOrProtectionChanges": false,
+  "limitations": [
+    "Native APIs confirmed by raw stock declarations; official WCC still required.",
+    "State is a bounded observation; no atomic input-state or rendered cursor proof.",
+    "Console command requires exact map token already claimed through traveler_test_map_status.",
+    "Unknown native context/device names are redacted as other with native length.",
+    "No MoveMouseTo helper is included."
+  ]
+}

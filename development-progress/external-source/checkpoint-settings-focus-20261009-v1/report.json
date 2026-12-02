@@ -1,0 +1,140 @@
+{
+  "schemaVersion": 1,
+  "status": "installed-awaiting-native-test",
+  "changes": [
+    "Ignore inherited Enter HOLD in shared text editor and bound insertion diagnostics.",
+    "Settings Apply reachable with Down after final row, Up returns to fields, Enter/controller A commits once.",
+    "Checkpoint integration and all other composed methods retained."
+  ],
+  "checks": {
+    "uiCases": 23,
+    "scriptToUICases": 5,
+    "mutationsRejected": 9,
+    "mapCompileExitCode": 0,
+    "structure": {
+      "schemaVersion": 1,
+      "valid": true,
+      "methodsChecked": 399,
+      "instructionsChecked": 37006,
+      "reachableInstructions": 36994,
+      "exceptionMethods": 3,
+      "exceptionHandlersSupported": true,
+      "exceptionEdgesConservative": true,
+      "typeVerification": false,
+      "nativeRuntimeVerified": false,
+      "failureCount": 0,
+      "failures": []
+    },
+    "preservation": {
+      "nativeAssetTagsByteIdentical": 852,
+      "unchangedABCTagsByteIdentical": 5,
+      "unchangedNamedBodiesEquivalent": 5612,
+      "exactSerializedTypeNameAliasOperandChanges": 3,
+      "debugSourcePositionOperandChanges": 331,
+      "unchangedNamedBodiesByteIdentical": 5528,
+      "changedNamedBodies": [
+        "MapMenu/iinit",
+        "MapMenu/rsClose",
+        "MapMenu/rsDraw",
+        "MapMenu/rsBack",
+        "MapMenu/rsActivate",
+        "MapMenu/rsRowClick",
+        "MapMenu/rsNavigate",
+        "MapMenu/rsHandleInput"
+      ],
+      "addedNamedBodyCount": 0,
+      "nativeRuntimeVerified": false
+    },
+    "closures": {
+      "schemaVersion": 1,
+      "valid": true,
+      "methodsChecked": 2,
+      "instructionsChecked": 69,
+      "reachableInstructions": 69,
+      "exceptionMethods": 0,
+      "exceptionHandlersSupported": true,
+      "exceptionEdgesConservative": true,
+      "typeVerification": false,
+      "nativeRuntimeVerified": false,
+      "failureCount": 0,
+      "failures": []
+    }
+  },
+  "menuCandidate": "../checkpoint-text-editor-hold-20261009-v1/menu/panel_ingamemenu.candidate.swf",
+  "noteFixEvidence": "../checkpoint-text-editor-hold-20261009-v1/report.json",
+  "composedMethodChanges": {
+    "changedMethods": [
+      "rsClose",
+      "rsDraw",
+      "rsBack",
+      "rsActivate",
+      "rsRowClick",
+      "rsNavigate",
+      "rsHandleInput"
+    ],
+    "addedFields": [
+      "rsApplyFocused"
+    ],
+    "checkpointIntegrationPreserved": true,
+    "sourceSHA256": "eaa880a486ab42720ea590f809928bb4a447cb7509a71224a8dcf1a71f4a75ef"
+  },
+  "nativeImportPerformed": true,
+  "installed": true,
+  "nativeRuntimeVerified": false,
+  "gameSaveLoadVerified": false,
+  "libraryColdDurabilityVerified": false,
+  "rejectedIntermediate": "/tmp/witcher-audit/text-editor-v6/REJECTED.txt",
+  "hashes": {
+    "tests-before.log": "02584a86fe6f1cff2ab0e95d07fd30eb0fc668e0e648c65aa789cc8258cfbab9",
+    "PlannerRunPreferences.as.inc": "0642584c43b67b1843f15c20e6a2fb764c18d3d9f59ebd370d2f6317e4df2836",
+    "tests-after.log": "65bbf9cdeadf9875e66918adff403bb07447322c5661aeb01952921c2b7ec0a0",
+    "PlannerTextEditor.as.inc": "84722adc2b6fbe56c4a410a38ed293d0d5195b3969932d065d1f8d1f6d9679b8",
+    "compose.json": "3485d72f56956aedd8e37061a4647f0a326674a46eb1451ee0a6e29fba868ca3",
+    "test-run-preferences-ui.py": "14c3c29730d3b1b7cc5837e76c6256e782e7ac5cacf526d0cdece25c5382d329",
+    "gate/VerifyOwnedBytecode$Failure.class": "5144c804416b3a4ff75b22f62053a222129c1f65f9bbb5d877fed5584cb1bac9",
+    "gate/VerifyOwnedBytecode$State.class": "db51f06138cde9783a9028d9bf6dcbf3960408f0517707fff38d46232cbaab06",
+    "gate/VerifyEditorClosures.class": "bc15b8060c2b296e1ae264efdeecef1049c22987ac2b862218907ebce800a94e",
+    "gate/VerifyManagement.class": "c80e6797dca30b72bcb8c39e3243ea8507d0bbb058a89ad3690e466c511901ed",
+    "gate/VerifyAllMap.class": "5b10c8aab2840b760e663c724b2051547034cf543dcab956ac7cdf922e0c4838",
+    "gate/VerifySettingsFocus.java": "cfc6e39b09df5b4492475981cbe62cb6e4eedcc5936dddbc2145b7b9ad34f005",
+    "gate/VerifyOwnedBytecode$Report.class": "3ad0a5b46119450f7217fed70e307467e1817a94e67eb2f08f7488d20f0ed86b",
+    "gate/VerifySettingsFocus.class": "399de092de235e492c65ffbd33615be84b4469a9029cee86de5cad7a5297f0c5",
+    "gate/VerifyManagement$Ref.class": "887501a922cba22e35a53c9416d7dbf2d4a80cd73efdca05f1a9e2ac842caec5",
+    "gate/VerifyImportedABC.class": "142372abb42b0d7cada47b0786edb684384e951d886bbfcf8ef5871780840f21",
+    "gate/VerifyTextAssets.class": "f35c4a31676af03d480804a477850d9faee58e53a648f18405369bb7c94318f3",
+    "gate/VerifyOwnedBytecode.class": "811bdac2af13a0d624ebee714b815eb86dcaf82b2e70f60a0c6ed9b2c05cda8f",
+    "map/closures.json": "77bbdadab0d414d25a169c40b1cb52155dba5e44062303b1375eb87a2e1d42d3",
+    "map/preservation.json": "946233203e7105aab9a5dabc4a83b0d341f106dfde7cbaab56cdacde4edf18ac",
+    "map/panel_worldmap.candidate.swf": "408632e83fdb6840af3e48c76e305724cf3c4334783f3e7fd2e797826335f623",
+    "map/structure.json": "5f7b29afb536ccf375a5c4ab2b75cbafaf7bafbd3ead377d259068a7b7fdd9b6",
+    "map/compile.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "map/scripts/red/game/witcher3/menus/worldmap/MapMenu.as": "eaa880a486ab42720ea590f809928bb4a447cb7509a71224a8dcf1a71f4a75ef"
+  },
+  "nativeImports": [
+    {
+      "kind": "worldmap",
+      "evidence": "/mnt/data/user/agent-state/the-traveler/import-traveler-editor-focus-worldmap-20261009-f10e24033da4462c9aae7aaed82a1b38/native-import-evidence.json",
+      "abcPreservation": {
+        "importedABCsByteIdentical": 6,
+        "assetConversionRuntimeVerified": false
+      },
+      "redswfSHA256": "30f23fb2953fe2dadb8ccdf352c07ac24f279ce4e0bfd93b6257005e2ec5d4a1"
+    },
+    {
+      "kind": "ingamemenu",
+      "evidence": "/mnt/data/user/agent-state/the-traveler/import-traveler-editor-focus-ingamemenu-20261009-d6ab42e9c9264278b61274cbed936219/native-import-evidence.json",
+      "abcPreservation": {
+        "importedABCsByteIdentical": 1,
+        "assetConversionRuntimeVerified": false
+      },
+      "redswfSHA256": "ddbd47c1613c7909c72e8bcad140c02f0a7028ea22abc2884572815f69dbfafa"
+    }
+  ],
+  "independentReview": {
+    "task": "review_editor_settings",
+    "result": "No concrete defects found in bounded source review; native behavior remains pending"
+  },
+  "deploymentReceipt": "deployment-after-worker-recovery/receipt.json",
+  "activeSession": "4c88f0b2fe504a9593ff75990064aae6",
+  "activeProcessId": 11308
+}

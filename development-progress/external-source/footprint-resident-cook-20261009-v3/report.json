@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "package": "/tmp/witcher-audit/footprint-resident-cook-20261009-v3",
+  "packageManifestSHA256": "eeaafa0d677490a25e8945aec2b715c593b1943bda80ad983c0e672cbf30f0f8",
+  "supersedesUnexecutedCookPackage": "/tmp/witcher-audit/footprint-resident-cook-20261009-v2",
+  "nativeFinding": {
+    "phase": "PS5.1 helper fixture before tool invocation",
+    "reason": "Actual output row",
+    "actualReadOnlyInventoryType": "System.Management.Automation.PSCustomObject",
+    "actualCount": null,
+    "actualPath": "owned.json",
+    "rootProvidedObservation": true,
+    "cookExecuted": false
+  },
+  "repair": "return ,@(...) preserves the object[] for zero/single/multiple records; original resources and other guards unchanged",
+  "verification": {
+    "packagePins": 18,
+    "normalizedCookDeltaOnlyArrayReturn": true,
+    "independentSourceReview": "approved /root/ui_data_review",
+    "actualLocalPSAssertionsPassed": 11,
+    "localPSHostExitCode": 0,
+    "originalHelperRejectedByNewActualArrayTypeRegression": true,
+    "nativePS51FixturePassed": false
+  },
+  "fixtureCommand": "powershell.exe -NoProfile -ExecutionPolicy Bypass -File C:/WitcherMod/verification/footprint-resident-cook-edbfaf33a1924faaaa5296a8eae14e5b/test-owned.ps1 -Script C:/WitcherMod/verification/footprint-resident-cook-edbfaf33a1924faaaa5296a8eae14e5b/cook.ps1 -ExpectedSHA256 7c4868d59960eba738eca048f0321ee14ecf19d6b6832bd7c167b1e28a5c3ad0 -TestRoot <new own fixture directory>",
+  "cookCommand": "powershell.exe -NoProfile -ExecutionPolicy Bypass -File C:/WitcherMod/verification/footprint-resident-cook-edbfaf33a1924faaaa5296a8eae14e5b/cook.ps1 -Stage <left|right> -NotAfterUtc <freshUTCcutoff>",
+  "nativeTextureParserVerified": false,
+  "nativeCookVerified": false,
+  "nativeRenderVerified": false,
+  "WindowsActionsPerformedByAgent": false
+}

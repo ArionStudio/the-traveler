@@ -1,0 +1,7195 @@
+{
+  "schemaVersion": 1,
+  "kind": "native_quest_graph_authoring_evidence",
+  "source": {
+    "relative": "quests/part_1/quest_files/q302_mafia/phases/camp.w2phase",
+    "sha256": "8ce4e789eff0cc13d10c54e7b4fda911e5898dd80656c5ce9abd99bcf50cdf62",
+    "bytes": 56156,
+    "version": 162,
+    "exports": 404,
+    "CRCChecked": true,
+    "sourceMatchesCurrentGameRuntime": false
+  },
+  "supportedNodes": [
+    {
+      "index": 3,
+      "class": "CQuestConditionBlock",
+      "parent": 2,
+      "properties": {
+        "sockets": [
+          4,
+          146,
+          402
+        ],
+        "name": "If player alive",
+        "guid": "37b6fd7e46cb0c763019cd9f06b8598a",
+        "questCondition": 403
+      },
+      "uninterpretedProperties": [
+        {
+          "name": "position",
+          "type": "Vector",
+          "bytes": 51,
+          "sha256": "ab669641a5bcb237ea6431837bfaa8913d4abe1ec82cecd0eafc6d87fa20b2d5"
+        }
+      ],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 4,
+      "class": "CQuestGraphSocket",
+      "parent": 0,
+      "properties": {
+        "block": 3,
+        "name": "In",
+        "connections": [
+          5
+        ],
+        "flags": 111
+      },
+      "uninterpretedProperties": [
+        {
+          "name": "color",
+          "type": "Color",
+          "bytes": 39,
+          "sha256": "a49e9a369ca41c44f3bf03b6b92a6d53340d77206794a7158bdab61f79619ee7"
+        }
+      ],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 5,
+      "class": "CGraphConnection",
+      "parent": 0,
+      "properties": {
+        "source": 4,
+        "destination": 7
+      },
+      "uninterpretedProperties": [],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 6,
+      "class": "CQuestPauseConditionBlock",
+      "parent": 2,
+      "properties": {
+        "sockets": [
+          8,
+          143,
+          7
+        ],
+        "name": "Wait 500 ms",
+        "guid": "7069b1b4420c05ba9a42938f0cbf2518",
+        "conditions": [
+          144
+        ]
+      },
+      "uninterpretedProperties": [
+        {
+          "name": "position",
+          "type": "Vector",
+          "bytes": 51,
+          "sha256": "f84ba83735dfaa2ca5c0f9637b1f3a2ec494e154d0552f7624d35cd881ef424b"
+        }
+      ],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 7,
+      "class": "CQuestGraphSocket",
+      "parent": 0,
+      "properties": {
+        "block": 6,
+        "connections": [
+          145
+        ],
+        "flags": 110,
+        "placement": "LSP_Right",
+        "direction": "LSD_Output"
+      },
+      "uninterpretedProperties": [
+        {
+          "name": "color",
+          "type": "Color",
+          "bytes": 39,
+          "sha256": "a49e9a369ca41c44f3bf03b6b92a6d53340d77206794a7158bdab61f79619ee7"
+        }
+      ],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 8,
+      "class": "CQuestGraphSocket",
+      "parent": 0,
+      "properties": {
+        "block": 6,
+        "name": "In",
+        "connections": [
+          9
+        ],
+        "flags": 111
+      },
+      "uninterpretedProperties": [
+        {
+          "name": "color",
+          "type": "Color",
+          "bytes": 39,
+          "sha256": "a49e9a369ca41c44f3bf03b6b92a6d53340d77206794a7158bdab61f79619ee7"
+        }
+      ],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 9,
+      "class": "CGraphConnection",
+      "parent": 0,
+      "properties": {
+        "source": 8,
+        "destination": 11
+      },
+      "uninterpretedProperties": [],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 11,
+      "class": "CQuestGraphSocket",
+      "parent": 0,
+      "properties": {
+        "block": 10,
+        "name": "Out",
+        "connections": [
+          142
+        ],
+        "flags": 110,
+        "placement": "LSP_Right",
+        "direction": "LSD_Output"
+      },
+      "uninterpretedProperties": [
+        {
+          "name": "color",
+          "type": "Color",
+          "bytes": 39,
+          "sha256": "a49e9a369ca41c44f3bf03b6b92a6d53340d77206794a7158bdab61f79619ee7"
+        }
+      ],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 12,
+      "class": "CQuestGraphSocket",
+      "parent": 0,
+      "properties": {
+        "block": 10,
+        "name": "In",
+        "connections": [
+          13
+        ],
+        "flags": 111
+      },
+      "uninterpretedProperties": [
+        {
+          "name": "color",
+          "type": "Color",
+          "bytes": 39,
+          "sha256": "a49e9a369ca41c44f3bf03b6b92a6d53340d77206794a7158bdab61f79619ee7"
+        }
+      ],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 13,
+      "class": "CGraphConnection",
+      "parent": 0,
+      "properties": {
+        "source": 12,
+        "destination": 15
+      },
+      "uninterpretedProperties": [],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 14,
+      "class": "CQuestConditionBlock",
+      "parent": 2,
+      "properties": {
+        "sockets": [
+          16,
+          15,
+          137
+        ],
+        "name": "If player alive",
+        "guid": "ee32f14946987e2d9a313083a1c2ed75",
+        "questCondition": 138
+      },
+      "uninterpretedProperties": [
+        {
+          "name": "position",
+          "type": "Vector",
+          "bytes": 51,
+          "sha256": "a8ed657825e2080a0041056ca37a0b9435ba4f39de79a5a89ac4740660ee343a"
+        }
+      ],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 15,
+      "class": "CQuestGraphSocket",
+      "parent": 0,
+      "properties": {
+        "block": 14,
+        "name": "True",
+        "connections": [
+          140
+        ],
+        "flags": 110,
+        "placement": "LSP_Right",
+        "direction": "LSD_Output"
+      },
+      "uninterpretedProperties": [
+        {
+          "name": "color",
+          "type": "Color",
+          "bytes": 39,
+          "sha256": "a49e9a369ca41c44f3bf03b6b92a6d53340d77206794a7158bdab61f79619ee7"
+        }
+      ],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 16,
+      "class": "CQuestGraphSocket",
+      "parent": 0,
+      "properties": {
+        "block": 14,
+        "name": "In",
+        "connections": [
+          17
+        ],
+        "flags": 111
+      },
+      "uninterpretedProperties": [
+        {
+          "name": "color",
+          "type": "Color",
+          "bytes": 39,
+          "sha256": "a49e9a369ca41c44f3bf03b6b92a6d53340d77206794a7158bdab61f79619ee7"
+        }
+      ],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 17,
+      "class": "CGraphConnection",
+      "parent": 0,
+      "properties": {
+        "source": 16,
+        "destination": 19
+      },
+      "uninterpretedProperties": [],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 18,
+      "class": "CQuestPauseConditionBlock",
+      "parent": 2,
+      "properties": {
+        "sockets": [
+          20,
+          134,
+          19
+        ],
+        "name": "Wait 500 ms",
+        "guid": "e2ae28e044f699cedcb8949b39c1e6de",
+        "conditions": [
+          135
+        ]
+      },
+      "uninterpretedProperties": [
+        {
+          "name": "position",
+          "type": "Vector",
+          "bytes": 51,
+          "sha256": "ef9e9f55fea5564221aa68697a22a7b24098bd6fa17d304613cfe7d43fb91c62"
+        }
+      ],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 19,
+      "class": "CQuestGraphSocket",
+      "parent": 0,
+      "properties": {
+        "block": 18,
+        "connections": [
+          136
+        ],
+        "flags": 110,
+        "placement": "LSP_Right",
+        "direction": "LSD_Output"
+      },
+      "uninterpretedProperties": [
+        {
+          "name": "color",
+          "type": "Color",
+          "bytes": 39,
+          "sha256": "a49e9a369ca41c44f3bf03b6b92a6d53340d77206794a7158bdab61f79619ee7"
+        }
+      ],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 20,
+      "class": "CQuestGraphSocket",
+      "parent": 0,
+      "properties": {
+        "block": 18,
+        "name": "In",
+        "connections": [
+          21
+        ],
+        "flags": 111
+      },
+      "uninterpretedProperties": [
+        {
+          "name": "color",
+          "type": "Color",
+          "bytes": 39,
+          "sha256": "a49e9a369ca41c44f3bf03b6b92a6d53340d77206794a7158bdab61f79619ee7"
+        }
+      ],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 21,
+      "class": "CGraphConnection",
+      "parent": 0,
+      "properties": {
+        "source": 20,
+        "destination": 23
+      },
+      "uninterpretedProperties": [],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 23,
+      "class": "CQuestGraphSocket",
+      "parent": 0,
+      "properties": {
+        "block": 22,
+        "name": "Out",
+        "connections": [
+          133
+        ],
+        "flags": 110,
+        "placement": "LSP_Right",
+        "direction": "LSD_Output"
+      },
+      "uninterpretedProperties": [
+        {
+          "name": "color",
+          "type": "Color",
+          "bytes": 39,
+          "sha256": "a49e9a369ca41c44f3bf03b6b92a6d53340d77206794a7158bdab61f79619ee7"
+        }
+      ],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 24,
+      "class": "CQuestGraphSocket",
+      "parent": 0,
+      "properties": {
+        "block": 22,
+        "name": "In",
+        "connections": [
+          25
+        ],
+        "flags": 111
+      },
+      "uninterpretedProperties": [
+        {
+          "name": "color",
+          "type": "Color",
+          "bytes": 39,
+          "sha256": "a49e9a369ca41c44f3bf03b6b92a6d53340d77206794a7158bdab61f79619ee7"
+        }
+      ],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 25,
+      "class": "CGraphConnection",
+      "parent": 0,
+      "properties": {
+        "source": 24,
+        "destination": 27
+      },
+      "uninterpretedProperties": [],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 26,
+      "class": "CQuestPauseConditionBlock",
+      "parent": 2,
+      "properties": {
+        "sockets": [
+          28,
+          124,
+          27
+        ],
+        "name": "South Gate",
+        "guid": "a7f2dc414c9fc658a39092aa876aaf19",
+        "conditions": [
+          130
+        ]
+      },
+      "uninterpretedProperties": [
+        {
+          "name": "position",
+          "type": "Vector",
+          "bytes": 51,
+          "sha256": "a614061ce166c32ec18687c685b6acc92a3f4a4098427d2650ce4846f5d388b7"
+        }
+      ],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 27,
+      "class": "CQuestGraphSocket",
+      "parent": 0,
+      "properties": {
+        "block": 26,
+        "connections": [
+          131
+        ],
+        "flags": 110,
+        "placement": "LSP_Right",
+        "direction": "LSD_Output"
+      },
+      "uninterpretedProperties": [
+        {
+          "name": "color",
+          "type": "Color",
+          "bytes": 39,
+          "sha256": "a49e9a369ca41c44f3bf03b6b92a6d53340d77206794a7158bdab61f79619ee7"
+        }
+      ],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 28,
+      "class": "CQuestGraphSocket",
+      "parent": 0,
+      "properties": {
+        "block": 26,
+        "name": "In",
+        "connections": [
+          29
+        ],
+        "flags": 111
+      },
+      "uninterpretedProperties": [
+        {
+          "name": "color",
+          "type": "Color",
+          "bytes": 39,
+          "sha256": "a49e9a369ca41c44f3bf03b6b92a6d53340d77206794a7158bdab61f79619ee7"
+        }
+      ],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 29,
+      "class": "CGraphConnection",
+      "parent": 0,
+      "properties": {
+        "source": 28,
+        "destination": 31
+      },
+      "uninterpretedProperties": [],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 31,
+      "class": "CQuestGraphSocket",
+      "parent": 0,
+      "properties": {
+        "block": 30,
+        "name": "Out",
+        "connections": [
+          103,
+          129
+        ],
+        "flags": 110,
+        "placement": "LSP_Right",
+        "direction": "LSD_Output"
+      },
+      "uninterpretedProperties": [
+        {
+          "name": "color",
+          "type": "Color",
+          "bytes": 39,
+          "sha256": "a49e9a369ca41c44f3bf03b6b92a6d53340d77206794a7158bdab61f79619ee7"
+        }
+      ],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 32,
+      "class": "CQuestGraphSocket",
+      "parent": 0,
+      "properties": {
+        "block": 30,
+        "name": "In",
+        "connections": [
+          33
+        ],
+        "flags": 111
+      },
+      "uninterpretedProperties": [
+        {
+          "name": "color",
+          "type": "Color",
+          "bytes": 39,
+          "sha256": "a49e9a369ca41c44f3bf03b6b92a6d53340d77206794a7158bdab61f79619ee7"
+        }
+      ],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 33,
+      "class": "CGraphConnection",
+      "parent": 0,
+      "properties": {
+        "source": 32,
+        "destination": 35
+      },
+      "uninterpretedProperties": [],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 34,
+      "class": "CQuestFactsDBChangingBlock",
+      "parent": 2,
+      "properties": {
+        "sockets": [
+          36,
+          35
+        ],
+        "comment": "Add roche_dd_stop",
+        "guid": "5b49e57546087d5c82b61caa4834a04c",
+        "factID": "roche_dd_stop",
+        "value": 1
+      },
+      "uninterpretedProperties": [
+        {
+          "name": "position",
+          "type": "Vector",
+          "bytes": 51,
+          "sha256": "ccd677a212b7bcdddcf7d2a701c0846140aac47b5ed61e56e4893dc7c5fbc2ad"
+        }
+      ],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 35,
+      "class": "CQuestGraphSocket",
+      "parent": 0,
+      "properties": {
+        "block": 34,
+        "name": "Out",
+        "connections": [
+          101
+        ],
+        "flags": 110,
+        "placement": "LSP_Right",
+        "direction": "LSD_Output"
+      },
+      "uninterpretedProperties": [
+        {
+          "name": "color",
+          "type": "Color",
+          "bytes": 39,
+          "sha256": "a49e9a369ca41c44f3bf03b6b92a6d53340d77206794a7158bdab61f79619ee7"
+        }
+      ],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 36,
+      "class": "CQuestGraphSocket",
+      "parent": 0,
+      "properties": {
+        "block": 34,
+        "name": "In",
+        "connections": [
+          37
+        ],
+        "flags": 111
+      },
+      "uninterpretedProperties": [
+        {
+          "name": "color",
+          "type": "Color",
+          "bytes": 39,
+          "sha256": "a49e9a369ca41c44f3bf03b6b92a6d53340d77206794a7158bdab61f79619ee7"
+        }
+      ],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 37,
+      "class": "CGraphConnection",
+      "parent": 0,
+      "properties": {
+        "source": 36,
+        "destination": 39
+      },
+      "uninterpretedProperties": [],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 39,
+      "class": "CQuestGraphSocket",
+      "parent": 0,
+      "properties": {
+        "block": 38,
+        "name": "Out",
+        "connections": [
+          100
+        ],
+        "flags": 110,
+        "placement": "LSP_Right",
+        "direction": "LSD_Output"
+      },
+      "uninterpretedProperties": [
+        {
+          "name": "color",
+          "type": "Color",
+          "bytes": 39,
+          "sha256": "a49e9a369ca41c44f3bf03b6b92a6d53340d77206794a7158bdab61f79619ee7"
+        }
+      ],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 40,
+      "class": "CQuestGraphSocket",
+      "parent": 0,
+      "properties": {
+        "block": 38,
+        "name": "In",
+        "connections": [
+          41
+        ],
+        "flags": 111
+      },
+      "uninterpretedProperties": [
+        {
+          "name": "color",
+          "type": "Color",
+          "bytes": 39,
+          "sha256": "a49e9a369ca41c44f3bf03b6b92a6d53340d77206794a7158bdab61f79619ee7"
+        }
+      ],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 41,
+      "class": "CGraphConnection",
+      "parent": 0,
+      "properties": {
+        "source": 40,
+        "destination": 43
+      },
+      "uninterpretedProperties": [],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 43,
+      "class": "CQuestGraphSocket",
+      "parent": 0,
+      "properties": {
+        "block": 42,
+        "name": "Out",
+        "connections": [
+          98
+        ],
+        "flags": 110,
+        "placement": "LSP_Right",
+        "direction": "LSD_Output"
+      },
+      "uninterpretedProperties": [
+        {
+          "name": "color",
+          "type": "Color",
+          "bytes": 39,
+          "sha256": "a49e9a369ca41c44f3bf03b6b92a6d53340d77206794a7158bdab61f79619ee7"
+        }
+      ],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 44,
+      "class": "CQuestGraphSocket",
+      "parent": 0,
+      "properties": {
+        "block": 42,
+        "name": "In",
+        "connections": [
+          45
+        ],
+        "flags": 111
+      },
+      "uninterpretedProperties": [
+        {
+          "name": "color",
+          "type": "Color",
+          "bytes": 39,
+          "sha256": "a49e9a369ca41c44f3bf03b6b92a6d53340d77206794a7158bdab61f79619ee7"
+        }
+      ],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 45,
+      "class": "CGraphConnection",
+      "parent": 0,
+      "properties": {
+        "source": 44,
+        "destination": 47
+      },
+      "uninterpretedProperties": [],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 47,
+      "class": "CQuestGraphSocket",
+      "parent": 0,
+      "properties": {
+        "block": 46,
+        "name": "Out",
+        "connections": [
+          96
+        ],
+        "flags": 110,
+        "placement": "LSP_Right",
+        "direction": "LSD_Output"
+      },
+      "uninterpretedProperties": [
+        {
+          "name": "color",
+          "type": "Color",
+          "bytes": 39,
+          "sha256": "a49e9a369ca41c44f3bf03b6b92a6d53340d77206794a7158bdab61f79619ee7"
+        }
+      ],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 48,
+      "class": "CQuestGraphSocket",
+      "parent": 0,
+      "properties": {
+        "block": 46,
+        "name": "In",
+        "connections": [
+          49
+        ],
+        "flags": 111
+      },
+      "uninterpretedProperties": [
+        {
+          "name": "color",
+          "type": "Color",
+          "bytes": 39,
+          "sha256": "a49e9a369ca41c44f3bf03b6b92a6d53340d77206794a7158bdab61f79619ee7"
+        }
+      ],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 49,
+      "class": "CGraphConnection",
+      "parent": 0,
+      "properties": {
+        "source": 48,
+        "destination": 51
+      },
+      "uninterpretedProperties": [],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 51,
+      "class": "CQuestGraphSocket",
+      "parent": 0,
+      "properties": {
+        "block": 50,
+        "name": " ",
+        "connections": [
+          52,
+          53,
+          66
+        ],
+        "flags": 110,
+        "placement": "LSP_Right",
+        "direction": "LSD_Output"
+      },
+      "uninterpretedProperties": [
+        {
+          "name": "color",
+          "type": "Color",
+          "bytes": 39,
+          "sha256": "a49e9a369ca41c44f3bf03b6b92a6d53340d77206794a7158bdab61f79619ee7"
+        }
+      ],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 52,
+      "class": "CGraphConnection",
+      "parent": 0,
+      "properties": {
+        "source": 51,
+        "destination": 48
+      },
+      "uninterpretedProperties": [],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 53,
+      "class": "CGraphConnection",
+      "parent": 0,
+      "properties": {
+        "source": 51,
+        "destination": 55
+      },
+      "uninterpretedProperties": [],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 54,
+      "class": "CQuestPauseConditionBlock",
+      "parent": 2,
+      "properties": {
+        "sockets": [
+          55,
+          56,
+          57
+        ],
+        "name": "q302_whoreson_window",
+        "guid": "750840c446399d64289a0c8e6e6920d5",
+        "conditions": [
+          64
+        ]
+      },
+      "uninterpretedProperties": [
+        {
+          "name": "position",
+          "type": "Vector",
+          "bytes": 51,
+          "sha256": "a8ee63ac146e97e8a4f13637cf03d21772d154834632eb3d874c02c2b762f12f"
+        }
+      ],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 55,
+      "class": "CQuestGraphSocket",
+      "parent": 0,
+      "properties": {
+        "block": 54,
+        "name": "In",
+        "connections": [
+          65
+        ],
+        "flags": 111
+      },
+      "uninterpretedProperties": [
+        {
+          "name": "color",
+          "type": "Color",
+          "bytes": 39,
+          "sha256": "a49e9a369ca41c44f3bf03b6b92a6d53340d77206794a7158bdab61f79619ee7"
+        }
+      ],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 56,
+      "class": "CQuestGraphSocket",
+      "parent": 0,
+      "properties": {
+        "block": 54,
+        "name": "Cut",
+        "flags": 351,
+        "placement": "LSP_Center"
+      },
+      "uninterpretedProperties": [
+        {
+          "name": "color",
+          "type": "Color",
+          "bytes": 39,
+          "sha256": "a49e9a369ca41c44f3bf03b6b92a6d53340d77206794a7158bdab61f79619ee7"
+        }
+      ],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 57,
+      "class": "CQuestGraphSocket",
+      "parent": 0,
+      "properties": {
+        "block": 54,
+        "connections": [
+          58
+        ],
+        "flags": 110,
+        "placement": "LSP_Right",
+        "direction": "LSD_Output"
+      },
+      "uninterpretedProperties": [
+        {
+          "name": "color",
+          "type": "Color",
+          "bytes": 39,
+          "sha256": "a49e9a369ca41c44f3bf03b6b92a6d53340d77206794a7158bdab61f79619ee7"
+        }
+      ],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 58,
+      "class": "CGraphConnection",
+      "parent": 0,
+      "properties": {
+        "source": 57,
+        "destination": 60
+      },
+      "uninterpretedProperties": [],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 60,
+      "class": "CQuestGraphSocket",
+      "parent": 0,
+      "properties": {
+        "block": 59,
+        "name": "In",
+        "connections": [
+          63
+        ],
+        "flags": 111
+      },
+      "uninterpretedProperties": [
+        {
+          "name": "color",
+          "type": "Color",
+          "bytes": 39,
+          "sha256": "a49e9a369ca41c44f3bf03b6b92a6d53340d77206794a7158bdab61f79619ee7"
+        }
+      ],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 61,
+      "class": "CQuestGraphSocket",
+      "parent": 0,
+      "properties": {
+        "block": 59,
+        "name": "Cut",
+        "flags": 351,
+        "placement": "LSP_Center"
+      },
+      "uninterpretedProperties": [
+        {
+          "name": "color",
+          "type": "Color",
+          "bytes": 39,
+          "sha256": "a49e9a369ca41c44f3bf03b6b92a6d53340d77206794a7158bdab61f79619ee7"
+        }
+      ],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 62,
+      "class": "CQuestGraphSocket",
+      "parent": 0,
+      "properties": {
+        "block": 59,
+        "name": "Out",
+        "flags": 110,
+        "placement": "LSP_Right",
+        "direction": "LSD_Output"
+      },
+      "uninterpretedProperties": [
+        {
+          "name": "color",
+          "type": "Color",
+          "bytes": 39,
+          "sha256": "a49e9a369ca41c44f3bf03b6b92a6d53340d77206794a7158bdab61f79619ee7"
+        }
+      ],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 63,
+      "class": "CGraphConnection",
+      "parent": 0,
+      "properties": {
+        "source": 60,
+        "destination": 57
+      },
+      "uninterpretedProperties": [],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 65,
+      "class": "CGraphConnection",
+      "parent": 0,
+      "properties": {
+        "source": 55,
+        "destination": 51
+      },
+      "uninterpretedProperties": [],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 66,
+      "class": "CGraphConnection",
+      "parent": 0,
+      "properties": {
+        "source": 51,
+        "destination": 68
+      },
+      "uninterpretedProperties": [],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 68,
+      "class": "CQuestGraphSocket",
+      "parent": 0,
+      "properties": {
+        "block": 67,
+        "name": "In",
+        "connections": [
+          95
+        ],
+        "flags": 111
+      },
+      "uninterpretedProperties": [
+        {
+          "name": "color",
+          "type": "Color",
+          "bytes": 39,
+          "sha256": "a49e9a369ca41c44f3bf03b6b92a6d53340d77206794a7158bdab61f79619ee7"
+        }
+      ],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 69,
+      "class": "CQuestGraphSocket",
+      "parent": 0,
+      "properties": {
+        "block": 67,
+        "name": "Cut",
+        "flags": 351,
+        "placement": "LSP_Center"
+      },
+      "uninterpretedProperties": [
+        {
+          "name": "color",
+          "type": "Color",
+          "bytes": 39,
+          "sha256": "a49e9a369ca41c44f3bf03b6b92a6d53340d77206794a7158bdab61f79619ee7"
+        }
+      ],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 71,
+      "class": "CQuestPauseConditionBlock",
+      "parent": 70,
+      "properties": {
+        "sockets": [
+          72,
+          93,
+          86
+        ],
+        "name": "roche_horse",
+        "comment": "roche_horse",
+        "guid": "329db200424b8fe4f013eea1a688dc89",
+        "conditions": [
+          94
+        ]
+      },
+      "uninterpretedProperties": [
+        {
+          "name": "position",
+          "type": "Vector",
+          "bytes": 51,
+          "sha256": "9ed462f7fe628e5f6a0939611c9d7f0377146c725ca20559c256ec46ecef3f08"
+        }
+      ],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 72,
+      "class": "CQuestGraphSocket",
+      "parent": 0,
+      "properties": {
+        "block": 71,
+        "name": "In",
+        "connections": [
+          73
+        ],
+        "flags": 111
+      },
+      "uninterpretedProperties": [
+        {
+          "name": "color",
+          "type": "Color",
+          "bytes": 39,
+          "sha256": "a49e9a369ca41c44f3bf03b6b92a6d53340d77206794a7158bdab61f79619ee7"
+        }
+      ],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 73,
+      "class": "CGraphConnection",
+      "parent": 0,
+      "properties": {
+        "source": 72,
+        "destination": 75
+      },
+      "uninterpretedProperties": [],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 75,
+      "class": "CQuestGraphSocket",
+      "parent": 0,
+      "properties": {
+        "block": 74,
+        "name": "Out",
+        "connections": [
+          92
+        ],
+        "flags": 110,
+        "placement": "LSP_Right",
+        "direction": "LSD_Output"
+      },
+      "uninterpretedProperties": [
+        {
+          "name": "color",
+          "type": "Color",
+          "bytes": 39,
+          "sha256": "a49e9a369ca41c44f3bf03b6b92a6d53340d77206794a7158bdab61f79619ee7"
+        }
+      ],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 76,
+      "class": "CQuestGraphSocket",
+      "parent": 0,
+      "properties": {
+        "block": 74,
+        "name": "In",
+        "connections": [
+          77
+        ],
+        "flags": 111
+      },
+      "uninterpretedProperties": [
+        {
+          "name": "color",
+          "type": "Color",
+          "bytes": 39,
+          "sha256": "a49e9a369ca41c44f3bf03b6b92a6d53340d77206794a7158bdab61f79619ee7"
+        }
+      ],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 77,
+      "class": "CGraphConnection",
+      "parent": 0,
+      "properties": {
+        "source": 76,
+        "destination": 79
+      },
+      "uninterpretedProperties": [],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 78,
+      "class": "CQuestPauseConditionBlock",
+      "parent": 70,
+      "properties": {
+        "sockets": [
+          80,
+          88,
+          79
+        ],
+        "name": "roche_horse",
+        "comment": "roche_horse",
+        "guid": "4d328eee49f1fa5359bfcea8ed9702ed",
+        "conditions": [
+          89
+        ]
+      },
+      "uninterpretedProperties": [
+        {
+          "name": "position",
+          "type": "Vector",
+          "bytes": 51,
+          "sha256": "102d9cddb73eb9fb1ac888b144a52a3c2896e1192dcf04cf538e4c5ead8a9be7"
+        }
+      ],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 79,
+      "class": "CQuestGraphSocket",
+      "parent": 0,
+      "properties": {
+        "block": 78,
+        "connections": [
+          90
+        ],
+        "flags": 110,
+        "placement": "LSP_Right",
+        "direction": "LSD_Output"
+      },
+      "uninterpretedProperties": [
+        {
+          "name": "color",
+          "type": "Color",
+          "bytes": 39,
+          "sha256": "a49e9a369ca41c44f3bf03b6b92a6d53340d77206794a7158bdab61f79619ee7"
+        }
+      ],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 80,
+      "class": "CQuestGraphSocket",
+      "parent": 0,
+      "properties": {
+        "block": 78,
+        "name": "In",
+        "connections": [
+          81,
+          85
+        ],
+        "flags": 111
+      },
+      "uninterpretedProperties": [
+        {
+          "name": "color",
+          "type": "Color",
+          "bytes": 39,
+          "sha256": "a49e9a369ca41c44f3bf03b6b92a6d53340d77206794a7158bdab61f79619ee7"
+        }
+      ],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 81,
+      "class": "CGraphConnection",
+      "parent": 0,
+      "properties": {
+        "source": 80,
+        "destination": 83
+      },
+      "uninterpretedProperties": [],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 83,
+      "class": "CQuestGraphSocket",
+      "parent": 0,
+      "properties": {
+        "block": 82,
+        "name": " ",
+        "connections": [
+          84
+        ],
+        "flags": 110,
+        "placement": "LSP_Right",
+        "direction": "LSD_Output"
+      },
+      "uninterpretedProperties": [
+        {
+          "name": "color",
+          "type": "Color",
+          "bytes": 39,
+          "sha256": "a49e9a369ca41c44f3bf03b6b92a6d53340d77206794a7158bdab61f79619ee7"
+        }
+      ],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 84,
+      "class": "CGraphConnection",
+      "parent": 0,
+      "properties": {
+        "source": 83,
+        "destination": 80
+      },
+      "uninterpretedProperties": [],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 85,
+      "class": "CGraphConnection",
+      "parent": 0,
+      "properties": {
+        "source": 80,
+        "destination": 86
+      },
+      "uninterpretedProperties": [],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 86,
+      "class": "CQuestGraphSocket",
+      "parent": 0,
+      "properties": {
+        "block": 71,
+        "connections": [
+          87
+        ],
+        "flags": 110,
+        "placement": "LSP_Right",
+        "direction": "LSD_Output"
+      },
+      "uninterpretedProperties": [
+        {
+          "name": "color",
+          "type": "Color",
+          "bytes": 39,
+          "sha256": "a49e9a369ca41c44f3bf03b6b92a6d53340d77206794a7158bdab61f79619ee7"
+        }
+      ],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 87,
+      "class": "CGraphConnection",
+      "parent": 0,
+      "properties": {
+        "source": 86,
+        "destination": 80
+      },
+      "uninterpretedProperties": [],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 88,
+      "class": "CQuestGraphSocket",
+      "parent": 0,
+      "properties": {
+        "block": 78,
+        "name": "Cut",
+        "flags": 351,
+        "placement": "LSP_Center"
+      },
+      "uninterpretedProperties": [
+        {
+          "name": "color",
+          "type": "Color",
+          "bytes": 39,
+          "sha256": "a49e9a369ca41c44f3bf03b6b92a6d53340d77206794a7158bdab61f79619ee7"
+        }
+      ],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 90,
+      "class": "CGraphConnection",
+      "parent": 0,
+      "properties": {
+        "source": 79,
+        "destination": 76
+      },
+      "uninterpretedProperties": [],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 91,
+      "class": "CQuestGraphSocket",
+      "parent": 0,
+      "properties": {
+        "block": 74,
+        "name": "Cut",
+        "flags": 351,
+        "placement": "LSP_Center"
+      },
+      "uninterpretedProperties": [
+        {
+          "name": "color",
+          "type": "Color",
+          "bytes": 39,
+          "sha256": "a49e9a369ca41c44f3bf03b6b92a6d53340d77206794a7158bdab61f79619ee7"
+        }
+      ],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 92,
+      "class": "CGraphConnection",
+      "parent": 0,
+      "properties": {
+        "source": 75,
+        "destination": 72
+      },
+      "uninterpretedProperties": [],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 93,
+      "class": "CQuestGraphSocket",
+      "parent": 0,
+      "properties": {
+        "block": 71,
+        "name": "Cut",
+        "flags": 351,
+        "placement": "LSP_Center"
+      },
+      "uninterpretedProperties": [
+        {
+          "name": "color",
+          "type": "Color",
+          "bytes": 39,
+          "sha256": "a49e9a369ca41c44f3bf03b6b92a6d53340d77206794a7158bdab61f79619ee7"
+        }
+      ],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 95,
+      "class": "CGraphConnection",
+      "parent": 0,
+      "properties": {
+        "source": 68,
+        "destination": 51
+      },
+      "uninterpretedProperties": [],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 96,
+      "class": "CGraphConnection",
+      "parent": 0,
+      "properties": {
+        "source": 47,
+        "destination": 44
+      },
+      "uninterpretedProperties": [],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 98,
+      "class": "CGraphConnection",
+      "parent": 0,
+      "properties": {
+        "source": 43,
+        "destination": 40
+      },
+      "uninterpretedProperties": [],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 100,
+      "class": "CGraphConnection",
+      "parent": 0,
+      "properties": {
+        "source": 39,
+        "destination": 36
+      },
+      "uninterpretedProperties": [],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 101,
+      "class": "CGraphConnection",
+      "parent": 0,
+      "properties": {
+        "source": 35,
+        "destination": 32
+      },
+      "uninterpretedProperties": [],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 102,
+      "class": "CQuestGraphSocket",
+      "parent": 0,
+      "properties": {
+        "block": 30,
+        "name": "Cut",
+        "flags": 351,
+        "placement": "LSP_Center"
+      },
+      "uninterpretedProperties": [
+        {
+          "name": "color",
+          "type": "Color",
+          "bytes": 39,
+          "sha256": "a49e9a369ca41c44f3bf03b6b92a6d53340d77206794a7158bdab61f79619ee7"
+        }
+      ],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 103,
+      "class": "CGraphConnection",
+      "parent": 0,
+      "properties": {
+        "source": 31,
+        "destination": 105
+      },
+      "uninterpretedProperties": [],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 104,
+      "class": "CQuestPauseConditionBlock",
+      "parent": 2,
+      "properties": {
+        "sockets": [
+          105,
+          106,
+          110
+        ],
+        "name": "q302_tr_in_camp_not_allowed",
+        "guid": "b63e37934b7c3a263bb9b0849e263078",
+        "conditions": [
+          127
+        ]
+      },
+      "uninterpretedProperties": [
+        {
+          "name": "position",
+          "type": "Vector",
+          "bytes": 51,
+          "sha256": "ab1b7193940db9987e75956e00089362f21b9303ae0f3d9f8ac066f2a170305d"
+        }
+      ],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 105,
+      "class": "CQuestGraphSocket",
+      "parent": 0,
+      "properties": {
+        "block": 104,
+        "name": "In",
+        "connections": [
+          128
+        ],
+        "flags": 111
+      },
+      "uninterpretedProperties": [
+        {
+          "name": "color",
+          "type": "Color",
+          "bytes": 39,
+          "sha256": "a49e9a369ca41c44f3bf03b6b92a6d53340d77206794a7158bdab61f79619ee7"
+        }
+      ],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 106,
+      "class": "CQuestGraphSocket",
+      "parent": 0,
+      "properties": {
+        "block": 104,
+        "name": "Cut",
+        "connections": [
+          107
+        ],
+        "flags": 351,
+        "placement": "LSP_Center"
+      },
+      "uninterpretedProperties": [
+        {
+          "name": "color",
+          "type": "Color",
+          "bytes": 39,
+          "sha256": "a49e9a369ca41c44f3bf03b6b92a6d53340d77206794a7158bdab61f79619ee7"
+        }
+      ],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 107,
+      "class": "CGraphConnection",
+      "parent": 0,
+      "properties": {
+        "source": 106,
+        "destination": 108
+      },
+      "uninterpretedProperties": [],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 108,
+      "class": "CQuestCutControlGraphSocket",
+      "parent": 0,
+      "properties": {
+        "block": 22,
+        "name": "Thunder",
+        "connections": [
+          109
+        ],
+        "flags": 383,
+        "placement": "LSP_Center",
+        "direction": "LSD_Output"
+      },
+      "uninterpretedProperties": [
+        {
+          "name": "color",
+          "type": "Color",
+          "bytes": 39,
+          "sha256": "a49e9a369ca41c44f3bf03b6b92a6d53340d77206794a7158bdab61f79619ee7"
+        }
+      ],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 109,
+      "class": "CGraphConnection",
+      "parent": 0,
+      "properties": {
+        "source": 108,
+        "destination": 106
+      },
+      "uninterpretedProperties": [],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 110,
+      "class": "CQuestGraphSocket",
+      "parent": 0,
+      "properties": {
+        "block": 104,
+        "connections": [
+          111
+        ],
+        "flags": 110,
+        "placement": "LSP_Right",
+        "direction": "LSD_Output"
+      },
+      "uninterpretedProperties": [
+        {
+          "name": "color",
+          "type": "Color",
+          "bytes": 39,
+          "sha256": "a49e9a369ca41c44f3bf03b6b92a6d53340d77206794a7158bdab61f79619ee7"
+        }
+      ],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 111,
+      "class": "CGraphConnection",
+      "parent": 0,
+      "properties": {
+        "source": 110,
+        "destination": 113
+      },
+      "uninterpretedProperties": [],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 113,
+      "class": "CQuestGraphSocket",
+      "parent": 0,
+      "properties": {
+        "block": 112,
+        "name": "In",
+        "connections": [
+          126
+        ],
+        "flags": 111
+      },
+      "uninterpretedProperties": [
+        {
+          "name": "color",
+          "type": "Color",
+          "bytes": 39,
+          "sha256": "a49e9a369ca41c44f3bf03b6b92a6d53340d77206794a7158bdab61f79619ee7"
+        }
+      ],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 114,
+      "class": "CQuestGraphSocket",
+      "parent": 0,
+      "properties": {
+        "block": 112,
+        "name": "Cut",
+        "flags": 351,
+        "placement": "LSP_Center"
+      },
+      "uninterpretedProperties": [
+        {
+          "name": "color",
+          "type": "Color",
+          "bytes": 39,
+          "sha256": "a49e9a369ca41c44f3bf03b6b92a6d53340d77206794a7158bdab61f79619ee7"
+        }
+      ],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 115,
+      "class": "CQuestGraphSocket",
+      "parent": 0,
+      "properties": {
+        "block": 112,
+        "name": "Out",
+        "connections": [
+          116
+        ],
+        "flags": 110,
+        "placement": "LSP_Right",
+        "direction": "LSD_Output"
+      },
+      "uninterpretedProperties": [
+        {
+          "name": "color",
+          "type": "Color",
+          "bytes": 39,
+          "sha256": "a49e9a369ca41c44f3bf03b6b92a6d53340d77206794a7158bdab61f79619ee7"
+        }
+      ],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 116,
+      "class": "CGraphConnection",
+      "parent": 0,
+      "properties": {
+        "source": 115,
+        "destination": 118
+      },
+      "uninterpretedProperties": [],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 118,
+      "class": "CQuestGraphSocket",
+      "parent": 0,
+      "properties": {
+        "block": 117,
+        "name": "In",
+        "connections": [
+          121
+        ],
+        "flags": 111
+      },
+      "uninterpretedProperties": [
+        {
+          "name": "color",
+          "type": "Color",
+          "bytes": 39,
+          "sha256": "a49e9a369ca41c44f3bf03b6b92a6d53340d77206794a7158bdab61f79619ee7"
+        }
+      ],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 119,
+      "class": "CQuestGraphSocket",
+      "parent": 0,
+      "properties": {
+        "block": 117,
+        "name": "Cut",
+        "flags": 351,
+        "placement": "LSP_Center"
+      },
+      "uninterpretedProperties": [
+        {
+          "name": "color",
+          "type": "Color",
+          "bytes": 39,
+          "sha256": "a49e9a369ca41c44f3bf03b6b92a6d53340d77206794a7158bdab61f79619ee7"
+        }
+      ],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 120,
+      "class": "CQuestGraphSocket",
+      "parent": 0,
+      "properties": {
+        "block": 117,
+        "name": "Out",
+        "flags": 110,
+        "placement": "LSP_Right",
+        "direction": "LSD_Output"
+      },
+      "uninterpretedProperties": [
+        {
+          "name": "color",
+          "type": "Color",
+          "bytes": 39,
+          "sha256": "a49e9a369ca41c44f3bf03b6b92a6d53340d77206794a7158bdab61f79619ee7"
+        }
+      ],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 121,
+      "class": "CGraphConnection",
+      "parent": 0,
+      "properties": {
+        "source": 118,
+        "destination": 115
+      },
+      "uninterpretedProperties": [],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 122,
+      "class": "CQuestCutControlGraphSocket",
+      "parent": 0,
+      "properties": {
+        "block": 112,
+        "name": "Thunder",
+        "connections": [
+          123
+        ],
+        "flags": 383,
+        "placement": "LSP_Center",
+        "direction": "LSD_Output"
+      },
+      "uninterpretedProperties": [
+        {
+          "name": "color",
+          "type": "Color",
+          "bytes": 39,
+          "sha256": "a49e9a369ca41c44f3bf03b6b92a6d53340d77206794a7158bdab61f79619ee7"
+        }
+      ],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 123,
+      "class": "CGraphConnection",
+      "parent": 0,
+      "properties": {
+        "source": 122,
+        "destination": 124
+      },
+      "uninterpretedProperties": [],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 124,
+      "class": "CQuestGraphSocket",
+      "parent": 0,
+      "properties": {
+        "block": 26,
+        "name": "Cut",
+        "connections": [
+          125
+        ],
+        "flags": 351,
+        "placement": "LSP_Center"
+      },
+      "uninterpretedProperties": [
+        {
+          "name": "color",
+          "type": "Color",
+          "bytes": 39,
+          "sha256": "a49e9a369ca41c44f3bf03b6b92a6d53340d77206794a7158bdab61f79619ee7"
+        }
+      ],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 125,
+      "class": "CGraphConnection",
+      "parent": 0,
+      "properties": {
+        "source": 124,
+        "destination": 122
+      },
+      "uninterpretedProperties": [],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 126,
+      "class": "CGraphConnection",
+      "parent": 0,
+      "properties": {
+        "source": 113,
+        "destination": 110
+      },
+      "uninterpretedProperties": [],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 128,
+      "class": "CGraphConnection",
+      "parent": 0,
+      "properties": {
+        "source": 105,
+        "destination": 31
+      },
+      "uninterpretedProperties": [],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 129,
+      "class": "CGraphConnection",
+      "parent": 0,
+      "properties": {
+        "source": 31,
+        "destination": 28
+      },
+      "uninterpretedProperties": [],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 131,
+      "class": "CGraphConnection",
+      "parent": 0,
+      "properties": {
+        "source": 27,
+        "destination": 24
+      },
+      "uninterpretedProperties": [],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 132,
+      "class": "CQuestGraphSocket",
+      "parent": 0,
+      "properties": {
+        "block": 22,
+        "name": "Cut",
+        "flags": 351,
+        "placement": "LSP_Center"
+      },
+      "uninterpretedProperties": [
+        {
+          "name": "color",
+          "type": "Color",
+          "bytes": 39,
+          "sha256": "a49e9a369ca41c44f3bf03b6b92a6d53340d77206794a7158bdab61f79619ee7"
+        }
+      ],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 133,
+      "class": "CGraphConnection",
+      "parent": 0,
+      "properties": {
+        "source": 23,
+        "destination": 20
+      },
+      "uninterpretedProperties": [],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 134,
+      "class": "CQuestGraphSocket",
+      "parent": 0,
+      "properties": {
+        "block": 18,
+        "name": "Cut",
+        "flags": 351,
+        "placement": "LSP_Center"
+      },
+      "uninterpretedProperties": [
+        {
+          "name": "color",
+          "type": "Color",
+          "bytes": 39,
+          "sha256": "a49e9a369ca41c44f3bf03b6b92a6d53340d77206794a7158bdab61f79619ee7"
+        }
+      ],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 136,
+      "class": "CGraphConnection",
+      "parent": 0,
+      "properties": {
+        "source": 19,
+        "destination": 16
+      },
+      "uninterpretedProperties": [],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 137,
+      "class": "CQuestGraphSocket",
+      "parent": 0,
+      "properties": {
+        "block": 14,
+        "name": "False",
+        "flags": 108,
+        "placement": "LSP_Right",
+        "direction": "LSD_Output"
+      },
+      "uninterpretedProperties": [
+        {
+          "name": "color",
+          "type": "Color",
+          "bytes": 39,
+          "sha256": "a49e9a369ca41c44f3bf03b6b92a6d53340d77206794a7158bdab61f79619ee7"
+        }
+      ],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 138,
+      "class": "CQuestActorCondition",
+      "parent": 14,
+      "properties": {
+        "actorTag": "PLAYER",
+        "checkType": 139
+      },
+      "uninterpretedProperties": [],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 140,
+      "class": "CGraphConnection",
+      "parent": 0,
+      "properties": {
+        "source": 15,
+        "destination": 12
+      },
+      "uninterpretedProperties": [],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 141,
+      "class": "CQuestGraphSocket",
+      "parent": 0,
+      "properties": {
+        "block": 10,
+        "name": "Cut",
+        "flags": 351,
+        "placement": "LSP_Center"
+      },
+      "uninterpretedProperties": [
+        {
+          "name": "color",
+          "type": "Color",
+          "bytes": 39,
+          "sha256": "a49e9a369ca41c44f3bf03b6b92a6d53340d77206794a7158bdab61f79619ee7"
+        }
+      ],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 142,
+      "class": "CGraphConnection",
+      "parent": 0,
+      "properties": {
+        "source": 11,
+        "destination": 8
+      },
+      "uninterpretedProperties": [],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 143,
+      "class": "CQuestGraphSocket",
+      "parent": 0,
+      "properties": {
+        "block": 6,
+        "name": "Cut",
+        "flags": 351,
+        "placement": "LSP_Center"
+      },
+      "uninterpretedProperties": [
+        {
+          "name": "color",
+          "type": "Color",
+          "bytes": 39,
+          "sha256": "a49e9a369ca41c44f3bf03b6b92a6d53340d77206794a7158bdab61f79619ee7"
+        }
+      ],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 145,
+      "class": "CGraphConnection",
+      "parent": 0,
+      "properties": {
+        "source": 7,
+        "destination": 4
+      },
+      "uninterpretedProperties": [],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 146,
+      "class": "CQuestGraphSocket",
+      "parent": 0,
+      "properties": {
+        "block": 3,
+        "name": "True",
+        "connections": [
+          147
+        ],
+        "flags": 110,
+        "placement": "LSP_Right",
+        "direction": "LSD_Output"
+      },
+      "uninterpretedProperties": [
+        {
+          "name": "color",
+          "type": "Color",
+          "bytes": 39,
+          "sha256": "a49e9a369ca41c44f3bf03b6b92a6d53340d77206794a7158bdab61f79619ee7"
+        }
+      ],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 147,
+      "class": "CGraphConnection",
+      "parent": 0,
+      "properties": {
+        "source": 146,
+        "destination": 149
+      },
+      "uninterpretedProperties": [],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 149,
+      "class": "CQuestGraphSocket",
+      "parent": 0,
+      "properties": {
+        "block": 148,
+        "name": "In",
+        "connections": [
+          401
+        ],
+        "flags": 111
+      },
+      "uninterpretedProperties": [
+        {
+          "name": "color",
+          "type": "Color",
+          "bytes": 39,
+          "sha256": "a49e9a369ca41c44f3bf03b6b92a6d53340d77206794a7158bdab61f79619ee7"
+        }
+      ],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 150,
+      "class": "CQuestGraphSocket",
+      "parent": 0,
+      "properties": {
+        "block": 148,
+        "name": "Out",
+        "connections": [
+          151
+        ],
+        "flags": 110,
+        "placement": "LSP_Right",
+        "direction": "LSD_Output"
+      },
+      "uninterpretedProperties": [
+        {
+          "name": "color",
+          "type": "Color",
+          "bytes": 39,
+          "sha256": "a49e9a369ca41c44f3bf03b6b92a6d53340d77206794a7158bdab61f79619ee7"
+        }
+      ],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 151,
+      "class": "CGraphConnection",
+      "parent": 0,
+      "properties": {
+        "source": 150,
+        "destination": 153
+      },
+      "uninterpretedProperties": [],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 153,
+      "class": "CQuestGraphSocket",
+      "parent": 0,
+      "properties": {
+        "block": 152,
+        "name": "Input",
+        "connections": [
+          400
+        ],
+        "flags": 111
+      },
+      "uninterpretedProperties": [
+        {
+          "name": "color",
+          "type": "Color",
+          "bytes": 39,
+          "sha256": "a49e9a369ca41c44f3bf03b6b92a6d53340d77206794a7158bdab61f79619ee7"
+        }
+      ],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 154,
+      "class": "CQuestGraphSocket",
+      "parent": 0,
+      "properties": {
+        "block": 152,
+        "name": "Cut",
+        "flags": 351,
+        "placement": "LSP_Center"
+      },
+      "uninterpretedProperties": [
+        {
+          "name": "color",
+          "type": "Color",
+          "bytes": 39,
+          "sha256": "a49e9a369ca41c44f3bf03b6b92a6d53340d77206794a7158bdab61f79619ee7"
+        }
+      ],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 155,
+      "class": "CQuestGraphSocket",
+      "parent": 0,
+      "properties": {
+        "block": 152,
+        "name": "Output_axii",
+        "connections": [
+          156,
+          164
+        ],
+        "flags": 110,
+        "placement": "LSP_Right",
+        "direction": "LSD_Output"
+      },
+      "uninterpretedProperties": [
+        {
+          "name": "color",
+          "type": "Color",
+          "bytes": 39,
+          "sha256": "a49e9a369ca41c44f3bf03b6b92a6d53340d77206794a7158bdab61f79619ee7"
+        }
+      ],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 156,
+      "class": "CGraphConnection",
+      "parent": 0,
+      "properties": {
+        "source": 155,
+        "destination": 158
+      },
+      "uninterpretedProperties": [],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 158,
+      "class": "CQuestGraphSocket",
+      "parent": 0,
+      "properties": {
+        "block": 157,
+        "name": "In",
+        "connections": [
+          163
+        ],
+        "flags": 111
+      },
+      "uninterpretedProperties": [
+        {
+          "name": "color",
+          "type": "Color",
+          "bytes": 39,
+          "sha256": "a49e9a369ca41c44f3bf03b6b92a6d53340d77206794a7158bdab61f79619ee7"
+        }
+      ],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 159,
+      "class": "CQuestGraphSocket",
+      "parent": 0,
+      "properties": {
+        "block": 157,
+        "name": "Cut",
+        "flags": 351,
+        "placement": "LSP_Center"
+      },
+      "uninterpretedProperties": [
+        {
+          "name": "color",
+          "type": "Color",
+          "bytes": 39,
+          "sha256": "a49e9a369ca41c44f3bf03b6b92a6d53340d77206794a7158bdab61f79619ee7"
+        }
+      ],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 160,
+      "class": "CQuestGraphSocket",
+      "parent": 0,
+      "properties": {
+        "block": 157,
+        "name": "Out",
+        "flags": 110,
+        "placement": "LSP_Right",
+        "direction": "LSD_Output"
+      },
+      "uninterpretedProperties": [
+        {
+          "name": "color",
+          "type": "Color",
+          "bytes": 39,
+          "sha256": "a49e9a369ca41c44f3bf03b6b92a6d53340d77206794a7158bdab61f79619ee7"
+        }
+      ],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 163,
+      "class": "CGraphConnection",
+      "parent": 0,
+      "properties": {
+        "source": 158,
+        "destination": 155
+      },
+      "uninterpretedProperties": [],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 164,
+      "class": "CGraphConnection",
+      "parent": 0,
+      "properties": {
+        "source": 155,
+        "destination": 166
+      },
+      "uninterpretedProperties": [],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 165,
+      "class": "CQuestPauseConditionBlock",
+      "parent": 2,
+      "properties": {
+        "sockets": [
+          166,
+          167,
+          168
+        ],
+        "name": "q302_tr_around_roche",
+        "comment": "q302_tr_around_roche",
+        "guid": "edad93c0424dcb118a944a9ab5a94e0d",
+        "conditions": [
+          217
+        ]
+      },
+      "uninterpretedProperties": [
+        {
+          "name": "position",
+          "type": "Vector",
+          "bytes": 51,
+          "sha256": "6c17885990db1cf24722e7989772df323107672e9566a3ad2726679a6b6e1dec"
+        }
+      ],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 166,
+      "class": "CQuestGraphSocket",
+      "parent": 0,
+      "properties": {
+        "block": 165,
+        "name": "In",
+        "connections": [
+          218,
+          398,
+          399
+        ],
+        "flags": 111
+      },
+      "uninterpretedProperties": [
+        {
+          "name": "color",
+          "type": "Color",
+          "bytes": 39,
+          "sha256": "a49e9a369ca41c44f3bf03b6b92a6d53340d77206794a7158bdab61f79619ee7"
+        }
+      ],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 167,
+      "class": "CQuestGraphSocket",
+      "parent": 0,
+      "properties": {
+        "block": 165,
+        "name": "Cut",
+        "flags": 351,
+        "placement": "LSP_Center"
+      },
+      "uninterpretedProperties": [
+        {
+          "name": "color",
+          "type": "Color",
+          "bytes": 39,
+          "sha256": "a49e9a369ca41c44f3bf03b6b92a6d53340d77206794a7158bdab61f79619ee7"
+        }
+      ],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 168,
+      "class": "CQuestGraphSocket",
+      "parent": 0,
+      "properties": {
+        "block": 165,
+        "connections": [
+          169
+        ],
+        "flags": 110,
+        "placement": "LSP_Right",
+        "direction": "LSD_Output"
+      },
+      "uninterpretedProperties": [
+        {
+          "name": "color",
+          "type": "Color",
+          "bytes": 39,
+          "sha256": "a49e9a369ca41c44f3bf03b6b92a6d53340d77206794a7158bdab61f79619ee7"
+        }
+      ],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 169,
+      "class": "CGraphConnection",
+      "parent": 0,
+      "properties": {
+        "source": 168,
+        "destination": 171
+      },
+      "uninterpretedProperties": [],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 170,
+      "class": "CQuestPauseConditionBlock",
+      "parent": 2,
+      "properties": {
+        "sockets": [
+          171,
+          172,
+          173
+        ],
+        "name": "1s",
+        "guid": "da74e56d4f4a50a216792a90420b6454",
+        "conditions": [
+          215
+        ]
+      },
+      "uninterpretedProperties": [
+        {
+          "name": "position",
+          "type": "Vector",
+          "bytes": 51,
+          "sha256": "ed571f79f61c5f1e1cfee543b0cc344b35859af922ec1f00f80ed04ed0abeac5"
+        }
+      ],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 171,
+      "class": "CQuestGraphSocket",
+      "parent": 0,
+      "properties": {
+        "block": 170,
+        "name": "In",
+        "connections": [
+          216
+        ],
+        "flags": 111
+      },
+      "uninterpretedProperties": [
+        {
+          "name": "color",
+          "type": "Color",
+          "bytes": 39,
+          "sha256": "a49e9a369ca41c44f3bf03b6b92a6d53340d77206794a7158bdab61f79619ee7"
+        }
+      ],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 172,
+      "class": "CQuestGraphSocket",
+      "parent": 0,
+      "properties": {
+        "block": 170,
+        "name": "Cut",
+        "flags": 351,
+        "placement": "LSP_Center"
+      },
+      "uninterpretedProperties": [
+        {
+          "name": "color",
+          "type": "Color",
+          "bytes": 39,
+          "sha256": "a49e9a369ca41c44f3bf03b6b92a6d53340d77206794a7158bdab61f79619ee7"
+        }
+      ],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 173,
+      "class": "CQuestGraphSocket",
+      "parent": 0,
+      "properties": {
+        "block": 170,
+        "connections": [
+          174
+        ],
+        "flags": 110,
+        "placement": "LSP_Right",
+        "direction": "LSD_Output"
+      },
+      "uninterpretedProperties": [
+        {
+          "name": "color",
+          "type": "Color",
+          "bytes": 39,
+          "sha256": "a49e9a369ca41c44f3bf03b6b92a6d53340d77206794a7158bdab61f79619ee7"
+        }
+      ],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 174,
+      "class": "CGraphConnection",
+      "parent": 0,
+      "properties": {
+        "source": 173,
+        "destination": 176
+      },
+      "uninterpretedProperties": [],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 175,
+      "class": "CQuestConditionBlock",
+      "parent": 2,
+      "properties": {
+        "sockets": [
+          176,
+          177,
+          208
+        ],
+        "guid": "5a71ec7a4852b02ad521c597c81301ec",
+        "questCondition": 209
+      },
+      "uninterpretedProperties": [
+        {
+          "name": "position",
+          "type": "Vector",
+          "bytes": 51,
+          "sha256": "290f30bbf15392736b4c2b3268c75bd4e5cc4cfbfe60d369a2839b53a2b5f1ee"
+        }
+      ],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 176,
+      "class": "CQuestGraphSocket",
+      "parent": 0,
+      "properties": {
+        "block": 175,
+        "name": "In",
+        "connections": [
+          211,
+          212
+        ],
+        "flags": 111
+      },
+      "uninterpretedProperties": [
+        {
+          "name": "color",
+          "type": "Color",
+          "bytes": 39,
+          "sha256": "a49e9a369ca41c44f3bf03b6b92a6d53340d77206794a7158bdab61f79619ee7"
+        }
+      ],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 177,
+      "class": "CQuestGraphSocket",
+      "parent": 0,
+      "properties": {
+        "block": 175,
+        "name": "True",
+        "connections": [
+          178,
+          207
+        ],
+        "flags": 110,
+        "placement": "LSP_Right",
+        "direction": "LSD_Output"
+      },
+      "uninterpretedProperties": [
+        {
+          "name": "color",
+          "type": "Color",
+          "bytes": 39,
+          "sha256": "a49e9a369ca41c44f3bf03b6b92a6d53340d77206794a7158bdab61f79619ee7"
+        }
+      ],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 178,
+      "class": "CGraphConnection",
+      "parent": 0,
+      "properties": {
+        "source": 177,
+        "destination": 180
+      },
+      "uninterpretedProperties": [],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 180,
+      "class": "CQuestGraphSocket",
+      "parent": 0,
+      "properties": {
+        "block": 179,
+        "name": "non_met",
+        "connections": [
+          206
+        ],
+        "flags": 111
+      },
+      "uninterpretedProperties": [
+        {
+          "name": "color",
+          "type": "Color",
+          "bytes": 39,
+          "sha256": "a49e9a369ca41c44f3bf03b6b92a6d53340d77206794a7158bdab61f79619ee7"
+        }
+      ],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 181,
+      "class": "CQuestGraphSocket",
+      "parent": 0,
+      "properties": {
+        "block": 179,
+        "name": "Cut",
+        "flags": 349,
+        "placement": "LSP_Center"
+      },
+      "uninterpretedProperties": [
+        {
+          "name": "color",
+          "type": "Color",
+          "bytes": 39,
+          "sha256": "a49e9a369ca41c44f3bf03b6b92a6d53340d77206794a7158bdab61f79619ee7"
+        }
+      ],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 182,
+      "class": "CQuestGraphSocket",
+      "parent": 0,
+      "properties": {
+        "block": 179,
+        "name": "Input",
+        "flags": 109
+      },
+      "uninterpretedProperties": [
+        {
+          "name": "color",
+          "type": "Color",
+          "bytes": 39,
+          "sha256": "a49e9a369ca41c44f3bf03b6b92a6d53340d77206794a7158bdab61f79619ee7"
+        }
+      ],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 183,
+      "class": "CQuestGraphSocket",
+      "parent": 0,
+      "properties": {
+        "block": 179,
+        "name": "Output",
+        "connections": [
+          184
+        ],
+        "flags": 110,
+        "placement": "LSP_Right",
+        "direction": "LSD_Output"
+      },
+      "uninterpretedProperties": [
+        {
+          "name": "color",
+          "type": "Color",
+          "bytes": 39,
+          "sha256": "a49e9a369ca41c44f3bf03b6b92a6d53340d77206794a7158bdab61f79619ee7"
+        }
+      ],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 184,
+      "class": "CGraphConnection",
+      "parent": 0,
+      "properties": {
+        "source": 183,
+        "destination": 186
+      },
+      "uninterpretedProperties": [],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 185,
+      "class": "CQuestFactsDBChangingBlock",
+      "parent": 2,
+      "properties": {
+        "sockets": [
+          186,
+          187
+        ],
+        "name": "roche_dd_start",
+        "comment": "roche_dd_start",
+        "guid": "625274c04a807006007a5db5cc22eaaf",
+        "factID": "roche_dd_start",
+        "value": 1
+      },
+      "uninterpretedProperties": [
+        {
+          "name": "position",
+          "type": "Vector",
+          "bytes": 51,
+          "sha256": "aa996267d440c48def801506c9321e7cc9fc137559eb8b1ba8fd51d7c32fdee0"
+        }
+      ],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 186,
+      "class": "CQuestGraphSocket",
+      "parent": 0,
+      "properties": {
+        "block": 185,
+        "name": "In",
+        "connections": [
+          194,
+          195,
+          198
+        ],
+        "flags": 111
+      },
+      "uninterpretedProperties": [
+        {
+          "name": "color",
+          "type": "Color",
+          "bytes": 39,
+          "sha256": "a49e9a369ca41c44f3bf03b6b92a6d53340d77206794a7158bdab61f79619ee7"
+        }
+      ],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 187,
+      "class": "CQuestGraphSocket",
+      "parent": 0,
+      "properties": {
+        "block": 185,
+        "name": "Out",
+        "connections": [
+          188
+        ],
+        "flags": 110,
+        "placement": "LSP_Right",
+        "direction": "LSD_Output"
+      },
+      "uninterpretedProperties": [
+        {
+          "name": "color",
+          "type": "Color",
+          "bytes": 39,
+          "sha256": "a49e9a369ca41c44f3bf03b6b92a6d53340d77206794a7158bdab61f79619ee7"
+        }
+      ],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 188,
+      "class": "CGraphConnection",
+      "parent": 0,
+      "properties": {
+        "source": 187,
+        "destination": 190
+      },
+      "uninterpretedProperties": [],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 190,
+      "class": "CQuestGraphSocket",
+      "parent": 0,
+      "properties": {
+        "block": 189,
+        "name": "In",
+        "connections": [
+          193
+        ],
+        "flags": 111
+      },
+      "uninterpretedProperties": [
+        {
+          "name": "color",
+          "type": "Color",
+          "bytes": 39,
+          "sha256": "a49e9a369ca41c44f3bf03b6b92a6d53340d77206794a7158bdab61f79619ee7"
+        }
+      ],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 191,
+      "class": "CQuestGraphSocket",
+      "parent": 0,
+      "properties": {
+        "block": 189,
+        "name": "Out",
+        "flags": 110,
+        "placement": "LSP_Right",
+        "direction": "LSD_Output"
+      },
+      "uninterpretedProperties": [
+        {
+          "name": "color",
+          "type": "Color",
+          "bytes": 39,
+          "sha256": "a49e9a369ca41c44f3bf03b6b92a6d53340d77206794a7158bdab61f79619ee7"
+        }
+      ],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 193,
+      "class": "CGraphConnection",
+      "parent": 0,
+      "properties": {
+        "source": 190,
+        "destination": 187
+      },
+      "uninterpretedProperties": [],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 194,
+      "class": "CGraphConnection",
+      "parent": 0,
+      "properties": {
+        "source": 186,
+        "destination": 183
+      },
+      "uninterpretedProperties": [],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 195,
+      "class": "CGraphConnection",
+      "parent": 0,
+      "properties": {
+        "source": 186,
+        "destination": 196
+      },
+      "uninterpretedProperties": [],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 196,
+      "class": "CQuestGraphSocket",
+      "parent": 0,
+      "properties": {
+        "block": 179,
+        "name": "non_met_output",
+        "connections": [
+          197
+        ],
+        "flags": 110,
+        "placement": "LSP_Right",
+        "direction": "LSD_Output"
+      },
+      "uninterpretedProperties": [
+        {
+          "name": "color",
+          "type": "Color",
+          "bytes": 39,
+          "sha256": "a49e9a369ca41c44f3bf03b6b92a6d53340d77206794a7158bdab61f79619ee7"
+        }
+      ],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 197,
+      "class": "CGraphConnection",
+      "parent": 0,
+      "properties": {
+        "source": 196,
+        "destination": 186
+      },
+      "uninterpretedProperties": [],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 198,
+      "class": "CGraphConnection",
+      "parent": 0,
+      "properties": {
+        "source": 186,
+        "destination": 200
+      },
+      "uninterpretedProperties": [],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 199,
+      "class": "CQuestPauseConditionBlock",
+      "parent": 2,
+      "properties": {
+        "sockets": [
+          201,
+          203,
+          200
+        ],
+        "name": "cg300_roche_default_exit_failsafe",
+        "comment": "cg300_roche_default_exit_failsafe",
+        "guid": "65c6304547507bf24a991399695c06b2",
+        "conditions": [
+          204
+        ]
+      },
+      "uninterpretedProperties": [
+        {
+          "name": "position",
+          "type": "Vector",
+          "bytes": 51,
+          "sha256": "25fd16ad80baca0f7fc24a21bd261cf1a11ddc3cfec6452e87373e82c0bace8e"
+        }
+      ],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 200,
+      "class": "CQuestGraphSocket",
+      "parent": 0,
+      "properties": {
+        "block": 199,
+        "connections": [
+          205
+        ],
+        "flags": 110,
+        "placement": "LSP_Right",
+        "direction": "LSD_Output"
+      },
+      "uninterpretedProperties": [
+        {
+          "name": "color",
+          "type": "Color",
+          "bytes": 39,
+          "sha256": "a49e9a369ca41c44f3bf03b6b92a6d53340d77206794a7158bdab61f79619ee7"
+        }
+      ],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 201,
+      "class": "CQuestGraphSocket",
+      "parent": 0,
+      "properties": {
+        "block": 199,
+        "name": "In",
+        "connections": [
+          202
+        ],
+        "flags": 111
+      },
+      "uninterpretedProperties": [
+        {
+          "name": "color",
+          "type": "Color",
+          "bytes": 39,
+          "sha256": "a49e9a369ca41c44f3bf03b6b92a6d53340d77206794a7158bdab61f79619ee7"
+        }
+      ],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 202,
+      "class": "CGraphConnection",
+      "parent": 0,
+      "properties": {
+        "source": 201,
+        "destination": 177
+      },
+      "uninterpretedProperties": [],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 203,
+      "class": "CQuestGraphSocket",
+      "parent": 0,
+      "properties": {
+        "block": 199,
+        "name": "Cut",
+        "flags": 351,
+        "placement": "LSP_Center"
+      },
+      "uninterpretedProperties": [
+        {
+          "name": "color",
+          "type": "Color",
+          "bytes": 39,
+          "sha256": "a49e9a369ca41c44f3bf03b6b92a6d53340d77206794a7158bdab61f79619ee7"
+        }
+      ],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 204,
+      "class": "CQuestFactsDBCondition",
+      "parent": 199,
+      "properties": {
+        "factId": "cg300_roche_default_exit_failsafe",
+        "queryFact": "QF_DoesExist",
+        "value": 1,
+        "compareFunc": "CF_GreaterEqual"
+      },
+      "uninterpretedProperties": [],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 205,
+      "class": "CGraphConnection",
+      "parent": 0,
+      "properties": {
+        "source": 200,
+        "destination": 186
+      },
+      "uninterpretedProperties": [],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 206,
+      "class": "CGraphConnection",
+      "parent": 0,
+      "properties": {
+        "source": 180,
+        "destination": 177
+      },
+      "uninterpretedProperties": [],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 207,
+      "class": "CGraphConnection",
+      "parent": 0,
+      "properties": {
+        "source": 177,
+        "destination": 201
+      },
+      "uninterpretedProperties": [],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 208,
+      "class": "CQuestGraphSocket",
+      "parent": 0,
+      "properties": {
+        "block": 175,
+        "name": "False",
+        "flags": 110,
+        "placement": "LSP_Right",
+        "direction": "LSD_Output"
+      },
+      "uninterpretedProperties": [
+        {
+          "name": "color",
+          "type": "Color",
+          "bytes": 39,
+          "sha256": "a49e9a369ca41c44f3bf03b6b92a6d53340d77206794a7158bdab61f79619ee7"
+        }
+      ],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 209,
+      "class": "CQuestActorCondition",
+      "parent": 175,
+      "properties": {
+        "actorTag": "PLAYER",
+        "checkType": 210
+      },
+      "uninterpretedProperties": [],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 211,
+      "class": "CGraphConnection",
+      "parent": 0,
+      "properties": {
+        "source": 176,
+        "destination": 173
+      },
+      "uninterpretedProperties": [],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 212,
+      "class": "CGraphConnection",
+      "parent": 0,
+      "properties": {
+        "source": 176,
+        "destination": 213
+      },
+      "uninterpretedProperties": [],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 213,
+      "class": "CQuestGraphSocket",
+      "parent": 0,
+      "properties": {
+        "block": 152,
+        "name": "Output_roche_invites_me",
+        "connections": [
+          214
+        ],
+        "flags": 110,
+        "placement": "LSP_Right",
+        "direction": "LSD_Output"
+      },
+      "uninterpretedProperties": [
+        {
+          "name": "color",
+          "type": "Color",
+          "bytes": 39,
+          "sha256": "a49e9a369ca41c44f3bf03b6b92a6d53340d77206794a7158bdab61f79619ee7"
+        }
+      ],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 214,
+      "class": "CGraphConnection",
+      "parent": 0,
+      "properties": {
+        "source": 213,
+        "destination": 176
+      },
+      "uninterpretedProperties": [],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 216,
+      "class": "CGraphConnection",
+      "parent": 0,
+      "properties": {
+        "source": 171,
+        "destination": 168
+      },
+      "uninterpretedProperties": [],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 218,
+      "class": "CGraphConnection",
+      "parent": 0,
+      "properties": {
+        "source": 166,
+        "destination": 220
+      },
+      "uninterpretedProperties": [],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 220,
+      "class": "CQuestGraphSocket",
+      "parent": 0,
+      "properties": {
+        "block": 219,
+        "name": "Out_won",
+        "connections": [
+          338,
+          397
+        ],
+        "flags": 110,
+        "placement": "LSP_Right",
+        "direction": "LSD_Output"
+      },
+      "uninterpretedProperties": [
+        {
+          "name": "color",
+          "type": "Color",
+          "bytes": 39,
+          "sha256": "a49e9a369ca41c44f3bf03b6b92a6d53340d77206794a7158bdab61f79619ee7"
+        }
+      ],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 221,
+      "class": "CQuestGraphSocket",
+      "parent": 0,
+      "properties": {
+        "block": 219,
+        "name": "Out_lost",
+        "connections": [
+          222,
+          259
+        ],
+        "flags": 110,
+        "placement": "LSP_Right",
+        "direction": "LSD_Output"
+      },
+      "uninterpretedProperties": [
+        {
+          "name": "color",
+          "type": "Color",
+          "bytes": 39,
+          "sha256": "a49e9a369ca41c44f3bf03b6b92a6d53340d77206794a7158bdab61f79619ee7"
+        }
+      ],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 222,
+      "class": "CGraphConnection",
+      "parent": 0,
+      "properties": {
+        "source": 221,
+        "destination": 224
+      },
+      "uninterpretedProperties": [],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 224,
+      "class": "CQuestGraphSocket",
+      "parent": 0,
+      "properties": {
+        "block": 223,
+        "name": "In",
+        "connections": [
+          258
+        ],
+        "flags": 111
+      },
+      "uninterpretedProperties": [
+        {
+          "name": "color",
+          "type": "Color",
+          "bytes": 39,
+          "sha256": "a49e9a369ca41c44f3bf03b6b92a6d53340d77206794a7158bdab61f79619ee7"
+        }
+      ],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 225,
+      "class": "CQuestGraphSocket",
+      "parent": 0,
+      "properties": {
+        "block": 223,
+        "name": "Out",
+        "flags": 110,
+        "placement": "LSP_Right",
+        "direction": "LSD_Output"
+      },
+      "uninterpretedProperties": [
+        {
+          "name": "color",
+          "type": "Color",
+          "bytes": 39,
+          "sha256": "a49e9a369ca41c44f3bf03b6b92a6d53340d77206794a7158bdab61f79619ee7"
+        }
+      ],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 226,
+      "class": "CQuestGraphSocket",
+      "parent": 0,
+      "properties": {
+        "block": 223,
+        "name": "Cut",
+        "flags": 351,
+        "placement": "LSP_Center"
+      },
+      "uninterpretedProperties": [
+        {
+          "name": "color",
+          "type": "Color",
+          "bytes": 39,
+          "sha256": "a49e9a369ca41c44f3bf03b6b92a6d53340d77206794a7158bdab61f79619ee7"
+        }
+      ],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 229,
+      "class": "CQuestGraphSocket",
+      "parent": 0,
+      "properties": {
+        "block": 228,
+        "name": "Cut",
+        "flags": 349,
+        "placement": "LSP_Center"
+      },
+      "uninterpretedProperties": [
+        {
+          "name": "color",
+          "type": "Color",
+          "bytes": 39,
+          "sha256": "a49e9a369ca41c44f3bf03b6b92a6d53340d77206794a7158bdab61f79619ee7"
+        }
+      ],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 230,
+      "class": "CQuestGraphSocket",
+      "parent": 0,
+      "properties": {
+        "block": 228,
+        "name": "Input_won",
+        "flags": 109
+      },
+      "uninterpretedProperties": [
+        {
+          "name": "color",
+          "type": "Color",
+          "bytes": 39,
+          "sha256": "a49e9a369ca41c44f3bf03b6b92a6d53340d77206794a7158bdab61f79619ee7"
+        }
+      ],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 231,
+      "class": "CQuestGraphSocket",
+      "parent": 0,
+      "properties": {
+        "block": 228,
+        "name": "Input_lost",
+        "connections": [
+          232
+        ],
+        "flags": 111
+      },
+      "uninterpretedProperties": [
+        {
+          "name": "color",
+          "type": "Color",
+          "bytes": 39,
+          "sha256": "a49e9a369ca41c44f3bf03b6b92a6d53340d77206794a7158bdab61f79619ee7"
+        }
+      ],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 232,
+      "class": "CGraphConnection",
+      "parent": 0,
+      "properties": {
+        "source": 231,
+        "destination": 234
+      },
+      "uninterpretedProperties": [],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 234,
+      "class": "CQuestGraphSocket",
+      "parent": 0,
+      "properties": {
+        "block": 233,
+        "name": " ",
+        "connections": [
+          235,
+          252
+        ],
+        "flags": 110,
+        "placement": "LSP_Right",
+        "direction": "LSD_Output"
+      },
+      "uninterpretedProperties": [
+        {
+          "name": "color",
+          "type": "Color",
+          "bytes": 39,
+          "sha256": "a49e9a369ca41c44f3bf03b6b92a6d53340d77206794a7158bdab61f79619ee7"
+        }
+      ],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 235,
+      "class": "CGraphConnection",
+      "parent": 0,
+      "properties": {
+        "source": 234,
+        "destination": 237
+      },
+      "uninterpretedProperties": [],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 237,
+      "class": "CQuestGraphSocket",
+      "parent": 0,
+      "properties": {
+        "block": 236,
+        "name": "In",
+        "connections": [
+          251
+        ],
+        "flags": 111
+      },
+      "uninterpretedProperties": [
+        {
+          "name": "color",
+          "type": "Color",
+          "bytes": 39,
+          "sha256": "a49e9a369ca41c44f3bf03b6b92a6d53340d77206794a7158bdab61f79619ee7"
+        }
+      ],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 238,
+      "class": "CQuestGraphSocket",
+      "parent": 0,
+      "properties": {
+        "block": 236,
+        "name": "Cut",
+        "flags": 351,
+        "placement": "LSP_Center"
+      },
+      "uninterpretedProperties": [
+        {
+          "name": "color",
+          "type": "Color",
+          "bytes": 39,
+          "sha256": "a49e9a369ca41c44f3bf03b6b92a6d53340d77206794a7158bdab61f79619ee7"
+        }
+      ],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 239,
+      "class": "CQuestGraphSocket",
+      "parent": 0,
+      "properties": {
+        "block": 236,
+        "name": "Out",
+        "connections": [
+          240
+        ],
+        "flags": 110,
+        "placement": "LSP_Right",
+        "direction": "LSD_Output"
+      },
+      "uninterpretedProperties": [
+        {
+          "name": "color",
+          "type": "Color",
+          "bytes": 39,
+          "sha256": "a49e9a369ca41c44f3bf03b6b92a6d53340d77206794a7158bdab61f79619ee7"
+        }
+      ],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 240,
+      "class": "CGraphConnection",
+      "parent": 0,
+      "properties": {
+        "source": 239,
+        "destination": 242
+      },
+      "uninterpretedProperties": [],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 242,
+      "class": "CQuestGraphSocket",
+      "parent": 0,
+      "properties": {
+        "block": 241,
+        "name": "In",
+        "connections": [
+          250
+        ],
+        "flags": 111
+      },
+      "uninterpretedProperties": [
+        {
+          "name": "color",
+          "type": "Color",
+          "bytes": 39,
+          "sha256": "a49e9a369ca41c44f3bf03b6b92a6d53340d77206794a7158bdab61f79619ee7"
+        }
+      ],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 243,
+      "class": "CQuestGraphSocket",
+      "parent": 0,
+      "properties": {
+        "block": 241,
+        "name": "Out",
+        "connections": [
+          244
+        ],
+        "flags": 110,
+        "placement": "LSP_Right",
+        "direction": "LSD_Output"
+      },
+      "uninterpretedProperties": [
+        {
+          "name": "color",
+          "type": "Color",
+          "bytes": 39,
+          "sha256": "a49e9a369ca41c44f3bf03b6b92a6d53340d77206794a7158bdab61f79619ee7"
+        }
+      ],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 244,
+      "class": "CGraphConnection",
+      "parent": 0,
+      "properties": {
+        "source": 243,
+        "destination": 246
+      },
+      "uninterpretedProperties": [],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 246,
+      "class": "CQuestGraphSocket",
+      "parent": 0,
+      "properties": {
+        "block": 245,
+        "name": "In",
+        "connections": [
+          249
+        ],
+        "flags": 111
+      },
+      "uninterpretedProperties": [
+        {
+          "name": "color",
+          "type": "Color",
+          "bytes": 39,
+          "sha256": "a49e9a369ca41c44f3bf03b6b92a6d53340d77206794a7158bdab61f79619ee7"
+        }
+      ],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 247,
+      "class": "CQuestGraphSocket",
+      "parent": 0,
+      "properties": {
+        "block": 245,
+        "name": "Cut",
+        "flags": 351,
+        "placement": "LSP_Center"
+      },
+      "uninterpretedProperties": [
+        {
+          "name": "color",
+          "type": "Color",
+          "bytes": 39,
+          "sha256": "a49e9a369ca41c44f3bf03b6b92a6d53340d77206794a7158bdab61f79619ee7"
+        }
+      ],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 248,
+      "class": "CQuestGraphSocket",
+      "parent": 0,
+      "properties": {
+        "block": 245,
+        "name": "Out",
+        "flags": 110,
+        "placement": "LSP_Right",
+        "direction": "LSD_Output"
+      },
+      "uninterpretedProperties": [
+        {
+          "name": "color",
+          "type": "Color",
+          "bytes": 39,
+          "sha256": "a49e9a369ca41c44f3bf03b6b92a6d53340d77206794a7158bdab61f79619ee7"
+        }
+      ],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 249,
+      "class": "CGraphConnection",
+      "parent": 0,
+      "properties": {
+        "source": 246,
+        "destination": 243
+      },
+      "uninterpretedProperties": [],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 250,
+      "class": "CGraphConnection",
+      "parent": 0,
+      "properties": {
+        "source": 242,
+        "destination": 239
+      },
+      "uninterpretedProperties": [],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 251,
+      "class": "CGraphConnection",
+      "parent": 0,
+      "properties": {
+        "source": 237,
+        "destination": 234
+      },
+      "uninterpretedProperties": [],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 252,
+      "class": "CGraphConnection",
+      "parent": 0,
+      "properties": {
+        "source": 234,
+        "destination": 231
+      },
+      "uninterpretedProperties": [],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 253,
+      "class": "CQuestGraphSocket",
+      "parent": 0,
+      "properties": {
+        "block": 228,
+        "name": "firstfight_in",
+        "flags": 109
+      },
+      "uninterpretedProperties": [
+        {
+          "name": "color",
+          "type": "Color",
+          "bytes": 39,
+          "sha256": "a49e9a369ca41c44f3bf03b6b92a6d53340d77206794a7158bdab61f79619ee7"
+        }
+      ],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 254,
+      "class": "CQuestGraphSocket",
+      "parent": 0,
+      "properties": {
+        "block": 228,
+        "name": "Output",
+        "flags": 110,
+        "placement": "LSP_Right",
+        "direction": "LSD_Output"
+      },
+      "uninterpretedProperties": [
+        {
+          "name": "color",
+          "type": "Color",
+          "bytes": 39,
+          "sha256": "a49e9a369ca41c44f3bf03b6b92a6d53340d77206794a7158bdab61f79619ee7"
+        }
+      ],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 255,
+      "class": "CQuestGraphSocket",
+      "parent": 0,
+      "properties": {
+        "block": 228,
+        "name": "firstfight_out",
+        "flags": 108,
+        "placement": "LSP_Right",
+        "direction": "LSD_Output"
+      },
+      "uninterpretedProperties": [
+        {
+          "name": "color",
+          "type": "Color",
+          "bytes": 39,
+          "sha256": "a49e9a369ca41c44f3bf03b6b92a6d53340d77206794a7158bdab61f79619ee7"
+        }
+      ],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 257,
+      "class": "CQuestGraphSocket",
+      "parent": 0,
+      "properties": {
+        "block": 256,
+        "name": " ",
+        "flags": 111
+      },
+      "uninterpretedProperties": [
+        {
+          "name": "color",
+          "type": "Color",
+          "bytes": 39,
+          "sha256": "a49e9a369ca41c44f3bf03b6b92a6d53340d77206794a7158bdab61f79619ee7"
+        }
+      ],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 258,
+      "class": "CGraphConnection",
+      "parent": 0,
+      "properties": {
+        "source": 224,
+        "destination": 221
+      },
+      "uninterpretedProperties": [],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 259,
+      "class": "CGraphConnection",
+      "parent": 0,
+      "properties": {
+        "source": 221,
+        "destination": 166
+      },
+      "uninterpretedProperties": [],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 260,
+      "class": "CQuestGraphSocket",
+      "parent": 0,
+      "properties": {
+        "block": 219,
+        "name": "In",
+        "connections": [
+          261
+        ],
+        "flags": 111
+      },
+      "uninterpretedProperties": [
+        {
+          "name": "color",
+          "type": "Color",
+          "bytes": 39,
+          "sha256": "a49e9a369ca41c44f3bf03b6b92a6d53340d77206794a7158bdab61f79619ee7"
+        }
+      ],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 261,
+      "class": "CGraphConnection",
+      "parent": 0,
+      "properties": {
+        "source": 260,
+        "destination": 262
+      },
+      "uninterpretedProperties": [],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 262,
+      "class": "CQuestGraphSocket",
+      "parent": 0,
+      "properties": {
+        "block": 152,
+        "name": "Output_fistfight",
+        "connections": [
+          263
+        ],
+        "flags": 110,
+        "placement": "LSP_Right",
+        "direction": "LSD_Output"
+      },
+      "uninterpretedProperties": [
+        {
+          "name": "color",
+          "type": "Color",
+          "bytes": 39,
+          "sha256": "a49e9a369ca41c44f3bf03b6b92a6d53340d77206794a7158bdab61f79619ee7"
+        }
+      ],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 263,
+      "class": "CGraphConnection",
+      "parent": 0,
+      "properties": {
+        "source": 262,
+        "destination": 260
+      },
+      "uninterpretedProperties": [],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 264,
+      "class": "CQuestGraphSocket",
+      "parent": 0,
+      "properties": {
+        "block": 219,
+        "name": "Cut",
+        "flags": 351,
+        "placement": "LSP_Center"
+      },
+      "uninterpretedProperties": [
+        {
+          "name": "color",
+          "type": "Color",
+          "bytes": 39,
+          "sha256": "a49e9a369ca41c44f3bf03b6b92a6d53340d77206794a7158bdab61f79619ee7"
+        }
+      ],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 267,
+      "class": "CQuestGraphSocket",
+      "parent": 0,
+      "properties": {
+        "block": 266,
+        "name": "In",
+        "connections": [
+          268
+        ],
+        "flags": 111
+      },
+      "uninterpretedProperties": [
+        {
+          "name": "color",
+          "type": "Color",
+          "bytes": 39,
+          "sha256": "a49e9a369ca41c44f3bf03b6b92a6d53340d77206794a7158bdab61f79619ee7"
+        }
+      ],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 268,
+      "class": "CGraphConnection",
+      "parent": 0,
+      "properties": {
+        "source": 267,
+        "destination": 270
+      },
+      "uninterpretedProperties": [],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 270,
+      "class": "CQuestGraphSocket",
+      "parent": 0,
+      "properties": {
+        "block": 269,
+        "name": " ",
+        "connections": [
+          271,
+          289,
+          290
+        ],
+        "flags": 110,
+        "placement": "LSP_Right",
+        "direction": "LSD_Output"
+      },
+      "uninterpretedProperties": [
+        {
+          "name": "color",
+          "type": "Color",
+          "bytes": 39,
+          "sha256": "a49e9a369ca41c44f3bf03b6b92a6d53340d77206794a7158bdab61f79619ee7"
+        }
+      ],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 271,
+      "class": "CGraphConnection",
+      "parent": 0,
+      "properties": {
+        "source": 270,
+        "destination": 273
+      },
+      "uninterpretedProperties": [],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 273,
+      "class": "CQuestGraphSocket",
+      "parent": 0,
+      "properties": {
+        "block": 272,
+        "name": "firstfight_in",
+        "connections": [
+          287,
+          288
+        ],
+        "flags": 111
+      },
+      "uninterpretedProperties": [
+        {
+          "name": "color",
+          "type": "Color",
+          "bytes": 39,
+          "sha256": "a49e9a369ca41c44f3bf03b6b92a6d53340d77206794a7158bdab61f79619ee7"
+        }
+      ],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 274,
+      "class": "CQuestGraphSocket",
+      "parent": 0,
+      "properties": {
+        "block": 272,
+        "name": "Cut",
+        "flags": 349,
+        "placement": "LSP_Center"
+      },
+      "uninterpretedProperties": [
+        {
+          "name": "color",
+          "type": "Color",
+          "bytes": 39,
+          "sha256": "a49e9a369ca41c44f3bf03b6b92a6d53340d77206794a7158bdab61f79619ee7"
+        }
+      ],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 275,
+      "class": "CQuestGraphSocket",
+      "parent": 0,
+      "properties": {
+        "block": 272,
+        "name": "Input_won",
+        "flags": 109
+      },
+      "uninterpretedProperties": [
+        {
+          "name": "color",
+          "type": "Color",
+          "bytes": 39,
+          "sha256": "a49e9a369ca41c44f3bf03b6b92a6d53340d77206794a7158bdab61f79619ee7"
+        }
+      ],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 276,
+      "class": "CQuestGraphSocket",
+      "parent": 0,
+      "properties": {
+        "block": 272,
+        "name": "Input_lost",
+        "flags": 109
+      },
+      "uninterpretedProperties": [
+        {
+          "name": "color",
+          "type": "Color",
+          "bytes": 39,
+          "sha256": "a49e9a369ca41c44f3bf03b6b92a6d53340d77206794a7158bdab61f79619ee7"
+        }
+      ],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 277,
+      "class": "CQuestGraphSocket",
+      "parent": 0,
+      "properties": {
+        "block": 272,
+        "name": "Output",
+        "flags": 108,
+        "placement": "LSP_Right",
+        "direction": "LSD_Output"
+      },
+      "uninterpretedProperties": [
+        {
+          "name": "color",
+          "type": "Color",
+          "bytes": 39,
+          "sha256": "a49e9a369ca41c44f3bf03b6b92a6d53340d77206794a7158bdab61f79619ee7"
+        }
+      ],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 278,
+      "class": "CQuestGraphSocket",
+      "parent": 0,
+      "properties": {
+        "block": 272,
+        "name": "firstfight_out",
+        "connections": [
+          279
+        ],
+        "flags": 110,
+        "placement": "LSP_Right",
+        "direction": "LSD_Output"
+      },
+      "uninterpretedProperties": [
+        {
+          "name": "color",
+          "type": "Color",
+          "bytes": 39,
+          "sha256": "a49e9a369ca41c44f3bf03b6b92a6d53340d77206794a7158bdab61f79619ee7"
+        }
+      ],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 279,
+      "class": "CGraphConnection",
+      "parent": 0,
+      "properties": {
+        "source": 278,
+        "destination": 281
+      },
+      "uninterpretedProperties": [],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 280,
+      "class": "CQuestPauseConditionBlock",
+      "parent": 265,
+      "properties": {
+        "sockets": [
+          281,
+          282,
+          283
+        ],
+        "name": "Wait 3 sec",
+        "guid": "99a6d9c34c2cf3f45d0b47b94f529faf",
+        "conditions": [
+          285
+        ]
+      },
+      "uninterpretedProperties": [
+        {
+          "name": "position",
+          "type": "Vector",
+          "bytes": 51,
+          "sha256": "6fac170dbc63656d60a278c3dff60cb606cc79d60e0104a21c2d5247cef6353c"
+        }
+      ],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 281,
+      "class": "CQuestGraphSocket",
+      "parent": 0,
+      "properties": {
+        "block": 280,
+        "name": "In",
+        "connections": [
+          286
+        ],
+        "flags": 111
+      },
+      "uninterpretedProperties": [
+        {
+          "name": "color",
+          "type": "Color",
+          "bytes": 39,
+          "sha256": "a49e9a369ca41c44f3bf03b6b92a6d53340d77206794a7158bdab61f79619ee7"
+        }
+      ],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 282,
+      "class": "CQuestGraphSocket",
+      "parent": 0,
+      "properties": {
+        "block": 280,
+        "name": "Cut",
+        "flags": 351,
+        "placement": "LSP_Center"
+      },
+      "uninterpretedProperties": [
+        {
+          "name": "color",
+          "type": "Color",
+          "bytes": 39,
+          "sha256": "a49e9a369ca41c44f3bf03b6b92a6d53340d77206794a7158bdab61f79619ee7"
+        }
+      ],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 283,
+      "class": "CQuestGraphSocket",
+      "parent": 0,
+      "properties": {
+        "block": 280,
+        "connections": [
+          284
+        ],
+        "flags": 110,
+        "placement": "LSP_Right",
+        "direction": "LSD_Output"
+      },
+      "uninterpretedProperties": [
+        {
+          "name": "color",
+          "type": "Color",
+          "bytes": 39,
+          "sha256": "a49e9a369ca41c44f3bf03b6b92a6d53340d77206794a7158bdab61f79619ee7"
+        }
+      ],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 284,
+      "class": "CGraphConnection",
+      "parent": 0,
+      "properties": {
+        "source": 283,
+        "destination": 273
+      },
+      "uninterpretedProperties": [],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 286,
+      "class": "CGraphConnection",
+      "parent": 0,
+      "properties": {
+        "source": 281,
+        "destination": 278
+      },
+      "uninterpretedProperties": [],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 287,
+      "class": "CGraphConnection",
+      "parent": 0,
+      "properties": {
+        "source": 273,
+        "destination": 283
+      },
+      "uninterpretedProperties": [],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 288,
+      "class": "CGraphConnection",
+      "parent": 0,
+      "properties": {
+        "source": 273,
+        "destination": 270
+      },
+      "uninterpretedProperties": [],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 289,
+      "class": "CGraphConnection",
+      "parent": 0,
+      "properties": {
+        "source": 270,
+        "destination": 267
+      },
+      "uninterpretedProperties": [],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 290,
+      "class": "CGraphConnection",
+      "parent": 0,
+      "properties": {
+        "source": 270,
+        "destination": 292
+      },
+      "uninterpretedProperties": [],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 292,
+      "class": "CQuestGraphSocket",
+      "parent": 0,
+      "properties": {
+        "block": 291,
+        "name": "In",
+        "connections": [
+          331
+        ],
+        "flags": 111
+      },
+      "uninterpretedProperties": [
+        {
+          "name": "color",
+          "type": "Color",
+          "bytes": 39,
+          "sha256": "a49e9a369ca41c44f3bf03b6b92a6d53340d77206794a7158bdab61f79619ee7"
+        }
+      ],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 293,
+      "class": "CQuestGraphSocket",
+      "parent": 0,
+      "properties": {
+        "block": 291,
+        "name": "Cut",
+        "flags": 351,
+        "placement": "LSP_Center"
+      },
+      "uninterpretedProperties": [
+        {
+          "name": "color",
+          "type": "Color",
+          "bytes": 39,
+          "sha256": "a49e9a369ca41c44f3bf03b6b92a6d53340d77206794a7158bdab61f79619ee7"
+        }
+      ],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 294,
+      "class": "CQuestGraphSocket",
+      "parent": 0,
+      "properties": {
+        "block": 291,
+        "name": "Out",
+        "connections": [
+          295
+        ],
+        "flags": 110,
+        "placement": "LSP_Right",
+        "direction": "LSD_Output"
+      },
+      "uninterpretedProperties": [
+        {
+          "name": "color",
+          "type": "Color",
+          "bytes": 39,
+          "sha256": "a49e9a369ca41c44f3bf03b6b92a6d53340d77206794a7158bdab61f79619ee7"
+        }
+      ],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 295,
+      "class": "CGraphConnection",
+      "parent": 0,
+      "properties": {
+        "source": 294,
+        "destination": 297
+      },
+      "uninterpretedProperties": [],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 297,
+      "class": "CQuestGraphSocket",
+      "parent": 0,
+      "properties": {
+        "block": 296,
+        "name": "In",
+        "connections": [
+          330
+        ],
+        "flags": 111
+      },
+      "uninterpretedProperties": [
+        {
+          "name": "color",
+          "type": "Color",
+          "bytes": 39,
+          "sha256": "a49e9a369ca41c44f3bf03b6b92a6d53340d77206794a7158bdab61f79619ee7"
+        }
+      ],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 298,
+      "class": "CQuestGraphSocket",
+      "parent": 0,
+      "properties": {
+        "block": 296,
+        "name": "Cut",
+        "flags": 351,
+        "placement": "LSP_Center"
+      },
+      "uninterpretedProperties": [
+        {
+          "name": "color",
+          "type": "Color",
+          "bytes": 39,
+          "sha256": "a49e9a369ca41c44f3bf03b6b92a6d53340d77206794a7158bdab61f79619ee7"
+        }
+      ],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 299,
+      "class": "CQuestGraphSocket",
+      "parent": 0,
+      "properties": {
+        "block": 296,
+        "name": "Out",
+        "connections": [
+          300
+        ],
+        "flags": 110,
+        "placement": "LSP_Right",
+        "direction": "LSD_Output"
+      },
+      "uninterpretedProperties": [
+        {
+          "name": "color",
+          "type": "Color",
+          "bytes": 39,
+          "sha256": "a49e9a369ca41c44f3bf03b6b92a6d53340d77206794a7158bdab61f79619ee7"
+        }
+      ],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 300,
+      "class": "CGraphConnection",
+      "parent": 0,
+      "properties": {
+        "source": 299,
+        "destination": 302
+      },
+      "uninterpretedProperties": [],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 302,
+      "class": "CQuestGraphSocket",
+      "parent": 0,
+      "properties": {
+        "block": 301,
+        "name": "In",
+        "connections": [
+          329
+        ],
+        "flags": 111
+      },
+      "uninterpretedProperties": [
+        {
+          "name": "color",
+          "type": "Color",
+          "bytes": 39,
+          "sha256": "a49e9a369ca41c44f3bf03b6b92a6d53340d77206794a7158bdab61f79619ee7"
+        }
+      ],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 303,
+      "class": "CQuestGraphSocket",
+      "parent": 0,
+      "properties": {
+        "block": 301,
+        "name": "Cut",
+        "flags": 351,
+        "placement": "LSP_Center"
+      },
+      "uninterpretedProperties": [
+        {
+          "name": "color",
+          "type": "Color",
+          "bytes": 39,
+          "sha256": "a49e9a369ca41c44f3bf03b6b92a6d53340d77206794a7158bdab61f79619ee7"
+        }
+      ],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 304,
+      "class": "CQuestGraphSocket",
+      "parent": 0,
+      "properties": {
+        "block": 301,
+        "name": "Out",
+        "connections": [
+          305,
+          317
+        ],
+        "flags": 110,
+        "placement": "LSP_Right",
+        "direction": "LSD_Output"
+      },
+      "uninterpretedProperties": [
+        {
+          "name": "color",
+          "type": "Color",
+          "bytes": 39,
+          "sha256": "a49e9a369ca41c44f3bf03b6b92a6d53340d77206794a7158bdab61f79619ee7"
+        }
+      ],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 305,
+      "class": "CGraphConnection",
+      "parent": 0,
+      "properties": {
+        "source": 304,
+        "destination": 307
+      },
+      "uninterpretedProperties": [],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 306,
+      "class": "CQuestPauseConditionBlock",
+      "parent": 265,
+      "properties": {
+        "sockets": [
+          307,
+          308,
+          309
+        ],
+        "name": "q302_ortensio",
+        "comment": "q302_ortensio",
+        "guid": "ac9cf5334d2b84c8f99398b5f13f6e05",
+        "conditions": [
+          314
+        ]
+      },
+      "uninterpretedProperties": [
+        {
+          "name": "position",
+          "type": "Vector",
+          "bytes": 51,
+          "sha256": "85483b0ac9783bd4c543e4c0de9f453d333f8eece2db8cb0621bbc3e0d4f1534"
+        }
+      ],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 307,
+      "class": "CQuestGraphSocket",
+      "parent": 0,
+      "properties": {
+        "block": 306,
+        "name": "In",
+        "connections": [
+          316
+        ],
+        "flags": 111
+      },
+      "uninterpretedProperties": [
+        {
+          "name": "color",
+          "type": "Color",
+          "bytes": 39,
+          "sha256": "a49e9a369ca41c44f3bf03b6b92a6d53340d77206794a7158bdab61f79619ee7"
+        }
+      ],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 308,
+      "class": "CQuestGraphSocket",
+      "parent": 0,
+      "properties": {
+        "block": 306,
+        "name": "Cut",
+        "flags": 351,
+        "placement": "LSP_Center"
+      },
+      "uninterpretedProperties": [
+        {
+          "name": "color",
+          "type": "Color",
+          "bytes": 39,
+          "sha256": "a49e9a369ca41c44f3bf03b6b92a6d53340d77206794a7158bdab61f79619ee7"
+        }
+      ],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 309,
+      "class": "CQuestGraphSocket",
+      "parent": 0,
+      "properties": {
+        "block": 306,
+        "connections": [
+          310
+        ],
+        "flags": 110,
+        "placement": "LSP_Right",
+        "direction": "LSD_Output"
+      },
+      "uninterpretedProperties": [
+        {
+          "name": "color",
+          "type": "Color",
+          "bytes": 39,
+          "sha256": "a49e9a369ca41c44f3bf03b6b92a6d53340d77206794a7158bdab61f79619ee7"
+        }
+      ],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 310,
+      "class": "CGraphConnection",
+      "parent": 0,
+      "properties": {
+        "source": 309,
+        "destination": 312
+      },
+      "uninterpretedProperties": [],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 312,
+      "class": "CQuestGraphSocket",
+      "parent": 0,
+      "properties": {
+        "block": 311,
+        "name": " ",
+        "connections": [
+          313
+        ],
+        "flags": 111
+      },
+      "uninterpretedProperties": [
+        {
+          "name": "color",
+          "type": "Color",
+          "bytes": 39,
+          "sha256": "a49e9a369ca41c44f3bf03b6b92a6d53340d77206794a7158bdab61f79619ee7"
+        }
+      ],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 313,
+      "class": "CGraphConnection",
+      "parent": 0,
+      "properties": {
+        "source": 312,
+        "destination": 309
+      },
+      "uninterpretedProperties": [],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 314,
+      "class": "CQuestActorCondition",
+      "parent": 306,
+      "properties": {
+        "actorTag": "q302_ortensio",
+        "checkType": 315
+      },
+      "uninterpretedProperties": [],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 316,
+      "class": "CGraphConnection",
+      "parent": 0,
+      "properties": {
+        "source": 307,
+        "destination": 304
+      },
+      "uninterpretedProperties": [],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 317,
+      "class": "CGraphConnection",
+      "parent": 0,
+      "properties": {
+        "source": 304,
+        "destination": 319
+      },
+      "uninterpretedProperties": [],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 318,
+      "class": "CQuestPauseConditionBlock",
+      "parent": 265,
+      "properties": {
+        "sockets": [
+          319,
+          320,
+          321
+        ],
+        "name": "PLAYER",
+        "comment": "PLAYER",
+        "guid": "d1e9d7ab4307ad6351c1be891a93c90c",
+        "conditions": [
+          326
+        ]
+      },
+      "uninterpretedProperties": [
+        {
+          "name": "position",
+          "type": "Vector",
+          "bytes": 51,
+          "sha256": "f06041c3c86fd064a57b6213ff8ac286d6efd0d7478df2e3900f89c8d5b90679"
+        }
+      ],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 319,
+      "class": "CQuestGraphSocket",
+      "parent": 0,
+      "properties": {
+        "block": 318,
+        "name": "In",
+        "connections": [
+          328
+        ],
+        "flags": 111
+      },
+      "uninterpretedProperties": [
+        {
+          "name": "color",
+          "type": "Color",
+          "bytes": 39,
+          "sha256": "a49e9a369ca41c44f3bf03b6b92a6d53340d77206794a7158bdab61f79619ee7"
+        }
+      ],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 320,
+      "class": "CQuestGraphSocket",
+      "parent": 0,
+      "properties": {
+        "block": 318,
+        "name": "Cut",
+        "flags": 351,
+        "placement": "LSP_Center"
+      },
+      "uninterpretedProperties": [
+        {
+          "name": "color",
+          "type": "Color",
+          "bytes": 39,
+          "sha256": "a49e9a369ca41c44f3bf03b6b92a6d53340d77206794a7158bdab61f79619ee7"
+        }
+      ],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 321,
+      "class": "CQuestGraphSocket",
+      "parent": 0,
+      "properties": {
+        "block": 318,
+        "connections": [
+          322
+        ],
+        "flags": 110,
+        "placement": "LSP_Right",
+        "direction": "LSD_Output"
+      },
+      "uninterpretedProperties": [
+        {
+          "name": "color",
+          "type": "Color",
+          "bytes": 39,
+          "sha256": "a49e9a369ca41c44f3bf03b6b92a6d53340d77206794a7158bdab61f79619ee7"
+        }
+      ],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 322,
+      "class": "CGraphConnection",
+      "parent": 0,
+      "properties": {
+        "source": 321,
+        "destination": 324
+      },
+      "uninterpretedProperties": [],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 324,
+      "class": "CQuestGraphSocket",
+      "parent": 0,
+      "properties": {
+        "block": 323,
+        "name": " ",
+        "connections": [
+          325
+        ],
+        "flags": 111
+      },
+      "uninterpretedProperties": [
+        {
+          "name": "color",
+          "type": "Color",
+          "bytes": 39,
+          "sha256": "a49e9a369ca41c44f3bf03b6b92a6d53340d77206794a7158bdab61f79619ee7"
+        }
+      ],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 325,
+      "class": "CGraphConnection",
+      "parent": 0,
+      "properties": {
+        "source": 324,
+        "destination": 321
+      },
+      "uninterpretedProperties": [],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 326,
+      "class": "CQuestActorCondition",
+      "parent": 318,
+      "properties": {
+        "actorTag": "PLAYER",
+        "checkType": 327
+      },
+      "uninterpretedProperties": [],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 328,
+      "class": "CGraphConnection",
+      "parent": 0,
+      "properties": {
+        "source": 319,
+        "destination": 304
+      },
+      "uninterpretedProperties": [],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 329,
+      "class": "CGraphConnection",
+      "parent": 0,
+      "properties": {
+        "source": 302,
+        "destination": 299
+      },
+      "uninterpretedProperties": [],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 330,
+      "class": "CGraphConnection",
+      "parent": 0,
+      "properties": {
+        "source": 297,
+        "destination": 294
+      },
+      "uninterpretedProperties": [],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 331,
+      "class": "CGraphConnection",
+      "parent": 0,
+      "properties": {
+        "source": 292,
+        "destination": 270
+      },
+      "uninterpretedProperties": [],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 332,
+      "class": "CQuestGraphSocket",
+      "parent": 0,
+      "properties": {
+        "block": 266,
+        "name": "Out",
+        "flags": 110,
+        "placement": "LSP_Right",
+        "direction": "LSD_Output"
+      },
+      "uninterpretedProperties": [
+        {
+          "name": "color",
+          "type": "Color",
+          "bytes": 39,
+          "sha256": "a49e9a369ca41c44f3bf03b6b92a6d53340d77206794a7158bdab61f79619ee7"
+        }
+      ],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 334,
+      "class": "CQuestGraphSocket",
+      "parent": 0,
+      "properties": {
+        "block": 333,
+        "name": "In",
+        "flags": 111
+      },
+      "uninterpretedProperties": [
+        {
+          "name": "color",
+          "type": "Color",
+          "bytes": 39,
+          "sha256": "a49e9a369ca41c44f3bf03b6b92a6d53340d77206794a7158bdab61f79619ee7"
+        }
+      ],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 335,
+      "class": "CQuestGraphSocket",
+      "parent": 0,
+      "properties": {
+        "block": 333,
+        "name": "Success",
+        "flags": 110,
+        "placement": "LSP_Right",
+        "direction": "LSD_Output"
+      },
+      "uninterpretedProperties": [
+        {
+          "name": "color",
+          "type": "Color",
+          "bytes": 39,
+          "sha256": "a49e9a369ca41c44f3bf03b6b92a6d53340d77206794a7158bdab61f79619ee7"
+        }
+      ],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 336,
+      "class": "CQuestGraphSocket",
+      "parent": 0,
+      "properties": {
+        "block": 333,
+        "name": "Failure",
+        "flags": 110,
+        "placement": "LSP_Right",
+        "direction": "LSD_Output"
+      },
+      "uninterpretedProperties": [
+        {
+          "name": "color",
+          "type": "Color",
+          "bytes": 39,
+          "sha256": "a49e9a369ca41c44f3bf03b6b92a6d53340d77206794a7158bdab61f79619ee7"
+        }
+      ],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 338,
+      "class": "CGraphConnection",
+      "parent": 0,
+      "properties": {
+        "source": 220,
+        "destination": 340
+      },
+      "uninterpretedProperties": [],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 340,
+      "class": "CQuestGraphSocket",
+      "parent": 0,
+      "properties": {
+        "block": 339,
+        "name": "In",
+        "connections": [
+          396
+        ],
+        "flags": 111
+      },
+      "uninterpretedProperties": [
+        {
+          "name": "color",
+          "type": "Color",
+          "bytes": 39,
+          "sha256": "a49e9a369ca41c44f3bf03b6b92a6d53340d77206794a7158bdab61f79619ee7"
+        }
+      ],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 341,
+      "class": "CQuestGraphSocket",
+      "parent": 0,
+      "properties": {
+        "block": 339,
+        "name": "Out",
+        "flags": 110,
+        "placement": "LSP_Right",
+        "direction": "LSD_Output"
+      },
+      "uninterpretedProperties": [
+        {
+          "name": "color",
+          "type": "Color",
+          "bytes": 39,
+          "sha256": "a49e9a369ca41c44f3bf03b6b92a6d53340d77206794a7158bdab61f79619ee7"
+        }
+      ],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 342,
+      "class": "CQuestGraphSocket",
+      "parent": 0,
+      "properties": {
+        "block": 339,
+        "name": "Cut",
+        "flags": 351,
+        "placement": "LSP_Center"
+      },
+      "uninterpretedProperties": [
+        {
+          "name": "color",
+          "type": "Color",
+          "bytes": 39,
+          "sha256": "a49e9a369ca41c44f3bf03b6b92a6d53340d77206794a7158bdab61f79619ee7"
+        }
+      ],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 345,
+      "class": "CQuestGraphSocket",
+      "parent": 0,
+      "properties": {
+        "block": 344,
+        "name": "In",
+        "connections": [
+          346
+        ],
+        "flags": 111
+      },
+      "uninterpretedProperties": [
+        {
+          "name": "color",
+          "type": "Color",
+          "bytes": 39,
+          "sha256": "a49e9a369ca41c44f3bf03b6b92a6d53340d77206794a7158bdab61f79619ee7"
+        }
+      ],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 346,
+      "class": "CGraphConnection",
+      "parent": 0,
+      "properties": {
+        "source": 345,
+        "destination": 348
+      },
+      "uninterpretedProperties": [],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 348,
+      "class": "CQuestGraphSocket",
+      "parent": 0,
+      "properties": {
+        "block": 347,
+        "name": " ",
+        "connections": [
+          349,
+          365,
+          382
+        ],
+        "flags": 110,
+        "placement": "LSP_Right",
+        "direction": "LSD_Output"
+      },
+      "uninterpretedProperties": [
+        {
+          "name": "color",
+          "type": "Color",
+          "bytes": 39,
+          "sha256": "a49e9a369ca41c44f3bf03b6b92a6d53340d77206794a7158bdab61f79619ee7"
+        }
+      ],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 349,
+      "class": "CGraphConnection",
+      "parent": 0,
+      "properties": {
+        "source": 348,
+        "destination": 351
+      },
+      "uninterpretedProperties": [],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 350,
+      "class": "CQuestPauseConditionBlock",
+      "parent": 343,
+      "properties": {
+        "sockets": [
+          351,
+          352,
+          353
+        ],
+        "name": "Wait 4 sec",
+        "guid": "113297d248dd7443e8fe32a24aecd362",
+        "conditions": [
+          363
+        ]
+      },
+      "uninterpretedProperties": [
+        {
+          "name": "position",
+          "type": "Vector",
+          "bytes": 51,
+          "sha256": "ef1213bac4a4a474fa2817bae9765b845fd09f0e130a77615fefa433ea496156"
+        }
+      ],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 351,
+      "class": "CQuestGraphSocket",
+      "parent": 0,
+      "properties": {
+        "block": 350,
+        "name": "In",
+        "connections": [
+          364
+        ],
+        "flags": 111
+      },
+      "uninterpretedProperties": [
+        {
+          "name": "color",
+          "type": "Color",
+          "bytes": 39,
+          "sha256": "a49e9a369ca41c44f3bf03b6b92a6d53340d77206794a7158bdab61f79619ee7"
+        }
+      ],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 352,
+      "class": "CQuestGraphSocket",
+      "parent": 0,
+      "properties": {
+        "block": 350,
+        "name": "Cut",
+        "flags": 351,
+        "placement": "LSP_Center"
+      },
+      "uninterpretedProperties": [
+        {
+          "name": "color",
+          "type": "Color",
+          "bytes": 39,
+          "sha256": "a49e9a369ca41c44f3bf03b6b92a6d53340d77206794a7158bdab61f79619ee7"
+        }
+      ],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 353,
+      "class": "CQuestGraphSocket",
+      "parent": 0,
+      "properties": {
+        "block": 350,
+        "connections": [
+          354
+        ],
+        "flags": 110,
+        "placement": "LSP_Right",
+        "direction": "LSD_Output"
+      },
+      "uninterpretedProperties": [
+        {
+          "name": "color",
+          "type": "Color",
+          "bytes": 39,
+          "sha256": "a49e9a369ca41c44f3bf03b6b92a6d53340d77206794a7158bdab61f79619ee7"
+        }
+      ],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 354,
+      "class": "CGraphConnection",
+      "parent": 0,
+      "properties": {
+        "source": 353,
+        "destination": 356
+      },
+      "uninterpretedProperties": [],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 356,
+      "class": "CQuestGraphSocket",
+      "parent": 0,
+      "properties": {
+        "block": 355,
+        "name": "Input_won",
+        "connections": [
+          362
+        ],
+        "flags": 111
+      },
+      "uninterpretedProperties": [
+        {
+          "name": "color",
+          "type": "Color",
+          "bytes": 39,
+          "sha256": "a49e9a369ca41c44f3bf03b6b92a6d53340d77206794a7158bdab61f79619ee7"
+        }
+      ],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 357,
+      "class": "CQuestGraphSocket",
+      "parent": 0,
+      "properties": {
+        "block": 355,
+        "name": "Cut",
+        "flags": 349,
+        "placement": "LSP_Center"
+      },
+      "uninterpretedProperties": [
+        {
+          "name": "color",
+          "type": "Color",
+          "bytes": 39,
+          "sha256": "a49e9a369ca41c44f3bf03b6b92a6d53340d77206794a7158bdab61f79619ee7"
+        }
+      ],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 358,
+      "class": "CQuestGraphSocket",
+      "parent": 0,
+      "properties": {
+        "block": 355,
+        "name": "Input_lost",
+        "flags": 109
+      },
+      "uninterpretedProperties": [
+        {
+          "name": "color",
+          "type": "Color",
+          "bytes": 39,
+          "sha256": "a49e9a369ca41c44f3bf03b6b92a6d53340d77206794a7158bdab61f79619ee7"
+        }
+      ],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 359,
+      "class": "CQuestGraphSocket",
+      "parent": 0,
+      "properties": {
+        "block": 355,
+        "name": "firstfight_in",
+        "flags": 109
+      },
+      "uninterpretedProperties": [
+        {
+          "name": "color",
+          "type": "Color",
+          "bytes": 39,
+          "sha256": "a49e9a369ca41c44f3bf03b6b92a6d53340d77206794a7158bdab61f79619ee7"
+        }
+      ],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 360,
+      "class": "CQuestGraphSocket",
+      "parent": 0,
+      "properties": {
+        "block": 355,
+        "name": "Output",
+        "flags": 110,
+        "placement": "LSP_Right",
+        "direction": "LSD_Output"
+      },
+      "uninterpretedProperties": [
+        {
+          "name": "color",
+          "type": "Color",
+          "bytes": 39,
+          "sha256": "a49e9a369ca41c44f3bf03b6b92a6d53340d77206794a7158bdab61f79619ee7"
+        }
+      ],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 361,
+      "class": "CQuestGraphSocket",
+      "parent": 0,
+      "properties": {
+        "block": 355,
+        "name": "firstfight_out",
+        "flags": 108,
+        "placement": "LSP_Right",
+        "direction": "LSD_Output"
+      },
+      "uninterpretedProperties": [
+        {
+          "name": "color",
+          "type": "Color",
+          "bytes": 39,
+          "sha256": "a49e9a369ca41c44f3bf03b6b92a6d53340d77206794a7158bdab61f79619ee7"
+        }
+      ],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 362,
+      "class": "CGraphConnection",
+      "parent": 0,
+      "properties": {
+        "source": 356,
+        "destination": 353
+      },
+      "uninterpretedProperties": [],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 364,
+      "class": "CGraphConnection",
+      "parent": 0,
+      "properties": {
+        "source": 351,
+        "destination": 348
+      },
+      "uninterpretedProperties": [],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 365,
+      "class": "CGraphConnection",
+      "parent": 0,
+      "properties": {
+        "source": 348,
+        "destination": 367
+      },
+      "uninterpretedProperties": [],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 367,
+      "class": "CQuestGraphSocket",
+      "parent": 0,
+      "properties": {
+        "block": 366,
+        "name": "In",
+        "connections": [
+          381
+        ],
+        "flags": 111
+      },
+      "uninterpretedProperties": [
+        {
+          "name": "color",
+          "type": "Color",
+          "bytes": 39,
+          "sha256": "a49e9a369ca41c44f3bf03b6b92a6d53340d77206794a7158bdab61f79619ee7"
+        }
+      ],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 368,
+      "class": "CQuestGraphSocket",
+      "parent": 0,
+      "properties": {
+        "block": 366,
+        "name": "Cut",
+        "flags": 351,
+        "placement": "LSP_Center"
+      },
+      "uninterpretedProperties": [
+        {
+          "name": "color",
+          "type": "Color",
+          "bytes": 39,
+          "sha256": "a49e9a369ca41c44f3bf03b6b92a6d53340d77206794a7158bdab61f79619ee7"
+        }
+      ],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 369,
+      "class": "CQuestGraphSocket",
+      "parent": 0,
+      "properties": {
+        "block": 366,
+        "name": "Out",
+        "connections": [
+          370
+        ],
+        "flags": 110,
+        "placement": "LSP_Right",
+        "direction": "LSD_Output"
+      },
+      "uninterpretedProperties": [
+        {
+          "name": "color",
+          "type": "Color",
+          "bytes": 39,
+          "sha256": "a49e9a369ca41c44f3bf03b6b92a6d53340d77206794a7158bdab61f79619ee7"
+        }
+      ],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 370,
+      "class": "CGraphConnection",
+      "parent": 0,
+      "properties": {
+        "source": 369,
+        "destination": 372
+      },
+      "uninterpretedProperties": [],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 372,
+      "class": "CQuestGraphSocket",
+      "parent": 0,
+      "properties": {
+        "block": 371,
+        "name": "In",
+        "connections": [
+          380
+        ],
+        "flags": 111
+      },
+      "uninterpretedProperties": [
+        {
+          "name": "color",
+          "type": "Color",
+          "bytes": 39,
+          "sha256": "a49e9a369ca41c44f3bf03b6b92a6d53340d77206794a7158bdab61f79619ee7"
+        }
+      ],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 373,
+      "class": "CQuestGraphSocket",
+      "parent": 0,
+      "properties": {
+        "block": 371,
+        "name": "Out",
+        "connections": [
+          374
+        ],
+        "flags": 110,
+        "placement": "LSP_Right",
+        "direction": "LSD_Output"
+      },
+      "uninterpretedProperties": [
+        {
+          "name": "color",
+          "type": "Color",
+          "bytes": 39,
+          "sha256": "a49e9a369ca41c44f3bf03b6b92a6d53340d77206794a7158bdab61f79619ee7"
+        }
+      ],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 374,
+      "class": "CGraphConnection",
+      "parent": 0,
+      "properties": {
+        "source": 373,
+        "destination": 376
+      },
+      "uninterpretedProperties": [],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 376,
+      "class": "CQuestGraphSocket",
+      "parent": 0,
+      "properties": {
+        "block": 375,
+        "name": "In",
+        "connections": [
+          379
+        ],
+        "flags": 111
+      },
+      "uninterpretedProperties": [
+        {
+          "name": "color",
+          "type": "Color",
+          "bytes": 39,
+          "sha256": "a49e9a369ca41c44f3bf03b6b92a6d53340d77206794a7158bdab61f79619ee7"
+        }
+      ],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 377,
+      "class": "CQuestGraphSocket",
+      "parent": 0,
+      "properties": {
+        "block": 375,
+        "name": "Cut",
+        "flags": 351,
+        "placement": "LSP_Center"
+      },
+      "uninterpretedProperties": [
+        {
+          "name": "color",
+          "type": "Color",
+          "bytes": 39,
+          "sha256": "a49e9a369ca41c44f3bf03b6b92a6d53340d77206794a7158bdab61f79619ee7"
+        }
+      ],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 378,
+      "class": "CQuestGraphSocket",
+      "parent": 0,
+      "properties": {
+        "block": 375,
+        "name": "Out",
+        "flags": 110,
+        "placement": "LSP_Right",
+        "direction": "LSD_Output"
+      },
+      "uninterpretedProperties": [
+        {
+          "name": "color",
+          "type": "Color",
+          "bytes": 39,
+          "sha256": "a49e9a369ca41c44f3bf03b6b92a6d53340d77206794a7158bdab61f79619ee7"
+        }
+      ],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 379,
+      "class": "CGraphConnection",
+      "parent": 0,
+      "properties": {
+        "source": 376,
+        "destination": 373
+      },
+      "uninterpretedProperties": [],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 380,
+      "class": "CGraphConnection",
+      "parent": 0,
+      "properties": {
+        "source": 372,
+        "destination": 369
+      },
+      "uninterpretedProperties": [],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 381,
+      "class": "CGraphConnection",
+      "parent": 0,
+      "properties": {
+        "source": 367,
+        "destination": 348
+      },
+      "uninterpretedProperties": [],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 382,
+      "class": "CGraphConnection",
+      "parent": 0,
+      "properties": {
+        "source": 348,
+        "destination": 345
+      },
+      "uninterpretedProperties": [],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 383,
+      "class": "CQuestGraphSocket",
+      "parent": 0,
+      "properties": {
+        "block": 344,
+        "name": "Out",
+        "connections": [
+          384
+        ],
+        "flags": 110,
+        "placement": "LSP_Right",
+        "direction": "LSD_Output"
+      },
+      "uninterpretedProperties": [
+        {
+          "name": "color",
+          "type": "Color",
+          "bytes": 39,
+          "sha256": "a49e9a369ca41c44f3bf03b6b92a6d53340d77206794a7158bdab61f79619ee7"
+        }
+      ],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 384,
+      "class": "CGraphConnection",
+      "parent": 0,
+      "properties": {
+        "source": 383,
+        "destination": 386
+      },
+      "uninterpretedProperties": [],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 386,
+      "class": "CQuestGraphSocket",
+      "parent": 0,
+      "properties": {
+        "block": 385,
+        "name": "In",
+        "connections": [
+          392
+        ],
+        "flags": 111
+      },
+      "uninterpretedProperties": [
+        {
+          "name": "color",
+          "type": "Color",
+          "bytes": 39,
+          "sha256": "a49e9a369ca41c44f3bf03b6b92a6d53340d77206794a7158bdab61f79619ee7"
+        }
+      ],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 387,
+      "class": "CQuestGraphSocket",
+      "parent": 0,
+      "properties": {
+        "block": 385,
+        "name": "Cut",
+        "flags": 351,
+        "placement": "LSP_Center"
+      },
+      "uninterpretedProperties": [
+        {
+          "name": "color",
+          "type": "Color",
+          "bytes": 39,
+          "sha256": "a49e9a369ca41c44f3bf03b6b92a6d53340d77206794a7158bdab61f79619ee7"
+        }
+      ],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 388,
+      "class": "CQuestGraphSocket",
+      "parent": 0,
+      "properties": {
+        "block": 385,
+        "name": "Out",
+        "flags": 110,
+        "placement": "LSP_Right",
+        "direction": "LSD_Output"
+      },
+      "uninterpretedProperties": [
+        {
+          "name": "color",
+          "type": "Color",
+          "bytes": 39,
+          "sha256": "a49e9a369ca41c44f3bf03b6b92a6d53340d77206794a7158bdab61f79619ee7"
+        }
+      ],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 392,
+      "class": "CGraphConnection",
+      "parent": 0,
+      "properties": {
+        "source": 386,
+        "destination": 383
+      },
+      "uninterpretedProperties": [],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 395,
+      "class": "CQuestGraphSocket",
+      "parent": 0,
+      "properties": {
+        "block": 394,
+        "name": " ",
+        "flags": 111
+      },
+      "uninterpretedProperties": [
+        {
+          "name": "color",
+          "type": "Color",
+          "bytes": 39,
+          "sha256": "a49e9a369ca41c44f3bf03b6b92a6d53340d77206794a7158bdab61f79619ee7"
+        }
+      ],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 396,
+      "class": "CGraphConnection",
+      "parent": 0,
+      "properties": {
+        "source": 340,
+        "destination": 220
+      },
+      "uninterpretedProperties": [],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 397,
+      "class": "CGraphConnection",
+      "parent": 0,
+      "properties": {
+        "source": 220,
+        "destination": 166
+      },
+      "uninterpretedProperties": [],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 398,
+      "class": "CGraphConnection",
+      "parent": 0,
+      "properties": {
+        "source": 166,
+        "destination": 221
+      },
+      "uninterpretedProperties": [],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 399,
+      "class": "CGraphConnection",
+      "parent": 0,
+      "properties": {
+        "source": 166,
+        "destination": 155
+      },
+      "uninterpretedProperties": [],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 400,
+      "class": "CGraphConnection",
+      "parent": 0,
+      "properties": {
+        "source": 153,
+        "destination": 150
+      },
+      "uninterpretedProperties": [],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 401,
+      "class": "CGraphConnection",
+      "parent": 0,
+      "properties": {
+        "source": 149,
+        "destination": 146
+      },
+      "uninterpretedProperties": [],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 402,
+      "class": "CQuestGraphSocket",
+      "parent": 0,
+      "properties": {
+        "block": 3,
+        "name": "False",
+        "flags": 108,
+        "placement": "LSP_Right",
+        "direction": "LSD_Output"
+      },
+      "uninterpretedProperties": [
+        {
+          "name": "color",
+          "type": "Color",
+          "bytes": 39,
+          "sha256": "a49e9a369ca41c44f3bf03b6b92a6d53340d77206794a7158bdab61f79619ee7"
+        }
+      ],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 403,
+      "class": "CQuestActorCondition",
+      "parent": 3,
+      "properties": {
+        "actorTag": "PLAYER",
+        "checkType": 404
+      },
+      "uninterpretedProperties": [],
+      "uninterpretedTailBytes": 0
+    }
+  ],
+  "classCounts": {
+    "CQuestPhase": 1,
+    "CQuestGraph": 5,
+    "CQuestConditionBlock": 3,
+    "CQuestGraphSocket": 173,
+    "CGraphConnection": 128,
+    "CQuestPauseConditionBlock": 14,
+    "CQuestScriptBlock": 12,
+    "CQuestCutControlBlock": 2,
+    "CQuestFactsDBChangingBlock": 2,
+    "CQuestStoryPhaseSetterBlock": 4,
+    "CQuestLayersHiderBlock": 4,
+    "CQuestPhaseInputBlock": 5,
+    "CQuestTagsPresenceCondition": 2,
+    "CQuestPhaseBlock": 4,
+    "W3QuestCond_ActorIsDespawned": 1,
+    "CActivateStoryPhase": 4,
+    "CQuestCutControlGraphSocket": 2,
+    "CQuestInsideTriggerCondition": 2,
+    "CQuestHiResRealtimeDelayCondition": 4,
+    "CQuestActorCondition": 5,
+    "CQCIsAlive": 3,
+    "CQuestSpawnVehicleBlock": 1,
+    "CQuestSceneBlock": 5,
+    "CQuestScriptedActionsBlock": 2,
+    "CAIMoveToAction": 1,
+    "CAIMoveToParams": 1,
+    "CQuestFactsDBCondition": 1,
+    "CQuestRealtimeDelayCondition": 1,
+    "CQuestEnterTriggerCondition": 1,
+    "CQuestPhaseOutputBlock": 4,
+    "W3QuestCond_Health": 2,
+    "CQuestGraphMinigameBlock": 1,
+    "CFistfightMinigame": 1,
+    "CAIActionSequence": 1,
+    "CAIPlayAnimationSlotAction": 2
+  },
+  "directedEdges": [
+    {
+      "source": 6,
+      "destination": 3,
+      "sourceSocket": 7,
+      "destinationSocket": 4,
+      "sourceName": null,
+      "destinationName": "In",
+      "sourceSocketClass": "CQuestGraphSocket",
+      "destinationSocketClass": "CQuestGraphSocket",
+      "ordinaryFlowCandidate": true,
+      "outputDirectionExplicit": true,
+      "inputDirectionExplicit": false,
+      "serializedAliases": [
+        5,
+        145
+      ]
+    },
+    {
+      "source": 10,
+      "destination": 6,
+      "sourceSocket": 11,
+      "destinationSocket": 8,
+      "sourceName": "Out",
+      "destinationName": "In",
+      "sourceSocketClass": "CQuestGraphSocket",
+      "destinationSocketClass": "CQuestGraphSocket",
+      "ordinaryFlowCandidate": true,
+      "outputDirectionExplicit": true,
+      "inputDirectionExplicit": false,
+      "serializedAliases": [
+        9,
+        142
+      ]
+    },
+    {
+      "source": 14,
+      "destination": 10,
+      "sourceSocket": 15,
+      "destinationSocket": 12,
+      "sourceName": "True",
+      "destinationName": "In",
+      "sourceSocketClass": "CQuestGraphSocket",
+      "destinationSocketClass": "CQuestGraphSocket",
+      "ordinaryFlowCandidate": true,
+      "outputDirectionExplicit": true,
+      "inputDirectionExplicit": false,
+      "serializedAliases": [
+        13,
+        140
+      ]
+    },
+    {
+      "source": 18,
+      "destination": 14,
+      "sourceSocket": 19,
+      "destinationSocket": 16,
+      "sourceName": null,
+      "destinationName": "In",
+      "sourceSocketClass": "CQuestGraphSocket",
+      "destinationSocketClass": "CQuestGraphSocket",
+      "ordinaryFlowCandidate": true,
+      "outputDirectionExplicit": true,
+      "inputDirectionExplicit": false,
+      "serializedAliases": [
+        17,
+        136
+      ]
+    },
+    {
+      "source": 22,
+      "destination": 18,
+      "sourceSocket": 23,
+      "destinationSocket": 20,
+      "sourceName": "Out",
+      "destinationName": "In",
+      "sourceSocketClass": "CQuestGraphSocket",
+      "destinationSocketClass": "CQuestGraphSocket",
+      "ordinaryFlowCandidate": true,
+      "outputDirectionExplicit": true,
+      "inputDirectionExplicit": false,
+      "serializedAliases": [
+        21,
+        133
+      ]
+    },
+    {
+      "source": 26,
+      "destination": 22,
+      "sourceSocket": 27,
+      "destinationSocket": 24,
+      "sourceName": null,
+      "destinationName": "In",
+      "sourceSocketClass": "CQuestGraphSocket",
+      "destinationSocketClass": "CQuestGraphSocket",
+      "ordinaryFlowCandidate": true,
+      "outputDirectionExplicit": true,
+      "inputDirectionExplicit": false,
+      "serializedAliases": [
+        25,
+        131
+      ]
+    },
+    {
+      "source": 30,
+      "destination": 26,
+      "sourceSocket": 31,
+      "destinationSocket": 28,
+      "sourceName": "Out",
+      "destinationName": "In",
+      "sourceSocketClass": "CQuestGraphSocket",
+      "destinationSocketClass": "CQuestGraphSocket",
+      "ordinaryFlowCandidate": true,
+      "outputDirectionExplicit": true,
+      "inputDirectionExplicit": false,
+      "serializedAliases": [
+        29,
+        129
+      ]
+    },
+    {
+      "source": 34,
+      "destination": 30,
+      "sourceSocket": 35,
+      "destinationSocket": 32,
+      "sourceName": "Out",
+      "destinationName": "In",
+      "sourceSocketClass": "CQuestGraphSocket",
+      "destinationSocketClass": "CQuestGraphSocket",
+      "ordinaryFlowCandidate": true,
+      "outputDirectionExplicit": true,
+      "inputDirectionExplicit": false,
+      "serializedAliases": [
+        33,
+        101
+      ]
+    },
+    {
+      "source": 38,
+      "destination": 34,
+      "sourceSocket": 39,
+      "destinationSocket": 36,
+      "sourceName": "Out",
+      "destinationName": "In",
+      "sourceSocketClass": "CQuestGraphSocket",
+      "destinationSocketClass": "CQuestGraphSocket",
+      "ordinaryFlowCandidate": true,
+      "outputDirectionExplicit": true,
+      "inputDirectionExplicit": false,
+      "serializedAliases": [
+        37,
+        100
+      ]
+    },
+    {
+      "source": 42,
+      "destination": 38,
+      "sourceSocket": 43,
+      "destinationSocket": 40,
+      "sourceName": "Out",
+      "destinationName": "In",
+      "sourceSocketClass": "CQuestGraphSocket",
+      "destinationSocketClass": "CQuestGraphSocket",
+      "ordinaryFlowCandidate": true,
+      "outputDirectionExplicit": true,
+      "inputDirectionExplicit": false,
+      "serializedAliases": [
+        41,
+        98
+      ]
+    },
+    {
+      "source": 46,
+      "destination": 42,
+      "sourceSocket": 47,
+      "destinationSocket": 44,
+      "sourceName": "Out",
+      "destinationName": "In",
+      "sourceSocketClass": "CQuestGraphSocket",
+      "destinationSocketClass": "CQuestGraphSocket",
+      "ordinaryFlowCandidate": true,
+      "outputDirectionExplicit": true,
+      "inputDirectionExplicit": false,
+      "serializedAliases": [
+        45,
+        96
+      ]
+    },
+    {
+      "source": 50,
+      "destination": 46,
+      "sourceSocket": 51,
+      "destinationSocket": 48,
+      "sourceName": " ",
+      "destinationName": "In",
+      "sourceSocketClass": "CQuestGraphSocket",
+      "destinationSocketClass": "CQuestGraphSocket",
+      "ordinaryFlowCandidate": true,
+      "outputDirectionExplicit": true,
+      "inputDirectionExplicit": false,
+      "serializedAliases": [
+        49,
+        52
+      ]
+    },
+    {
+      "source": 50,
+      "destination": 54,
+      "sourceSocket": 51,
+      "destinationSocket": 55,
+      "sourceName": " ",
+      "destinationName": "In",
+      "sourceSocketClass": "CQuestGraphSocket",
+      "destinationSocketClass": "CQuestGraphSocket",
+      "ordinaryFlowCandidate": true,
+      "outputDirectionExplicit": true,
+      "inputDirectionExplicit": false,
+      "serializedAliases": [
+        53,
+        65
+      ]
+    },
+    {
+      "source": 54,
+      "destination": 59,
+      "sourceSocket": 57,
+      "destinationSocket": 60,
+      "sourceName": null,
+      "destinationName": "In",
+      "sourceSocketClass": "CQuestGraphSocket",
+      "destinationSocketClass": "CQuestGraphSocket",
+      "ordinaryFlowCandidate": true,
+      "outputDirectionExplicit": true,
+      "inputDirectionExplicit": false,
+      "serializedAliases": [
+        58,
+        63
+      ]
+    },
+    {
+      "source": 50,
+      "destination": 67,
+      "sourceSocket": 51,
+      "destinationSocket": 68,
+      "sourceName": " ",
+      "destinationName": "In",
+      "sourceSocketClass": "CQuestGraphSocket",
+      "destinationSocketClass": "CQuestGraphSocket",
+      "ordinaryFlowCandidate": true,
+      "outputDirectionExplicit": true,
+      "inputDirectionExplicit": false,
+      "serializedAliases": [
+        66,
+        95
+      ]
+    },
+    {
+      "source": 74,
+      "destination": 71,
+      "sourceSocket": 75,
+      "destinationSocket": 72,
+      "sourceName": "Out",
+      "destinationName": "In",
+      "sourceSocketClass": "CQuestGraphSocket",
+      "destinationSocketClass": "CQuestGraphSocket",
+      "ordinaryFlowCandidate": true,
+      "outputDirectionExplicit": true,
+      "inputDirectionExplicit": false,
+      "serializedAliases": [
+        73,
+        92
+      ]
+    },
+    {
+      "source": 78,
+      "destination": 74,
+      "sourceSocket": 79,
+      "destinationSocket": 76,
+      "sourceName": null,
+      "destinationName": "In",
+      "sourceSocketClass": "CQuestGraphSocket",
+      "destinationSocketClass": "CQuestGraphSocket",
+      "ordinaryFlowCandidate": true,
+      "outputDirectionExplicit": true,
+      "inputDirectionExplicit": false,
+      "serializedAliases": [
+        77,
+        90
+      ]
+    },
+    {
+      "source": 82,
+      "destination": 78,
+      "sourceSocket": 83,
+      "destinationSocket": 80,
+      "sourceName": " ",
+      "destinationName": "In",
+      "sourceSocketClass": "CQuestGraphSocket",
+      "destinationSocketClass": "CQuestGraphSocket",
+      "ordinaryFlowCandidate": true,
+      "outputDirectionExplicit": true,
+      "inputDirectionExplicit": false,
+      "serializedAliases": [
+        81,
+        84
+      ]
+    },
+    {
+      "source": 71,
+      "destination": 78,
+      "sourceSocket": 86,
+      "destinationSocket": 80,
+      "sourceName": null,
+      "destinationName": "In",
+      "sourceSocketClass": "CQuestGraphSocket",
+      "destinationSocketClass": "CQuestGraphSocket",
+      "ordinaryFlowCandidate": true,
+      "outputDirectionExplicit": true,
+      "inputDirectionExplicit": false,
+      "serializedAliases": [
+        85,
+        87
+      ]
+    },
+    {
+      "source": 30,
+      "destination": 104,
+      "sourceSocket": 31,
+      "destinationSocket": 105,
+      "sourceName": "Out",
+      "destinationName": "In",
+      "sourceSocketClass": "CQuestGraphSocket",
+      "destinationSocketClass": "CQuestGraphSocket",
+      "ordinaryFlowCandidate": true,
+      "outputDirectionExplicit": true,
+      "inputDirectionExplicit": false,
+      "serializedAliases": [
+        103,
+        128
+      ]
+    },
+    {
+      "source": 22,
+      "destination": 104,
+      "sourceSocket": 108,
+      "destinationSocket": 106,
+      "sourceName": "Thunder",
+      "destinationName": "Cut",
+      "sourceSocketClass": "CQuestCutControlGraphSocket",
+      "destinationSocketClass": "CQuestGraphSocket",
+      "ordinaryFlowCandidate": false,
+      "outputDirectionExplicit": true,
+      "inputDirectionExplicit": false,
+      "serializedAliases": [
+        107,
+        109
+      ]
+    },
+    {
+      "source": 104,
+      "destination": 112,
+      "sourceSocket": 110,
+      "destinationSocket": 113,
+      "sourceName": null,
+      "destinationName": "In",
+      "sourceSocketClass": "CQuestGraphSocket",
+      "destinationSocketClass": "CQuestGraphSocket",
+      "ordinaryFlowCandidate": true,
+      "outputDirectionExplicit": true,
+      "inputDirectionExplicit": false,
+      "serializedAliases": [
+        111,
+        126
+      ]
+    },
+    {
+      "source": 112,
+      "destination": 117,
+      "sourceSocket": 115,
+      "destinationSocket": 118,
+      "sourceName": "Out",
+      "destinationName": "In",
+      "sourceSocketClass": "CQuestGraphSocket",
+      "destinationSocketClass": "CQuestGraphSocket",
+      "ordinaryFlowCandidate": true,
+      "outputDirectionExplicit": true,
+      "inputDirectionExplicit": false,
+      "serializedAliases": [
+        116,
+        121
+      ]
+    },
+    {
+      "source": 112,
+      "destination": 26,
+      "sourceSocket": 122,
+      "destinationSocket": 124,
+      "sourceName": "Thunder",
+      "destinationName": "Cut",
+      "sourceSocketClass": "CQuestCutControlGraphSocket",
+      "destinationSocketClass": "CQuestGraphSocket",
+      "ordinaryFlowCandidate": false,
+      "outputDirectionExplicit": true,
+      "inputDirectionExplicit": false,
+      "serializedAliases": [
+        123,
+        125
+      ]
+    },
+    {
+      "source": 3,
+      "destination": 148,
+      "sourceSocket": 146,
+      "destinationSocket": 149,
+      "sourceName": "True",
+      "destinationName": "In",
+      "sourceSocketClass": "CQuestGraphSocket",
+      "destinationSocketClass": "CQuestGraphSocket",
+      "ordinaryFlowCandidate": true,
+      "outputDirectionExplicit": true,
+      "inputDirectionExplicit": false,
+      "serializedAliases": [
+        147,
+        401
+      ]
+    },
+    {
+      "source": 148,
+      "destination": 152,
+      "sourceSocket": 150,
+      "destinationSocket": 153,
+      "sourceName": "Out",
+      "destinationName": "Input",
+      "sourceSocketClass": "CQuestGraphSocket",
+      "destinationSocketClass": "CQuestGraphSocket",
+      "ordinaryFlowCandidate": true,
+      "outputDirectionExplicit": true,
+      "inputDirectionExplicit": false,
+      "serializedAliases": [
+        151,
+        400
+      ]
+    },
+    {
+      "source": 152,
+      "destination": 157,
+      "sourceSocket": 155,
+      "destinationSocket": 158,
+      "sourceName": "Output_axii",
+      "destinationName": "In",
+      "sourceSocketClass": "CQuestGraphSocket",
+      "destinationSocketClass": "CQuestGraphSocket",
+      "ordinaryFlowCandidate": true,
+      "outputDirectionExplicit": true,
+      "inputDirectionExplicit": false,
+      "serializedAliases": [
+        156,
+        163
+      ]
+    },
+    {
+      "source": 152,
+      "destination": 165,
+      "sourceSocket": 155,
+      "destinationSocket": 166,
+      "sourceName": "Output_axii",
+      "destinationName": "In",
+      "sourceSocketClass": "CQuestGraphSocket",
+      "destinationSocketClass": "CQuestGraphSocket",
+      "ordinaryFlowCandidate": true,
+      "outputDirectionExplicit": true,
+      "inputDirectionExplicit": false,
+      "serializedAliases": [
+        164,
+        399
+      ]
+    },
+    {
+      "source": 165,
+      "destination": 170,
+      "sourceSocket": 168,
+      "destinationSocket": 171,
+      "sourceName": null,
+      "destinationName": "In",
+      "sourceSocketClass": "CQuestGraphSocket",
+      "destinationSocketClass": "CQuestGraphSocket",
+      "ordinaryFlowCandidate": true,
+      "outputDirectionExplicit": true,
+      "inputDirectionExplicit": false,
+      "serializedAliases": [
+        169,
+        216
+      ]
+    },
+    {
+      "source": 170,
+      "destination": 175,
+      "sourceSocket": 173,
+      "destinationSocket": 176,
+      "sourceName": null,
+      "destinationName": "In",
+      "sourceSocketClass": "CQuestGraphSocket",
+      "destinationSocketClass": "CQuestGraphSocket",
+      "ordinaryFlowCandidate": true,
+      "outputDirectionExplicit": true,
+      "inputDirectionExplicit": false,
+      "serializedAliases": [
+        174,
+        211
+      ]
+    },
+    {
+      "source": 175,
+      "destination": 179,
+      "sourceSocket": 177,
+      "destinationSocket": 180,
+      "sourceName": "True",
+      "destinationName": "non_met",
+      "sourceSocketClass": "CQuestGraphSocket",
+      "destinationSocketClass": "CQuestGraphSocket",
+      "ordinaryFlowCandidate": true,
+      "outputDirectionExplicit": true,
+      "inputDirectionExplicit": false,
+      "serializedAliases": [
+        178,
+        206
+      ]
+    },
+    {
+      "source": 179,
+      "destination": 185,
+      "sourceSocket": 183,
+      "destinationSocket": 186,
+      "sourceName": "Output",
+      "destinationName": "In",
+      "sourceSocketClass": "CQuestGraphSocket",
+      "destinationSocketClass": "CQuestGraphSocket",
+      "ordinaryFlowCandidate": true,
+      "outputDirectionExplicit": true,
+      "inputDirectionExplicit": false,
+      "serializedAliases": [
+        184,
+        194
+      ]
+    },
+    {
+      "source": 185,
+      "destination": 189,
+      "sourceSocket": 187,
+      "destinationSocket": 190,
+      "sourceName": "Out",
+      "destinationName": "In",
+      "sourceSocketClass": "CQuestGraphSocket",
+      "destinationSocketClass": "CQuestGraphSocket",
+      "ordinaryFlowCandidate": true,
+      "outputDirectionExplicit": true,
+      "inputDirectionExplicit": false,
+      "serializedAliases": [
+        188,
+        193
+      ]
+    },
+    {
+      "source": 179,
+      "destination": 185,
+      "sourceSocket": 196,
+      "destinationSocket": 186,
+      "sourceName": "non_met_output",
+      "destinationName": "In",
+      "sourceSocketClass": "CQuestGraphSocket",
+      "destinationSocketClass": "CQuestGraphSocket",
+      "ordinaryFlowCandidate": true,
+      "outputDirectionExplicit": true,
+      "inputDirectionExplicit": false,
+      "serializedAliases": [
+        195,
+        197
+      ]
+    },
+    {
+      "source": 199,
+      "destination": 185,
+      "sourceSocket": 200,
+      "destinationSocket": 186,
+      "sourceName": null,
+      "destinationName": "In",
+      "sourceSocketClass": "CQuestGraphSocket",
+      "destinationSocketClass": "CQuestGraphSocket",
+      "ordinaryFlowCandidate": true,
+      "outputDirectionExplicit": true,
+      "inputDirectionExplicit": false,
+      "serializedAliases": [
+        198,
+        205
+      ]
+    },
+    {
+      "source": 175,
+      "destination": 199,
+      "sourceSocket": 177,
+      "destinationSocket": 201,
+      "sourceName": "True",
+      "destinationName": "In",
+      "sourceSocketClass": "CQuestGraphSocket",
+      "destinationSocketClass": "CQuestGraphSocket",
+      "ordinaryFlowCandidate": true,
+      "outputDirectionExplicit": true,
+      "inputDirectionExplicit": false,
+      "serializedAliases": [
+        202,
+        207
+      ]
+    },
+    {
+      "source": 152,
+      "destination": 175,
+      "sourceSocket": 213,
+      "destinationSocket": 176,
+      "sourceName": "Output_roche_invites_me",
+      "destinationName": "In",
+      "sourceSocketClass": "CQuestGraphSocket",
+      "destinationSocketClass": "CQuestGraphSocket",
+      "ordinaryFlowCandidate": true,
+      "outputDirectionExplicit": true,
+      "inputDirectionExplicit": false,
+      "serializedAliases": [
+        212,
+        214
+      ]
+    },
+    {
+      "source": 219,
+      "destination": 165,
+      "sourceSocket": 220,
+      "destinationSocket": 166,
+      "sourceName": "Out_won",
+      "destinationName": "In",
+      "sourceSocketClass": "CQuestGraphSocket",
+      "destinationSocketClass": "CQuestGraphSocket",
+      "ordinaryFlowCandidate": true,
+      "outputDirectionExplicit": true,
+      "inputDirectionExplicit": false,
+      "serializedAliases": [
+        218,
+        397
+      ]
+    },
+    {
+      "source": 219,
+      "destination": 223,
+      "sourceSocket": 221,
+      "destinationSocket": 224,
+      "sourceName": "Out_lost",
+      "destinationName": "In",
+      "sourceSocketClass": "CQuestGraphSocket",
+      "destinationSocketClass": "CQuestGraphSocket",
+      "ordinaryFlowCandidate": true,
+      "outputDirectionExplicit": true,
+      "inputDirectionExplicit": false,
+      "serializedAliases": [
+        222,
+        258
+      ]
+    },
+    {
+      "source": 233,
+      "destination": 228,
+      "sourceSocket": 234,
+      "destinationSocket": 231,
+      "sourceName": " ",
+      "destinationName": "Input_lost",
+      "sourceSocketClass": "CQuestGraphSocket",
+      "destinationSocketClass": "CQuestGraphSocket",
+      "ordinaryFlowCandidate": true,
+      "outputDirectionExplicit": true,
+      "inputDirectionExplicit": false,
+      "serializedAliases": [
+        232,
+        252
+      ]
+    },
+    {
+      "source": 233,
+      "destination": 236,
+      "sourceSocket": 234,
+      "destinationSocket": 237,
+      "sourceName": " ",
+      "destinationName": "In",
+      "sourceSocketClass": "CQuestGraphSocket",
+      "destinationSocketClass": "CQuestGraphSocket",
+      "ordinaryFlowCandidate": true,
+      "outputDirectionExplicit": true,
+      "inputDirectionExplicit": false,
+      "serializedAliases": [
+        235,
+        251
+      ]
+    },
+    {
+      "source": 236,
+      "destination": 241,
+      "sourceSocket": 239,
+      "destinationSocket": 242,
+      "sourceName": "Out",
+      "destinationName": "In",
+      "sourceSocketClass": "CQuestGraphSocket",
+      "destinationSocketClass": "CQuestGraphSocket",
+      "ordinaryFlowCandidate": true,
+      "outputDirectionExplicit": true,
+      "inputDirectionExplicit": false,
+      "serializedAliases": [
+        240,
+        250
+      ]
+    },
+    {
+      "source": 241,
+      "destination": 245,
+      "sourceSocket": 243,
+      "destinationSocket": 246,
+      "sourceName": "Out",
+      "destinationName": "In",
+      "sourceSocketClass": "CQuestGraphSocket",
+      "destinationSocketClass": "CQuestGraphSocket",
+      "ordinaryFlowCandidate": true,
+      "outputDirectionExplicit": true,
+      "inputDirectionExplicit": false,
+      "serializedAliases": [
+        244,
+        249
+      ]
+    },
+    {
+      "source": 219,
+      "destination": 165,
+      "sourceSocket": 221,
+      "destinationSocket": 166,
+      "sourceName": "Out_lost",
+      "destinationName": "In",
+      "sourceSocketClass": "CQuestGraphSocket",
+      "destinationSocketClass": "CQuestGraphSocket",
+      "ordinaryFlowCandidate": true,
+      "outputDirectionExplicit": true,
+      "inputDirectionExplicit": false,
+      "serializedAliases": [
+        259,
+        398
+      ]
+    },
+    {
+      "source": 152,
+      "destination": 219,
+      "sourceSocket": 262,
+      "destinationSocket": 260,
+      "sourceName": "Output_fistfight",
+      "destinationName": "In",
+      "sourceSocketClass": "CQuestGraphSocket",
+      "destinationSocketClass": "CQuestGraphSocket",
+      "ordinaryFlowCandidate": true,
+      "outputDirectionExplicit": true,
+      "inputDirectionExplicit": false,
+      "serializedAliases": [
+        261,
+        263
+      ]
+    },
+    {
+      "source": 269,
+      "destination": 266,
+      "sourceSocket": 270,
+      "destinationSocket": 267,
+      "sourceName": " ",
+      "destinationName": "In",
+      "sourceSocketClass": "CQuestGraphSocket",
+      "destinationSocketClass": "CQuestGraphSocket",
+      "ordinaryFlowCandidate": true,
+      "outputDirectionExplicit": true,
+      "inputDirectionExplicit": false,
+      "serializedAliases": [
+        268,
+        289
+      ]
+    },
+    {
+      "source": 269,
+      "destination": 272,
+      "sourceSocket": 270,
+      "destinationSocket": 273,
+      "sourceName": " ",
+      "destinationName": "firstfight_in",
+      "sourceSocketClass": "CQuestGraphSocket",
+      "destinationSocketClass": "CQuestGraphSocket",
+      "ordinaryFlowCandidate": true,
+      "outputDirectionExplicit": true,
+      "inputDirectionExplicit": false,
+      "serializedAliases": [
+        271,
+        288
+      ]
+    },
+    {
+      "source": 272,
+      "destination": 280,
+      "sourceSocket": 278,
+      "destinationSocket": 281,
+      "sourceName": "firstfight_out",
+      "destinationName": "In",
+      "sourceSocketClass": "CQuestGraphSocket",
+      "destinationSocketClass": "CQuestGraphSocket",
+      "ordinaryFlowCandidate": true,
+      "outputDirectionExplicit": true,
+      "inputDirectionExplicit": false,
+      "serializedAliases": [
+        279,
+        286
+      ]
+    },
+    {
+      "source": 280,
+      "destination": 272,
+      "sourceSocket": 283,
+      "destinationSocket": 273,
+      "sourceName": null,
+      "destinationName": "firstfight_in",
+      "sourceSocketClass": "CQuestGraphSocket",
+      "destinationSocketClass": "CQuestGraphSocket",
+      "ordinaryFlowCandidate": true,
+      "outputDirectionExplicit": true,
+      "inputDirectionExplicit": false,
+      "serializedAliases": [
+        284,
+        287
+      ]
+    },
+    {
+      "source": 269,
+      "destination": 291,
+      "sourceSocket": 270,
+      "destinationSocket": 292,
+      "sourceName": " ",
+      "destinationName": "In",
+      "sourceSocketClass": "CQuestGraphSocket",
+      "destinationSocketClass": "CQuestGraphSocket",
+      "ordinaryFlowCandidate": true,
+      "outputDirectionExplicit": true,
+      "inputDirectionExplicit": false,
+      "serializedAliases": [
+        290,
+        331
+      ]
+    },
+    {
+      "source": 291,
+      "destination": 296,
+      "sourceSocket": 294,
+      "destinationSocket": 297,
+      "sourceName": "Out",
+      "destinationName": "In",
+      "sourceSocketClass": "CQuestGraphSocket",
+      "destinationSocketClass": "CQuestGraphSocket",
+      "ordinaryFlowCandidate": true,
+      "outputDirectionExplicit": true,
+      "inputDirectionExplicit": false,
+      "serializedAliases": [
+        295,
+        330
+      ]
+    },
+    {
+      "source": 296,
+      "destination": 301,
+      "sourceSocket": 299,
+      "destinationSocket": 302,
+      "sourceName": "Out",
+      "destinationName": "In",
+      "sourceSocketClass": "CQuestGraphSocket",
+      "destinationSocketClass": "CQuestGraphSocket",
+      "ordinaryFlowCandidate": true,
+      "outputDirectionExplicit": true,
+      "inputDirectionExplicit": false,
+      "serializedAliases": [
+        300,
+        329
+      ]
+    },
+    {
+      "source": 301,
+      "destination": 306,
+      "sourceSocket": 304,
+      "destinationSocket": 307,
+      "sourceName": "Out",
+      "destinationName": "In",
+      "sourceSocketClass": "CQuestGraphSocket",
+      "destinationSocketClass": "CQuestGraphSocket",
+      "ordinaryFlowCandidate": true,
+      "outputDirectionExplicit": true,
+      "inputDirectionExplicit": false,
+      "serializedAliases": [
+        305,
+        316
+      ]
+    },
+    {
+      "source": 306,
+      "destination": 311,
+      "sourceSocket": 309,
+      "destinationSocket": 312,
+      "sourceName": null,
+      "destinationName": " ",
+      "sourceSocketClass": "CQuestGraphSocket",
+      "destinationSocketClass": "CQuestGraphSocket",
+      "ordinaryFlowCandidate": true,
+      "outputDirectionExplicit": true,
+      "inputDirectionExplicit": false,
+      "serializedAliases": [
+        310,
+        313
+      ]
+    },
+    {
+      "source": 301,
+      "destination": 318,
+      "sourceSocket": 304,
+      "destinationSocket": 319,
+      "sourceName": "Out",
+      "destinationName": "In",
+      "sourceSocketClass": "CQuestGraphSocket",
+      "destinationSocketClass": "CQuestGraphSocket",
+      "ordinaryFlowCandidate": true,
+      "outputDirectionExplicit": true,
+      "inputDirectionExplicit": false,
+      "serializedAliases": [
+        317,
+        328
+      ]
+    },
+    {
+      "source": 318,
+      "destination": 323,
+      "sourceSocket": 321,
+      "destinationSocket": 324,
+      "sourceName": null,
+      "destinationName": " ",
+      "sourceSocketClass": "CQuestGraphSocket",
+      "destinationSocketClass": "CQuestGraphSocket",
+      "ordinaryFlowCandidate": true,
+      "outputDirectionExplicit": true,
+      "inputDirectionExplicit": false,
+      "serializedAliases": [
+        322,
+        325
+      ]
+    },
+    {
+      "source": 219,
+      "destination": 339,
+      "sourceSocket": 220,
+      "destinationSocket": 340,
+      "sourceName": "Out_won",
+      "destinationName": "In",
+      "sourceSocketClass": "CQuestGraphSocket",
+      "destinationSocketClass": "CQuestGraphSocket",
+      "ordinaryFlowCandidate": true,
+      "outputDirectionExplicit": true,
+      "inputDirectionExplicit": false,
+      "serializedAliases": [
+        338,
+        396
+      ]
+    },
+    {
+      "source": 347,
+      "destination": 344,
+      "sourceSocket": 348,
+      "destinationSocket": 345,
+      "sourceName": " ",
+      "destinationName": "In",
+      "sourceSocketClass": "CQuestGraphSocket",
+      "destinationSocketClass": "CQuestGraphSocket",
+      "ordinaryFlowCandidate": true,
+      "outputDirectionExplicit": true,
+      "inputDirectionExplicit": false,
+      "serializedAliases": [
+        346,
+        382
+      ]
+    },
+    {
+      "source": 347,
+      "destination": 350,
+      "sourceSocket": 348,
+      "destinationSocket": 351,
+      "sourceName": " ",
+      "destinationName": "In",
+      "sourceSocketClass": "CQuestGraphSocket",
+      "destinationSocketClass": "CQuestGraphSocket",
+      "ordinaryFlowCandidate": true,
+      "outputDirectionExplicit": true,
+      "inputDirectionExplicit": false,
+      "serializedAliases": [
+        349,
+        364
+      ]
+    },
+    {
+      "source": 350,
+      "destination": 355,
+      "sourceSocket": 353,
+      "destinationSocket": 356,
+      "sourceName": null,
+      "destinationName": "Input_won",
+      "sourceSocketClass": "CQuestGraphSocket",
+      "destinationSocketClass": "CQuestGraphSocket",
+      "ordinaryFlowCandidate": true,
+      "outputDirectionExplicit": true,
+      "inputDirectionExplicit": false,
+      "serializedAliases": [
+        354,
+        362
+      ]
+    },
+    {
+      "source": 347,
+      "destination": 366,
+      "sourceSocket": 348,
+      "destinationSocket": 367,
+      "sourceName": " ",
+      "destinationName": "In",
+      "sourceSocketClass": "CQuestGraphSocket",
+      "destinationSocketClass": "CQuestGraphSocket",
+      "ordinaryFlowCandidate": true,
+      "outputDirectionExplicit": true,
+      "inputDirectionExplicit": false,
+      "serializedAliases": [
+        365,
+        381
+      ]
+    },
+    {
+      "source": 366,
+      "destination": 371,
+      "sourceSocket": 369,
+      "destinationSocket": 372,
+      "sourceName": "Out",
+      "destinationName": "In",
+      "sourceSocketClass": "CQuestGraphSocket",
+      "destinationSocketClass": "CQuestGraphSocket",
+      "ordinaryFlowCandidate": true,
+      "outputDirectionExplicit": true,
+      "inputDirectionExplicit": false,
+      "serializedAliases": [
+        370,
+        380
+      ]
+    },
+    {
+      "source": 371,
+      "destination": 375,
+      "sourceSocket": 373,
+      "destinationSocket": 376,
+      "sourceName": "Out",
+      "destinationName": "In",
+      "sourceSocketClass": "CQuestGraphSocket",
+      "destinationSocketClass": "CQuestGraphSocket",
+      "ordinaryFlowCandidate": true,
+      "outputDirectionExplicit": true,
+      "inputDirectionExplicit": false,
+      "serializedAliases": [
+        374,
+        379
+      ]
+    },
+    {
+      "source": 344,
+      "destination": 385,
+      "sourceSocket": 383,
+      "destinationSocket": 386,
+      "sourceName": "Out",
+      "destinationName": "In",
+      "sourceSocketClass": "CQuestGraphSocket",
+      "destinationSocketClass": "CQuestGraphSocket",
+      "ordinaryFlowCandidate": true,
+      "outputDirectionExplicit": true,
+      "inputDirectionExplicit": false,
+      "serializedAliases": [
+        384,
+        392
+      ]
+    }
+  ],
+  "unsupportedConnections": [],
+  "journalSetters": [],
+  "factMutations": [
+    {
+      "index": 34,
+      "properties": {
+        "sockets": [
+          36,
+          35
+        ],
+        "comment": "Add roche_dd_stop",
+        "guid": "5b49e57546087d5c82b61caa4834a04c",
+        "factID": "roche_dd_stop",
+        "value": 1
+      },
+      "runtimeChoiceObserved": false
+    },
+    {
+      "index": 185,
+      "properties": {
+        "sockets": [
+          186,
+          187
+        ],
+        "name": "roche_dd_start",
+        "comment": "roche_dd_start",
+        "guid": "625274c04a807006007a5db5cc22eaaf",
+        "factID": "roche_dd_start",
+        "value": 1
+      },
+      "runtimeChoiceObserved": false
+    }
+  ],
+  "conditionBlocks": [
+    {
+      "index": 3,
+      "conditions": [
+        {
+          "index": 403,
+          "class": "CQuestActorCondition",
+          "properties": {
+            "actorTag": "PLAYER",
+            "checkType": 404
+          }
+        }
+      ],
+      "queryDefaultsInferred": false
+    },
+    {
+      "index": 6,
+      "conditions": [
+        {
+          "index": 144,
+          "class": "CQuestHiResRealtimeDelayCondition",
+          "properties": null
+        }
+      ],
+      "queryDefaultsInferred": false
+    },
+    {
+      "index": 14,
+      "conditions": [
+        {
+          "index": 138,
+          "class": "CQuestActorCondition",
+          "properties": {
+            "actorTag": "PLAYER",
+            "checkType": 139
+          }
+        }
+      ],
+      "queryDefaultsInferred": false
+    },
+    {
+      "index": 18,
+      "conditions": [
+        {
+          "index": 135,
+          "class": "CQuestHiResRealtimeDelayCondition",
+          "properties": null
+        }
+      ],
+      "queryDefaultsInferred": false
+    },
+    {
+      "index": 26,
+      "conditions": [
+        {
+          "index": 130,
+          "class": "CQuestInsideTriggerCondition",
+          "properties": null
+        }
+      ],
+      "queryDefaultsInferred": false
+    },
+    {
+      "index": 54,
+      "conditions": [
+        {
+          "index": 64,
+          "class": "CQuestTagsPresenceCondition",
+          "properties": null
+        }
+      ],
+      "queryDefaultsInferred": false
+    },
+    {
+      "index": 71,
+      "conditions": [
+        {
+          "index": 94,
+          "class": "W3QuestCond_ActorIsDespawned",
+          "properties": null
+        }
+      ],
+      "queryDefaultsInferred": false
+    },
+    {
+      "index": 78,
+      "conditions": [
+        {
+          "index": 89,
+          "class": "CQuestTagsPresenceCondition",
+          "properties": null
+        }
+      ],
+      "queryDefaultsInferred": false
+    },
+    {
+      "index": 104,
+      "conditions": [
+        {
+          "index": 127,
+          "class": "CQuestInsideTriggerCondition",
+          "properties": null
+        }
+      ],
+      "queryDefaultsInferred": false
+    },
+    {
+      "index": 165,
+      "conditions": [
+        {
+          "index": 217,
+          "class": "CQuestEnterTriggerCondition",
+          "properties": null
+        }
+      ],
+      "queryDefaultsInferred": false
+    },
+    {
+      "index": 170,
+      "conditions": [
+        {
+          "index": 215,
+          "class": "CQuestRealtimeDelayCondition",
+          "properties": null
+        }
+      ],
+      "queryDefaultsInferred": false
+    },
+    {
+      "index": 175,
+      "conditions": [
+        {
+          "index": 209,
+          "class": "CQuestActorCondition",
+          "properties": {
+            "actorTag": "PLAYER",
+            "checkType": 210
+          }
+        }
+      ],
+      "queryDefaultsInferred": false
+    },
+    {
+      "index": 199,
+      "conditions": [
+        {
+          "index": 204,
+          "class": "CQuestFactsDBCondition",
+          "properties": {
+            "factId": "cg300_roche_default_exit_failsafe",
+            "queryFact": "QF_DoesExist",
+            "value": 1,
+            "compareFunc": "CF_GreaterEqual"
+          }
+        }
+      ],
+      "queryDefaultsInferred": false
+    },
+    {
+      "index": 280,
+      "conditions": [
+        {
+          "index": 285,
+          "class": "CQuestHiResRealtimeDelayCondition",
+          "properties": null
+        }
+      ],
+      "queryDefaultsInferred": false
+    },
+    {
+      "index": 306,
+      "conditions": [
+        {
+          "index": 314,
+          "class": "CQuestActorCondition",
+          "properties": {
+            "actorTag": "q302_ortensio",
+            "checkType": 315
+          }
+        }
+      ],
+      "queryDefaultsInferred": false
+    },
+    {
+      "index": 318,
+      "conditions": [
+        {
+          "index": 326,
+          "class": "CQuestActorCondition",
+          "properties": {
+            "actorTag": "PLAYER",
+            "checkType": 327
+          }
+        }
+      ],
+      "queryDefaultsInferred": false
+    },
+    {
+      "index": 350,
+      "conditions": [
+        {
+          "index": 363,
+          "class": "CQuestHiResRealtimeDelayCondition",
+          "properties": null
+        }
+      ],
+      "queryDefaultsInferred": false
+    }
+  ],
+  "sceneChoices": [],
+  "structuralFailurePaths": [],
+  "mandatoryPrerequisites": [],
+  "mandatoryPrerequisiteCoverage": "unknown",
+  "decisionOutcomeRules": [],
+  "automaticCutoffRules": [],
+  "semanticValidationComplete": false,
+  "nativeRuntimeVerified": false,
+  "storyStateWritten": false
+}

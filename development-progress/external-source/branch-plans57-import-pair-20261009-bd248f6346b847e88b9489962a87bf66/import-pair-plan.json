@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 1,
+  "kind": "branch-plans57-official-import-pair",
+  "sourcePackage": "/tmp/witcher-audit/route-library-branch-plans-20261009-v1",
+  "sourcePackageManifestSHA256": "e7e1e1df517aaaa1e04999fce8f10902cd5650fe645c6b0f715e6568227cd39a",
+  "sourcePinsVerified": 167,
+  "templateSHA256": "a8331526ad065393e4a05015a4e6c12072ea933919994d79dd783bd6fe3aa6c8",
+  "cloneReceiptSHA256": "1e01c3fe05bdba6bac0127339ae75ee1de262bf0f8e2f2a1c6578ca007e3fe2f",
+  "protectedBaselines": {
+    "C:/WitcherMod/project/the_traveler/the_traveler.w3edit": "292da4a24c339d2c16fbb2aaae72206e5518a9a6ae451abc712e7b2c2107fcc1",
+    "C:/WitcherMod/project/the_traveler/LocalEditorStringDataBaseW3_UTF8_mod.db": "a65a60009f8b0a1daba326e0e9ad5f3c5a795e8c255da102a539cc6c964dc7c9",
+    "C:/WitcherMod/project/the_traveler/workspace/gameplay/gui_new/swf/worldmap/panel_worldmap.redswf": "001231609222a6451ace6a381f25a4adc29b6fb27416de902cea83686c44b1fd",
+    "C:/WitcherMod/verification/desktop-runner-v1/project/traveler_automation/workspace/gameplay/gui_new/swf/worldmap/panel_worldmap.redswf": "7c9a834884aa6ef9ddd02c607c199fa63c3eb6dc4f330b0ea62abf4213c68b67",
+    "C:/WitcherMod/verification/desktop-runner-v1/project/traveler_automation/workspace/gameplay/gui_new/swf/mainmenu/panel_ingamemenu.redswf": "88875a03a930c512d722c61c91b4a68b0c7578823d3393459b83c774157ae85d"
+  },
+  "imports": [
+    {
+      "kind": "worldmap",
+      "operation": "import-traveler-branch-plans57-worldmap-20261009-9d5f4fc5b7f74ea49935194266c5b012",
+      "build": "/mnt/data/user/agent-state/the-traveler/import-traveler-branch-plans57-worldmap-20261009-9d5f4fc5b7f74ea49935194266c5b012",
+      "candidateSHA256": "2d4980d30fc9d8506180d318e014bfdeeeb91b110d8bc61d7640ceabcaa0dc9d",
+      "candidateBytes": 5228878,
+      "command": [
+        "python3",
+        "/mnt/data/user/agent-state/the-traveler/import-traveler-branch-plans57-worldmap-20261009-9d5f4fc5b7f74ea49935194266c5b012/import-candidate.py",
+        "--not-after",
+        "<explicit-future-UTC-cutoff>",
+        "--protected-baseline",
+        "/mnt/data/user/agent-state/the-traveler/import-traveler-branch-plans57-worldmap-20261009-9d5f4fc5b7f74ea49935194266c5b012/protected-baseline.json"
+      ],
+      "remoteRoot": "C:/WitcherMod/verification/native-map-slice-v1/manual-candidates/import-traveler-branch-plans57-worldmap-20261009-9d5f4fc5b7f74ea49935194266c5b012",
+      "nativeImportExecuted": false
+    },
+    {
+      "kind": "ingamemenu",
+      "operation": "import-traveler-branch-plans57-ingamemenu-20261009-b4270e5f81a1446ca71e70addf7370b9",
+      "build": "/mnt/data/user/agent-state/the-traveler/import-traveler-branch-plans57-ingamemenu-20261009-b4270e5f81a1446ca71e70addf7370b9",
+      "candidateSHA256": "598f39a841442b4b7b8a0f0187a45e7ae8343871c905ee4e0203a581ba8eae6f",
+      "candidateBytes": 4042508,
+      "command": [
+        "python3",
+        "/mnt/data/user/agent-state/the-traveler/import-traveler-branch-plans57-ingamemenu-20261009-b4270e5f81a1446ca71e70addf7370b9/import-candidate.py",
+        "--not-after",
+        "<explicit-future-UTC-cutoff>",
+        "--protected-baseline",
+        "/mnt/data/user/agent-state/the-traveler/import-traveler-branch-plans57-ingamemenu-20261009-b4270e5f81a1446ca71e70addf7370b9/protected-baseline.json"
+      ],
+      "remoteRoot": "C:/WitcherMod/verification/native-map-slice-v1/manual-candidates/import-traveler-branch-plans57-ingamemenu-20261009-b4270e5f81a1446ca71e70addf7370b9",
+      "nativeImportExecuted": false
+    }
+  ],
+  "executionOrder": "worldmap then ingamemenu; do not run WCC concurrently",
+  "nativeImportExecuted": false,
+  "cloneInstalled": false,
+  "runtimeVerified": false,
+  "unknownOutcomeReplayPermitted": false
+}

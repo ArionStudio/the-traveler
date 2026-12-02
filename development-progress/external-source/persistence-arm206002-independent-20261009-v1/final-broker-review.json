@@ -1,0 +1,14 @@
+{
+  "schemaVersion": 1,
+  "status": "approved-bounded-native-source-and-broker",
+  "previousFindingReport": "/mnt/data/user/agent-state/the-traveler/persistence-arm206002-independent-20261009-v1/report.json",
+  "brokerSHA256": "8db5b142e6f558b0f64e2791e457105d098ce9484fb6c467cebb1534b9474d1f",
+  "brokerCasesIndependentlyPassed": 42,
+  "independentImmediateAndLateOriginalReprosRejected": true,
+  "sourceBundleUnchanged": true,
+  "noSaveFalseClaimFixed": true,
+  "nativeCompileVerifiedByReviewer": false,
+  "nativeRuntimeVerified": false,
+  "diskDurabilityVerified": false,
+  "windowsOperations": false
+}

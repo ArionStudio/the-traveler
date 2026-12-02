@@ -1,0 +1,42 @@
+{
+  "base": "/mnt/data/user/agent-state/the-traveler/combined66-native-fix-20261010-v4",
+  "sourceCount": 66,
+  "preservedSourceFiles": 65,
+  "changedFile": "planner_decision_diagnostic.ws",
+  "diagnosticSHA256": "c67df20a53bf8a48920a448f75ad67e4610cc0a2a6b2078175fcb14a02c53a24",
+  "change": "Use native-compiled catalogue pattern: bounded activated quest query and child-phase scan; compare NameToString(GetUniqueScriptTag()) to exact string IDs; retain native tags for GUID roundtrips. No static names containing whitespace/punctuation, no converter.",
+  "boundsPerSubjectCheck": {
+    "activatedQuests": 256,
+    "questChildren": 256,
+    "phaseChildren": 64
+  },
+  "tests": {
+    "diagnosticCases": 13,
+    "diagnosticMutants": 5,
+    "reservedDeclarationMutants": 8,
+    "invalidNativeNameLiteralMutants": 3
+  },
+  "sourceAPIEvidence": {
+    "catalogue": "/mnt/data/user/agent-state/the-traveler/combined66-native-fix-20261010-v4/source/planner_journal_catalogue.ws",
+    "catalogueSHA256": "1897b686be2fbadb9623e0d0dac0f754706c37a501dd657ffaf42f2d92b7b1ce",
+    "journalAPI": "/tmp/witcher-feasibility-current/scripts/game/journal.ws",
+    "journalAPISHA256": "db0c9586e6ec1d83a4b8bc2652fa66cd17cbb4bb859263a1b89cc11e1034ace1"
+  },
+  "authoritativeCandidateUpdates": [
+    {
+      "file": "/home/user/projects/private/the-traveler/mod-development/native-ui-probe/candidates/decision-lodge-v1/planner_decision_diagnostic.ws",
+      "updated": true
+    },
+    {
+      "file": "/home/user/projects/private/the-traveler/mod-development/native-ui-probe/candidates/decision-lodge-v1/test-native.py",
+      "updated": true
+    },
+    {
+      "file": "/home/user/projects/private/the-traveler/mod-development/native-ui-probe/candidates/decision-lodge-v1/test-native-keywords.py",
+      "updated": true
+    }
+  ],
+  "nativeCompileVerified": false,
+  "runtimeVerified": false,
+  "remoteOperations": false
+}

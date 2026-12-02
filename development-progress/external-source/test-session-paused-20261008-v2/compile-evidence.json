@@ -1,0 +1,30 @@
+{
+  "candidate_only": true,
+  "no_gui_or_project_deployment": true,
+  "source_token": "test-session-paused-v2",
+  "ready_schema": 2,
+  "source_sha256": "751ef910e25f7548d71d2db3aec4fc43ccc5bfae5bd98a7b1bf093dbe4fc258c",
+  "tests_sha256": "d3fac3a0ce52a870e3100786e64c58e2e5ee9f6bcb8fc074b223a370e8d199b6",
+  "actual_source_tests": 29,
+  "mutation_controls": 4,
+  "receipt": {
+    "Name": "compile-test-session-paused-v2",
+    "Executable": "C:\\WitcherMod\\verification\\g0-isolated\\toolkit\\bin\\x64_RedKit\\wcc_lite.exe",
+    "GameLaunchRequested": false,
+    "ProcessId": 11796,
+    "StartedUtc": "2026-10-08T00:09:55.0004441Z",
+    "Status": "exited",
+    "ExitCode": 0,
+    "Arguments": "compilescripts C:\\WitcherMod\\verification\\g0-isolated\\depot\\scripts -patch=C:\\WitcherMod\\verification\\test-session-paused-20261008-v1\\source -out=C:\\WitcherMod\\verification\\test-session-paused-20261008-v1\\outputs\\v2\\ -agreetoterms -noninteractivecrash -uncookDir C:\\WitcherMod\\verification\\g0-isolated\\depot\\ -workspaceDir C:\\WitcherMod\\verification\\test-session-paused-20261008-v1\\workspace\\"
+  },
+  "bootstrap_error_lines_before_first_parse": 26,
+  "script_error_lines": 0,
+  "metadata_assert_lines": 7,
+  "generated_code_nodes": [
+    "1366489",
+    "1176"
+  ],
+  "blob_bytes": 5935,
+  "blob_sha256": "b0967f1d2fe267f1b5efe62a737d6e5347da9294a733aca9dfcfc6d8fb15ddb5",
+  "runtime_pause_and_map_behavior_verified": false
+}

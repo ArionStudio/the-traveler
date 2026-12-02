@@ -1,0 +1,39 @@
+{
+  "schemaVersion": 1,
+  "kind": "exact-copied-runtime-library-config-overlays",
+  "createdUtc": "2026-10-09T01:31:02.714590+00:00",
+  "files": {
+    "worker.ps1": "fb5d9e5905976d133bc89c31f54dae1b6636b262c1251d3aa21b2b77d9f74c40",
+    "isolated_relaunch.py": "4ebb1fb7df3b0f4bbce1b77f0f40b39857516a4e7b91dc4a85c2ccb35d5a9f51",
+    "isolated_cold_prepare.py": "282ae0e359acc121fd5d1c0b4e7bfa354f634e3ec8ff50b517d4205f186380b5",
+    "test_library_runtime_overlays.py": "ed889c2551fc9c081875c45e5f1d0d1af9ed0e61faee57f9b5e60aa8f6fe8fa3",
+    "test_relaunch_library_overlays.ps1": "2ffc6badbae2c871528ca43847d3b729d87a8be7c2d48af75aeb5b8bd72c0678",
+    "test_isolated_cold_prepare.py": "9cb02faeeed4482d2ae4c69068667ebc514946bde9183f721932db52fcc95d7c"
+  },
+  "acceptedSets": [
+    [],
+    [
+      "bin/config/base/the_traveler_shared.ini",
+      "bin/config/r4game/user_config_matrix/pc/the_traveler_shared.xml"
+    ],
+    [
+      "bin/config/base/the_traveler_shared.ini",
+      "bin/config/r4game/user_config_matrix/pc/the_traveler_shared.xml",
+      "bin/config/base/the_traveler_library.ini",
+      "bin/config/r4game/user_config_matrix/pc/the_traveler_library.xml"
+    ]
+  ],
+  "originalManifestMutable": false,
+  "newColdSpecRequired": true,
+  "freshFullNativeConfigInventoryRequired": true,
+  "overlayDeclarationsAndFullConfigPinsBothTypedAndByteChecked": true,
+  "localOrchestrationCases": 95,
+  "workerAndOverlayCases": 72,
+  "independentSourceReviewApprovedBy": "ui_data_review",
+  "nativePSFixtureCasesExpected": 18,
+  "nativePSFixtureExecuted": true,
+  "windowsActionsPerformed": false,
+  "nativeInstalled": false,
+  "nativePSFixtureCasesRootReported": 18,
+  "nativeReceiptReadbackPending": true
+}

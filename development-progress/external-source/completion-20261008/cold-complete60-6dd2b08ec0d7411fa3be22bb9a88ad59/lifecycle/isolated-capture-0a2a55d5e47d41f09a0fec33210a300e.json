@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "identity": {
+    "pid": 21344,
+    "startedUtc": "2026-10-09T17:04:06.9220715Z",
+    "hwnd": 2165498
+  },
+  "windowRect": [
+    20,
+    40,
+    1620,
+    1040
+  ],
+  "capture": {
+    "file": "/mnt/data/user/agent-state/the-traveler/completion-20261008/cold-complete60-6dd2b08ec0d7411fa3be22bb9a88ad59/lifecycle/0a2a55d5e47d41f09a0fec33210a300e.png",
+    "captureMode": "visible-screen-region",
+    "targetPixelsVerified": false,
+    "visualStateVerified": false,
+    "visualPending": true
+  },
+  "captureSHA256": "e5662022e34cc00a9cbe4faa9bec52c39e2969944512f23d29dff52cebb22472",
+  "capturedAtUtc": "2026-10-09T17:27:42.456983Z",
+  "visualVerified": false,
+  "smokeVerified": false
+}

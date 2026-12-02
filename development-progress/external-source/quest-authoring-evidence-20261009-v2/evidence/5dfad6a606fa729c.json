@@ -1,0 +1,3010 @@
+{
+  "schemaVersion": 1,
+  "kind": "native_quest_graph_authoring_evidence",
+  "source": {
+    "relative": "quests/sidequests/no_mans_land/quest_files/sq106_killbill/scenes/sq106_04_lambert_before_vienne.w2scene",
+    "sha256": "d3434a70fb0769075bbe8ad19bd246d47d3f79046b9fb35e9621534f5ed7455e",
+    "bytes": 115641,
+    "version": 161,
+    "exports": 434,
+    "CRCChecked": true,
+    "sourceMatchesCurrentGameRuntime": false
+  },
+  "supportedNodes": [
+    {
+      "index": 3,
+      "class": "CStorySceneSection",
+      "parent": 1,
+      "properties": {
+        "nextVariantId": 1,
+        "defaultVariantId": 0,
+        "variants": [
+          4
+        ],
+        "sceneElements": [
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "eventsInfo": [
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30
+        ],
+        "sectionId": 2,
+        "sectionName": "sq106_outside_talk1 ",
+        "linkedElements": [
+          2
+        ],
+        "nextLinkElement": 31
+      },
+      "uninterpretedProperties": [],
+      "uninterpretedTailBytes": 6089
+    },
+    {
+      "index": 31,
+      "class": "CStorySceneSection",
+      "parent": 1,
+      "properties": {
+        "nextVariantId": 1,
+        "defaultVariantId": 0,
+        "variants": [
+          32
+        ],
+        "eventsInfo": [
+          33,
+          34,
+          35,
+          36
+        ],
+        "choice": 37,
+        "sectionId": 4,
+        "sectionName": "sq106_first_choicehub",
+        "linkedElements": [
+          3
+        ]
+      },
+      "uninterpretedProperties": [],
+      "uninterpretedTailBytes": 424
+    },
+    {
+      "index": 37,
+      "class": "CStorySceneChoice",
+      "parent": 31,
+      "properties": {
+        "choiceLines": [
+          38,
+          247
+        ],
+        "elementID": "Choice_43",
+        "approvedDuration": 10.0
+      },
+      "uninterpretedProperties": [],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 38,
+      "class": "CStorySceneChoiceLine",
+      "parent": 37,
+      "properties": {
+        "choiceLine": 1035491,
+        "emphasisLine": true,
+        "nextLinkElement": 39
+      },
+      "uninterpretedProperties": [],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 39,
+      "class": "CStorySceneSection",
+      "parent": 1,
+      "properties": {
+        "nextVariantId": 1,
+        "defaultVariantId": 0,
+        "variants": [
+          40
+        ],
+        "sceneElements": [
+          41,
+          42,
+          43,
+          44,
+          45,
+          46,
+          47,
+          48,
+          49
+        ],
+        "eventsInfo": [
+          50,
+          51,
+          52,
+          53,
+          54,
+          55,
+          56,
+          57,
+          58,
+          59,
+          60,
+          61,
+          62,
+          63,
+          64,
+          65,
+          66,
+          67,
+          68,
+          69,
+          70,
+          71,
+          72,
+          73,
+          74,
+          75,
+          76
+        ],
+        "sectionId": 5,
+        "sectionName": "sq106_long_story_p1",
+        "linkedElements": [
+          38
+        ],
+        "nextLinkElement": 77
+      },
+      "uninterpretedProperties": [],
+      "uninterpretedTailBytes": 7306
+    },
+    {
+      "index": 77,
+      "class": "CStorySceneSection",
+      "parent": 1,
+      "properties": {
+        "nextVariantId": 1,
+        "defaultVariantId": 0,
+        "variants": [
+          78
+        ],
+        "eventsInfo": [
+          79,
+          80,
+          81
+        ],
+        "choice": 82,
+        "sectionId": 6,
+        "sectionName": "sq106_choicehub2",
+        "linkedElements": [
+          39
+        ]
+      },
+      "uninterpretedProperties": [],
+      "uninterpretedTailBytes": 412
+    },
+    {
+      "index": 82,
+      "class": "CStorySceneChoice",
+      "parent": 77,
+      "properties": {
+        "choiceLines": [
+          83,
+          226
+        ],
+        "elementID": "Choice_42",
+        "approvedDuration": 10.0
+      },
+      "uninterpretedProperties": [],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 83,
+      "class": "CStorySceneChoiceLine",
+      "parent": 82,
+      "properties": {
+        "choiceLine": 1035501,
+        "emphasisLine": true,
+        "nextLinkElement": 84
+      },
+      "uninterpretedProperties": [],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 84,
+      "class": "CStorySceneSection",
+      "parent": 1,
+      "properties": {
+        "nextVariantId": 1,
+        "defaultVariantId": 0,
+        "variants": [
+          85
+        ],
+        "sceneElements": [
+          86,
+          87,
+          88,
+          89,
+          90
+        ],
+        "eventsInfo": [
+          91,
+          92,
+          93,
+          94,
+          95,
+          96,
+          97,
+          98,
+          99,
+          100,
+          101,
+          102,
+          103,
+          104,
+          105,
+          106,
+          107,
+          108,
+          109,
+          110,
+          111,
+          112,
+          113,
+          114,
+          115,
+          116,
+          117,
+          118,
+          119,
+          120,
+          121,
+          122,
+          123,
+          124,
+          125,
+          126,
+          127
+        ],
+        "sectionId": 7,
+        "sectionName": "sq106_long_stort_p23",
+        "linkedElements": [
+          83
+        ],
+        "nextLinkElement": 128
+      },
+      "uninterpretedProperties": [],
+      "uninterpretedTailBytes": 10365
+    },
+    {
+      "index": 128,
+      "class": "CStorySceneSection",
+      "parent": 1,
+      "properties": {
+        "nextVariantId": 1,
+        "defaultVariantId": 0,
+        "variants": [
+          129
+        ],
+        "eventsInfo": [
+          130,
+          131,
+          132
+        ],
+        "choice": 133,
+        "sectionId": 11,
+        "sectionName": "sq106_choicehub3",
+        "linkedElements": [
+          84
+        ]
+      },
+      "uninterpretedProperties": [],
+      "uninterpretedTailBytes": 372
+    },
+    {
+      "index": 133,
+      "class": "CStorySceneChoice",
+      "parent": 128,
+      "properties": {
+        "choiceLines": [
+          134,
+          262
+        ],
+        "elementID": "Choice_41",
+        "approvedDuration": 10.0
+      },
+      "uninterpretedProperties": [],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 134,
+      "class": "CStorySceneChoiceLine",
+      "parent": 133,
+      "properties": {
+        "choiceLine": 1035724,
+        "emphasisLine": true,
+        "nextLinkElement": 135
+      },
+      "uninterpretedProperties": [],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 135,
+      "class": "CStorySceneSection",
+      "parent": 1,
+      "properties": {
+        "nextVariantId": 1,
+        "defaultVariantId": 0,
+        "variants": [
+          136
+        ],
+        "sceneElements": [
+          137
+        ],
+        "eventsInfo": [
+          138,
+          139,
+          140,
+          141,
+          142,
+          143,
+          144,
+          145,
+          146,
+          147
+        ],
+        "sectionId": 12,
+        "sectionName": "sq106_what_happened",
+        "linkedElements": [
+          134
+        ],
+        "nextLinkElement": 148
+      },
+      "uninterpretedProperties": [],
+      "uninterpretedTailBytes": 2090
+    },
+    {
+      "index": 148,
+      "class": "CStorySceneSection",
+      "parent": 1,
+      "properties": {
+        "nextVariantId": 1,
+        "defaultVariantId": 0,
+        "variants": [
+          149
+        ],
+        "sceneElements": [
+          150,
+          151,
+          152,
+          153,
+          154,
+          155,
+          156,
+          157,
+          158,
+          159,
+          160
+        ],
+        "eventsInfo": [
+          161,
+          162,
+          163,
+          164,
+          165,
+          166,
+          167,
+          168,
+          169,
+          170,
+          171,
+          172,
+          173,
+          174,
+          175,
+          176,
+          177,
+          178,
+          179,
+          180,
+          181,
+          182,
+          183,
+          184,
+          185,
+          186,
+          187,
+          188,
+          189,
+          190,
+          191,
+          192,
+          193,
+          194,
+          195,
+          196,
+          197,
+          198,
+          199,
+          200,
+          201,
+          202,
+          203,
+          204,
+          205,
+          206,
+          207,
+          208,
+          209,
+          210
+        ],
+        "sectionId": 9,
+        "sectionName": "sq106_short_story",
+        "linkedElements": [
+          211,
+          227,
+          248,
+          135
+        ],
+        "nextLinkElement": 263
+      },
+      "uninterpretedProperties": [],
+      "uninterpretedTailBytes": 12126
+    },
+    {
+      "index": 211,
+      "class": "CStorySceneSection",
+      "parent": 1,
+      "properties": {
+        "nextVariantId": 1,
+        "defaultVariantId": 0,
+        "variants": [
+          212
+        ],
+        "sceneElements": [
+          213
+        ],
+        "eventsInfo": [
+          214,
+          215,
+          216,
+          217,
+          218,
+          219,
+          220,
+          221,
+          222,
+          223,
+          224,
+          225
+        ],
+        "sectionId": 8,
+        "sectionName": "sq106_to_the_point1  ",
+        "linkedElements": [
+          226
+        ],
+        "nextLinkElement": 148
+      },
+      "uninterpretedProperties": [],
+      "uninterpretedTailBytes": 2478
+    },
+    {
+      "index": 226,
+      "class": "CStorySceneChoiceLine",
+      "parent": 82,
+      "properties": {
+        "choiceLine": 1035502,
+        "emphasisLine": true,
+        "nextLinkElement": 211
+      },
+      "uninterpretedProperties": [],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 227,
+      "class": "CStorySceneSection",
+      "parent": 1,
+      "properties": {
+        "nextVariantId": 1,
+        "defaultVariantId": 0,
+        "variants": [
+          228
+        ],
+        "sceneElements": [
+          229,
+          230,
+          231
+        ],
+        "eventsInfo": [
+          232,
+          233,
+          234,
+          235,
+          236,
+          237,
+          238,
+          239,
+          240,
+          241,
+          242,
+          243,
+          244,
+          245,
+          246
+        ],
+        "sectionId": 10,
+        "sectionName": "sq106_short_story_intro",
+        "linkedElements": [
+          247
+        ],
+        "nextLinkElement": 148
+      },
+      "uninterpretedProperties": [],
+      "uninterpretedTailBytes": 2929
+    },
+    {
+      "index": 247,
+      "class": "CStorySceneChoiceLine",
+      "parent": 37,
+      "properties": {
+        "choiceLine": 1035492,
+        "emphasisLine": true,
+        "nextLinkElement": 227
+      },
+      "uninterpretedProperties": [],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 248,
+      "class": "CStorySceneSection",
+      "parent": 1,
+      "properties": {
+        "nextVariantId": 1,
+        "defaultVariantId": 0,
+        "variants": [
+          249
+        ],
+        "sceneElements": [
+          250
+        ],
+        "eventsInfo": [
+          251,
+          252,
+          253,
+          254,
+          255,
+          256,
+          257,
+          258,
+          259,
+          260,
+          261
+        ],
+        "sectionId": 13,
+        "sectionName": "sq106_to_the_pojnt2",
+        "linkedElements": [
+          262
+        ],
+        "nextLinkElement": 148
+      },
+      "uninterpretedProperties": [],
+      "uninterpretedTailBytes": 2327
+    },
+    {
+      "index": 262,
+      "class": "CStorySceneChoiceLine",
+      "parent": 133,
+      "properties": {
+        "choiceLine": 1035725,
+        "emphasisLine": true,
+        "nextLinkElement": 248
+      },
+      "uninterpretedProperties": [],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 263,
+      "class": "CStorySceneSection",
+      "parent": 1,
+      "properties": {
+        "nextVariantId": 1,
+        "defaultVariantId": 0,
+        "variants": [
+          264
+        ],
+        "eventsInfo": [
+          265,
+          266,
+          267,
+          268
+        ],
+        "choice": 269,
+        "sectionId": 14,
+        "sectionName": "sq106_lat_choicehub",
+        "linkedElements": [
+          148
+        ]
+      },
+      "uninterpretedProperties": [],
+      "uninterpretedTailBytes": 516
+    },
+    {
+      "index": 269,
+      "class": "CStorySceneChoice",
+      "parent": 263,
+      "properties": {
+        "choiceLines": [
+          270,
+          330
+        ],
+        "elementID": "Choice_40",
+        "approvedDuration": 10.0
+      },
+      "uninterpretedProperties": [],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 270,
+      "class": "CStorySceneChoiceLine",
+      "parent": 269,
+      "properties": {
+        "choiceLine": 1036380,
+        "emphasisLine": true,
+        "nextLinkElement": 271
+      },
+      "uninterpretedProperties": [],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 271,
+      "class": "CStorySceneSection",
+      "parent": 1,
+      "properties": {
+        "nextVariantId": 1,
+        "defaultVariantId": 0,
+        "variants": [
+          272
+        ],
+        "sceneElements": [
+          273,
+          274
+        ],
+        "eventsInfo": [
+          275,
+          276,
+          277,
+          278,
+          279,
+          280,
+          281,
+          282,
+          283,
+          284,
+          285,
+          286,
+          287,
+          288,
+          289
+        ],
+        "sectionId": 15,
+        "sectionName": "sq106_04_sorry",
+        "linkedElements": [
+          270
+        ],
+        "nextLinkElement": 290
+      },
+      "uninterpretedProperties": [],
+      "uninterpretedTailBytes": 2320
+    },
+    {
+      "index": 290,
+      "class": "CStorySceneSection",
+      "parent": 1,
+      "properties": {
+        "nextVariantId": 1,
+        "defaultVariantId": 0,
+        "variants": [
+          291
+        ],
+        "sceneElements": [
+          292,
+          293
+        ],
+        "eventsInfo": [
+          294,
+          295,
+          296,
+          297,
+          298,
+          299,
+          300,
+          301,
+          302,
+          303,
+          304,
+          305,
+          306,
+          307,
+          308
+        ],
+        "sectionId": 17,
+        "sectionName": "sq106_04_end",
+        "linkedElements": [
+          309,
+          271
+        ],
+        "nextLinkElement": 331
+      },
+      "uninterpretedProperties": [],
+      "uninterpretedTailBytes": 6223
+    },
+    {
+      "index": 309,
+      "class": "CStorySceneSection",
+      "parent": 1,
+      "properties": {
+        "nextVariantId": 1,
+        "defaultVariantId": 0,
+        "variants": [
+          310
+        ],
+        "sceneElements": [
+          311,
+          312
+        ],
+        "eventsInfo": [
+          313,
+          314,
+          315,
+          316,
+          317,
+          318,
+          319,
+          320,
+          321,
+          322,
+          323,
+          324,
+          325,
+          326,
+          327,
+          328,
+          329
+        ],
+        "sectionId": 16,
+        "sectionName": "sq106_04_what_now",
+        "linkedElements": [
+          330
+        ],
+        "nextLinkElement": 290
+      },
+      "uninterpretedProperties": [],
+      "uninterpretedTailBytes": 2748
+    },
+    {
+      "index": 330,
+      "class": "CStorySceneChoiceLine",
+      "parent": 269,
+      "properties": {
+        "choiceLine": 1036381,
+        "emphasisLine": true,
+        "nextLinkElement": 309
+      },
+      "uninterpretedProperties": [],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 333,
+      "class": "CStorySceneSectionBlock",
+      "parent": 332,
+      "properties": {
+        "section": 309,
+        "sockets": [
+          334,
+          425
+        ]
+      },
+      "uninterpretedProperties": [
+        {
+          "name": "position",
+          "type": "Vector",
+          "bytes": 51,
+          "sha256": "990ad8a34f2ee6263e79631ce9e0e756921eaae23c9f3b11c17c4088ad5bb3f7"
+        }
+      ],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 334,
+      "class": "CStorySceneGraphSocket",
+      "parent": 0,
+      "properties": {
+        "linkElement": 309,
+        "block": 333,
+        "name": "In",
+        "connections": [
+          335
+        ],
+        "flags": 111
+      },
+      "uninterpretedProperties": [
+        {
+          "name": "color",
+          "type": "Color",
+          "bytes": 39,
+          "sha256": "1759848d318b44cc734b36d33e095a9223551cf9fd974295366dafb8d2404a2d"
+        }
+      ],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 335,
+      "class": "CGraphConnection",
+      "parent": 0,
+      "properties": {
+        "source": 334,
+        "destination": 337
+      },
+      "uninterpretedProperties": [],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 336,
+      "class": "CStorySceneSectionBlock",
+      "parent": 332,
+      "properties": {
+        "section": 263,
+        "sockets": [
+          338,
+          410,
+          411,
+          337
+        ]
+      },
+      "uninterpretedProperties": [
+        {
+          "name": "position",
+          "type": "Vector",
+          "bytes": 51,
+          "sha256": "e19447d805e7d8c5df8b608c498e3995ab883b22e7ae4b6d549a7ceb98ef7cd2"
+        }
+      ],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 337,
+      "class": "CStorySceneGraphSocket",
+      "parent": 0,
+      "properties": {
+        "linkElement": 330,
+        "block": 336,
+        "name": "What now?",
+        "connections": [
+          429
+        ],
+        "flags": 110,
+        "placement": "LSP_Right",
+        "direction": "LSD_Output"
+      },
+      "uninterpretedProperties": [
+        {
+          "name": "color",
+          "type": "Color",
+          "bytes": 39,
+          "sha256": "1759848d318b44cc734b36d33e095a9223551cf9fd974295366dafb8d2404a2d"
+        }
+      ],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 338,
+      "class": "CStorySceneGraphSocket",
+      "parent": 0,
+      "properties": {
+        "linkElement": 263,
+        "block": 336,
+        "name": "In",
+        "connections": [
+          339
+        ],
+        "flags": 111
+      },
+      "uninterpretedProperties": [
+        {
+          "name": "color",
+          "type": "Color",
+          "bytes": 39,
+          "sha256": "1759848d318b44cc734b36d33e095a9223551cf9fd974295366dafb8d2404a2d"
+        }
+      ],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 339,
+      "class": "CGraphConnection",
+      "parent": 0,
+      "properties": {
+        "source": 338,
+        "destination": 341
+      },
+      "uninterpretedProperties": [],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 340,
+      "class": "CStorySceneSectionBlock",
+      "parent": 332,
+      "properties": {
+        "section": 148,
+        "sockets": [
+          342,
+          341
+        ]
+      },
+      "uninterpretedProperties": [
+        {
+          "name": "position",
+          "type": "Vector",
+          "bytes": 51,
+          "sha256": "6cbb2326c500505982c8ebcc10a2e3ad622e3b152055efd3bcaf96750782ac42"
+        }
+      ],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 341,
+      "class": "CStorySceneGraphSocket",
+      "parent": 0,
+      "properties": {
+        "linkElement": 148,
+        "block": 340,
+        "name": "Out",
+        "connections": [
+          409
+        ],
+        "flags": 110,
+        "placement": "LSP_Right",
+        "direction": "LSD_Output"
+      },
+      "uninterpretedProperties": [
+        {
+          "name": "color",
+          "type": "Color",
+          "bytes": 39,
+          "sha256": "1759848d318b44cc734b36d33e095a9223551cf9fd974295366dafb8d2404a2d"
+        }
+      ],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 342,
+      "class": "CStorySceneGraphSocket",
+      "parent": 0,
+      "properties": {
+        "linkElement": 148,
+        "block": 340,
+        "name": "In",
+        "connections": [
+          343,
+          406,
+          407,
+          408
+        ],
+        "flags": 111
+      },
+      "uninterpretedProperties": [
+        {
+          "name": "color",
+          "type": "Color",
+          "bytes": 39,
+          "sha256": "1759848d318b44cc734b36d33e095a9223551cf9fd974295366dafb8d2404a2d"
+        }
+      ],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 343,
+      "class": "CGraphConnection",
+      "parent": 0,
+      "properties": {
+        "source": 342,
+        "destination": 345
+      },
+      "uninterpretedProperties": [],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 344,
+      "class": "CStorySceneSectionBlock",
+      "parent": 332,
+      "properties": {
+        "section": 211,
+        "sockets": [
+          346,
+          345
+        ]
+      },
+      "uninterpretedProperties": [
+        {
+          "name": "position",
+          "type": "Vector",
+          "bytes": 51,
+          "sha256": "d602dbca7a44867eee29e0af94e14303c87d156fb8b4945d46f2eb9739713b5e"
+        }
+      ],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 345,
+      "class": "CStorySceneGraphSocket",
+      "parent": 0,
+      "properties": {
+        "linkElement": 211,
+        "block": 344,
+        "name": "Out",
+        "connections": [
+          405
+        ],
+        "flags": 110,
+        "placement": "LSP_Right",
+        "direction": "LSD_Output"
+      },
+      "uninterpretedProperties": [
+        {
+          "name": "color",
+          "type": "Color",
+          "bytes": 39,
+          "sha256": "1759848d318b44cc734b36d33e095a9223551cf9fd974295366dafb8d2404a2d"
+        }
+      ],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 346,
+      "class": "CStorySceneGraphSocket",
+      "parent": 0,
+      "properties": {
+        "linkElement": 211,
+        "block": 344,
+        "name": "In",
+        "connections": [
+          347
+        ],
+        "flags": 111
+      },
+      "uninterpretedProperties": [
+        {
+          "name": "color",
+          "type": "Color",
+          "bytes": 39,
+          "sha256": "1759848d318b44cc734b36d33e095a9223551cf9fd974295366dafb8d2404a2d"
+        }
+      ],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 347,
+      "class": "CGraphConnection",
+      "parent": 0,
+      "properties": {
+        "source": 346,
+        "destination": 349
+      },
+      "uninterpretedProperties": [],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 348,
+      "class": "CStorySceneSectionBlock",
+      "parent": 332,
+      "properties": {
+        "section": 77,
+        "sockets": [
+          350,
+          378,
+          379,
+          349
+        ]
+      },
+      "uninterpretedProperties": [
+        {
+          "name": "position",
+          "type": "Vector",
+          "bytes": 51,
+          "sha256": "3c3e19a6d6c7bb93c750c3627c855531d2647767a9f19043fa1499f131853924"
+        }
+      ],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 349,
+      "class": "CStorySceneGraphSocket",
+      "parent": 0,
+      "properties": {
+        "linkElement": 226,
+        "block": 348,
+        "name": "Get to the point.",
+        "connections": [
+          404
+        ],
+        "flags": 110,
+        "placement": "LSP_Right",
+        "direction": "LSD_Output"
+      },
+      "uninterpretedProperties": [
+        {
+          "name": "color",
+          "type": "Color",
+          "bytes": 39,
+          "sha256": "1759848d318b44cc734b36d33e095a9223551cf9fd974295366dafb8d2404a2d"
+        }
+      ],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 350,
+      "class": "CStorySceneGraphSocket",
+      "parent": 0,
+      "properties": {
+        "linkElement": 77,
+        "block": 348,
+        "name": "In",
+        "connections": [
+          351
+        ],
+        "flags": 111
+      },
+      "uninterpretedProperties": [
+        {
+          "name": "color",
+          "type": "Color",
+          "bytes": 39,
+          "sha256": "1759848d318b44cc734b36d33e095a9223551cf9fd974295366dafb8d2404a2d"
+        }
+      ],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 351,
+      "class": "CGraphConnection",
+      "parent": 0,
+      "properties": {
+        "source": 350,
+        "destination": 353
+      },
+      "uninterpretedProperties": [],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 352,
+      "class": "CStorySceneSectionBlock",
+      "parent": 332,
+      "properties": {
+        "section": 39,
+        "sockets": [
+          354,
+          353
+        ]
+      },
+      "uninterpretedProperties": [
+        {
+          "name": "position",
+          "type": "Vector",
+          "bytes": 51,
+          "sha256": "ce67c4d6f75db99c736874bb50606a280415e2add6c27ea675dfff5459f34df3"
+        }
+      ],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 353,
+      "class": "CStorySceneGraphSocket",
+      "parent": 0,
+      "properties": {
+        "linkElement": 39,
+        "block": 352,
+        "name": "Out",
+        "connections": [
+          377
+        ],
+        "flags": 110,
+        "placement": "LSP_Right",
+        "direction": "LSD_Output"
+      },
+      "uninterpretedProperties": [
+        {
+          "name": "color",
+          "type": "Color",
+          "bytes": 39,
+          "sha256": "1759848d318b44cc734b36d33e095a9223551cf9fd974295366dafb8d2404a2d"
+        }
+      ],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 354,
+      "class": "CStorySceneGraphSocket",
+      "parent": 0,
+      "properties": {
+        "linkElement": 39,
+        "block": 352,
+        "name": "In",
+        "connections": [
+          355
+        ],
+        "flags": 111
+      },
+      "uninterpretedProperties": [
+        {
+          "name": "color",
+          "type": "Color",
+          "bytes": 39,
+          "sha256": "1759848d318b44cc734b36d33e095a9223551cf9fd974295366dafb8d2404a2d"
+        }
+      ],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 355,
+      "class": "CGraphConnection",
+      "parent": 0,
+      "properties": {
+        "source": 354,
+        "destination": 357
+      },
+      "uninterpretedProperties": [],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 356,
+      "class": "CStorySceneSectionBlock",
+      "parent": 332,
+      "properties": {
+        "section": 31,
+        "sockets": [
+          358,
+          368,
+          357,
+          369
+        ]
+      },
+      "uninterpretedProperties": [
+        {
+          "name": "position",
+          "type": "Vector",
+          "bytes": 51,
+          "sha256": "8099eb8c61205d1388786d497485329d911b15df312d7dd461ed3bef185cc681"
+        }
+      ],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 357,
+      "class": "CStorySceneGraphSocket",
+      "parent": 0,
+      "properties": {
+        "linkElement": 38,
+        "block": 356,
+        "name": "Wanna hear it all.",
+        "connections": [
+          376
+        ],
+        "flags": 110,
+        "placement": "LSP_Right",
+        "direction": "LSD_Output"
+      },
+      "uninterpretedProperties": [
+        {
+          "name": "color",
+          "type": "Color",
+          "bytes": 39,
+          "sha256": "1759848d318b44cc734b36d33e095a9223551cf9fd974295366dafb8d2404a2d"
+        }
+      ],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 358,
+      "class": "CStorySceneGraphSocket",
+      "parent": 0,
+      "properties": {
+        "linkElement": 31,
+        "block": 356,
+        "name": "In",
+        "connections": [
+          359
+        ],
+        "flags": 111
+      },
+      "uninterpretedProperties": [
+        {
+          "name": "color",
+          "type": "Color",
+          "bytes": 39,
+          "sha256": "1759848d318b44cc734b36d33e095a9223551cf9fd974295366dafb8d2404a2d"
+        }
+      ],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 359,
+      "class": "CGraphConnection",
+      "parent": 0,
+      "properties": {
+        "source": 358,
+        "destination": 361
+      },
+      "uninterpretedProperties": [],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 360,
+      "class": "CStorySceneSectionBlock",
+      "parent": 332,
+      "properties": {
+        "section": 3,
+        "sockets": [
+          362,
+          361
+        ]
+      },
+      "uninterpretedProperties": [
+        {
+          "name": "position",
+          "type": "Vector",
+          "bytes": 51,
+          "sha256": "0d22609307862430323c8b144577150293413343b3630d452c53720c280089bf"
+        }
+      ],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 361,
+      "class": "CStorySceneGraphSocket",
+      "parent": 0,
+      "properties": {
+        "linkElement": 3,
+        "block": 360,
+        "name": "Out",
+        "connections": [
+          367
+        ],
+        "flags": 110,
+        "placement": "LSP_Right",
+        "direction": "LSD_Output"
+      },
+      "uninterpretedProperties": [
+        {
+          "name": "color",
+          "type": "Color",
+          "bytes": 39,
+          "sha256": "1759848d318b44cc734b36d33e095a9223551cf9fd974295366dafb8d2404a2d"
+        }
+      ],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 362,
+      "class": "CStorySceneGraphSocket",
+      "parent": 0,
+      "properties": {
+        "linkElement": 3,
+        "block": 360,
+        "name": "In",
+        "connections": [
+          363
+        ],
+        "flags": 111
+      },
+      "uninterpretedProperties": [
+        {
+          "name": "color",
+          "type": "Color",
+          "bytes": 39,
+          "sha256": "1759848d318b44cc734b36d33e095a9223551cf9fd974295366dafb8d2404a2d"
+        }
+      ],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 363,
+      "class": "CGraphConnection",
+      "parent": 0,
+      "properties": {
+        "source": 362,
+        "destination": 365
+      },
+      "uninterpretedProperties": [],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 365,
+      "class": "CStorySceneGraphSocket",
+      "parent": 0,
+      "properties": {
+        "linkElement": 2,
+        "block": 364,
+        "name": "Out",
+        "connections": [
+          366
+        ],
+        "flags": 110,
+        "placement": "LSP_Right",
+        "direction": "LSD_Output"
+      },
+      "uninterpretedProperties": [
+        {
+          "name": "color",
+          "type": "Color",
+          "bytes": 39,
+          "sha256": "1759848d318b44cc734b36d33e095a9223551cf9fd974295366dafb8d2404a2d"
+        }
+      ],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 366,
+      "class": "CGraphConnection",
+      "parent": 0,
+      "properties": {
+        "source": 365,
+        "destination": 362
+      },
+      "uninterpretedProperties": [],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 367,
+      "class": "CGraphConnection",
+      "parent": 0,
+      "properties": {
+        "source": 361,
+        "destination": 358
+      },
+      "uninterpretedProperties": [],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 368,
+      "class": "CStorySceneGraphSocket",
+      "parent": 0,
+      "properties": {
+        "linkElement": 31,
+        "block": 356,
+        "name": "Out",
+        "flags": 110,
+        "placement": "LSP_Right",
+        "direction": "LSD_Output"
+      },
+      "uninterpretedProperties": [
+        {
+          "name": "color",
+          "type": "Color",
+          "bytes": 39,
+          "sha256": "1759848d318b44cc734b36d33e095a9223551cf9fd974295366dafb8d2404a2d"
+        }
+      ],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 369,
+      "class": "CStorySceneGraphSocket",
+      "parent": 0,
+      "properties": {
+        "linkElement": 247,
+        "block": 356,
+        "name": "Keep it short.",
+        "connections": [
+          370
+        ],
+        "flags": 110,
+        "placement": "LSP_Right",
+        "direction": "LSD_Output"
+      },
+      "uninterpretedProperties": [
+        {
+          "name": "color",
+          "type": "Color",
+          "bytes": 39,
+          "sha256": "1759848d318b44cc734b36d33e095a9223551cf9fd974295366dafb8d2404a2d"
+        }
+      ],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 370,
+      "class": "CGraphConnection",
+      "parent": 0,
+      "properties": {
+        "source": 369,
+        "destination": 372
+      },
+      "uninterpretedProperties": [],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 371,
+      "class": "CStorySceneSectionBlock",
+      "parent": 332,
+      "properties": {
+        "section": 227,
+        "sockets": [
+          372,
+          373
+        ]
+      },
+      "uninterpretedProperties": [
+        {
+          "name": "position",
+          "type": "Vector",
+          "bytes": 51,
+          "sha256": "d5c21ae8426d3587911b7a3e3bc281f75c915b87b1b45a9af7c762a9c13136de"
+        }
+      ],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 372,
+      "class": "CStorySceneGraphSocket",
+      "parent": 0,
+      "properties": {
+        "linkElement": 227,
+        "block": 371,
+        "name": "In",
+        "connections": [
+          375
+        ],
+        "flags": 111
+      },
+      "uninterpretedProperties": [
+        {
+          "name": "color",
+          "type": "Color",
+          "bytes": 39,
+          "sha256": "1759848d318b44cc734b36d33e095a9223551cf9fd974295366dafb8d2404a2d"
+        }
+      ],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 373,
+      "class": "CStorySceneGraphSocket",
+      "parent": 0,
+      "properties": {
+        "linkElement": 227,
+        "block": 371,
+        "name": "Out",
+        "connections": [
+          374
+        ],
+        "flags": 110,
+        "placement": "LSP_Right",
+        "direction": "LSD_Output"
+      },
+      "uninterpretedProperties": [
+        {
+          "name": "color",
+          "type": "Color",
+          "bytes": 39,
+          "sha256": "1759848d318b44cc734b36d33e095a9223551cf9fd974295366dafb8d2404a2d"
+        }
+      ],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 374,
+      "class": "CGraphConnection",
+      "parent": 0,
+      "properties": {
+        "source": 373,
+        "destination": 342
+      },
+      "uninterpretedProperties": [],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 375,
+      "class": "CGraphConnection",
+      "parent": 0,
+      "properties": {
+        "source": 372,
+        "destination": 369
+      },
+      "uninterpretedProperties": [],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 376,
+      "class": "CGraphConnection",
+      "parent": 0,
+      "properties": {
+        "source": 357,
+        "destination": 354
+      },
+      "uninterpretedProperties": [],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 377,
+      "class": "CGraphConnection",
+      "parent": 0,
+      "properties": {
+        "source": 353,
+        "destination": 350
+      },
+      "uninterpretedProperties": [],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 378,
+      "class": "CStorySceneGraphSocket",
+      "parent": 0,
+      "properties": {
+        "linkElement": 77,
+        "block": 348,
+        "name": "Out",
+        "flags": 110,
+        "placement": "LSP_Right",
+        "direction": "LSD_Output"
+      },
+      "uninterpretedProperties": [
+        {
+          "name": "color",
+          "type": "Color",
+          "bytes": 39,
+          "sha256": "1759848d318b44cc734b36d33e095a9223551cf9fd974295366dafb8d2404a2d"
+        }
+      ],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 379,
+      "class": "CStorySceneGraphSocket",
+      "parent": 0,
+      "properties": {
+        "linkElement": 83,
+        "block": 348,
+        "name": "How'd it work out?",
+        "connections": [
+          380
+        ],
+        "flags": 110,
+        "placement": "LSP_Right",
+        "direction": "LSD_Output"
+      },
+      "uninterpretedProperties": [
+        {
+          "name": "color",
+          "type": "Color",
+          "bytes": 39,
+          "sha256": "1759848d318b44cc734b36d33e095a9223551cf9fd974295366dafb8d2404a2d"
+        }
+      ],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 380,
+      "class": "CGraphConnection",
+      "parent": 0,
+      "properties": {
+        "source": 379,
+        "destination": 382
+      },
+      "uninterpretedProperties": [],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 381,
+      "class": "CStorySceneSectionBlock",
+      "parent": 332,
+      "properties": {
+        "section": 84,
+        "sockets": [
+          382,
+          383
+        ]
+      },
+      "uninterpretedProperties": [
+        {
+          "name": "position",
+          "type": "Vector",
+          "bytes": 51,
+          "sha256": "e3ff6c677b6fcf4458fdf00793b7df9ac2bfe5463236caacd8f53e10b52f5849"
+        }
+      ],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 382,
+      "class": "CStorySceneGraphSocket",
+      "parent": 0,
+      "properties": {
+        "linkElement": 84,
+        "block": 381,
+        "name": "In",
+        "connections": [
+          403
+        ],
+        "flags": 111
+      },
+      "uninterpretedProperties": [
+        {
+          "name": "color",
+          "type": "Color",
+          "bytes": 39,
+          "sha256": "1759848d318b44cc734b36d33e095a9223551cf9fd974295366dafb8d2404a2d"
+        }
+      ],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 383,
+      "class": "CStorySceneGraphSocket",
+      "parent": 0,
+      "properties": {
+        "linkElement": 84,
+        "block": 381,
+        "name": "Out",
+        "connections": [
+          384
+        ],
+        "flags": 110,
+        "placement": "LSP_Right",
+        "direction": "LSD_Output"
+      },
+      "uninterpretedProperties": [
+        {
+          "name": "color",
+          "type": "Color",
+          "bytes": 39,
+          "sha256": "1759848d318b44cc734b36d33e095a9223551cf9fd974295366dafb8d2404a2d"
+        }
+      ],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 384,
+      "class": "CGraphConnection",
+      "parent": 0,
+      "properties": {
+        "source": 383,
+        "destination": 386
+      },
+      "uninterpretedProperties": [],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 385,
+      "class": "CStorySceneSectionBlock",
+      "parent": 332,
+      "properties": {
+        "section": 128,
+        "sockets": [
+          386,
+          387,
+          388,
+          395
+        ]
+      },
+      "uninterpretedProperties": [
+        {
+          "name": "position",
+          "type": "Vector",
+          "bytes": 51,
+          "sha256": "6fe2d9c86d796ea241f207c0639a5578f8ad558ef1cc4eafbc0eb8afec78e9e8"
+        }
+      ],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 386,
+      "class": "CStorySceneGraphSocket",
+      "parent": 0,
+      "properties": {
+        "linkElement": 128,
+        "block": 385,
+        "name": "In",
+        "connections": [
+          402
+        ],
+        "flags": 111
+      },
+      "uninterpretedProperties": [
+        {
+          "name": "color",
+          "type": "Color",
+          "bytes": 39,
+          "sha256": "1759848d318b44cc734b36d33e095a9223551cf9fd974295366dafb8d2404a2d"
+        }
+      ],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 387,
+      "class": "CStorySceneGraphSocket",
+      "parent": 0,
+      "properties": {
+        "linkElement": 128,
+        "block": 385,
+        "name": "Out",
+        "flags": 110,
+        "placement": "LSP_Right",
+        "direction": "LSD_Output"
+      },
+      "uninterpretedProperties": [
+        {
+          "name": "color",
+          "type": "Color",
+          "bytes": 39,
+          "sha256": "1759848d318b44cc734b36d33e095a9223551cf9fd974295366dafb8d2404a2d"
+        }
+      ],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 388,
+      "class": "CStorySceneGraphSocket",
+      "parent": 0,
+      "properties": {
+        "linkElement": 134,
+        "block": 385,
+        "name": "So what happened to him?",
+        "connections": [
+          389
+        ],
+        "flags": 110,
+        "placement": "LSP_Right",
+        "direction": "LSD_Output"
+      },
+      "uninterpretedProperties": [
+        {
+          "name": "color",
+          "type": "Color",
+          "bytes": 39,
+          "sha256": "1759848d318b44cc734b36d33e095a9223551cf9fd974295366dafb8d2404a2d"
+        }
+      ],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 389,
+      "class": "CGraphConnection",
+      "parent": 0,
+      "properties": {
+        "source": 388,
+        "destination": 391
+      },
+      "uninterpretedProperties": [],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 390,
+      "class": "CStorySceneSectionBlock",
+      "parent": 332,
+      "properties": {
+        "section": 135,
+        "sockets": [
+          391,
+          392
+        ]
+      },
+      "uninterpretedProperties": [
+        {
+          "name": "position",
+          "type": "Vector",
+          "bytes": 51,
+          "sha256": "f3a3220a9d6db6e9059f4995edd96df720fc6b88ad8ee76efb7f91c5ebe2c7d2"
+        }
+      ],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 391,
+      "class": "CStorySceneGraphSocket",
+      "parent": 0,
+      "properties": {
+        "linkElement": 135,
+        "block": 390,
+        "name": "In",
+        "connections": [
+          394
+        ],
+        "flags": 111
+      },
+      "uninterpretedProperties": [
+        {
+          "name": "color",
+          "type": "Color",
+          "bytes": 39,
+          "sha256": "1759848d318b44cc734b36d33e095a9223551cf9fd974295366dafb8d2404a2d"
+        }
+      ],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 392,
+      "class": "CStorySceneGraphSocket",
+      "parent": 0,
+      "properties": {
+        "linkElement": 135,
+        "block": 390,
+        "name": "Out",
+        "connections": [
+          393
+        ],
+        "flags": 110,
+        "placement": "LSP_Right",
+        "direction": "LSD_Output"
+      },
+      "uninterpretedProperties": [
+        {
+          "name": "color",
+          "type": "Color",
+          "bytes": 39,
+          "sha256": "1759848d318b44cc734b36d33e095a9223551cf9fd974295366dafb8d2404a2d"
+        }
+      ],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 393,
+      "class": "CGraphConnection",
+      "parent": 0,
+      "properties": {
+        "source": 392,
+        "destination": 342
+      },
+      "uninterpretedProperties": [],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 394,
+      "class": "CGraphConnection",
+      "parent": 0,
+      "properties": {
+        "source": 391,
+        "destination": 388
+      },
+      "uninterpretedProperties": [],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 395,
+      "class": "CStorySceneGraphSocket",
+      "parent": 0,
+      "properties": {
+        "linkElement": 262,
+        "block": 385,
+        "name": "What's this about? Tell me already.",
+        "connections": [
+          396
+        ],
+        "flags": 110,
+        "placement": "LSP_Right",
+        "direction": "LSD_Output"
+      },
+      "uninterpretedProperties": [
+        {
+          "name": "color",
+          "type": "Color",
+          "bytes": 39,
+          "sha256": "1759848d318b44cc734b36d33e095a9223551cf9fd974295366dafb8d2404a2d"
+        }
+      ],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 396,
+      "class": "CGraphConnection",
+      "parent": 0,
+      "properties": {
+        "source": 395,
+        "destination": 398
+      },
+      "uninterpretedProperties": [],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 397,
+      "class": "CStorySceneSectionBlock",
+      "parent": 332,
+      "properties": {
+        "section": 248,
+        "sockets": [
+          398,
+          399
+        ]
+      },
+      "uninterpretedProperties": [
+        {
+          "name": "position",
+          "type": "Vector",
+          "bytes": 51,
+          "sha256": "aa4a2b9702e22dd7587f7bd76f6b16ca5da9f612f4044df7847529c418af08ec"
+        }
+      ],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 398,
+      "class": "CStorySceneGraphSocket",
+      "parent": 0,
+      "properties": {
+        "linkElement": 248,
+        "block": 397,
+        "name": "In",
+        "connections": [
+          401
+        ],
+        "flags": 111
+      },
+      "uninterpretedProperties": [
+        {
+          "name": "color",
+          "type": "Color",
+          "bytes": 39,
+          "sha256": "1759848d318b44cc734b36d33e095a9223551cf9fd974295366dafb8d2404a2d"
+        }
+      ],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 399,
+      "class": "CStorySceneGraphSocket",
+      "parent": 0,
+      "properties": {
+        "linkElement": 248,
+        "block": 397,
+        "name": "Out",
+        "connections": [
+          400
+        ],
+        "flags": 110,
+        "placement": "LSP_Right",
+        "direction": "LSD_Output"
+      },
+      "uninterpretedProperties": [
+        {
+          "name": "color",
+          "type": "Color",
+          "bytes": 39,
+          "sha256": "1759848d318b44cc734b36d33e095a9223551cf9fd974295366dafb8d2404a2d"
+        }
+      ],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 400,
+      "class": "CGraphConnection",
+      "parent": 0,
+      "properties": {
+        "source": 399,
+        "destination": 342
+      },
+      "uninterpretedProperties": [],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 401,
+      "class": "CGraphConnection",
+      "parent": 0,
+      "properties": {
+        "source": 398,
+        "destination": 395
+      },
+      "uninterpretedProperties": [],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 402,
+      "class": "CGraphConnection",
+      "parent": 0,
+      "properties": {
+        "source": 386,
+        "destination": 383
+      },
+      "uninterpretedProperties": [],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 403,
+      "class": "CGraphConnection",
+      "parent": 0,
+      "properties": {
+        "source": 382,
+        "destination": 379
+      },
+      "uninterpretedProperties": [],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 404,
+      "class": "CGraphConnection",
+      "parent": 0,
+      "properties": {
+        "source": 349,
+        "destination": 346
+      },
+      "uninterpretedProperties": [],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 405,
+      "class": "CGraphConnection",
+      "parent": 0,
+      "properties": {
+        "source": 345,
+        "destination": 342
+      },
+      "uninterpretedProperties": [],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 406,
+      "class": "CGraphConnection",
+      "parent": 0,
+      "properties": {
+        "source": 342,
+        "destination": 373
+      },
+      "uninterpretedProperties": [],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 407,
+      "class": "CGraphConnection",
+      "parent": 0,
+      "properties": {
+        "source": 342,
+        "destination": 399
+      },
+      "uninterpretedProperties": [],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 408,
+      "class": "CGraphConnection",
+      "parent": 0,
+      "properties": {
+        "source": 342,
+        "destination": 392
+      },
+      "uninterpretedProperties": [],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 409,
+      "class": "CGraphConnection",
+      "parent": 0,
+      "properties": {
+        "source": 341,
+        "destination": 338
+      },
+      "uninterpretedProperties": [],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 410,
+      "class": "CStorySceneGraphSocket",
+      "parent": 0,
+      "properties": {
+        "linkElement": 263,
+        "block": 336,
+        "name": "Out",
+        "flags": 110,
+        "placement": "LSP_Right",
+        "direction": "LSD_Output"
+      },
+      "uninterpretedProperties": [
+        {
+          "name": "color",
+          "type": "Color",
+          "bytes": 39,
+          "sha256": "1759848d318b44cc734b36d33e095a9223551cf9fd974295366dafb8d2404a2d"
+        }
+      ],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 411,
+      "class": "CStorySceneGraphSocket",
+      "parent": 0,
+      "properties": {
+        "linkElement": 270,
+        "block": 336,
+        "name": "Sorry about Aiden.",
+        "connections": [
+          412
+        ],
+        "flags": 110,
+        "placement": "LSP_Right",
+        "direction": "LSD_Output"
+      },
+      "uninterpretedProperties": [
+        {
+          "name": "color",
+          "type": "Color",
+          "bytes": 39,
+          "sha256": "1759848d318b44cc734b36d33e095a9223551cf9fd974295366dafb8d2404a2d"
+        }
+      ],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 412,
+      "class": "CGraphConnection",
+      "parent": 0,
+      "properties": {
+        "source": 411,
+        "destination": 414
+      },
+      "uninterpretedProperties": [],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 413,
+      "class": "CStorySceneSectionBlock",
+      "parent": 332,
+      "properties": {
+        "section": 271,
+        "sockets": [
+          414,
+          415
+        ]
+      },
+      "uninterpretedProperties": [
+        {
+          "name": "position",
+          "type": "Vector",
+          "bytes": 51,
+          "sha256": "c263d55c5466395d1ea4277726c45af4fb0830eeae266958e4babdfb60b4896d"
+        }
+      ],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 414,
+      "class": "CStorySceneGraphSocket",
+      "parent": 0,
+      "properties": {
+        "linkElement": 271,
+        "block": 413,
+        "name": "In",
+        "connections": [
+          428
+        ],
+        "flags": 111
+      },
+      "uninterpretedProperties": [
+        {
+          "name": "color",
+          "type": "Color",
+          "bytes": 39,
+          "sha256": "1759848d318b44cc734b36d33e095a9223551cf9fd974295366dafb8d2404a2d"
+        }
+      ],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 415,
+      "class": "CStorySceneGraphSocket",
+      "parent": 0,
+      "properties": {
+        "linkElement": 271,
+        "block": 413,
+        "name": "Out",
+        "connections": [
+          416
+        ],
+        "flags": 110,
+        "placement": "LSP_Right",
+        "direction": "LSD_Output"
+      },
+      "uninterpretedProperties": [
+        {
+          "name": "color",
+          "type": "Color",
+          "bytes": 39,
+          "sha256": "1759848d318b44cc734b36d33e095a9223551cf9fd974295366dafb8d2404a2d"
+        }
+      ],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 416,
+      "class": "CGraphConnection",
+      "parent": 0,
+      "properties": {
+        "source": 415,
+        "destination": 418
+      },
+      "uninterpretedProperties": [],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 417,
+      "class": "CStorySceneSectionBlock",
+      "parent": 332,
+      "properties": {
+        "section": 290,
+        "sockets": [
+          418,
+          419
+        ]
+      },
+      "uninterpretedProperties": [
+        {
+          "name": "position",
+          "type": "Vector",
+          "bytes": 51,
+          "sha256": "3b816adaad53ba56182fd4bba2dd243ea1df2c5d9f6a31cfa928860b7148dde8"
+        }
+      ],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 418,
+      "class": "CStorySceneGraphSocket",
+      "parent": 0,
+      "properties": {
+        "linkElement": 290,
+        "block": 417,
+        "name": "In",
+        "connections": [
+          424,
+          427
+        ],
+        "flags": 111
+      },
+      "uninterpretedProperties": [
+        {
+          "name": "color",
+          "type": "Color",
+          "bytes": 39,
+          "sha256": "1759848d318b44cc734b36d33e095a9223551cf9fd974295366dafb8d2404a2d"
+        }
+      ],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 419,
+      "class": "CStorySceneGraphSocket",
+      "parent": 0,
+      "properties": {
+        "linkElement": 290,
+        "block": 417,
+        "name": "Out",
+        "connections": [
+          420
+        ],
+        "flags": 110,
+        "placement": "LSP_Right",
+        "direction": "LSD_Output"
+      },
+      "uninterpretedProperties": [
+        {
+          "name": "color",
+          "type": "Color",
+          "bytes": 39,
+          "sha256": "1759848d318b44cc734b36d33e095a9223551cf9fd974295366dafb8d2404a2d"
+        }
+      ],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 420,
+      "class": "CGraphConnection",
+      "parent": 0,
+      "properties": {
+        "source": 419,
+        "destination": 422
+      },
+      "uninterpretedProperties": [],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 422,
+      "class": "CStorySceneGraphSocket",
+      "parent": 0,
+      "properties": {
+        "linkElement": 331,
+        "block": 421,
+        "name": "In",
+        "connections": [
+          423
+        ],
+        "flags": 111
+      },
+      "uninterpretedProperties": [
+        {
+          "name": "color",
+          "type": "Color",
+          "bytes": 39,
+          "sha256": "1759848d318b44cc734b36d33e095a9223551cf9fd974295366dafb8d2404a2d"
+        }
+      ],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 423,
+      "class": "CGraphConnection",
+      "parent": 0,
+      "properties": {
+        "source": 422,
+        "destination": 419
+      },
+      "uninterpretedProperties": [],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 424,
+      "class": "CGraphConnection",
+      "parent": 0,
+      "properties": {
+        "source": 418,
+        "destination": 425
+      },
+      "uninterpretedProperties": [],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 425,
+      "class": "CStorySceneGraphSocket",
+      "parent": 0,
+      "properties": {
+        "linkElement": 309,
+        "block": 333,
+        "name": "Out",
+        "connections": [
+          426
+        ],
+        "flags": 110,
+        "placement": "LSP_Right",
+        "direction": "LSD_Output"
+      },
+      "uninterpretedProperties": [
+        {
+          "name": "color",
+          "type": "Color",
+          "bytes": 39,
+          "sha256": "1759848d318b44cc734b36d33e095a9223551cf9fd974295366dafb8d2404a2d"
+        }
+      ],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 426,
+      "class": "CGraphConnection",
+      "parent": 0,
+      "properties": {
+        "source": 425,
+        "destination": 418
+      },
+      "uninterpretedProperties": [],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 427,
+      "class": "CGraphConnection",
+      "parent": 0,
+      "properties": {
+        "source": 418,
+        "destination": 415
+      },
+      "uninterpretedProperties": [],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 428,
+      "class": "CGraphConnection",
+      "parent": 0,
+      "properties": {
+        "source": 414,
+        "destination": 411
+      },
+      "uninterpretedProperties": [],
+      "uninterpretedTailBytes": 0
+    },
+    {
+      "index": 429,
+      "class": "CGraphConnection",
+      "parent": 0,
+      "properties": {
+        "source": 337,
+        "destination": 334
+      },
+      "uninterpretedProperties": [],
+      "uninterpretedTailBytes": 0
+    }
+  ],
+  "classCounts": {
+    "CStoryScene": 1,
+    "CStorySceneInput": 1,
+    "CStorySceneSection": 15,
+    "CStorySceneSectionVariant": 15,
+    "CStorySceneComment": 1,
+    "CStoryScenePauseElement": 14,
+    "CStorySceneLine": 28,
+    "CStorySceneEventInfo": 243,
+    "CStorySceneChoice": 4,
+    "CStorySceneChoiceLine": 8,
+    "CStorySceneOutput": 1,
+    "CStorySceneGraph": 1,
+    "CStorySceneSectionBlock": 15,
+    "CStorySceneGraphSocket": 40,
+    "CGraphConnection": 40,
+    "CStorySceneInputBlock": 1,
+    "CStorySceneOutputBlock": 1,
+    "CStorySceneActor": 2,
+    "CStorySceneDialogsetInstance": 1,
+    "CStorySceneDialogsetSlot": 2
+  },
+  "directedEdges": [
+    {
+      "source": 336,
+      "destination": 333,
+      "sourceSocket": 337,
+      "destinationSocket": 334,
+      "sourceName": "What now?",
+      "destinationName": "In",
+      "sourceSocketClass": "CStorySceneGraphSocket",
+      "destinationSocketClass": "CStorySceneGraphSocket",
+      "ordinaryFlowCandidate": true,
+      "outputDirectionExplicit": true,
+      "inputDirectionExplicit": false,
+      "serializedAliases": [
+        335,
+        429
+      ]
+    },
+    {
+      "source": 340,
+      "destination": 336,
+      "sourceSocket": 341,
+      "destinationSocket": 338,
+      "sourceName": "Out",
+      "destinationName": "In",
+      "sourceSocketClass": "CStorySceneGraphSocket",
+      "destinationSocketClass": "CStorySceneGraphSocket",
+      "ordinaryFlowCandidate": true,
+      "outputDirectionExplicit": true,
+      "inputDirectionExplicit": false,
+      "serializedAliases": [
+        339,
+        409
+      ]
+    },
+    {
+      "source": 344,
+      "destination": 340,
+      "sourceSocket": 345,
+      "destinationSocket": 342,
+      "sourceName": "Out",
+      "destinationName": "In",
+      "sourceSocketClass": "CStorySceneGraphSocket",
+      "destinationSocketClass": "CStorySceneGraphSocket",
+      "ordinaryFlowCandidate": true,
+      "outputDirectionExplicit": true,
+      "inputDirectionExplicit": false,
+      "serializedAliases": [
+        343,
+        405
+      ]
+    },
+    {
+      "source": 348,
+      "destination": 344,
+      "sourceSocket": 349,
+      "destinationSocket": 346,
+      "sourceName": "Get to the point.",
+      "destinationName": "In",
+      "sourceSocketClass": "CStorySceneGraphSocket",
+      "destinationSocketClass": "CStorySceneGraphSocket",
+      "ordinaryFlowCandidate": true,
+      "outputDirectionExplicit": true,
+      "inputDirectionExplicit": false,
+      "serializedAliases": [
+        347,
+        404
+      ]
+    },
+    {
+      "source": 352,
+      "destination": 348,
+      "sourceSocket": 353,
+      "destinationSocket": 350,
+      "sourceName": "Out",
+      "destinationName": "In",
+      "sourceSocketClass": "CStorySceneGraphSocket",
+      "destinationSocketClass": "CStorySceneGraphSocket",
+      "ordinaryFlowCandidate": true,
+      "outputDirectionExplicit": true,
+      "inputDirectionExplicit": false,
+      "serializedAliases": [
+        351,
+        377
+      ]
+    },
+    {
+      "source": 356,
+      "destination": 352,
+      "sourceSocket": 357,
+      "destinationSocket": 354,
+      "sourceName": "Wanna hear it all.",
+      "destinationName": "In",
+      "sourceSocketClass": "CStorySceneGraphSocket",
+      "destinationSocketClass": "CStorySceneGraphSocket",
+      "ordinaryFlowCandidate": true,
+      "outputDirectionExplicit": true,
+      "inputDirectionExplicit": false,
+      "serializedAliases": [
+        355,
+        376
+      ]
+    },
+    {
+      "source": 360,
+      "destination": 356,
+      "sourceSocket": 361,
+      "destinationSocket": 358,
+      "sourceName": "Out",
+      "destinationName": "In",
+      "sourceSocketClass": "CStorySceneGraphSocket",
+      "destinationSocketClass": "CStorySceneGraphSocket",
+      "ordinaryFlowCandidate": true,
+      "outputDirectionExplicit": true,
+      "inputDirectionExplicit": false,
+      "serializedAliases": [
+        359,
+        367
+      ]
+    },
+    {
+      "source": 364,
+      "destination": 360,
+      "sourceSocket": 365,
+      "destinationSocket": 362,
+      "sourceName": "Out",
+      "destinationName": "In",
+      "sourceSocketClass": "CStorySceneGraphSocket",
+      "destinationSocketClass": "CStorySceneGraphSocket",
+      "ordinaryFlowCandidate": true,
+      "outputDirectionExplicit": true,
+      "inputDirectionExplicit": false,
+      "serializedAliases": [
+        363,
+        366
+      ]
+    },
+    {
+      "source": 356,
+      "destination": 371,
+      "sourceSocket": 369,
+      "destinationSocket": 372,
+      "sourceName": "Keep it short.",
+      "destinationName": "In",
+      "sourceSocketClass": "CStorySceneGraphSocket",
+      "destinationSocketClass": "CStorySceneGraphSocket",
+      "ordinaryFlowCandidate": true,
+      "outputDirectionExplicit": true,
+      "inputDirectionExplicit": false,
+      "serializedAliases": [
+        370,
+        375
+      ]
+    },
+    {
+      "source": 371,
+      "destination": 340,
+      "sourceSocket": 373,
+      "destinationSocket": 342,
+      "sourceName": "Out",
+      "destinationName": "In",
+      "sourceSocketClass": "CStorySceneGraphSocket",
+      "destinationSocketClass": "CStorySceneGraphSocket",
+      "ordinaryFlowCandidate": true,
+      "outputDirectionExplicit": true,
+      "inputDirectionExplicit": false,
+      "serializedAliases": [
+        374,
+        406
+      ]
+    },
+    {
+      "source": 348,
+      "destination": 381,
+      "sourceSocket": 379,
+      "destinationSocket": 382,
+      "sourceName": "How'd it work out?",
+      "destinationName": "In",
+      "sourceSocketClass": "CStorySceneGraphSocket",
+      "destinationSocketClass": "CStorySceneGraphSocket",
+      "ordinaryFlowCandidate": true,
+      "outputDirectionExplicit": true,
+      "inputDirectionExplicit": false,
+      "serializedAliases": [
+        380,
+        403
+      ]
+    },
+    {
+      "source": 381,
+      "destination": 385,
+      "sourceSocket": 383,
+      "destinationSocket": 386,
+      "sourceName": "Out",
+      "destinationName": "In",
+      "sourceSocketClass": "CStorySceneGraphSocket",
+      "destinationSocketClass": "CStorySceneGraphSocket",
+      "ordinaryFlowCandidate": true,
+      "outputDirectionExplicit": true,
+      "inputDirectionExplicit": false,
+      "serializedAliases": [
+        384,
+        402
+      ]
+    },
+    {
+      "source": 385,
+      "destination": 390,
+      "sourceSocket": 388,
+      "destinationSocket": 391,
+      "sourceName": "So what happened to him?",
+      "destinationName": "In",
+      "sourceSocketClass": "CStorySceneGraphSocket",
+      "destinationSocketClass": "CStorySceneGraphSocket",
+      "ordinaryFlowCandidate": true,
+      "outputDirectionExplicit": true,
+      "inputDirectionExplicit": false,
+      "serializedAliases": [
+        389,
+        394
+      ]
+    },
+    {
+      "source": 390,
+      "destination": 340,
+      "sourceSocket": 392,
+      "destinationSocket": 342,
+      "sourceName": "Out",
+      "destinationName": "In",
+      "sourceSocketClass": "CStorySceneGraphSocket",
+      "destinationSocketClass": "CStorySceneGraphSocket",
+      "ordinaryFlowCandidate": true,
+      "outputDirectionExplicit": true,
+      "inputDirectionExplicit": false,
+      "serializedAliases": [
+        393,
+        408
+      ]
+    },
+    {
+      "source": 385,
+      "destination": 397,
+      "sourceSocket": 395,
+      "destinationSocket": 398,
+      "sourceName": "What's this about? Tell me already.",
+      "destinationName": "In",
+      "sourceSocketClass": "CStorySceneGraphSocket",
+      "destinationSocketClass": "CStorySceneGraphSocket",
+      "ordinaryFlowCandidate": true,
+      "outputDirectionExplicit": true,
+      "inputDirectionExplicit": false,
+      "serializedAliases": [
+        396,
+        401
+      ]
+    },
+    {
+      "source": 397,
+      "destination": 340,
+      "sourceSocket": 399,
+      "destinationSocket": 342,
+      "sourceName": "Out",
+      "destinationName": "In",
+      "sourceSocketClass": "CStorySceneGraphSocket",
+      "destinationSocketClass": "CStorySceneGraphSocket",
+      "ordinaryFlowCandidate": true,
+      "outputDirectionExplicit": true,
+      "inputDirectionExplicit": false,
+      "serializedAliases": [
+        400,
+        407
+      ]
+    },
+    {
+      "source": 336,
+      "destination": 413,
+      "sourceSocket": 411,
+      "destinationSocket": 414,
+      "sourceName": "Sorry about Aiden.",
+      "destinationName": "In",
+      "sourceSocketClass": "CStorySceneGraphSocket",
+      "destinationSocketClass": "CStorySceneGraphSocket",
+      "ordinaryFlowCandidate": true,
+      "outputDirectionExplicit": true,
+      "inputDirectionExplicit": false,
+      "serializedAliases": [
+        412,
+        428
+      ]
+    },
+    {
+      "source": 413,
+      "destination": 417,
+      "sourceSocket": 415,
+      "destinationSocket": 418,
+      "sourceName": "Out",
+      "destinationName": "In",
+      "sourceSocketClass": "CStorySceneGraphSocket",
+      "destinationSocketClass": "CStorySceneGraphSocket",
+      "ordinaryFlowCandidate": true,
+      "outputDirectionExplicit": true,
+      "inputDirectionExplicit": false,
+      "serializedAliases": [
+        416,
+        427
+      ]
+    },
+    {
+      "source": 417,
+      "destination": 421,
+      "sourceSocket": 419,
+      "destinationSocket": 422,
+      "sourceName": "Out",
+      "destinationName": "In",
+      "sourceSocketClass": "CStorySceneGraphSocket",
+      "destinationSocketClass": "CStorySceneGraphSocket",
+      "ordinaryFlowCandidate": true,
+      "outputDirectionExplicit": true,
+      "inputDirectionExplicit": false,
+      "serializedAliases": [
+        420,
+        423
+      ]
+    },
+    {
+      "source": 333,
+      "destination": 417,
+      "sourceSocket": 425,
+      "destinationSocket": 418,
+      "sourceName": "Out",
+      "destinationName": "In",
+      "sourceSocketClass": "CStorySceneGraphSocket",
+      "destinationSocketClass": "CStorySceneGraphSocket",
+      "ordinaryFlowCandidate": true,
+      "outputDirectionExplicit": true,
+      "inputDirectionExplicit": false,
+      "serializedAliases": [
+        424,
+        426
+      ]
+    }
+  ],
+  "unsupportedConnections": [],
+  "journalSetters": [],
+  "factMutations": [],
+  "conditionBlocks": [],
+  "sceneChoices": [
+    {
+      "index": 37,
+      "elementId": "Choice_43",
+      "options": [
+        {
+          "index": 38,
+          "properties": {
+            "choiceLine": 1035491,
+            "emphasisLine": true,
+            "nextLinkElement": 39
+          }
+        },
+        {
+          "index": 247,
+          "properties": {
+            "choiceLine": 1035492,
+            "emphasisLine": true,
+            "nextLinkElement": 227
+          }
+        }
+      ],
+      "consequentialDecisionVerified": false,
+      "actualOptionObserved": false
+    },
+    {
+      "index": 82,
+      "elementId": "Choice_42",
+      "options": [
+        {
+          "index": 83,
+          "properties": {
+            "choiceLine": 1035501,
+            "emphasisLine": true,
+            "nextLinkElement": 84
+          }
+        },
+        {
+          "index": 226,
+          "properties": {
+            "choiceLine": 1035502,
+            "emphasisLine": true,
+            "nextLinkElement": 211
+          }
+        }
+      ],
+      "consequentialDecisionVerified": false,
+      "actualOptionObserved": false
+    },
+    {
+      "index": 133,
+      "elementId": "Choice_41",
+      "options": [
+        {
+          "index": 134,
+          "properties": {
+            "choiceLine": 1035724,
+            "emphasisLine": true,
+            "nextLinkElement": 135
+          }
+        },
+        {
+          "index": 262,
+          "properties": {
+            "choiceLine": 1035725,
+            "emphasisLine": true,
+            "nextLinkElement": 248
+          }
+        }
+      ],
+      "consequentialDecisionVerified": false,
+      "actualOptionObserved": false
+    },
+    {
+      "index": 269,
+      "elementId": "Choice_40",
+      "options": [
+        {
+          "index": 270,
+          "properties": {
+            "choiceLine": 1036380,
+            "emphasisLine": true,
+            "nextLinkElement": 271
+          }
+        },
+        {
+          "index": 330,
+          "properties": {
+            "choiceLine": 1036381,
+            "emphasisLine": true,
+            "nextLinkElement": 309
+          }
+        }
+      ],
+      "consequentialDecisionVerified": false,
+      "actualOptionObserved": false
+    }
+  ],
+  "structuralFailurePaths": [],
+  "mandatoryPrerequisites": [],
+  "mandatoryPrerequisiteCoverage": "unknown",
+  "decisionOutcomeRules": [],
+  "automaticCutoffRules": [],
+  "semanticValidationComplete": false,
+  "nativeRuntimeVerified": false,
+  "storyStateWritten": false
+}

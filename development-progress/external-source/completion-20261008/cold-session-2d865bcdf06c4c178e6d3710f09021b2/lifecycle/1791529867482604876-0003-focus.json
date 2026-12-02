@@ -1,0 +1,30 @@
+{
+  "foreground": 1118092,
+  "id": "c86f5b06bf45438fad4edb151b828a23",
+  "focusDiagnostics": {
+    "WorkerThread": 29384,
+    "ForegroundThread": 20588,
+    "TargetThread": 29520,
+    "ForegroundPid": 20584,
+    "TargetPid": 29684,
+    "Target": 1118092,
+    "ForegroundBefore": 198084,
+    "ForegroundAfterCalls": 1118092,
+    "ForegroundAfterWait": 1118092,
+    "AttachAttempted": true,
+    "AttachReturned": true,
+    "BringReturned": true,
+    "ForegroundReturned": true,
+    "DetachAttempted": true,
+    "DetachReturned": true,
+    "AttachError": null,
+    "BringError": null,
+    "DetachError": null,
+    "WaitMs": 0.1105,
+    "Outcome": "foreground_confirmed"
+  },
+  "ok": true,
+  "elapsedMs": 17.4987,
+  "workerPid": 28520,
+  "clientElapsedMs": 417.5439509563148
+}

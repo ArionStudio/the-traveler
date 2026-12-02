@@ -1,0 +1,11 @@
+{
+    "Name":  "import-traveler-tab-focus-deferrals-20261008-b1cf15c7-2912ab4c",
+    "ProcessId":  27488,
+    "Executable":  "C:\\WitcherMod\\verification\\g0-isolated\\toolkit\\bin\\x64_RedKit\\wcc_lite.exe",
+    "Arguments":  "import -depot=local -file=C:/WitcherMod/verification/native-map-slice-v1/manual-candidates/import-traveler-tab-focus-deferrals-20261008-b1cf15c7-2912ab4c/source/panel_worldmap.swf -out=C:/WitcherMod/verification/native-map-slice-v1/manual-candidates/import-traveler-tab-focus-deferrals-20261008-b1cf15c7-2912ab4c/outputs/panel_worldmap.redswf -agreetoterms -noninteractivecrash -uncookDir C:/WitcherMod/verification/g0-isolated/depot/ -workspaceDir C:/WitcherMod/verification/native-map-slice-v1/manual-candidates/import-traveler-tab-focus-deferrals-20261008-b1cf15c7-2912ab4c/workspace/",
+    "StartedUtc":  "2026-10-08T17:07:40.5308375Z",
+    "EndedUtc":  "2026-10-08T17:07:53.3003337Z",
+    "Status":  "exited",
+    "ExitCode":  0,
+    "GameLaunchRequested":  false
+}

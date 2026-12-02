@@ -1,0 +1,297 @@
+{
+    "Job":  "launch-3f002c9a",
+    "AtUtc":  "2026-10-06T22:16:38.0107023Z",
+    "Success":  true,
+    "LaunchedPid":  28916,
+    "ProcessId":  28916,
+    "Screenshot":  "C:\\WitcherMod\\verification\\desktop-map-test-20261007\\launch-3f002c9a.png",
+    "WindowTitle":  "Welcome",
+    "Rect":  [
+                 930,
+                 296,
+                 1630,
+                 1096
+             ],
+    "Controls":  [
+                     {
+                         "Name":  "Welcome",
+                         "Type":  "ControlType.Window",
+                         "Id":  "",
+                         "X":  930,
+                         "Y":  296,
+                         "Width":  700,
+                         "Height":  800
+                     },
+                     {
+                         "Name":  "The Witcher 3 REDkit",
+                         "Type":  "ControlType.Pane",
+                         "Id":  "-30918",
+                         "X":  953,
+                         "Y":  342,
+                         "Width":  308,
+                         "Height":  38
+                     },
+                     {
+                         "Name":  "\u003cA HREF=\"https://cdprojektred.atlassian.net/\"\u003eDocumentation\u003c/A\u003e",
+                         "Type":  "ControlType.Pane",
+                         "Id":  "-30916",
+                         "X":  953,
+                         "Y":  390,
+                         "Width":  83,
+                         "Height":  15
+                     },
+                     {
+                         "Name":  "\u003cA HREF=\"https://forums.cdprojektred.com/index.php?forums/mods-the-witcher-3.69/\"\u003eCDPR Forums\u003c/A\u003e",
+                         "Type":  "ControlType.Pane",
+                         "Id":  "-30915",
+                         "X":  1046,
+                         "Y":  390,
+                         "Width":  73,
+                         "Height":  15
+                     },
+                     {
+                         "Name":  "\u003cA HREF=\"http://discord.gg/thewitcher\"\u003eDiscord\u003c/A\u003e",
+                         "Type":  "ControlType.Pane",
+                         "Id":  "-30914",
+                         "X":  1129,
+                         "Y":  390,
+                         "Width":  40,
+                         "Height":  15
+                     },
+                     {
+                         "Name":  "",
+                         "Type":  "ControlType.Pane",
+                         "Id":  "-30913",
+                         "X":  1567,
+                         "Y":  342,
+                         "Width":  40,
+                         "Height":  40
+                     },
+                     {
+                         "Name":  "m_stepPanel1",
+                         "Type":  "ControlType.Pane",
+                         "Id":  "-30912",
+                         "X":  948,
+                         "Y":  430,
+                         "Width":  332,
+                         "Height":  10
+                     },
+                     {
+                         "Name":  "m_stepPanel2",
+                         "Type":  "ControlType.Pane",
+                         "Id":  "-30911",
+                         "X":  1280,
+                         "Y":  430,
+                         "Width":  332,
+                         "Height":  10
+                     },
+                     {
+                         "Name":  "First time setup",
+                         "Type":  "ControlType.Pane",
+                         "Id":  "-30910",
+                         "X":  953,
+                         "Y":  445,
+                         "Width":  327,
+                         "Height":  16
+                     },
+                     {
+                         "Name":  "Create project",
+                         "Type":  "ControlType.Pane",
+                         "Id":  "-30909",
+                         "X":  1280,
+                         "Y":  445,
+                         "Width":  327,
+                         "Height":  16
+                     },
+                     {
+                         "Name":  "m_book",
+                         "Type":  "ControlType.Pane",
+                         "Id":  "-30908",
+                         "X":  948,
+                         "Y":  486,
+                         "Width":  664,
+                         "Height":  539
+                     },
+                     {
+                         "Name":  "WelcomePanel",
+                         "Type":  "ControlType.Pane",
+                         "Id":  "-30906",
+                         "X":  948,
+                         "Y":  486,
+                         "Width":  664,
+                         "Height":  539
+                     },
+                     {
+                         "Name":  "New project",
+                         "Type":  "ControlType.Pane",
+                         "Id":  "-30905",
+                         "X":  963,
+                         "Y":  501,
+                         "Width":  92,
+                         "Height":  20
+                     },
+                     {
+                         "Name":  "Name *",
+                         "Type":  "ControlType.Pane",
+                         "Id":  "-30904",
+                         "X":  963,
+                         "Y":  526,
+                         "Width":  41,
+                         "Height":  16
+                     },
+                     {
+                         "Name":  "MyProject1",
+                         "Type":  "ControlType.Pane",
+                         "Id":  "-30903",
+                         "X":  963,
+                         "Y":  547,
+                         "Width":  634,
+                         "Height":  23
+                     },
+                     {
+                         "Name":  "Location *",
+                         "Type":  "ControlType.Pane",
+                         "Id":  "-30902",
+                         "X":  963,
+                         "Y":  580,
+                         "Width":  55,
+                         "Height":  16
+                     },
+                     {
+                         "Name":  "m_dirPickerLocation",
+                         "Type":  "ControlType.Pane",
+                         "Id":  "-31011",
+                         "X":  963,
+                         "Y":  606,
+                         "Width":  634,
+                         "Height":  23
+                     },
+                     {
+                         "Name":  "c:\\witchermod\\project",
+                         "Type":  "ControlType.Pane",
+                         "Id":  "-30901",
+                         "X":  963,
+                         "Y":  606,
+                         "Width":  554,
+                         "Height":  23
+                     },
+                     {
+                         "Name":  "Browse",
+                         "Type":  "ControlType.Pane",
+                         "Id":  "-30900",
+                         "X":  1522,
+                         "Y":  606,
+                         "Width":  75,
+                         "Height":  23
+                     },
+                     {
+                         "Name":  "Project will be created in: \"c:\\witchermod\\project\\myproject1\\myproject1.w3edit\"",
+                         "Type":  "ControlType.Pane",
+                         "Id":  "-30899",
+                         "X":  963,
+                         "Y":  639,
+                         "Width":  434,
+                         "Height":  16
+                     },
+                     {
+                         "Name":  "Recent projects",
+                         "Type":  "ControlType.Pane",
+                         "Id":  "-30898",
+                         "X":  963,
+                         "Y":  685,
+                         "Width":  121,
+                         "Height":  20
+                     },
+                     {
+                         "Name":  "Open existing project",
+                         "Type":  "ControlType.Pane",
+                         "Id":  "-30897",
+                         "X":  963,
+                         "Y":  977,
+                         "Width":  163,
+                         "Height":  20
+                     },
+                     {
+                         "Name":  "m_filePickerOpenProject",
+                         "Type":  "ControlType.Pane",
+                         "Id":  "-31012",
+                         "X":  1517,
+                         "Y":  982,
+                         "Width":  75,
+                         "Height":  23
+                     },
+                     {
+                         "Name":  "Browse",
+                         "Type":  "ControlType.Pane",
+                         "Id":  "-30896",
+                         "X":  1517,
+                         "Y":  982,
+                         "Width":  75,
+                         "Height":  23
+                     },
+                     {
+                         "Name":  "panel",
+                         "Type":  "ControlType.Pane",
+                         "Id":  "-30894",
+                         "X":  958,
+                         "Y":  730,
+                         "Width":  644,
+                         "Height":  222
+                     },
+                     {
+                         "Name":  "panel",
+                         "Type":  "ControlType.Pane",
+                         "Id":  "-30893",
+                         "X":  963,
+                         "Y":  735,
+                         "Width":  634,
+                         "Height":  62
+                     },
+                     {
+                         "Name":  "panel",
+                         "Type":  "ControlType.Pane",
+                         "Id":  "-30889",
+                         "X":  963,
+                         "Y":  807,
+                         "Width":  634,
+                         "Height":  62
+                     },
+                     {
+                         "Name":  "* Field required",
+                         "Type":  "ControlType.Pane",
+                         "Id":  "-30907",
+                         "X":  953,
+                         "Y":  1050,
+                         "Width":  81,
+                         "Height":  16
+                     },
+                     {
+                         "Name":  "Back",
+                         "Type":  "ControlType.Pane",
+                         "Id":  "-30979",
+                         "X":  1402,
+                         "Y":  1050,
+                         "Width":  75,
+                         "Height":  23
+                     },
+                     {
+                         "Name":  "Create new project",
+                         "Type":  "ControlType.Pane",
+                         "Id":  "-30980",
+                         "X":  1487,
+                         "Y":  1050,
+                         "Width":  120,
+                         "Height":  23
+                     },
+                     {
+                         "Name":  "",
+                         "Type":  "ControlType.Pane",
+                         "Id":  "",
+                         "X":  1605,
+                         "Y":  1071,
+                         "Width":  17,
+                         "Height":  17
+                     }
+                 ],
+    "ForegroundPid":  28916
+}

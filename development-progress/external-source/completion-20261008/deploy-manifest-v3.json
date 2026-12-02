@@ -1,0 +1,37 @@
+{
+  "schemaVersion": 1,
+  "files": [
+    {
+      "source": "/mnt/data/user/agent-state/the-traveler/completion-20261008/native-ui-v3/panel_worldmap.redswf",
+      "path": "workspace/gameplay/gui_new/swf/worldmap/panel_worldmap.redswf",
+      "sourceSHA256": "13c7b80511d502bb8bf39d76184308907af95dac6114009607abf4f117d96a33",
+      "expectedBeforeSHA256": "bd39d55a27c6507f79a8c39f8a9075cbf92ab660ecca798f412ab13c3383c909",
+      "expectNew": false,
+      "utf8BOM": false
+    },
+    {
+      "source": "/home/user/projects/private/the-traveler/mod-development/native-ui-probe/source/planner_objective_endpoint_bridge.ws",
+      "path": "workspace/scripts/local/witcherplanner/planner_objective_endpoint_bridge.ws",
+      "sourceSHA256": "ebec1ed7abb64ee2cd8049d078f5186f981058d5893e14e5213f592f2b4e50cd",
+      "expectedBeforeSHA256": null,
+      "expectNew": true,
+      "utf8BOM": true
+    },
+    {
+      "source": "/home/user/projects/private/the-traveler/mod-development/verification/probes/traveler_selected_endpoint_probe.ws",
+      "path": "workspace/scripts/local/travelerprobes/traveler_selected_endpoint_probe.ws",
+      "sourceSHA256": "69cc1c990660651d8c6c670556cd9731e71c2634a5cdae80455edccc9306f71d",
+      "expectedBeforeSHA256": null,
+      "expectNew": true,
+      "utf8BOM": true
+    },
+    {
+      "source": "/home/user/projects/private/the-traveler/mod-development/native-ui-probe/source/planner_shared_preferences.ws",
+      "path": "workspace/scripts/local/witcherplanner/planner_shared_preferences.ws",
+      "sourceSHA256": "772ce056637cc8afb67557cbebbd336c19c54d8c09fb6b499e646854860a69ff",
+      "expectedBeforeSHA256": "6c6c92ea43de8b237b8be01621229514a437e947bb4c5f9db10e30730f1eec18",
+      "expectNew": false,
+      "utf8BOM": true
+    }
+  ]
+}

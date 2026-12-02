@@ -1,0 +1,32 @@
+{
+  "schemaVersion": 1,
+  "kind": "checklist_not_runner_commands",
+  "state": "pending_windows_authorization",
+  "productionDecisionMappings": 0,
+  "cases": [
+    {
+      "id": "official-compile",
+      "expect": "Compile all66 exact scripts in the isolated official compiler and inspect diagnostics; read back both imported SWFs."
+    },
+    {
+      "id": "base-regression",
+      "expect": "Repeat map/list/details/Back, onboarding, acquisition, questFocus migration, source QR and native save menu acceptance from combined64."
+    },
+    {
+      "id": "choices-closed",
+      "expect": "No fabricated production decision or option; unavailable messaging preserves planner membership and tracked quest."
+    },
+    {
+      "id": "snapshot-v4",
+      "expect": "Use bundled parser/runner for assigned and unassigned owned saves; capture12preferences and flat intent tail; compare before/after actual save and cold reload. Legacy11 remains distinguishable."
+    },
+    {
+      "id": "diagnostic",
+      "expect": "Explicit read-only traveler_decision_diagnostic token on independently sourced opposite Lodge saves, before-choice and older save reload; no injected facts or absence inference."
+    },
+    {
+      "id": "safety",
+      "expect": "Maintain original project and personal save hashes; no reserved map bindings; clean up only owned test sessions."
+    }
+  ]
+}

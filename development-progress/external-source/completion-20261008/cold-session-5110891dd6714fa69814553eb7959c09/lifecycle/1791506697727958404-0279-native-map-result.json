@@ -1,0 +1,59 @@
+{
+  "state": "visual_pending",
+  "receipt": {
+    "schema": "1",
+    "source_token": "native-map-lifecycle-v1",
+    "operation": "open",
+    "request_token": "104413",
+    "map_token": "104413",
+    "phase": "requested",
+    "reason": "",
+    "request_accepted": "true",
+    "configured": "false",
+    "ready": "false",
+    "render_verified": "false",
+    "keyboard_verified": "false"
+  },
+  "capture": {
+    "file": "/mnt/data/user/agent-state/the-traveler/completion-20261008/cold-session-5110891dd6714fa69814553eb7959c09/lifecycle/04c6cfcb05634c78a74ab2aa67aa82fa.png",
+    "captureMode": "visible-screen-region",
+    "targetPixelsVerified": false,
+    "visualStateVerified": false,
+    "visualPending": true
+  },
+  "mapToken": 104413,
+  "identity": {
+    "pid": 28176,
+    "startedUtc": "2026-10-09T00:33:39.7280122Z",
+    "hwnd": 1514520
+  },
+  "windowRect": [
+    -8,
+    -8,
+    1736,
+    3032
+  ],
+  "captureSHA256": "46013a92d2857b29cc3d67dc61f2fbfd145eaace6d91682c6fb1d325ba9524bc",
+  "nativeConfigured": false,
+  "readyVerified": false,
+  "mapRenderedVerified": false,
+  "keyboardVerified": false,
+  "smokeVerified": false,
+  "consoleProofTemplate": {
+    "id": "5e6b88ff8835418cbd8527408bb6ed94",
+    "pid": 28176,
+    "startedUtc": "2026-10-09T00:33:39.7280122Z",
+    "hwnd": 1514520,
+    "windowRect": [
+      -8,
+      -8,
+      1736,
+      3032
+    ],
+    "observedAtUtc": "2026-10-09T00:44:57.727944Z",
+    "evidencePath": "/mnt/data/user/agent-state/the-traveler/completion-20261008/cold-session-5110891dd6714fa69814553eb7959c09/lifecycle/04c6cfcb05634c78a74ab2aa67aa82fa.png",
+    "evidenceSHA256": "46013a92d2857b29cc3d67dc61f2fbfd145eaace6d91682c6fb1d325ba9524bc",
+    "consoleOpenVerified": false,
+    "consoleInputEmptyVerified": false
+  }
+}

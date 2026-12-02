@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "offlineCases": 14,
+  "WindowsOperationsPerformedByPreparer": false,
+  "actualProtectedFiveSnapshotValidated": true,
+  "actualCloneNative61AndAssetsValidated": true,
+  "nativeStageMustBeExplicit": true,
+  "successfulMatchingCompileRequired": true,
+  "cutoffUtc": "2026-10-10T21:30:00Z",
+  "sha256": {
+    "worldmap/import-candidate.py": "90c48bcbb6023f93369dcfb189fefbfe6ae1fb64b7c6e1bc7ee666e28d5a7dca",
+    "ingamemenu/import-candidate.py": "0acb520119ce1cade1fc83d08a746ceedfd4f049c3a19864b7b692e78daf6669",
+    "prepare-deployment.py": "c97aee1ef429ca4a1c10cf9dd190ad10c342d5d41376ebb590b9c46ab26a212a",
+    "observe-clone.ps1": "e848c2088607acf2dfa3b9857928b4fd93f50fa8ca6d9528aad1158219992688",
+    "test-preparation.py": "19c7767bc5910a53e9f16dfe3c49cb734c24b6fcd2e0882fdfcb6f1fc1a35bb4",
+    "baselines/prior-native61-sha256.json": "1324c7a8c22376b4564cfa0b8480389dbe875d23a12a84439bc8c3b08a77f191"
+  },
+  "observationPins": {
+    "protected-five-before.json": "f5fb82ba4572575251a81d0c5547eb563929f233b632e814b4605675512887f9",
+    "clone-before.json": "7881ba50826d22610fd9c14a01b2743062c18008c02fa2d0b4b3ff1adfae6a91"
+  }
+}

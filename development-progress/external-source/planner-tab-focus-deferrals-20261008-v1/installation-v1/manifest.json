@@ -1,0 +1,45 @@
+{
+  "schemaVersion": 1,
+  "files": [
+    {
+      "path": "workspace/scripts/local/witcherplanner/planner_native_tab.ws",
+      "source": "/mnt/data/user/agent-state/the-traveler/planner-tab-focus-deferrals-20261008-v1/installation-v1/sources/planner_native_tab.ws",
+      "sourceSHA256": "25db38252696194863fe61312f0b66191af157b9b1498a1f8640dfb7422b262d",
+      "expectedBeforeSHA256": null,
+      "expectNew": true,
+      "utf8BOM": false
+    },
+    {
+      "path": "workspace/scripts/local/witcherplanner/planner_deferred_checkpoint.ws",
+      "source": "/mnt/data/user/agent-state/the-traveler/planner-tab-focus-deferrals-20261008-v1/installation-v1/sources/planner_deferred_checkpoint.ws",
+      "sourceSHA256": "90939848ced68b16f8da349e1e228f23dc1193d4eb38d9d5084bb34b728a5912",
+      "expectedBeforeSHA256": null,
+      "expectNew": true,
+      "utf8BOM": false
+    },
+    {
+      "path": "workspace/scripts/local/witcherplanner/planner_deferral_bridge.ws",
+      "source": "/mnt/data/user/agent-state/the-traveler/planner-tab-focus-deferrals-20261008-v1/installation-v1/sources/planner_deferral_bridge.ws",
+      "sourceSHA256": "de904fe09f3b01be406749c1149c1cf4898f34d060411465f107085906dec052",
+      "expectedBeforeSHA256": null,
+      "expectNew": true,
+      "utf8BOM": false
+    },
+    {
+      "path": "workspace/gameplay/gui_new/swf/worldmap/panel_worldmap.redswf",
+      "source": "/mnt/data/user/agent-state/the-traveler/planner-tab-focus-deferrals-20261008-v1/native-import-v1/panel_worldmap.redswf",
+      "sourceSHA256": "2e7e0c265e5541d80fea66d833ac8898a817165123cc7d828b80173c76a55e96",
+      "expectedBeforeSHA256": "3af032b5d047f385a2c1d07928ca5fdd2ae351bfcaeeeca5b1aab5dc880a4c0a",
+      "expectNew": false,
+      "utf8BOM": false
+    },
+    {
+      "path": "LocalEditorStringDataBaseW3_UTF8_mod.db",
+      "source": "/mnt/data/user/agent-state/the-traveler/planner-tab-focus-deferrals-20261008-v1/LocalEditorStringDataBaseW3_UTF8_mod.db",
+      "sourceSHA256": "67ca552bc824b0d8d07853a0334010d7cc680acc91010e249000b15c83217cbd",
+      "expectedBeforeSHA256": "d64740e615be2bdc03cdbd444826c947809de457e9c88a86743f28b3a651c43d",
+      "expectNew": false,
+      "utf8BOM": false
+    }
+  ]
+}

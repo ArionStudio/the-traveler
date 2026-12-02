@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "kind": "actual-native-codec59-lexer-failure-and-private-repair",
+  "nativeFailedArchive": "/mnt/data/user/agent-state/the-traveler/native-storage-codec59-native-20261009-v1",
+  "actualNativeError": "[124]: New line in constant",
+  "failureSourceBundle": "/tmp/witcher-audit/native-storage-codec59-20261009-d0c26d5e5e504b64b192e02278e5dbd1",
+  "failedProbeRawSHA256": "52bc9bb09f2fafe01266874efb9ab7b4f79d182dbcd43d39ed23298b42ecd644",
+  "failedLineSourceHadRawControlOrUnicodeLineSeparatorBytes": false,
+  "exactCompositeLexerSubcauseVerified": false,
+  "newProbeRawSHA256": "2a390b26a9db2441b71d7ebadc26b313ad1d654eb183fc99583080723a4d1892",
+  "newProbeStagedSHA256": "0ede69c21c0ee1e3dd4c3ac5ccb531a739cbcdeb6bf1f5fd61f1ae0e6ae82c55",
+  "repair": "Short CR/LF/tab literals plus printable StrChar92/34 and BMP28450/23383; avoids composite escaped slash/quote/non-BMP literal",
+  "newBundle": "/tmp/witcher-audit/native-storage-codec59-20261009-b12bdad1fcdd4c05ba25496d4d03119c",
+  "newManifestSHA256": "744122a23864176926065d0211e972c9172888477b4d6eff59ef2d7d6a3cd60a",
+  "other58SourcesByteIdenticalToFailed59": true,
+  "focusedTests": "12 actual protected registry/codec cases +5 mutation controls",
+  "independentReview": "ui_data_review, source-only approved",
+  "newNativeCompileProven": false,
+  "nativeBoundaryRoundtripProven": false,
+  "liveFilesChanged": false
+}

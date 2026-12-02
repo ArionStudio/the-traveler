@@ -1,0 +1,40 @@
+{
+  "before": {
+    "foreground": 198060,
+    "windows": [],
+    "id": "8e1d4d61712f49558c72d989503d30ce",
+    "ok": true,
+    "elapsedMs": 126.3814,
+    "workerPid": 16848,
+    "editorProcesses": [],
+    "session": 1,
+    "clientElapsedMs": 528.1433870550245
+  },
+  "expired": {
+    "id": "2169e9a0d781404ca12382bb7e092d2e",
+    "error": "Desktop authorization expired; no further input",
+    "ok": false,
+    "elapsedMs": 49.214800000000004,
+    "workerPid": 16848,
+    "clientElapsedMs": 492.21467797178775
+  },
+  "invalid": {
+    "id": "938a1db64d0b424e94558108991a28b5",
+    "error": "notAfterUtc must be an explicit UTC timestamp",
+    "ok": false,
+    "elapsedMs": 8.848,
+    "workerPid": 16848,
+    "clientElapsedMs": 611.3924899837002
+  },
+  "after": {
+    "foreground": 198060,
+    "windows": [],
+    "id": "e7dac3c7cd214e12996b9b08a7f7bfbf",
+    "ok": true,
+    "elapsedMs": 86.4732,
+    "workerPid": 16848,
+    "editorProcesses": [],
+    "session": 1,
+    "clientElapsedMs": 892.192795057781
+  }
+}

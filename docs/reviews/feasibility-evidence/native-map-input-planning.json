@@ -1,0 +1,42 @@
+{
+  "format": "witcher-native-map-input-planning-evidence-v1",
+  "atUtc": "2026-10-06T12:58:12.912672+00:00",
+  "sources": [
+    {
+      "file": "r4data/gameplay/gui_new/actionscript/red/game/witcher3/menus/worldmap/MapMenu.as",
+      "sha256": "38e324e14746c344b3d44aa81af182a45c0ed021e0cb54ecf909b96d52bef825"
+    },
+    {
+      "file": "r4data/gameplay/gui_new/actionscript/red/game/witcher3/menus/worldmap/HubMapPinPanel.as",
+      "sha256": "da5cd4c4cc1501557fdb7b2adc56b494604281287a17c8ee7fd94ed2de113897"
+    },
+    {
+      "file": "scripts/game/gui/menus/mapMenu.ws",
+      "sha256": "5da801b6ddeee1b2f5825098fac5ca2ee6801d0da005e042da8bc6c57f48a678"
+    }
+  ],
+  "sourceBuild": "Installed REDkit 25651183",
+  "observations": [
+    "MapMenu owns separate universe, hub and interior layers; native markers, layer switches and transforms are separate responsibilities.",
+    "MapMenu.handleInput routes to visible pin and quest-tracker panels and then interprets root map actions.",
+    "In hub normal state, E/Enter/PAD_A_CROSS can emit OnTrackQuest for the selected trackable marker. In quest/objective states, confirmation can track the selected native quest/objective.",
+    "Native user-pin panel has a modal handled + stopImmediatePropagation + return pattern.",
+    "Root native input uses platform-dependent mappings, including Switch variants. Do not hardcode Xbox button labels as universal semantic actions.",
+    "HubMapPinPanel uses native W3ScrollingList, category data and a centering callback, with separate expanded/compact presentation.",
+    "Native OnTrackQuest resolves the tag, changes the tracked quest, highlights an objective, refreshes data and changes quest tracker state. This is a gameplay-side effect, not a read-only detail preview.",
+    "MapMenu.enableQuestTracker checks canBeShown before enabling the original tracker. setQuestTrackerState also changes pin-panel input and animated visibility, hub-map quest-tracker state, and fast-travel input feedback. It cannot be treated as an isolated planner-open/close operation."
+  ],
+  "proposedContract": [
+    "Exclusive active input owner: native map canvas, planner route list, selected-step details, move mode or modal text entry.",
+    "Consume both key-down/up sequences used by the active action, so confirm in planner cannot also track the native quest or close the map.",
+    "Planner highlight updates compact preview without centering; accepted Confirm focuses and opens detail, separate Follow can change native tracked quest.",
+    "Move mode validates the same prerequisite graph as mouse DnD; cancel restores unchanged order and focus.",
+    "Use existing platform/input device hint infrastructure; native root actions remain when planner does not own focus.",
+    "Keep separate large-map overview, hub/interior geometry and world/plane identity; do not attach a route to a displayed region merely because it shares XY.",
+    "Follow must resolve a valid actually available native journal entry/objective. A catalogue-only or conditional future step cannot be tracked as if already acquired.",
+    "Use compact explicit planner entry. Hidden content must not capture keys, pointer hits or focus. Planner open/close uses independently owned UI state and preserves native quest/pin/fast-travel controls; do not repurpose native quest tracker state for a cosmetic planner toggle."
+  ],
+  "nativeRuntimeTested": false,
+  "scope": "Static source review and planning only; no compilation, Windows writes or installed-mod changes.",
+  "updatedAtUtc": "2026-10-06T13:22:00.367191+00:00"
+}

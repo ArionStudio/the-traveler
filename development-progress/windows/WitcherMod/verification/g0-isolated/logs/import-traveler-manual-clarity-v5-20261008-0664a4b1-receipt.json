@@ -1,0 +1,11 @@
+{
+    "Name":  "import-traveler-manual-clarity-v5-20261008-0664a4b1",
+    "ProcessId":  21224,
+    "Executable":  "C:\\WitcherMod\\verification\\g0-isolated\\toolkit\\bin\\x64_RedKit\\wcc_lite.exe",
+    "Arguments":  "import -depot=local -file=C:/WitcherMod/verification/native-map-slice-v1/manual-candidates/import-traveler-manual-clarity-v5-20261008-0664a4b1/source/panel_worldmap.swf -out=C:/WitcherMod/verification/native-map-slice-v1/manual-candidates/import-traveler-manual-clarity-v5-20261008-0664a4b1/outputs/panel_worldmap.redswf -agreetoterms -noninteractivecrash -uncookDir C:/WitcherMod/verification/g0-isolated/depot/ -workspaceDir C:/WitcherMod/verification/native-map-slice-v1/manual-candidates/import-traveler-manual-clarity-v5-20261008-0664a4b1/workspace/",
+    "StartedUtc":  "2026-10-08T06:01:52.7170326Z",
+    "EndedUtc":  "2026-10-08T06:02:04.7900395Z",
+    "Status":  "exited",
+    "ExitCode":  0,
+    "GameLaunchRequested":  false
+}

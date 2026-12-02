@@ -1,0 +1,11 @@
+{
+  "remoteRoot": "C:/WitcherMod/verification/manual-selection-20261008-v1",
+  "sources": [
+    "mod-development/native-ui-probe/source/planner_journal_catalogue.ws",
+    "mod-development/native-ui-probe/source/planner_journal_browser_owner.ws",
+    "mod-development/native-ui-probe/source/planner_objective_details.ws",
+    "mod-development/native-ui-probe/source/planner_manual_selection.ws",
+    "mod-development/verification/probes/traveler_manual_selection_probe.ws"
+  ],
+  "script": "if(Get-Process wcc_lite -ErrorAction SilentlyContinue){throw 'Another WCC is active'}; & 'C:/WitcherMod/verification/manual-selection-20261008-v1/run-tool.ps1' -Name 'compile-manual-selection-v1' -Arguments 'compilescripts C:/WitcherMod/verification/g0-isolated/depot/scripts -patch=C:/WitcherMod/verification/manual-selection-20261008-v1/source -out=C:/WitcherMod/verification/manual-selection-20261008-v1/outputs/v1/ -agreetoterms -noninteractivecrash -uncookDir C:/WitcherMod/verification/g0-isolated/depot/ -workspaceDir C:/WitcherMod/verification/manual-selection-20261008-v1/workspace/' -TimeoutMs 60000"
+}

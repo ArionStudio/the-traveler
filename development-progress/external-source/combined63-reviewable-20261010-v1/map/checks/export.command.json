@@ -1,0 +1,11 @@
+[
+  "java",
+  "-jar",
+  "/tmp/witcher-audit/ffdec/ffdec-cli.jar",
+  "-onerror",
+  "abort",
+  "-export",
+  "script",
+  "/tmp/witcher-audit/acquisition-avm2-combined-db-20261010-v1/readback",
+  "/tmp/witcher-audit/acquisition-avm2-combined-db-20261010-v1/panel_worldmap.candidate.swf"
+]

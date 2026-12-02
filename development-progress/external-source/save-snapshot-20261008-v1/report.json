@@ -1,0 +1,132 @@
+{
+  "schemaVersion": 1,
+  "sourceHashes": {
+    "mod-development/verification/desktop-runner/save_snapshot.py": "be377e5266d1ce56ed3e74509c5abaf76313908f7a6bfe6dcc9315e1e6247f2f",
+    "mod-development/verification/desktop-runner/lifecycle.py": "084b21f57ef20cfbc1842a38d9cc82ec9ed70ed4afe0e0adfb707fcb51be4350",
+    "mod-development/verification/desktop-runner/test_save_snapshot.py": "857ebbc37bc57f21d3c1cbdaa9291fdb67b2b4c1c666d90ba905cdff35175241",
+    "mod-development/verification/desktop-runner/test_lifecycle.py": "d2f29755fdf81c5a74893c515fccbfa6106d948003ef18f75bab4ec142a4ebcc",
+    "mod-development/verification/desktop-runner/test_scenario.py": "524943e59065e0b56cd41bab690bed8b16033ba9f64e2c5a40b3d6781182ed91"
+  },
+  "tests": {
+    "saveSnapshot": 24,
+    "lifecycle": 68,
+    "scenario": 18,
+    "automationReport": "/tmp/traveler-offline-2fn5qrw8/report.json",
+    "allPassed": true,
+    "finalAllSuitesReport": "/mnt/data/user/agent-state/the-traveler/offline-final-20261008-v6/report.json",
+    "finalAllSuitesPassed": true,
+    "sourceChangedDuringFinalRun": false,
+    "finalSuiteCount": 23
+  },
+  "independentReview": "preview_context approved original prelaunch gate, then focused be377e52 progress suppression/diagnostics with24checks independently passing",
+  "scope": {
+    "defaultBeforeColdLaunch": true,
+    "includesAllRegularFilesAndSteamVdf": true,
+    "explicitResumeBackups": false,
+    "onlyMissingHashesDownloaded": true,
+    "corruptCacheBlocksLaunch": true,
+    "completeManifestBeforeLaunch": true,
+    "maxFiles": 512,
+    "maxFileBytes": 134217728,
+    "maxTotalBytes": 536870912
+  },
+  "boundaries": {
+    "windowsOperationsPerformedByThisAgent": false,
+    "nativePowerShellVerified": true,
+    "nativeColdLaunchVerified": true,
+    "sourceAtomicityVerified": false,
+    "saveIsolationClaimed": false
+  },
+  "seedCommand": "python3 mod-development/verification/desktop-runner/save_snapshot.py seed --manifest /mnt/data/user/agent-state/the-traveler/windows-resume-20261008/saves-before-protected-close19-v2/manifest.json",
+  "nativeObservedFailure": {
+    "cycle": 20,
+    "exitCode": 0,
+    "stdoutBytes": 13749,
+    "stderr": "PowerShell5 CLIXML Preparing modules for first use progress",
+    "launchWithheld": true,
+    "correction": "ProgressPreference=SilentlyContinue beforemoduleuse; nonzero/any stderr still fatal",
+    "correctionNativeVerified": true
+  },
+  "diagnostics": {
+    "stdoutRetainedCap": 65536,
+    "stderrRetainedCap": 8192,
+    "exitCodeRecorded": true,
+    "sourceAndScriptHashesRecorded": true,
+    "originalExceptionCauseRetained": true,
+    "observedBytesOnly": true
+  },
+  "nativeSuccessfulSnapshot": {
+    "cycle": 21,
+    "manifestPath": "/mnt/data/user/agent-state/the-traveler/windows-resume-20261008/cycle21/save-snapshot-before-launch.json",
+    "manifestSha256": "6f66da4595d362c0707b7caf04f65a42ebf8ef667c59f933e9cfcb42cdafd69e",
+    "complete": true,
+    "fileCount": 80,
+    "totalBytes": 34243339,
+    "reusedFiles": 78,
+    "downloadedFiles": 2,
+    "downloadedBytes": 1188248,
+    "ownedSessionReferencesManifest": true,
+    "nativeOperationsPerformedBy": "root",
+    "protectedFinishPending": false,
+    "protectedFinishVerified": true,
+    "all80FilesExactlyPreservedAfterClose": true
+  },
+  "nativeCycle21Evidence": {
+    "path": "/mnt/data/user/agent-state/the-traveler/windows-resume-20261008/cycle21/combined-native-cycle21-report.json",
+    "sha256": "33f74752a5803845925ee64431f41b7ea04da6240ea55df353abd224fa4f9b3b",
+    "bytes": 10633
+  },
+  "currentNativeSourceHashes": {
+    "mod-development/verification/desktop-runner/save_snapshot.py": "be377e5266d1ce56ed3e74509c5abaf76313908f7a6bfe6dcc9315e1e6247f2f",
+    "mod-development/verification/desktop-runner/lifecycle.py": "084b21f57ef20cfbc1842a38d9cc82ec9ed70ed4afe0e0adfb707fcb51be4350",
+    "mod-development/verification/desktop-runner/smoke.py": "09222ff09e119667836d563d3f86631bffea6bc14ba6bc676d6eca2a819262b0",
+    "mod-development/verification/desktop-runner/scenario.py": "07b9ecf3b843ecd34594fcf0e901fa930d3d458741cf4f4634063a18947b1c80",
+    "mod-development/verification/desktop-runner/native_map.py": "9fce37891c147a53dbe59e950f1375de0e7d28958246a4bc2da4af7a63db6a87",
+    "mod-development/verification/desktop-runner/console_state.py": "f8dab84c2f9a99f2fc0a4fa054bf735ad03d0934980343e6f7d361e8769f17c7",
+    "mod-development/verification/desktop-runner/traveler_test_session.ws": "d350e8d96b1cdaa6e1227142e2d864864bb376c370b7ef57a7e2db91c0ab7b44",
+    "mod-development/verification/desktop-runner/traveler_test_map_lifecycle.ws": "372c9d860835493c0987cb3cf6b0b74e4589d3488d0354d9ef966bbfcc1e4a15"
+  },
+  "finalOfflineAllSuites": {
+    "report": {
+      "path": "/mnt/data/user/agent-state/the-traveler/offline-final-20261008-v6/report.json",
+      "sha256": "4f8a1837df792004f0604f1f7ae27d3eec9613bc2d4e79260c3e9a2857519e2a",
+      "bytes": 25426
+    },
+    "suites": 23,
+    "passed": true,
+    "sourceChangedDuringRun": false
+  },
+  "finalPersonalConfigurationCleanup": {
+    "pending": false,
+    "complete": true,
+    "completedUtc": "2026-10-08T07:32:15.059681+00:00",
+    "evidence": {
+      "path": "/mnt/data/user/agent-state/the-traveler/windows-resume-20261008/final-cleanup21/receipt.json",
+      "sha256": "07c8fc811d0e136c8f825767324fcd04c7e263c55bab5bd0854fb0411564d0cd",
+      "bytes": 1989
+    },
+    "iniRestoredSha256": "feae35bf78bf9eb49199344213dd78993a9f551b5d7f26083359e3b20ff9a055",
+    "iniBackupReconciliation": {
+      "initialAttemptStoppedBeforeWrites": true,
+      "remoteBaselineSHA256": "5994c0ff489958b7c2ce7a1abcf1980051fa630314b5c546d83c4f39c3226356",
+      "chosenBackup": "desktop-runner-v1/r4LavaEditor2.before.ini",
+      "chosenSHA256": "feae35bf78bf9eb49199344213dd78993a9f551b5d7f26083359e3b20ff9a055",
+      "difference": "Remote baseline has different Asset Browser path and older debug console history. Both retain original project and same window layout. Restore local before-automation snapshot; both backups preserved."
+    },
+    "originalFilesUnchanged": true,
+    "editorAbsent": true,
+    "workerPidAbsent": true,
+    "taskState": "Ready",
+    "postPrepareSaveEvents": []
+  },
+  "independentNativeMapVisualReview": {
+    "reviewer": "ui_data_review",
+    "result": "all_four_expected_scenes_and_empty_console_inputs_observed",
+    "sourceMachineFlagsPreservedFalse": true,
+    "evidence": {
+      "path": "/mnt/data/user/agent-state/the-traveler/windows-resume-20261008/cycle21/native-map-independent-visual-review.json",
+      "sha256": "4df938fdc2696ecad084c563c8df3f7ea7a1c10894fc2a93273f4836e777a111",
+      "bytes": 5086
+    }
+  }
+}

@@ -1,0 +1,14 @@
+[
+  {
+    "mode": "opcode",
+    "rejected": true,
+    "outputAbsent": true,
+    "reason": "Instruction shape drift"
+  },
+  {
+    "mode": "metadata",
+    "rejected": true,
+    "outputAbsent": true,
+    "reason": "Body metadata drift"
+  }
+]

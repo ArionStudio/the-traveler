@@ -1,0 +1,33 @@
+{
+  "nativeWSPath": "/tmp/witcher-audit/planner-real-data/mapMenu.ws",
+  "nativeWSSHA256": "5da801b6ddeee1b2f5825098fac5ca2ee6801d0da005e042da8bc6c57f48a678",
+  "deployedFaultyASPath": "/mnt/data/user/agent-state/the-traveler/native-route-proof-20261007/map-route-ui-v2/MapMenu.as",
+  "deployedFaultyASSHA256": "6df01c38aeeb8dbc02e5c08c4924542b46f57ed0d9d4eded64b27cce77c02e01",
+  "nativeConfigOrder": [
+    {
+      "file": "MapMenu.as",
+      "symbol": "configUI",
+      "sequence": "trdInit; CALL OnConfigUI; REGISTER map.current.area.id \u2192 setCurrentArea"
+    },
+    {
+      "file": "mapMenu.ws",
+      "symbol": "OnConfigUI",
+      "sequence": "Initialize \u2192 SwitchToHubMap \u2192 SetCurrentAreaId stored binding \u2192 UpdateMapSettings InvokeSelf"
+    },
+    {
+      "file": "MapMenu.as",
+      "symbol": "SetMapSettings",
+      "sequence": "stock SetMapSettings \u2192 trpConfigureMap"
+    },
+    {
+      "file": "MapMenu.as",
+      "symbol": "setCurrentArea",
+      "sequence": "trdCancel \u2192 trpInvalidateMap \u2192 stock setCurrentAreaId"
+    }
+  ],
+  "regressionReproduced": "Actual composed configUI seam with synchronous native settings call followed by cached binding callback leaves trpConfigured=false; original request then cannot dispatch solver.",
+  "repair": "Each explicit request supplies native GetMiniMapSize/GetMiniMapTextureSize/GetShownMapName and configures owned projection before recording generation.",
+  "nativeCausalStateInstrumentationVerified": false,
+  "sourceOrderAndMockReproductionVerified": true,
+  "deliberateRegressionDetected": true
+}

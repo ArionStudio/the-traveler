@@ -1,0 +1,11 @@
+{
+    "Name":  "pack-cooked-controls",
+    "ProcessId":  26240,
+    "Executable":  "C:\\Users\\user\\Documents\\WitcherPlanner-Verification\\20261006-g0-isolated\\toolkit\\bin\\x64_RedKit\\wcc_lite.exe",
+    "Arguments":  "pack -dir=C:\\Users\\user\\Documents\\WitcherPlanner-Verification\\20261006-g0-isolated\\package-staging/ -outdir=C:\\Users\\user\\Documents\\WitcherPlanner-Verification\\20261006-g0-isolated/outputs/packed-controls/ -agreetoterms -noasserts -noninteractivecrash -uncookDir C:\\Users\\user\\Documents\\WitcherPlanner-Verification\\20261006-g0-isolated/depot/ -workspaceDir C:\\Users\\user\\Documents\\WitcherPlanner-Verification\\20261006-g0-isolated/workspace/",
+    "StartedUtc":  "2026-10-06T19:54:23.5026272Z",
+    "EndedUtc":  "2026-10-06T19:54:33.9885618Z",
+    "Status":  "exited",
+    "ExitCode":  0,
+    "GameLaunchRequested":  false
+}

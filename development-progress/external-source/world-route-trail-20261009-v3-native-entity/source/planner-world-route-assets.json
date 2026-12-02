@@ -1,0 +1,97 @@
+{
+  "schemaVersion": 1,
+  "kind": "native_visual_only_authoring_recipe",
+  "assetsAuthored": false,
+  "nativeDependencyResolutionVerified": false,
+  "appearanceVerified": false,
+  "nativeRenderPerformanceVerified": false,
+  "entityClass": "CEntity",
+  "baseClass": "CEntity",
+  "templates": [
+    {
+      "path": "gameplay/the_traveler/world_route/traveler_route_left.w2ent",
+      "textureReference": "environment/textures_tileable/decals/human/human_footprint_shoe_left_mud.xbm"
+    },
+    {
+      "path": "gameplay/the_traveler/world_route/traveler_route_right.w2ent",
+      "textureReference": "environment/textures_tileable/decals/human/human_footprint_shoe_right_mud.xbm"
+    }
+  ],
+  "componentContract": [
+    {
+      "name": "traveler_route_decal",
+      "nativeClass": "CDecalComponent",
+      "diffuseTextureRequired": true,
+      "autoHideDistanceProposalMetres": 12,
+      "footprintSizeProposalMetres": [
+        0.18,
+        0.3
+      ],
+      "nativeSurfaceDepthTest": true,
+      "initiallyVisible": false,
+      "drawableFlags": [],
+      "runtimeSetShouldSaveFalse": true
+    },
+    {
+      "name": "traveler_route_mist",
+      "nativeClass": "CParticleComponent",
+      "particleSystem": "fx/the_traveler/world_route/traveler_route_mist.w2p",
+      "initiallyVisible": false,
+      "drawableFlags": [],
+      "runtimeSetShouldSaveFalse": true
+    }
+  ],
+  "mistRecipe": {
+    "referenceOnly": "fx/environment/fog/mist_over_water/p_mist_over_water_area_small.w2p",
+    "referenceSHA256": "eeaf96b0b50b1ab314ef0e79f29e0f9d43a450b749fde7410e85e3b79fc651f9",
+    "copyOnlyVisualModulesIntoOwnedResource": true,
+    "visibleThroughWalls": false,
+    "prewarmingTime": 0,
+    "autoHideDistanceProposalMetres": 12,
+    "maxParticlesProposalPerFootprint": 6,
+    "lifetimeProposalSeconds": [
+      0.4,
+      0.7
+    ],
+    "spawnRateProposalPerSecond": 3,
+    "opacityProposalMaximum": 0.12,
+    "proposalsNeedNativePreview": true,
+    "ownedParticleSystemGenerated": true,
+    "stockMaterialUnchanged": true
+  },
+  "forbidden": [
+    "includes",
+    "W3MonsterClue",
+    "InteractiveClue",
+    "CInteractionComponent",
+    "CTriggerComponent",
+    "quest_tags",
+    "reportToScript",
+    "AI",
+    "collision",
+    "world_layers",
+    "stock_resource_edits",
+    "through_wall_rendering"
+  ],
+  "creation": {
+    "nativeAPI": "CreateEntity",
+    "persistanceMode": "PM_DontPersist",
+    "doNotAdjustPlacement": true,
+    "maximumLiveEntities": 8,
+    "maximumNewEntitiesPerUpdate": 4
+  },
+  "dataScope": "verified_local_corridor",
+  "nextContentVisitCertified": false,
+  "automaticProductActivation": false,
+  "verificationOnlyTrial": {
+    "consoleCommand": "traveler_world_trail_trial(request_token, session_token)",
+    "maximumSeconds": 30,
+    "requiresExistingProtectedBegin": true
+  },
+  "nativeParserCandidateGenerator": "mod-development/native-ui-probe/prepare-world-trail-assets.py",
+  "assetFilesGenerated": true,
+  "nativeParserVerified": false,
+  "initialDisableMechanism": "Baked empty drawableFlags omit DF_IsVisible; manager requires IsVisible=false before disabling simulation and declaring SetShouldSave(false)",
+  "scriptHandleWrapperClass": "TravelerWorldRouteFootprint extends IScriptable",
+  "initialEnabledStateVerified": false
+}

@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "argument": "-useGpuByVendorId=3",
+  "forcedeterminismIncluded": false,
+  "timeoutMs": 60000,
+  "helperPath": "C:/WitcherMod/verification/native-map-slice-v1/source/planner-bridge-v23/run-owned-tool.ps1",
+  "expectedHelperSHA256": "cf8e710daa42480ec76248a79cfc1a1d70fc83e49eef3f2f43a9b5cf39e36bac",
+  "expectedWccSHA256": "37ac28519adc8bc234653fcf973ba76935096aea50003b0f3a03af4007788f7d",
+  "operations": {
+    "worldmap": {
+      "name": "import-traveler-combined66-intel-worldmap-20261010-e9d2c565649a4d0e9ef2eb0311c0789d",
+      "scriptSHA256": "e263fa8cf639a05b0714cc8da329845315177f4a55ed0bb10eb042069ff513e4",
+      "sourceSHA256": "befd4cd3f95e0be0f61215c211e1234032f0a0ff2052f26a378a3cff6ef63d64",
+      "command": [
+        "python3",
+        "/mnt/data/user/agent-state/the-traveler/windows-resume-20261010/import66-intel/worldmap/import-candidate.py",
+        "--protected-baseline",
+        "/mnt/data/user/agent-state/the-traveler/windows-resume-20261010/import66-intel/expected-protected-before.json",
+        "--not-after",
+        "2026-10-10T21:30:00Z"
+      ]
+    },
+    "ingamemenu": {
+      "name": "import-traveler-combined66-intel-ingamemenu-20261010-f42bb5ef8ab84abfaded3d7143cc040f",
+      "scriptSHA256": "09b1b01f031da7384dfaf50b40a381257aa629e70e25455ad259a92277ac66a0",
+      "sourceSHA256": "84dced395b28fa30efbc279b1f780396dad8e592b6e4b40bd4d9428ec010b83e",
+      "command": [
+        "python3",
+        "/mnt/data/user/agent-state/the-traveler/windows-resume-20261010/import66-intel/ingamemenu/import-candidate.py",
+        "--protected-baseline",
+        "/mnt/data/user/agent-state/the-traveler/windows-resume-20261010/import66-intel/expected-protected-before.json",
+        "--not-after",
+        "2026-10-10T21:30:00Z"
+      ]
+    }
+  },
+  "expectedProtectedBeforeSource": "Original-project pins plus exact installed Map/Menu hashes from complete diagnostic66-pair-install-v1 receipt; each import rereads and compares actual remote hashes before staging.",
+  "editorMustBeClosed": true,
+  "WindowsOperationsPerformedByPreparer": false,
+  "installsResources": false,
+  "officialImportExit0StillRequired": true
+}

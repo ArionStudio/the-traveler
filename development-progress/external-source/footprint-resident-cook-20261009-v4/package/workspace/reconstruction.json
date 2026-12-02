@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "kind": "uncooked_footprints_reconstructed_from_observed_native_cache",
+  "nativeReceiptSHA256": "46125869d90484498c308a309881493ed825a930e2733efd4460e48302e36521",
+  "decodeReceiptSHA256": "6b83dd61d889a65f820400a84efceaaf2eb807766af6e9a6a936f284b3a4cc48",
+  "sources": [
+    {
+      "path": "/mnt/data/user/agent-state/the-traveler/footprint-cache-v7-payload-native-20261009-v1/inputs/human_footprint_shoe_left_mud.xbm",
+      "sha256": "076216c080207732f8cdfe3e1d62bc9f1e66eed01ab0b9665601684f08ad283f",
+      "bytes": 1354
+    },
+    {
+      "path": "/mnt/data/user/agent-state/the-traveler/footprint-cache-v7-payload-native-20261009-v1/decoded/left.bc1",
+      "sha256": "2ba04bee67d69592bca1e6626b567735d55c9fb479583c2ec2c4c06de48abb35",
+      "bytes": 43704
+    },
+    {
+      "path": "/mnt/data/user/agent-state/the-traveler/footprint-cache-v7-payload-native-20261009-v1/inputs/human_footprint_shoe_right_mud.xbm",
+      "sha256": "0d9417893a6bd63e475a108aee599d127bae5abae43505078e490bca76200e29",
+      "bytes": 1354
+    },
+    {
+      "path": "/mnt/data/user/agent-state/the-traveler/footprint-cache-v7-payload-native-20261009-v1/decoded/right.bc1",
+      "sha256": "2027de88a4278ee73372c43860ae87c1f8690903dd98fc5bdd442f60f3f33b30",
+      "bytes": 43704
+    }
+  ],
+  "resources": {
+    "environment/textures_tileable/decals/human/human_footprint_shoe_left_mud.xbm": {
+      "sha256": "4d846d77a7589147629b582733206f9603a6bb780074b6b1bbd3e0e6c7948f11",
+      "bytes": 45094,
+      "fullMipBytes": 43704,
+      "mipCount": 9,
+      "originalPropertiesAndResidentFooterPreserved": true
+    },
+    "environment/textures_tileable/decals/human/human_footprint_shoe_right_mud.xbm": {
+      "sha256": "5c89cfe1a41bb7fff192c0b6872e447d1dd0b0132019ca4458ee1f7c96ea311c",
+      "bytes": 45094,
+      "fullMipBytes": 43704,
+      "mipCount": 9,
+      "originalPropertiesAndResidentFooterPreserved": true
+    }
+  },
+  "nativeCacheAndResidentAssociationVerified": true,
+  "originalUpperMipAuthorshipVerified": false,
+  "nativeTextureParserVerified": false,
+  "nativeCookVerified": false,
+  "nativeRenderVerified": false,
+  "installedWritesPerformed": false
+}

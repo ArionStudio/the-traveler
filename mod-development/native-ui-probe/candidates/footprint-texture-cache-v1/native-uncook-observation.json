@@ -1,0 +1,34 @@
+{
+  "schemaVersion": 1,
+  "nativeLogPath": "/mnt/data/user/agent-state/the-traveler/footprint-uncook-native-20261009-v2/logs/two-footprint-uncook-stdout.txt",
+  "nativeLogBytes": 11849,
+  "nativeLogSHA256": "29cf6151d66a46539ccfe9655beb458058f8845d6ca2768e7bf568eeaee2e3bf",
+  "nativeToolExitCode": 0,
+  "outputResourceBytesPerSide": 1354,
+  "outputResourcesUnchanged": true,
+  "relevantNativeLines": [
+    {
+      "line": 152,
+      "text": "[2026.10.09 17:48:49][Warning][WCC] Failed to find texture caches in 'C:/WitcherMod/verification/footprint-uncook-trial-6d8106c018b74aab83ba25792afd6621/bundled-empty/\\'!"
+    },
+    {
+      "line": 153,
+      "text": "[2026.10.09 17:48:49][Info][WCC] Uncooking file 'C:/WitcherMod/verification/footprint-uncook-trial-6d8106c018b74aab83ba25792afd6621/unbundled/\\environment\\textures_tileable\\decals\\human\\human_footprint_shoe_left_mud.xbm'..."
+    },
+    {
+      "line": 154,
+      "text": "[2026.10.09 17:48:49][Warning][WCC] Failed to find cached texture for file 'C:/WitcherMod/verification/footprint-uncook-trial-6d8106c018b74aab83ba25792afd6621/unbundled/\\environment\\textures_tileable\\decals\\human\\human_footprint_shoe_left_mud.xbm'!"
+    },
+    {
+      "line": 155,
+      "text": "[2026.10.09 17:48:49][Info][WCC] Uncooking file 'C:/WitcherMod/verification/footprint-uncook-trial-6d8106c018b74aab83ba25792afd6621/unbundled/\\environment\\textures_tileable\\decals\\human\\human_footprint_shoe_right_mud.xbm'..."
+    },
+    {
+      "line": 156,
+      "text": "[2026.10.09 17:48:49][Warning][WCC] Failed to find cached texture for file 'C:/WitcherMod/verification/footprint-uncook-trial-6d8106c018b74aab83ba25792afd6621/unbundled/\\environment\\textures_tileable\\decals\\human\\human_footprint_shoe_right_mud.xbm'!"
+    }
+  ],
+  "fullMipRecoveryVerified": false,
+  "nativeTextureParserVerified": false,
+  "cacheReaderWindowsExecuted": false
+}

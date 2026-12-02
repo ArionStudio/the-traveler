@@ -1,0 +1,154 @@
+[2026.10.09 02:44:16][Error][Core] CreateFile failed to open 'c:\users\user\documents\witcherplanner-verification\base\mods.settings' for reading. GetLastError() returned 0x3
+[2026.10.09 02:44:16][Error][Core] CreateFile failed to open 'C:\Users\user\Documents\WitcherPlanner-Verification\mods.settings' for reading. GetLastError() returned 0x2
+[2026.10.09 02:44:16][Error][Core] CreateFile failed to open 'C:\Users\user\Documents\WitcherPlanner-Verification\\editoruser.settings' for reading. GetLastError() returned 0x2
+[2026.10.09 02:44:16][Error][Core] CreateFile failed to open 'C:\Users\user\Documents\WitcherPlanner-Verification\\editoruser.settings.bak' for reading. GetLastError() returned 0x2
+[2026.10.09 02:44:16][Error][Core] CreateFile failed to open 'C:\Users\user\Documents\WitcherPlanner-Verification\\profile.settings' for reading. GetLastError() returned 0x2
+[2026.10.09 02:44:16][Error][Core] CreateFile failed to open 'C:\Users\user\Documents\WitcherPlanner-Verification\\profile.settings.bak' for reading. GetLastError() returned 0x2
+[2026.10.09 02:44:16][Error][Engine] Connection to local sqlite string database failed.
+[2026.10.09 02:44:16][Error][Engine] Unable to open lang file(s)
+[2026.10.09 02:44:16][Error][Assertion] Assertion Failed: Fatal: fileDesc.iFileSize > 0
+Init.bnk file size == 0 !
+E:\Main.Lava\dev\src\common\engine\soundFileLoader.cpp(280)
+
+Debug Information
+================================================================
+
+Commandline: "C:\WitcherMod\verification\g0-isolated\toolkit\bin\x64_RedKit\wcc_lite.exe" cook -help -agreetoterms -noninteractivecrash -uncookDir C:/WitcherMod/verification/g0-isolated/depot/ -workspaceDir C:/WitcherMod/verification/world-route-cook-help-20261009-v1/workspace/ 
+
+Current Thread:
+
+Thread ID: 28712
+
+callstack:
+Scaleform::Render::Matrix4x4<float>::SetIdentity() + 0x2a92e7 - <Unknown File>(0)
+Scaleform::Render::Matrix4x4<float>::SetIdentity() + 0x176068a - <Unknown File>(0)
+Scaleform::Render::Matrix4x4<float>::SetIdentity() + 0x175fa7f - <Unknown File>(0)
+AK::StreamMgr::SetFileLocationResolver() + 0x7666 - <Unknown File>(0)
+AK::StreamMgr::SetFileLocationResolver() + 0x88e9 - <Unknown File>(0)
+BaseThreadInitThunk() + 0x17 - <Unknown File>(0)
+RtlUserThreadStart() + 0x2c - <Unknown File>(0)
+
+================================================================
+
+ScriptCallstack
+
+     NOT IN MAIN THREAD
+
+================================================================
+
+
+[2026.10.09 02:44:16][Error][Assertion] Assertion Failed: Fatal: handle != Red::IO::CAsyncFileHandleCache::INVALID_FILE_HANDLE
+Init.bnk file handle is invalid !
+E:\Main.Lava\dev\src\common\engine\soundFileLoader.cpp(281)
+
+Debug Information
+================================================================
+
+Commandline: "C:\WitcherMod\verification\g0-isolated\toolkit\bin\x64_RedKit\wcc_lite.exe" cook -help -agreetoterms -noninteractivecrash -uncookDir C:/WitcherMod/verification/g0-isolated/depot/ -workspaceDir C:/WitcherMod/verification/world-route-cook-help-20261009-v1/workspace/ 
+
+Current Thread:
+
+Thread ID: 28712
+
+callstack:
+Scaleform::Render::Matrix4x4<float>::SetIdentity() + 0x2a92e7 - <Unknown File>(0)
+Scaleform::Render::Matrix4x4<float>::SetIdentity() + 0x17606bc - <Unknown File>(0)
+Scaleform::Render::Matrix4x4<float>::SetIdentity() + 0x175fa7f - <Unknown File>(0)
+AK::StreamMgr::SetFileLocationResolver() + 0x7666 - <Unknown File>(0)
+AK::StreamMgr::SetFileLocationResolver() + 0x88e9 - <Unknown File>(0)
+BaseThreadInitThunk() + 0x17 - <Unknown File>(0)
+RtlUserThreadStart() + 0x2c - <Unknown File>(0)
+
+================================================================
+
+ScriptCallstack
+
+     NOT IN MAIN THREAD
+
+================================================================
+
+
+[2026.10.09 02:44:16][Error][Assertion] Assertion Failed: Fatal: fileDesc.iFileSize > 0
+Init.bnk file size == 0 !
+E:\Main.Lava\dev\src\common\engine\soundFileLoader.cpp(280)
+
+Debug Information
+================================================================
+
+Commandline: "C:\WitcherMod\verification\g0-isolated\toolkit\bin\x64_RedKit\wcc_lite.exe" cook -help -agreetoterms -noninteractivecrash -uncookDir C:/WitcherMod/verification/g0-isolated/depot/ -workspaceDir C:/WitcherMod/verification/world-route-cook-help-20261009-v1/workspace/ 
+
+Current Thread:
+
+Thread ID: 28712
+
+callstack:
+Scaleform::Render::Matrix4x4<float>::SetIdentity() + 0x2a92e7 - <Unknown File>(0)
+Scaleform::Render::Matrix4x4<float>::SetIdentity() + 0x176068a - <Unknown File>(0)
+Scaleform::Render::Matrix4x4<float>::SetIdentity() + 0x175fa7f - <Unknown File>(0)
+AK::StreamMgr::SetFileLocationResolver() + 0x7666 - <Unknown File>(0)
+AK::StreamMgr::SetFileLocationResolver() + 0x88e9 - <Unknown File>(0)
+BaseThreadInitThunk() + 0x17 - <Unknown File>(0)
+RtlUserThreadStart() + 0x2c - <Unknown File>(0)
+
+================================================================
+
+ScriptCallstack
+
+     NOT IN MAIN THREAD
+
+================================================================
+
+
+[2026.10.09 02:44:16][Error][Assertion] Assertion Failed: Fatal: handle != Red::IO::CAsyncFileHandleCache::INVALID_FILE_HANDLE
+Init.bnk file handle is invalid !
+E:\Main.Lava\dev\src\common\engine\soundFileLoader.cpp(281)
+
+Debug Information
+================================================================
+
+Commandline: "C:\WitcherMod\verification\g0-isolated\toolkit\bin\x64_RedKit\wcc_lite.exe" cook -help -agreetoterms -noninteractivecrash -uncookDir C:/WitcherMod/verification/g0-isolated/depot/ -workspaceDir C:/WitcherMod/verification/world-route-cook-help-20261009-v1/workspace/ 
+
+Current Thread:
+
+Thread ID: 28712
+
+callstack:
+Scaleform::Render::Matrix4x4<float>::SetIdentity() + 0x2a92e7 - <Unknown File>(0)
+Scaleform::Render::Matrix4x4<float>::SetIdentity() + 0x17606bc - <Unknown File>(0)
+Scaleform::Render::Matrix4x4<float>::SetIdentity() + 0x175fa7f - <Unknown File>(0)
+AK::StreamMgr::SetFileLocationResolver() + 0x7666 - <Unknown File>(0)
+AK::StreamMgr::SetFileLocationResolver() + 0x88e9 - <Unknown File>(0)
+BaseThreadInitThunk() + 0x17 - <Unknown File>(0)
+RtlUserThreadStart() + 0x2c - <Unknown File>(0)
+
+================================================================
+
+ScriptCallstack
+
+     NOT IN MAIN THREAD
+
+================================================================
+
+
+[2026.10.09 02:44:16][Error][RedIO] CAsyncFileHandleCache::FindCacheEntryByHandle_NoSync: Stale or invalid file handle '0' used
+[2026.10.09 02:44:16][Error][Wwise_Global] Cannot open file Init.bnk in path(s): 
+[2026.10.09 02:44:16][Error][Wwise_Global] Bank Load Failed Name: 1355168291
+[2026.10.09 02:44:16][Error][SoundFileLoader] Depot path soundbanks\pc\ does not exist. Aborting CSoundFileLoader::Init()
+[2026.10.09 02:44:16][Error][Net] Failed to bind on port 37000 (Error code: 10048)
+[2026.10.09 02:44:16][Error][Core] Failed to initialize service handler at port 37010
+[2026.10.09 02:44:38][Error][Core] CreateFile failed to open 'C:\WitcherMod\verification\g0-isolated\toolkit\bin\config\r4game\legacy\user.ini' for reading. GetLastError() returned 0x2
+[2026.10.09 02:44:38][Error][Core] CreateFile failed to open 'C:\WitcherMod\verification\g0-isolated\toolkit\bin\config\r4game\legacy\gameplay.ini' for reading. GetLastError() returned 0x2
+[2026.10.09 02:44:38][Error][Core] CreateFile failed to open 'C:\WitcherMod\verification\g0-isolated\toolkit\bin\config\r4game\legacy\explorations.ini' for reading. GetLastError() returned 0x2
+[2026.10.09 02:44:38][Error][Core] CreateFile failed to open 'c:\witchermod\verification\g0-isolated\toolkit\bin\config\r4game\legacy\base\lod.ini' for reading. GetLastError() returned 0x2
+[2026.10.09 02:44:38][Error][Core] CreateFile failed to open 'C:\WitcherMod\verification\g0-isolated\toolkit\bin\config\r4game\legacy\lod.ini' for reading. GetLastError() returned 0x2
+[2026.10.09 02:44:39][Error][Wwise_Global] SoundEngine is not initialized yet or Init bank has not been loaded. Function: AK::SoundEngine::AddOutput.
+[2026.10.09 02:44:39][Error][Core] CreateFile failed to open 'C:\WitcherMod\verification\g0-isolated\toolkit\bin\config\r4game\legacy\input_qwerty.ini' for reading. GetLastError() returned 0x2
+[2026.10.09 02:44:39][Error][Core] CreateFile failed to open 'C:\WitcherMod\verification\g0-isolated\toolkit\bin\config\r4game\legacy\community.ini' for reading. GetLastError() returned 0x2
+[2026.10.09 02:44:40][Error][Core] CreateFile failed to open 'c:\witchermod\verification\g0-isolated\toolkit\bin\config\r4game\legacy\base\debug.ini' for reading. GetLastError() returned 0x2
+[2026.10.09 02:44:40][Error][Core] CreateFile failed to open 'C:\WitcherMod\verification\g0-isolated\toolkit\bin\config\r4game\legacy\debug.ini' for reading. GetLastError() returned 0x2
+[2026.10.09 02:44:40][Info][WCC] Starting commandlet 'cook'
+[2026.10.09 02:44:40][Info][WCC] Options: 'C:\WitcherMod\verification\g0-isolated\toolkit\bin\x64_RedKit\wcc_lite.exe cook -help -uncookDir C:/WitcherMod/verification/g0-isolated/depot/ -workspaceDir C:/WitcherMod/verification/world-route-cook-help-20261009-v1/workspace/'
+[2026.10.09 02:44:40][Info][WCC] ---------------------------------------------------------------
+[2026.10.09 02:44:40][Error][WCC] Expecting platform name
+[2026.10.09 02:44:40][Info][WCC] ---------------------------------------------------------------
+[2026.10.09 02:44:40][Error][WCC] Wcc operation failed

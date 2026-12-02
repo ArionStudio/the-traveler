@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "identity": {
+    "pid": 30620,
+    "startedUtc": "2026-10-09T18:13:25.0918731Z",
+    "hwnd": 1445472
+  },
+  "windowRect": [
+    20,
+    40,
+    1620,
+    1040
+  ],
+  "capture": {
+    "file": "/mnt/data/user/agent-state/the-traveler/completion-20261008/cold-scanner61-f6bee616e6a348158610d3d6c8d6c08b/lifecycle/ed109fe53b3f4a3fb854f53b4b052546.png",
+    "captureMode": "visible-screen-region",
+    "targetPixelsVerified": false,
+    "visualStateVerified": false,
+    "visualPending": true
+  },
+  "captureSHA256": "851adcc4ba248a13eb66eb06043331302e3d4cc5129c3bef97d1248b04be6ed6",
+  "capturedAtUtc": "2026-10-09T18:20:54.901066Z",
+  "visualVerified": false,
+  "smokeVerified": false
+}

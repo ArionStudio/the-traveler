@@ -1,0 +1,102 @@
+{
+  "schemaVersion": 1,
+  "kind": "independent_native_map_lifecycle_visual_review",
+  "reviewedAtUtc": "2026-10-08T07:31:16.567676+00:00",
+  "reviewer": "ui_data_review",
+  "result": "all_four_expected_scenes_and_empty_console_inputs_observed",
+  "captures": [
+    {
+      "requestToken": 2110,
+      "operation": "open",
+      "nativeReceiptPhase": "requested",
+      "receiptPath": "/mnt/data/user/agent-state/the-traveler/windows-resume-20261008/cycle21/native-map-2110-result.json",
+      "receiptSHA256": "51ef2e6b20779d9f7e41edc9b46bab6dbbbe0c89f339f2ce98c6abc888d0c899",
+      "capturePath": "/mnt/data/user/agent-state/the-traveler/windows-resume-20261008/cycle21/93b6082c539c4dee9c57b0d7446e2b97.png",
+      "captureSHA256": "e60df37d544a8cd66061293fd0357ddbea37a561a8b88a284dd7be3a39047e97",
+      "pixels": [
+        2170,
+        3800
+      ],
+      "observedScene": "world_map",
+      "expectedSceneMatches": true,
+      "consoleOverlayVisible": true,
+      "consoleInputVisuallyEmpty": true,
+      "observations": [
+        "Rendered Novigrad/TretogorGate map, native map legend/location card and CommonMenu WORLD MAP selection are visible behind the console.",
+        "The console prompt has no entered command; prior command/receipt output remains in the overlay."
+      ]
+    },
+    {
+      "requestToken": 2111,
+      "operation": "status",
+      "nativeReceiptPhase": "configured",
+      "receiptPath": "/mnt/data/user/agent-state/the-traveler/windows-resume-20261008/cycle21/native-map-2111-result.json",
+      "receiptSHA256": "74c62e764f7f20734ccfbfbed2874478a220aacaa02bd5b3453e5b4661f7a152",
+      "capturePath": "/mnt/data/user/agent-state/the-traveler/windows-resume-20261008/cycle21/ae8112b9556a48879ac64bd5c96c9b54.png",
+      "captureSHA256": "3fc31d2dca8c84c5c608c41c32fab7dda2fe44b44a3f76b42a3aceccaa8f5e17",
+      "pixels": [
+        2170,
+        3800
+      ],
+      "observedScene": "world_map",
+      "expectedSceneMatches": true,
+      "consoleOverlayVisible": true,
+      "consoleInputVisuallyEmpty": true,
+      "observations": [
+        "Rendered Novigrad/TretogorGate map, native map legend/location card and CommonMenu WORLD MAP selection are visible behind the console.",
+        "The console prompt has no entered command; prior command/receipt output remains in the overlay."
+      ]
+    },
+    {
+      "requestToken": 2112,
+      "operation": "close",
+      "nativeReceiptPhase": "closing",
+      "receiptPath": "/mnt/data/user/agent-state/the-traveler/windows-resume-20261008/cycle21/native-map-2112-result.json",
+      "receiptSHA256": "942fa9b19831c5741c47f102f722f34167e8e858be91b2a4d34664cebd0a17ef",
+      "capturePath": "/mnt/data/user/agent-state/the-traveler/windows-resume-20261008/cycle21/2363f9c0f87f483097b5b5fc4f848942.png",
+      "captureSHA256": "f55f9c6e67732c66b977d311aec37970dfcf89b1aedbf6aa69d6e3d5b685cb2d",
+      "pixels": [
+        2170,
+        3800
+      ],
+      "observedScene": "gameplay",
+      "expectedSceneMatches": true,
+      "consoleOverlayVisible": true,
+      "consoleInputVisuallyEmpty": true,
+      "observations": [
+        "Geralt and the cobblestone street/world scene are visible behind the console; map canvas and CommonMenu strip are absent.",
+        "The console prompt has no entered command; prior command/receipt output remains in the overlay."
+      ]
+    },
+    {
+      "requestToken": 2113,
+      "operation": "status",
+      "nativeReceiptPhase": "closed",
+      "receiptPath": "/mnt/data/user/agent-state/the-traveler/windows-resume-20261008/cycle21/native-map-2113-result.json",
+      "receiptSHA256": "6e0628db132c01d4ed8d9ceca6fb3a71e554815c7a834387ff381849bf4ff392",
+      "capturePath": "/mnt/data/user/agent-state/the-traveler/windows-resume-20261008/cycle21/48d2e0b62f474c9f868a96774964e1d8.png",
+      "captureSHA256": "684e29d8dd6a7dcba5783b19bc18f451795ce365fd467b52b627b106955f886b",
+      "pixels": [
+        2170,
+        3800
+      ],
+      "observedScene": "gameplay",
+      "expectedSceneMatches": true,
+      "consoleOverlayVisible": true,
+      "consoleInputVisuallyEmpty": true,
+      "observations": [
+        "Geralt and the cobblestone street/world scene are visible behind the console; map canvas and CommonMenu strip are absent.",
+        "The console prompt has no entered command; prior command/receipt output remains in the overlay."
+      ]
+    }
+  ],
+  "scope": "Local review of immutable existing nativecaptures only; no Windows operations or input.",
+  "sourceMachineFlagsPreservedFalse": true,
+  "nativeReceiptFilesModified": false,
+  "limits": [
+    "Single Novigrad fixture, English labels and2170x3800captured desktop geometry.",
+    "Console output partially overlays the scene; this confirms the visible map/gameplay distinction, not every obscured pixel.",
+    "This review does not establish keyboardM acceptance, arbitrary menu readiness, player health, repeatability across fixtures, or full Planner smoke.",
+    "Historical capture review is not a fresh current-state console proof for dispatching additional commands."
+  ]
+}

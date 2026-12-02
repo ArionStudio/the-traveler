@@ -1,0 +1,8 @@
+{
+    "Name":  "import-planner-details-v10",
+    "ProcessId":  21360,
+    "StartedUtc":  "2026-10-06T23:58:26.7754311Z",
+    "Status":  "exited",
+    "ExitCode":  0,
+    "Arguments":  "import -depot=local -file=C:/WitcherMod/verification/native-map-slice-v1/source/planner-details-v10/panel_worldmap.swf -out=C:/WitcherMod/verification/native-map-slice-v1/outputs/panel_worldmap-details-v10.redswf -agreetoterms -noninteractivecrash -uncookDir C:/WitcherMod/verification/g0-isolated/depot/ -workspaceDir C:/WitcherMod/verification/native-map-slice-v1/workspace/"
+}

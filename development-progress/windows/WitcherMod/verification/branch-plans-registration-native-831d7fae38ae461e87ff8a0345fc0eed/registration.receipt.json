@@ -1,0 +1,40 @@
+{
+    "schemaVersion":  1,
+    "operationId":  "831d7fae38ae461e87ff8a0345fc0eed",
+    "runtimeOperationId":  "568ae3db125749a98cd6387147e5eaf9",
+    "runtimeRoot":  "C:/WitcherMod/verification/desktop-runner-v1/runtime/568ae3db125749a98cd6387147e5eaf9",
+    "finishedUtc":  "2026-10-09T14:52:05.0365991+00:00",
+    "complete":  true,
+    "outcomeUncertain":  false,
+    "error":  null,
+    "files":  [
+                  {
+                      "destination":  "C:/WitcherMod/verification/desktop-runner-v1/runtime/568ae3db125749a98cd6387147e5eaf9/bin/config/base/the_traveler_branch_plans.ini",
+                      "beforeAbsent":  true,
+                      "writeAttempted":  true,
+                      "written":  true,
+                      "readbackVerified":  true,
+                      "sha256":  "049ee86cba6d96a3875a1b433bb136dfb03e4d42036293241b199c7e51188453",
+                      "bytes":  2098
+                  },
+                  {
+                      "destination":  "C:/WitcherMod/verification/desktop-runner-v1/runtime/568ae3db125749a98cd6387147e5eaf9/bin/config/r4game/user_config_matrix/pc/the_traveler_branch_plans.xml",
+                      "beforeAbsent":  true,
+                      "writeAttempted":  true,
+                      "written":  true,
+                      "readbackVerified":  true,
+                      "sha256":  "cdbad9d24719bad962841396929d459f95c0982a15a1bc9c783ff7a00d529bc0",
+                      "bytes":  275
+                  }
+              ],
+    "replayAllowed":  false,
+    "writeScope":  "exact_two_new_copied_runtime_config_files",
+    "originalProjectWritten":  false,
+    "officialRuntimeWritten":  false,
+    "personalProfileWritten":  false,
+    "saveBytesWritten":  false,
+    "personalIntegrityVerified":  false,
+    "nativeGroupRegistered":  false,
+    "registryDiskDurabilityVerified":  false,
+    "requiresNewColdSpec":  true
+}

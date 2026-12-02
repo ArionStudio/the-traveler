@@ -1,0 +1,37 @@
+{
+  "executable": "/mnt/data/user/agent-state/the-traveler/windows-resume-20261010/wcc_lite.exe",
+  "executableSHA256": "37ac28519adc8bc234653fcf973ba76935096aea50003b0f3a03af4007788f7d",
+  "executableBytes": 150681040,
+  "exactArgument": "-useGpuByVendorId=3",
+  "supportedInExactWccBinary": true,
+  "meaning": "Internal Intel vendor preference3, not physical adapter ordinal or rawPCI vendor ID.",
+  "keyLiteralRVA": "0x5711ac8",
+  "rendererInitRVA": "0x2d2b8d0",
+  "decimalReaderRVA": "0x298ce20",
+  "vendorPreferenceWriteRVA": "0x2d2ba32",
+  "vendorPreferenceByteRVA": "0x9365510",
+  "intelVendorMappingRVA": "0x2d8c686",
+  "intelEnum3RVA": "0x2d8c697",
+  "dashPrefixRVA": "0x2a8da2c",
+  "equalsSeparatorRVA": "0x2a8da3f",
+  "staticByteChecks": 8,
+  "wccOverrideRuntimeVerified": false,
+  "wccSuccessfulImportVerified": false,
+  "windowsCalls": false,
+  "limits": [
+    "The selector is present in WCC renderer initialization; an import that does not initialize this renderer path may not consume it.",
+    "Editor runtime success does not establish WCC runtime selection or successful process exit.",
+    "Require a fresh isolated receipt with normal exited0, pinned source and unchanged protected files."
+  ],
+  "artifactsSHA256": {
+    "tokenizer.asm": "eb106567d079442d02c4cd7f01d1eb7056cec9f956eafad054d5f1310e392ddb",
+    "ref1.asm": "f752e157de0a31969c6e283bc6112ff1fb705d60a394ca95566527dbc8cd6c30",
+    "option.asm": "b17a5a68d137925a7081614988474835649bef631d76bde8c0c17996bce86389",
+    "ref2.asm": "2cfa0ff4fc729c20c5fcd0eee7da92ffa06ea3123af8707a93555291dcb876e3",
+    "adapter-selection.asm": "4dc5a2c9df4f065cb2c58db125c1184d92df121160a0aef4b8777cdd218b1743",
+    "ref0.asm": "522dfb5504b4be4d769a31f7f1aef47f7398a96d662746d9c2333cd352e3a904",
+    "numeric-short.asm": "efbe1b66802cc36848ac054b7868e6cbebcfa720a71398284844179cf4c26bc3",
+    "parser-constructor.asm": "5f7e91743e4813db3d6317595f110943811845125132bcc59de8553047aec084",
+    "numeric-reader.asm": "debfc4321bdb376f83c06447f30289758a34bf011a287fff8cde6e6b3bde94a1"
+  }
+}

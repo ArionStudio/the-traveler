@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "reviewedAtUtc": "2026-10-09T14:05:25.803277+00:00",
+  "decision": "approved_bounded_source_scope",
+  "scope": "source-only UI review; emitted artifact, native menu render/keyboard and persistence remain separate",
+  "pins": [
+    {
+      "path": "/home/user/projects/private/the-traveler/mod-development/native-ui-probe/candidates/branch-working-plans-v1/PlannerBranchPlans.as.inc",
+      "sha256": "3388b358d5fbcbea02ba5f512a3d2d9267ec9c37e61387023799e0426a39160d"
+    },
+    {
+      "path": "/home/user/projects/private/the-traveler/mod-development/native-ui-probe/candidates/branch-working-plans-v1/compose-branch-plans.py",
+      "sha256": "693a28ef311ed4a11c064a9762ef8c4d7b3bbb8f947113dffd10824c3cda1116"
+    },
+    {
+      "path": "/home/user/projects/private/the-traveler/mod-development/native-ui-probe/test-branch-working-plans-ui.py",
+      "sha256": "629eb4abd8b2624a824f4eb650adbcd973142a38defc08e94b70ef0ccb8f0f90"
+    }
+  ],
+  "independentChecks": {
+    "actualUI": 17,
+    "actualNativeThroughUIArchiveApplyPipeline": 1,
+    "mutants": 7,
+    "originalIndependentLateViewRegressionNowPasses": true
+  },
+  "concreteUnresolvedBlockers": [],
+  "nativeExecutionVerified": false,
+  "diskDurabilityVerified": false,
+  "WindowsActionsPerformed": false
+}

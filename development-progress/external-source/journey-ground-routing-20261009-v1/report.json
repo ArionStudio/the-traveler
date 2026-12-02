@@ -1,0 +1,353 @@
+{
+  "schemaVersion": 1,
+  "createdUtc": "2026-10-09T00:01:15.782346+00:00",
+  "scope": "invoked whole-journey cost/order planning plus exact-endpoint bounded FOOT corridor and gameplay-owned HUD handoff",
+  "sources": [
+    {
+      "path": "/home/user/projects/private/the-traveler/mod-development/native-ui-probe/source/TravelerItinerary.as",
+      "sha256": "30732328daea6fdf44a13e61b2db53134c9b6c28493421259defb94102283f24",
+      "bytes": 14156
+    },
+    {
+      "path": "/home/user/projects/private/the-traveler/mod-development/native-ui-probe/source/TravelerJourneyPlanner.as",
+      "sha256": "29be9b78fe5c96528c632ef289f5f17f994031970d68e5c25164df49e8810949",
+      "bytes": 29084
+    },
+    {
+      "path": "/home/user/projects/private/the-traveler/mod-development/native-ui-probe/source/PlannerJourney.as.inc",
+      "sha256": "b44d5739e96472bd852c63b26a39762bf41256e8df445c4de4e2d1d6802e6acc",
+      "bytes": 3378
+    },
+    {
+      "path": "/home/user/projects/private/the-traveler/mod-development/native-ui-probe/source/planner_route_policy.ws",
+      "sha256": "4e54b28127a16dcd0d0a58b444a25dec05e0b5d284eca0f65bde2b9946161a12",
+      "bytes": 8021
+    },
+    {
+      "path": "/home/user/projects/private/the-traveler/mod-development/native-ui-probe/source/planner_ground_search.ws",
+      "sha256": "c5e8802459afa9aed8015a0bf5a511b963c56955dda3845bf66a08530dfa588b",
+      "bytes": 11508
+    },
+    {
+      "path": "/home/user/projects/private/the-traveler/mod-development/native-ui-probe/source/planner_streamed_ground_search.ws",
+      "sha256": "1908014f568adebb9ed407c92c0bfecf2aec77f2ffcb7967082c104279e0d8a4",
+      "bytes": 12263
+    },
+    {
+      "path": "/home/user/projects/private/the-traveler/mod-development/native-ui-probe/source/planner_ground_route_bridge.ws",
+      "sha256": "b70b36f7aeb260072a63438231f41d33c06341d0e5cb6216603b48f4d364fc77",
+      "bytes": 14178
+    },
+    {
+      "path": "/home/user/projects/private/the-traveler/mod-development/native-ui-probe/source/planner_ground_guidance.ws",
+      "sha256": "8a33fd09da7f94aa249e5c3764570692d16dbc1d4d65b76d3d8ca21b3bf7cb83",
+      "bytes": 9189
+    },
+    {
+      "path": "/home/user/projects/private/the-traveler/mod-development/native-ui-probe/source/PlannerGroundRoute.as.inc",
+      "sha256": "68cdc8400ad104b7fb067efe4201e925d25d151da102e6ead134d956483aa31f",
+      "bytes": 8523
+    },
+    {
+      "path": "/home/user/projects/private/the-traveler/mod-development/native-ui-probe/compose-journey-planner.py",
+      "sha256": "9f5ea4e03e10f72a732785ec115920c542da68aa83504d6724b7c299f1e3b824",
+      "bytes": 2518
+    },
+    {
+      "path": "/home/user/projects/private/the-traveler/mod-development/native-ui-probe/compose-ground-route.py",
+      "sha256": "da803673a092e124728a950d9bd5532e32020f65f39e71dd2db279b9c5e4c891",
+      "bytes": 2123
+    },
+    {
+      "path": "/home/user/projects/private/the-traveler/mod-development/native-ui-probe/test-journey-planner.py",
+      "sha256": "0705ef142a718e4000acfc33b44015ed1d2abb69d21cd89f3960ad57a6880070",
+      "bytes": 19961
+    },
+    {
+      "path": "/home/user/projects/private/the-traveler/mod-development/native-ui-probe/test-journey-glue.py",
+      "sha256": "b80559bf44071a6a9bd9fcbfd07207f0671af57287559c879ca186441e5ee1d3",
+      "bytes": 7075
+    },
+    {
+      "path": "/home/user/projects/private/the-traveler/mod-development/native-ui-probe/test-ground-search.py",
+      "sha256": "b02f7313536c427a29e38bdfec08108773bdcfd3d605be7b4d50e67479a4e51e",
+      "bytes": 9705
+    },
+    {
+      "path": "/home/user/projects/private/the-traveler/mod-development/native-ui-probe/test-streamed-ground-search.py",
+      "sha256": "170f4ebf2e2a9bbb814e21f602a9804e8a1048caf70477802fbec97a0357d836",
+      "bytes": 6854
+    },
+    {
+      "path": "/home/user/projects/private/the-traveler/mod-development/native-ui-probe/test-ground-route-bridge.py",
+      "sha256": "1f9d19da09c82fa63471d26f97d726e6bdadbbb880b1a836dae4ead085e19dfe",
+      "bytes": 11271
+    },
+    {
+      "path": "/home/user/projects/private/the-traveler/mod-development/native-ui-probe/test-ground-guidance.py",
+      "sha256": "cf31c6d93e4944b15065bc3043b117d4744e03f1581f2a9fe01a9a70d46a285e",
+      "bytes": 9085
+    },
+    {
+      "path": "/home/user/projects/private/the-traveler/mod-development/native-ui-probe/test-ground-route-glue.py",
+      "sha256": "6f776be011fda866c1354781e25362743b814f9918ba24dfdb00745f4fbb7b79",
+      "bytes": 10610
+    }
+  ],
+  "productionInvocation": [
+    "rpReceive -> jpConsumeProjection -> actual TravelerJourneyPlanner (unknown native graph remains explicit)",
+    "epReceive -> grQueue -> later ENTER_FRAME -> native Begin/Step -> streamed frontier when farther than32m",
+    "native terminal endpoint reread -> CR4Game.TravelerGroundGuidanceAccept -> HUD OnTick -> fresh TravelerGroundGuidanceRead -> final pure Intent -> native HUD Flash -> actual AS minimap model"
+  ],
+  "costAndOrdering": {
+    "manualOrderAndHistoryPreserved": true,
+    "explicitMissingPrerequisiteCorrection": true,
+    "mandatoryAndEvidenceOnly": true,
+    "conditionalUnknownRejected": true,
+    "wholeJourneyApproachAndArrivalCost": true,
+    "exactOptimizationActivityBound": 8,
+    "nativeDependencyProducerAvailable": false,
+    "nativeTravelTimeGraphAvailable": false,
+    "waitingAndActivityDurationKnown": false,
+    "currentNativeOptimizationCertified": false
+  },
+  "groundBounds": {
+    "localFastPathMetres": 32,
+    "streamedForwardMetres": 2048,
+    "streamedLateralMetres": 6,
+    "streamedForwardSpacingMaxMetres": 4,
+    "streamedLateralSpacingMetres": 2,
+    "streamedNodes": 3591,
+    "heapEntries": 16384,
+    "navigationCalls": 24000,
+    "steps": 8192,
+    "navigationCallsPerStep": 4,
+    "phaseIterationsPerStep": 512,
+    "postUnpreemptibleReadBudgetMs": 25,
+    "pendingDeadlineMs": 120000,
+    "pendingStartTetherMetres": 0.5,
+    "outputPoints": 64,
+    "shortcutQueriesRequired": true,
+    "geometryScope": "verified_local_corridor",
+    "contentVisit": false,
+    "horseBoatFastTravelGeometryVerified": false
+  },
+  "gameplayLifetime": {
+    "unsaved": true,
+    "mapOwnerIndependentAfterAcceptance": true,
+    "expiryMs": 15000,
+    "corridorAdherenceMetres": 0.75,
+    "endpointParentStatusPinXYZReread": true,
+    "nativeActorAliveRequired": true,
+    "nextSegmentAndCircleRechecked": true,
+    "entireRemainingPathRecheckedEachTick": false,
+    "oldReadCannotRetireNewSerial": true,
+    "asCacheIsNativeAuthority": false
+  },
+  "offlineEvidence": {
+    "groundSearchCases": 14,
+    "groundSearchMutationControls": 5,
+    "streamedCases": 11,
+    "streamedMutationControls": 5,
+    "nativeBridgeCases": 12,
+    "nativeBridgeMutationControls": 5,
+    "asFrameCases": 11,
+    "actualNativeThroughAsPipelines": [
+      12,
+      128
+    ],
+    "asFrameMutationControls": 4,
+    "gameplayHandoffCases": 14,
+    "gameplayMutationControls": 5,
+    "logs": [
+      {
+        "path": "/mnt/data/user/agent-state/the-traveler/journey-ground-routing-20261009-v1/ground-search.log",
+        "sha256": "6ee276456488f87eeefb09b57ef4e150a70f7e64741bf23f187313b30fe3bd0d",
+        "bytes": 1271
+      },
+      {
+        "path": "/mnt/data/user/agent-state/the-traveler/journey-ground-routing-20261009-v1/streamed-ground-search.log",
+        "sha256": "b7f9533f3120289f2f15006f24ae0bc013345b62c777f39d0b28c944fc86d48f",
+        "bytes": 1183
+      },
+      {
+        "path": "/mnt/data/user/agent-state/the-traveler/journey-ground-routing-20261009-v1/ground-route-bridge.log",
+        "sha256": "b92b015c4e7014efaccc625f1c923e50dc422627e6e9ce7895513c1d0a86fb2d",
+        "bytes": 1261
+      },
+      {
+        "path": "/mnt/data/user/agent-state/the-traveler/journey-ground-routing-20261009-v1/ground-route-glue.log",
+        "sha256": "47f1b3a417ad4a3f2025468bc6e1993aa987390a1244695486d832bf8b656bc2",
+        "bytes": 1329
+      },
+      {
+        "path": "/mnt/data/user/agent-state/the-traveler/journey-ground-routing-20261009-v1/ground-guidance.log",
+        "sha256": "843f95bd5dc3afde5defa97f9bf64600fd69225df471afcd5eef5d1a360c5b5f",
+        "bytes": 1352
+      }
+    ],
+    "nativeSignatureAudits": [
+      {
+        "file": "/tmp/witcher-feasibility-current/ground-route-full-imports/scripts/engine/game.ws",
+        "symbol": "GetWorld",
+        "line": 155,
+        "sha256": "bd08072a0d58b33cde9ee67d32193491989a4a4becaaa3988868e69262137af4"
+      },
+      {
+        "file": "/tmp/witcher-feasibility-current/ground-route-full-imports/scripts/engine/node.ws",
+        "symbol": "GetWorldPosition",
+        "line": 24,
+        "sha256": "ff72fe14c92add35d54442caa71fd5ffe5823f92156e048b3b20c63fa153b659"
+      },
+      {
+        "file": "/tmp/witcher-feasibility-current/ground-route-full-imports/scripts/core/math.ws",
+        "symbol": "AbsF",
+        "line": 97,
+        "sha256": "e4c280fb193cc1e8c3f25f332b611d55c33bbec39535661cdc607accaf63920b"
+      },
+      {
+        "file": "/tmp/witcher-feasibility-current/ground-route-full-imports/scripts/engine/world.ws",
+        "symbol": "NavigationComputeZ",
+        "line": 74,
+        "sha256": "543a33b221ede62447c90d2db2a6e818dc56f7b83d3b3c77fd1d2340f9fc133c"
+      },
+      {
+        "file": "/tmp/witcher-feasibility-current/ground-route-full-imports/scripts/engine/world.ws",
+        "symbol": "NavigationCircleTest",
+        "line": 47,
+        "sha256": "543a33b221ede62447c90d2db2a6e818dc56f7b83d3b3c77fd1d2340f9fc133c"
+      },
+      {
+        "file": "/tmp/witcher-feasibility-current/ground-route-full-imports/scripts/engine/world.ws",
+        "symbol": "NavigationLineTest",
+        "line": 43,
+        "sha256": "543a33b221ede62447c90d2db2a6e818dc56f7b83d3b3c77fd1d2340f9fc133c"
+      },
+      {
+        "file": "/tmp/witcher-feasibility-current/ground-route-full-imports/scripts/engine/game.ws",
+        "symbol": "GetLocalTimeAsMilliseconds",
+        "line": 79,
+        "sha256": "bd08072a0d58b33cde9ee67d32193491989a4a4becaaa3988868e69262137af4"
+      },
+      {
+        "file": "/tmp/witcher-feasibility-current/ground-route-full-imports/scripts/core/math.ws",
+        "symbol": "VecDistance2D",
+        "line": 368,
+        "sha256": "e4c280fb193cc1e8c3f25f332b611d55c33bbec39535661cdc607accaf63920b"
+      },
+      {
+        "file": "/tmp/witcher-feasibility-current/ground-route-full-imports/scripts/core/math.ws",
+        "symbol": "VecDistance",
+        "line": 362,
+        "sha256": "e4c280fb193cc1e8c3f25f332b611d55c33bbec39535661cdc607accaf63920b"
+      },
+      {
+        "file": "/tmp/witcher-feasibility-current/ground-route-full-imports/scripts/game/actor.ws",
+        "line": 929,
+        "symbol": "CActor.IsAlive",
+        "definition": "public final function IsAlive() : bool { return GetAliveFlag(); }",
+        "sha256": "96e7434ba8cf6ddf7426ff2cb83186be4739a1bf49dc34169d82b337faa26d3d"
+      },
+      {
+        "file": "/tmp/witcher-feasibility-current/ground-route-full-imports/scripts/core/array.ws",
+        "line": 424,
+        "symbol": "native array Erase usage",
+        "definition": "arr.Erase(i);",
+        "sha256": "cbfb2a77f6deeaec12b10ec014d6039437cca8829f3e09f94ca67fa8e965aeca"
+      }
+    ]
+  },
+  "privateAvm2Build": {
+    "artifact": {
+      "path": "/tmp/witcher-audit/journey-planner-v1/ground-v4.candidate.swf",
+      "sha256": "f34dcd871f983ff0eab4cea753d4eb12a217a051de33a189e1b1b7a670c6c31b",
+      "bytes": 5212826
+    },
+    "composedMapSource": {
+      "path": "/tmp/witcher-audit/journey-planner-v1/ground-v4/MapMenu.as",
+      "sha256": "e4765b3c9ba9ee5195673458065bcb87e0a1f93c0085c42f4f62ad2fb528c737",
+      "bytes": 286641
+    },
+    "actualMapCompileExitCode": 0,
+    "gate": {
+      "schemaVersion": 1,
+      "valid": true,
+      "methodsChecked": 146,
+      "instructionsChecked": 15789,
+      "reachableInstructions": 15788,
+      "exceptionMethods": 0,
+      "exceptionHandlersSupported": true,
+      "exceptionEdgesConservative": true,
+      "typeVerification": false,
+      "nativeRuntimeVerified": false,
+      "failureCount": 0,
+      "failures": [],
+      "artifact": "/tmp/witcher-audit/journey-planner-v1/ground-v4.candidate.swf",
+      "artifactSHA256": "f34dcd871f983ff0eab4cea753d4eb12a217a051de33a189e1b1b7a670c6c31b",
+      "validatorSourceSHA256": "5a6907979f5ad256c389ff8e57acfa02a49b7d4fa6a6bfc87992f9cd7ec91915",
+      "ffdecJarSHA256": "2e368522ea8ae2b5644851a5dad3ead4053d978b247af3d4a3b1ae152817592d",
+      "ownedClasses": [
+        "TravelerJournalBrowser",
+        "TravelerManualSelection",
+        "TravelerRouteEligibility",
+        "TravelerRouteCandidateAdapter",
+        "TravelerItinerary",
+        "TravelerJourneyPlanner"
+      ],
+      "ownedMapPrefixes": [
+        "gr",
+        "ep",
+        "rp",
+        "jp"
+      ]
+    },
+    "baselineMapSource": {
+      "path": "/tmp/witcher-audit/planner-controller-focus-geometry-v1/source/ui/MapMenu.as",
+      "sha256": "6f9091923d19a9cfbd7d9c20b66bcc4fe6299d96cda8ad0926d454f661cf66aa",
+      "bytes": 274597
+    },
+    "finalProductCompositionStillRequired": true,
+    "nativeImportVerified": false,
+    "runtimeVerified": false
+  },
+  "nativeCompilerLearning": {
+    "previousCombinedCompileFailed": true,
+    "knownGroundFailure": "WCC treats addMethod events as implicit bool despite explicit :void; bare event returns rejected as void-to-Bool. Current Begin/Step exits returnfalse; void functions retain bare returns. Raw-source regression checks this before lowering.",
+    "failedBuildLog": "/tmp/witcher-audit/completion-integration-20261009-87c66e95344848af9fb4de74eae3dd6e/compile-completion-v1-stdout.txt",
+    "currentStreamedWccVerified": true,
+    "officialCompile": {
+      "path": "/mnt/data/user/agent-state/the-traveler/completion-native-compile-20261009-v1/report.json",
+      "sha256": "9fb436b0a8ae1e273d04deeddb19d65a8db4a9ca199ee9553d60f6ced5dd11a3",
+      "sourceCount": 37,
+      "exitCode": 0,
+      "compilerErrorLines": 0,
+      "scriptErrorLines": 0,
+      "assertionLines": 291,
+      "allErrorTaggedLines": 315,
+      "warningLines": 362,
+      "runtimeVerified": false,
+      "installed": false
+    }
+  },
+  "peerHudAdapter": {
+    "source": {
+      "path": "/home/user/projects/private/the-traveler/mod-development/native-ui-probe/source/planner_minimap_guidance.ws",
+      "sha256": "fd00234aa4547b59db9c11682af30bc5bd910da886d08bf40f8164544d99ec21",
+      "bytes": 11864
+    },
+    "ownedBy": "ui_data_review",
+    "evidence": "peer reports actual8source pipeline cases+3mutants including128m; own reciprocal review reran prior7 pipeline before eighth addition",
+    "runtimeVerified": false
+  },
+  "remainingNativeAcceptance": [
+    "Official WCC exact current sources passed37-filecombined build; later background recompute variants need another isolated native gate",
+    "Final MapMenu composition against actual current UI baseline, FFDec structural gate, official SWF resource import",
+    "Native exact-endpoint search cost/streamed nav loaded-area behaviour and geometry visibility",
+    "Current player movement, expiry, obstruction, Mapclose and load invalidation behaviour",
+    "Full itinerary traversal/transport data, mandatory prerequisites, activity/wait times remain unknown until a grounded producer exists"
+  ],
+  "windowsOperationsPerformedByThisAgent": false,
+  "deployedByThisAgent": false,
+  "globalRouteVerified": false,
+  "fullAcceptedScopeComplete": false
+}

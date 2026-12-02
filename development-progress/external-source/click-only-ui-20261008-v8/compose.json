@@ -1,0 +1,20 @@
+{
+  "baselineSHA256": "e5139f537c0cffc0fdaa1ff06d3fabc45f81ac0ecd956472ac6f0d3f7b026318",
+  "changedMethods": [
+    "ndDrawControls",
+    "ndDrawDetails",
+    "ndEnsureControls",
+    "ndHandleInput",
+    "ndRefreshHints",
+    "ndReset",
+    "rsDraw",
+    "rsEnsureControls",
+    "rsHandleInput",
+    "wmDraw",
+    "wmRefreshHints"
+  ],
+  "allWpMethodsUnchanged": true,
+  "nativeRouteMethodsUnchanged": true,
+  "nativeInputReservationPreserved": true,
+  "settingsHooksPreserved": true
+}

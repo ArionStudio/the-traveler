@@ -1,0 +1,18 @@
+{
+  "baselineSHA256": "8130c8f0877ad2e9028a1a0a391feafd9615d76254a036492c620a6769afaf6e",
+  "candidateSHA256": "48acb15eb06dc2e4d81cc42d88767abb38c00a34a276931e91d0abcd6be64b84",
+  "changedMethods": [
+    "wpClose",
+    "configUI",
+    "closeMenu"
+  ],
+  "addedMethods": [
+    "ptInit",
+    "ptReceive",
+    "ptFrame",
+    "ptPaneClosed",
+    "ptDispose"
+  ],
+  "nativeInputAndFormatterUnchanged": true,
+  "nativeRuntime": false
+}

@@ -1,0 +1,127 @@
+{
+  "kind": "native-browser-v4-cycle09-independent-review",
+  "recordedAtUtc": "2026-10-08T02:30:42.512983+00:00",
+  "status": "scope_copy_and_local_route_visible_normal_cleanup_confirmed_full_acceptance_pending",
+  "fullyAccepted": false,
+  "nativeScenarioFinished": true,
+  "cycleDirectory": "/mnt/data/user/agent-state/the-traveler/windows-resume-20261008/cycle-09",
+  "independentlyReviewed": {
+    "scopeCopy": {
+      "screenshot": "/mnt/data/user/agent-state/the-traveler/windows-resume-20261008/cycle-09/61c8a4a86c644545895ebbaa07aea831.png",
+      "nativeEnglishVisibleText": "Only revealed quest information is shown.",
+      "runtimeVerified": true,
+      "allLanguageRuntimeVerified": false
+    },
+    "localRoute": {
+      "screenshot": "/mnt/data/user/agent-state/the-traveler/windows-resume-20261008/cycle-09/bb82ab1bd4bd41f78ad48a26316a4faf.png",
+      "nativeLog": "/mnt/data/user/agent-state/the-traveler/windows-resume-20261008/cycle-09/browser-route-native.log",
+      "goldStrokeAndEndpointsVisible": true,
+      "token": 1,
+      "generation": 2,
+      "pointCount": 8,
+      "lengthMeters": 14.024821,
+      "nativeCalls": 122,
+      "localMilliseconds": 2,
+      "groundVerified": false,
+      "floorIdentityVerified": false,
+      "fullWorldRoutingVerified": false,
+      "panZoomRetested": false
+    },
+    "reconciledMapReopen": {
+      "screenshot": "/mnt/data/user/agent-state/the-traveler/windows-resume-20261008/cycle-09/c9306220a6264721af4f93531fd61460.png",
+      "nativeMapVisible": true,
+      "rootReportedKeyHoldMilliseconds": 60,
+      "oneShotTimingGuarantee": false
+    }
+  },
+  "automatedAcceptance": {
+    "fullSequenceAccepted": false,
+    "rootReviewedSuccessfulSteps": [
+      "planner_list",
+      "planner_details",
+      "planner_return",
+      "planner_close",
+      "map_close"
+    ],
+    "persistedNextIndex": 6,
+    "mapOpenPersistedNativeInitializationIsInsufficient": true,
+    "failedMapOpenEvidence": "/mnt/data/user/agent-state/the-traveler/windows-resume-20261008/cycle-09/acceptance-05-map_open.log",
+    "observation": "Earlier map-open input initialized the map and then closed it in the same native log interval. Persisted visual_pending/nativeMapInitialized does not constitute acceptance. Root reconciled with a fresh single 60ms input and reviewed the map screenshot separately; no replay of an unknown reserved acceptance step is claimed."
+  },
+  "cleanup": {
+    "nativeEndRequest": 904,
+    "ownedPauseReleased": true,
+    "ownedSaveLockReleased": true,
+    "nativeSavesLockedAtEnd": true,
+    "editorClosedNormally": true,
+    "baselineCount": 71,
+    "saveDifferences": [],
+    "extraSaveFiles": [],
+    "note": "End receipt confirms the owned pause/save-lock was released, while saves_locked=true still reflects other native locks at that instant; normal editor exit and save comparison followed."
+  },
+  "workerCompilation": {
+    "csharpCompiled": true,
+    "parseErrors": 0,
+    "sourceSHA256": "1d92ebedf6cfe1009e1bde2793ba7722868fbcc27d816afc3419d8d3b3f4b0ce",
+    "inputSent": false,
+    "evidence": "/mnt/data/user/agent-state/the-traveler/windows-resume-20261008/worker-input-native-compile.json",
+    "realWheelDragKeySequenceDeliveryVerified": false
+  },
+  "proof": [
+    {
+      "path": "/mnt/data/user/agent-state/the-traveler/windows-resume-20261008/cycle-09/61c8a4a86c644545895ebbaa07aea831.png",
+      "sha256": "a766b0f764917468ccb9a53f6f3f9ca1a2183def9ff5bde9488ca10d2d84f3d3"
+    },
+    {
+      "path": "/mnt/data/user/agent-state/the-traveler/windows-resume-20261008/cycle-09/bb82ab1bd4bd41f78ad48a26316a4faf.png",
+      "sha256": "8ef3ad89194e3045282971722639d8f297ec0dc8b13c9fe9b828f7f29814d6f5"
+    },
+    {
+      "path": "/mnt/data/user/agent-state/the-traveler/windows-resume-20261008/cycle-09/c9306220a6264721af4f93531fd61460.png",
+      "sha256": "d212d6d49c0bb494e6df6a7366703e3a1d1a6e9d8be8e7e0dc32396ff9869bed"
+    },
+    {
+      "path": "/mnt/data/user/agent-state/the-traveler/windows-resume-20261008/cycle-09/browser-route-native.log",
+      "sha256": "924c2a13ac72f6ff93cbf60b6a05cd3a4fc5c3b95c0d961fe8d77cc32fe00841"
+    },
+    {
+      "path": "/mnt/data/user/agent-state/the-traveler/windows-resume-20261008/cycle-09/browser-reopen60-native.log",
+      "sha256": "ee0af8776d164fbeecb61372115bf00fdc91732ad43da2ae4345b64a82332d41"
+    },
+    {
+      "path": "/mnt/data/user/agent-state/the-traveler/windows-resume-20261008/cycle-09/console-receipts.log",
+      "sha256": "f762276dc2f6ec6cf024e5b54e5c0cfb7a0e4988987b71fdc6e549acc3225ca6"
+    },
+    {
+      "path": "/mnt/data/user/agent-state/the-traveler/windows-resume-20261008/cycle-09/acceptance-state.json",
+      "sha256": "ab61bef67f3bd35145e28db86e9731781bf75c2f69a4fb4f9c54e6c5511c22f7"
+    },
+    {
+      "path": "/mnt/data/user/agent-state/the-traveler/windows-resume-20261008/cycle-09/acceptance-05-map_open.log",
+      "sha256": "af5ba8906931231653890258d7712a03936a596a04cee3b65bfdd64767ffe2f3"
+    },
+    {
+      "path": "/mnt/data/user/agent-state/the-traveler/windows-resume-20261008/cycle-09/session.json",
+      "sha256": "aef87c35065613ff605cc60e56460a9ccb53fa06d08ecdb41dd7159f00c4faca"
+    },
+    {
+      "path": "/mnt/data/user/agent-state/the-traveler/windows-resume-20261008/cycle-09/1791426134036916383-0046-close-complete.json",
+      "sha256": "536f230c8a3a94ad6dba05fbf56af80b55fb86b8ea94e03f3e0a3f4e3950c5ba"
+    },
+    {
+      "path": "/mnt/data/user/agent-state/the-traveler/windows-resume-20261008/after-cycle09-saves.json",
+      "sha256": "07a0b82297b21789914c37039205349e51ce27baa86b7864ecb7fe1bd285dad5"
+    },
+    {
+      "path": "/mnt/data/user/agent-state/the-traveler/windows-resume-20261008/worker-input-native-compile.json",
+      "sha256": "532d3e9f05b1ce0801aa76505677f313baba32362ffb6fdfdfb2f5e80e3e1489"
+    }
+  ],
+  "limits": [
+    "One English fixture only; other saves, all-game scale and all-language rendering are unverified.",
+    "Native localizationCache assertions predate this browser; successful receipts/rendering do not establish an error-free run.",
+    "Five cold cycles and twenty full map reloads remain incomplete.",
+    "Manual selection files were installed only for the next cycle; membership/lifecycle/cleanup runtime acceptance is not inferred from installation.",
+    "Original REDkit INI restoration and final protected-save reconciliation remain separate gates."
+  ]
+}

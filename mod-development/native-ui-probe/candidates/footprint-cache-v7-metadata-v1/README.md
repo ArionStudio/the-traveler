@@ -1,0 +1,9 @@
+# Exact footprint cache version 7 metadata diagnostic
+
+The native exact-path read observed HCXT version 7 and extracted nothing. This separate observer retains that fail-closed payload decoder. It reads the exact `content0/texture.cache` only, pins the observed file size, modified time and footer SHA, and examines the two exact footprint names and keys under a bounded metadata hypothesis.
+
+The older primary 52-byte entry/4-byte mip table formula gives 3,458,229 metadata bytes and an exact data/table boundary at 31,252,246,528 = 7,629,943 × 4096 for the actual footer. This arithmetic supports a diagnostic read, not acceptance of a version 7 decoder. The author's Lua reader explicitly requires version 6, uses string start offsets and relative mip offsets; WolvenKit's reader does not validate the version and reads consecutive payload headers, while its writer uses different offset conventions. All three exact primary files and source commits are included.
+
+The observation reports two raw52-byte rows, native name start/end/ordinal correlations, both first-index and end-index mip values where bounded, and at most one raw9-byte page header per target. It never reads compressed texture bytes, inflates data, emits DDS/XBM textures, or selects an offset convention. Full metadata, selected raw observations, footer, file size/time and source code are rechecked before publication. It writes only CreateNew evidence in a unique private operation root; no stock/cache/profile writes or native tool invocation.
+
+Run the prepared native fixture first, then the plan's exact command with a fresh explicit UTC cutoff. After root retrieves the receipt, compare target dimensions and original native cache keys against the cooked XBM and primary offset conventions. A later decoder requires a separate reviewed implementation and original696-byte resident-tail equality; native parser, upper-mip authenticity, cook and render remain unverified.

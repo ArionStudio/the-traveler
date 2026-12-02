@@ -1,0 +1,24 @@
+{
+  "diagnosticOnly": true,
+  "officialImportSucceeded": false,
+  "rows": [
+    {
+      "remote": "C:/WitcherMod/verification/native-map-slice-v1/manual-candidates/import-traveler-combined66-deterministic-ingamemenu-20261010-81453f72701d4922b2dab7cab660e758/outputs/panel_ingamemenu.redswf",
+      "local": "/mnt/data/user/agent-state/the-traveler/windows-resume-20261010/import66-deterministic/ingamemenu/forensic-output/panel_ingamemenu.redswf",
+      "bytes": 34429673,
+      "sha256": "a5e2e5bef37b1a25a679f42ffc0b894588a048f94a193129fd6f236403034ec6"
+    },
+    {
+      "remote": "C:/WitcherMod/verification/g0-isolated/tool-temp/gfximport{D942BE73-43CFA552-41CD8890-C25E8A12}/panel_ingamemenu/panel_ingamemenu.gfx",
+      "local": "/mnt/data/user/agent-state/the-traveler/windows-resume-20261010/import66-deterministic/ingamemenu/forensic-output/panel_ingamemenu.gfx",
+      "bytes": 359089,
+      "sha256": "19aa01062449e7acbe7e99dd9679b7430b7c00d6e0344083786b92facbf9a2f6"
+    },
+    {
+      "remote": "C:/WitcherMod/verification/g0-isolated/tool-temp/gfximport{D942BE73-43CFA552-41CD8890-C25E8A12}/panel_ingamemenu/panel_ingamemenu.lst",
+      "local": "/mnt/data/user/agent-state/the-traveler/windows-resume-20261010/import66-deterministic/ingamemenu/forensic-output/panel_ingamemenu.lst",
+      "bytes": 3588,
+      "sha256": "ac6d78d37c125ed374941e6430f6c93873fdea9b143ff032368140405de319a6"
+    }
+  ]
+}

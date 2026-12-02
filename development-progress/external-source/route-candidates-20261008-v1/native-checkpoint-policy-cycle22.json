@@ -1,0 +1,135 @@
+{
+  "schemaVersion": 1,
+  "createdAtUtc": "2026-10-08T09:30:51.517479+00:00",
+  "purpose": "Scoped native checkpoint/policy and keyboard manual-list evidence from cycle22; not complete accepted feature or saved serialization proof.",
+  "observations": {
+    "checkpointInitial": {
+      "request": 2202,
+      "result": "ok",
+      "schema": 0,
+      "loadSerial": 1,
+      "revision": 0,
+      "initialized": false,
+      "count": 0,
+      "selectionMatches": true,
+      "preferencesValid": true,
+      "sharedKeysRead": 13,
+      "sharedDefaulted": 13,
+      "diskDurability": "unverified"
+    },
+    "checkpointAfterMove": {
+      "request": 2213,
+      "result": "ok",
+      "schema": 1,
+      "loadSerial": 1,
+      "revision": 4,
+      "initialized": true,
+      "count": 2,
+      "selectionMatches": true,
+      "preferencesValid": true,
+      "sharedKeysRead": 13,
+      "sharedDefaulted": 13,
+      "diskDurability": "unverified"
+    },
+    "knownPolicy": {
+      "request": 2212,
+      "checkpointRevision": 0,
+      "projectedRows": 8,
+      "canNavigate": false
+    },
+    "selectedPolicy": {
+      "request": 2214,
+      "checkpointRevision": 4,
+      "projectedRows": 2,
+      "canNavigate": false
+    },
+    "keyboardManualOrder": "Move applied for two stops; screenshot shows Novigrad first, Velen second/highlighted.",
+    "mapReopenDetails": "Native Ciri Velen description and no-map-marker status visible after reopening; stray row glyphs also visible.",
+    "close": {
+      "state": "closed",
+      "cleanCloseVerified": true,
+      "smokeVerified": false
+    },
+    "saveIntegrity": {
+      "baselineCount": 71,
+      "preservedSteamExtras": 9,
+      "actualCount": 80,
+      "allExpectedUnchanged": true,
+      "differences": [],
+      "unexpectedExtras": []
+    }
+  },
+  "nativeLogs": [
+    {
+      "path": "/mnt/data/user/agent-state/the-traveler/completion-20261008/cycle22/checkpoint-initial.log",
+      "sha256": "21ca0ca67d799134ff91fe81cf0591661f742d48bbe9b4baca1aae0873e24bc7"
+    },
+    {
+      "path": "/mnt/data/user/agent-state/the-traveler/completion-20261008/cycle22/checkpoint-after-move.log",
+      "sha256": "f20cf78be06892c2a3c9de319f3964509c099104d54d06f0edb5a5bf8788873f"
+    },
+    {
+      "path": "/mnt/data/user/agent-state/the-traveler/completion-20261008/cycle22/route-policy-all.log",
+      "sha256": "ff5955576069e8c75b498452ec5cf32d3624e4a9ff0427603ab51917d52dbd82"
+    },
+    {
+      "path": "/mnt/data/user/agent-state/the-traveler/completion-20261008/cycle22/route-policy-selected.log",
+      "sha256": "23e8ff02c14d5c5dcfcc0c533547cb2f09b58d0dd388ba9959532bf71ac51f57"
+    }
+  ],
+  "screenshots": [
+    {
+      "path": "/mnt/data/user/agent-state/the-traveler/completion-20261008/cycle22/162b806237054eaea13f662e7c87ee98.png",
+      "sha256": "a890a7bf19a5449921e6802280fd1827c49f519dbb96db6d5d2d63a58fc76c9f",
+      "review": "independently visually inspected by preview_context",
+      "scope": "Two-stop Selected order and current highlighted second goal"
+    },
+    {
+      "path": "/mnt/data/user/agent-state/the-traveler/completion-20261008/cycle22/2d1a3c58aa0f406abd43883551e6f3ac.png",
+      "sha256": "c3070a1c30bc9aeaee0f9d2acce3fd5353a4d97432b206aea386c924e28b0778",
+      "review": "independently visually inspected by preview_context",
+      "scope": "Native detail prose/no-marker status and two stray Enter glyphs"
+    }
+  ],
+  "finishReceipt": {
+    "path": "/mnt/data/user/agent-state/the-traveler/completion-20261008/cycle22/finish-result.json",
+    "sha256": "f1e9b9e6357b086c9eb44022216cec51a1a111fd2570ee63ea6559cc81818961"
+  },
+  "saveReceipt": {
+    "path": "/mnt/data/user/agent-state/the-traveler/windows-resume-20261008/after-completion-cycle22-save-integrity.json",
+    "sha256": "07d33acff78afbd80d089354029196fb8641f2149332f557447be0827f45e906"
+  },
+  "failures": [
+    {
+      "kind": "same_stack_Flash_event_warning",
+      "observedIn": [
+        "route-policy-all.log",
+        "route-policy-selected.log"
+      ],
+      "fixedCandidate": "32cafdb8514e020d133c7b1389a63bff9f6dc8ca8680f0ae3af71ad5610440c6",
+      "repair": "Configure queues exact versions; one later owned ENTER_FRAME dispatches request.",
+      "nativeRetestPending": true
+    },
+    {
+      "kind": "stray_per_row_Enter_glyphs_in_Details",
+      "fixedCandidate": "32cafdb8514e020d133c7b1389a63bff9f6dc8ca8680f0ae3af71ad5610440c6",
+      "repair": "Hide all owned per-row details controls before Details early return.",
+      "nativeRetestPending": true
+    },
+    {
+      "kind": "absolute_OS_drag_not_game_cursor_parity",
+      "observedBy": "root",
+      "nativeMouseDragParityPassed": false,
+      "controllerParityPassed": false
+    }
+  ],
+  "limits": [
+    "Single clone/fixture evidence only.",
+    "No actual save/load serialization or run/branch identity proof.",
+    "Candidate projection retains unknown authored prerequisites/levels; no certified navigation or full road route.",
+    "Compiled endpoints have not run natively yet.",
+    "No entire accepted requirement is complete."
+  ],
+  "entireRequirementComplete": false,
+  "ownWindowsActions": false
+}

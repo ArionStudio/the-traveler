@@ -1,0 +1,45 @@
+{
+  "candidateSHA256": "0664a4b1868d45a86ee05e76871222d0ab303ead8f586a628402dbff979c2960",
+  "sourceSHA256": "02407eaed6e046ce06ee22c4207225185cf305abbd0104179251bb8416428c94",
+  "fragmentSHA256": "680945991b9b5edab26e00e733bde226664e1d47a5b8447754857853a43cca32",
+  "composerSHA256": "348bee3d95ab4d4ae2e05ef12250a78f5a229d91ae085c45b0c090ae5e2adb97",
+  "testSHA256": "ec18a8b6f44c8e65507e924dce6374e284803b3a05039a00748678f1031b6570",
+  "behaviorCases": 30,
+  "mutationControls": 17,
+  "fix": "remove repeated nonemptySelected listhelp prefix; emptySelected cap320; omit unused actionstrip",
+  "formatterUnchanged": true,
+  "nativeRuntimeVerified": false,
+  "liveFilesChanged": false,
+  "gate": {
+    "schemaVersion": 1,
+    "valid": true,
+    "methodsChecked": 151,
+    "instructionsChecked": 12316,
+    "reachableInstructions": 12315,
+    "exceptionMethods": 0,
+    "exceptionHandlersSupported": true,
+    "exceptionEdgesConservative": true,
+    "typeVerification": false,
+    "nativeRuntimeVerified": false,
+    "failureCount": 0,
+    "failures": [],
+    "artifact": "/tmp/witcher-audit/planner-manual-clarity-v5/panel_worldmap.candidate.swf",
+    "artifactSHA256": "0664a4b1868d45a86ee05e76871222d0ab303ead8f586a628402dbff979c2960",
+    "validatorSourceSHA256": "5a6907979f5ad256c389ff8e57acfa02a49b7d4fa6a6bfc87992f9cd7ec91915",
+    "ffdecJarSHA256": "2e368522ea8ae2b5644851a5dad3ead4053d978b247af3d4a3b1ae152817592d",
+    "ownedClasses": [
+      "TravelerJournalBrowser",
+      "TravelerManualSelection"
+    ],
+    "ownedMapPrefixes": [
+      "wm",
+      "wj",
+      "wp",
+      "ConfigureTravelerJournalBrowser",
+      "RefreshTravelerJournalBrowser"
+    ]
+  },
+  "assetAudit": "OnlyMapMenuABCChanged=1 SupportABCByteIdentical=true NativeAssetTagsByteIdentical=852",
+  "nativeBaselineExpected": "c56a7f5b0aa1df49d23eb403a09bab34d3b43e513aa1c9fa94dafbbc78915e1a",
+  "review": "preview_context independently approved 68094599 source+30actual/17mutants; exactv4delta onlyprefixremoval; nativefitpending"
+}

@@ -1,0 +1,11 @@
+[
+  "java",
+  "-jar",
+  "/tmp/witcher-audit/ffdec/ffdec-cli.jar",
+  "-onerror",
+  "abort",
+  "-importScript",
+  "/tmp/witcher-audit/quest-focus64-linux-20261010-v4/panel_worldmap.candidate.swf",
+  "/tmp/witcher-audit/combined-focus-choice-qr64-linux-20261010-v2/panel_worldmap.candidate.swf",
+  "/tmp/witcher-audit/combined-focus-choice-qr64-linux-20261010-v2/scripts"
+]

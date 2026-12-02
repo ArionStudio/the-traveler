@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "primarySource": "/mnt/data/user/agent-state/the-traveler/windows-resume-20261010/gpu-static-review/adapter-selection.asm",
+  "sha256": "e9903672a985b38eca51f4f8d54079ec9fa6ba76362994f72d1a904eb128b7ec",
+  "mapping": {
+    "pciVendor": "0x10de",
+    "calculation": "0x1002 + 0x20 + 0xbc = 0x10de",
+    "internalVendorEnum": 1,
+    "argument": "-useGpuByVendorId=1"
+  },
+  "nativeAdapterVerified": false,
+  "windowsInputSent": false,
+  "evidenceAddresses": [
+    "0x14410b497",
+    "0x14410b49f",
+    "0x14410b4a4",
+    "0x14410b4ac",
+    "0x14410b4c9"
+  ],
+  "requiredNativeLog": "GpuApi:  Using adapter 'NVIDIA GeForce GTX 1070 Ti'"
+}

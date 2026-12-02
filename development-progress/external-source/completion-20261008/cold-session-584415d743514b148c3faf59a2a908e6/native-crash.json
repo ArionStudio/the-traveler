@@ -1,0 +1,33 @@
+{
+  "cleanCloseVerified": false,
+  "editorAbsentObserved": true,
+  "forcedTermination": false,
+  "manifestSHA256": "0ecca3619fb591aaf1fdb333529c2ec0ded33bff46aa61fa52694508a9b05829",
+  "nativeCrashVerified": true,
+  "observedAtUtc": "2026-10-08T15:20:29.779894Z",
+  "operationId": "568ae3db125749a98cd6387147e5eaf9",
+  "previousProcess": {
+    "executable": "C:/WitcherMod/verification/desktop-runner-v1/runtime/568ae3db125749a98cd6387147e5eaf9/bin/x64_RedKit/editor.exe",
+    "executableSHA256": "422cebbcefde36375908cdd78d097a4672ef26f28494b2f1dc09b66b7a72aa46",
+    "pid": 2404,
+    "startedUtc": "2026-10-08T14:56:39.8254223Z"
+  },
+  "previousSessionSHA256": "dfc243da6c0a2b860ae7a6b87ba4d92575179f7ab99d2a4b41870620275ace1a",
+  "schemaVersion": 1,
+  "state": "native_crash",
+  "terminationKind": "native_crash",
+  "wer": {
+    "appPath": "C:\\WitcherMod\\verification\\desktop-runner-v1\\runtime\\568ae3db125749a98cd6387147e5eaf9\\bin\\x64_RedKit\\editor.exe",
+    "appSessionGuid": "00000964-0001-0058-8fe0-5c393557dd01",
+    "bytes": 124828,
+    "encoding": "utf-16-le",
+    "eventTime": "134359454072822775",
+    "eventType": "APPCRASH",
+    "exceptionCode": "c0000005",
+    "faultOffset": "00000000041831cd",
+    "path": "C:/ProgramData/Microsoft/Windows/WER/ReportArchive/AppCrash_editor.exe_91afd535555264bae5fe02d8974928fd81a25_03085f45_7942477d-0e2a-4eff-a49a-e3eb2a4110eb/Report.wer",
+    "pidCorrelation": "observed_app_session_guid_prefix",
+    "reportIdentifier": "7942477d-0e2a-4eff-a49a-e3eb2a4110eb",
+    "sha256": "f8ca41fcdf76d90d08a89202ae99e85483f64c3592bed55cf50ba47bf737fa40"
+  }
+}

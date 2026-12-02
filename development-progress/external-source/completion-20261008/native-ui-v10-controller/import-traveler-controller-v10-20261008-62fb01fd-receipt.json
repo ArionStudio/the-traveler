@@ -1,0 +1,11 @@
+{
+    "Name":  "import-traveler-controller-v10-20261008-62fb01fd",
+    "ProcessId":  16288,
+    "Executable":  "C:\\WitcherMod\\verification\\g0-isolated\\toolkit\\bin\\x64_RedKit\\wcc_lite.exe",
+    "Arguments":  "import -depot=local -file=C:/WitcherMod/verification/native-map-slice-v1/manual-candidates/import-traveler-controller-v10-20261008-62fb01fd/source/panel_worldmap.swf -out=C:/WitcherMod/verification/native-map-slice-v1/manual-candidates/import-traveler-controller-v10-20261008-62fb01fd/outputs/panel_worldmap.redswf -agreetoterms -noninteractivecrash -uncookDir C:/WitcherMod/verification/g0-isolated/depot/ -workspaceDir C:/WitcherMod/verification/native-map-slice-v1/manual-candidates/import-traveler-controller-v10-20261008-62fb01fd/workspace/",
+    "StartedUtc":  "2026-10-08T13:57:33.8596187Z",
+    "EndedUtc":  "2026-10-08T13:57:46.5873844Z",
+    "Status":  "exited",
+    "ExitCode":  0,
+    "GameLaunchRequested":  false
+}

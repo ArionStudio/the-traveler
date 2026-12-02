@@ -1,0 +1,45 @@
+{
+  "inspectionPath": "/mnt/data/user/agent-state/the-traveler/windows-resume-20261010/cold66-intel-dda120d6187a44049089c4e3dc9c2815/save660101-failure-inspection.json",
+  "inspectionSHA256": "d33ab20255ce0f4c657d474ef78a1c58e603d3448ffdaf3995de4014ac8d85b3",
+  "nativeLogSHA256": "50c697273ed9c244c790a14042f8f41c05f784659a3f13fd2b3fdc1661296df6",
+  "capturedBytes": 12307319,
+  "bom": "none",
+  "sourceAtomicityVerified": false,
+  "baseline": [
+    {
+      "filename": "manualsave_11eed1_7ea4a000_4883023",
+      "slotType": 1,
+      "slotIndex": 0
+    },
+    {
+      "filename": "manualsave_11eed1_7ea4a000_3f37cba",
+      "slotType": 1,
+      "slotIndex": 1
+    }
+  ],
+  "completedManual": [
+    {
+      "filename": "manualsave_11eed1_7ea4a400_40c371a",
+      "slotType": 1,
+      "slotIndex": 0
+    },
+    {
+      "filename": "manualsave_11eed1_7ea4a000_4883023",
+      "slotType": 1,
+      "slotIndex": 1
+    },
+    {
+      "filename": "manualsave_11eed1_7ea4a000_3f37cba",
+      "slotType": 1,
+      "slotIndex": 2
+    }
+  ],
+  "evidenceLines": [
+    "[2026.10.10 16:07:21][Info][Script_TheTravelerProbe] TRAVELER_PERSISTENCE|schema=1|source_token=isolated-persistence-v1|request=660101|operation=568ae3db125749a98cd6387147e5eaf9|stage=armed|phase=1|reason=|session=660100|slot=-1|revision=3|count=1|lock_owned=true|pause_owned=true|external_proof=0b4b36599c146eeb408a9fd77fa56cf74bb14df7daeb3e7cef623b411ca65269|created_filename=|deferrals_verified=false|deferral_revision=0|deferred_count=0|visit_count=0|metadata_verified=false|native_filesystem_verified=false",
+    "[2026.10.10 16:12:13][Info][Script_TheTravelerProbe] TRAVELER_PERSISTENCE|schema=1|source_token=isolated-persistence-v1|request=660101|operation=568ae3db125749a98cd6387147e5eaf9|stage=save_submitted|phase=2|reason=|session=660100|slot=-1|revision=3|count=1|lock_owned=false|pause_owned=true|external_proof=0b4b36599c146eeb408a9fd77fa56cf74bb14df7daeb3e7cef623b411ca65269|created_filename=|deferrals_verified=false|deferral_revision=0|deferred_count=0|visit_count=0|metadata_verified=false|native_filesystem_verified=false",
+    "[2026.10.10 16:12:13][Info][Script_TheTravelerProbe] TRAVELER_PERSISTENCE|schema=1|source_token=isolated-persistence-v1|request=660101|operation=568ae3db125749a98cd6387147e5eaf9|stage=save_started|phase=3|reason=|session=660100|slot=-1|revision=3|count=1|lock_owned=false|pause_owned=true|external_proof=0b4b36599c146eeb408a9fd77fa56cf74bb14df7daeb3e7cef623b411ca65269|created_filename=|deferrals_verified=false|deferral_revision=0|deferred_count=0|visit_count=0|metadata_verified=false|native_filesystem_verified=false",
+    "[2026.10.10 16:12:14][Info][Script_TheTravelerProbe] TRAVELER_PERSISTENCE|schema=1|source_token=isolated-persistence-v1|request=660101|operation=568ae3db125749a98cd6387147e5eaf9|stage=save_native_completed_waiting_list|phase=7|reason=|session=660100|slot=-1|revision=3|count=1|lock_owned=true|pause_owned=true|external_proof=0b4b36599c146eeb408a9fd77fa56cf74bb14df7daeb3e7cef623b411ca65269|created_filename=|deferrals_verified=false|deferral_revision=0|deferred_count=0|visit_count=0|metadata_verified=false|native_filesystem_verified=false",
+    "[2026.10.10 16:12:14][Info][Script_TheTravelerProbe] TRAVELER_PERSISTENCE_LIST_DELTA|schema=1|request=660101|baseline_count=2|manual_count=3|baseline_exact=0|missing_names=0|type_changes=0|index_changes=2|new_names=1|count_equal=false|count_plus_one=true|exact_baseline=false|one_new_name=true",
+    "[2026.10.10 16:12:14][Info][Script_TheTravelerProbe] TRAVELER_PERSISTENCE|schema=1|source_token=isolated-persistence-v1|request=660101|operation=568ae3db125749a98cd6387147e5eaf9|stage=uncertain|phase=9|reason=created_save_delta|session=660100|slot=-1|revision=3|count=1|lock_owned=true|pause_owned=true|external_proof=0b4b36599c146eeb408a9fd77fa56cf74bb14df7daeb3e7cef623b411ca65269|created_filename=|deferrals_verified=false|deferral_revision=0|deferred_count=0|visit_count=0|metadata_verified=false|native_filesystem_verified=false"
+  ]
+}

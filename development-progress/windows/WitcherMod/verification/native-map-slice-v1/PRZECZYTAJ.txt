@@ -1,0 +1,29 @@
+Próba natywnej mapy, the_traveler
+
+Projekt Windows: C:\WitcherMod\project\the_traveler\the_traveler.w3edit
+Wyniki narzędzi: C:\WitcherMod\verification\native-map-slice-v1\logs
+
+Ta próba rozszerza oryginalną mapę o małe wejście i rozwijany panel.
+Wyświetla aktywne cele z dziennika oraz dwa jawnie oznaczone wiersze UI testowe.
+Nie jest pełnym planerem: optymalizacja trasy, historia wyborów i minimapa
+pozostają kolejnymi etapami.
+
+W kontekście działającej gry:
+- P lub tymczasowo R1: otwórz/zamknij panel.
+- Strzałki/D-pad: podgląd wiersza bez przesuwania mapy.
+- Enter/A: szczegóły; prawdziwy cel prosi o natywne wskazanie na mapie.
+- Esc/B: szczegóły -> lista -> zwykła mapa.
+- Mysz: podgląd po wskazaniu, szczegóły po kliknięciu.
+
+Do sprawdzenia w rendererze:
+1. Małe wejście i czytelność przy WQHD oraz bieżącej skali UI.
+2. Brak zasłaniania mapy przez schowany panel i brak przechwytywania wejścia.
+3. Długie polskie wpisy, zaznaczenie, podgląd, powrót i przewijanie stron.
+4. Podgląd nie przesuwa mapy; potwierdzenie prawdziwego celu wskazuje jego miejsce.
+5. Potwierdzenie nie zmienia śledzonego zadania; wiersze testowe nie wpływają na grę.
+6. Po zamknięciu działają oryginalne kontrolki mapy, quest tracker i szybka podróż.
+
+Pliki game UI i pełna klasa MapMenu w projekcie Windows to prywatne kopie
+z legalnej instalacji. Nie publikować ich automatycznie jako dokumentacji.
+Nie instalowano tej paczki do gry. Kompilacja/import/cook/pack są sprawdzone;
+wygląd, rzeczywiste wejście i callback wymagają próby natywnej.

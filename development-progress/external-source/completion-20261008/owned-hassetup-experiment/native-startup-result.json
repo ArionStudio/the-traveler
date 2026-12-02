@@ -1,0 +1,94 @@
+{
+  "schemaVersion": 1,
+  "finding": "One copied-project startup retained the exact saved Low+FXAA settings after inserting only Hidden.HasSetup=true.",
+  "experiment": {
+    "attemptId": "32e7aa2d598449babe4aaf75b21247a7",
+    "pid": 3412,
+    "startedUtc": "2026-10-08T20:55:18.8287301Z",
+    "beforeSHA256": "b1241677e5263d5fd78855300d04af91ee36641fa731c3e516e9347c4d9b1c4e",
+    "appliedSHA256": "073dce62c5feb62d252b725d3b2de7ca267af51fd1af6ff20701f63bf0486a43",
+    "postProjectSHA256": "073dce62c5feb62d252b725d3b2de7ca267af51fd1af6ff20701f63bf0486a43",
+    "exactCandidateRetained": true,
+    "HasSetup": "true",
+    "AAMode": "1",
+    "lowMatches": 47,
+    "requiredSelectorsObserved": 13,
+    "fixtureLoaded": false,
+    "nativeGraphicsClicksUsedInThisStartup": false,
+    "nativeGraphicsClicksAbsenceReportedByParent": true,
+    "userAndDX12SeedFilesChanged": false
+  },
+  "comparison": {
+    "priorAttemptId": "142e132500614c8f855029d23c755a27",
+    "priorSavedLowSHA256": "c6666f5241d3bc169ff37d1d369383e0a7a46b21b79ae6f59aae98574dc3c0e3",
+    "priorPostProjectHeavySHA256": "601352278bdc499d0d0fe3d2f7c426535b96059a07611148a3ab9e37878c4749",
+    "nativeResetFunctionIdentified": false,
+    "singleControlledStartupOnly": true
+  },
+  "fxaaTrial": {
+    "attemptId": "142e132500614c8f855029d23c755a27",
+    "pid": 20044,
+    "savedLowFXAASHA256": "b1241677e5263d5fd78855300d04af91ee36641fa731c3e516e9347c4d9b1c4e",
+    "worldRenderedVerifiedByParent": true,
+    "protectedSessionHealthyReceipts": true,
+    "mapRenderedVerifiedByParent": true,
+    "normalCloseReportedByParent": true,
+    "driverCauseProven": false,
+    "repeatabilityProven": false
+  },
+  "focus": {
+    "desktopInputStoppedByParent": true,
+    "newInputAuthorizationRequired": true,
+    "externalSearchForegroundReportedByParentMinuteUtc": "2026-10-08T20:59Z"
+  },
+  "limits": {
+    "completeInMemoryPresetVerified": false,
+    "engineConfigGetterVerified": false,
+    "setupResetCauseProven": false,
+    "futureLoadStabilityProven": false,
+    "saveSerializationVerified": false
+  },
+  "evidence": [
+    {
+      "path": "/mnt/data/user/agent-state/the-traveler/completion-20261008/owned-hassetup-experiment/live-v1/applied.json",
+      "sha256": "2b45a051791d32151ca6d0d4f1d6e2a418e6e1b9a454f6f81e4b23fd934ed680",
+      "bytes": 957
+    },
+    {
+      "path": "/mnt/data/user/agent-state/the-traveler/completion-20261008/cold-session-32e7aa2d598449babe4aaf75b21247a7/lifecycle/post-project-low-4eda89e6e649469ab53d200ee5518cd2.settings",
+      "sha256": "073dce62c5feb62d252b725d3b2de7ca267af51fd1af6ff20701f63bf0486a43",
+      "bytes": 7778
+    },
+    {
+      "path": "/mnt/data/user/agent-state/the-traveler/completion-20261008/cold-session-32e7aa2d598449babe4aaf75b21247a7/lifecycle/post-project-low-gate-4eda89e6e649469ab53d200ee5518cd2.json",
+      "sha256": "db0b4e615e1f52bedd8e2237729558f1a92aa937d068df85342f8e73f45b904c",
+      "bytes": 8778
+    },
+    {
+      "path": "/mnt/data/user/agent-state/the-traveler/completion-20261008/cold-session-142e132500614c8f855029d23c755a27/lifecycle/post-project-low-6036181a49a2485ab143cc7dfabfbe40.settings",
+      "sha256": "601352278bdc499d0d0fe3d2f7c426535b96059a07611148a3ab9e37878c4749",
+      "bytes": 7536
+    },
+    {
+      "path": "/mnt/data/user/agent-state/the-traveler/completion-20261008/cold-session-142e132500614c8f855029d23c755a27/owned-profile-before-launch.json",
+      "sha256": "ef94bc10b29b1bea51e60023424f02913659dd7eebb485c5cf0dfadc03938a59",
+      "bytes": 2630
+    },
+    {
+      "path": "/mnt/data/user/agent-state/the-traveler/completion-20261008/cold-session-32e7aa2d598449babe4aaf75b21247a7/lifecycle/session.json",
+      "sha256": "561be01095aff41aa757a9c2ac45e0e87eb904e01badc16d3948f461799454ad",
+      "bytes": 1289
+    },
+    {
+      "path": "/mnt/data/user/agent-state/the-traveler/completion-20261008/cold-session-142e132500614c8f855029d23c755a27/lifecycle/console-receipts.log",
+      "sha256": "1cc7c624eb7f5090fd71a40873c42df824423dcf7d81f401e4c0725978070569",
+      "bytes": 3678
+    },
+    {
+      "path": "/mnt/data/user/agent-state/the-traveler/completion-20261008/cold-session-142e132500614c8f855029d23c755a27/lifecycle/native-map-state.json",
+      "sha256": "6743c90bafec630cd7ff58ea0b7f35f7d366b7e55a34d3ac9a0c4db8a9021429",
+      "bytes": 340
+    }
+  ],
+  "analysisOperations": "Local evidence reads and report/README edits only; no Windows operations."
+}

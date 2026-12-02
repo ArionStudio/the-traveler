@@ -1,0 +1,139 @@
+{
+  "schemaVersion": 1,
+  "kind": "private-loaded-branch-working-plans-v1",
+  "baseline": "/tmp/witcher-audit/route-library-identities-20261009-v2",
+  "baselineManifestSHA256": "8266cd11d050b38eb0424479f0de9bd01572b0fba5a2f14dfedd080ccc9e70e3",
+  "nativeSourceCount": 57,
+  "nativeReplacements": [
+    "planner_checkpoint_state.ws",
+    "planner_checkpoint_overview.ws",
+    "planner_checkpoint_library.ws"
+  ],
+  "nativeAdditions": [
+    "planner_loaded_branch.ws",
+    "planner_branch_plans.ws"
+  ],
+  "other52NativeSourcesByteIdentical": true,
+  "routeMapByteIdentical": true,
+  "menuSWFSHA256": "598f39a841442b4b7b8a0f0187a45e7ae8343871c905ee4e0203a581ba8eae6f",
+  "menuSourceSHA256": "ca449331dd8e8a71fed49b515453ff8dca127434ba8dae28c13940511ff11109",
+  "DBSourceSHA256": "d88a3ec94675d9b1a0ab81d3420f2f6a9479acdce4047b286412fdda146f75dd",
+  "DBSHA256": "9dc3e2cf38eef3e0aebe7f2feb72201ad3e903a9a2461a4888ce5de32cb22047",
+  "menuGates": {
+    "same-menu": {
+      "unmodifiedMenuMethodsRecursiveReferencesEquivalent": 197,
+      "addedOwnedLibraryMethods": 6,
+      "nativeRuntimeVerified": false
+    },
+    "all-menu": {
+      "schemaVersion": 1,
+      "valid": true,
+      "methodsChecked": 217,
+      "instructionsChecked": 19698,
+      "reachableInstructions": 19691,
+      "exceptionMethods": 2,
+      "exceptionHandlersSupported": true,
+      "exceptionEdgesConservative": true,
+      "typeVerification": false,
+      "nativeRuntimeVerified": false,
+      "failureCount": 0,
+      "failures": []
+    },
+    "assets-other-methods": {
+      "nativeAssetTagsByteIdentical": 1003,
+      "unownedNativeBodiesByteIdentical": 4525,
+      "unownedNativeBodiesMethodReferencesEquivalent": 4525,
+      "structuralGate": {
+        "schemaVersion": 1,
+        "valid": true,
+        "methodsChecked": 212,
+        "instructionsChecked": 19558,
+        "reachableInstructions": 19551,
+        "exceptionMethods": 2,
+        "exceptionHandlersSupported": true,
+        "exceptionEdgesConservative": true,
+        "typeVerification": false,
+        "nativeRuntimeVerified": false,
+        "failureCount": 0,
+        "failures": []
+      }
+    },
+    "opcode-negative": {
+      "exitCode": 1,
+      "error": "Exception in thread \"main\" java.lang.Exception: Instruction shape drift NewGameLYGoodToGo/1:0",
+      "outputAbsent": true,
+      "emittedMutationSHA256": "db4783f73043f86fbe23aa3664bedde174f11f21254b1744547679c4b630db95"
+    },
+    "metadata-negative": {
+      "exitCode": 1,
+      "error": "Exception in thread \"main\" java.lang.Exception: Body metadata drift NewGameLYGoodToGo/1",
+      "outputAbsent": true,
+      "emittedMutationSHA256": "5953018fee166d6b5d602328cd6da08d7033f97d8522676d10a5022114901190"
+    },
+    "baselineSHA256": "3c63d05cabb5d2b8ce07b9e827a46ea30f3b23b53c072997d7dc9a12fdc44459",
+    "candidateSHA256": "598f39a841442b4b7b8a0f0187a45e7ae8343871c905ee4e0203a581ba8eae6f",
+    "restoredDebugAnnotations": 263,
+    "nativeRuntimeVerified": false,
+    "typeVerification": false
+  },
+  "registration": {
+    "schemaVersion": 1,
+    "sourceToken": "branch-plans-registration-v1",
+    "phase": "staged",
+    "group": "the_traveler_branch_plans",
+    "fields": 131,
+    "registryRecordsBound": 16,
+    "decodedPayloadBound": 262144,
+    "registryBanks": 2,
+    "discovery": {
+      "mode": "observed_directory_candidate",
+      "observationSHA256": "f51dfce9af4fa774e5d97d1f9789835dd105754b34fef4ecd7635b8fa7895364",
+      "completeListingDeclared": true,
+      "observedFiles": 76,
+      "matrixPath": "r4game/user_config_matrix/",
+      "nativeAutomaticXMLDiscoveryVerified": false,
+      "filelistsCreated": false
+    },
+    "files": [
+      {
+        "path": "bin/config/base/the_traveler_branch_plans.ini",
+        "sha256": "049ee86cba6d96a3875a1b433bb136dfb03e4d42036293241b199c7e51188453",
+        "bytes": 2098
+      },
+      {
+        "path": "bin/config/r4game/user_config_matrix/pc/the_traveler_branch_plans.xml",
+        "sha256": "cdbad9d24719bad962841396929d459f95c0982a15a1bc9c783ff7a00d529bc0",
+        "bytes": 275
+      }
+    ],
+    "nativeSaveBytesWritten": false,
+    "originalSaveMembershipWritten": false,
+    "registryColdDurabilityVerified": false,
+    "nativeGroupRegistered": false,
+    "nativeEffectiveConfigRootVerified": false,
+    "profileFilesWritten": false,
+    "coldRestartRequired": true
+  },
+  "nativeCompiled": false,
+  "nativeImported": false,
+  "nativeInstalled": false,
+  "nativeRuntimeVerified": false,
+  "diskDurabilityVerified": false,
+  "coverage": {
+    "currentLoadedSourceOnly": true,
+    "selectedStops": true,
+    "runPreferences11Fields": true,
+    "activityDeferralsManualAndNextLevel": true,
+    "completeGoalsAndChoices": false,
+    "questDivergenceKnown": false,
+    "branchAncestryKnown": false
+  },
+  "limitations": [
+    "Registry-local immutable identities, not native immutable save bytes",
+    "Copy archives the current loaded supported subset; no extraction from unread saves",
+    "Apply is explicit and requires matching loaded target branch; no implicit load or game-progress mutation",
+    "Arbitrary external native-config multi-key writes are not atomic",
+    "Eight-overlay automation acceptance is required before copied-runtime installation; current six-overlay deployment stays unchanged",
+    "Official WCC, native import/readback, keyboard/render/config discovery and disk durability remain pending"
+  ]
+}

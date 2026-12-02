@@ -1,0 +1,32 @@
+{
+  "schemaVersion": 1,
+  "candidateSHA256": "eca0bca24de9feddd55540a76fc88a071e7be598e1ba85d4654208153489bbbb",
+  "scope": "actual privately composed native source; no Windows",
+  "nativeRowEvidence": "private native HubMapQuestTrackerNewObjRenderer.as and BaseListItem.as",
+  "checked": [
+    "plain action native row mouseEnabled true/mouseChildren false/buttonMode and own click listener",
+    "parent action/footer mouseChildren true; native mouse down/up propagation guards retained",
+    "Next/Follow and Settings callbacks stop click propagation then explicit existing intent methods",
+    "reserved native/global input closes owned Planner before returning to stock handler",
+    "native entry click remains explicit and has no P/R1 input handler",
+    "close hooks retire settings/destination/policy/browser and restore tracked UI",
+    "native formatter and route methods unchanged"
+  ],
+  "finding": {
+    "kind": "conditional_source_layout_defect",
+    "stage": "late final settings tab layout",
+    "reproNativeHintWidth": 175,
+    "actualFinalTabHeight": 78,
+    "actualSummaryY": 42,
+    "requiredSummaryY": 84,
+    "nativeVisualDefectClaimed": false,
+    "repairCandidateSHA256": "8130c8f0877ad2e9028a1a0a391feafd9615d76254a036492c620a6769afaf6e",
+    "actualSourceRegression": "test-click-action-layout.py",
+    "windowsActionsPerformed": false
+  },
+  "otherConcreteBlockers": [],
+  "limitations": [
+    "Native label hit testing, translations, device refresh/render fit remain runtime gates.",
+    "Click-only actions do not establish controller focus reachability."
+  ]
+}

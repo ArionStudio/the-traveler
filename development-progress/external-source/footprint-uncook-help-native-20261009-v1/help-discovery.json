@@ -1,0 +1,21 @@
+{
+    "schemaVersion":  1,
+    "kind":  "uncook_help_discovery",
+    "operationId":  "15925bab273e482eb93926636e7ec2e2",
+    "root":  "C:/WitcherMod/verification/footprint-uncook-discovery-15925bab273e482eb93926636e7ec2e2",
+    "toolSHA256":  "37ac28519adc8bc234653fcf973ba76935096aea50003b0f3a03af4007788f7d",
+    "receiptSHA256":  "7e1b9168421402087643ee3a9fd02b465cb7da724835ad72d38b7fd21851cadb",
+    "stdoutSHA256":  "2ec2adc78a794745ec85c1770ea196be422a34f9e957550ac89d8e34705dbbd2",
+    "stderrSHA256":  "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "status":  "exited",
+    "exitCode":  1,
+    "wrapperError":  "Tool failed: uncook-help",
+    "helpTextReviewRequired":  true,
+    "uncookFlagsApproved":  false,
+    "uncookExecuted":  false,
+    "nativeResourceParserVerified":  false,
+    "nativeCookVerified":  false,
+    "nativeRenderVerified":  false,
+    "replayAllowed":  false,
+    "createdUtc":  "2026-10-09T14:56:47.8773701Z"
+}

@@ -1,0 +1,28 @@
+{
+  "createdUtc": "2026-10-11T02:02:33.934371Z",
+  "initialProofSHA256": "05d068af55d73a89714f8a81490bf8c104d850e77ee612dd331ed0ad6b98d008",
+  "manifestSHA256": "0ecca3619fb591aaf1fdb333529c2ec0ded33bff46aa61fa52694508a9b05829",
+  "owner": {
+    "executable": "C:/WitcherMod/verification/desktop-runner-v1/runtime/568ae3db125749a98cd6387147e5eaf9/bin/x64_RedKit/editor.exe",
+    "executableSHA256": "422cebbcefde36375908cdd78d097a4672ef26f28494b2f1dc09b66b7a72aa46",
+    "gameplayAuthorized": false,
+    "manifestSHA256": "0ecca3619fb591aaf1fdb333529c2ec0ded33bff46aa61fa52694508a9b05829",
+    "nativePathsVerified": false,
+    "operationId": "568ae3db125749a98cd6387147e5eaf9",
+    "phase": "launched_welcome_pending",
+    "pid": 10864,
+    "relaunchAttemptId": "db134c4bac6d41d79a11aa46047ade23",
+    "requestId": "3ef16f9e640945f78fe12649416f4d44",
+    "saveTrialAuthorized": false,
+    "schemaVersion": 1,
+    "startedUtc": "2026-10-11T02:02:14.6554151Z",
+    "welcomeObserved": false
+  },
+  "profileReceiptSHA256": "e333f15e8c2e850c152bb5e94bb7c3341aa3a37154588aa9f1a24d282a2885e7",
+  "proofSHA256": "f5a341cf8a8e0a4e449b842f070505065c04731abaeb9af2d81292d39f992a37",
+  "relaunchSpecSHA256": "282461354f8c4b17670be196876c14a37b1a0d63a57eb6bf552390deb39343ca",
+  "requireProtectionHeld": true,
+  "saveTrialAuthorized": false,
+  "schemaVersion": 2,
+  "settingsEvidencePolicy": "initial_native_paths_plus_exact_current_title_and_profile_ancestry"
+}

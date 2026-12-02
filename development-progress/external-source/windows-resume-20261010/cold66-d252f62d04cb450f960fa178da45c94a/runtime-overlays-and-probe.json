@@ -1,0 +1,81 @@
+{
+  "editorAbsent": true,
+  "overlays": [
+    {
+      "bytes": 561,
+      "path": "bin/config/base/the_traveler_shared.ini",
+      "regular": true,
+      "reparsePoint": false,
+      "sha256": "475db674af610f019ef66e660181f6ba0cf8b65aed6f53e3b83673cc5672d278"
+    },
+    {
+      "bytes": 365,
+      "path": "bin/config/r4game/user_config_matrix/pc/the_traveler_shared.xml",
+      "regular": true,
+      "reparsePoint": false,
+      "sha256": "aae737c502b4b56ad27ed648f850219e7004a141b3b25058e68492a1c39cd112"
+    },
+    {
+      "bytes": 2173,
+      "path": "bin/config/base/the_traveler_library.ini",
+      "regular": true,
+      "reparsePoint": false,
+      "sha256": "592ebb855079619a0a6e908a789d0fbd9b8c843433755daf22c23fed415c5fda"
+    },
+    {
+      "bytes": 269,
+      "path": "bin/config/r4game/user_config_matrix/pc/the_traveler_library.xml",
+      "regular": true,
+      "reparsePoint": false,
+      "sha256": "86d64419aeabca047d079d970680c83660045a3ab53b1feab7854a1d8c9c106f"
+    },
+    {
+      "bytes": 1145,
+      "path": "bin/config/base/the_traveler_presets.ini",
+      "regular": true,
+      "reparsePoint": false,
+      "sha256": "1e67f2415e425d04b2bfa1ff9e2f960d1ae85b3503e4084c969685dfd9469f4a"
+    },
+    {
+      "bytes": 198,
+      "path": "bin/config/r4game/user_config_matrix/pc/the_traveler_presets.xml",
+      "regular": true,
+      "reparsePoint": false,
+      "sha256": "b3febadec044e60ee801de6cc8a794afb3c23aa917562d593bb4ac6ff0eda3b1"
+    },
+    {
+      "bytes": 2102,
+      "path": "bin/config/base/the_traveler_branch_plans.ini",
+      "regular": true,
+      "reparsePoint": false,
+      "sha256": "2bc851263b229b16e1f8a3bdb7c386c060ab01a3ae7afdbc3b2601ea83e74045"
+    },
+    {
+      "bytes": 275,
+      "path": "bin/config/r4game/user_config_matrix/pc/the_traveler_branch_plans.xml",
+      "regular": true,
+      "reparsePoint": false,
+      "sha256": "cdbad9d24719bad962841396929d459f95c0982a15a1bc9c783ff7a00d529bc0"
+    },
+    {
+      "bytes": 1076,
+      "path": "bin/config/base/the_traveler_run_copies.ini",
+      "regular": true,
+      "reparsePoint": false,
+      "sha256": "f3dabde6605a34b33431a84a938b76bc36ed595102297c65ffb7651188c52d9f"
+    },
+    {
+      "bytes": 190,
+      "path": "bin/config/r4game/user_config_matrix/pc/the_traveler_run_copies.xml",
+      "regular": true,
+      "reparsePoint": false,
+      "sha256": "11264deaa760559aff342b629d53bbe3c57a1d854d4abff622a2cba83f210c5e"
+    }
+  ],
+  "projectProbe": {
+    "bytes": 32848,
+    "path": "C:/WitcherMod/verification/desktop-runner-v1/project/traveler_automation/workspace/scripts/local/travelerprobes/traveler_isolated_persistence.ws",
+    "present": true,
+    "sha256": "f08cec987a62692d1e306aa3388d07fda1f4f21e55286ed8d59f2170da12b2e8"
+  }
+}

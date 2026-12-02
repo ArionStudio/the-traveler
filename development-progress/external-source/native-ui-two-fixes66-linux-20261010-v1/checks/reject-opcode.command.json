@@ -1,0 +1,8 @@
+[
+  "java",
+  "-cp",
+  "/tmp/witcher-audit/ffdec/ffdec-cli.jar:/mnt/data/user/agent-state/the-traveler/native-ui-two-fixes66-linux-20261010-v1/gate",
+  "VerifySmallUiAssets",
+  "/mnt/data/user/agent-state/the-traveler/combined66-choice-diagnostics-20261010-v1/payload/panel_worldmap.candidate.swf",
+  "/mnt/data/user/agent-state/the-traveler/native-ui-two-fixes66-linux-20261010-v1/opcode.mutant.swf"
+]

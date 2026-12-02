@@ -1,0 +1,100 @@
+{
+  "schemaVersion": 1,
+  "kind": "native-deferral-cache-incident-reconciliation",
+  "createdUtc": "2026-10-09T11:32:19.409730+00:00",
+  "rawSnapshot": {
+    "path": "/mnt/data/user/agent-state/the-traveler/completion-20261008/cold-session-4c88f0b2fe504a9593ff75990064aae6/checkpoint-edit-test-native.log",
+    "sha256": "aede72bc934927798060b0033882560ba8f44ef95e926783b0a7ac7a7b502120",
+    "bytes": 8550526,
+    "metadataPath": "/mnt/data/user/agent-state/the-traveler/completion-20261008/cold-session-4c88f0b2fe504a9593ff75990064aae6/checkpoint-edit-test-native-log.json",
+    "metadataSHA256": "9dd84dab504e9b7e8cbc6ab377fd2eb30d948f99db5692fba8d2e3f65efa8872",
+    "completeAtReadStart": true,
+    "fullCurrentFileClaimed": false,
+    "sourceAtomicityVerified": false
+  },
+  "receipts": [
+    {
+      "line": 59285,
+      "text": "[2026.10.09 12:58:06][Info][Gui] Scaleform Text: 'TRAVELER_DEFERRAL_UI|stage=queued|request=31|reason=manual|count=0|navigation=false|metadata_only=true'"
+    },
+    {
+      "line": 59288,
+      "text": "[2026.10.09 12:58:06][Info][Gui] Scaleform Text: 'TRAVELER_DEFERRAL_UI|stage=dispatch|request=31|reason=apply|count=0|navigation=false|metadata_only=true'"
+    },
+    {
+      "line": 59289,
+      "text": "[2026.10.09 12:58:06][Info][Script_TheTravelerProbe] TRAVELER_DEFERRAL|schema=1|operation=defer|request=31|load=1|checkpoint_revision=5|deferral_revision=0|count=0|reason=stale_checkpoint|dependency_coverage=unknown|navigation=false|disk_durability=unverified"
+    },
+    {
+      "line": 59290,
+      "text": "[2026.10.09 12:58:06][Info][Script_TheTravelerProbe] TRAVELER_DEFERRAL_UI|schema=1|stage=published|request=31|kind=apply|reason=stale_checkpoint|applied=false|count=0|progress_mutated=false|order_mutated=false|disk_durability=unverified"
+    },
+    {
+      "line": 59291,
+      "text": "[2026.10.09 12:58:06][Info][Gui] Scaleform Text: 'TRAVELER_DEFERRAL_UI|stage=failed|request=31|reason=stale_checkpoint|count=0|navigation=false|metadata_only=true'"
+    },
+    {
+      "line": 59985,
+      "text": "[2026.10.09 13:01:39][Info][Gui] Scaleform Text: 'TRAVELER_DEFERRAL_UI|stage=queued|request=32|reason=read|count=0|navigation=false|metadata_only=true'"
+    },
+    {
+      "line": 59986,
+      "text": "[2026.10.09 13:01:39][Info][Gui] Scaleform Text: 'TRAVELER_DEFERRAL_UI|stage=dispatch|request=32|reason=read|count=0|navigation=false|metadata_only=true'"
+    },
+    {
+      "line": 59987,
+      "text": "[2026.10.09 13:01:39][Info][Script_TheTravelerProbe] TRAVELER_DEFERRAL_UI|schema=1|stage=published|request=32|kind=read|reason=|applied=false|count=0|progress_mutated=false|order_mutated=false|disk_durability=unverified"
+    },
+    {
+      "line": 59988,
+      "text": "[2026.10.09 13:01:39][Info][Gui] Scaleform Text: 'TRAVELER_DEFERRAL_UI|stage=accepted|request=32|reason=|count=0|navigation=false|metadata_only=true'"
+    },
+    {
+      "line": 60550,
+      "text": "[2026.10.09 13:05:04][Info][Gui] Scaleform Text: 'TRAVELER_DEFERRAL_UI|stage=queued|request=33|reason=manual|count=0|navigation=false|metadata_only=true'"
+    },
+    {
+      "line": 60551,
+      "text": "[2026.10.09 13:05:04][Info][Gui] Scaleform Text: 'TRAVELER_DEFERRAL_UI|stage=dispatch|request=33|reason=apply|count=0|navigation=false|metadata_only=true'"
+    },
+    {
+      "line": 60552,
+      "text": "[2026.10.09 13:05:04][Info][Script_TheTravelerProbe] TRAVELER_DEFERRAL|schema=1|operation=defer|request=33|load=1|checkpoint_revision=6|deferral_revision=1|count=1|reason=|dependency_coverage=unknown|navigation=false|disk_durability=unverified"
+    },
+    {
+      "line": 60553,
+      "text": "[2026.10.09 13:05:04][Info][Script_TheTravelerProbe] TRAVELER_DEFERRAL_UI|schema=1|stage=published|request=33|kind=apply|reason=|applied=true|count=1|progress_mutated=false|order_mutated=false|disk_durability=unverified"
+    },
+    {
+      "line": 60554,
+      "text": "[2026.10.09 13:05:04][Info][Gui] Scaleform Text: 'TRAVELER_DEFERRAL_UI|stage=accepted|request=33|reason=|count=1|navigation=false|metadata_only=true'"
+    }
+  ],
+  "independentlyReconciled": true,
+  "observedSequence": [
+    {
+      "request": 31,
+      "kind": "apply",
+      "reason": "stale_checkpoint",
+      "applied": false,
+      "count": 0
+    },
+    {
+      "request": 32,
+      "kind": "read",
+      "success": true,
+      "count": 0
+    },
+    {
+      "request": 33,
+      "kind": "apply",
+      "reason": "",
+      "applied": true,
+      "count": 1
+    }
+  ],
+  "conclusion": "Native request 31 was rejected as stale_checkpoint. Explicit read 32 succeeded; retry 33 applied one deferral. Private source regressions reproduce the cache invalidation mechanism.",
+  "privateRepairNativeTested": false,
+  "diskDurabilityVerified": false,
+  "windowsOperations": false
+}

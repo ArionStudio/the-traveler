@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "recordedAtUtc": "2026-10-11T12:04:57.672389+00:00",
+  "status": "69 native scripts compiled, official Map UI imported with eight byte-identical ABC blocks, nine files installed in isolated clone; native cold-load and rendered acceptance in progress",
+  "index": {
+    "path": "/home/user/projects/private/the-traveler/mod-development/native-catalogue-identity-v2.json",
+    "sha256": "ffbbb7e4a32e04ef3c2da64c12f6398611201b27162ae5609cbdb195fcbc7264"
+  },
+  "nativeSourceManifestSHA256": "628213afdc0e6132b9d335fbf74576d2a31e53b4522d7748cde7e6f864568cf7",
+  "questRecords": 452,
+  "objectiveRecords": 2946,
+  "ambiguousRuntimePairsBlocked": 12,
+  "staticProgressAndAvailability": "unknown",
+  "coordinatesIncluded": false,
+  "routeEligible": false,
+  "nativeCompiled": true,
+  "officiallyImported": true,
+  "installed": true,
+  "nativeRenderingVerified": false,
+  "nativeSaveReloadVerified": false,
+  "evidence": {
+    "checks": {
+      "path": "/mnt/data/user/agent-state/the-traveler/completion-20261011/checks71-authored-v2/receipt.json",
+      "sha256": "cca4435b9f54f0e595b94e05b88d8974b6c67343a1115cc20ea3c13789006a5e"
+    },
+    "compile": {
+      "path": "/mnt/data/user/agent-state/the-traveler/completion-20261011/compile71-authored-v1/operation.json",
+      "sha256": "f6726b32bfc42878ea67ea6c881ad1848bacc740c8571419f43d48360f7148b0"
+    },
+    "flash": {
+      "path": "/mnt/data/user/agent-state/the-traveler/completion-20261011/map71-authored-v2/report.json",
+      "sha256": "6633b44c6eed636e2f97a03dae04cab3fcea3dd34a50a4a709c3a9ec61665e30"
+    },
+    "import": {
+      "path": "/mnt/data/user/agent-state/the-traveler/completion-20261011/import71-authored-v1/native-import-evidence.json",
+      "sha256": "8907a94fde05c6a4b07efe80fcc5a2018a10840ff7f149973e79ba365f7667e7"
+    },
+    "importedABC": {
+      "path": "/mnt/data/user/agent-state/the-traveler/completion-20261011/import71-authored-v1/abc-preservation.json",
+      "sha256": "d32d1bf333c794c96864c76af363034b7ab27a790f0c3d3bed1b8529d88bc74d"
+    },
+    "deployment": {
+      "path": "/mnt/data/user/agent-state/the-traveler/completion-20261011/deploy71-authored-v1/receipt.json",
+      "sha256": "b22faef09477e154d6868c895050cc34c7c7423f086d26509cdace5b63abd5df"
+    },
+    "localization": {
+      "path": "/mnt/data/user/agent-state/the-traveler/completion-20261011/localization71-authored-v1/preparation.json",
+      "sha256": "00b2b33866ad85d6e45b29a8ced18caa615eb6d19e4a888d039f57bb6ac22c08"
+    }
+  }
+}

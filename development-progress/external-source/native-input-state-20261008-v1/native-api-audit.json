@@ -1,0 +1,76 @@
+{
+  "schemaVersion": 1,
+  "actualNativeImportSourceReferences": [
+    {
+      "path": "/tmp/witcher-feasibility-current/ground-route-full-imports/scripts/engine/game.ws",
+      "sha256": "bd08072a0d58b33cde9ee67d32193491989a4a4becaaa3988868e69262137af4",
+      "references": [
+        {
+          "symbol": "IsActive",
+          "line": 19,
+          "declaration": "import final function IsActive() : bool;"
+        },
+        {
+          "symbol": "IsActivelyPaused",
+          "line": 49,
+          "declaration": "import final function IsActivelyPaused() : bool;"
+        }
+      ]
+    },
+    {
+      "path": "/tmp/witcher-feasibility-current/ground-route-full-imports/scripts/game/inputManager.ws",
+      "sha256": "9aa531cf1642408bfeabeb799fe5170e71e0d5a659983d934c28d52558a113a5",
+      "references": [
+        {
+          "symbol": "GetContext",
+          "line": 43,
+          "declaration": "import final function GetContext() : name;"
+        },
+        {
+          "symbol": "GetLastUsedDeviceName",
+          "line": 69,
+          "declaration": "import final function GetLastUsedDeviceName() : name;"
+        },
+        {
+          "symbol": "LastUsedPCInput",
+          "line": 55,
+          "declaration": "import final function LastUsedPCInput() : bool;"
+        },
+        {
+          "symbol": "LastUsedGamepad",
+          "line": 56,
+          "declaration": "import final function LastUsedGamepad() : bool;"
+        },
+        {
+          "symbol": "IsMousePresent",
+          "line": 64,
+          "declaration": "function IsMousePresent() : bool"
+        }
+      ]
+    },
+    {
+      "path": "/tmp/witcher-feasibility-current/ground-route-full-imports/scripts/game/gui/r4guimanager.ws",
+      "sha256": "5d3b3c9259364c15a071a55f2fd7d90185cba1dbe0c065ae9b9e50d307748312",
+      "references": [
+        {
+          "symbol": "mouseCursorRequestStack",
+          "line": 164,
+          "declaration": "public var mouseCursorRequestStack : int;"
+        }
+      ]
+    },
+    {
+      "path": "/tmp/witcher-feasibility-current/ground-route-full-imports/scripts/game/gui/menus/commonMenu.ws",
+      "sha256": "65182abd51d8116343eda68e2d46b40a6c653e24ae2b1f7fd8788b7a17290331",
+      "references": [
+        {
+          "symbol": "m_contextInputBlocked",
+          "line": 30,
+          "declaration": "public var m_contextInputBlocked : bool; default m_contextInputBlocked = false;"
+        }
+      ]
+    }
+  ],
+  "nativeCompilerProof": false,
+  "receiver": "CInputManager captured from theInput; CGame inherited methods on CR4Game; exact claimed CR4CommonMenu/CR4MapMenu handles"
+}

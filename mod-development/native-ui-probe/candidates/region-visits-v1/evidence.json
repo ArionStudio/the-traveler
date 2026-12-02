@@ -1,0 +1,93 @@
+{
+  "schemaVersion": 1,
+  "recordedAtUtc": "2026-10-11T12:04:57.672389+00:00",
+  "candidateVersion": 70,
+  "feature": "Save-bound native region observation and single-activity next-visit deferral",
+  "status": "Integrated in native71; 69 native scripts compiled, official combined UI imported, installed in isolated clone; region-return runtime and disk-persistence acceptance pending",
+  "sourceFiles": 68,
+  "nativeSourceManifestSHA256": "a5b1fadb233d2e6a8612d887db06b4a418e117ec9c5bb789fd15d2748cf96651",
+  "mapSourceSHA256": "ae850aaf9aa3a397b35af2e0b2f2508584785fd6478f21858d5c9f19d29f97b6",
+  "compiledMapSWFSHA256": "0410487a56dde37e04752e4bfaca73f0949c4ab2368159ff0938e467d73fe42b",
+  "localizationLanguages": 17,
+  "newNativeTextVersions": 51,
+  "sourceRegionChecks": 15,
+  "regionMutantsRejected": 4,
+  "composedLayoutChecks": 12,
+  "layoutMutantsRejected": 5,
+  "composedFocusChecks": 36,
+  "focusMutantsRejected": 16,
+  "cacheChecks": 8,
+  "cacheMutantsRejected": 7,
+  "originalAssetsPreserved": 852,
+  "unrelatedFlashCodeBlocksPreserved": 7,
+  "nativeCompiled": true,
+  "officiallyImported": true,
+  "installed": true,
+  "nativeRenderingVerified": false,
+  "physicalControllerVerified": false,
+  "nativeSaveReloadVerified": false,
+  "wholeLocationVisitDeferralImplemented": false,
+  "native69DestinationActionVerified": false,
+  "evidence": {
+    "nativeSource": {
+      "path": "/mnt/data/user/agent-state/the-traveler/completion-20261011/native70-region-visits-v2/preparation.json",
+      "sha256": "5864d0e59dde64b5ddd424ec6848ab8e44023898010213793973f5015c484622"
+    },
+    "mapCompilation": {
+      "path": "/mnt/data/user/agent-state/the-traveler/completion-20261011/map70-region-visits-v2/report.json",
+      "sha256": "97a26686904f62c466c6f61515aada94228fa83d0733491a73f2c879b3c1420f"
+    },
+    "sourceChecks": {
+      "path": "/mnt/data/user/agent-state/the-traveler/completion-20261011/checks70-region-v2/receipt.json",
+      "sha256": "ef76f2f5baf51317368492bdff3b5700db28fd4ef34bf65c44180976c725c59d"
+    },
+    "localization": {
+      "path": "/mnt/data/user/agent-state/the-traveler/completion-20261011/localization70-region-v1/preparation.json",
+      "sha256": "9a14b525b90e1d6a1072bf6539a361e8cac8d9c6fed53cd8447e57eb287cc022"
+    },
+    "officialImportPlan": {
+      "path": "/mnt/data/user/agent-state/the-traveler/completion-20261011/import70-region-v2/preparation.json",
+      "sha256": "2529f666bbe5d89fdd37a0070403273bb422d03b19a05331bca6850e11cdf03b"
+    },
+    "closedPriorSession": {
+      "path": "/mnt/data/user/agent-state/the-traveler/windows-resume-20261010/cold69-intel-next-window20-9c8127fa335949ff9ab0f508f8623445/normal-close.json",
+      "sha256": "536f230c8a3a94ad6dba05fbf56af80b55fb86b8ea94e03f3e0a3f4e3950c5ba"
+    }
+  },
+  "windowsAuthorization": {
+    "scope": "Continue isolated Windows implementation and testing through project completion",
+    "userInstruction": "I said finish project not to stop at any point",
+    "recordedAtUtc": "2026-10-11T11:30:37.860101+00:00",
+    "revocable": true
+  },
+  "integratedCandidate71Evidence": {
+    "checks": {
+      "path": "/mnt/data/user/agent-state/the-traveler/completion-20261011/checks71-authored-v2/receipt.json",
+      "sha256": "cca4435b9f54f0e595b94e05b88d8974b6c67343a1115cc20ea3c13789006a5e"
+    },
+    "compile": {
+      "path": "/mnt/data/user/agent-state/the-traveler/completion-20261011/compile71-authored-v1/operation.json",
+      "sha256": "f6726b32bfc42878ea67ea6c881ad1848bacc740c8571419f43d48360f7148b0"
+    },
+    "flash": {
+      "path": "/mnt/data/user/agent-state/the-traveler/completion-20261011/map71-authored-v2/report.json",
+      "sha256": "6633b44c6eed636e2f97a03dae04cab3fcea3dd34a50a4a709c3a9ec61665e30"
+    },
+    "import": {
+      "path": "/mnt/data/user/agent-state/the-traveler/completion-20261011/import71-authored-v1/native-import-evidence.json",
+      "sha256": "8907a94fde05c6a4b07efe80fcc5a2018a10840ff7f149973e79ba365f7667e7"
+    },
+    "importedABC": {
+      "path": "/mnt/data/user/agent-state/the-traveler/completion-20261011/import71-authored-v1/abc-preservation.json",
+      "sha256": "d32d1bf333c794c96864c76af363034b7ab27a790f0c3d3bed1b8529d88bc74d"
+    },
+    "deployment": {
+      "path": "/mnt/data/user/agent-state/the-traveler/completion-20261011/deploy71-authored-v1/receipt.json",
+      "sha256": "b22faef09477e154d6868c895050cc34c7c7423f086d26509cdace5b63abd5df"
+    },
+    "localization": {
+      "path": "/mnt/data/user/agent-state/the-traveler/completion-20261011/localization71-authored-v1/preparation.json",
+      "sha256": "00b2b33866ad85d6e45b29a8ced18caa615eb6d19e4a888d039f57bb6ac22c08"
+    }
+  }
+}

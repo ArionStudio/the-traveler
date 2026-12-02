@@ -1,0 +1,17 @@
+{
+  "operation": "open",
+  "command": "traveler_test_map_open(2210)",
+  "identity": {
+    "pid": 25004,
+    "startedUtc": "2026-10-08T08:55:08.5850770Z",
+    "hwnd": 1381664
+  },
+  "sourceToken": "native-map-lifecycle-v1",
+  "mapToken": 2210,
+  "requestToken": 2210,
+  "proofId": "3e0d025c7cac4cd9bd4ed37dc5b9dd3a",
+  "inputIds": [
+    "abc83169654c483caa8c816e27ce268a",
+    "2b41a68a099e42f788dd03c8a807bf89"
+  ]
+}

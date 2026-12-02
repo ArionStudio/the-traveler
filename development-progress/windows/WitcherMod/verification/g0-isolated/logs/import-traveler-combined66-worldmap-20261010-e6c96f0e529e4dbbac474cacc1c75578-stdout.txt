@@ -1,0 +1,160 @@
+[2026.10.10 13:32:03][Error][Core] CreateFile failed to open 'c:\users\user\documents\witcherplanner-verification\base\mods.settings' for reading. GetLastError() returned 0x3
+[2026.10.10 13:32:03][Error][Core] CreateFile failed to open 'C:\Users\user\Documents\WitcherPlanner-Verification\mods.settings' for reading. GetLastError() returned 0x2
+[2026.10.10 13:32:03][Error][Core] CreateFile failed to open 'C:\Users\user\Documents\WitcherPlanner-Verification\\editoruser.settings' for reading. GetLastError() returned 0x2
+[2026.10.10 13:32:03][Error][Core] CreateFile failed to open 'C:\Users\user\Documents\WitcherPlanner-Verification\\editoruser.settings.bak' for reading. GetLastError() returned 0x2
+[2026.10.10 13:32:03][Error][Core] CreateFile failed to open 'C:\Users\user\Documents\WitcherPlanner-Verification\\profile.settings' for reading. GetLastError() returned 0x2
+[2026.10.10 13:32:03][Error][Core] CreateFile failed to open 'C:\Users\user\Documents\WitcherPlanner-Verification\\profile.settings.bak' for reading. GetLastError() returned 0x2
+[2026.10.10 13:32:03][Error][Engine] Connection to local sqlite string database failed.
+[2026.10.10 13:32:03][Error][Engine] Unable to open lang file(s)
+[2026.10.10 13:32:03][Error][Assertion] Assertion Failed: Fatal: fileDesc.iFileSize > 0
+Init.bnk file size == 0 !
+E:\Main.Lava\dev\src\common\engine\soundFileLoader.cpp(280)
+
+Debug Information
+================================================================
+
+Commandline: "C:\WitcherMod\verification\g0-isolated\toolkit\bin\x64_RedKit\wcc_lite.exe" import -depot=local -file=C:/WitcherMod/verification/native-map-slice-v1/manual-candidates/import-traveler-combined66-worldmap-20261010-e6c96f0e529e4dbbac474cacc1c75578/source/panel_worldmap.swf -out=C:/WitcherMod/verification/native-map-slice-v1/manual-candidates/import-traveler-combined66-worldmap-20261010-e6c96f0e529e4dbbac474cacc1c75578/outputs/panel_worldmap.redswf -agreetoterms -noninteractivecrash -uncookDir C:/WitcherMod/verification/g0-isolated/depot/ -workspaceDir C:/WitcherMod/verification/native-map-slice-v1/manual-candidates/import-traveler-combined66-worldmap-20261010-e6c96f0e529e4dbbac474cacc1c75578/workspace/ 
+
+Current Thread:
+
+Thread ID: 6944
+
+callstack:
+Scaleform::Render::Matrix4x4<float>::SetIdentity() + 0x2a92e7 - <Unknown File>(0)
+Scaleform::Render::Matrix4x4<float>::SetIdentity() + 0x176068a - <Unknown File>(0)
+Scaleform::Render::Matrix4x4<float>::SetIdentity() + 0x175fa7f - <Unknown File>(0)
+AK::StreamMgr::SetFileLocationResolver() + 0x7666 - <Unknown File>(0)
+AK::StreamMgr::SetFileLocationResolver() + 0x88e9 - <Unknown File>(0)
+BaseThreadInitThunk() + 0x17 - <Unknown File>(0)
+RtlUserThreadStart() + 0x2c - <Unknown File>(0)
+
+================================================================
+
+ScriptCallstack
+
+     NOT IN MAIN THREAD
+
+================================================================
+
+
+[2026.10.10 13:32:03][Error][Assertion] Assertion Failed: Fatal: handle != Red::IO::CAsyncFileHandleCache::INVALID_FILE_HANDLE
+Init.bnk file handle is invalid !
+E:\Main.Lava\dev\src\common\engine\soundFileLoader.cpp(281)
+
+Debug Information
+================================================================
+
+Commandline: "C:\WitcherMod\verification\g0-isolated\toolkit\bin\x64_RedKit\wcc_lite.exe" import -depot=local -file=C:/WitcherMod/verification/native-map-slice-v1/manual-candidates/import-traveler-combined66-worldmap-20261010-e6c96f0e529e4dbbac474cacc1c75578/source/panel_worldmap.swf -out=C:/WitcherMod/verification/native-map-slice-v1/manual-candidates/import-traveler-combined66-worldmap-20261010-e6c96f0e529e4dbbac474cacc1c75578/outputs/panel_worldmap.redswf -agreetoterms -noninteractivecrash -uncookDir C:/WitcherMod/verification/g0-isolated/depot/ -workspaceDir C:/WitcherMod/verification/native-map-slice-v1/manual-candidates/import-traveler-combined66-worldmap-20261010-e6c96f0e529e4dbbac474cacc1c75578/workspace/ 
+
+Current Thread:
+
+Thread ID: 6944
+
+callstack:
+Scaleform::Render::Matrix4x4<float>::SetIdentity() + 0x2a92e7 - <Unknown File>(0)
+Scaleform::Render::Matrix4x4<float>::SetIdentity() + 0x17606bc - <Unknown File>(0)
+Scaleform::Render::Matrix4x4<float>::SetIdentity() + 0x175fa7f - <Unknown File>(0)
+AK::StreamMgr::SetFileLocationResolver() + 0x7666 - <Unknown File>(0)
+AK::StreamMgr::SetFileLocationResolver() + 0x88e9 - <Unknown File>(0)
+BaseThreadInitThunk() + 0x17 - <Unknown File>(0)
+RtlUserThreadStart() + 0x2c - <Unknown File>(0)
+
+================================================================
+
+ScriptCallstack
+
+     NOT IN MAIN THREAD
+
+================================================================
+
+
+[2026.10.10 13:32:03][Error][Assertion] Assertion Failed: Fatal: fileDesc.iFileSize > 0
+Init.bnk file size == 0 !
+E:\Main.Lava\dev\src\common\engine\soundFileLoader.cpp(280)
+
+Debug Information
+================================================================
+
+Commandline: "C:\WitcherMod\verification\g0-isolated\toolkit\bin\x64_RedKit\wcc_lite.exe" import -depot=local -file=C:/WitcherMod/verification/native-map-slice-v1/manual-candidates/import-traveler-combined66-worldmap-20261010-e6c96f0e529e4dbbac474cacc1c75578/source/panel_worldmap.swf -out=C:/WitcherMod/verification/native-map-slice-v1/manual-candidates/import-traveler-combined66-worldmap-20261010-e6c96f0e529e4dbbac474cacc1c75578/outputs/panel_worldmap.redswf -agreetoterms -noninteractivecrash -uncookDir C:/WitcherMod/verification/g0-isolated/depot/ -workspaceDir C:/WitcherMod/verification/native-map-slice-v1/manual-candidates/import-traveler-combined66-worldmap-20261010-e6c96f0e529e4dbbac474cacc1c75578/workspace/ 
+
+Current Thread:
+
+Thread ID: 6944
+
+callstack:
+Scaleform::Render::Matrix4x4<float>::SetIdentity() + 0x2a92e7 - <Unknown File>(0)
+Scaleform::Render::Matrix4x4<float>::SetIdentity() + 0x176068a - <Unknown File>(0)
+Scaleform::Render::Matrix4x4<float>::SetIdentity() + 0x175fa7f - <Unknown File>(0)
+AK::StreamMgr::SetFileLocationResolver() + 0x7666 - <Unknown File>(0)
+AK::StreamMgr::SetFileLocationResolver() + 0x88e9 - <Unknown File>(0)
+BaseThreadInitThunk() + 0x17 - <Unknown File>(0)
+RtlUserThreadStart() + 0x2c - <Unknown File>(0)
+
+================================================================
+
+ScriptCallstack
+
+     NOT IN MAIN THREAD
+
+================================================================
+
+
+[2026.10.10 13:32:03][Error][Assertion] Assertion Failed: Fatal: handle != Red::IO::CAsyncFileHandleCache::INVALID_FILE_HANDLE
+Init.bnk file handle is invalid !
+E:\Main.Lava\dev\src\common\engine\soundFileLoader.cpp(281)
+
+Debug Information
+================================================================
+
+Commandline: "C:\WitcherMod\verification\g0-isolated\toolkit\bin\x64_RedKit\wcc_lite.exe" import -depot=local -file=C:/WitcherMod/verification/native-map-slice-v1/manual-candidates/import-traveler-combined66-worldmap-20261010-e6c96f0e529e4dbbac474cacc1c75578/source/panel_worldmap.swf -out=C:/WitcherMod/verification/native-map-slice-v1/manual-candidates/import-traveler-combined66-worldmap-20261010-e6c96f0e529e4dbbac474cacc1c75578/outputs/panel_worldmap.redswf -agreetoterms -noninteractivecrash -uncookDir C:/WitcherMod/verification/g0-isolated/depot/ -workspaceDir C:/WitcherMod/verification/native-map-slice-v1/manual-candidates/import-traveler-combined66-worldmap-20261010-e6c96f0e529e4dbbac474cacc1c75578/workspace/ 
+
+Current Thread:
+
+Thread ID: 6944
+
+callstack:
+Scaleform::Render::Matrix4x4<float>::SetIdentity() + 0x2a92e7 - <Unknown File>(0)
+Scaleform::Render::Matrix4x4<float>::SetIdentity() + 0x17606bc - <Unknown File>(0)
+Scaleform::Render::Matrix4x4<float>::SetIdentity() + 0x175fa7f - <Unknown File>(0)
+AK::StreamMgr::SetFileLocationResolver() + 0x7666 - <Unknown File>(0)
+AK::StreamMgr::SetFileLocationResolver() + 0x88e9 - <Unknown File>(0)
+BaseThreadInitThunk() + 0x17 - <Unknown File>(0)
+RtlUserThreadStart() + 0x2c - <Unknown File>(0)
+
+================================================================
+
+ScriptCallstack
+
+     NOT IN MAIN THREAD
+
+================================================================
+
+
+[2026.10.10 13:32:03][Error][RedIO] CAsyncFileHandleCache::FindCacheEntryByHandle_NoSync: Stale or invalid file handle '0' used
+[2026.10.10 13:32:03][Error][Wwise_Global] Cannot open file Init.bnk in path(s): 
+[2026.10.10 13:32:03][Error][Wwise_Global] Bank Load Failed Name: 1355168291
+[2026.10.10 13:32:03][Error][SoundFileLoader] Depot path soundbanks\pc\ does not exist. Aborting CSoundFileLoader::Init()
+[2026.10.10 13:32:11][Error][Core] CreateFile failed to open 'C:\WitcherMod\verification\g0-isolated\toolkit\bin\config\r4game\legacy\user.ini' for reading. GetLastError() returned 0x2
+[2026.10.10 13:32:11][Error][Core] CreateFile failed to open 'C:\WitcherMod\verification\g0-isolated\toolkit\bin\config\r4game\legacy\gameplay.ini' for reading. GetLastError() returned 0x2
+[2026.10.10 13:32:11][Error][Core] CreateFile failed to open 'C:\WitcherMod\verification\g0-isolated\toolkit\bin\config\r4game\legacy\explorations.ini' for reading. GetLastError() returned 0x2
+[2026.10.10 13:32:11][Error][Core] CreateFile failed to open 'c:\witchermod\verification\g0-isolated\toolkit\bin\config\r4game\legacy\base\lod.ini' for reading. GetLastError() returned 0x2
+[2026.10.10 13:32:11][Error][Core] CreateFile failed to open 'C:\WitcherMod\verification\g0-isolated\toolkit\bin\config\r4game\legacy\lod.ini' for reading. GetLastError() returned 0x2
+[2026.10.10 13:32:13][Error][Wwise_Global] SoundEngine is not initialized yet or Init bank has not been loaded. Function: AK::SoundEngine::AddOutput.
+[2026.10.10 13:32:13][Error][Core] CreateFile failed to open 'C:\WitcherMod\verification\g0-isolated\toolkit\bin\config\r4game\legacy\input_qwerty.ini' for reading. GetLastError() returned 0x2
+[2026.10.10 13:32:13][Error][Core] CreateFile failed to open 'C:\WitcherMod\verification\g0-isolated\toolkit\bin\config\r4game\legacy\community.ini' for reading. GetLastError() returned 0x2
+[2026.10.10 13:32:13][Error][Core] CreateFile failed to open 'c:\witchermod\verification\g0-isolated\toolkit\bin\config\r4game\legacy\base\debug.ini' for reading. GetLastError() returned 0x2
+[2026.10.10 13:32:13][Error][Core] CreateFile failed to open 'C:\WitcherMod\verification\g0-isolated\toolkit\bin\config\r4game\legacy\debug.ini' for reading. GetLastError() returned 0x2
+[2026.10.10 13:32:13][Info][WCC] Starting commandlet 'import'
+[2026.10.10 13:32:13][Info][WCC] Options: 'C:\WitcherMod\verification\g0-isolated\toolkit\bin\x64_RedKit\wcc_lite.exe import -depot=local -file=C:/WitcherMod/verification/native-map-slice-v1/manual-candidates/import-traveler-combined66-worldmap-20261010-e6c96f0e529e4dbbac474cacc1c75578/source/panel_worldmap.swf -out=C:/WitcherMod/verification/native-map-slice-v1/manual-candidates/import-traveler-combined66-worldmap-20261010-e6c96f0e529e4dbbac474cacc1c75578/outputs/panel_worldmap.redswf -uncookDir C:/WitcherMod/verification/g0-isolated/depot/ -workspaceDir C:/WitcherMod/verification/native-map-slice-v1/manual-candidates/import-traveler-combined66-worldmap-20261010-e6c96f0e529e4dbbac474cacc1c75578/workspace/'
+[2026.10.10 13:32:13][Info][WCC] ---------------------------------------------------------------
+[2026.10.10 13:32:13][Info][WCC] Using local depot
+GFxExport v4.01 for SDK v4.3.27, (c) 2006-2011 Scaleform Corporation
+This program uses:
+	NVIDIA Texture Tools 2, (c) 2007 NVIDIA Corporation
+	PVRTexLib (c) 2010, Imagination Technologies Ltd.
+100%Loading SWF file: C:/WitcherMod/verification/native-map-slice-v1/manual-candidates/import-traveler-combined66-worldmap-20261010-e6c96f0e529e4dbbac474cacc1c75578/source/panel_worldmap.swf - Processing 180 images - 
+  0%  1%  1%  2%  2%  3%  3%  4%  5%  5%  6%  6%  7%  7%  8%  8%  9% 10% 10% 11% 11% 12% 12% 13% 13% 14% 15% 15% 16% 16% 17% 17% 18% 18% 19% 20% 20% 21% 21% 22% 22% 23% 23% 24% 25% 25% 26% 26% 27% 27% 28% 28% 29% 30% 30% 31% 31% 32% 32% 33% 33% 34% 35% 35% 36% 36% 37% 37% 38% 38% 39% 40% 40% 41% 41% 42% 42% 43% 43% 44% 45% 45% 46% 46% 47% 47% 48% 48% 49% 50% 50% 51% 51% 52% 52% 53% 53% 54% 55% 55% 56% 56% 57% 57% 58% 58% 59% 60% 60% 61% 61% 62% 62% 63% 63% 64% 65% 65% 66% 66% 67% 67% 68% 68% 69% 70% 70% 71% 71% 72% 72% 73% 73% 74% 75% 75% 76% 76% 77% 77% 78% 78% 79% 80% 80% 81% 81% 82% 82% 83% 83% 84% 85% 85% 86% 86% 87% 87% 88% 88% 89% 90% 90% 91% 91% 92% 92% 93% 93% 94% 95% 95% 96% 96% 97% 97% 98% 98% 99%100%Total images written: 5
+Saving list of generated files as 'C:\WitcherMod\verification\g0-isolated\tool-temp\gfximport{5EF2E4DF-45E73027-4FEED48F-2ADC604D}\panel_worldmap\panel_worldmap.lst'
+Saving stripped SWF file as 'C:\WitcherMod\verification\g0-isolated\tool-temp\gfximport{5EF2E4DF-45E73027-4FEED48F-2ADC604D}\panel_worldmap\panel_worldmap.gfx'
+[2026.10.10 13:32:14][Info][WCC] Imported file 'C:/WitcherMod/verification/native-map-slice-v1/manual-candidates/import-traveler-combined66-worldmap-20261010-e6c96f0e529e4dbbac474cacc1c75578/outputs/panel_worldmap.redswf' from 'C:/WitcherMod/verification/native-map-slice-v1/manual-candidates/import-traveler-combined66-worldmap-20261010-e6c96f0e529e4dbbac474cacc1c75578/source/panel_worldmap.swf'!
+[2026.10.10 13:32:14][Info][WCC] ---------------------------------------------------------------

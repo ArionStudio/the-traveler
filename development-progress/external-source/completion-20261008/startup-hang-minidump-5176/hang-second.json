@@ -1,0 +1,3035 @@
+{
+  "schemaVersion": 1,
+  "dumpSHA256": "ed4baa1658616cc705ada362db921229da566084d8619d9684804b9e39bec106",
+  "bytes": 129959,
+  "flags": "0x201020",
+  "streams": {
+    "3": {
+      "size": 532,
+      "rva": 1632
+    },
+    "17": {
+      "size": 716,
+      "rva": 2164
+    },
+    "4": {
+      "size": 17932,
+      "rva": 2880
+    },
+    "14": {
+      "size": 156,
+      "rva": 20812
+    },
+    "13": {
+      "size": 24464,
+      "rva": 20968
+    },
+    "5": {
+      "size": 2372,
+      "rva": 88611
+    },
+    "7": {
+      "size": 56,
+      "rva": 212
+    },
+    "15": {
+      "size": 1364,
+      "rva": 268
+    },
+    "21": {
+      "size": 524,
+      "rva": 45432
+    },
+    "22": {
+      "size": 152,
+      "rva": 45956
+    },
+    "24": {
+      "size": 64,
+      "rva": 46108
+    }
+  },
+  "exceptionStreamPresent": false,
+  "threadInfoPresent": true,
+  "threads": [
+    {
+      "threadId": 24812,
+      "suspendCount": 0,
+      "stackBytes": 8328,
+      "threadInfo": {
+        "dumpFlags": "0x0",
+        "dumpError": "0x0",
+        "exitStatus": "0x103",
+        "createTime": 134359698021249587,
+        "exitTime": 0,
+        "kernelMs": 3328.125,
+        "userMs": 1015.625,
+        "startAddress": "0x7ff7f5176160",
+        "startModule": {
+          "name": "C:\\WitcherMod\\verification\\desktop-runner-v1\\runtime\\568ae3db125749a98cd6387147e5eaf9\\bin\\x64_RedKit\\editor.exe",
+          "rva": "0x4206160",
+          "base": "0x7ff7f0f70000"
+        }
+      },
+      "registers": {
+        "RAX": "0x14d",
+        "RCX": "0x103c",
+        "RDX": "0x0",
+        "RBX": "0x12ba5f47a40",
+        "RSP": "0x1023fdf78",
+        "RBP": "0x1023fe370",
+        "RSI": "0x12ba33089c0",
+        "RDI": "0x1000",
+        "R8": "0x0",
+        "R9": "0x0",
+        "R10": "0x103c",
+        "R11": "0x103c",
+        "R12": "0x12ba5f47a68",
+        "R13": "0x0",
+        "R14": "0x1023fe2e8",
+        "R15": "0x1",
+        "RIP": "0x7ff938e23754"
+      },
+      "instructionModule": {
+        "name": "C:\\Windows\\System32\\ntdll.dll",
+        "rva": "0x163754",
+        "base": "0x7ff938cc0000"
+      },
+      "candidateStackPointers": [
+        {
+          "stackOffset": "0x0",
+          "address": "0x7ff93608347e",
+          "module": {
+            "name": "C:\\Windows\\System32\\KERNELBASE.dll",
+            "rva": "0x9347e",
+            "base": "0x7ff935ff0000"
+          }
+        },
+        {
+          "stackOffset": "0x10",
+          "address": "0x7ff7f2771c7d",
+          "module": {
+            "name": "C:\\WitcherMod\\verification\\desktop-runner-v1\\runtime\\568ae3db125749a98cd6387147e5eaf9\\bin\\x64_RedKit\\editor.exe",
+            "rva": "0x1801c7d",
+            "base": "0x7ff7f0f70000"
+          }
+        },
+        {
+          "stackOffset": "0x20",
+          "address": "0x7ff7f27719bf",
+          "module": {
+            "name": "C:\\WitcherMod\\verification\\desktop-runner-v1\\runtime\\568ae3db125749a98cd6387147e5eaf9\\bin\\x64_RedKit\\editor.exe",
+            "rva": "0x18019bf",
+            "base": "0x7ff7f0f70000"
+          }
+        },
+        {
+          "stackOffset": "0xa0",
+          "address": "0x7ff7f4a1c965",
+          "module": {
+            "name": "C:\\WitcherMod\\verification\\desktop-runner-v1\\runtime\\568ae3db125749a98cd6387147e5eaf9\\bin\\x64_RedKit\\editor.exe",
+            "rva": "0x3aac965",
+            "base": "0x7ff7f0f70000"
+          }
+        },
+        {
+          "stackOffset": "0x1f0",
+          "address": "0x7ff7f2757c26",
+          "module": {
+            "name": "C:\\WitcherMod\\verification\\desktop-runner-v1\\runtime\\568ae3db125749a98cd6387147e5eaf9\\bin\\x64_RedKit\\editor.exe",
+            "rva": "0x17e7c26",
+            "base": "0x7ff7f0f70000"
+          }
+        },
+        {
+          "stackOffset": "0x220",
+          "address": "0x7ff7f273e4e1",
+          "module": {
+            "name": "C:\\WitcherMod\\verification\\desktop-runner-v1\\runtime\\568ae3db125749a98cd6387147e5eaf9\\bin\\x64_RedKit\\editor.exe",
+            "rva": "0x17ce4e1",
+            "base": "0x7ff7f0f70000"
+          }
+        },
+        {
+          "stackOffset": "0x240",
+          "address": "0x7ff7fcd92a00",
+          "module": {
+            "name": "C:\\WitcherMod\\verification\\desktop-runner-v1\\runtime\\568ae3db125749a98cd6387147e5eaf9\\bin\\x64_RedKit\\editor.exe",
+            "rva": "0xbe22a00",
+            "base": "0x7ff7f0f70000"
+          }
+        },
+        {
+          "stackOffset": "0x270",
+          "address": "0x7ff7fcd92a00",
+          "module": {
+            "name": "C:\\WitcherMod\\verification\\desktop-runner-v1\\runtime\\568ae3db125749a98cd6387147e5eaf9\\bin\\x64_RedKit\\editor.exe",
+            "rva": "0xbe22a00",
+            "base": "0x7ff7f0f70000"
+          }
+        },
+        {
+          "stackOffset": "0x280",
+          "address": "0x7ff7f142a8fe",
+          "module": {
+            "name": "C:\\WitcherMod\\verification\\desktop-runner-v1\\runtime\\568ae3db125749a98cd6387147e5eaf9\\bin\\x64_RedKit\\editor.exe",
+            "rva": "0x4ba8fe",
+            "base": "0x7ff7f0f70000"
+          }
+        },
+        {
+          "stackOffset": "0x2c0",
+          "address": "0x7ff7f494fed9",
+          "module": {
+            "name": "C:\\WitcherMod\\verification\\desktop-runner-v1\\runtime\\568ae3db125749a98cd6387147e5eaf9\\bin\\x64_RedKit\\editor.exe",
+            "rva": "0x39dfed9",
+            "base": "0x7ff7f0f70000"
+          }
+        },
+        {
+          "stackOffset": "0x2f0",
+          "address": "0x7ff7f4a01800",
+          "module": {
+            "name": "C:\\WitcherMod\\verification\\desktop-runner-v1\\runtime\\568ae3db125749a98cd6387147e5eaf9\\bin\\x64_RedKit\\editor.exe",
+            "rva": "0x3a91800",
+            "base": "0x7ff7f0f70000"
+          }
+        },
+        {
+          "stackOffset": "0x3d0",
+          "address": "0x7ff7f142d47f",
+          "module": {
+            "name": "C:\\WitcherMod\\verification\\desktop-runner-v1\\runtime\\568ae3db125749a98cd6387147e5eaf9\\bin\\x64_RedKit\\editor.exe",
+            "rva": "0x4bd47f",
+            "base": "0x7ff7f0f70000"
+          }
+        },
+        {
+          "stackOffset": "0x410",
+          "address": "0x7ff7f2771c7d",
+          "module": {
+            "name": "C:\\WitcherMod\\verification\\desktop-runner-v1\\runtime\\568ae3db125749a98cd6387147e5eaf9\\bin\\x64_RedKit\\editor.exe",
+            "rva": "0x1801c7d",
+            "base": "0x7ff7f0f70000"
+          }
+        },
+        {
+          "stackOffset": "0x460",
+          "address": "0x7ff7f142d7a6",
+          "module": {
+            "name": "C:\\WitcherMod\\verification\\desktop-runner-v1\\runtime\\568ae3db125749a98cd6387147e5eaf9\\bin\\x64_RedKit\\editor.exe",
+            "rva": "0x4bd7a6",
+            "base": "0x7ff7f0f70000"
+          }
+        },
+        {
+          "stackOffset": "0x470",
+          "address": "0x7ff7f2771a70",
+          "module": {
+            "name": "C:\\WitcherMod\\verification\\desktop-runner-v1\\runtime\\568ae3db125749a98cd6387147e5eaf9\\bin\\x64_RedKit\\editor.exe",
+            "rva": "0x1801a70",
+            "base": "0x7ff7f0f70000"
+          }
+        },
+        {
+          "stackOffset": "0x4a0",
+          "address": "0x7ff7f4a1c9ab",
+          "module": {
+            "name": "C:\\WitcherMod\\verification\\desktop-runner-v1\\runtime\\568ae3db125749a98cd6387147e5eaf9\\bin\\x64_RedKit\\editor.exe",
+            "rva": "0x3aac9ab",
+            "base": "0x7ff7f0f70000"
+          }
+        },
+        {
+          "stackOffset": "0x4d0",
+          "address": "0x7ff7f2757c7a",
+          "module": {
+            "name": "C:\\WitcherMod\\verification\\desktop-runner-v1\\runtime\\568ae3db125749a98cd6387147e5eaf9\\bin\\x64_RedKit\\editor.exe",
+            "rva": "0x17e7c7a",
+            "base": "0x7ff7f0f70000"
+          }
+        },
+        {
+          "stackOffset": "0x4e0",
+          "address": "0x7ff936012e6d",
+          "module": {
+            "name": "C:\\Windows\\System32\\KERNELBASE.dll",
+            "rva": "0x22e6d",
+            "base": "0x7ff935ff0000"
+          }
+        },
+        {
+          "stackOffset": "0x510",
+          "address": "0x7ff93608357a",
+          "module": {
+            "name": "C:\\Windows\\System32\\KERNELBASE.dll",
+            "rva": "0x9357a",
+            "base": "0x7ff935ff0000"
+          }
+        },
+        {
+          "stackOffset": "0x520",
+          "address": "0x7ff7f2761ccf",
+          "module": {
+            "name": "C:\\WitcherMod\\verification\\desktop-runner-v1\\runtime\\568ae3db125749a98cd6387147e5eaf9\\bin\\x64_RedKit\\editor.exe",
+            "rva": "0x17f1ccf",
+            "base": "0x7ff7f0f70000"
+          }
+        },
+        {
+          "stackOffset": "0x580",
+          "address": "0x7ff7f142d7a6",
+          "module": {
+            "name": "C:\\WitcherMod\\verification\\desktop-runner-v1\\runtime\\568ae3db125749a98cd6387147e5eaf9\\bin\\x64_RedKit\\editor.exe",
+            "rva": "0x4bd7a6",
+            "base": "0x7ff7f0f70000"
+          }
+        },
+        {
+          "stackOffset": "0x5f0",
+          "address": "0x7ff7f2757c26",
+          "module": {
+            "name": "C:\\WitcherMod\\verification\\desktop-runner-v1\\runtime\\568ae3db125749a98cd6387147e5eaf9\\bin\\x64_RedKit\\editor.exe",
+            "rva": "0x17e7c26",
+            "base": "0x7ff7f0f70000"
+          }
+        },
+        {
+          "stackOffset": "0x600",
+          "address": "0x7ff7f49565db",
+          "module": {
+            "name": "C:\\WitcherMod\\verification\\desktop-runner-v1\\runtime\\568ae3db125749a98cd6387147e5eaf9\\bin\\x64_RedKit\\editor.exe",
+            "rva": "0x39e65db",
+            "base": "0x7ff7f0f70000"
+          }
+        },
+        {
+          "stackOffset": "0x620",
+          "address": "0x7ff7f273e4e1",
+          "module": {
+            "name": "C:\\WitcherMod\\verification\\desktop-runner-v1\\runtime\\568ae3db125749a98cd6387147e5eaf9\\bin\\x64_RedKit\\editor.exe",
+            "rva": "0x17ce4e1",
+            "base": "0x7ff7f0f70000"
+          }
+        },
+        {
+          "stackOffset": "0x670",
+          "address": "0x7ff7fcd92a00",
+          "module": {
+            "name": "C:\\WitcherMod\\verification\\desktop-runner-v1\\runtime\\568ae3db125749a98cd6387147e5eaf9\\bin\\x64_RedKit\\editor.exe",
+            "rva": "0xbe22a00",
+            "base": "0x7ff7f0f70000"
+          }
+        },
+        {
+          "stackOffset": "0x680",
+          "address": "0x7ff7f142a8fe",
+          "module": {
+            "name": "C:\\WitcherMod\\verification\\desktop-runner-v1\\runtime\\568ae3db125749a98cd6387147e5eaf9\\bin\\x64_RedKit\\editor.exe",
+            "rva": "0x4ba8fe",
+            "base": "0x7ff7f0f70000"
+          }
+        },
+        {
+          "stackOffset": "0x6f0",
+          "address": "0x7ff7f4a01d47",
+          "module": {
+            "name": "C:\\WitcherMod\\verification\\desktop-runner-v1\\runtime\\568ae3db125749a98cd6387147e5eaf9\\bin\\x64_RedKit\\editor.exe",
+            "rva": "0x3a91d47",
+            "base": "0x7ff7f0f70000"
+          }
+        },
+        {
+          "stackOffset": "0x860",
+          "address": "0x7ff7f142d7a6",
+          "module": {
+            "name": "C:\\WitcherMod\\verification\\desktop-runner-v1\\runtime\\568ae3db125749a98cd6387147e5eaf9\\bin\\x64_RedKit\\editor.exe",
+            "rva": "0x4bd7a6",
+            "base": "0x7ff7f0f70000"
+          }
+        },
+        {
+          "stackOffset": "0x870",
+          "address": "0x7ff7f2771a70",
+          "module": {
+            "name": "C:\\WitcherMod\\verification\\desktop-runner-v1\\runtime\\568ae3db125749a98cd6387147e5eaf9\\bin\\x64_RedKit\\editor.exe",
+            "rva": "0x1801a70",
+            "base": "0x7ff7f0f70000"
+          }
+        },
+        {
+          "stackOffset": "0x8a0",
+          "address": "0x7ff7f4a1c9ab",
+          "module": {
+            "name": "C:\\WitcherMod\\verification\\desktop-runner-v1\\runtime\\568ae3db125749a98cd6387147e5eaf9\\bin\\x64_RedKit\\editor.exe",
+            "rva": "0x3aac9ab",
+            "base": "0x7ff7f0f70000"
+          }
+        },
+        {
+          "stackOffset": "0x8d0",
+          "address": "0x7ff7f2757c7a",
+          "module": {
+            "name": "C:\\WitcherMod\\verification\\desktop-runner-v1\\runtime\\568ae3db125749a98cd6387147e5eaf9\\bin\\x64_RedKit\\editor.exe",
+            "rva": "0x17e7c7a",
+            "base": "0x7ff7f0f70000"
+          }
+        },
+        {
+          "stackOffset": "0x8e0",
+          "address": "0x7ff936012e6d",
+          "module": {
+            "name": "C:\\Windows\\System32\\KERNELBASE.dll",
+            "rva": "0x22e6d",
+            "base": "0x7ff935ff0000"
+          }
+        }
+      ]
+    },
+    {
+      "threadId": 26080,
+      "suspendCount": 0,
+      "stackBytes": 7720,
+      "threadInfo": {
+        "dumpFlags": "0x0",
+        "dumpError": "0x0",
+        "exitStatus": "0x103",
+        "createTime": 134359698066681328,
+        "exitTime": 0,
+        "kernelMs": 0.0,
+        "userMs": 0.0,
+        "startAddress": "0x7ff938cda2e0",
+        "startModule": {
+          "name": "C:\\Windows\\System32\\ntdll.dll",
+          "rva": "0x1a2e0",
+          "base": "0x7ff938cc0000"
+        }
+      },
+      "registers": {
+        "RAX": "0x5b",
+        "RCX": "0x1",
+        "RDX": "0x10a3fe500",
+        "RBX": "0x1",
+        "RSP": "0x10a3fe1d8",
+        "RBP": "0xffffffff",
+        "RSI": "0x0",
+        "RDI": "0x1",
+        "R8": "0x1",
+        "R9": "0x0",
+        "R10": "0x1",
+        "R11": "0x1",
+        "R12": "0x10a3fe500",
+        "R13": "0x100237000",
+        "R14": "0x0",
+        "R15": "0x0",
+        "RIP": "0x7ff938e21914"
+      },
+      "instructionModule": {
+        "name": "C:\\Windows\\System32\\ntdll.dll",
+        "rva": "0x161914",
+        "base": "0x7ff938cc0000"
+      },
+      "candidateStackPointers": [
+        {
+          "stackOffset": "0x0",
+          "address": "0x7ff936012773",
+          "module": {
+            "name": "C:\\Windows\\System32\\KERNELBASE.dll",
+            "rva": "0x22773",
+            "base": "0x7ff935ff0000"
+          }
+        },
+        {
+          "stackOffset": "0x2c0",
+          "address": "0x7ff9385e7829",
+          "module": {
+            "name": "C:\\Windows\\System32\\combase.dll",
+            "rva": "0x17829",
+            "base": "0x7ff9385d0000"
+          }
+        },
+        {
+          "stackOffset": "0x2f0",
+          "address": "0x7ff9385e7954",
+          "module": {
+            "name": "C:\\Windows\\System32\\combase.dll",
+            "rva": "0x17954",
+            "base": "0x7ff9385d0000"
+          }
+        },
+        {
+          "stackOffset": "0x3a0",
+          "address": "0x7ff9385ebb94",
+          "module": {
+            "name": "C:\\Windows\\System32\\combase.dll",
+            "rva": "0x1bb94",
+            "base": "0x7ff9385d0000"
+          }
+        },
+        {
+          "stackOffset": "0x3e0",
+          "address": "0x7ff938ce670b",
+          "module": {
+            "name": "C:\\Windows\\System32\\ntdll.dll",
+            "rva": "0x2670b",
+            "base": "0x7ff938cc0000"
+          }
+        },
+        {
+          "stackOffset": "0x3f8",
+          "address": "0x7ff938906bf0",
+          "module": {
+            "name": "C:\\Windows\\System32\\combase.dll",
+            "rva": "0x336bf0",
+            "base": "0x7ff9385d0000"
+          }
+        },
+        {
+          "stackOffset": "0x400",
+          "address": "0x7ff9385f0ef3",
+          "module": {
+            "name": "C:\\Windows\\System32\\combase.dll",
+            "rva": "0x20ef3",
+            "base": "0x7ff9385d0000"
+          }
+        },
+        {
+          "stackOffset": "0x4e0",
+          "address": "0x7ff9385e101f",
+          "module": {
+            "name": "C:\\Windows\\System32\\combase.dll",
+            "rva": "0x1101f",
+            "base": "0x7ff9385d0000"
+          }
+        },
+        {
+          "stackOffset": "0x540",
+          "address": "0x7ff9385edcfc",
+          "module": {
+            "name": "C:\\Windows\\System32\\combase.dll",
+            "rva": "0x1dcfc",
+            "base": "0x7ff9385d0000"
+          }
+        },
+        {
+          "stackOffset": "0x580",
+          "address": "0x7ff9385df40b",
+          "module": {
+            "name": "C:\\Windows\\System32\\combase.dll",
+            "rva": "0xf40b",
+            "base": "0x7ff9385d0000"
+          }
+        },
+        {
+          "stackOffset": "0x628",
+          "address": "0x7ff9389060e0",
+          "module": {
+            "name": "C:\\Windows\\System32\\combase.dll",
+            "rva": "0x3360e0",
+            "base": "0x7ff9385d0000"
+          }
+        },
+        {
+          "stackOffset": "0x630",
+          "address": "0x7ff9386a2d89",
+          "module": {
+            "name": "C:\\Windows\\System32\\combase.dll",
+            "rva": "0xd2d89",
+            "base": "0x7ff9385d0000"
+          }
+        },
+        {
+          "stackOffset": "0x658",
+          "address": "0x7ff9389060e0",
+          "module": {
+            "name": "C:\\Windows\\System32\\combase.dll",
+            "rva": "0x3360e0",
+            "base": "0x7ff9385d0000"
+          }
+        },
+        {
+          "stackOffset": "0x660",
+          "address": "0x7ff9386a2d89",
+          "module": {
+            "name": "C:\\Windows\\System32\\combase.dll",
+            "rva": "0xd2d89",
+            "base": "0x7ff9385d0000"
+          }
+        },
+        {
+          "stackOffset": "0x6c8",
+          "address": "0x7ff938891d28",
+          "module": {
+            "name": "C:\\Windows\\System32\\combase.dll",
+            "rva": "0x2c1d28",
+            "base": "0x7ff9385d0000"
+          }
+        },
+        {
+          "stackOffset": "0x6e0",
+          "address": "0x7ff9389060d8",
+          "module": {
+            "name": "C:\\Windows\\System32\\combase.dll",
+            "rva": "0x3360d8",
+            "base": "0x7ff9385d0000"
+          }
+        },
+        {
+          "stackOffset": "0x6f0",
+          "address": "0x7ff93874fee3",
+          "module": {
+            "name": "C:\\Windows\\System32\\combase.dll",
+            "rva": "0x17fee3",
+            "base": "0x7ff9385d0000"
+          }
+        },
+        {
+          "stackOffset": "0x700",
+          "address": "0x7ff9385fb083",
+          "module": {
+            "name": "C:\\Windows\\System32\\combase.dll",
+            "rva": "0x2b083",
+            "base": "0x7ff9385d0000"
+          }
+        },
+        {
+          "stackOffset": "0x710",
+          "address": "0x7ff9389060d8",
+          "module": {
+            "name": "C:\\Windows\\System32\\combase.dll",
+            "rva": "0x3360d8",
+            "base": "0x7ff9385d0000"
+          }
+        },
+        {
+          "stackOffset": "0x750",
+          "address": "0x7ff93874ff8e",
+          "module": {
+            "name": "C:\\Windows\\System32\\combase.dll",
+            "rva": "0x17ff8e",
+            "base": "0x7ff9385d0000"
+          }
+        },
+        {
+          "stackOffset": "0x790",
+          "address": "0x7ff938891f78",
+          "module": {
+            "name": "C:\\Windows\\System32\\combase.dll",
+            "rva": "0x2c1f78",
+            "base": "0x7ff9385d0000"
+          }
+        },
+        {
+          "stackOffset": "0x7b0",
+          "address": "0x7ff9385f989e",
+          "module": {
+            "name": "C:\\Windows\\System32\\combase.dll",
+            "rva": "0x2989e",
+            "base": "0x7ff9385d0000"
+          }
+        },
+        {
+          "stackOffset": "0x7d8",
+          "address": "0x7ff938843400",
+          "module": {
+            "name": "C:\\Windows\\System32\\combase.dll",
+            "rva": "0x273400",
+            "base": "0x7ff9385d0000"
+          }
+        },
+        {
+          "stackOffset": "0x810",
+          "address": "0x7ff9385f9d9b",
+          "module": {
+            "name": "C:\\Windows\\System32\\combase.dll",
+            "rva": "0x29d9b",
+            "base": "0x7ff9385d0000"
+          }
+        },
+        {
+          "stackOffset": "0x898",
+          "address": "0x7ff93884d670",
+          "module": {
+            "name": "C:\\Windows\\System32\\combase.dll",
+            "rva": "0x27d670",
+            "base": "0x7ff9385d0000"
+          }
+        },
+        {
+          "stackOffset": "0x8a0",
+          "address": "0x7ff93884d648",
+          "module": {
+            "name": "C:\\Windows\\System32\\combase.dll",
+            "rva": "0x27d648",
+            "base": "0x7ff9385d0000"
+          }
+        },
+        {
+          "stackOffset": "0x8a8",
+          "address": "0x7ff93884d3c8",
+          "module": {
+            "name": "C:\\Windows\\System32\\combase.dll",
+            "rva": "0x27d3c8",
+            "base": "0x7ff9385d0000"
+          }
+        },
+        {
+          "stackOffset": "0x8d8",
+          "address": "0x7ff93884d670",
+          "module": {
+            "name": "C:\\Windows\\System32\\combase.dll",
+            "rva": "0x27d670",
+            "base": "0x7ff9385d0000"
+          }
+        },
+        {
+          "stackOffset": "0x8e0",
+          "address": "0x7ff93884d648",
+          "module": {
+            "name": "C:\\Windows\\System32\\combase.dll",
+            "rva": "0x27d648",
+            "base": "0x7ff9385d0000"
+          }
+        },
+        {
+          "stackOffset": "0x8e8",
+          "address": "0x7ff93884d3c8",
+          "module": {
+            "name": "C:\\Windows\\System32\\combase.dll",
+            "rva": "0x27d3c8",
+            "base": "0x7ff9385d0000"
+          }
+        },
+        {
+          "stackOffset": "0x948",
+          "address": "0x7ff93887ca10",
+          "module": {
+            "name": "C:\\Windows\\System32\\combase.dll",
+            "rva": "0x2aca10",
+            "base": "0x7ff9385d0000"
+          }
+        },
+        {
+          "stackOffset": "0x960",
+          "address": "0x7ff938869d30",
+          "module": {
+            "name": "C:\\Windows\\System32\\combase.dll",
+            "rva": "0x299d30",
+            "base": "0x7ff9385d0000"
+          }
+        }
+      ]
+    },
+    {
+      "threadId": 24716,
+      "suspendCount": 0,
+      "stackBytes": 3576,
+      "threadInfo": {
+        "dumpFlags": "0x0",
+        "dumpError": "0x0",
+        "exitStatus": "0x103",
+        "createTime": 134359698352069625,
+        "exitTime": 0,
+        "kernelMs": 0.0,
+        "userMs": 0.0,
+        "startAddress": "0x7ff909661080",
+        "startModule": {
+          "name": "C:\\Windows\\System32\\inputhost.dll",
+          "rva": "0x51080",
+          "base": "0x7ff909610000"
+        }
+      },
+      "registers": {
+        "RAX": "0x5b",
+        "RCX": "0x1",
+        "RDX": "0x10f600fd870",
+        "RBX": "0x1",
+        "RSP": "0x10c3ff208",
+        "RBP": "0x0",
+        "RSI": "0x0",
+        "RDI": "0x1",
+        "R8": "0x1",
+        "R9": "0x0",
+        "R10": "0x1",
+        "R11": "0x1",
+        "R12": "0x10f600fd870",
+        "R13": "0x100237000",
+        "R14": "0x0",
+        "R15": "0x0",
+        "RIP": "0x7ff938e21914"
+      },
+      "instructionModule": {
+        "name": "C:\\Windows\\System32\\ntdll.dll",
+        "rva": "0x161914",
+        "base": "0x7ff938cc0000"
+      },
+      "candidateStackPointers": [
+        {
+          "stackOffset": "0x0",
+          "address": "0x7ff936012773",
+          "module": {
+            "name": "C:\\Windows\\System32\\KERNELBASE.dll",
+            "rva": "0x22773",
+            "base": "0x7ff935ff0000"
+          }
+        },
+        {
+          "stackOffset": "0x30",
+          "address": "0x7ff9324d25e1",
+          "module": {
+            "name": "C:\\Windows\\System32\\CoreMessaging.dll",
+            "rva": "0x325e1",
+            "base": "0x7ff9324a0000"
+          }
+        },
+        {
+          "stackOffset": "0x2c0",
+          "address": "0x7ff9324c3856",
+          "module": {
+            "name": "C:\\Windows\\System32\\CoreMessaging.dll",
+            "rva": "0x23856",
+            "base": "0x7ff9324a0000"
+          }
+        },
+        {
+          "stackOffset": "0x2f0",
+          "address": "0x7ff9324c3638",
+          "module": {
+            "name": "C:\\Windows\\System32\\CoreMessaging.dll",
+            "rva": "0x23638",
+            "base": "0x7ff9324a0000"
+          }
+        },
+        {
+          "stackOffset": "0x360",
+          "address": "0x7ff938cec468",
+          "module": {
+            "name": "C:\\Windows\\System32\\ntdll.dll",
+            "rva": "0x2c468",
+            "base": "0x7ff938cc0000"
+          }
+        },
+        {
+          "stackOffset": "0x370",
+          "address": "0x7ff9324cb3c1",
+          "module": {
+            "name": "C:\\Windows\\System32\\CoreMessaging.dll",
+            "rva": "0x2b3c1",
+            "base": "0x7ff9324a0000"
+          }
+        },
+        {
+          "stackOffset": "0x390",
+          "address": "0x7ff9324c75a8",
+          "module": {
+            "name": "C:\\Windows\\System32\\CoreMessaging.dll",
+            "rva": "0x275a8",
+            "base": "0x7ff9324a0000"
+          }
+        },
+        {
+          "stackOffset": "0x3e0",
+          "address": "0x7ff9324c3313",
+          "module": {
+            "name": "C:\\Windows\\System32\\CoreMessaging.dll",
+            "rva": "0x23313",
+            "base": "0x7ff9324a0000"
+          }
+        },
+        {
+          "stackOffset": "0x4b0",
+          "address": "0x7ff9324c2f6e",
+          "module": {
+            "name": "C:\\Windows\\System32\\CoreMessaging.dll",
+            "rva": "0x22f6e",
+            "base": "0x7ff9324a0000"
+          }
+        },
+        {
+          "stackOffset": "0x510",
+          "address": "0x7ff9324bfcd3",
+          "module": {
+            "name": "C:\\Windows\\System32\\CoreMessaging.dll",
+            "rva": "0x1fcd3",
+            "base": "0x7ff9324a0000"
+          }
+        },
+        {
+          "stackOffset": "0x570",
+          "address": "0x7ff9324d0f2c",
+          "module": {
+            "name": "C:\\Windows\\System32\\CoreMessaging.dll",
+            "rva": "0x30f2c",
+            "base": "0x7ff9324a0000"
+          }
+        },
+        {
+          "stackOffset": "0x600",
+          "address": "0x7ff9324c3b3a",
+          "module": {
+            "name": "C:\\Windows\\System32\\CoreMessaging.dll",
+            "rva": "0x23b3a",
+            "base": "0x7ff9324a0000"
+          }
+        },
+        {
+          "stackOffset": "0x640",
+          "address": "0x7ff9324d04b7",
+          "module": {
+            "name": "C:\\Windows\\System32\\CoreMessaging.dll",
+            "rva": "0x304b7",
+            "base": "0x7ff9324a0000"
+          }
+        },
+        {
+          "stackOffset": "0x730",
+          "address": "0x7ff9324c8804",
+          "module": {
+            "name": "C:\\Windows\\System32\\CoreMessaging.dll",
+            "rva": "0x28804",
+            "base": "0x7ff9324a0000"
+          }
+        },
+        {
+          "stackOffset": "0x830",
+          "address": "0x7ff9324c839d",
+          "module": {
+            "name": "C:\\Windows\\System32\\CoreMessaging.dll",
+            "rva": "0x2839d",
+            "base": "0x7ff9324a0000"
+          }
+        },
+        {
+          "stackOffset": "0x840",
+          "address": "0x7ff9324da11b",
+          "module": {
+            "name": "C:\\Windows\\System32\\CoreMessaging.dll",
+            "rva": "0x3a11b",
+            "base": "0x7ff9324a0000"
+          }
+        },
+        {
+          "stackOffset": "0x8a0",
+          "address": "0x7ff9324c9208",
+          "module": {
+            "name": "C:\\Windows\\System32\\CoreMessaging.dll",
+            "rva": "0x29208",
+            "base": "0x7ff9324a0000"
+          }
+        },
+        {
+          "stackOffset": "0x930",
+          "address": "0x7ff9096a5880",
+          "module": {
+            "name": "C:\\Windows\\System32\\inputhost.dll",
+            "rva": "0x95880",
+            "base": "0x7ff909610000"
+          }
+        },
+        {
+          "stackOffset": "0x980",
+          "address": "0x7ff93252b6f6",
+          "module": {
+            "name": "C:\\Windows\\System32\\CoreMessaging.dll",
+            "rva": "0x8b6f6",
+            "base": "0x7ff9324a0000"
+          }
+        },
+        {
+          "stackOffset": "0xa10",
+          "address": "0x7ff93252480f",
+          "module": {
+            "name": "C:\\Windows\\System32\\CoreMessaging.dll",
+            "rva": "0x8480f",
+            "base": "0x7ff9324a0000"
+          }
+        },
+        {
+          "stackOffset": "0xa40",
+          "address": "0x7ff93250110b",
+          "module": {
+            "name": "C:\\Windows\\System32\\CoreMessaging.dll",
+            "rva": "0x6110b",
+            "base": "0x7ff9324a0000"
+          }
+        },
+        {
+          "stackOffset": "0xa80",
+          "address": "0x7ff90966a77d",
+          "module": {
+            "name": "C:\\Windows\\System32\\inputhost.dll",
+            "rva": "0x5a77d",
+            "base": "0x7ff909610000"
+          }
+        },
+        {
+          "stackOffset": "0xad0",
+          "address": "0x7ff909661089",
+          "module": {
+            "name": "C:\\Windows\\System32\\inputhost.dll",
+            "rva": "0x51089",
+            "base": "0x7ff909610000"
+          }
+        },
+        {
+          "stackOffset": "0xb00",
+          "address": "0x7ff937a0cd87",
+          "module": {
+            "name": "C:\\Windows\\System32\\kernel32.dll",
+            "rva": "0x2cd87",
+            "base": "0x7ff9379e0000"
+          }
+        },
+        {
+          "stackOffset": "0xb30",
+          "address": "0x7ff938d6caec",
+          "module": {
+            "name": "C:\\Windows\\System32\\ntdll.dll",
+            "rva": "0xacaec",
+            "base": "0x7ff938cc0000"
+          }
+        }
+      ]
+    },
+    {
+      "threadId": 13332,
+      "suspendCount": 0,
+      "stackBytes": 2296,
+      "threadInfo": {
+        "dumpFlags": "0x0",
+        "dumpError": "0x0",
+        "exitStatus": "0x103",
+        "createTime": 134359698359958878,
+        "exitTime": 0,
+        "kernelMs": 0.0,
+        "userMs": 0.0,
+        "startAddress": "0x7ff93659cd00",
+        "startModule": {
+          "name": "C:\\Windows\\System32\\ucrtbase.dll",
+          "rva": "0x2cd00",
+          "base": "0x7ff936570000"
+        }
+      },
+      "registers": {
+        "RAX": "0x1e3",
+        "RCX": "0x12ba59a2740",
+        "RDX": "0x0",
+        "RBX": "0x0",
+        "RSP": "0x10e3ff708",
+        "RBP": "0x10e3ff780",
+        "RSI": "0x0",
+        "RDI": "0x0",
+        "R8": "0x12ba59a2740",
+        "R9": "0x7ffffffffffffffc",
+        "R10": "0x12ba59a2740",
+        "R11": "0x12ba59a2740",
+        "R12": "0x2e8ba2e8ba2e8ba",
+        "R13": "0x12ba59a2788",
+        "R14": "0x12ba59a2740",
+        "R15": "0x0",
+        "RIP": "0x7ff938e24a14"
+      },
+      "instructionModule": {
+        "name": "C:\\Windows\\System32\\ntdll.dll",
+        "rva": "0x164a14",
+        "base": "0x7ff938cc0000"
+      },
+      "candidateStackPointers": [
+        {
+          "stackOffset": "0x0",
+          "address": "0x7ff938d6298e",
+          "module": {
+            "name": "C:\\Windows\\System32\\ntdll.dll",
+            "rva": "0xa298e",
+            "base": "0x7ff938cc0000"
+          }
+        },
+        {
+          "stackOffset": "0xa0",
+          "address": "0x7ff936012a58",
+          "module": {
+            "name": "C:\\Windows\\System32\\KERNELBASE.dll",
+            "rva": "0x22a58",
+            "base": "0x7ff935ff0000"
+          }
+        },
+        {
+          "stackOffset": "0xe0",
+          "address": "0x7ff9237e76ea",
+          "module": {
+            "name": "C:\\Windows\\System32\\msvcp140.dll",
+            "rva": "0x176ea",
+            "base": "0x7ff9237d0000"
+          }
+        },
+        {
+          "stackOffset": "0x110",
+          "address": "0x7ff90507bcbd",
+          "module": {
+            "name": "C:\\WitcherMod\\verification\\desktop-runner-v1\\runtime\\568ae3db125749a98cd6387147e5eaf9\\bin\\x64_RedKit\\sl.interposer.dll",
+            "rva": "0x3bcbd",
+            "base": "0x7ff905040000"
+          }
+        },
+        {
+          "stackOffset": "0x128",
+          "address": "0x7ff93639b5d0",
+          "module": {
+            "name": "C:\\Windows\\System32\\KERNELBASE.dll",
+            "rva": "0x3ab5d0",
+            "base": "0x7ff935ff0000"
+          }
+        },
+        {
+          "stackOffset": "0x170",
+          "address": "0x7ff936140a63",
+          "module": {
+            "name": "C:\\Windows\\System32\\KERNELBASE.dll",
+            "rva": "0x150a63",
+            "base": "0x7ff935ff0000"
+          }
+        },
+        {
+          "stackOffset": "0x180",
+          "address": "0x7ff93639b5d0",
+          "module": {
+            "name": "C:\\Windows\\System32\\KERNELBASE.dll",
+            "rva": "0x3ab5d0",
+            "base": "0x7ff935ff0000"
+          }
+        },
+        {
+          "stackOffset": "0x1a0",
+          "address": "0x7ff935ff6730",
+          "module": {
+            "name": "C:\\Windows\\System32\\KERNELBASE.dll",
+            "rva": "0x6730",
+            "base": "0x7ff935ff0000"
+          }
+        },
+        {
+          "stackOffset": "0x1c0",
+          "address": "0x7ff93667ded0",
+          "module": {
+            "name": "C:\\Windows\\System32\\ucrtbase.dll",
+            "rva": "0x10ded0",
+            "base": "0x7ff936570000"
+          }
+        },
+        {
+          "stackOffset": "0x200",
+          "address": "0x7ff935ff5f3f",
+          "module": {
+            "name": "C:\\Windows\\System32\\KERNELBASE.dll",
+            "rva": "0x5f3f",
+            "base": "0x7ff935ff0000"
+          }
+        },
+        {
+          "stackOffset": "0x240",
+          "address": "0x7ff90507f9af",
+          "module": {
+            "name": "C:\\WitcherMod\\verification\\desktop-runner-v1\\runtime\\568ae3db125749a98cd6387147e5eaf9\\bin\\x64_RedKit\\sl.interposer.dll",
+            "rva": "0x3f9af",
+            "base": "0x7ff905040000"
+          }
+        },
+        {
+          "stackOffset": "0x270",
+          "address": "0x7ff93659cd30",
+          "module": {
+            "name": "C:\\Windows\\System32\\ucrtbase.dll",
+            "rva": "0x2cd30",
+            "base": "0x7ff936570000"
+          }
+        },
+        {
+          "stackOffset": "0x2a0",
+          "address": "0x7ff937a0cd87",
+          "module": {
+            "name": "C:\\Windows\\System32\\kernel32.dll",
+            "rva": "0x2cd87",
+            "base": "0x7ff9379e0000"
+          }
+        },
+        {
+          "stackOffset": "0x2d0",
+          "address": "0x7ff938d6caec",
+          "module": {
+            "name": "C:\\Windows\\System32\\ntdll.dll",
+            "rva": "0xacaec",
+            "base": "0x7ff938cc0000"
+          }
+        }
+      ]
+    },
+    {
+      "threadId": 25532,
+      "suspendCount": 0,
+      "stackBytes": 1608,
+      "threadInfo": {
+        "dumpFlags": "0x0",
+        "dumpError": "0x0",
+        "exitStatus": "0x103",
+        "createTime": 134359698364556613,
+        "exitTime": 0,
+        "kernelMs": 0.0,
+        "userMs": 0.0,
+        "startAddress": "0x7ff938cda2e0",
+        "startModule": {
+          "name": "C:\\Windows\\System32\\ntdll.dll",
+          "rva": "0x1a2e0",
+          "base": "0x7ff938cc0000"
+        }
+      },
+      "registers": {
+        "RAX": "0x1e6",
+        "RCX": "0x4d0",
+        "RDX": "0x12ba59ddde0",
+        "RBX": "0x0",
+        "RSP": "0x1123ff9b8",
+        "RBP": "0x0",
+        "RSI": "0x7ff938cd8d70",
+        "RDI": "0x10f62078620",
+        "R8": "0x10",
+        "R9": "0x1123ffa18",
+        "R10": "0x4d0",
+        "R11": "0x4d0",
+        "R12": "0x7ff938d87620",
+        "R13": "0x0",
+        "R14": "0xffff",
+        "R15": "0x7ff938d40630",
+        "RIP": "0x7ff938e24a74"
+      },
+      "instructionModule": {
+        "name": "C:\\Windows\\System32\\ntdll.dll",
+        "rva": "0x164a74",
+        "base": "0x7ff938cc0000"
+      },
+      "candidateStackPointers": [
+        {
+          "stackOffset": "0x0",
+          "address": "0x7ff938cda65e",
+          "module": {
+            "name": "C:\\Windows\\System32\\ntdll.dll",
+            "rva": "0x1a65e",
+            "base": "0x7ff938cc0000"
+          }
+        },
+        {
+          "stackOffset": "0x360",
+          "address": "0x7ff937a0cd87",
+          "module": {
+            "name": "C:\\Windows\\System32\\kernel32.dll",
+            "rva": "0x2cd87",
+            "base": "0x7ff9379e0000"
+          }
+        },
+        {
+          "stackOffset": "0x390",
+          "address": "0x7ff938d6caec",
+          "module": {
+            "name": "C:\\Windows\\System32\\ntdll.dll",
+            "rva": "0xacaec",
+            "base": "0x7ff938cc0000"
+          }
+        }
+      ]
+    },
+    {
+      "threadId": 25068,
+      "suspendCount": 0,
+      "stackBytes": 1224,
+      "threadInfo": {
+        "dumpFlags": "0x0",
+        "dumpError": "0x0",
+        "exitStatus": "0x103",
+        "createTime": 134359698399268186,
+        "exitTime": 0,
+        "kernelMs": 0.0,
+        "userMs": 0.0,
+        "startAddress": "0x7ff7f5326304",
+        "startModule": {
+          "name": "C:\\WitcherMod\\verification\\desktop-runner-v1\\runtime\\568ae3db125749a98cd6387147e5eaf9\\bin\\x64_RedKit\\editor.exe",
+          "rva": "0x43b6304",
+          "base": "0x7ff7f0f70000"
+        }
+      },
+      "registers": {
+        "RAX": "0x1e3",
+        "RCX": "0x7ff7fe873ae0",
+        "RDX": "0x0",
+        "RBX": "0x0",
+        "RSP": "0x1001ffb38",
+        "RBP": "0x7ff7fe873ae0",
+        "RSI": "0x0",
+        "RDI": "0x0",
+        "R8": "0x7ffffffffffffffc",
+        "R9": "0x7ff7fe887b38",
+        "R10": "0x7ff7fe873ae0",
+        "R11": "0x7ff7fe873ae0",
+        "R12": "0x0",
+        "R13": "0x0",
+        "R14": "0x7ff7fe887b38",
+        "R15": "0x0",
+        "RIP": "0x7ff938e24a14"
+      },
+      "instructionModule": {
+        "name": "C:\\Windows\\System32\\ntdll.dll",
+        "rva": "0x164a14",
+        "base": "0x7ff938cc0000"
+      },
+      "candidateStackPointers": [
+        {
+          "stackOffset": "0x0",
+          "address": "0x7ff938cd137b",
+          "module": {
+            "name": "C:\\Windows\\System32\\ntdll.dll",
+            "rva": "0x1137b",
+            "base": "0x7ff938cc0000"
+          }
+        },
+        {
+          "stackOffset": "0x70",
+          "address": "0x7ff936013ac8",
+          "module": {
+            "name": "C:\\Windows\\System32\\KERNELBASE.dll",
+            "rva": "0x23ac8",
+            "base": "0x7ff935ff0000"
+          }
+        },
+        {
+          "stackOffset": "0x80",
+          "address": "0x7ff7f7bef1f0",
+          "module": {
+            "name": "C:\\WitcherMod\\verification\\desktop-runner-v1\\runtime\\568ae3db125749a98cd6387147e5eaf9\\bin\\x64_RedKit\\editor.exe",
+            "rva": "0x6c7f1f0",
+            "base": "0x7ff7f0f70000"
+          }
+        },
+        {
+          "stackOffset": "0x88",
+          "address": "0x7ff7fd7e0800",
+          "module": {
+            "name": "C:\\WitcherMod\\verification\\desktop-runner-v1\\runtime\\568ae3db125749a98cd6387147e5eaf9\\bin\\x64_RedKit\\editor.exe",
+            "rva": "0xc870800",
+            "base": "0x7ff7f0f70000"
+          }
+        },
+        {
+          "stackOffset": "0xa0",
+          "address": "0x7ff7f69947e7",
+          "module": {
+            "name": "C:\\WitcherMod\\verification\\desktop-runner-v1\\runtime\\568ae3db125749a98cd6387147e5eaf9\\bin\\x64_RedKit\\editor.exe",
+            "rva": "0x5a247e7",
+            "base": "0x7ff7f0f70000"
+          }
+        },
+        {
+          "stackOffset": "0xa8",
+          "address": "0x7ff7fd7e0800",
+          "module": {
+            "name": "C:\\WitcherMod\\verification\\desktop-runner-v1\\runtime\\568ae3db125749a98cd6387147e5eaf9\\bin\\x64_RedKit\\editor.exe",
+            "rva": "0xc870800",
+            "base": "0x7ff7f0f70000"
+          }
+        },
+        {
+          "stackOffset": "0xb0",
+          "address": "0x7ff7f273597e",
+          "module": {
+            "name": "C:\\WitcherMod\\verification\\desktop-runner-v1\\runtime\\568ae3db125749a98cd6387147e5eaf9\\bin\\x64_RedKit\\editor.exe",
+            "rva": "0x17c597e",
+            "base": "0x7ff7f0f70000"
+          }
+        },
+        {
+          "stackOffset": "0xd0",
+          "address": "0x7ff7f6993f42",
+          "module": {
+            "name": "C:\\WitcherMod\\verification\\desktop-runner-v1\\runtime\\568ae3db125749a98cd6387147e5eaf9\\bin\\x64_RedKit\\editor.exe",
+            "rva": "0x5a23f42",
+            "base": "0x7ff7f0f70000"
+          }
+        },
+        {
+          "stackOffset": "0xd8",
+          "address": "0x7ff7fd7e0800",
+          "module": {
+            "name": "C:\\WitcherMod\\verification\\desktop-runner-v1\\runtime\\568ae3db125749a98cd6387147e5eaf9\\bin\\x64_RedKit\\editor.exe",
+            "rva": "0xc870800",
+            "base": "0x7ff7f0f70000"
+          }
+        },
+        {
+          "stackOffset": "0x100",
+          "address": "0x7ff7f27358f0",
+          "module": {
+            "name": "C:\\WitcherMod\\verification\\desktop-runner-v1\\runtime\\568ae3db125749a98cd6387147e5eaf9\\bin\\x64_RedKit\\editor.exe",
+            "rva": "0x17c58f0",
+            "base": "0x7ff7f0f70000"
+          }
+        },
+        {
+          "stackOffset": "0x108",
+          "address": "0x7ff7fd7e0800",
+          "module": {
+            "name": "C:\\WitcherMod\\verification\\desktop-runner-v1\\runtime\\568ae3db125749a98cd6387147e5eaf9\\bin\\x64_RedKit\\editor.exe",
+            "rva": "0xc870800",
+            "base": "0x7ff7f0f70000"
+          }
+        },
+        {
+          "stackOffset": "0x140",
+          "address": "0x7ff7f5326353",
+          "module": {
+            "name": "C:\\WitcherMod\\verification\\desktop-runner-v1\\runtime\\568ae3db125749a98cd6387147e5eaf9\\bin\\x64_RedKit\\editor.exe",
+            "rva": "0x43b6353",
+            "base": "0x7ff7f0f70000"
+          }
+        },
+        {
+          "stackOffset": "0x170",
+          "address": "0x7ff937a0cd87",
+          "module": {
+            "name": "C:\\Windows\\System32\\kernel32.dll",
+            "rva": "0x2cd87",
+            "base": "0x7ff9379e0000"
+          }
+        },
+        {
+          "stackOffset": "0x1a0",
+          "address": "0x7ff938d6caec",
+          "module": {
+            "name": "C:\\Windows\\System32\\ntdll.dll",
+            "rva": "0xacaec",
+            "base": "0x7ff938cc0000"
+          }
+        }
+      ]
+    },
+    {
+      "threadId": 27264,
+      "suspendCount": 0,
+      "stackBytes": 616,
+      "threadInfo": {
+        "dumpFlags": "0x0",
+        "dumpError": "0x0",
+        "exitStatus": "0x103",
+        "createTime": 134359698399268835,
+        "exitTime": 0,
+        "kernelMs": 0.0,
+        "userMs": 0.0,
+        "startAddress": "0x7ff7f5326304",
+        "startModule": {
+          "name": "C:\\WitcherMod\\verification\\desktop-runner-v1\\runtime\\568ae3db125749a98cd6387147e5eaf9\\bin\\x64_RedKit\\editor.exe",
+          "rva": "0x43b6304",
+          "base": "0x7ff7f0f70000"
+        }
+      },
+      "registers": {
+        "RAX": "0x4",
+        "RCX": "0x7c0",
+        "RDX": "0x0",
+        "RBX": "0x7c0",
+        "RSP": "0x11847fd98",
+        "RBP": "0x0",
+        "RSI": "0xffffffff",
+        "RDI": "0x0",
+        "R8": "0x0",
+        "R9": "0x40",
+        "R10": "0x7c0",
+        "R11": "0x7c0",
+        "R12": "0x7ff7f72ce170",
+        "R13": "0x7ff7f72ce1b8",
+        "R14": "0x0",
+        "R15": "0x0",
+        "RIP": "0x7ff938e20e44"
+      },
+      "instructionModule": {
+        "name": "C:\\Windows\\System32\\ntdll.dll",
+        "rva": "0x160e44",
+        "base": "0x7ff938cc0000"
+      },
+      "candidateStackPointers": [
+        {
+          "stackOffset": "0x0",
+          "address": "0x7ff93600be9f",
+          "module": {
+            "name": "C:\\Windows\\System32\\KERNELBASE.dll",
+            "rva": "0x1be9f",
+            "base": "0x7ff935ff0000"
+          }
+        },
+        {
+          "stackOffset": "0x98",
+          "address": "0x7ff7f7bfa428",
+          "module": {
+            "name": "C:\\WitcherMod\\verification\\desktop-runner-v1\\runtime\\568ae3db125749a98cd6387147e5eaf9\\bin\\x64_RedKit\\editor.exe",
+            "rva": "0x6c8a428",
+            "base": "0x7ff7f0f70000"
+          }
+        },
+        {
+          "stackOffset": "0xa0",
+          "address": "0x7ff7f4b7199f",
+          "module": {
+            "name": "C:\\WitcherMod\\verification\\desktop-runner-v1\\runtime\\568ae3db125749a98cd6387147e5eaf9\\bin\\x64_RedKit\\editor.exe",
+            "rva": "0x3c0199f",
+            "base": "0x7ff7f0f70000"
+          }
+        },
+        {
+          "stackOffset": "0x110",
+          "address": "0x7ff7f27358f0",
+          "module": {
+            "name": "C:\\WitcherMod\\verification\\desktop-runner-v1\\runtime\\568ae3db125749a98cd6387147e5eaf9\\bin\\x64_RedKit\\editor.exe",
+            "rva": "0x17c58f0",
+            "base": "0x7ff7f0f70000"
+          }
+        },
+        {
+          "stackOffset": "0x150",
+          "address": "0x7ff7f5326353",
+          "module": {
+            "name": "C:\\WitcherMod\\verification\\desktop-runner-v1\\runtime\\568ae3db125749a98cd6387147e5eaf9\\bin\\x64_RedKit\\editor.exe",
+            "rva": "0x43b6353",
+            "base": "0x7ff7f0f70000"
+          }
+        },
+        {
+          "stackOffset": "0x180",
+          "address": "0x7ff937a0cd87",
+          "module": {
+            "name": "C:\\Windows\\System32\\kernel32.dll",
+            "rva": "0x2cd87",
+            "base": "0x7ff9379e0000"
+          }
+        },
+        {
+          "stackOffset": "0x1b0",
+          "address": "0x7ff938d6caec",
+          "module": {
+            "name": "C:\\Windows\\System32\\ntdll.dll",
+            "rva": "0xacaec",
+            "base": "0x7ff938cc0000"
+          }
+        }
+      ]
+    },
+    {
+      "threadId": 5404,
+      "suspendCount": 0,
+      "stackBytes": 2968,
+      "threadInfo": {
+        "dumpFlags": "0x0",
+        "dumpError": "0x0",
+        "exitStatus": "0x103",
+        "createTime": 134359698399652122,
+        "exitTime": 0,
+        "kernelMs": 31.25,
+        "userMs": 46.875,
+        "startAddress": "0x7ff7f5326304",
+        "startModule": {
+          "name": "C:\\WitcherMod\\verification\\desktop-runner-v1\\runtime\\568ae3db125749a98cd6387147e5eaf9\\bin\\x64_RedKit\\editor.exe",
+          "rva": "0x43b6304",
+          "base": "0x7ff7f0f70000"
+        }
+      },
+      "registers": {
+        "RAX": "0x34",
+        "RCX": "0x0",
+        "RDX": "0x11867f540",
+        "RBX": "0x11867f540",
+        "RSP": "0x11867f468",
+        "RBP": "0x0",
+        "RSI": "0x100256000",
+        "RDI": "0x0",
+        "R8": "0x11867f468",
+        "R9": "0x0",
+        "R10": "0x0",
+        "R11": "0x0",
+        "R12": "0x0",
+        "R13": "0x0",
+        "R14": "0x0",
+        "R15": "0x0",
+        "RIP": "0x7ff938e21444"
+      },
+      "instructionModule": {
+        "name": "C:\\Windows\\System32\\ntdll.dll",
+        "rva": "0x161444",
+        "base": "0x7ff938cc0000"
+      },
+      "candidateStackPointers": [
+        {
+          "stackOffset": "0x0",
+          "address": "0x7ff938d93924",
+          "module": {
+            "name": "C:\\Windows\\System32\\ntdll.dll",
+            "rva": "0xd3924",
+            "base": "0x7ff938cc0000"
+          }
+        },
+        {
+          "stackOffset": "0x30",
+          "address": "0x7ff93607bb01",
+          "module": {
+            "name": "C:\\Windows\\System32\\KERNELBASE.dll",
+            "rva": "0x8bb01",
+            "base": "0x7ff935ff0000"
+          }
+        },
+        {
+          "stackOffset": "0x48",
+          "address": "0x7ff7f7bef1f0",
+          "module": {
+            "name": "C:\\WitcherMod\\verification\\desktop-runner-v1\\runtime\\568ae3db125749a98cd6387147e5eaf9\\bin\\x64_RedKit\\editor.exe",
+            "rva": "0x6c7f1f0",
+            "base": "0x7ff7f0f70000"
+          }
+        },
+        {
+          "stackOffset": "0xc0",
+          "address": "0x7ff7f3dd2493",
+          "module": {
+            "name": "C:\\WitcherMod\\verification\\desktop-runner-v1\\runtime\\568ae3db125749a98cd6387147e5eaf9\\bin\\x64_RedKit\\editor.exe",
+            "rva": "0x2e62493",
+            "base": "0x7ff7f0f70000"
+          }
+        },
+        {
+          "stackOffset": "0x280",
+          "address": "0x7ff938ce6844",
+          "module": {
+            "name": "C:\\Windows\\System32\\ntdll.dll",
+            "rva": "0x26844",
+            "base": "0x7ff938cc0000"
+          }
+        },
+        {
+          "stackOffset": "0x288",
+          "address": "0x7ff938cc0000",
+          "module": {
+            "name": "C:\\Windows\\System32\\ntdll.dll",
+            "rva": "0x0",
+            "base": "0x7ff938cc0000"
+          }
+        },
+        {
+          "stackOffset": "0x3b0",
+          "address": "0x7ff9360b41ca",
+          "module": {
+            "name": "C:\\Windows\\System32\\KERNELBASE.dll",
+            "rva": "0xc41ca",
+            "base": "0x7ff935ff0000"
+          }
+        },
+        {
+          "stackOffset": "0x3e8",
+          "address": "0x7ff9360b41ca",
+          "module": {
+            "name": "C:\\Windows\\System32\\KERNELBASE.dll",
+            "rva": "0xc41ca",
+            "base": "0x7ff935ff0000"
+          }
+        },
+        {
+          "stackOffset": "0x4b0",
+          "address": "0x7ff7f273597e",
+          "module": {
+            "name": "C:\\WitcherMod\\verification\\desktop-runner-v1\\runtime\\568ae3db125749a98cd6387147e5eaf9\\bin\\x64_RedKit\\editor.exe",
+            "rva": "0x17c597e",
+            "base": "0x7ff7f0f70000"
+          }
+        },
+        {
+          "stackOffset": "0x500",
+          "address": "0x7ff7f27358f0",
+          "module": {
+            "name": "C:\\WitcherMod\\verification\\desktop-runner-v1\\runtime\\568ae3db125749a98cd6387147e5eaf9\\bin\\x64_RedKit\\editor.exe",
+            "rva": "0x17c58f0",
+            "base": "0x7ff7f0f70000"
+          }
+        },
+        {
+          "stackOffset": "0x540",
+          "address": "0x7ff7f5326353",
+          "module": {
+            "name": "C:\\WitcherMod\\verification\\desktop-runner-v1\\runtime\\568ae3db125749a98cd6387147e5eaf9\\bin\\x64_RedKit\\editor.exe",
+            "rva": "0x43b6353",
+            "base": "0x7ff7f0f70000"
+          }
+        },
+        {
+          "stackOffset": "0x570",
+          "address": "0x7ff937a0cd87",
+          "module": {
+            "name": "C:\\Windows\\System32\\kernel32.dll",
+            "rva": "0x2cd87",
+            "base": "0x7ff9379e0000"
+          }
+        },
+        {
+          "stackOffset": "0x5a0",
+          "address": "0x7ff938d6caec",
+          "module": {
+            "name": "C:\\Windows\\System32\\ntdll.dll",
+            "rva": "0xacaec",
+            "base": "0x7ff938cc0000"
+          }
+        }
+      ]
+    },
+    {
+      "threadId": 26892,
+      "suspendCount": 0,
+      "stackBytes": 1816,
+      "threadInfo": {
+        "dumpFlags": "0x0",
+        "dumpError": "0x0",
+        "exitStatus": "0x103",
+        "createTime": 134359698415700438,
+        "exitTime": 0,
+        "kernelMs": 46.875,
+        "userMs": 31.25,
+        "startAddress": "0x7ff7f5326304",
+        "startModule": {
+          "name": "C:\\WitcherMod\\verification\\desktop-runner-v1\\runtime\\568ae3db125749a98cd6387147e5eaf9\\bin\\x64_RedKit\\editor.exe",
+          "rva": "0x43b6304",
+          "base": "0x7ff7f0f70000"
+        }
+      },
+      "registers": {
+        "RAX": "0x1004",
+        "RCX": "0x11887f970",
+        "RDX": "0x0",
+        "RBX": "0x0",
+        "RSP": "0x11887f8e8",
+        "RBP": "0x0",
+        "RSI": "0x0",
+        "RDI": "0x11887f970",
+        "R8": "0x0",
+        "R9": "0x0",
+        "R10": "0x11887f970",
+        "R11": "0x11887f970",
+        "R12": "0x0",
+        "R13": "0x0",
+        "R14": "0x0",
+        "R15": "0x0",
+        "RIP": "0x7ff936541344"
+      },
+      "instructionModule": {
+        "name": "C:\\Windows\\System32\\win32u.dll",
+        "rva": "0x1344",
+        "base": "0x7ff936540000"
+      },
+      "candidateStackPointers": [
+        {
+          "stackOffset": "0x0",
+          "address": "0x7ff9383326b8",
+          "module": {
+            "name": "C:\\Windows\\System32\\user32.dll",
+            "rva": "0x126b8",
+            "base": "0x7ff938320000"
+          }
+        },
+        {
+          "stackOffset": "0x60",
+          "address": "0x7ff7f1b24f9d",
+          "module": {
+            "name": "C:\\WitcherMod\\verification\\desktop-runner-v1\\runtime\\568ae3db125749a98cd6387147e5eaf9\\bin\\x64_RedKit\\editor.exe",
+            "rva": "0xbb4f9d",
+            "base": "0x7ff7f0f70000"
+          }
+        },
+        {
+          "stackOffset": "0xc0",
+          "address": "0x7ff7f27358f0",
+          "module": {
+            "name": "C:\\WitcherMod\\verification\\desktop-runner-v1\\runtime\\568ae3db125749a98cd6387147e5eaf9\\bin\\x64_RedKit\\editor.exe",
+            "rva": "0x17c58f0",
+            "base": "0x7ff7f0f70000"
+          }
+        },
+        {
+          "stackOffset": "0xd0",
+          "address": "0x7ff7f534d789",
+          "module": {
+            "name": "C:\\WitcherMod\\verification\\desktop-runner-v1\\runtime\\568ae3db125749a98cd6387147e5eaf9\\bin\\x64_RedKit\\editor.exe",
+            "rva": "0x43dd789",
+            "base": "0x7ff7f0f70000"
+          }
+        },
+        {
+          "stackOffset": "0x100",
+          "address": "0x7ff7f5326353",
+          "module": {
+            "name": "C:\\WitcherMod\\verification\\desktop-runner-v1\\runtime\\568ae3db125749a98cd6387147e5eaf9\\bin\\x64_RedKit\\editor.exe",
+            "rva": "0x43b6353",
+            "base": "0x7ff7f0f70000"
+          }
+        },
+        {
+          "stackOffset": "0x130",
+          "address": "0x7ff937a0cd87",
+          "module": {
+            "name": "C:\\Windows\\System32\\kernel32.dll",
+            "rva": "0x2cd87",
+            "base": "0x7ff9379e0000"
+          }
+        },
+        {
+          "stackOffset": "0x160",
+          "address": "0x7ff938d6caec",
+          "module": {
+            "name": "C:\\Windows\\System32\\ntdll.dll",
+            "rva": "0xacaec",
+            "base": "0x7ff938cc0000"
+          }
+        }
+      ]
+    },
+    {
+      "threadId": 26220,
+      "suspendCount": 0,
+      "stackBytes": 2472,
+      "threadInfo": {
+        "dumpFlags": "0x0",
+        "dumpError": "0x0",
+        "exitStatus": "0x103",
+        "createTime": 134359698751097758,
+        "exitTime": 0,
+        "kernelMs": 0.0,
+        "userMs": 78.125,
+        "startAddress": "0x7ff909f64540",
+        "startModule": {
+          "name": "C:\\Windows\\System32\\UIAutomationCore.DLL",
+          "rva": "0x164540",
+          "base": "0x7ff909e00000"
+        }
+      },
+      "registers": {
+        "RAX": "0x5b",
+        "RCX": "0x3",
+        "RDX": "0x12ba5e26800",
+        "RBX": "0x3",
+        "RSP": "0x12a87f658",
+        "RBP": "0x1",
+        "RSI": "0x0",
+        "RDI": "0x3",
+        "R8": "0x1",
+        "R9": "0x0",
+        "R10": "0x3",
+        "R11": "0x3",
+        "R12": "0x12ba5e26800",
+        "R13": "0x100237000",
+        "R14": "0x0",
+        "R15": "0x0",
+        "RIP": "0x7ff938e21914"
+      },
+      "instructionModule": {
+        "name": "C:\\Windows\\System32\\ntdll.dll",
+        "rva": "0x161914",
+        "base": "0x7ff938cc0000"
+      },
+      "candidateStackPointers": [
+        {
+          "stackOffset": "0x0",
+          "address": "0x7ff936012773",
+          "module": {
+            "name": "C:\\Windows\\System32\\KERNELBASE.dll",
+            "rva": "0x22773",
+            "base": "0x7ff935ff0000"
+          }
+        },
+        {
+          "stackOffset": "0x20",
+          "address": "0x7ff93657acdb",
+          "module": {
+            "name": "C:\\Windows\\System32\\ucrtbase.dll",
+            "rva": "0xacdb",
+            "base": "0x7ff936570000"
+          }
+        },
+        {
+          "stackOffset": "0x50",
+          "address": "0x7ff909f20630",
+          "module": {
+            "name": "C:\\Windows\\System32\\UIAutomationCore.DLL",
+            "rva": "0x120630",
+            "base": "0x7ff909e00000"
+          }
+        },
+        {
+          "stackOffset": "0x2d0",
+          "address": "0x7ff90a19c250",
+          "module": {
+            "name": "C:\\Windows\\System32\\UIAutomationCore.DLL",
+            "rva": "0x39c250",
+            "base": "0x7ff909e00000"
+          }
+        },
+        {
+          "stackOffset": "0x2f0",
+          "address": "0x7ff936012641",
+          "module": {
+            "name": "C:\\Windows\\System32\\KERNELBASE.dll",
+            "rva": "0x22641",
+            "base": "0x7ff935ff0000"
+          }
+        },
+        {
+          "stackOffset": "0x2f8",
+          "address": "0x7ff90a19c1e0",
+          "module": {
+            "name": "C:\\Windows\\System32\\UIAutomationCore.DLL",
+            "rva": "0x39c1e0",
+            "base": "0x7ff909e00000"
+          }
+        },
+        {
+          "stackOffset": "0x300",
+          "address": "0x7ff909f25c22",
+          "module": {
+            "name": "C:\\Windows\\System32\\UIAutomationCore.DLL",
+            "rva": "0x125c22",
+            "base": "0x7ff909e00000"
+          }
+        },
+        {
+          "stackOffset": "0x310",
+          "address": "0x7ff90a19c1e0",
+          "module": {
+            "name": "C:\\Windows\\System32\\UIAutomationCore.DLL",
+            "rva": "0x39c1e0",
+            "base": "0x7ff909e00000"
+          }
+        },
+        {
+          "stackOffset": "0x330",
+          "address": "0x7ff909e3cbe6",
+          "module": {
+            "name": "C:\\Windows\\System32\\UIAutomationCore.DLL",
+            "rva": "0x3cbe6",
+            "base": "0x7ff909e00000"
+          }
+        },
+        {
+          "stackOffset": "0x390",
+          "address": "0x7ff909f64549",
+          "module": {
+            "name": "C:\\Windows\\System32\\UIAutomationCore.DLL",
+            "rva": "0x164549",
+            "base": "0x7ff909e00000"
+          }
+        },
+        {
+          "stackOffset": "0x3c0",
+          "address": "0x7ff937a0cd87",
+          "module": {
+            "name": "C:\\Windows\\System32\\kernel32.dll",
+            "rva": "0x2cd87",
+            "base": "0x7ff9379e0000"
+          }
+        },
+        {
+          "stackOffset": "0x3f0",
+          "address": "0x7ff938d6caec",
+          "module": {
+            "name": "C:\\Windows\\System32\\ntdll.dll",
+            "rva": "0xacaec",
+            "base": "0x7ff938cc0000"
+          }
+        }
+      ]
+    },
+    {
+      "threadId": 3436,
+      "suspendCount": 0,
+      "stackBytes": 1512,
+      "threadInfo": {
+        "dumpFlags": "0x0",
+        "dumpError": "0x0",
+        "exitStatus": "0x103",
+        "createTime": 134359704725384246,
+        "exitTime": 0,
+        "kernelMs": 0.0,
+        "userMs": 0.0,
+        "startAddress": "0x7ff938cda2e0",
+        "startModule": {
+          "name": "C:\\Windows\\System32\\ntdll.dll",
+          "rva": "0x1a2e0",
+          "base": "0x7ff938cc0000"
+        }
+      },
+      "registers": {
+        "RAX": "0x1e6",
+        "RCX": "0x18",
+        "RDX": "0x12ba5d8ab70",
+        "RBX": "0x12ba5d8aef0",
+        "RSP": "0x1043ffa18",
+        "RBP": "0x0",
+        "RSI": "0x7ff938cd8d70",
+        "RDI": "0x10f600e1a80",
+        "R8": "0x10",
+        "R9": "0x1043ffa78",
+        "R10": "0x18",
+        "R11": "0x18",
+        "R12": "0x7ff938d87620",
+        "R13": "0x0",
+        "R14": "0xffff",
+        "R15": "0x7ff938d40630",
+        "RIP": "0x7ff938e24a74"
+      },
+      "instructionModule": {
+        "name": "C:\\Windows\\System32\\ntdll.dll",
+        "rva": "0x164a74",
+        "base": "0x7ff938cc0000"
+      },
+      "candidateStackPointers": [
+        {
+          "stackOffset": "0x0",
+          "address": "0x7ff938cda65e",
+          "module": {
+            "name": "C:\\Windows\\System32\\ntdll.dll",
+            "rva": "0x1a65e",
+            "base": "0x7ff938cc0000"
+          }
+        },
+        {
+          "stackOffset": "0x18",
+          "address": "0x7ff938cd8d70",
+          "module": {
+            "name": "C:\\Windows\\System32\\ntdll.dll",
+            "rva": "0x18d70",
+            "base": "0x7ff938cc0000"
+          }
+        },
+        {
+          "stackOffset": "0x360",
+          "address": "0x7ff937a0cd87",
+          "module": {
+            "name": "C:\\Windows\\System32\\kernel32.dll",
+            "rva": "0x2cd87",
+            "base": "0x7ff9379e0000"
+          }
+        },
+        {
+          "stackOffset": "0x390",
+          "address": "0x7ff938d6caec",
+          "module": {
+            "name": "C:\\Windows\\System32\\ntdll.dll",
+            "rva": "0xacaec",
+            "base": "0x7ff938cc0000"
+          }
+        }
+      ]
+    }
+  ],
+  "modules": [
+    {
+      "base": 140702876368896,
+      "size": 238960640,
+      "name": "C:\\WitcherMod\\verification\\desktop-runner-v1\\runtime\\568ae3db125749a98cd6387147e5eaf9\\bin\\x64_RedKit\\editor.exe",
+      "timeDateStamp": 1790843851
+    },
+    {
+      "base": 140708376477696,
+      "size": 2519040,
+      "name": "C:\\Windows\\System32\\ntdll.dll",
+      "timeDateStamp": 1809777610
+    },
+    {
+      "base": 140708356685824,
+      "size": 831488,
+      "name": "C:\\Windows\\System32\\kernel32.dll",
+      "timeDateStamp": 1053609746
+    },
+    {
+      "base": 140708329488384,
+      "size": 4202496,
+      "name": "C:\\Windows\\System32\\KERNELBASE.dll",
+      "timeDateStamp": 677407521
+    },
+    {
+      "base": 140708366385152,
+      "size": 1896448,
+      "name": "C:\\Windows\\System32\\user32.dll",
+      "timeDateStamp": 1277537702
+    },
+    {
+      "base": 140708335058944,
+      "size": 159744,
+      "name": "C:\\Windows\\System32\\win32u.dll",
+      "timeDateStamp": 2922534025
+    },
+    {
+      "base": 140708365402112,
+      "size": 176128,
+      "name": "C:\\Windows\\System32\\gdi32.dll",
+      "timeDateStamp": 1557283195
+    },
+    {
+      "base": 140708328243200,
+      "size": 1216512,
+      "name": "C:\\Windows\\System32\\gdi32full.dll",
+      "timeDateStamp": 890656319
+    },
+    {
+      "base": 140708334338048,
+      "size": 667648,
+      "name": "C:\\Windows\\System32\\msvcp_win.dll",
+      "timeDateStamp": 801462590
+    },
+    {
+      "base": 140708335255552,
+      "size": 1359872,
+      "name": "C:\\Windows\\System32\\ucrtbase.dll",
+      "timeDateStamp": 733937011
+    },
+    {
+      "base": 140708358455296,
+      "size": 1679360,
+      "name": "C:\\Windows\\System32\\ole32.dll",
+      "timeDateStamp": 2028696108
+    },
+    {
+      "base": 140708369203200,
+      "size": 3690496,
+      "name": "C:\\Windows\\System32\\combase.dll",
+      "timeDateStamp": 2349147981
+    },
+    {
+      "base": 140708340629504,
+      "size": 1146880,
+      "name": "C:\\Windows\\System32\\rpcrt4.dll",
+      "timeDateStamp": 3146881180
+    },
+    {
+      "base": 140708368351232,
+      "size": 770048,
+      "name": "C:\\Windows\\System32\\advapi32.dll",
+      "timeDateStamp": 736674132
+    },
+    {
+      "base": 140708355244032,
+      "size": 692224,
+      "name": "C:\\Windows\\System32\\msvcrt.dll",
+      "timeDateStamp": 2222928953
+    },
+    {
+      "base": 140708339908608,
+      "size": 692224,
+      "name": "C:\\Windows\\System32\\sechost.dll",
+      "timeDateStamp": 2925099912
+    },
+    {
+      "base": 140708345741312,
+      "size": 7962624,
+      "name": "C:\\Windows\\System32\\shell32.dll",
+      "timeDateStamp": 138090267
+    },
+    {
+      "base": 140708344692736,
+      "size": 1003520,
+      "name": "C:\\Windows\\System32\\comdlg32.dll",
+      "timeDateStamp": 4147518601
+    },
+    {
+      "base": 140708374380544,
+      "size": 1028096,
+      "name": "C:\\Windows\\System32\\SHCore.dll",
+      "timeDateStamp": 3129514382
+    },
+    {
+      "base": 140708355964928,
+      "size": 417792,
+      "name": "C:\\Windows\\System32\\shlwapi.dll",
+      "timeDateStamp": 3184337242
+    },
+    {
+      "base": 140708357537792,
+      "size": 524288,
+      "name": "C:\\Windows\\System32\\ws2_32.dll",
+      "timeDateStamp": 536873802
+    },
+    {
+      "base": 140708042571776,
+      "size": 2686976,
+      "name": "C:\\Windows\\WinSxS\\amd64_microsoft.windows.common-controls_6595b64144ccf1df_6.0.26100.9278_none_3e0d1ba8e3303201\\comctl32.dll",
+      "timeDateStamp": 4255066635
+    },
+    {
+      "base": 140708358127616,
+      "size": 200704,
+      "name": "C:\\Windows\\System32\\imm32.dll",
+      "timeDateStamp": 2376539079
+    },
+    {
+      "base": 140708125147136,
+      "size": 802816,
+      "name": "C:\\Windows\\System32\\odbc32.dll",
+      "timeDateStamp": 4122256252
+    },
+    {
+      "base": 140708337483776,
+      "size": 1564672,
+      "name": "C:\\Windows\\System32\\crypt32.dll",
+      "timeDateStamp": 861530059
+    },
+    {
+      "base": 140708343775232,
+      "size": 888832,
+      "name": "C:\\Windows\\System32\\oleaut32.dll",
+      "timeDateStamp": 62109679
+    },
+    {
+      "base": 140708111581184,
+      "size": 221184,
+      "name": "C:\\Windows\\System32\\winmm.dll",
+      "timeDateStamp": 2251690161
+    },
+    {
+      "base": 140708360617984,
+      "size": 4747264,
+      "name": "C:\\Windows\\System32\\setupapi.dll",
+      "timeDateStamp": 3676286105
+    },
+    {
+      "base": 140708223582208,
+      "size": 36864,
+      "name": "C:\\Windows\\System32\\XINPUT9_1_0.dll",
+      "timeDateStamp": 4088083794
+    },
+    {
+      "base": 140707652501504,
+      "size": 479232,
+      "name": "C:\\Windows\\System32\\oleacc.dll",
+      "timeDateStamp": 1885857243
+    },
+    {
+      "base": 140708193632256,
+      "size": 217088,
+      "name": "C:\\Windows\\System32\\vcomp140.dll",
+      "timeDateStamp": 1769043552
+    },
+    {
+      "base": 140708278632448,
+      "size": 688128,
+      "name": "C:\\Windows\\System32\\uxtheme.dll",
+      "timeDateStamp": 734920565
+    },
+    {
+      "base": 140708052664320,
+      "size": 307200,
+      "name": "C:\\Windows\\System32\\dinput8.dll",
+      "timeDateStamp": 2135300203
+    },
+    {
+      "base": 140708193501184,
+      "size": 110592,
+      "name": "C:\\WitcherMod\\verification\\desktop-runner-v1\\runtime\\568ae3db125749a98cd6387147e5eaf9\\bin\\x64_RedKit\\loopback-capture.dll",
+      "timeDateStamp": 1450104363
+    },
+    {
+      "base": 140708102668288,
+      "size": 45056,
+      "name": "C:\\Windows\\System32\\version.dll",
+      "timeDateStamp": 2275202464
+    },
+    {
+      "base": 140708240883712,
+      "size": 32768,
+      "name": "C:\\Windows\\System32\\msimg32.dll",
+      "timeDateStamp": 2001287679
+    },
+    {
+      "base": 140708016947200,
+      "size": 331776,
+      "name": "C:\\WitcherMod\\verification\\desktop-runner-v1\\runtime\\568ae3db125749a98cd6387147e5eaf9\\bin\\x64_RedKit\\steam_api64.dll",
+      "timeDateStamp": 1785535552
+    },
+    {
+      "base": 140707507732480,
+      "size": 663552,
+      "name": "C:\\WitcherMod\\verification\\desktop-runner-v1\\runtime\\568ae3db125749a98cd6387147e5eaf9\\bin\\x64_RedKit\\sl.interposer.dll",
+      "timeDateStamp": 1788542242
+    },
+    {
+      "base": 140707506814976,
+      "size": 438272,
+      "name": "C:\\WitcherMod\\verification\\desktop-runner-v1\\runtime\\568ae3db125749a98cd6387147e5eaf9\\bin\\x64_RedKit\\libcurl.dll",
+      "timeDateStamp": 1560347440
+    },
+    {
+      "base": 140708354326528,
+      "size": 475136,
+      "name": "C:\\Windows\\System32\\Wldap32.dll",
+      "timeDateStamp": 3640371465
+    },
+    {
+      "base": 140708356620288,
+      "size": 32768,
+      "name": "C:\\Windows\\System32\\normaliz.dll",
+      "timeDateStamp": 3139002400
+    },
+    {
+      "base": 140708111843328,
+      "size": 2408448,
+      "name": "C:\\Windows\\System32\\dbghelp.dll",
+      "timeDateStamp": 2384527248
+    },
+    {
+      "base": 140708021862400,
+      "size": 2699264,
+      "name": "C:\\Windows\\System32\\wininet.dll",
+      "timeDateStamp": 406726087
+    },
+    {
+      "base": 140708326539264,
+      "size": 385024,
+      "name": "C:\\Windows\\System32\\powrprof.dll",
+      "timeDateStamp": 2858637235
+    },
+    {
+      "base": 140707513630720,
+      "size": 606208,
+      "name": "C:\\Windows\\System32\\dsound.dll",
+      "timeDateStamp": 3752099622
+    },
+    {
+      "base": 140707514286080,
+      "size": 278528,
+      "name": "C:\\WitcherMod\\verification\\desktop-runner-v1\\runtime\\568ae3db125749a98cd6387147e5eaf9\\bin\\x64_RedKit\\MarkersSystemDB_x64.dll",
+      "timeDateStamp": 1412848444
+    },
+    {
+      "base": 140704631160832,
+      "size": 8085504,
+      "name": "C:\\WitcherMod\\verification\\desktop-runner-v1\\runtime\\568ae3db125749a98cd6387147e5eaf9\\bin\\x64_RedKit\\libfbxsdk.dll",
+      "timeDateStamp": 1441936137
+    },
+    {
+      "base": 140706718089216,
+      "size": 4530176,
+      "name": "C:\\WitcherMod\\verification\\desktop-runner-v1\\runtime\\568ae3db125749a98cd6387147e5eaf9\\bin\\x64_RedKit\\D3DCOMPILER_47.dll",
+      "timeDateStamp": 552367017
+    },
+    {
+      "base": 140708262445056,
+      "size": 2490368,
+      "name": "C:\\Windows\\System32\\d3d11.dll",
+      "timeDateStamp": 2497598362
+    },
+    {
+      "base": 140707506421760,
+      "size": 376832,
+      "name": "C:\\WitcherMod\\verification\\desktop-runner-v1\\runtime\\568ae3db125749a98cd6387147e5eaf9\\bin\\x64_RedKit\\libxell.dll",
+      "timeDateStamp": 1760355270
+    },
+    {
+      "base": 140704453165056,
+      "size": 77836288,
+      "name": "C:\\WitcherMod\\verification\\desktop-runner-v1\\runtime\\568ae3db125749a98cd6387147e5eaf9\\bin\\x64_RedKit\\libxess.dll",
+      "timeDateStamp": 1760710652
+    },
+    {
+      "base": 140706685386752,
+      "size": 1236992,
+      "name": "C:\\WitcherMod\\verification\\desktop-runner-v1\\runtime\\568ae3db125749a98cd6387147e5eaf9\\bin\\x64_RedKit\\GFSDK_SSAO_D3D12.win64.dll",
+      "timeDateStamp": 1675164645
+    },
+    {
+      "base": 140704583974912,
+      "size": 47157248,
+      "name": "C:\\WitcherMod\\verification\\desktop-runner-v1\\runtime\\568ae3db125749a98cd6387147e5eaf9\\bin\\x64_RedKit\\libxess_fg.dll",
+      "timeDateStamp": 1761084662
+    },
+    {
+      "base": 140704435142656,
+      "size": 17969152,
+      "name": "C:\\WitcherMod\\verification\\desktop-runner-v1\\runtime\\568ae3db125749a98cd6387147e5eaf9\\bin\\x64_RedKit\\dxcompiler.dll",
+      "timeDateStamp": 1771625249
+    },
+    {
+      "base": 140706096087040,
+      "size": 720896,
+      "name": "C:\\Windows\\System32\\winspool.drv",
+      "timeDateStamp": 3298837300
+    },
+    {
+      "base": 140708193435648,
+      "size": 32768,
+      "name": "C:\\WitcherMod\\verification\\desktop-runner-v1\\runtime\\568ae3db125749a98cd6387147e5eaf9\\bin\\x64_RedKit\\amd_fidelityfx_loader_dx12.dll",
+      "timeDateStamp": 1781183562
+    },
+    {
+      "base": 140704578076672,
+      "size": 5849088,
+      "name": "C:\\WitcherMod\\verification\\desktop-runner-v1\\runtime\\568ae3db125749a98cd6387147e5eaf9\\bin\\x64_RedKit\\GFSDK_Aftermath_Lib.x64.dll",
+      "timeDateStamp": 1763094966
+    },
+    {
+      "base": 140708055678976,
+      "size": 188416,
+      "name": "C:\\WitcherMod\\verification\\desktop-runner-v1\\runtime\\568ae3db125749a98cd6387147e5eaf9\\bin\\x64_RedKit\\amd_ags_x64.dll",
+      "timeDateStamp": 1694012502
+    },
+    {
+      "base": 140708200054784,
+      "size": 1220608,
+      "name": "C:\\Windows\\System32\\winhttp.dll",
+      "timeDateStamp": 3456803258
+    },
+    {
+      "base": 140708297834496,
+      "size": 61440,
+      "name": "C:\\Windows\\System32\\hid.dll",
+      "timeDateStamp": 1120154832
+    },
+    {
+      "base": 140708222599168,
+      "size": 45056,
+      "name": "C:\\Windows\\System32\\avrt.dll",
+      "timeDateStamp": 2310781783
+    },
+    {
+      "base": 140706654912512,
+      "size": 1961984,
+      "name": "C:\\WitcherMod\\verification\\desktop-runner-v1\\runtime\\568ae3db125749a98cd6387147e5eaf9\\bin\\x64_RedKit\\PhysX3Common_x64.dll",
+      "timeDateStamp": 1790067644
+    },
+    {
+      "base": 140704549634048,
+      "size": 8024064,
+      "name": "C:\\WitcherMod\\verification\\desktop-runner-v1\\runtime\\568ae3db125749a98cd6387147e5eaf9\\bin\\x64_RedKit\\REDGalaxy64.dll",
+      "timeDateStamp": 1789333645
+    },
+    {
+      "base": 140708018585600,
+      "size": 180224,
+      "name": "C:\\Windows\\System32\\VCRUNTIME140.dll",
+      "timeDateStamp": 3277708404
+    },
+    {
+      "base": 140706730672128,
+      "size": 749568,
+      "name": "C:\\Windows\\System32\\ResampleDmo.DLL",
+      "timeDateStamp": 3942067748
+    },
+    {
+      "base": 140707769679872,
+      "size": 225280,
+      "name": "C:\\Windows\\System32\\winmmbase.dll",
+      "timeDateStamp": 4159462350
+    },
+    {
+      "base": 140708018978816,
+      "size": 643072,
+      "name": "C:\\Windows\\System32\\msvcp140.dll",
+      "timeDateStamp": 954962031
+    },
+    {
+      "base": 140708038311936,
+      "size": 49152,
+      "name": "C:\\Windows\\System32\\VCRUNTIME140_1.dll",
+      "timeDateStamp": 3691554600
+    },
+    {
+      "base": 140708318085120,
+      "size": 110592,
+      "name": "C:\\Windows\\System32\\cryptsp.dll",
+      "timeDateStamp": 421397379
+    },
+    {
+      "base": 140708279877632,
+      "size": 1290240,
+      "name": "C:\\Windows\\System32\\dxgi.dll",
+      "timeDateStamp": 2734512402
+    },
+    {
+      "base": 140706488516608,
+      "size": 143360,
+      "name": "C:\\Windows\\System32\\D3D12.dll",
+      "timeDateStamp": 115991057
+    },
+    {
+      "base": 140708323393536,
+      "size": 335872,
+      "name": "C:\\Windows\\System32\\cfgmgr32.dll",
+      "timeDateStamp": 712946775
+    },
+    {
+      "base": 140706684338176,
+      "size": 1019904,
+      "name": "C:\\WitcherMod\\verification\\desktop-runner-v1\\runtime\\568ae3db125749a98cd6387147e5eaf9\\bin\\x64_RedKit\\XAudio2_9Redist.dll",
+      "timeDateStamp": 1744304875
+    },
+    {
+      "base": 140708323917824,
+      "size": 40960,
+      "name": "C:\\Windows\\System32\\dpapi.dll",
+      "timeDateStamp": 3936603759
+    },
+    {
+      "base": 140706305998848,
+      "size": 1998848,
+      "name": "C:\\WitcherMod\\verification\\desktop-runner-v1\\runtime\\568ae3db125749a98cd6387147e5eaf9\\bin\\x64_RedKit\\MSVCR110D.dll",
+      "timeDateStamp": 1352172152
+    },
+    {
+      "base": 140708180525056,
+      "size": 57344,
+      "name": "C:\\Windows\\System32\\msdmo.dll",
+      "timeDateStamp": 1845182731
+    },
+    {
+      "base": 140708327129088,
+      "size": 172032,
+      "name": "C:\\Windows\\System32\\bcrypt.dll",
+      "timeDateStamp": 1159279676
+    },
+    {
+      "base": 140707699949568,
+      "size": 241664,
+      "name": "C:\\Windows\\System32\\dbgcore.dll",
+      "timeDateStamp": 811737392
+    },
+    {
+      "base": 140708307861504,
+      "size": 110592,
+      "name": "C:\\Windows\\System32\\kernel.appcore.dll",
+      "timeDateStamp": 246514534
+    },
+    {
+      "base": 140708336697344,
+      "size": 704512,
+      "name": "C:\\Windows\\System32\\bcryptPrimitives.dll",
+      "timeDateStamp": 3672939517
+    },
+    {
+      "base": 140708326408192,
+      "size": 86016,
+      "name": "C:\\Windows\\System32\\umpdc.dll",
+      "timeDateStamp": 3847741064
+    },
+    {
+      "base": 140707580936192,
+      "size": 1978368,
+      "name": "C:\\Windows\\System32\\inputhost.dll",
+      "timeDateStamp": 41609020
+    },
+    {
+      "base": 140708267294720,
+      "size": 1224704,
+      "name": "C:\\Windows\\System32\\CoreMessaging.dll",
+      "timeDateStamp": 974823412
+    },
+    {
+      "base": 140708316250112,
+      "size": 49152,
+      "name": "C:\\Windows\\System32\\CRYPTBASE.DLL",
+      "timeDateStamp": 3727022991
+    },
+    {
+      "base": 140708288659456,
+      "size": 9101312,
+      "name": "C:\\Windows\\System32\\windows.storage.dll",
+      "timeDateStamp": 890365058
+    },
+    {
+      "base": 140708372938752,
+      "size": 1421312,
+      "name": "C:\\Windows\\System32\\msctf.dll",
+      "timeDateStamp": 848042006
+    },
+    {
+      "base": 140707467100160,
+      "size": 1318912,
+      "name": "C:\\Windows\\System32\\textinputframework.dll",
+      "timeDateStamp": 360785011
+    },
+    {
+      "base": 140707516121088,
+      "size": 1028096,
+      "name": "C:\\Windows\\System32\\TextShaping.dll",
+      "timeDateStamp": 3432000358
+    },
+    {
+      "base": 140708327325696,
+      "size": 167936,
+      "name": "C:\\Windows\\System32\\profapi.dll",
+      "timeDateStamp": 3813789498
+    },
+    {
+      "base": 140708318543872,
+      "size": 77824,
+      "name": "C:\\Windows\\System32\\msasn1.dll",
+      "timeDateStamp": 180739746
+    },
+    {
+      "base": 140708054761472,
+      "size": 241664,
+      "name": "C:\\Windows\\System32\\cryptnet.dll",
+      "timeDateStamp": 887507683
+    },
+    {
+      "base": 140708317036544,
+      "size": 434176,
+      "name": "C:\\Windows\\System32\\wldp.dll",
+      "timeDateStamp": 1777933762
+    },
+    {
+      "base": 140708084908032,
+      "size": 1548288,
+      "name": "C:\\Windows\\System32\\drvstore.dll",
+      "timeDateStamp": 756374459
+    },
+    {
+      "base": 140708323131392,
+      "size": 192512,
+      "name": "C:\\Windows\\System32\\devobj.dll",
+      "timeDateStamp": 1316201479
+    },
+    {
+      "base": 140708333748224,
+      "size": 532480,
+      "name": "C:\\Windows\\System32\\wintrust.dll",
+      "timeDateStamp": 1553879383
+    },
+    {
+      "base": 140708307206144,
+      "size": 233472,
+      "name": "C:\\Windows\\System32\\rsaenh.dll",
+      "timeDateStamp": 1744229608
+    },
+    {
+      "base": 140708356423680,
+      "size": 131072,
+      "name": "C:\\Windows\\System32\\imagehlp.dll",
+      "timeDateStamp": 2156568970
+    },
+    {
+      "base": 140708314284032,
+      "size": 151552,
+      "name": "C:\\Windows\\System32\\gpapi.dll",
+      "timeDateStamp": 220278649
+    },
+    {
+      "base": 140708300849152,
+      "size": 208896,
+      "name": "C:\\Windows\\System32\\IPHLPAPI.DLL",
+      "timeDateStamp": 2286535387
+    },
+    {
+      "base": 140708278173696,
+      "size": 57344,
+      "name": "C:\\Windows\\System32\\winnsi.dll",
+      "timeDateStamp": 3288765383
+    },
+    {
+      "base": 140708358389760,
+      "size": 40960,
+      "name": "C:\\Windows\\System32\\nsi.dll",
+      "timeDateStamp": 206955086
+    },
+    {
+      "base": 140705986248704,
+      "size": 925696,
+      "name": "C:\\WitcherMod\\verification\\desktop-runner-v1\\runtime\\568ae3db125749a98cd6387147e5eaf9\\bin\\x64_RedKit\\sl.common.dll",
+      "timeDateStamp": 1788542277
+    },
+    {
+      "base": 140708279549952,
+      "size": 278528,
+      "name": "C:\\Windows\\System32\\DXCore.dll",
+      "timeDateStamp": 1771679452
+    },
+    {
+      "base": 140708198285312,
+      "size": 385024,
+      "name": "C:\\Windows\\System32\\directxdatabasehelper.dll",
+      "timeDateStamp": 2273281722
+    },
+    {
+      "base": 140707506028544,
+      "size": 360448,
+      "name": "C:\\WitcherMod\\verification\\desktop-runner-v1\\runtime\\568ae3db125749a98cd6387147e5eaf9\\bin\\x64_RedKit\\sl.pcl.dll",
+      "timeDateStamp": 1788542238
+    },
+    {
+      "base": 140706654519296,
+      "size": 389120,
+      "name": "C:\\WitcherMod\\verification\\desktop-runner-v1\\runtime\\568ae3db125749a98cd6387147e5eaf9\\bin\\x64_RedKit\\sl.reflex.dll",
+      "timeDateStamp": 1788542238
+    },
+    {
+      "base": 140708365598720,
+      "size": 712704,
+      "name": "C:\\Windows\\System32\\clbcatq.dll",
+      "timeDateStamp": 2564454094
+    },
+    {
+      "base": 140706683617280,
+      "size": 663552,
+      "name": "C:\\Program Files\\Common Files\\microsoft shared\\ink\\tiptsf.dll",
+      "timeDateStamp": 2184486764
+    },
+    {
+      "base": 140707589259264,
+      "size": 4325376,
+      "name": "C:\\Windows\\System32\\UIAutomationCore.DLL",
+      "timeDateStamp": 366299408
+    },
+    {
+      "base": 140708184195072,
+      "size": 3031040,
+      "name": "C:\\Windows\\System32\\CoreUIComponents.dll",
+      "timeDateStamp": 222445461
+    },
+    {
+      "base": 140708223778816,
+      "size": 1482752,
+      "name": "C:\\Windows\\System32\\WinTypes.dll",
+      "timeDateStamp": 3666530298
+    },
+    {
+      "base": 140706345320448,
+      "size": 1744896,
+      "name": "C:\\Windows\\System32\\dui70.dll",
+      "timeDateStamp": 1031091332
+    },
+    {
+      "base": 140706495397888,
+      "size": 671744,
+      "name": "C:\\Windows\\System32\\duser.dll",
+      "timeDateStamp": 2638932190
+    },
+    {
+      "base": 140708281319424,
+      "size": 192512,
+      "name": "C:\\Windows\\System32\\dwmapi.dll",
+      "timeDateStamp": 1534219485
+    },
+    {
+      "base": 140707733438464,
+      "size": 167936,
+      "name": "C:\\Windows\\System32\\edputil.dll",
+      "timeDateStamp": 1212179129
+    },
+    {
+      "base": 140707474440192,
+      "size": 3244032,
+      "name": "C:\\Windows\\System32\\explorerframe.dll",
+      "timeDateStamp": 1316122052
+    },
+    {
+      "base": 140708250189824,
+      "size": 2326528,
+      "name": "C:\\Windows\\System32\\WindowsCodecs.dll",
+      "timeDateStamp": 4001375285
+    },
+    {
+      "base": 140707423715328,
+      "size": 475136,
+      "name": "C:\\Windows\\System32\\thumbcache.dll",
+      "timeDateStamp": 4013640661
+    },
+    {
+      "base": 140707614294016,
+      "size": 376832,
+      "name": "C:\\Windows\\System32\\dataexchange.dll",
+      "timeDateStamp": 2122078328
+    },
+    {
+      "base": 140708088446976,
+      "size": 2424832,
+      "name": "C:\\Windows\\System32\\twinapi.appcore.dll",
+      "timeDateStamp": 3054839937
+    },
+    {
+      "base": 140707477716992,
+      "size": 2269184,
+      "name": "C:\\Windows\\System32\\Windows.Globalization.dll",
+      "timeDateStamp": 798844927
+    },
+    {
+      "base": 140707354181632,
+      "size": 208896,
+      "name": "C:\\Windows\\System32\\globinputhost.dll",
+      "timeDateStamp": 4252131316
+    },
+    {
+      "base": 140707660431360,
+      "size": 385024,
+      "name": "C:\\Windows\\System32\\Bcp47Langs.dll",
+      "timeDateStamp": 4213214751
+    },
+    {
+      "base": 140708242587648,
+      "size": 1003520,
+      "name": "C:\\Windows\\System32\\propsys.dll",
+      "timeDateStamp": 994739906
+    },
+    {
+      "base": 140708003381248,
+      "size": 1949696,
+      "name": "C:\\Windows\\System32\\urlmon.dll",
+      "timeDateStamp": 1952906374
+    },
+    {
+      "base": 140707998334976,
+      "size": 2899968,
+      "name": "C:\\Windows\\System32\\iertutil.dll",
+      "timeDateStamp": 2767082943
+    },
+    {
+      "base": 140707995451392,
+      "size": 167936,
+      "name": "C:\\Windows\\System32\\srvcli.dll",
+      "timeDateStamp": 239922031
+    },
+    {
+      "base": 140708302815232,
+      "size": 53248,
+      "name": "C:\\Windows\\System32\\netutils.dll",
+      "timeDateStamp": 865845000
+    },
+    {
+      "base": 140708310745088,
+      "size": 299008,
+      "name": "C:\\Windows\\System32\\sspicli.dll",
+      "timeDateStamp": 1263343596
+    },
+    {
+      "base": 140707733635072,
+      "size": 94208,
+      "name": "C:\\Windows\\System32\\virtdisk.dll",
+      "timeDateStamp": 2499151455
+    },
+    {
+      "base": 140708325687296,
+      "size": 663552,
+      "name": "C:\\Windows\\System32\\sxs.dll",
+      "timeDateStamp": 2747795673
+    },
+    {
+      "base": 140706828845056,
+      "size": 53248,
+      "name": "C:\\Windows\\System32\\atlthunk.dll",
+      "timeDateStamp": 1508556845
+    },
+    {
+      "base": 140707404251136,
+      "size": 811008,
+      "name": "C:\\Windows\\System32\\StructuredQuery.dll",
+      "timeDateStamp": 3892305593
+    },
+    {
+      "base": 140707631267840,
+      "size": 2748416,
+      "name": "C:\\Windows\\System32\\icu.dll",
+      "timeDateStamp": 1164561788
+    },
+    {
+      "base": 140708074881024,
+      "size": 6692864,
+      "name": "C:\\Windows\\System32\\OneCoreUAPCommonProxyStub.dll",
+      "timeDateStamp": 2784382749
+    },
+    {
+      "base": 140707408052224,
+      "size": 794624,
+      "name": "C:\\Windows\\System32\\Windows.FileExplorer.Common.dll",
+      "timeDateStamp": 1764339532
+    },
+    {
+      "base": 140707674193920,
+      "size": 827392,
+      "name": "C:\\Windows\\System32\\OneCoreCommonProxyStub.dll",
+      "timeDateStamp": 4154202146
+    },
+    {
+      "base": 140707615866880,
+      "size": 1572864,
+      "name": "C:\\Windows\\System32\\Windows.System.Launcher.dll",
+      "timeDateStamp": 3320211533
+    },
+    {
+      "base": 140707966156800,
+      "size": 122880,
+      "name": "C:\\Windows\\System32\\windows.staterepositorycore.dll",
+      "timeDateStamp": 1059573437
+    },
+    {
+      "base": 140707685335040,
+      "size": 802816,
+      "name": "C:\\Windows\\System32\\Windows.StateRepositoryPS.dll",
+      "timeDateStamp": 3977333403
+    },
+    {
+      "base": 140707569205248,
+      "size": 7131136,
+      "name": "C:\\Windows\\System32\\windowsudk.shellcommon.dll",
+      "timeDateStamp": 982915923
+    },
+    {
+      "base": 140708041129984,
+      "size": 1421312,
+      "name": "C:\\Windows\\System32\\Windows.UI.dll",
+      "timeDateStamp": 1565331723
+    },
+    {
+      "base": 140707540041728,
+      "size": 1380352,
+      "name": "C:\\Windows\\System32\\Windows.UI.Immersive.dll",
+      "timeDateStamp": 1527565318
+    },
+    {
+      "base": 140708255105024,
+      "size": 745472,
+      "name": "C:\\Windows\\System32\\policymanager.dll",
+      "timeDateStamp": 9601499
+    },
+    {
+      "base": 140706826420224,
+      "size": 1339392,
+      "name": "C:\\Windows\\System32\\Windows.Storage.Search.dll",
+      "timeDateStamp": 3548632567
+    },
+    {
+      "base": 140707627794432,
+      "size": 933888,
+      "name": "C:\\Windows\\System32\\twinapi.dll",
+      "timeDateStamp": 2563450352
+    },
+    {
+      "base": 140707427319808,
+      "size": 692224,
+      "name": "C:\\Windows\\System32\\ntshrui.dll",
+      "timeDateStamp": 363222576
+    },
+    {
+      "base": 140707426664448,
+      "size": 77824,
+      "name": "C:\\Windows\\System32\\cscapi.dll",
+      "timeDateStamp": 2696866617
+    },
+    {
+      "base": 140708375494656,
+      "size": 507904,
+      "name": "C:\\Windows\\System32\\coml2.dll",
+      "timeDateStamp": 2188252060
+    },
+    {
+      "base": 140707410477056,
+      "size": 61440,
+      "name": "C:\\Windows\\System32\\linkinfo.dll",
+      "timeDateStamp": 2458983031
+    },
+    {
+      "base": 140707409625088,
+      "size": 532480,
+      "name": "C:\\Windows\\System32\\actxprxy.dll",
+      "timeDateStamp": 2151084510
+    },
+    {
+      "base": 140708276338688,
+      "size": 651264,
+      "name": "C:\\Windows\\System32\\apphelp.dll",
+      "timeDateStamp": 958601479
+    },
+    {
+      "base": 140707363160064,
+      "size": 3133440,
+      "name": "C:\\Users\\user\\AppData\\Local\\Microsoft\\OneDrive\\26.173.0906.0008\\FileSyncShell64.dll",
+      "timeDateStamp": 2305582963
+    },
+    {
+      "base": 140708283744256,
+      "size": 172032,
+      "name": "C:\\Windows\\System32\\wtsapi32.dll",
+      "timeDateStamp": 2221165697
+    },
+    {
+      "base": 140708277256192,
+      "size": 53248,
+      "name": "C:\\Windows\\System32\\secur32.dll",
+      "timeDateStamp": 3076803899
+    },
+    {
+      "base": 140708314480640,
+      "size": 212992,
+      "name": "C:\\Windows\\System32\\userenv.dll",
+      "timeDateStamp": 1246422943
+    },
+    {
+      "base": 140708018192384,
+      "size": 110592,
+      "name": "C:\\Windows\\System32\\NetworkExplorer.dll",
+      "timeDateStamp": 3337609794
+    },
+    {
+      "base": 140707358703616,
+      "size": 266240,
+      "name": "C:\\Windows\\System32\\EhStorShell.dll",
+      "timeDateStamp": 3251589237
+    },
+    {
+      "base": 140707357786112,
+      "size": 835584,
+      "name": "C:\\Windows\\System32\\cscui.dll",
+      "timeDateStamp": 1270309685
+    },
+    {
+      "base": 140708005675008,
+      "size": 135168,
+      "name": "C:\\Windows\\System32\\mpr.dll",
+      "timeDateStamp": 2433114060
+    },
+    {
+      "base": 140707588472832,
+      "size": 139264,
+      "name": "C:\\Windows\\System32\\p9np.dll",
+      "timeDateStamp": 1252370446
+    },
+    {
+      "base": 140708052533248,
+      "size": 53248,
+      "name": "C:\\Windows\\System32\\drprov.dll",
+      "timeDateStamp": 1279679889
+    },
+    {
+      "base": 140707497705472,
+      "size": 147456,
+      "name": "C:\\Windows\\System32\\ntlanman.dll",
+      "timeDateStamp": 90118886
+    },
+    {
+      "base": 140707406413824,
+      "size": 135168,
+      "name": "C:\\Windows\\System32\\davclnt.dll",
+      "timeDateStamp": 3233072661
+    },
+    {
+      "base": 140708323983360,
+      "size": 409600,
+      "name": "C:\\Windows\\System32\\winsta.dll",
+      "timeDateStamp": 4232303328
+    },
+    {
+      "base": 140708194156544,
+      "size": 110592,
+      "name": "C:\\Windows\\System32\\wkscli.dll",
+      "timeDateStamp": 1225555544
+    }
+  ],
+  "stackUnwound": false,
+  "symbolsResolved": false,
+  "causeIdentified": false,
+  "limitations": [
+    "Stack pointer candidates are data values, not verified call frames.",
+    "Thread contexts are one point-in-time observation.",
+    "No exception stream is expected in this external hang capture."
+  ]
+}

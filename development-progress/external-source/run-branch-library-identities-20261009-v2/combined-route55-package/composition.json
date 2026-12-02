@@ -1,0 +1,20 @@
+{
+  "base": "/tmp/witcher-audit/journey-ground-window-deferral-persistence-20261009-v1/MapMenu.as",
+  "baseSHA256": "a42f4786df8dca9411c421a0da1542ddda0f1873a8f8c8e45f1fd9e205b58e3b",
+  "changedExistingMethods": [
+    "dfInit",
+    "dfReset",
+    "dfDispose",
+    "dfDrawControls",
+    "wmInfo",
+    "wmDraw",
+    "ndDrawDetails",
+    "cfActions",
+    "cfActivate",
+    "cfCapture",
+    "cfCurrent",
+    "wmInfoHeight"
+  ],
+  "allOtherExistingMethodsSourceExact": true,
+  "inputKeyMappingsSourceExact": true
+}

@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 1,
+  "operationId": "ac116452201b44d497b8fb0d7d5fb2ee",
+  "root": "C:/WitcherMod/verification/footprint-cache-metadata-ac116452201b44d497b8fb0d7d5fb2ee",
+  "sourceCache": "C:/Program Files (x86)/Steam/steamapps/common/The Witcher 3/content/content0/texture.cache",
+  "expectedBytes": 31255704789,
+  "expectedFooterSHA256": "e4ceea4ac9eaf69cb2b117dbb3c547d33b859c8460dfe8d74ff369f6c15fd875",
+  "expectedModifiedUtc": "2026-10-08T15:09:34.8298944Z",
+  "sourceNativeObservationSHA256": "aee6eb83463e97bb564da4819c33a930ddcc966cf3c91c9475f4ae5c943a8697",
+  "readerSHA256": "c7a544cc0fef76bf01fe3c89b1f65a053f0b2d5c54275abfba65865d0da3867d",
+  "kind": "diagnostic_old_layout_hypothesis",
+  "limits": {
+    "seconds": 180,
+    "nativeBytesRead": 134217728,
+    "metadataBytes": 67108864,
+    "readBlockBytes": 32768,
+    "selectedKeys": 2,
+    "rawPageHeadersBytes": 18,
+    "compressedPayloadBytes": 0
+  },
+  "primary": [
+    {
+      "repo": "WolvenKit/WolvenKit-7",
+      "path": "WolvenKit.Cache/TextureCache/Texture_Cache.cs",
+      "commit": "c3c1c2028177de37c97a2706412b499a5c04cbf4",
+      "url": "https://raw.githubusercontent.com/WolvenKit/WolvenKit-7/c3c1c2028177de37c97a2706412b499a5c04cbf4/WolvenKit.Cache/TextureCache/Texture_Cache.cs",
+      "sha256": "f249420d835dc7b39b1f1764beefd911fd8690d72c980ae94f7a3bbf7b10f9b3",
+      "bytes": 31433
+    },
+    {
+      "repo": "hhrhhr/Lua-utils-for-Witcher-3",
+      "path": "unpack_textures.lua",
+      "commit": "1fe8131d575d07bdc0ccdf6d0a166a2e1f7547c1",
+      "url": "https://raw.githubusercontent.com/hhrhhr/Lua-utils-for-Witcher-3/1fe8131d575d07bdc0ccdf6d0a166a2e1f7547c1/unpack_textures.lua",
+      "sha256": "3e747dd02d189d21a8e57f33f386e9ebe65465337473fcf9d5023f60cace9398",
+      "bytes": 4762
+    },
+    {
+      "repo": "hhrhhr/Lua-utils-for-Witcher-3",
+      "path": "inspect_textures.lua",
+      "commit": "89a16bd9646afa029e39370b02f9384ca041d819",
+      "url": "https://raw.githubusercontent.com/hhrhhr/Lua-utils-for-Witcher-3/89a16bd9646afa029e39370b02f9384ca041d819/inspect_textures.lua",
+      "sha256": "ba1be4d67eaab1f36888b8743f0e8179a1784fef6bcd2641404a6ded6d4b6ac8",
+      "bytes": 2280
+    }
+  ],
+  "hypothesis": "52-byte rows plus32-bit mip metadata checked against exact actual v7 footer/data boundary; raw competing start/end conventions retained, not selected",
+  "nativeCommand": "powershell.exe -NoProfile -ExecutionPolicy Bypass -File C:/WitcherMod/verification/footprint-cache-metadata-ac116452201b44d497b8fb0d7d5fb2ee/observe-metadata.ps1 -NotAfterUtc <fresh UTC cutoff>",
+  "nativeFixtureCommand": "powershell.exe -NoProfile -ExecutionPolicy Bypass -File C:/WitcherMod/verification/footprint-cache-metadata-ac116452201b44d497b8fb0d7d5fb2ee/test-native.ps1 -Reader C:/WitcherMod/verification/footprint-cache-metadata-ac116452201b44d497b8fb0d7d5fb2ee/TextureCacheMetadata.cs -ExpectedSHA256 c7a544cc0fef76bf01fe3c89b1f65a053f0b2d5c54275abfba65865d0da3867d -Fixture C:/WitcherMod/verification/footprint-cache-metadata-ac116452201b44d497b8fb0d7d5fb2ee/synthetic-v7.cache -TestRoot <new owned fixture root>",
+  "payloadExtracted": false,
+  "version7DecoderVerified": false,
+  "nativeTextureParserVerified": false,
+  "nativeCookVerified": false,
+  "nativeRenderVerified": false,
+  "WindowsOperationsPerformed": false,
+  "inheritedPowerShellHelpers": "exact prefix of approved v2 exact-path preparer; no tool invocation/output pipes"
+}

@@ -1,0 +1,11 @@
+[
+  "java",
+  "-jar",
+  "/tmp/witcher-audit/ffdec/ffdec-cli.jar",
+  "-onerror",
+  "abort",
+  "-export",
+  "script",
+  "/tmp/witcher-audit/planned-choice65-linux-20261010-v3/readback",
+  "/tmp/witcher-audit/planned-choice65-linux-20261010-v3/panel_worldmap.candidate.swf"
+]

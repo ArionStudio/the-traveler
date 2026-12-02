@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "createdAtUtc": "2026-10-11T03:32:36.259280+00:00",
+  "task": "Finish the full accepted native Traveler mod before the standalone web alternative. Do not report a scoped candidate as a finished mod.",
+  "authorization": {
+    "lastWindowsCutoff": "2026-10-11T02:49:50Z",
+    "pendingQuestion": "Renew Windows testing including mouse and keyboard in the isolated project until 04:49 UTC",
+    "answerReceived": false,
+    "windowsInputsAllowed": false
+  },
+  "nativeSession69": {
+    "directory": "/mnt/data/user/agent-state/the-traveler/windows-resume-20261010/cold69-intel-next-window20-9c8127fa335949ff9ab0f508f8623445",
+    "closedNormally": true,
+    "pid": 18328,
+    "closedBeforeCutoff": true,
+    "afterCloseSaveHashesPending": true,
+    "nextActionNativeAcceptance": false
+  },
+  "candidate70": {
+    "sourceBundle": "/mnt/data/user/agent-state/the-traveler/completion-20261011/native70-region-visits-v2",
+    "mapPackage": "/mnt/data/user/agent-state/the-traveler/completion-20261011/map70-region-visits-v2",
+    "checks": "/mnt/data/user/agent-state/the-traveler/completion-20261011/checks70-region-v2",
+    "localization": "/mnt/data/user/agent-state/the-traveler/completion-20261011/localization70-region-v1",
+    "importPlan": "/mnt/data/user/agent-state/the-traveler/completion-20261011/import70-region-v2",
+    "supersedesUninstalledV1": true,
+    "nativeExecuted": false
+  },
+  "sourceRecovery": {
+    "project": "/home/user/Desktop/Witcher3-Velen",
+    "nativeJournals": "/home/user/.local/share/witcher-world-sources/inputs/journals.json",
+    "index": "/home/user/projects/private/the-traveler/mod-development/native-catalogue-identity-v1.json",
+    "identityTestsPassed": 7,
+    "semanticValidationComplete": false,
+    "deviceMemoryRetry": "/mnt/data/user/agent-state/the-traveler/completion-20261011/catalogue-recovery-v1/device-memory-retry.json"
+  },
+  "nextAfterAuthorization": [
+    "Read/reconcile owned editor processes and save hashes from closed69. Preserve every personal save and original project.",
+    "Run pinned native70-v2 compilation once; inspect the exact operation receipt after any disconnect.",
+    "Run prepared official import70-v2 once and validate all imported ABCs against the compiled artifact.",
+    "Prepare/review a CAS deployment for five changed WS files, one new region WS file, imported Map asset and localization DB. Verify editor absence first.",
+    "Create fresh repeat-history inputs from normal-closed69 for the pinned private v15 loader. Do not rewrite old session or created-save identities.",
+    "Verify Next through standard keyboard action focus: Right enters Known action, then Down reaches Your list and Next. Mouse dispatch in69 had no Next native receipt; investigate without claiming acceptance.",
+    "Verify region producer, explicit action, preserved order/warnings, older-save/restart persistence, native minimap overlay and remaining accepted native features before packaging."
+  ],
+  "fullScopeStillOpen": [
+    "Whole-location-visit deferral and details",
+    "Full-world route geometry/transport and mandatory prerequisites",
+    "Complete semantic catalogue, choices/cutoffs/history and other acceptance items",
+    "Native rendering/persistence/controller proof and release packaging"
+  ]
+}

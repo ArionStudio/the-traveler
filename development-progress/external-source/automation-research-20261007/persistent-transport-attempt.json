@@ -1,0 +1,7 @@
+{
+  "status": "timeout",
+  "method": "PowerShell Console.ReadLine echo through persistent SSH stdio",
+  "guiTouched": false,
+  "result": "No valid latency sample obtained; persistent channel implementation remains to be validated.",
+  "ownedLocalSSHProcessTerminated": true
+}

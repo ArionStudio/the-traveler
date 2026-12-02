@@ -1,0 +1,18 @@
+{
+  "CookedResourceSHA256": "89CD72EA2DDE1E1D38437DF56BB77D39FD9D98B81BD9C26035C1E8BC31810B96",
+  "RoundtripVerified": true,
+  "NativeRuntimeTested": false,
+  "PackageFiles": [
+    {
+      "Path": "modWitcherPlannerMapSlice\\content\\bundles\\blob0.bundle",
+      "Bytes": 1880540,
+      "SHA256": "042673FF4DCE7C5BC88BD8ECFAFEF23B587383A11A221EAE7AD26457EB2B8C96"
+    },
+    {
+      "Path": "modWitcherPlannerMapSlice\\content\\scripts\\local\\witcherplanner\\planner_map_focus.ws",
+      "Bytes": 975,
+      "SHA256": "8E88E3A790E81850651C9604B5B80F44EBFD006F3BD7D1C3893E54D06866BE14"
+    }
+  ],
+  "ScriptVerification": "Full native script compilation plus annotated focus event; no extra errors relative to unmodified base control."
+}

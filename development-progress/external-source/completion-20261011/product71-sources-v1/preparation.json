@@ -1,0 +1,41 @@
+{
+  "schemaVersion": 1,
+  "parent": "/mnt/data/user/agent-state/the-traveler/completion-20261011/native71-authored-v1",
+  "parentSourceManifestSHA256": "628213afdc0e6132b9d335fbf74576d2a31e53b4522d7748cde7e6f864568cf7",
+  "sourceCount": 52,
+  "excludedFiles": [
+    "planner_decision_diagnostic.ws",
+    "traveler_authored_path.ws",
+    "traveler_checkpoint_probe.ws",
+    "traveler_checkpoint_snapshot.ws",
+    "traveler_ground_surface.ws",
+    "traveler_input_state.ws",
+    "traveler_isolated_persistence.ws",
+    "traveler_journal_catalogue_probe.ws",
+    "traveler_local_route.ws",
+    "traveler_manual_selection_probe.ws",
+    "traveler_objective_endpoints_probe.ws",
+    "traveler_objective_follow_probe.ws",
+    "traveler_registry_status.ws",
+    "traveler_route_policy_probe.ws",
+    "traveler_selected_endpoint_probe.ws",
+    "traveler_test_map_lifecycle.ws",
+    "traveler_test_session.ws",
+    "traveler_world_trail_trial.ws"
+  ],
+  "removedCommands": {
+    "planner_shared_preferences.ws": [
+      "traveler_shared_preferences_status"
+    ],
+    "traveler_map_route_bridge.ws": [
+      "traveler_probe_map_route",
+      "traveler_probe_map_corridor",
+      "traveler_probe_map_scan"
+    ]
+  },
+  "movedPureHelper": "traveler_manual_selection_find_map",
+  "verificationDependenciesRemaining": [],
+  "nativeCompiled": false,
+  "installed": false,
+  "releaseComplete": false
+}

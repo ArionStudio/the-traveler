@@ -1,0 +1,32 @@
+{
+  "schemaVersion": 1,
+  "v18NativeCompileFailed": true,
+  "v18EvidencePreserved": "/mnt/data/user/agent-state/the-traveler/checkpoint-integration-20261008-v18-native-tab-10b0cf4f3bc8479e862189f004020cb5",
+  "sourceSHA256": "2dbd531e268d6732edd6d5ec4c9e7e1b51c06638b0b0f571e9eb0b57645ef6d5",
+  "onlyTwoWrapperDeclarationHeadersChanged": true,
+  "rawSourceRegression": {
+    "checks": 9,
+    "capturedV18ParserFailureRejected": true,
+    "all21NativeCompiledBaselineHashesPreserved": true,
+    "acceptedBaselineWrapperHeadersChecked": 16,
+    "onlyTwoHeaderTokensChanged": true,
+    "nativeCompilationVerified": false,
+    "fullWitcherScriptGrammarVerified": false,
+    "sourceSHA256": "2dbd531e268d6732edd6d5ec4c9e7e1b51c06638b0b0f571e9eb0b57645ef6d5"
+  },
+  "behavioral": {
+    "result": {
+      "checks": 47,
+      "nativeCompilation": false,
+      "nativeRuntime": false
+    },
+    "mutantsRejected": 6,
+    "wsSHA256": "2dbd531e268d6732edd6d5ec4c9e7e1b51c06638b0b0f571e9eb0b57645ef6d5",
+    "asSHA256": "c9ca02294debaca1b27a88d5cfa32d97ebe451c1344a9c4f6ee17b8493cac632"
+  },
+  "AS3CandidateUnchangedSHA256": "6529fd7c747c530f2185f2812591cbad42f68466b0ed58a4e1f684c1b0592565",
+  "newBundle": "/tmp/witcher-audit/checkpoint-integration-20261008-v19-native-tab-80c12fb10c164355a47119cd34b25bc0",
+  "nativeCompilationVerified": false,
+  "nativeRuntimeVerified": false,
+  "remoteActionsPerformed": false
+}

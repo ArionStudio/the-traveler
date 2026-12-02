@@ -1,0 +1,70 @@
+{
+  "schemaVersion": 1,
+  "classpath": "/tmp/witcher-audit/ffdec/ffdec-cli.jar:/mnt/data/user/agent-state/the-traveler/combined-v3-import-pair-20261009-5e8a9821e59c4368bc6c534f47dea420/gate",
+  "commands": [
+    {
+      "kind": "worldmap",
+      "build": "/mnt/data/user/agent-state/the-traveler/import-traveler-combined-v3-worldmap-20261009-df5d3f8c98744c1891e2f2902e33276b",
+      "commands": [
+        [
+          "java",
+          "-cp",
+          "/tmp/witcher-audit/ffdec/ffdec-cli.jar:/mnt/data/user/agent-state/the-traveler/combined-v3-import-pair-20261009-5e8a9821e59c4368bc6c534f47dea420/gate",
+          "VerifyImportedABC",
+          "/mnt/data/user/agent-state/the-traveler/import-traveler-combined-v3-worldmap-20261009-df5d3f8c98744c1891e2f2902e33276b/panel_worldmap.candidate.swf",
+          "/mnt/data/user/agent-state/the-traveler/import-traveler-combined-v3-worldmap-20261009-df5d3f8c98744c1891e2f2902e33276b/panel_worldmap.gfx"
+        ],
+        [
+          "java",
+          "-cp",
+          "/tmp/witcher-audit/ffdec/ffdec-cli.jar:/mnt/data/user/agent-state/the-traveler/combined-v3-import-pair-20261009-5e8a9821e59c4368bc6c534f47dea420/gate",
+          "VerifyAllMap",
+          "/mnt/data/user/agent-state/the-traveler/import-traveler-combined-v3-worldmap-20261009-df5d3f8c98744c1891e2f2902e33276b/panel_worldmap.gfx"
+        ],
+        [
+          "java",
+          "-cp",
+          "/tmp/witcher-audit/ffdec/ffdec-cli.jar:/mnt/data/user/agent-state/the-traveler/combined-v3-import-pair-20261009-5e8a9821e59c4368bc6c534f47dea420/gate",
+          "VerifyOwnedBytecode",
+          "/mnt/data/user/agent-state/the-traveler/import-traveler-combined-v3-worldmap-20261009-df5d3f8c98744c1891e2f2902e33276b/panel_worldmap.gfx",
+          "TravelerJourneyGroundWindow"
+        ],
+        [
+          "java",
+          "-cp",
+          "/tmp/witcher-audit/ffdec/ffdec-cli.jar:/mnt/data/user/agent-state/the-traveler/combined-v3-import-pair-20261009-5e8a9821e59c4368bc6c534f47dea420/gate",
+          "VerifyEditorClosures",
+          "/mnt/data/user/agent-state/the-traveler/import-traveler-combined-v3-worldmap-20261009-df5d3f8c98744c1891e2f2902e33276b/panel_worldmap.gfx",
+          "MapMenu",
+          "coKeyboard"
+        ]
+      ],
+      "expectedImportedABCsByteIdentical": true,
+      "nativeGateExecuted": false
+    },
+    {
+      "kind": "ingamemenu",
+      "build": "/mnt/data/user/agent-state/the-traveler/import-traveler-combined-v3-ingamemenu-20261009-29506d6a7c6241c180b6d390bbc92812",
+      "commands": [
+        [
+          "java",
+          "-cp",
+          "/tmp/witcher-audit/ffdec/ffdec-cli.jar:/mnt/data/user/agent-state/the-traveler/combined-v3-import-pair-20261009-5e8a9821e59c4368bc6c534f47dea420/gate",
+          "VerifyImportedABC",
+          "/mnt/data/user/agent-state/the-traveler/import-traveler-combined-v3-ingamemenu-20261009-29506d6a7c6241c180b6d390bbc92812/panel_ingamemenu.candidate.swf",
+          "/mnt/data/user/agent-state/the-traveler/import-traveler-combined-v3-ingamemenu-20261009-29506d6a7c6241c180b6d390bbc92812/panel_ingamemenu.gfx"
+        ],
+        [
+          "java",
+          "-cp",
+          "/tmp/witcher-audit/ffdec/ffdec-cli.jar:/mnt/data/user/agent-state/the-traveler/combined-v3-import-pair-20261009-5e8a9821e59c4368bc6c534f47dea420/gate",
+          "VerifyAllMenu",
+          "/mnt/data/user/agent-state/the-traveler/import-traveler-combined-v3-ingamemenu-20261009-29506d6a7c6241c180b6d390bbc92812/panel_ingamemenu.gfx"
+        ]
+      ],
+      "expectedImportedABCsByteIdentical": true,
+      "nativeGateExecuted": false
+    }
+  ],
+  "nativeImportedGFXVerified": false
+}

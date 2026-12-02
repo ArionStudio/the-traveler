@@ -1,0 +1,230 @@
+{
+  "id": "ebb19d9164f44a79ad39bb46992aa66f",
+  "elapsedMs": 1162.9068,
+  "ok": true,
+  "controls": [
+    {
+      "id": "",
+      "name": "Settings",
+      "rect": [
+        50,
+        50,
+        727,
+        652
+      ],
+      "isPassword": false,
+      "type": "ControlType.Window",
+      "nativeHandle": 1906814
+    },
+    {
+      "id": "-30454",
+      "name": "panel",
+      "rect": [
+        58,
+        101,
+        711,
+        593
+      ],
+      "isPassword": false,
+      "type": "ControlType.Pane",
+      "nativeHandle": 1773378
+    },
+    {
+      "id": "-30453",
+      "name": "",
+      "rect": [
+        63,
+        101,
+        701,
+        545
+      ],
+      "isPassword": false,
+      "type": "ControlType.Pane",
+      "nativeHandle": 12454398
+    },
+    {
+      "id": "-30452",
+      "name": "",
+      "rect": [
+        63,
+        101,
+        140,
+        545
+      ],
+      "isPassword": false,
+      "type": "ControlType.Pane",
+      "nativeHandle": 1838340
+    },
+    {
+      "id": "-30451",
+      "name": "panel",
+      "rect": [
+        208,
+        101,
+        556,
+        545
+      ],
+      "isPassword": false,
+      "type": "ControlType.Pane",
+      "nativeHandle": 3541566
+    },
+    {
+      "id": "-30450",
+      "name": "Debug max render distance [m]: (0 - unlimited)",
+      "rect": [
+        213,
+        106,
+        249,
+        16
+      ],
+      "isPassword": false,
+      "type": "ControlType.Pane",
+      "nativeHandle": 8850366
+    },
+    {
+      "id": "-30448",
+      "name": "0",
+      "rect": [
+        209,
+        132,
+        6,
+        15
+      ],
+      "isPassword": false,
+      "type": "ControlType.Pane",
+      "nativeHandle": 2494126
+    },
+    {
+      "id": "-30447",
+      "name": "1000",
+      "rect": [
+        739,
+        132,
+        24,
+        15
+      ],
+      "isPassword": false,
+      "type": "ControlType.Pane",
+      "nativeHandle": 1835418
+    },
+    {
+      "id": "-30446",
+      "name": "100",
+      "rect": [
+        465,
+        150,
+        24,
+        15
+      ],
+      "isPassword": false,
+      "type": "ControlType.Pane",
+      "nativeHandle": 2621876
+    },
+    {
+      "id": "-30449",
+      "name": "",
+      "rect": [
+        219,
+        128,
+        516,
+        22
+      ],
+      "isPassword": false,
+      "type": "ControlType.Pane",
+      "nativeHandle": 2495294
+    },
+    {
+      "id": "-30445",
+      "name": "Debug line thickness",
+      "rect": [
+        213,
+        175,
+        110,
+        16
+      ],
+      "isPassword": false,
+      "type": "ControlType.Pane",
+      "nativeHandle": 2490810
+    },
+    {
+      "id": "-30443",
+      "name": "0",
+      "rect": [
+        209,
+        201,
+        6,
+        15
+      ],
+      "isPassword": false,
+      "type": "ControlType.Pane",
+      "nativeHandle": 13044334
+    },
+    {
+      "id": "-30442",
+      "name": "100",
+      "rect": [
+        745,
+        201,
+        18,
+        15
+      ],
+      "isPassword": false,
+      "type": "ControlType.Pane",
+      "nativeHandle": 2298708
+    },
+    {
+      "id": "-30441",
+      "name": "100",
+      "rect": [
+        471,
+        219,
+        18,
+        15
+      ],
+      "isPassword": false,
+      "type": "ControlType.Pane",
+      "nativeHandle": 1708070
+    },
+    {
+      "id": "-30444",
+      "name": "",
+      "rect": [
+        219,
+        197,
+        522,
+        22
+      ],
+      "isPassword": false,
+      "type": "ControlType.Pane",
+      "nativeHandle": 1774260
+    },
+    {
+      "id": "-30440",
+      "name": "panel",
+      "rect": [
+        211,
+        242,
+        550,
+        401
+      ],
+      "isPassword": false,
+      "type": "ControlType.Pane",
+      "nativeHandle": 1968964
+    },
+    {
+      "id": "-29590",
+      "name": "Save",
+      "rect": [
+        684,
+        661,
+        75,
+        23
+      ],
+      "isPassword": false,
+      "type": "ControlType.Pane",
+      "nativeHandle": 1840838
+    }
+  ],
+  "workerPid": 12424,
+  "clientElapsedMs": 1659.5872589387
+}

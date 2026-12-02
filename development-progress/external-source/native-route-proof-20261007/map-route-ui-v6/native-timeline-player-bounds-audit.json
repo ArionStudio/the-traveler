@@ -1,0 +1,409 @@
+{
+  "baseline_swf": "/tmp/witcher-audit/planner-details-v10/backup/panel_worldmap.swf",
+  "baseline_sha256": "947deef063d3abda6801fcc0633b096458a4bf77c95dfe105ef02c59d23fd42c",
+  "HubMap_timeline": {
+    "character_id": 702,
+    "class": "HubMap",
+    "frames": 1,
+    "placements": [
+      {
+        "depth": 1,
+        "move": false,
+        "flags": 38,
+        "flags2": 0,
+        "character_id": 692,
+        "character_class": "HubMapZoomContainer",
+        "instance_name": "mcHubMapZoomContainer",
+        "frame": 1,
+        "tag": 26
+      },
+      {
+        "depth": 24,
+        "move": false,
+        "flags": 38,
+        "flags2": 0,
+        "character_id": 674,
+        "character_class": "HubMapPinContainer",
+        "instance_name": "mcHubMapPinContainer",
+        "frame": 1,
+        "tag": 26
+      },
+      {
+        "depth": 26,
+        "move": false,
+        "flags": 38,
+        "flags2": 0,
+        "character_id": 672,
+        "character_class": "HubMapPreview",
+        "instance_name": "mcHubMapPreview",
+        "frame": 1,
+        "tag": 26
+      },
+      {
+        "depth": 64,
+        "move": false,
+        "flags": 38,
+        "flags2": 0,
+        "character_id": 693,
+        "character_class": null,
+        "instance_name": "mcHubMapPreviewAnchor",
+        "frame": 1,
+        "tag": 26
+      },
+      {
+        "depth": 66,
+        "move": false,
+        "flags": 38,
+        "flags2": 0,
+        "character_id": 701,
+        "character_class": "mcCrosshair",
+        "instance_name": "mcHubMapCrosshair",
+        "frame": 1,
+        "tag": 26
+      }
+    ]
+  },
+  "HubMap_internal_masks": [],
+  "zoom_container_and_tile_masks": [
+    {
+      "character_id": 690,
+      "class": "HubMapContainer",
+      "frames": 1,
+      "placements": [
+        {
+          "depth": 1,
+          "move": false,
+          "flags": 102,
+          "flags2": 0,
+          "character_id": 677,
+          "character_class": null,
+          "instance_name": "mcHubMapContainerLodMask",
+          "clip_depth": 6,
+          "frame": 1,
+          "tag": 26
+        },
+        {
+          "depth": 3,
+          "move": false,
+          "flags": 6,
+          "flags2": 0,
+          "character_id": 678,
+          "character_class": null,
+          "frame": 1,
+          "tag": 26
+        },
+        {
+          "depth": 4,
+          "move": false,
+          "flags": 38,
+          "flags2": 0,
+          "character_id": 675,
+          "character_class": "LodContainer",
+          "instance_name": "mcLodContainer",
+          "frame": 1,
+          "tag": 26
+        },
+        {
+          "depth": 8,
+          "move": false,
+          "flags": 102,
+          "flags2": 0,
+          "character_id": 677,
+          "character_class": null,
+          "instance_name": "mcHubMapContainerGradientMask",
+          "clip_depth": 18,
+          "frame": 1,
+          "tag": 26
+        },
+        {
+          "depth": 10,
+          "move": false,
+          "flags": 38,
+          "flags2": 0,
+          "character_id": 688,
+          "character_class": null,
+          "instance_name": "mcGradientContainer",
+          "frame": 1,
+          "tag": 26
+        },
+        {
+          "depth": 20,
+          "move": false,
+          "flags": 6,
+          "flags2": 0,
+          "character_id": 689,
+          "character_class": null,
+          "frame": 1,
+          "tag": 26
+        }
+      ]
+    },
+    {
+      "character_id": 692,
+      "class": "HubMapZoomContainer",
+      "frames": 1,
+      "placements": [
+        {
+          "depth": 1,
+          "move": false,
+          "flags": 38,
+          "flags2": 0,
+          "character_id": 690,
+          "character_class": "HubMapContainer",
+          "instance_name": "mcHubMapContainer",
+          "frame": 1,
+          "tag": 26
+        },
+        {
+          "depth": 22,
+          "move": false,
+          "flags": 6,
+          "flags2": 0,
+          "character_id": 691,
+          "character_class": null,
+          "frame": 1,
+          "tag": 26
+        }
+      ]
+    }
+  ],
+  "MapMenu_root_placements": [
+    {
+      "depth": 1,
+      "move": false,
+      "flags": 6,
+      "flags2": 0,
+      "character_id": 785,
+      "character_class": null
+    },
+    {
+      "depth": 2,
+      "move": false,
+      "flags": 70,
+      "flags2": 0,
+      "character_id": 676,
+      "character_class": null,
+      "clip_depth": 184
+    },
+    {
+      "depth": 3,
+      "move": false,
+      "flags": 38,
+      "flags2": 0,
+      "character_id": 784,
+      "character_class": "UniverseMap",
+      "instance_name": "mcUniverseMap"
+    },
+    {
+      "depth": 113,
+      "move": false,
+      "flags": 38,
+      "flags2": 0,
+      "character_id": 702,
+      "character_class": "HubMap",
+      "instance_name": "mcHubMap"
+    },
+    {
+      "depth": 180,
+      "move": false,
+      "flags": 38,
+      "flags2": 0,
+      "character_id": 659,
+      "character_class": "InteriorMap",
+      "instance_name": "mcInteriorMap"
+    },
+    {
+      "depth": 182,
+      "move": false,
+      "flags": 14,
+      "flags2": 0,
+      "character_id": 788,
+      "character_class": null
+    },
+    {
+      "depth": 185,
+      "move": false,
+      "flags": 38,
+      "flags2": 0,
+      "character_id": 789,
+      "character_class": null,
+      "instance_name": "mcVisibleArea"
+    },
+    {
+      "depth": 187,
+      "move": false,
+      "flags": 38,
+      "flags2": 0,
+      "character_id": 658,
+      "character_class": "TooltipMap",
+      "instance_name": "tooltipInstance"
+    },
+    {
+      "depth": 222,
+      "move": false,
+      "flags": 38,
+      "flags2": 0,
+      "character_id": 790,
+      "character_class": null,
+      "instance_name": "mcPointersCanvas"
+    },
+    {
+      "depth": 224,
+      "move": false,
+      "flags": 38,
+      "flags2": 0,
+      "character_id": 794,
+      "character_class": null,
+      "instance_name": "mapName"
+    },
+    {
+      "depth": 248,
+      "move": false,
+      "flags": 38,
+      "flags2": 0,
+      "character_id": 795,
+      "character_class": null,
+      "instance_name": "mcMapHitArea"
+    },
+    {
+      "depth": 250,
+      "move": false,
+      "flags": 38,
+      "flags2": 0,
+      "character_id": 796,
+      "character_class": null,
+      "instance_name": "mcWorldMapButton"
+    },
+    {
+      "depth": 274,
+      "move": false,
+      "flags": 38,
+      "flags2": 0,
+      "character_id": 797,
+      "character_class": null,
+      "instance_name": "mcQTButtons"
+    },
+    {
+      "depth": 367,
+      "move": false,
+      "flags": 38,
+      "flags2": 0,
+      "character_id": 650,
+      "character_class": "HubMapQuestTrackerRef",
+      "instance_name": "mcHubMapQuestTracker"
+    },
+    {
+      "depth": 976,
+      "move": false,
+      "flags": 38,
+      "flags2": 0,
+      "character_id": 625,
+      "character_class": "MC_HubMapPinPanel",
+      "instance_name": "mcHubMapPinPanel"
+    },
+    {
+      "depth": 2076,
+      "move": false,
+      "flags": 38,
+      "flags2": 0,
+      "character_id": 798,
+      "character_class": null,
+      "instance_name": "userPinPanelBackground"
+    },
+    {
+      "depth": 2078,
+      "move": false,
+      "flags": 38,
+      "flags2": 0,
+      "character_id": 598,
+      "character_class": "UserPinPanelRef",
+      "instance_name": "userPinPanel"
+    },
+    {
+      "depth": 2392,
+      "move": false,
+      "flags": 70,
+      "flags2": 0,
+      "character_id": 4,
+      "character_class": null,
+      "clip_depth": 2467
+    },
+    {
+      "depth": 2393,
+      "move": false,
+      "flags": 38,
+      "flags2": 0,
+      "character_id": 802,
+      "character_class": null,
+      "instance_name": "mcGotoWorldMap"
+    },
+    {
+      "depth": 2468,
+      "move": false,
+      "flags": 38,
+      "flags2": 0,
+      "character_id": 803,
+      "character_class": null,
+      "instance_name": "tfDebugInfo"
+    }
+  ],
+  "MapMenu_ancestor_mask": {
+    "depth": 2,
+    "clipDepth": 184,
+    "HubMap_depth": 113,
+    "applies_to_native_map_and_route_ancestor": true
+  },
+  "pin_placeholder": {
+    "character_id": 673,
+    "fill_rgba": [
+      0,
+      0,
+      255,
+      0
+    ],
+    "opaque": false
+  },
+  "player_icon": {
+    "native_PinIcon_symbol": 567,
+    "Player_frame": 302,
+    "frame_character_chain": [
+      320,
+      319,
+      318
+    ],
+    "body_shape_bounds_pixels_xmin_xmax_ymin_ymax": [
+      -4.3,
+      4.25,
+      -5.55,
+      7.2
+    ],
+    "native_mcIcon_scale": 1.5,
+    "source": "/tmp/witcher-feasibility-current/redkit/r4data/gameplay/gui_new/actionscript/red/game/witcher3/menus/worldmap/StaticMapPinDescribed.as",
+    "source_sha256": "496f618c1a4364cb0c5b2821eeb47a203aca42b0067b860bbfee4b2afee313e3",
+    "scaled_body_bounds": [
+      -6.449999999999999,
+      6.375,
+      -8.325,
+      10.8
+    ]
+  },
+  "trial_route_bounds": [
+    -8.767285346984863,
+    -4.393750190734863,
+    -0.5990234613418579,
+    -4.393750190734863
+  ],
+  "trial_endpoint_radius_pixels": 3.5,
+  "assessment": {
+    "behind_map_tile_subtree": "disproved by timeline child order and native root1/pin2 receipt",
+    "occluded_by_player_pin_or_crosshair": "plausible overlap; shape AABBs do not prove painted-pixel occlusion",
+    "diagnostic_change": "append only owned root as final HubMap child; no projection, world point, native sibling, native mask or own mask change",
+    "visual_fix_verified": false
+  },
+  "tests": {
+    "display": 18,
+    "request": 31,
+    "composition_preserves_wp_methods": 35,
+    "native_rendering": false
+  }
+}

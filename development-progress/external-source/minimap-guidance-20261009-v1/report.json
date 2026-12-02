@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "implementation": "separate native-minimap local route overlay",
+  "files": {
+    "mod-development/native-ui-probe/source/TravelerMinimapRoute.as": "c8805ed0919873256acaaf4c5fd317de360fdd3ac3b308c3f652ee022173ec3a",
+    "mod-development/native-ui-probe/source/PlannerMinimapGuidance.as.inc": "7b4c09f82f887747ca61e8b5410e84c91820763b52c602fdc00a300a5c4b21cb",
+    "mod-development/native-ui-probe/source/planner_minimap_guidance.ws": "a6c335fe45217c59ed3079fe8cf9c7f7852776bfd65e3795921963de4f09a66b",
+    "mod-development/native-ui-probe/compose-minimap-guidance.py": "e3d6783d48047cda5e1925cc213b73e80446aea250b5eeae65e808e6a8133e72",
+    "mod-development/native-ui-probe/test-minimap-guidance.py": "d7a6025ade626f6a3280da19530faf60a245ad1804b8d2bebdf9c89be4b44734",
+    "mod-development/native-ui-probe/test-minimap-publisher.py": "bb5dcc210ff30e61c888ae8de2eef7d56de3556ffd2b184d765965c27e8aeeb8",
+    "mod-development/native-ui-probe/CompileMinimapGuidance.java": "6cdfe29cde33205923f5b4e214d2261f7d1ceee54dd6324504135bf641fe7422",
+    "mod-development/native-ui-probe/VerifyMinimapGuidance.java": "684f2d5e9177e80e495706b5b35a0943822d9e2abddd672948666237153d40f3",
+    "mod-development/native-ui-probe/MINIMAP-GUIDANCE.md": "61bdb81e168f5850cadfa5fcbc3bcfbb836dc005f9fc8b4cb7385ddef5dd15b1"
+  },
+  "candidate": "/tmp/witcher-audit/planner-minimap-guidance-v5/hud_minimap2.candidate.swf",
+  "candidateSHA256": "e4da7d3ee7d246f99822808ba3db85f080b31400910463adac9720cfe910fdd5",
+  "gate": {
+    "nativeAssetTagsByteIdentical": 523,
+    "unownedNativeBodiesByteIdentical": 1300,
+    "structuralGate": {
+      "schemaVersion": 1,
+      "valid": true,
+      "methodsChecked": 55,
+      "instructionsChecked": 2771,
+      "reachableInstructions": 2771,
+      "exceptionMethods": 2,
+      "exceptionHandlersSupported": true,
+      "exceptionEdgesConservative": true,
+      "typeVerification": false,
+      "nativeRuntimeVerified": false,
+      "failureCount": 0,
+      "failures": []
+    }
+  },
+  "sourceChecks": {
+    "AS": 21,
+    "nativePublisher": 11,
+    "ASMutations": 8,
+    "nativePublisherMutations": 5,
+    "emittedASBehaviorChecks": 21
+  },
+  "nativeCompilationVerified": false,
+  "nativeImportVerified": false,
+  "nativeRenderingVerified": false,
+  "itineraryXYZProducerAvailable": false,
+  "globalRouteAvailable": false,
+  "interiorGeometryAvailable": false
+}

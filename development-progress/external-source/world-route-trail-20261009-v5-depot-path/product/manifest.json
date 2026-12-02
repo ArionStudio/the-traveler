@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "sourceToken": "selected-next-world-trail-v1",
+  "files": {
+    "planner_world_route_trail.ws": "236edb7161e8dd19cade523262abc4fa27c8e959acab0ddcda655fc1d14b3e44",
+    "planner_world_route_product.ws": "77c97ef8dace403a9e033c5d3bdada5d963b274f96f40f18f73e05ea3ca2aa74",
+    "planner_ground_guidance.ws": "ceda04dde809c092e7f5cfcec8887361e113d6b880f0a7b0d2ffbb0e815d1485",
+    "planner_ground_selected_origin.ws": "1f6b44f0fbe327d2ae34eefe2fb79e051133312f174ce0f90dcb6820d4ea0e66"
+  },
+  "baseRendererSHA256": "ade6ebc728ba76f7b5fe82805910fce76af7be90b69e0a1f1d5762c9881910e2",
+  "definitionSubstitutions": [
+    "planner_world_route_trail.ws",
+    "planner_ground_guidance.ws"
+  ],
+  "definitionAdditions": [
+    "planner_ground_selected_origin.ws",
+    "planner_world_route_product.ws"
+  ],
+  "scope": "verified_local_corridor",
+  "requiresAuthenticatedSelectedNext": true,
+  "unknownDependenciesVerified": false,
+  "nativeCompileVerified": false,
+  "nativeParserVerified": false,
+  "nativeRenderVerified": false,
+  "nativeSaveSafetyVerified": false,
+  "nativeAssetPaths": [
+    "gameplay/the_traveler/world_route/traveler_route_left.w2ent",
+    "gameplay/the_traveler/world_route/traveler_route_right.w2ent"
+  ],
+  "probeCanRunWithoutNextRole": true
+}

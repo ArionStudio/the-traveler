@@ -1,0 +1,10 @@
+{
+    "Name":  "compile-checkpoint-integration-v9",
+    "Executable":  "C:\\WitcherMod\\verification\\g0-isolated\\toolkit\\bin\\x64_RedKit\\wcc_lite.exe",
+    "GameLaunchRequested":  false,
+    "ProcessId":  25516,
+    "StartedUtc":  "2026-10-08T10:45:07.3037350Z",
+    "Status":  "exited",
+    "ExitCode":  1,
+    "Arguments":  "compilescripts C:/WitcherMod/verification/g0-isolated/depot/scripts -patch=C:/WitcherMod/verification/checkpoint-integration-20261008-v9/source -out=C:/WitcherMod/verification/checkpoint-integration-20261008-v9/outputs/v3/ -agreetoterms -noninteractivecrash -uncookDir C:/WitcherMod/verification/g0-isolated/depot/ -workspaceDir C:/WitcherMod/verification/checkpoint-integration-20261008-v9/workspace/"
+}

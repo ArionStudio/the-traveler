@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "sourceToken": "native-map-lifecycle-v1",
+  "identity": {
+    "pid": 16420,
+    "startedUtc": "2026-10-08T09:36:13.7928706Z",
+    "hwnd": 1382246
+  },
+  "lastRequest": 2310,
+  "mapToken": 2310,
+  "phase": "requested",
+  "healthRequest": "2301",
+  "logCursor": {
+    "generation": 0,
+    "offset": 7195894,
+    "head": "b20969e6ec94b1a880c2a37726fcc8194b948e3fc217c04c215190d2b04aa6fd",
+    "head_length": 128,
+    "partial": ""
+  },
+  "closeAttempted": false
+}

@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "scope": "Fresh private created-save-chain bootstrap only",
+  "package": "/tmp/witcher-audit/created-save-chain-20261009-v4",
+  "manifestSHA256": "47410dbf8e7a23836844025ff1e88281827611cfc9e2bd4f090d40d3143a0eca",
+  "packagePinsSHA256": "92b7aa82ab48dc0542cdb6891a20bb8d4069c629830ab13a44c66149b3107e4a",
+  "sixRuntimeFilesUnchangedFromApprovedV3": true,
+  "cleanInterpreterCases": 3,
+  "independentAgent": "/root/journal_adapter",
+  "independentApproval": true,
+  "activeV3AttemptChanged": false,
+  "nativeActionsPerformed": false,
+  "newLoadVerified": false,
+  "context": "isolated_prepare prepends shared runner path during coordinator import; bootstrap imports and pins private lifecycle/relaunch/selected modules first, rejects foreign preimports without reload"
+}

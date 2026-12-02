@@ -1,0 +1,13 @@
+[
+  "java",
+  "-jar",
+  "/tmp/witcher-audit/ffdec/ffdec-cli.jar",
+  "-onerror",
+  "abort",
+  "-selectclass",
+  "red.game.witcher3.menus.worldmap.MapMenu",
+  "-export",
+  "script",
+  "/mnt/data/user/agent-state/the-traveler/completion-20261011/map-next-window20-v1/readback",
+  "/mnt/data/user/agent-state/the-traveler/completion-20261011/map-next-window20-v1/panel_worldmap.candidate.swf"
+]

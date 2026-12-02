@@ -1,0 +1,84 @@
+{
+  "schemaVersion": 1,
+  "kind": "copied-runtime-preset-overlay-authorization",
+  "createdUtc": "2026-10-09T12:19:31.988707+00:00",
+  "status": "independently-reviewed-native-fixture-and-activation-pending",
+  "baselineWorkerSHA256": "335f82008e8f56d0c9dfe5c71e6f4a8b39345b081876c70a86514bf6d53210c1",
+  "files": {
+    "worker.ps1": {
+      "sha256": "12264f5a7a41be24c3fe7c37e35dde1c6cba38e73e144ecefc3ca3818ead9132",
+      "bytes": 96490
+    },
+    "isolated_relaunch.py": {
+      "sha256": "403ca807d649c2f137d137fa0719bcba881d8c114cc505c0caf0fc2c5da2c32b",
+      "bytes": 46516
+    },
+    "isolated_cold_prepare.py": {
+      "sha256": "44220b771d7633cdd38eec20d0a6b4ac33175f65493432cfe1c2f264c755af23",
+      "bytes": 20954
+    },
+    "test_preset_runtime_overlays.py": {
+      "sha256": "39ae469f3824c9b65ee2f4a8df2ebd2288e502afa939f677d37047a37f0f275a",
+      "bytes": 5603
+    },
+    "test_relaunch_preset_overlays.ps1": {
+      "sha256": "5c3cb9027094d6884246cd58047b2d839c806d8c696e3fdf0f4a94112442df49",
+      "bytes": 4354
+    },
+    "test_library_runtime_overlays.py": {
+      "sha256": "a8e88bf8d93542be8a2aed358c986ab6849d959ec7bfea0332d4baff834bda4f",
+      "bytes": 3534
+    },
+    "test_isolated_cold_prepare.py": {
+      "sha256": "aa54ef7e66878399d63fbe82e1bc0e9e2e0be56eceabcef768d1a72c4925fba7",
+      "bytes": 27458
+    }
+  },
+  "workerChangedFunctionOnly": "RelaunchOverlays",
+  "quoteFixPreservedByteExact": true,
+  "allowedSets": [
+    "none",
+    "shared pair",
+    "shared plus library four files",
+    "shared plus library plus presets six files"
+  ],
+  "presetRegistration": [
+    {
+      "source": "/tmp/witcher-audit/checkpoint-settings-presets-20261009-6bd437e575a64d2bada73cd5a4c97ef5/integration/bin/config/base/the_traveler_presets.ini",
+      "path": "bin/config/base/the_traveler_presets.ini",
+      "sha256": "be2222c60c5d6dac4f36954812dff8fdb4ae7abc59d6b1514f712b7ec93ee843",
+      "expectNew": true,
+      "absenceObserved": false
+    },
+    {
+      "source": "/tmp/witcher-audit/checkpoint-settings-presets-20261009-6bd437e575a64d2bada73cd5a4c97ef5/integration/bin/config/r4game/user_config_matrix/pc/the_traveler_presets.xml",
+      "path": "bin/config/r4game/user_config_matrix/pc/the_traveler_presets.xml",
+      "sha256": "b3febadec044e60ee801de6cc8a794afb3c23aa917562d593bb4ac6ff0eda3b1",
+      "expectNew": true,
+      "absenceObserved": false
+    }
+  ],
+  "registrationPackage": "/tmp/witcher-audit/checkpoint-settings-presets-20261009-6bd437e575a64d2bada73cd5a4c97ef5",
+  "implementation": "Observe six fixed files, require exact complete set in spec, preserve bidirectional native hash/size/regular/reparse row checks and full config inventory. No generic new overlay paths.",
+  "checks": {
+    "newPresetCasesPassed": 9,
+    "allSixPathSubsetsExercised": 64,
+    "relatedPythonSuitesPassed": 229,
+    "nativeFixtureCasesPrepared": 23,
+    "nativeFixtureExecuted": false,
+    "additionalCompatibilityCasesPassed": 163
+  },
+  "nativeCommand": "powershell.exe -NoProfile -ExecutionPolicy Bypass -File test_relaunch_preset_overlays.ps1 -WorkerPath worker.ps1",
+  "nativeInstallVerified": false,
+  "coldLaunchVerified": false,
+  "windowsOperations": false,
+  "independentReview": {
+    "reviewer": "/root/remaining_scope_audit",
+    "approved": true,
+    "originalManifestSHA256": "7f3031ccb0c99a8e057e8bb5bdd94c1ef0edc844b7c3581d9e465f79eb524496",
+    "pinsVerified": 13,
+    "relatedCasesPassed": 163,
+    "wholeWorkerRemainderByteExact": true,
+    "nativeExecuted": false
+  }
+}

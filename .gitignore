@@ -2,3 +2,7 @@ __pycache__/
 *.py[cod]
 .DS_Store
 .local-progress/
+
+# Decompiled or copied game files (CD Projekt). Not ours to publish.
+**/*readback*/
+**/combined-script-depot/

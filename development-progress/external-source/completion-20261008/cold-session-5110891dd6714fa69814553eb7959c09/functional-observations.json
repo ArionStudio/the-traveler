@@ -1,0 +1,37 @@
+{
+  "schemaVersion": 1,
+  "kind": "native-planner-functional-observations",
+  "session": "5110891dd6714fa69814553eb7959c09",
+  "process": {
+    "pid": 28176,
+    "startedUtc": "2026-10-09T00:33:39.7280122Z"
+  },
+  "mapOpened": true,
+  "plannerOpenedViaStockPageUpTabNavigation": true,
+  "knownCatalogue": {
+    "objectives": 8,
+    "quests": 6
+  },
+  "detailsOpenedWithEnter": true,
+  "manualSelectionInitializedThroughVisibleAction": true,
+  "manualTargetAddedThroughVisibleAction": true,
+  "nativeAddReceipt": "TRAVELER_MANUAL_SELECTION|operation=add|request=10|revision=4|count=1",
+  "nativeCheckpointCaptureReceipt": "TRAVELER_CHECKPOINT|stage=capture_add|load=1|revision=2|count=1|ready=true|disk_durability=unverified",
+  "normalCloseVerified": true,
+  "personalSavesComparison": "/mnt/data/user/agent-state/the-traveler/completion-20261008/cold-session-5110891dd6714fa69814553eb7959c09/personal-save-preservation.json",
+  "remainingNativeChecks": [
+    "checkpoint metadata editor",
+    "native save/load persistence",
+    "new library menu and cold config persistence",
+    "minimap route pixels",
+    "world trail resource loading and pixels",
+    "successor advancement"
+  ],
+  "screenshotsReviewed": [
+    "a2f54260f651417b875736d67b6fcbea",
+    "a7ede12d5d304ba985f58deffcc00019",
+    "6f7c665fd42b4e43bea86696a759771a",
+    "8ac86c88276e43ff8ff69b26c26e0694"
+  ],
+  "allRequirementsComplete": false
+}

@@ -1,0 +1,31 @@
+{
+  "passed": true,
+  "checks": [
+    "helper exact bytes",
+    "WCC exact bytes",
+    "original three pins retained",
+    "worldmap script pin",
+    "worldmap source pin",
+    "worldmap fresh operation",
+    "worldmap baseline shape",
+    "worldmap Intel only",
+    "worldmap timeout and exit gate",
+    "worldmap guards before plan",
+    "worldmap before/after protected checks",
+    "worldmap expired cutoff offline rejection",
+    "worldmap no remote bound",
+    "ingamemenu script pin",
+    "ingamemenu source pin",
+    "ingamemenu fresh operation",
+    "ingamemenu baseline shape",
+    "ingamemenu Intel only",
+    "ingamemenu timeout and exit gate",
+    "ingamemenu guards before plan",
+    "ingamemenu before/after protected checks",
+    "ingamemenu expired cutoff offline rejection",
+    "ingamemenu no remote bound"
+  ],
+  "windowsCalls": false,
+  "scriptsChanged": false,
+  "officialImportSuccess": false
+}

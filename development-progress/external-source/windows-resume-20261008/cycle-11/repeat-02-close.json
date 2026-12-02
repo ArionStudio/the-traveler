@@ -1,0 +1,21 @@
+{
+  "state": "visual_pending",
+  "name": "02-close",
+  "holdMs": 20,
+  "receipt": {
+    "id": "02d949fa8c2442e5818083ec4ada812b",
+    "inputDispatched": true,
+    "ok": true,
+    "elapsedMs": 44.7085,
+    "workerPid": 5436,
+    "clientElapsedMs": 394.7513800812885
+  },
+  "capture": {
+    "file": "/mnt/data/user/agent-state/the-traveler/windows-resume-20261008/cycle-11/29a31d3fedca4f0e94ee2682104599d1.png",
+    "captureMode": "visible-screen-region",
+    "targetPixelsVerified": false,
+    "visualStateVerified": false,
+    "visualPending": true
+  },
+  "mapInitialized": false
+}

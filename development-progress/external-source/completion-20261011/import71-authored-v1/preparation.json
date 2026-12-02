@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "operation": "import-traveler71-authored-1b2ee63601e644899fb783372aeeccfb",
+  "compiledPackage": "/mnt/data/user/agent-state/the-traveler/completion-20261011/map71-authored-v2",
+  "compiledArtifactSHA256": "b840c3f8687e34d14835d7efa2152b0550323698b565895c3641a7fc62375911",
+  "priorImport": "/mnt/data/user/agent-state/the-traveler/completion-20261011/import69-next-window20-v1",
+  "priorImportScriptSHA256": "106438db6b0af4c5b2e51d043d0729abc4c1437c65a0720c6806c6ba03732ea2",
+  "priorInstallationReceipt": "/mnt/data/user/agent-state/the-traveler/completion-20261011/deploy69-next-window20-v1/receipt.json",
+  "priorInstallationReceiptSHA256": "71355d241a825f0417e189f7580189ed9bb1d0d22db5ca2cd0f0ff4039733522",
+  "updatedProtectedPaths": [
+    "C:/WitcherMod/verification/desktop-runner-v1/project/traveler_automation/workspace/gameplay/gui_new/swf/worldmap/panel_worldmap.redswf"
+  ],
+  "GUIInputRequested": false,
+  "nativeExecuted": false,
+  "command": [
+    "python3",
+    "/mnt/data/user/agent-state/the-traveler/completion-20261011/import71-authored-v1/import-candidate.py",
+    "--protected-baseline",
+    "/mnt/data/user/agent-state/the-traveler/completion-20261011/import71-authored-v1/expected-protected-before.json",
+    "--not-after",
+    "<fresh operational UTC deadline within continuing authorization>"
+  ],
+  "feature": "Authored catalogue and region-return deferrals"
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "nativeExecuted": false,
+  "sharedRepositoryChanged": false,
+  "workerChangedFromV11": false,
+  "sourceTests": {
+    "successfulSelectionCases": 18,
+    "intelCommandRegressions": 7,
+    "actualArchivedPhase9ProvenanceCases": 5
+  },
+  "privateRuntimePinsVerified": 13,
+  "manifestSHA256": "0f55d5c85b9d585d2d80826ae25299f94faba5cc8e113ac1dcffd1c4ba9eb724",
+  "adapterSHA256": "7b133d2e7076732be074cbdaffbdebf8d4faf986c73955884e99a7d374ec2429",
+  "dispatchSHA256": "76d690f08fb7aefc253529a8fa7da69f406db4445afee7f0a20ebfdda9b32e0d",
+  "bootstrapSHA256": "6f24642b1a8f6c205c8d85f4102d02cd9ab0eba4cf12effc0a73f2daeb6eaece",
+  "testsSHA256": "001deadfb6f8ad13bd5ab2a0daceb34a450c9de3985e06db42a2f6ddbfe281d6",
+  "diffSHA256": "8898b6f2d6a282ac60b7ee0f0c1fc0f8e835e4787da4eb4f33f80231b3cb13e5",
+  "independentReview": {
+    "agent": "onboarding_finish",
+    "status": "no confirmed blocker",
+    "sourcePinsVerified": 13,
+    "successfulCasesRerun": 18,
+    "intelCasesRerun": 7,
+    "nativeExecuted": false
+  },
+  "initialFixtureCorrections": [
+    "Use nonempty personal save fixture, matching existing inventory contract",
+    "Add existing regular/non-reparse flags to current profile fixture"
+  ],
+  "limits": [
+    "Does not claim newly created save restored until independent before/after snapshots match",
+    "One cold restart from new accepted kind; subsequent chained-load extension not implemented",
+    "Native save callbacks and current artifact bytes are still required; synthetic positive fixtures do not establish runtime success"
+  ]
+}

@@ -1,0 +1,309 @@
+{
+  "status": "read-only feasibility; handshake proposed, not implemented or rendered",
+  "sources": {
+    "nativeFlashImports": {
+      "path": "/tmp/witcher-audit/route-display-bridge-readonly/flashScriptImports.ws",
+      "sha256": "22aa58104e73265ea9897c33815588ddb40b881ad085a292c535d4be766395e4",
+      "references": [
+        {
+          "line": 25,
+          "text": "import final function GetMenuFlash() : CScriptedFlashSprite;"
+        },
+        {
+          "line": 26,
+          "text": "import final function GetMenuFlashValueStorage() : CScriptedFlashValueStorage;"
+        },
+        {
+          "line": 52,
+          "text": "import final function GetMemberFlashFunction( memberName : string ) : CScriptedFlashFunction;"
+        },
+        {
+          "line": 60,
+          "text": "import final function SetMemberFlashArray( memberName : string, value : CScriptedFlashArray );"
+        },
+        {
+          "line": 66,
+          "text": "import final function SetMemberFlashNumber( memberName : string, value : float );"
+        },
+        {
+          "line": 125,
+          "text": "import final function PushBackFlashObject( value : CScriptedFlashObject );"
+        },
+        {
+          "line": 164,
+          "text": "import function FlashArgBool( value : bool ) : SFlashArg;"
+        },
+        {
+          "line": 165,
+          "text": "import function FlashArgInt( value : int ) : SFlashArg;"
+        },
+        {
+          "line": 166,
+          "text": "import function FlashArgUInt( value : int ) : SFlashArg;"
+        },
+        {
+          "line": 167,
+          "text": "import function FlashArgNumber( value : float ) : SFlashArg;"
+        },
+        {
+          "line": 168,
+          "text": "import function FlashArgString( value : string ) : SFlashArg;"
+        },
+        {
+          "line": 172,
+          "text": "import final function InvokeSelf();"
+        },
+        {
+          "line": 175,
+          "text": "import final function InvokeSelfThreeArgs\t( arg0, arg1, arg2 : SFlashArg );"
+        },
+        {
+          "line": 186,
+          "text": "import final function SetFlashObject( key : string, value : CScriptedFlashObject, optional index : int  );"
+        },
+        {
+          "line": 187,
+          "text": "import final function SetFlashArray( key : string, value : CScriptedFlashArray );"
+        },
+        {
+          "line": 193,
+          "text": "import final function CreateTempFlashObject( optional flashClassName : string  ) : CScriptedFlashObject;"
+        },
+        {
+          "line": 194,
+          "text": "import final function CreateTempFlashArray() : CScriptedFlashArray;"
+        }
+      ],
+      "archivedPath": "/mnt/data/user/agent-state/the-traveler/native-route-proof-20261007/route-display-bridge-v1/sources/nativeFlashImports-flashScriptImports.ws"
+    },
+    "nativeMapMenu": {
+      "path": "/tmp/witcher-audit/planner-real-data/mapMenu.ws",
+      "sha256": "5da801b6ddeee1b2f5825098fac5ca2ee6801d0da005e042da8bc6c57f48a678",
+      "references": [
+        {
+          "line": 77,
+          "text": "m_fxSetMapSettings             = m_flashModule.GetMemberFlashFunction( \"SetMapSettings\" );"
+        },
+        {
+          "line": 199,
+          "text": "l_flashArray.PushBackFlashObject( CreateCustomHubObject( pin, currentArea ) );"
+        },
+        {
+          "line": 202,
+          "text": "GetMenuFlashValueStorage().SetFlashArray(\"map.hubs.custom\", l_flashArray);"
+        },
+        {
+          "line": 315,
+          "text": "GetMenuFlashValueStorage().SetFlashUInt( \"map.current.area.id\", NameToFlashUInt( areaId ) );"
+        },
+        {
+          "line": 2073,
+          "text": "imagePath\t= GetShownMapName();"
+        },
+        {
+          "line": 2078,
+          "text": "m_fxSetMapSettings.InvokeSelfEightArgs( FlashArgNumber( mapSize ), FlashArgInt( tileCount ), FlashArgInt( textureSize ), FlashArgInt( minLod ), FlashArgInt( maxLod ), FlashArgString( imagePath ), FlashArgBool( previewAvailable ), FlashArgInt( previewMode ) );"
+        },
+        {
+          "line": 2081,
+          "text": "function GetShownMapName() : string"
+        },
+        {
+          "line": 2085,
+          "text": "return manager.GetMapName( m_shownArea );"
+        },
+        {
+          "line": 2095,
+          "text": "function GetShownMapType() : name"
+        },
+        {
+          "line": 2100,
+          "text": "function IsCurrentAreaShown() : bool"
+        },
+        {
+          "line": 2102,
+          "text": "return m_currentArea == m_shownArea;"
+        }
+      ],
+      "archivedPath": "/mnt/data/user/agent-state/the-traveler/native-route-proof-20261007/route-display-bridge-v1/sources/nativeMapMenu-mapMenu.ws"
+    },
+    "nativeHubMap": {
+      "path": "/tmp/witcher-redkit-isolated/all-as-export/scripts/red/game/witcher3/menus/worldmap/HubMap.as",
+      "sha256": "548da7567f6a8af2de7952746fa51c363ff038b7c626142afa4cac0f9cbf3f79",
+      "references": [
+        {
+          "line": 1890,
+          "text": "var scale:Number = 2 * this._textureSize / this._mapSize;"
+        },
+        {
+          "line": 1896,
+          "text": "var scale:Number = 2 * this._textureSize / this._mapSize;"
+        },
+        {
+          "line": 1900,
+          "text": "private function WorldXToMapX(worldX:Number) : Number"
+        },
+        {
+          "line": 1902,
+          "text": "var scale:Number = 2 * this._textureSize / this._mapSize;"
+        },
+        {
+          "line": 1906,
+          "text": "private function WorldYToMapY(worldY:Number) : Number"
+        },
+        {
+          "line": 1908,
+          "text": "var scale:Number = 2 * this._textureSize / this._mapSize;"
+        },
+        {
+          "line": 1909,
+          "text": "return -worldY * scale;"
+        }
+      ],
+      "archivedPath": "/mnt/data/user/agent-state/the-traveler/native-route-proof-20261007/route-display-bridge-v1/sources/nativeHubMap-HubMap.as"
+    },
+    "currentMapMenuSource": {
+      "path": "/home/user/projects/private/the-traveler/source/ui/MapMenu.as",
+      "sha256": "b617a0ac32142066cf146f52e2a6beeaf9fcb983736733da3d0f70eccc1da356",
+      "references": [
+        {
+          "line": 146,
+          "text": "dispatchEvent(new GameEvent(GameEvent.REGISTER,\"map.planner.snapshot\",[wpReceiveSnapshot]));"
+        },
+        {
+          "line": 320,
+          "text": "dispatchEvent(new GameEvent(GameEvent.CALL,\"OnPlannerRequestData\",[wpRequestId]));"
+        },
+        {
+          "line": 681,
+          "text": "dispatchEvent(new GameEvent(GameEvent.CALL,\"OnPlannerFocusObjective\",[wpQuestTag,uint(item.tag),wpRequestId]));"
+        },
+        {
+          "line": 866,
+          "text": "dispatchEvent( new GameEvent( GameEvent.REGISTER, 'map.current.area.id', [setCurrentArea] ) );"
+        }
+      ],
+      "archivedPath": "/mnt/data/user/agent-state/the-traveler/native-route-proof-20261007/route-display-bridge-v1/sources/currentMapMenuSource-MapMenu.as"
+    },
+    "isolatedDisplayFragment": {
+      "path": "/home/user/projects/private/the-traveler/mod-development/native-ui-probe/source/PlannerRouteDisplayProbe.as.inc",
+      "sha256": "e9b218c8c0119d6ecf88a0f6e2a06f127947b2525a50f8d29532ece528cc3a5a",
+      "references": [
+        {
+          "line": 15,
+          "text": "private function trpConfigureMap(mapSize:Number, textureSize:int, imagePath:String):void"
+        },
+        {
+          "line": 28,
+          "text": "public function GetTravelerRouteProbeGeneration():int"
+        },
+        {
+          "line": 34,
+          "text": "public function SetTravelerRouteProbe(points:Array, expectedArea:String, generation:int):void"
+        },
+        {
+          "line": 38,
+          "text": "if (!trpConfigured || generation <= 0 || generation != trpGeneration || expectedArea != trpArea) return;"
+        },
+        {
+          "line": 44,
+          "text": "if (!p || typeof p != \"object\" || p is Array || p.source != \"the-traveler-owned-fixture\") return;"
+        },
+        {
+          "line": 88,
+          "text": "private function trpInvalidateMap():void"
+        },
+        {
+          "line": 98,
+          "text": "private function trpClose():void"
+        },
+        {
+          "line": 135,
+          "text": "var global:Point = container.localToGlobal(new Point(world.x * worldToMap, -world.y * worldToMap));"
+        },
+        {
+          "line": 136,
+          "text": "var local:Point = trpRoot.globalToLocal(global);"
+        }
+      ],
+      "archivedPath": "/mnt/data/user/agent-state/the-traveler/native-route-proof-20261007/route-display-bridge-v1/sources/isolatedDisplayFragment-PlannerRouteDisplayProbe.as.inc"
+    },
+    "authoredWorldProbe": {
+      "path": "/home/user/projects/private/the-traveler/mod-development/verification/probes/traveler_authored_path.ws",
+      "sha256": "a80e2c933702359848ae37ce06b03952c5abf0c2cb0fdf056551f99168fab2f6",
+      "references": [
+        {
+          "line": 29,
+          "text": "if (targetWorld != world.GetDepotPath())"
+        }
+      ],
+      "archivedPath": "/mnt/data/user/agent-state/the-traveler/native-route-proof-20261007/route-display-bridge-v1/sources/authoredWorldProbe-traveler_authored_path.ws"
+    },
+    "currentBridgeSource": {
+      "path": "/home/user/projects/private/the-traveler/mod-development/native-ui-probe/source/planner_map_focus.ws",
+      "sha256": "a7610d7b0e8b9fce06e7f54b416da8bc91f7d0b394257f0de6bb0537e5eb7802",
+      "references": [
+        {
+          "line": 4,
+          "text": "event OnPlannerRequestData(requestId : int) : void"
+        },
+        {
+          "line": 29,
+          "text": "snapshot.SetMemberFlashInt(\"requestId\", requestId);"
+        },
+        {
+          "line": 102,
+          "text": "snapshot.SetMemberFlashArray(\"objectives\", rows);"
+        },
+        {
+          "line": 103,
+          "text": "GetMenuFlashValueStorage().SetFlashObject(\"map.planner.snapshot\", snapshot);"
+        },
+        {
+          "line": 108,
+          "text": "event OnPlannerFocusObjective(questTag : name, tag : name, requestId : int) : void"
+        },
+        {
+          "line": 144,
+          "text": "request.SetMemberFlashInt(\"plannerRequestId\", requestId);"
+        }
+      ],
+      "archivedPath": "/mnt/data/user/agent-state/the-traveler/native-route-proof-20261007/route-display-bridge-v1/sources/currentBridgeSource-planner_map_focus.ws"
+    }
+  },
+  "nativeApiFinding": {
+    "argumentType": "SFlashArg",
+    "constructors": [
+      "FlashArgBool(bool)",
+      "FlashArgInt(int)",
+      "FlashArgUInt(int)",
+      "FlashArgNumber(float)",
+      "FlashArgString(string)"
+    ],
+    "directArrayInvoke": "No Array/Object argument constructor in inspected native imports. SetTravelerRouteProbe cannot receive its points Array through InvokeSelfThreeArgs using these imports.",
+    "returnValue": "InvokeSelf* imports declare no return type. Calling GetTravelerRouteProbeGeneration does not return its int to WitcherScript through this API.",
+    "FlashInvoke": "No FlashInvoke declaration in inspected imports; bounded read-only literal search of combined native WS depot returned no occurrence. Use actual CScriptedFlashFunction.InvokeSelf* names.",
+    "supportedObjectTransport": "CreateTempFlashObject/CreateTempFlashArray; SetMemberFlashNumber/String/Int/Array; PushBackFlashObject; SetFlashObject or SetFlashArray; AS GameEvent.REGISTER callback."
+  },
+  "proposedSmallestHandshake": [
+    "Explicit private AS driver registers a new dedicated object binding callback using existing GameEvent.REGISTER; no polling, automatic fixture load, or alteration to the journal binding.",
+    "After real SetMapSettings and completed loading, AS reads its own generation/image key and sends one deferred GameEvent.CALL request with primitive requestId:int, generation:int, expectedImageKey:String and fixtureWorldDepotPath:String. The event name/handler would be new isolated code, not an existing API.",
+    "New isolated @addMethod(CR4MapMenu) request event revalidates positive IDs, expectedImageKey against existing GetShownMapName(), current shown area via IsCurrentAreaShown(), and fixture world path against the current world.GetDepotPath(). Reject all mismatches and publish an empty/rejected dedicated response.",
+    "After native fixture/route validation, WS creates one Flash object per original XYZ point using SetMemberFlashNumber(\"x\"/\"y\"/\"z\", value) and SetMemberFlashString(\"source\",\"the-traveler-owned-fixture\"), pushes into a Flash array, then publishes an envelope {points,expectedArea,generation,requestId,fixtureWorldDepotPath,fixtureHash,status} with SetFlashObject.",
+    "AS callback validates and queues the envelope for a later owned frame. It accepts only its outstanding request/session, current generation/image key and current hub/loading state; then calls existing isolated SetTravelerRouteProbe(points,expectedArea,generation). Reject/error clears only owned route. Do not dispatch another native request from the publication callback.",
+    "Area/reinitialize/close invalidates pending driver responses as well as owned display. No fixture state, graph/query result or data binding can survive a menu-instance/session change."
+  ],
+  "generationSemantics": {
+    "scope": "Counter increases only within an individual AS MapMenu instance; new instance starts at zero.",
+    "allocation": "trpConfigureMap invalidates previous route and increments generation; configuration succeeds only for real valid native dimensions/image key; exhaustion at signed int max fails closed.",
+    "invalidation": "trpInvalidateMap retains the counter but makes getter return zero. Reinitialize of same area may lack a subsequent SetMapSettings; display remains unavailable.",
+    "sessionLimitation": "Generation+image key alone are not a globally unique session token. Private driver must bind responses to the originating menu instance and its outstanding request/session, or prohibit cross-instance replay. No native nonce/guid conversion API is asserted here."
+  },
+  "limits": [
+    "World depot path, native area CName, localized title and map image key are different identifiers; no guessed string substitution establishes equivalence.",
+    "Per-point source marker validates schema only; native-authored source validation, private fixture hash and world/map provenance must be checked by the future driver.",
+    "Current exec probes only log native query evidence. They do not publish route arrays to this UI, and an exec result is not an implicit UI data binding.",
+    "Native float-to-Flash Number uses SetMemberFlashNumber; preserve original native coordinates, do not fabricate Z or interpolate ground height.",
+    "The transport proposal needs isolated WS/AS implementation, compilation and user-operated runtime tests. It proves neither displayed geometry nor ground routing."
+  ]
+}

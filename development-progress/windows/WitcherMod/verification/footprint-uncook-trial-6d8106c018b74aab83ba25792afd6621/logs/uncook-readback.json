@@ -1,0 +1,36 @@
+{
+    "schemaVersion":  1,
+    "kind":  "two_footprint_uncook_diagnostic",
+    "operationId":  "6d8106c018b74aab83ba25792afd6621",
+    "root":  "C:/WitcherMod/verification/footprint-uncook-trial-6d8106c018b74aab83ba25792afd6621",
+    "toolSHA256":  "37ac28519adc8bc234653fcf973ba76935096aea50003b0f3a03af4007788f7d",
+    "receiptSHA256":  "240701eb971f2fe3d49699ed82dae862b457784113149fc0cf3cc5f0927649b9",
+    "stdoutSHA256":  "29cf6151d66a46539ccfe9655beb458058f8845d6ca2768e7bf568eeaee2e3bf",
+    "stderrSHA256":  "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "status":  "exited",
+    "exitCode":  0,
+    "wrapperError":  null,
+    "originalInputsVerified":  true,
+    "outputFiles":  [
+                        {
+                            "path":  "environment/textures_tileable/decals/human/human_footprint_shoe_left_mud.xbm",
+                            "bytes":  1354,
+                            "modifiedUtc":  "2026-10-09T15:45:41.5040364Z",
+                            "sha256":  "076216c080207732f8cdfe3e1d62bc9f1e66eed01ab0b9665601684f08ad283f"
+                        },
+                        {
+                            "path":  "environment/textures_tileable/decals/human/human_footprint_shoe_right_mud.xbm",
+                            "bytes":  1354,
+                            "modifiedUtc":  "2026-10-09T15:45:41.8601132Z",
+                            "sha256":  "0d9417893a6bd63e475a108aee599d127bae5abae43505078e490bca76200e29"
+                        }
+                    ],
+    "outputOfflineValidationRequired":  true,
+    "nativeUpperMipAuthenticityVerified":  false,
+    "nativeTextureContentVerified":  false,
+    "nativeResourceParserVerified":  false,
+    "nativeCookVerified":  false,
+    "nativeRenderVerified":  false,
+    "replayAllowed":  false,
+    "createdUtc":  "2026-10-09T15:48:50.3413400Z"
+}

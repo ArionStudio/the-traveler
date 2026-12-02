@@ -1,0 +1,49 @@
+{
+  "base": "/mnt/data/user/agent-state/the-traveler/combined66-native-fix-20261010-v3",
+  "sourceFiles": 66,
+  "preservedFiles": 64,
+  "changedFiles": {
+    "planner_journal_acquisition.ws": "951a064353fdafe0453f56e54f51c54680aa8a8017e7015232b6c6b68125bdbb",
+    "planner_decision_diagnostic.ws": "66589222dc19a86e1baa6436629087952c75f7364ddfd90f9dd0f744088a94b4"
+  },
+  "change": "Retain actual name tags and GUID identity for acquisition; diagnostic uses native name literals plus bounded native phase-child scan. No string-to-name conversion.",
+  "diagnosticMaximumPhaseChildrenPerCheck": 64,
+  "sourceTests": {
+    "diagnosticCases": 11,
+    "diagnosticBehaviorMutants": 5,
+    "acquisitionCases": 20,
+    "acquisitionIdentityMutants": 2
+  },
+  "supportedAPIEvidence": {
+    "file": "/tmp/witcher-feasibility-current/scripts/game/journal.ws",
+    "sha256": "db0c9586e6ec1d83a4b8bc2652fa66cd17cbb4bb859263a1b89cc11e1034ace1",
+    "signatures": [
+      "GetUniqueScriptTag() : name",
+      "GetEntryByTag(tag : name) : CJournalBase",
+      "GetLinkedParentGUID() : CGUID",
+      "GetChild(index : int) : CJournalBase",
+      "GetNumChildren() : int"
+    ]
+  },
+  "authoritativeCandidateUpdates": [
+    {
+      "path": "/home/user/projects/private/the-traveler/mod-development/native-ui-probe/candidates/decision-lodge-v1/planner_decision_diagnostic.ws",
+      "updated": true
+    },
+    {
+      "path": "/home/user/projects/private/the-traveler/mod-development/native-ui-probe/candidates/journal-acquisition-v1/planner_journal_acquisition.ws",
+      "updated": true
+    },
+    {
+      "path": "/home/user/projects/private/the-traveler/mod-development/native-ui-probe/candidates/decision-lodge-v1/test-native.py",
+      "updated": true
+    },
+    {
+      "path": "/home/user/projects/private/the-traveler/mod-development/native-ui-probe/candidates/journal-acquisition-v1/test-native.py",
+      "updated": true
+    }
+  ],
+  "nativeCompileVerified": false,
+  "remoteOperations": false,
+  "previousPackagesMutated": false
+}

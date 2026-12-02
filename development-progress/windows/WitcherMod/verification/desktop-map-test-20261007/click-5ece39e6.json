@@ -1,0 +1,206 @@
+{
+    "Job":  "click-5ece39e6",
+    "AtUtc":  "2026-10-06T22:32:06.8187399Z",
+    "Success":  true,
+    "ProcessId":  25484,
+    "Screenshot":  "C:\\WitcherMod\\verification\\desktop-map-test-20261007\\click-5ece39e6.png",
+    "WindowTitle":  "Asset Browser",
+    "Rect":  [
+                 80,
+                 223,
+                 949,
+                 868
+             ],
+    "Controls":  [
+                     {
+                         "Name":  "Asset Browser",
+                         "Type":  "ControlType.Window",
+                         "Id":  "",
+                         "X":  80,
+                         "Y":  223,
+                         "Width":  869,
+                         "Height":  645
+                     },
+                     {
+                         "Name":  "panel",
+                         "Type":  "ControlType.Pane",
+                         "Id":  "-28687",
+                         "X":  88,
+                         "Y":  274,
+                         "Width":  853,
+                         "Height":  586
+                     },
+                     {
+                         "Name":  "m_panel117",
+                         "Type":  "ControlType.Pane",
+                         "Id":  "-28695",
+                         "X":  88,
+                         "Y":  274,
+                         "Width":  853,
+                         "Height":  586
+                     },
+                     {
+                         "Name":  "",
+                         "Type":  "ControlType.Pane",
+                         "Id":  "-31837",
+                         "X":  88,
+                         "Y":  275,
+                         "Width":  24,
+                         "Height":  24
+                     },
+                     {
+                         "Name":  "",
+                         "Type":  "ControlType.Pane",
+                         "Id":  "-31833",
+                         "X":  114,
+                         "Y":  275,
+                         "Width":  24,
+                         "Height":  24
+                     },
+                     {
+                         "Name":  "DynaPathPanel",
+                         "Type":  "ControlType.Pane",
+                         "Id":  "-28694",
+                         "X":  140,
+                         "Y":  278,
+                         "Width":  332,
+                         "Height":  18
+                     },
+                     {
+                         "Name":  "panel",
+                         "Type":  "ControlType.Pane",
+                         "Id":  "-28683",
+                         "X":  140,
+                         "Y":  278,
+                         "Width":  332,
+                         "Height":  18
+                     },
+                     {
+                         "Name":  "",
+                         "Type":  "ControlType.Pane",
+                         "Id":  "-31823",
+                         "X":  474,
+                         "Y":  275,
+                         "Width":  24,
+                         "Height":  24
+                     },
+                     {
+                         "Name":  "Class:",
+                         "Type":  "ControlType.Pane",
+                         "Id":  "-28693",
+                         "X":  503,
+                         "Y":  279,
+                         "Width":  31,
+                         "Height":  16
+                     },
+                     {
+                         "Name":  "(all)",
+                         "Type":  "ControlType.Pane",
+                         "Id":  "-31838",
+                         "X":  536,
+                         "Y":  275,
+                         "Width":  189,
+                         "Height":  23
+                     },
+                     {
+                         "Name":  "(all)",
+                         "Type":  "ControlType.Pane",
+                         "Id":  "1001",
+                         "X":  539,
+                         "Y":  278,
+                         "Width":  166,
+                         "Height":  17
+                     },
+                     {
+                         "Name":  "SearchPanel",
+                         "Type":  "ControlType.Pane",
+                         "Id":  "-28692",
+                         "X":  727,
+                         "Y":  275,
+                         "Width":  142,
+                         "Height":  23
+                     },
+                     {
+                         "Name":  "searchCtrl",
+                         "Type":  "ControlType.Pane",
+                         "Id":  "-28686",
+                         "X":  727,
+                         "Y":  275,
+                         "Width":  142,
+                         "Height":  23
+                     },
+                     {
+                         "Name":  "",
+                         "Type":  "ControlType.Pane",
+                         "Id":  "-28691",
+                         "X":  869,
+                         "Y":  275,
+                         "Width":  24,
+                         "Height":  24
+                     },
+                     {
+                         "Name":  "",
+                         "Type":  "ControlType.Pane",
+                         "Id":  "-31834",
+                         "X":  893,
+                         "Y":  275,
+                         "Width":  24,
+                         "Height":  24
+                     },
+                     {
+                         "Name":  "",
+                         "Type":  "ControlType.Pane",
+                         "Id":  "-31835",
+                         "X":  917,
+                         "Y":  275,
+                         "Width":  24,
+                         "Height":  24
+                     },
+                     {
+                         "Name":  "Splitter",
+                         "Type":  "ControlType.Pane",
+                         "Id":  "-31836",
+                         "X":  88,
+                         "Y":  300,
+                         "Width":  853,
+                         "Height":  534
+                     },
+                     {
+                         "Name":  "LeftPanel",
+                         "Type":  "ControlType.Pane",
+                         "Id":  "-28690",
+                         "X":  88,
+                         "Y":  300,
+                         "Width":  1,
+                         "Height":  534
+                     },
+                     {
+                         "Name":  "InnerPanel",
+                         "Type":  "ControlType.Pane",
+                         "Id":  "-28689",
+                         "X":  93,
+                         "Y":  300,
+                         "Width":  848,
+                         "Height":  534
+                     },
+                     {
+                         "Name":  "m_panel8",
+                         "Type":  "ControlType.Pane",
+                         "Id":  "-28688",
+                         "X":  88,
+                         "Y":  834,
+                         "Width":  853,
+                         "Height":  26
+                     },
+                     {
+                         "Name":  "",
+                         "Type":  "ControlType.Pane",
+                         "Id":  "-31832",
+                         "X":  841,
+                         "Y":  834,
+                         "Width":  100,
+                         "Height":  26
+                     }
+                 ],
+    "ForegroundPid":  25484
+}

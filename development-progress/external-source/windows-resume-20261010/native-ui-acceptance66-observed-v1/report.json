@@ -1,0 +1,192 @@
+{
+  "schemaVersion": 1,
+  "kind": "native_ui_acceptance_observed",
+  "createdAtUtc": "2026-10-10T16:00:00.455096+00:00",
+  "status": "observed_core_ui_paths_with_two_open_visual_defects",
+  "captureSession": "/mnt/data/user/agent-state/the-traveler/windows-resume-20261010/cold66-intel-dda120d6187a44049089c4e3dc9c2815",
+  "identity": {
+    "pid": 9716,
+    "startedUtcNative": "2026-10-10T13:12:55.7327540Z",
+    "hwnd": 263958
+  },
+  "observedBuild": {
+    "nativeSourceCount": 66,
+    "mapSWFPath": "/mnt/data/user/agent-state/the-traveler/combined66-choice-diagnostics-20261010-v1/payload/panel_worldmap.candidate.swf",
+    "mapSWFSHA256": "befd4cd3f95e0be0f61215c211e1234032f0a0ff2052f26a378a3cff6ef63d64",
+    "mapSourcePath": "/mnt/data/user/agent-state/the-traveler/combined66-choice-diagnostics-20261010-v1/choice-build/MapMenu.as",
+    "mapSourceSHA256": "e7f1b86b809b3d8fe6cf87af8773f91817026425fe2610ddf8f58946d2b6a082",
+    "smallUiFixInstalledInTheseCaptures": false,
+    "buildProvenance": "Root identified this session as installed source66 before the separate two-method UI fix."
+  },
+  "scope": "Visual review of existing root-owned native captures. No Windows calls, new inputs, package edits, or save/reload tests performed for this report.",
+  "evidence": {
+    "cancel": {
+      "image": "evidence/94b4b570232a43dd95bf9f64b010632e.png",
+      "imageSHA256": "d1fdc6c047ab6132276ef8a22d7c73b0d946262495ea120f471d06f37cd12712",
+      "captureReceipt": "evidence/isolated-capture-94b4b570232a43dd95bf9f64b010632e.json",
+      "captureReceiptSHA256": "7a00026b19b39116a00c1fa4e983a862130dbe12d7f56f038ac5539703890226",
+      "capturedAtClientUtc": "2026-10-10T15:42:07.985027Z",
+      "originalPath": "/mnt/data/user/agent-state/the-traveler/windows-resume-20261010/cold66-intel-dda120d6187a44049089c4e3dc9c2815/lifecycle/94b4b570232a43dd95bf9f64b010632e.png",
+      "visuallyInspectedByAssistant": true
+    },
+    "apply": {
+      "image": "evidence/b89592ec71234476b7ec8547bde56711.png",
+      "imageSHA256": "cecc174f0823c064b80e54ec212094fefb10838798f186d09892ad86a2029070",
+      "captureReceipt": "evidence/isolated-capture-b89592ec71234476b7ec8547bde56711.json",
+      "captureReceiptSHA256": "cefd9a2cee2e34c862d4e1e7af5e8cfdacc659a3219f024bdee0ade8cb1f7942",
+      "capturedAtClientUtc": "2026-10-10T15:44:49.483510Z",
+      "originalPath": "/mnt/data/user/agent-state/the-traveler/windows-resume-20261010/cold66-intel-dda120d6187a44049089c4e3dc9c2815/lifecycle/b89592ec71234476b7ec8547bde56711.png",
+      "visuallyInspectedByAssistant": true
+    },
+    "choiceUnavailable": {
+      "image": "evidence/cb9f16cf29b14817a5816f022f783664.png",
+      "imageSHA256": "37438c5b7c0decbd8e1aa7dd795e851e4053ed3ab574d4f2d5bb97711a43a73f",
+      "captureReceipt": "evidence/isolated-capture-cb9f16cf29b14817a5816f022f783664.json",
+      "captureReceiptSHA256": "a8776ce8e7a693f2ab78893b41c44b520ade25fbd8d70b13a29cac53db06e593",
+      "capturedAtClientUtc": "2026-10-10T15:49:16.361692Z",
+      "originalPath": "/mnt/data/user/agent-state/the-traveler/windows-resume-20261010/cold66-intel-dda120d6187a44049089c4e3dc9c2815/lifecycle/cb9f16cf29b14817a5816f022f783664.png",
+      "visuallyInspectedByAssistant": true
+    },
+    "choiceFocus": {
+      "image": "evidence/459a543e743a4b529d993be4443e9ce6.png",
+      "imageSHA256": "376a49080f06b05f28f9cebf06fff8f486074d807c9512db7e70ef37ed1f8cad",
+      "captureReceipt": "evidence/isolated-capture-459a543e743a4b529d993be4443e9ce6.json",
+      "captureReceiptSHA256": "6a8cee3c43e9cf576eebfd0e22f7f17c87eb885e6468253490d2241588650e2a",
+      "capturedAtClientUtc": "2026-10-10T15:48:02.494927Z",
+      "originalPath": "/mnt/data/user/agent-state/the-traveler/windows-resume-20261010/cold66-intel-dda120d6187a44049089c4e3dc9c2815/lifecycle/459a543e743a4b529d993be4443e9ce6.png",
+      "visuallyInspectedByAssistant": true
+    },
+    "list": {
+      "image": "evidence/713a2fc60cb646178ec83b716d6d9611.png",
+      "imageSHA256": "a42a35581c0d38d12c808c51f81e6c526cc4eb3fbdb758200cd20f470a7a634a",
+      "captureReceipt": "evidence/isolated-capture-713a2fc60cb646178ec83b716d6d9611.json",
+      "captureReceiptSHA256": "64b3a045e833baeb7fcd945d522b3a7bd94f4c140bd15c7ea5a872ea3132c1b3",
+      "capturedAtClientUtc": "2026-10-10T15:28:34.943920Z",
+      "originalPath": "/mnt/data/user/agent-state/the-traveler/windows-resume-20261010/cold66-intel-dda120d6187a44049089c4e3dc9c2815/lifecycle/713a2fc60cb646178ec83b716d6d9611.png",
+      "visuallyInspectedByAssistant": true
+    },
+    "details": {
+      "image": "evidence/16e1f043c22b4ac9b3fa7d6219e4c7ab.png",
+      "imageSHA256": "fb2aad188067f883d8f8e041f19ac71f1fcc21848e828570d1bf54349420a272",
+      "captureReceipt": "evidence/isolated-capture-16e1f043c22b4ac9b3fa7d6219e4c7ab.json",
+      "captureReceiptSHA256": "87015016186c61d697e8095913f4d863ec22bd95275bf42aaad7673ce977f9ad",
+      "capturedAtClientUtc": "2026-10-10T15:29:36.351769Z",
+      "originalPath": "/mnt/data/user/agent-state/the-traveler/windows-resume-20261010/cold66-intel-dda120d6187a44049089c4e3dc9c2815/lifecycle/16e1f043c22b4ac9b3fa7d6219e4c7ab.png",
+      "visuallyInspectedByAssistant": true
+    },
+    "back": {
+      "image": "evidence/eda197a6b4ed4715a438268f47189f3f.png",
+      "imageSHA256": "ec39e92ec88173b2fc0aacb156dcce9e8d2d048e47fccf46af1a4364ecc8598e",
+      "captureReceipt": "evidence/isolated-capture-eda197a6b4ed4715a438268f47189f3f.json",
+      "captureReceiptSHA256": "4af424889bcbb880257714666369f37330453c76d07e6db55cc938e502d2c5d0",
+      "capturedAtClientUtc": "2026-10-10T15:30:33.075661Z",
+      "originalPath": "/mnt/data/user/agent-state/the-traveler/windows-resume-20261010/cold66-intel-dda120d6187a44049089c4e3dc9c2815/lifecycle/eda197a6b4ed4715a438268f47189f3f.png",
+      "visuallyInspectedByAssistant": true
+    },
+    "applyFocus": {
+      "image": "evidence/654b4466099340c8a99f915b5ce8aef9.png",
+      "imageSHA256": "d8e9dbd5d58eea36921dfb63ecc930d1efe858f4e8220d1b6bf3b23cb33e0f3a",
+      "captureReceipt": "evidence/isolated-capture-654b4466099340c8a99f915b5ce8aef9.json",
+      "captureReceiptSHA256": "b1be461f297905a218ed833502c24b32d14155cdcdd76705488a7c7b68f07c56",
+      "capturedAtClientUtc": "2026-10-10T15:43:32.795142Z",
+      "originalPath": "/mnt/data/user/agent-state/the-traveler/windows-resume-20261010/cold66-intel-dda120d6187a44049089c4e3dc9c2815/lifecycle/654b4466099340c8a99f915b5ce8aef9.png",
+      "visuallyInspectedByAssistant": true
+    }
+  },
+  "acceptance": [
+    {
+      "id": "run_settings_cancel",
+      "status": "passed_visible_result_with_operator_sequence",
+      "evidence": [
+        "cancel"
+      ],
+      "observed": "Quest focus: Fit nearby activities is visible, corresponding to mode 0.",
+      "operatorSequence": "Root reports draft mode 1 was cancelled before reopening this mode 0 view.",
+      "sequenceIndependentlyReplayed": false,
+      "persistenceClaim": false
+    },
+    {
+      "id": "run_settings_apply",
+      "status": "passed_native_ui_feedback",
+      "evidence": [
+        "apply"
+      ],
+      "observed": "Quest focus: Keep mission stages together and Changes applied to this playthrough are visible, corresponding to mode 1. Edit and List controls are shown.",
+      "operatorSequence": "Root reports explicit Apply succeeded.",
+      "savedToDiskEstablished": false
+    },
+    {
+      "id": "known_objectives_list",
+      "status": "passed_visible_content",
+      "evidence": [
+        "list",
+        "back"
+      ],
+      "observed": "Known objectives shows 8 objectives across 6 quests, rows 1–4 of 8, an empty Your list explanation, and Details/Map hints.",
+      "limit": "Initial list capture has a black map background; later Back capture shows the map. This report does not establish why the initial background was black."
+    },
+    {
+      "id": "objective_details_and_back",
+      "status": "passed_visible_navigation_with_operator_sequence",
+      "evidence": [
+        "list",
+        "details",
+        "back"
+      ],
+      "observed": "Details shows Find out if Ciri is in Velen, Active, This objective has no map marker, journal prose, scroll 1–14/22 and List hint. Later Back view restores the list with the same objective selected.",
+      "operatorSequence": "Root identifies these as list, details, then Back captures.",
+      "exactInputTransportReaudited": false
+    },
+    {
+      "id": "planned_choices_unavailable",
+      "status": "passed_unavailable_boundary_with_text_defect",
+      "evidence": [
+        "choiceUnavailable"
+      ],
+      "observed": "Planned choices reports verified options unavailable. Back is the only action shown within that view; no option, Apply, or story control is visible.",
+      "productionChoiceMappingDemonstrated": false
+    },
+    {
+      "id": "planned_choices_copy",
+      "status": "failed_visual",
+      "evidence": [
+        "choiceUnavailable"
+      ],
+      "observed": "Verified choice options are unavailable for this view. appears twice."
+    },
+    {
+      "id": "action_focus_bounds",
+      "status": "failed_visual",
+      "evidence": [
+        "choiceFocus",
+        "applyFocus"
+      ],
+      "observed": "The Planned choices outline extends left across the adjacent Next destination button. The Apply outline also extends left beyond its visible action background."
+    }
+  ],
+  "modeInterpretation": {
+    "sourceMethod": "rsLabels field 11",
+    "mode0": "Fit nearby activities",
+    "mode1": "Keep mission stages together",
+    "basis": "Exact installed Map source branch plus inspected labels."
+  },
+  "pendingFix": {
+    "candidatePath": "/mnt/data/user/agent-state/the-traveler/native-ui-two-fixes66-linux-20261010-v1",
+    "candidateMapSHA256": "8f12eeb89db806e1fbcb03eeafde301bda3dde63bc25f6eb3dae5d007b82b00c",
+    "changedMethods": [
+      "cfDraw",
+      "cpInfo"
+    ],
+    "installedByThisWork": false,
+    "verifiedInTheseCaptures": false
+  },
+  "notEstablished": [
+    "Native visual correctness of the pending UI fix.",
+    "Save serialization, disk durability, reload restoration, or cold restart persistence.",
+    "Production decision mappings or historical choice recovery.",
+    "Complete native verification or completion of all accepted requirements."
+  ],
+  "captureReceiptHandling": "Original capture receipts remain unchanged, including their automatic visualVerified=false fields. This report adds a separate human-visible image review; it does not certify desktop capture plumbing.",
+  "WindowsOperationsPerformed": false,
+  "frozenPackagesChanged": false
+}

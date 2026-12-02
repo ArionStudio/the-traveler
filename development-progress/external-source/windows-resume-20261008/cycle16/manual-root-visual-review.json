@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "acceptedThroughIndex": 7,
+  "failedIndex": 8,
+  "failedStep": "move_first_down",
+  "nativeMutationSucceeded": true,
+  "store": {
+    "epoch": 1,
+    "revision": 5,
+    "count": 2
+  },
+  "observedScreen": "Inventory and inventory tutorial instead of selected Planner list",
+  "evidence": "e1f28ad8658b4e048c9a70ce8468616a.png",
+  "reason": "PAGE DOWN also triggers native common-menu navigation",
+  "causeMechanismVerified": false,
+  "completeAcceptance": false,
+  "nextInputChainStopped": true
+}

@@ -1,0 +1,63 @@
+{
+  "schemaVersion": 1,
+  "scope": "installed25 official isolated WCC log classification",
+  "totalErrorTaggedLines": 250,
+  "scriptCompiledCodeAssertions": 224,
+  "otherErrorTaggedLines": 26,
+  "categories": {
+    "missing isolated compiler profile/mods settings": {
+      "count": 6,
+      "lines": [
+        "[2026.10.08 23:40:17][Error][Core] CreateFile failed to open 'c:\\users\\user\\documents\\witcherplanner-verification\\base\\mods.settings' for reading. GetLastError() returned 0x3",
+        "[2026.10.08 23:40:17][Error][Core] CreateFile failed to open 'C:\\Users\\user\\Documents\\WitcherPlanner-Verification\\mods.settings' for reading. GetLastError() returned 0x2",
+        "[2026.10.08 23:40:17][Error][Core] CreateFile failed to open 'C:\\Users\\user\\Documents\\WitcherPlanner-Verification\\\\editoruser.settings' for reading. GetLastError() returned 0x2",
+        "[2026.10.08 23:40:17][Error][Core] CreateFile failed to open 'C:\\Users\\user\\Documents\\WitcherPlanner-Verification\\\\editoruser.settings.bak' for reading. GetLastError() returned 0x2",
+        "[2026.10.08 23:40:17][Error][Core] CreateFile failed to open 'C:\\Users\\user\\Documents\\WitcherPlanner-Verification\\\\profile.settings' for reading. GetLastError() returned 0x2",
+        "[2026.10.08 23:40:17][Error][Core] CreateFile failed to open 'C:\\Users\\user\\Documents\\WitcherPlanner-Verification\\\\profile.settings.bak' for reading. GetLastError() returned 0x2"
+      ]
+    },
+    "isolated compiler localization resources unavailable": {
+      "count": 2,
+      "lines": [
+        "[2026.10.08 23:40:18][Error][Engine] Connection to local sqlite string database failed.",
+        "[2026.10.08 23:40:18][Error][Engine] Unable to open lang file(s)"
+      ]
+    },
+    "isolated compiler resource I/O assertions/invalid handle": {
+      "count": 5,
+      "lines": [
+        "[2026.10.08 23:40:18][Error][Assertion] Assertion Failed: Fatal: fileDesc.iFileSize > 0",
+        "[2026.10.08 23:40:18][Error][Assertion] Assertion Failed: Fatal: handle != Red::IO::CAsyncFileHandleCache::INVALID_FILE_HANDLE",
+        "[2026.10.08 23:40:18][Error][Assertion] Assertion Failed: Fatal: fileDesc.iFileSize > 0",
+        "[2026.10.08 23:40:18][Error][Assertion] Assertion Failed: Fatal: handle != Red::IO::CAsyncFileHandleCache::INVALID_FILE_HANDLE",
+        "[2026.10.08 23:40:18][Error][RedIO] CAsyncFileHandleCache::FindCacheEntryByHandle_NoSync: Stale or invalid file handle '0' used"
+      ]
+    },
+    "isolated compiler soundbank/engine unavailable": {
+      "count": 4,
+      "lines": [
+        "[2026.10.08 23:40:18][Error][Wwise_Global] Cannot open file Init.bnk in path(s): ",
+        "[2026.10.08 23:40:18][Error][Wwise_Global] Bank Load Failed Name: 1355168291",
+        "[2026.10.08 23:40:18][Error][SoundFileLoader] Depot path soundbanks\\pc\\ does not exist. Aborting CSoundFileLoader::Init()",
+        "[2026.10.08 23:40:37][Error][Wwise_Global] SoundEngine is not initialized yet or Init bank has not been loaded. Function: AK::SoundEngine::AddOutput."
+      ]
+    },
+    "missing isolated compiler legacy configuration files": {
+      "count": 9,
+      "lines": [
+        "[2026.10.08 23:40:36][Error][Core] CreateFile failed to open 'C:\\WitcherMod\\verification\\g0-isolated\\toolkit\\bin\\config\\r4game\\legacy\\user.ini' for reading. GetLastError() returned 0x2",
+        "[2026.10.08 23:40:36][Error][Core] CreateFile failed to open 'C:\\WitcherMod\\verification\\g0-isolated\\toolkit\\bin\\config\\r4game\\legacy\\gameplay.ini' for reading. GetLastError() returned 0x2",
+        "[2026.10.08 23:40:36][Error][Core] CreateFile failed to open 'C:\\WitcherMod\\verification\\g0-isolated\\toolkit\\bin\\config\\r4game\\legacy\\explorations.ini' for reading. GetLastError() returned 0x2",
+        "[2026.10.08 23:40:36][Error][Core] CreateFile failed to open 'c:\\witchermod\\verification\\g0-isolated\\toolkit\\bin\\config\\r4game\\legacy\\base\\lod.ini' for reading. GetLastError() returned 0x2",
+        "[2026.10.08 23:40:36][Error][Core] CreateFile failed to open 'C:\\WitcherMod\\verification\\g0-isolated\\toolkit\\bin\\config\\r4game\\legacy\\lod.ini' for reading. GetLastError() returned 0x2",
+        "[2026.10.08 23:40:37][Error][Core] CreateFile failed to open 'C:\\WitcherMod\\verification\\g0-isolated\\toolkit\\bin\\config\\r4game\\legacy\\input_qwerty.ini' for reading. GetLastError() returned 0x2",
+        "[2026.10.08 23:40:38][Error][Core] CreateFile failed to open 'C:\\WitcherMod\\verification\\g0-isolated\\toolkit\\bin\\config\\r4game\\legacy\\community.ini' for reading. GetLastError() returned 0x2",
+        "[2026.10.08 23:40:38][Error][Core] CreateFile failed to open 'c:\\witchermod\\verification\\g0-isolated\\toolkit\\bin\\config\\r4game\\legacy\\base\\debug.ini' for reading. GetLastError() returned 0x2",
+        "[2026.10.08 23:40:38][Error][Core] CreateFile failed to open 'C:\\WitcherMod\\verification\\g0-isolated\\toolkit\\bin\\config\\r4game\\legacy\\debug.ini' for reading. GetLastError() returned 0x2"
+      ]
+    }
+  },
+  "compilerErrorLines": [],
+  "projectDBFailureInferred": false,
+  "runtimeFailureCauseEstablished": false
+}

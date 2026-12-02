@@ -1,0 +1,88 @@
+{
+  "observedAtUtc": "2026-10-08T20:20:16.7490306Z",
+  "directories": [
+    "gamesaves"
+  ],
+  "operationId": "568ae3db125749a98cd6387147e5eaf9",
+  "complete": true,
+  "ancestorsVerified": true,
+  "profileRoot": "C:/Users/user/Documents/TheTraveler-Verification-568ae3db125749a98cd6387147e5eaf9",
+  "files": [
+    {
+      "path": "dx12user.settings",
+      "sha256": "6b1b5f67cb66fa02ea42d784f884c383c8b81cfe999727bd9019dd4aed1dbbc7",
+      "bytes": 3432,
+      "regular": true,
+      "reparsePoint": false
+    },
+    {
+      "path": "editoruser.settings",
+      "sha256": "c6666f5241d3bc169ff37d1d369383e0a7a46b21b79ae6f59aae98574dc3c0e3",
+      "bytes": 7763,
+      "regular": true,
+      "reparsePoint": false
+    },
+    {
+      "path": "editoruser.settings.bak",
+      "sha256": "c6666f5241d3bc169ff37d1d369383e0a7a46b21b79ae6f59aae98574dc3c0e3",
+      "bytes": 7763,
+      "regular": true,
+      "reparsePoint": false
+    },
+    {
+      "path": "editoruser.settings.before-graphics-seed-20261008",
+      "sha256": "949d7bb6186b9cd37e0e21d4bf5757f34ad3a1d0733147f75daa55fd5c8e5b06",
+      "bytes": 7407,
+      "regular": true,
+      "reparsePoint": false
+    },
+    {
+      "path": "editoruser.settings.before-rt-experiment-20261008",
+      "sha256": "949d7bb6186b9cd37e0e21d4bf5757f34ad3a1d0733147f75daa55fd5c8e5b06",
+      "bytes": 7407,
+      "regular": true,
+      "reparsePoint": false
+    },
+    {
+      "path": "gamesaves/AutoSave_11eed1_7ea49800_4ee2eca.sav",
+      "sha256": "62f9da20b321bc738afe44ea48ad9a15db2a37fb618763ac1f5f1961e1ee952c",
+      "bytes": 841212,
+      "regular": true,
+      "reparsePoint": false
+    },
+    {
+      "path": "input.settings",
+      "sha256": "42f6bbd1691ffaf1e636bd65c0788f48c99eb2eed3a4fc2c9ac9ad48b518eb11",
+      "bytes": 110989,
+      "regular": true,
+      "reparsePoint": false
+    },
+    {
+      "path": "profile.settings",
+      "sha256": "07f343f056af43fedd247a02b51bff1cd416a13105d7efde18c131d99d98cd61",
+      "bytes": 65,
+      "regular": true,
+      "reparsePoint": false
+    },
+    {
+      "path": "profile.settings.bak",
+      "sha256": "07f343f056af43fedd247a02b51bff1cd416a13105d7efde18c131d99d98cd61",
+      "bytes": 65,
+      "regular": true,
+      "reparsePoint": false
+    },
+    {
+      "path": "user.settings",
+      "sha256": "6b1b5f67cb66fa02ea42d784f884c383c8b81cfe999727bd9019dd4aed1dbbc7",
+      "bytes": 3432,
+      "regular": true,
+      "reparsePoint": false
+    }
+  ],
+  "elapsedMs": 111.51190000000001,
+  "id": "21a611165ed54b1e86ba4d938f3b2985",
+  "ok": true,
+  "editorAbsent": true,
+  "workerPid": 17748,
+  "clientElapsedMs": 1167.348813964054
+}

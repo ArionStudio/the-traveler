@@ -1,0 +1,18 @@
+{
+  "offlineCases": 12,
+  "cases": [
+    "Pinned forensic report accepted",
+    "Reject altered forensic allEightABCTagsByteExact",
+    "Reject altered forensic gfxTextureReferencesComplete",
+    "Reject altered forensic sourceSWFSHA256",
+    "Reject altered forensic redswfSHA256",
+    "Reject altered forensic gfxSHA256",
+    "Reject altered forensic deploymentEligible",
+    "Reject altered forensic timeoutReceiptStatus",
+    "Reject failed native compile",
+    "Concrete diagnostic-only16-row manifest retains Menu61 and timeout state",
+    "Clone installer validates exact source and before hashes",
+    "Official deployment preparer remains byte unchanged"
+  ],
+  "WindowsOperationsPerformed": false
+}

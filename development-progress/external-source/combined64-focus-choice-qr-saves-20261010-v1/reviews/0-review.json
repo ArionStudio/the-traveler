@@ -1,0 +1,100 @@
+{
+  "artifact": "/tmp/witcher-audit/combined-focus-choice-qr64-linux-20261010-v2",
+  "manifestSHA256": "82f1574369cf694c56b3d3dae2cec22c45666b9a63db42793705bf8878330d1c",
+  "mapSHA256": "36289131d3ac77859d699561e43187eb46abe4749512d7a3f12661a42ec43072",
+  "reportSHA256": "047f25f49f7b38e22eeaca3b768e8ead80cd18e5f3e7a79333184fb28d639401",
+  "packageEntriesVerified": 1197,
+  "nativeFilesIdenticalToFocusV4": 64,
+  "databaseAndMenuIdenticalToFocusV4": true,
+  "choiceMethodsExactV3": 16,
+  "qrMethodsExactV4": 6,
+  "reservedInputMethodsUnchanged": [
+    "wpNativeTrackerInput",
+    "wpHandleInput",
+    "scHandleInput",
+    "piHandleInput",
+    "wmNativeReservedInput",
+    "wmHandleInput",
+    "ndHandleInput",
+    "rsHandleInput",
+    "cfHandleInput",
+    "coKeyboard",
+    "teKeyboard",
+    "teInput",
+    "teEditKey",
+    "coHandleInput",
+    "updateKeyboardButtons",
+    "initializeKeyboardButtons",
+    "handleInput",
+    "handleDebugInput"
+  ],
+  "changedExistingMethods": [
+    "dfCheckpointObserved",
+    "dfGuide",
+    "jpConsumeProjection",
+    "rpCancel",
+    "rpReceive",
+    "scReset",
+    "wmBind",
+    "wmClose",
+    "wpDraw",
+    "wpSetText"
+  ],
+  "questFocusCoreSHA256": "626f26092cab4cb243d068917f0c0c1cf42cf44a5da08e59e847039c8813d2c4",
+  "questFocusCoreClosure": {
+    "reviewed": "constraints, lexicographic quest switches before traversal cost, manual membership and correction preservation, callback publication ownership",
+    "confirmedCorrectionDefect": "Dependency-only correction could violate verified forced adjacency",
+    "resolution": "Invalid corrections are suppressed and original manual order retained with verified_sequence_conflict",
+    "finalGetterOwnership": "Final focus and sequence reads precede final projection scope fence",
+    "oracle": "160 exhaustive comparisons over 3 to 5 stops, directed shortest paths, dependencies, forced adjacency, destination lock, both focus modes",
+    "oracleEmbedsExactFinalCore": true
+  },
+  "WindowsOperationsPerformed": false,
+  "nativeRuntimeVerified": false,
+  "productionNativeSequenceAndChoiceProducersAvailable": false,
+  "preservation": {
+    "assetsByteIdentical": 852,
+    "unchangedABCsByteIdentical": 7,
+    "unchangedBodiesEquivalent": 5701,
+    "unchangedBodiesByteIdentical": 5497,
+    "debugSourcePositionOperandChanges": 807,
+    "serializedTypeAliases": 3,
+    "addedMethods": 19,
+    "nativeRuntimeVerified": false
+  },
+  "bytecode": {
+    "schemaVersion": 1,
+    "valid": true,
+    "methodsChecked": 480,
+    "instructionsChecked": 46070,
+    "reachableInstructions": 46058,
+    "exceptionMethods": 3,
+    "exceptionHandlersSupported": true,
+    "exceptionEdgesConservative": true,
+    "typeVerification": false,
+    "nativeRuntimeVerified": false,
+    "failureCount": 0,
+    "failures": []
+  },
+  "independentlyExecutedEmittedTests": {
+    "choice": 19,
+    "qr": 9,
+    "focus": 18,
+    "settings": 25,
+    "onboarding": 23,
+    "journey": 23,
+    "correlatedPolicyJourneyGlue": 9,
+    "nativeCatalogueStoreBridgePipeline": true
+  },
+  "focusSourceTests": {
+    "behavior": 18,
+    "rejectedMutants": 5
+  },
+  "verdict": "No supported unresolved blocker in reviewed Linux source, emitted behavior, package integrity and preservation scope",
+  "remainingGaps": [
+    "Windows native rendering, input and phone QR scan unverified",
+    "Native verified dependency/sequence/choice producers remain unavailable; no raw catalogue rules promoted",
+    "Choice contract has no production mapping, player choice UI or durable future-intent persistence",
+    "Optimization is bounded to provided verified graph and constraints, never a whole-game guarantee"
+  ]
+}

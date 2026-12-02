@@ -1,0 +1,74 @@
+{
+  "id": "c97dd27d0e9e498a999a69059ca3452e",
+  "elapsedMs": 44.362100000000005,
+  "ok": true,
+  "controls": [
+    {
+      "id": "",
+      "name": "Error",
+      "rect": [
+        751,
+        1764,
+        636,
+        175
+      ],
+      "isPassword": false,
+      "type": "ControlType.Window",
+      "nativeHandle": 203272
+    },
+    {
+      "id": "ContentText",
+      "name": "Your mod project contains files with invalid encoding.\nDo you want your script and xml files in your mod project to be converted to utf-8 now?",
+      "rect": [
+        774,
+        1821,
+        591,
+        38
+      ],
+      "isPassword": false,
+      "type": "ControlType.Text",
+      "nativeHandle": 0
+    },
+    {
+      "id": "CommandButton_6",
+      "name": "Yes",
+      "rect": [
+        1080,
+        1889,
+        90,
+        29
+      ],
+      "isPassword": false,
+      "type": "ControlType.Pane",
+      "nativeHandle": 203242
+    },
+    {
+      "id": "CommandButton_7",
+      "name": "No",
+      "rect": [
+        1178,
+        1889,
+        90,
+        29
+      ],
+      "isPassword": false,
+      "type": "ControlType.Pane",
+      "nativeHandle": 203246
+    },
+    {
+      "id": "CommandButton_2",
+      "name": "Cancel",
+      "rect": [
+        1275,
+        1889,
+        90,
+        29
+      ],
+      "isPassword": false,
+      "type": "ControlType.Pane",
+      "nativeHandle": 203166
+    }
+  ],
+  "workerPid": 16848,
+  "clientElapsedMs": 456.8679160438478
+}

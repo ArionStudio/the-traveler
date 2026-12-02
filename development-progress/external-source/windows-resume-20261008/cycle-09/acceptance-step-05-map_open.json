@@ -1,0 +1,43 @@
+{
+  "index": 5,
+  "name": "map_open",
+  "state": "visual_pending",
+  "identity": {
+    "pid": 14788,
+    "startedUtc": "2026-10-08T01:48:43.0091502Z",
+    "hwnd": 727522
+  },
+  "proofId": "1813b78432ec42af99cc883017ebcca0",
+  "inputIds": [
+    "3f93e3e512ff4da5a9ca86954a842cee"
+  ],
+  "native": {
+    "nativeMapInitialized": true,
+    "mapRenderedVerified": false
+  },
+  "capture": {
+    "file": "/mnt/data/user/agent-state/the-traveler/windows-resume-20261008/cycle-09/faeaaa3a433c49e4a23e000155ae11d6.png",
+    "captureMode": "visible-screen-region",
+    "targetPixelsVerified": false,
+    "visualStateVerified": false,
+    "visualPending": true
+  },
+  "captureSHA256": "ce7bbd33a5f3f3340cb26ad7fedc609c0c72c1a30e2ea289646b6533fd14754c",
+  "expectedVisualState": "map",
+  "finishedUtc": "2026-10-08T02:11:56.556699Z",
+  "smokeVerified": false,
+  "captureHistory": [
+    {
+      "capture": {
+        "file": "/mnt/data/user/agent-state/the-traveler/windows-resume-20261008/cycle-09/9a2c60eb88494a6e87c4da0237602b79.png",
+        "captureMode": "visible-screen-region",
+        "targetPixelsVerified": false,
+        "visualStateVerified": false,
+        "visualPending": true
+      },
+      "captureSHA256": "77e6d41343b46458cd0f2cc6d2cb9805e73b774b04025656fc10c5c25c481549",
+      "capturedAtUtc": "2026-10-08T02:11:56.556699Z"
+    }
+  ],
+  "recapturedAtUtc": "2026-10-08T02:12:33.063539Z"
+}

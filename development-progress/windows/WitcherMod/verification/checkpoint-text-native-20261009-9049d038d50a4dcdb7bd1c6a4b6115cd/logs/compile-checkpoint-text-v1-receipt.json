@@ -1,0 +1,10 @@
+{
+    "Name":  "compile-checkpoint-text-v1",
+    "Executable":  "C:\\WitcherMod\\verification\\g0-isolated\\toolkit\\bin\\x64_RedKit\\wcc_lite.exe",
+    "GameLaunchRequested":  false,
+    "ProcessId":  26952,
+    "StartedUtc":  "2026-10-09T05:27:54.9321926Z",
+    "Status":  "exited",
+    "ExitCode":  0,
+    "Arguments":  "compilescripts C:/WitcherMod/verification/g0-isolated/depot/scripts -patch=C:/WitcherMod/verification/checkpoint-text-native-20261009-9049d038d50a4dcdb7bd1c6a4b6115cd/source -out=C:/WitcherMod/verification/checkpoint-text-native-20261009-9049d038d50a4dcdb7bd1c6a4b6115cd/outputs/v1/ -agreetoterms -noninteractivecrash -uncookDir C:/WitcherMod/verification/g0-isolated/depot/ -workspaceDir C:/WitcherMod/verification/checkpoint-text-native-20261009-9049d038d50a4dcdb7bd1c6a4b6115cd/workspace/"
+}

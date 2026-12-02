@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "scope": "Independent Linux-only read-only checkpoint exporter source and offline parser",
+  "decision": "approved_bounded_source_scope",
+  "sourcePins": {
+    "/home/user/projects/private/the-traveler/mod-development/native-ui-probe/candidates/checkpoint-snapshot-export-v1/traveler_checkpoint_snapshot.ws": "79b4429850bf474c7ba2c6b5e02aed24b3a95e7231899454142cb5bbced1fa9b",
+    "/home/user/projects/private/the-traveler/mod-development/native-ui-probe/candidates/checkpoint-snapshot-export-v1/compare-snapshots.py": "f053ecb5439c705e6e65de082eca10e9ae23d69405854055bfd21325b7d387b1",
+    "/home/user/projects/private/the-traveler/mod-development/native-ui-probe/test-checkpoint-snapshot-export.py": "50c70d16640ddf8087165d8e09b3ad8ed82c657634338f72878b78b451bae081",
+    "/home/user/projects/private/the-traveler/mod-development/native-ui-probe/test-checkpoint-snapshot-compare.py": "2a69f87b96f844d811d4b7804f9f256fae9737bfcd4c1e9d650a543794519561"
+  },
+  "actualNativeSourceCasesPassed": 14,
+  "mutationControlsRejected": 5,
+  "actualNativeGetterChunkToUTF16ParserPipelinePassed": true,
+  "offlineParserComparisonCasesPassed": 16,
+  "checks": [
+    "Busy/monotonic request reserved before native getters; nested/newer request cannot finish old export",
+    "Final native context observations precede pure checkpoint/deferral/loaded identity/session protection fences",
+    "Every whole field emitted through existing reversible storage codec with bounded fields/units",
+    "No planner/config/save/load/pause/lock mutation beyond own transient read nonce/latch",
+    "Strict canonical typed content, duplicate/late/missing chunks and duplicate terminal keys rejected",
+    "Saved ordered pairs/preferences/notes/deferrals/history/loaded IDs compared exactly; transient load nonce separated"
+  ],
+  "WindowsOperationsPerformed": false,
+  "nativeCompiledVerifiedByThisReview": false,
+  "nativeLogTransportVerified": false,
+  "nativeSerializationVerified": false,
+  "freshRegistryMatchVerified": false,
+  "diskDurabilityVerified": false
+}

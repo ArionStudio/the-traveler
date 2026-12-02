@@ -1,0 +1,449 @@
+{
+  "kind": "native-local-route-map-display-package-v5",
+  "atUtc": "2026-10-07T16:09:01.203757+00:00",
+  "scope": "Explicit bounded local-route diagnostic drawn on an already-open native map; preserves working Planner v23.",
+  "sources": [
+    "mod-development/verification/probes/traveler_map_route_bridge.ws",
+    "mod-development/verification/probes/traveler_map_route_library.ws",
+    "mod-development/native-ui-probe/source/PlannerRouteRequestProbe.as.inc",
+    "mod-development/native-ui-probe/source/PlannerRouteDisplayProbe.as.inc"
+  ],
+  "offlineChecks": {
+    "solverParityAndBudget": 37,
+    "bridge": 20,
+    "requestDriver": 31,
+    "display": 18,
+    "totalNewChecks": 106,
+    "preservedLiveJournalAdapter": 20,
+    "nativeBridgeDeclarationsMatched": 14,
+    "plannerMethodBodiesUnchanged": 35,
+    "sourceFrameHeaderUnchanged": true,
+    "onlySourceChangedTag": {
+      "tag": 82,
+      "index": 850
+    },
+    "cookedBytecodeMatchesModifiedSource": true,
+    "claimLimit": "Mocks execute actual owned source through restricted translators. They do not run REDkit VM, transport or rendering.",
+    "deliberateInitializationRegressionDetected": true
+  },
+  "officialScriptCompile": {
+    "Name": "compile-traveler-map-route-v4",
+    "ProcessId": 15992,
+    "Executable": "C:\\WitcherMod\\verification\\g0-isolated\\toolkit\\bin\\x64_RedKit\\wcc_lite.exe",
+    "Arguments": "compilescripts C:\\WitcherMod\\verification\\g0-isolated\\depot\\scripts -patch=C:\\WitcherMod\\verification\\native-map-slice-v1\\source\\traveler-map-route-v4 -out=C:\\WitcherMod\\verification\\native-map-slice-v1\\outputs\\traveler-map-route-v4\\ -agreetoterms -noninteractivecrash -uncookDir C:\\WitcherMod\\verification\\g0-isolated\\depot\\ -workspaceDir C:\\WitcherMod\\verification\\native-map-slice-v1\\workspace\\",
+    "StartedUtc": "2026-10-07T15:37:57.4706721Z",
+    "EndedUtc": "2026-10-07T15:38:16.4799684Z",
+    "Status": "exited",
+    "ExitCode": 0,
+    "GameLaunchRequested": false
+  },
+  "officialUIImport": {
+    "Name": "import-traveler-map-route-ui-v6",
+    "ProcessId": 18740,
+    "Executable": "C:\\WitcherMod\\verification\\g0-isolated\\toolkit\\bin\\x64_RedKit\\wcc_lite.exe",
+    "Arguments": "import -depot=local -file=C:/WitcherMod/verification/native-map-slice-v1/source/panel_worldmap-map-route-v6.swf -out=C:/WitcherMod/verification/native-map-slice-v1/outputs/panel_worldmap-map-route-v6.redswf -agreetoterms -noninteractivecrash -uncookDir C:/WitcherMod/verification/g0-isolated/depot/ -workspaceDir C:/WitcherMod/verification/native-map-slice-v1/workspace/",
+    "StartedUtc": "2026-10-07T16:07:24.4721556Z",
+    "EndedUtc": "2026-10-07T16:07:36.5543134Z",
+    "Status": "exited",
+    "ExitCode": 0,
+    "GameLaunchRequested": false
+  },
+  "uiCompile": {
+    "exitCode": 0,
+    "command": [
+      "java",
+      "-jar",
+      "/tmp/witcher-audit/ffdec/ffdec-cli.jar",
+      "-onerror",
+      "abort",
+      "-importScript",
+      "/tmp/witcher-audit/planner-details-v10/backup/panel_worldmap.swf",
+      "/mnt/data/user/agent-state/the-traveler/native-route-proof-20261007/map-route-ui-v6/panel_worldmap.swf",
+      "/mnt/data/user/agent-state/the-traveler/native-route-proof-20261007/map-route-ui-v6/scripts"
+    ],
+    "sha256": "b6009574fab29f0c169fc50d0e037db23c2d8aafe28310b6708ab703c73f18d9",
+    "bytes": 5153123
+  },
+  "binaryAssets": {
+    "frameHeaderUnchanged": true,
+    "tagCount": 854,
+    "changedTags": [
+      {
+        "index": 850,
+        "tag": 82
+      }
+    ],
+    "nonCodeAssetsUnchanged": true,
+    "cookedDoABCMatchesModifiedSource": true,
+    "sha256": {
+      "original": "3bf4c44f8cebfe2f704cad1d441e3c34163d85ce9066e399299bb695b2f7117b",
+      "modified": "b6009574fab29f0c169fc50d0e037db23c2d8aafe28310b6708ab703c73f18d9",
+      "cookedGfx": "dc7d044fe45fa36a73da159556057fd967995cf06ab0a5bb767f2e6a1d1849ea"
+    },
+    "nativeRenderingVerified": false,
+    "claimLimit": "Binary asset and bytecode preservation only. Runtime layout/input remain untested."
+  },
+  "installation": {
+    "Status": "installed",
+    "AtUtc": "2026-10-07T16:08:19.1965119Z",
+    "FilesReplaced": 3,
+    "FilesAdded": 0,
+    "Rows": [
+      {
+        "relative": "source/ui/MapMenu.as",
+        "local": "/mnt/data/user/agent-state/the-traveler/native-route-proof-20261007/map-route-ui-v6/MapMenu.as",
+        "source": "C:/WitcherMod/verification/native-map-slice-v1/source/traveler-map-route-package-v5/MapMenu.as",
+        "old": "9aded0d46f977ad11bedc3194eb6bfaa19f81f888a4b9de9c188a448a8607420",
+        "new": "f89f456652af7f1f7c5664326c7f18de2dd482e6352cbbd1c779cc13c9703050"
+      },
+      {
+        "relative": "source/ui/panel_worldmap.swf",
+        "local": "/mnt/data/user/agent-state/the-traveler/native-route-proof-20261007/map-route-ui-v6/panel_worldmap.swf",
+        "source": "C:/WitcherMod/verification/native-map-slice-v1/source/traveler-map-route-package-v5/panel_worldmap.swf",
+        "old": "3bf4c44f8cebfe2f704cad1d441e3c34163d85ce9066e399299bb695b2f7117b",
+        "new": "b6009574fab29f0c169fc50d0e037db23c2d8aafe28310b6708ab703c73f18d9"
+      },
+      {
+        "relative": "workspace/gameplay/gui_new/swf/worldmap/panel_worldmap.redswf",
+        "local": "/mnt/data/user/agent-state/the-traveler/native-route-proof-20261007/map-route-ui-v6/panel_worldmap.redswf",
+        "source": "C:/WitcherMod/verification/native-map-slice-v1/source/traveler-map-route-package-v5/panel_worldmap.redswf",
+        "old": "c4a218548513ba00c00d55c3e6599eed50b8673cb879eaaf11f12af07364e3f3",
+        "new": "001231609222a6451ace6a381f25a4adc29b6fb27416de902cea83686c44b1fd"
+      }
+    ],
+    "ProtectedFilesCount": 10,
+    "ProtectedFilesUnchanged": true,
+    "EditorProcessAbsent": true,
+    "Backup": "C:/WitcherMod/verification/native-map-slice-v1/backups/map-route-package-v5-20261007T160818Z",
+    "GameLaunched": false,
+    "GUIControlled": false,
+    "NativeRenderingVerified": false,
+    "RemoteReadbacksVerified": 3
+  },
+  "newWSSourceManifest": [
+    {
+      "source": "/home/user/projects/private/the-traveler/mod-development/verification/probes/traveler_map_route_bridge.ws",
+      "sha256": "a6e95cbab9b452c3c7661716cafd4810ccc081177534fa578a3aa5be7572d9d8",
+      "stagedSHA256": "3d533257b23892f2f191452108472eab7dedf4f2d36a340738001397946265d6",
+      "remoteSource": "C:/WitcherMod/verification/native-map-slice-v1/source/traveler-map-route-v4/traveler_map_route_bridge.ws"
+    },
+    {
+      "source": "/home/user/projects/private/the-traveler/mod-development/verification/probes/traveler_map_route_library.ws",
+      "sha256": "c0fadb2e3c0f65c5242427f45f1328219804f6d7ccffa32819eb462b85dd9752",
+      "stagedSHA256": "b807c037dee8fc7b8385207619fc6236bf946bbe83834328a8fa4c0fa02d260d",
+      "remoteSource": "C:/WitcherMod/verification/native-map-slice-v1/source/traveler-map-route-v4/traveler_map_route_library.ws"
+    },
+    {
+      "source": "/home/user/projects/private/the-traveler/workspace/scripts/local/travelerprobes/traveler_authored_path.ws",
+      "sha256": "71e5c4820d22d70462ccb305af86b6da46fab6ea0da22878bd67c3b5b8529bab",
+      "stagedSHA256": "71e5c4820d22d70462ccb305af86b6da46fab6ea0da22878bd67c3b5b8529bab",
+      "remoteSource": "C:/WitcherMod/verification/native-map-slice-v1/source/traveler-map-route-v4/traveler_authored_path.ws"
+    },
+    {
+      "source": "/home/user/projects/private/the-traveler/workspace/scripts/local/travelerprobes/traveler_ground_surface.ws",
+      "sha256": "461ae8bc85be44543b0ee7e22e8e13c23487b46336c1ef1bb0a9c8dcdadf74ce",
+      "stagedSHA256": "461ae8bc85be44543b0ee7e22e8e13c23487b46336c1ef1bb0a9c8dcdadf74ce",
+      "remoteSource": "C:/WitcherMod/verification/native-map-slice-v1/source/traveler-map-route-v4/traveler_ground_surface.ws"
+    },
+    {
+      "source": "/home/user/projects/private/the-traveler/workspace/scripts/local/travelerprobes/traveler_local_route.ws",
+      "sha256": "eed6a02f90f4007981dc85043e663ddf607059040cfafb1e8ff3761142c4f2f6",
+      "stagedSHA256": "eed6a02f90f4007981dc85043e663ddf607059040cfafb1e8ff3761142c4f2f6",
+      "remoteSource": "C:/WitcherMod/verification/native-map-slice-v1/source/traveler-map-route-v4/traveler_local_route.ws"
+    },
+    {
+      "source": "/home/user/projects/private/the-traveler/workspace/scripts/local/witcherplanner/planner_map_focus.ws",
+      "sha256": "6c7760dbbec1647e45574fb066ce8ee4884a7420f603fd119ce528f4c00914ab",
+      "stagedSHA256": "6c7760dbbec1647e45574fb066ce8ee4884a7420f603fd119ce528f4c00914ab",
+      "remoteSource": "C:/WitcherMod/verification/native-map-slice-v1/source/traveler-map-route-v4/planner_map_focus.ws"
+    }
+  ],
+  "nativeMapTransportVerified": true,
+  "nativeRenderingVerified": true,
+  "fullGroundRoutingVerified": false,
+  "guiControlled": false,
+  "privateEvidence": [
+    "/mnt/data/user/agent-state/the-traveler/native-route-proof-20261007/map-route-v4",
+    "/mnt/data/user/agent-state/the-traveler/native-route-proof-20261007/map-route-ui-v6",
+    "/mnt/data/user/agent-state/the-traveler/native-route-proof-20261007/map-route-ui-v5/native-stage-trial-log.txt"
+  ],
+  "acceptanceGuide": "mod-development/native-ui-probe/ROUTE_REQUEST_ACCEPTANCE.txt",
+  "command": "traveler_probe_map_route(2,0)",
+  "requestContract": {
+    "tokenLifetime": "Originating GUI manager, unsaved and monotonic within that lifetime. No cross-process/recreated-manager uniqueness claim.",
+    "binding": "map.traveler.route.probe",
+    "acceptance": "Exact pending map/world/target/token before and after solve; exact image and generation in AS. Complete2..25finite XYZ only.",
+    "deadlineMilliseconds": 2000,
+    "publication": "Copied response queued and projected on a later frame. New request, area/settings changes, loading, close/unload cancel own work.",
+    "rendering": "Diagnostic-only noninteractive masked gold line above native map markers with endpoint dots at actual source positions. Native child relative order, input and pan/zoom unchanged. Production marker layering remains undecided pending visibility trial.",
+    "schemaMarkerIsProvenance": false,
+    "requestParameters": [
+      "token:int",
+      "worldPath:string",
+      "dx:int",
+      "dy:int",
+      "mapSize:number",
+      "textureSize:int",
+      "imagePath:string"
+    ],
+    "projectionSettings": "Fresh native shown-area dimensions and image key supplied per explicit request. No reliance on cached config/binding arrival order, no native map-state write.",
+    "rejectionReceipt": "OnTravelerRouteProbeRejected(token,reason), bounded known reason log and matching origin cleanup."
+  },
+  "limits": {
+    "localGridNodes": 25,
+    "spacingMeters": 2,
+    "maxPoints": 25,
+    "nativeCallCap": 130,
+    "localBudgetMilliseconds": 25,
+    "engineBudgetSeconds": 0.025
+  },
+  "limitations": [
+    "Native on-map console request, AS-to-WS solve and WS response publication are verified. AS consumption and native drawing require acceptance.",
+    "4m probe may need map zoom to distinguish endpoints. No camera zoom is forced.",
+    "Full-world routing, floor identity, doors and horse traversal remain unverified.",
+    "Synchronous native calls cannot be preempted.",
+    "Official tool logs retain existing bootstrap warnings/errors and sourceFile.Empty assertions; own patch reported successful load and saved blob."
+  ],
+  "next": "Prepare separate24node8×3corridor14m probe with same130calls/25ms budgets, unchanged short solver and UI. User has closed REDkit early.",
+  "firstNativeCommandTrial": {
+    "atUtc": "2026-10-07T15:32:22.932710+00:00",
+    "command": "traveler_probe_map_route(2,0)",
+    "status": "map_unavailable",
+    "userConfirmed": "Wpisałem komendę bez otwierania mapy",
+    "screenshot": "/home/user/.t3/userdata/attachments/f376a793-9ace-4eef-a4f9-d3bda59fff28-af5dceb8-9413-4f67-a088-6503b3dd6197.png",
+    "log": "/mnt/data/user/agent-state/the-traveler/native-route-proof-20261007/map-route-ui-v2/native-map-unavailable-log.txt",
+    "logSHA256": "7c73182fddbcfaa284dd25a830cd45f0995bf1cdebd0ff676e1122e636f0df88",
+    "logObservation": "MAP_ROUTE map_unavailable17:30:59, MapMenu registration17:31:14. Command ran before map registration.",
+    "conclusion": "Expected rejection outside an open map. Native map transport and drawing not tested."
+  },
+  "firstOnMapTrial": {
+    "atUtc": "2026-10-07T15:35:38.535120+00:00",
+    "screenshot": "/home/user/.t3/userdata/attachments/f376a793-9ace-4eef-a4f9-d3bda59fff28-497acda1-2a08-4c68-8206-76ede46b77bc.png",
+    "requestedTokens": [
+      1,
+      2
+    ],
+    "log": "/mnt/data/user/agent-state/the-traveler/native-route-proof-20261007/map-route-ui-v2/native-map-requested-log.txt",
+    "logSHA256": "7424be53dad049e3ea6e821d6a79a338790bd442f73a05d2d0665641b521806f",
+    "resultReceiptPresent": false,
+    "userObservedLine": false,
+    "userQuote": "nie widac nic na mapie btw",
+    "consoleOnMapVerified": true,
+    "conclusion": "Map lookup and public request lookup pass. Native solve/result/rendering not observed."
+  },
+  "initializationRepair": {
+    "nativeWSPath": "/tmp/witcher-audit/planner-real-data/mapMenu.ws",
+    "nativeWSSHA256": "5da801b6ddeee1b2f5825098fac5ca2ee6801d0da005e042da8bc6c57f48a678",
+    "deployedFaultyASPath": "/mnt/data/user/agent-state/the-traveler/native-route-proof-20261007/map-route-ui-v2/MapMenu.as",
+    "deployedFaultyASSHA256": "6df01c38aeeb8dbc02e5c08c4924542b46f57ed0d9d4eded64b27cce77c02e01",
+    "nativeConfigOrder": [
+      {
+        "file": "MapMenu.as",
+        "symbol": "configUI",
+        "sequence": "trdInit; CALL OnConfigUI; REGISTER map.current.area.id → setCurrentArea"
+      },
+      {
+        "file": "mapMenu.ws",
+        "symbol": "OnConfigUI",
+        "sequence": "Initialize → SwitchToHubMap → SetCurrentAreaId stored binding → UpdateMapSettings InvokeSelf"
+      },
+      {
+        "file": "MapMenu.as",
+        "symbol": "SetMapSettings",
+        "sequence": "stock SetMapSettings → trpConfigureMap"
+      },
+      {
+        "file": "MapMenu.as",
+        "symbol": "setCurrentArea",
+        "sequence": "trdCancel → trpInvalidateMap → stock setCurrentAreaId"
+      }
+    ],
+    "regressionReproduced": "Actual composed configUI seam with synchronous native settings call followed by cached binding callback leaves trpConfigured=false; original request then cannot dispatch solver.",
+    "repair": "Each explicit request supplies native GetMiniMapSize/GetMiniMapTextureSize/GetShownMapName and configures owned projection before recording generation.",
+    "nativeCausalStateInstrumentationVerified": false,
+    "sourceOrderAndMockReproductionVerified": true,
+    "deliberateRegressionDetected": true
+  },
+  "nativeRequestSolvePublicationVerified": true,
+  "explicitMapSettingsRequestVerified": true,
+  "firstNativeResultOKTrial": {
+    "atUtc": "2026-10-07T15:43:26.490782+00:00",
+    "screenshot": "/home/user/.t3/userdata/attachments/f376a793-9ace-4eef-a4f9-d3bda59fff28-8bf4cc8d-d87b-41f4-a1af-b406c2c36052.png",
+    "log": "/mnt/data/user/agent-state/the-traveler/native-route-proof-20261007/map-route-ui-v3/native-result-ok-log.txt",
+    "logSHA256": "ee9d669ffc3323cc202a53b30262c43df8b3cec422adf55edecfa765ee841b37",
+    "tokens": [
+      1,
+      2
+    ],
+    "status": "ok",
+    "pointCount": 3,
+    "nativeCalls": 114,
+    "engineSeconds": 0,
+    "localMilliseconds": 1,
+    "claimLimit": "WS request invoked from AS, solver succeeded and envelope published. AS result consumption and native visual output remain unverified."
+  },
+  "nativeASRequestToWSSolveVerified": true,
+  "nativeWSResponseEnvelopePublicationVerified": true,
+  "nativeASResponseConsumptionVerified": true,
+  "immediateConsoleCloseTrial": {
+    "userQuote": "nope i do not see it still idk what can be the issue",
+    "log": "/mnt/data/user/agent-state/the-traveler/native-route-proof-20261007/map-route-ui-v3/native-no-visible-route-log.txt",
+    "token": 3,
+    "nativeStatus": "ok",
+    "pointCount": 3,
+    "nativeCalls": 114,
+    "localMilliseconds": 2,
+    "visualOutputObserved": false,
+    "conclusion": "Immediate console close did not establish visible output. Time-limit hypothesis not confirmed; do not repeat it as cause."
+  },
+  "diagnostics": {
+    "nativeEnvelopeAudit": "No authored WS datatype/field mismatch found. Native nested object/array and numeric setters match working Planner and stock mapMenu. Native imported ownership implementation remains opaque.",
+    "nativeBoundarySources": [
+      "/tmp/witcher-audit/planner-real-data/mapMenu.ws",
+      "/tmp/witcher-audit/route-display-bridge-readonly/flashScriptImports.ws"
+    ],
+    "ASConsumesByCopy": true,
+    "nativeASReceiveVerified": false,
+    "traceLimitPerRequest": 16,
+    "receiptStages": [
+      "request_dispatched",
+      "receive_called",
+      "receive_ignored",
+      "received_matching",
+      "queued",
+      "frame_consumed",
+      "display_attached",
+      "draw_commands_issued",
+      "clear",
+      "rejected"
+    ],
+    "drawReceiptIsVisibilityProof": false,
+    "newGeometryInvented": false,
+    "projectionPlacementMaskBehaviorChanged": true,
+    "callbackEntryDiagnostic": "Logged before any payload getters, including pending state/native primitive type/Array check.",
+    "changedBehavior": "Owned root insertion only: final HubMap child instead of immediately below pins. No projection or mask changes.",
+    "attachmentReceipt": "count, root_index, pin_index, crosshair_index, placement=above-native-markers"
+  },
+  "nativeProjectionAudit": {
+    "privateNativeSource": "/tmp/witcher-audit/planner-details-v11/abc-review-v11/scripts/red/game/witcher3/menus/worldmap/HubMap.pcode",
+    "sha256": "02d428cd0fe005f7ae45ef963b64e55a0b1b8736929d33898e59bb10144fed33",
+    "ownedProjectionMatchesNative": true,
+    "nativeReferences": {
+      "WorldXToMapX": 8059,
+      "WorldYToMapY": 8103,
+      "GetScale": 6073,
+      "pinContainerTranslation": 6633
+    },
+    "details": "Native pins use x*(2*textureSize/mapSize), -y*(2*textureSize/mapSize), scaled by zoom; pin-container translation derives map-container x/y times zoom. Owned projection uses actual container localToGlobal then ownedRoot globalToLocal.",
+    "nativeRuntimeProjectionVerified": false,
+    "nativeHierarchyGuardVerified": false,
+    "nativeMaskBoundsVerified": false,
+    "nativeVisualOutputVerified": false
+  },
+  "candidateScope": "Above-marker diagnostic route overlay visibly renders endpoint dots. Current route remains bounded local proof; production marker ordering and longer routes are next.",
+  "nativeStageTrial": {
+    "log": "/mnt/data/user/agent-state/the-traveler/native-route-proof-20261007/map-route-ui-v5/native-stage-trial-log.txt",
+    "logSHA256": "b5b08ff2ec7dc0a7d8ef32829d6d3842a6699abb994f201baba9a8e10c2f154d",
+    "token": 1,
+    "stagesObserved": [
+      "request_dispatched",
+      "receive_called",
+      "received_matching",
+      "queued",
+      "frame_consumed",
+      "display_attached",
+      "draw_commands_issued"
+    ],
+    "projectedBounds": [
+      -8.767285346984863,
+      -4.393750190734863,
+      -0.5990234613418579,
+      -4.393750190734863
+    ],
+    "viewport": [
+      -960,
+      -430,
+      1920,
+      860
+    ],
+    "rootIndex": 1,
+    "pinIndex": 2,
+    "rootHubLineVisible": true,
+    "rootHubLineAlpha": 1,
+    "maskAssigned": true,
+    "claimLimit": "Native response consumption and graphics commands verified; visible pixels still unverified. Investigate native display order/clipping."
+  },
+  "occlusionTrial": {
+    "privateAudit": "/mnt/data/user/agent-state/the-traveler/native-route-proof-20261007/map-route-ui-v6/native-timeline-player-bounds-audit.json",
+    "auditSHA256": "8b329aa06ddb39df6bc79a746e649a85796efc69594a60a62d1cadd484297ca6",
+    "nativeTimeline": "HubMap symbol702 children zoomContainer,pins,preview,anchor,crosshair; no internal clipDepth masks. Previous root lay above background but below native markers.",
+    "nativePlayerIconBoundsAfterScale": [
+      -6.45,
+      6.375,
+      -8.325,
+      10.8
+    ],
+    "hypothesis": "Native player/crosshair can obscure the8.168px source route. Bounds overlap supports the trial but does not prove opaque pixel coverage.",
+    "changedVariable": "owned route root child insertion index",
+    "preserved": [
+      "route XYZ",
+      "projection",
+      "owned mask",
+      "native sibling relative order",
+      "WS solver and bridge",
+      "AS request driver",
+      "35 wp method bodies"
+    ],
+    "nativeTrialPending": false,
+    "productionPlacementDecisionPending": true,
+    "conclusion": "Endpoint geometry now visible with own root above native markers; occlusion hypothesis supported. Prior and current trials differ in player position, so exact opaque coverage of old route remains inferred."
+  },
+  "nativeVisibleRouteTrial": {
+    "atUtc": "2026-10-07T16:14:17.650347+00:00",
+    "userQuote": "I see sth rendered on map ... this is 2 points not that far from eachother",
+    "screenshot": "/home/user/.t3/userdata/attachments/f376a793-9ace-4eef-a4f9-d3bda59fff28-31107031-75c6-4f55-a06a-27a294e1766d.png",
+    "screenshotSHA256": "c74ec9a96cba774c461f15acd514af1558acfe123710c50bfd6de1df753d08ae",
+    "log": "/mnt/data/user/agent-state/the-traveler/native-route-proof-20261007/map-route-ui-v6/native-visible-route-log.txt",
+    "logSHA256": "e7bc4be46def04f4982d8356b90e6955e0a151b11f068fee321f220cac36a051",
+    "nativeResults": [
+      {
+        "token": 1,
+        "status": "ok",
+        "pointCount": 5,
+        "nativeCalls": 109,
+        "localMilliseconds": 1
+      },
+      {
+        "token": 2,
+        "status": "ok",
+        "pointCount": 3,
+        "nativeCalls": 130,
+        "localMilliseconds": 1
+      }
+    ],
+    "nativeAttachment": {
+      "rootIndex": 5,
+      "pinIndex": 1,
+      "crosshairIndex": 4,
+      "placement": "above-native-markers"
+    },
+    "nativeCloseCleanupLogged": true,
+    "visibleEndpointGeometryVerified": true,
+    "polylinePixelsSeparatelyVerified": false,
+    "panZoomAcceptancePending": true,
+    "claimLimit": "Screenshot confirms two owned gold endpoint dots on native map; local target horizontal displacement4m. Does not establish longer route, full ground identity, route2D alignment under pan/zoom or production marker ordering.5points alone does not prove native detour without original coordinate readback."
+  },
+  "nativeEndpointRenderingVerified": true,
+  "nativePanZoomTrial": {
+    "userQuote": "move not exactly becouse they are to close from eachoter but they visible on difrent scrol position",
+    "screenshots": [
+      "/home/user/.t3/userdata/attachments/f376a793-9ace-4eef-a4f9-d3bda59fff28-cf411744-5244-459f-b60c-10859dd0ef75.png",
+      "/home/user/.t3/userdata/attachments/f376a793-9ace-4eef-a4f9-d3bda59fff28-1f6bbe8c-af13-4726-a26b-2ca167e99464.png",
+      "/home/user/.t3/userdata/attachments/f376a793-9ace-4eef-a4f9-d3bda59fff28-91a1b1bc-2c4c-443c-a7d0-71d628aeb575.png",
+      "/home/user/.t3/userdata/attachments/f376a793-9ace-4eef-a4f9-d3bda59fff28-e311c57a-f771-4b10-9d98-4dcb13e25cff.png"
+    ],
+    "visibleAcrossZoomLevels": true,
+    "preciseMapAttachmentVerified": false,
+    "conclusion": "Owned endpoint dots visible across zoom levels;4m target is too small to establish precise alignment. Next14m original-node corridor proof will separate endpoints more clearly."
+  }
+}

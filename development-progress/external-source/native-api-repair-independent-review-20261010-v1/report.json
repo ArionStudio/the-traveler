@@ -1,0 +1,31 @@
+{
+  "verdict": "No supported unresolved blocker in scoped native API repair source review",
+  "sourcePins": {
+    "acquisitionV4": "951a064353fdafe0453f56e54f51c54680aa8a8017e7015232b6c6b68125bdbb",
+    "diagnosticV5": "c67df20a53bf8a48920a448f75ad67e4610cc0a2a6b2078175fcb14a02c53a24"
+  },
+  "cases": {
+    "acquisition": 20,
+    "acquisitionMutantsRejected": 8,
+    "diagnostic": 13,
+    "diagnosticMutantsRejected": 5,
+    "reservedDeclarationMutantsRejected": 8,
+    "invalidNameLiteralMutantsRejected": 3
+  },
+  "reviewedChanges": [
+    "Acquisition stores original native name values and CGUIDs in transient observed pair; no unsupported StringToName conversion",
+    "Pending resolution checks original GUIDs and reconstructs qualified IDs to reject renamed/replaced/forged identities",
+    "Existing active status, owner/world/journal/load/revision and bounded pending checks remain",
+    "Diagnostic searches at most256 activated quests,256 quest children,64 phase children per subject check, using exact reviewed native tag strings",
+    "Returned native name values are reused only for GetEntryByTag GUID roundtrips; no invalid quoted name literals",
+    "Exact subject/phase/objective identities, parent linkage, revealed statuses, count stability and final scope checks remain",
+    "Diagnostic remains explicit read-only opt-in with six fact reads and no route/history authority"
+  ],
+  "nativeAPIDeclarations": "Stock journal.ws declares GetUniqueScriptTag():name, GetLinkedParentGUID():CGUID, GetNumberOfActivatedOfType(name), GetActivatedOfType(name,out array<CJournalBase>)",
+  "limitations": [
+    "Source-body tests use explicit native API fixtures; they do not establish native script compilation or ABI",
+    "Native compiler acceptance, runtime latency and real-save behavior are pending",
+    "Static fact matches remain unvalidated production decision mappings"
+  ],
+  "WindowsOperationsPerformed": false
+}

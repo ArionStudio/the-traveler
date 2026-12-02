@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "files": [
+    {
+      "path": "workspace/scripts/local/planner_text_scope.ws",
+      "source": "/mnt/data/user/agent-state/the-traveler/checkpoint-text-editor-repeat-20261009-v1/native-compile/source/planner_text_scope.ws",
+      "sourceSHA256": "fb692bb6718b04958cfd07217b9d59b75edae141a314604e275c40872bad18dc",
+      "utf8BOM": true,
+      "expectNew": false,
+      "expectedBeforeSHA256": "0de1652c2346fed3993c12732fca3d2f959c9cb3d0ac8ac13616b6af22a3bf21"
+    },
+    {
+      "path": "workspace/gameplay/gui_new/swf/worldmap/panel_worldmap.redswf",
+      "source": "/mnt/data/user/agent-state/the-traveler/import-traveler-text-repeat-worldmap-20261009-9645fecbace442d383e477d14d9c6338/panel_worldmap.redswf",
+      "sourceSHA256": "199f69224b876e6b9361f821249b00b23883918ab3b605952205107f3460ed07",
+      "utf8BOM": false,
+      "expectNew": false,
+      "expectedBeforeSHA256": "1d7c13d3fd69bf02b0a48e6d48a40d63fc8c7da6cd33d5911294657a5d05cb6d"
+    },
+    {
+      "path": "workspace/gameplay/gui_new/swf/mainmenu/panel_ingamemenu.redswf",
+      "source": "/mnt/data/user/agent-state/the-traveler/import-traveler-text-repeat-ingamemenu-20261009-86bf564d58a543468010c1d5fa1ed97f/panel_ingamemenu.redswf",
+      "sourceSHA256": "c9b8b34e881a9e47ea5f2cdea18808e81653b280424fbed138c31ec358029448",
+      "utf8BOM": false,
+      "expectNew": false,
+      "expectedBeforeSHA256": "0766d8c8e0fe4fb4c007cf553d141d8f10c259ea3be749eeb6a72d751cdb6079"
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 1,
+  "scope": "private eight-overlay automation variant",
+  "sourcePins": {
+    "worker.ps1": "4d3271a759d08b9a3da904be8242d4a3c953827b3241851b35e59e22c14ff68b",
+    "isolated_relaunch.py": "403ca807d649c2f137d137fa0719bcba881d8c114cc505c0caf0fc2c5da2c32b",
+    "isolated_cold_prepare.py": "44220b771d7633cdd38eec20d0a6b4ac33175f65493432cfe1c2f264c755af23"
+  },
+  "candidatePins": {
+    "worker.ps1": "2be7da33ebeb022976215135017242adc2b0e70894b3113a2c83d1dbbd012a97",
+    "isolated_relaunch.py": "49784f6b5302e297bf3a36b2630964b5704864cd8f516d1253cc684ad9f6cede",
+    "isolated_cold_prepare.py": "44220b771d7633cdd38eec20d0a6b4ac33175f65493432cfe1c2f264c755af23"
+  },
+  "newPair": [
+    "bin/config/base/the_traveler_branch_plans.ini",
+    "bin/config/r4game/user_config_matrix/pc/the_traveler_branch_plans.xml"
+  ],
+  "exactAcceptedCounts": [
+    0,
+    2,
+    4,
+    6,
+    8
+  ],
+  "coldCoordinatorByteIdentical": true,
+  "nativePSExecuted": false,
+  "installed": false,
+  "WindowsOperationsPerformed": false,
+  "actualPythonCasesPassed": 9,
+  "subsetCombinationsChecked": 256,
+  "acceptedCounts": [
+    0,
+    2,
+    4,
+    6,
+    8
+  ],
+  "nativePSExecutionPending": true,
+  "nativeFixtureSHA256": "267c35599a33dd1d75cad246bb3e921c496c013b294c38545995b42561ba8c0f",
+  "sharedRunnerSourcesUnchanged": true,
+  "privateCompatibilityCasesPassed": 104,
+  "compatibilityGroups": {
+    "relaunch": 50,
+    "coldCoordinator": 39,
+    "libraryOverlays": 6,
+    "presetOverlays": 9
+  },
+  "compatibilityTestSourcePins": {
+    "scope": "private compatibility expectations only",
+    "sourceTestSHA256": {
+      "test_isolated_relaunch.py": "ee2953f11aae1ee7c986617790aad754375e8c7c9fae0f4bce30a75dbf5a60c9",
+      "test_isolated_cold_prepare.py": "aa54ef7e66878399d63fbe82e1bc0e9e2e0be56eceabcef768d1a72c4925fba7",
+      "test_library_runtime_overlays.py": "a8e88bf8d93542be8a2aed358c986ab6849d959ec7bfea0332d4baff834bda4f",
+      "test_preset_runtime_overlays.py": "39ae469f3824c9b65ee2f4a8df2ebd2288e502afa939f677d37047a37f0f275a"
+    },
+    "candidateTestSHA256": {
+      "test_isolated_relaunch.py": "ee2953f11aae1ee7c986617790aad754375e8c7c9fae0f4bce30a75dbf5a60c9",
+      "test_isolated_cold_prepare.py": "a02c0a511db7cb9c620c55770cd265ceb655013e7e3b1c2d3a788ac465a7d79f",
+      "test_library_runtime_overlays.py": "e33f862e47a7b7627dee0b5de46f515c3afa2bb5aad54301263722a40e0e6ea6",
+      "test_preset_runtime_overlays.py": "387a4d3bdb922c77a4083440f2ddfed7fa77865beac26b65c0fd77637605b322"
+    },
+    "sharedTestsEdited": false
+  },
+  "independentReviewPending": true
+}

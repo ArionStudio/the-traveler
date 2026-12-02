@@ -1,0 +1,7 @@
+[
+  "java",
+  "-cp",
+  "/tmp/witcher-audit/ffdec/ffdec-cli.jar:/tmp/witcher-audit/run-branch-library-v2/ui-v2/gate",
+  "VerifyAllMenu",
+  "/tmp/witcher-audit/branch-working-plans-v3/panel_ingamemenu.candidate.swf"
+]

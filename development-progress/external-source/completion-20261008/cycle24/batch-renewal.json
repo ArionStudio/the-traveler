@@ -1,0 +1,14 @@
+{
+  "id": "4050336ca1ac4bb4979b12b8242e36aa",
+  "atUtc": "2026-10-08T10:30:23.914916+00:00",
+  "kind": "new-operational-batch",
+  "authorization": "Latest user: Yes, Windows is free for testing; continue all agreed work. No user-imposed cutoff in this renewed authorization.",
+  "previousCutoffWasAgentSelected": true,
+  "previousNotAfterUtc": "2026-10-08T10:30:00Z",
+  "notAfterUtc": "2026-10-08T14:30:00Z",
+  "sameOwnedProcess": {
+    "pid": 8808,
+    "startedUtc": "2026-10-08T10:14:01.6312622Z"
+  },
+  "reason": "Finish current protected session and separately verified isolated-runtime testing."
+}

@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "identity": {
+    "pid": 9716,
+    "startedUtc": "2026-10-10T13:12:55.7327540Z",
+    "hwnd": 263958
+  },
+  "windowRect": [
+    20,
+    40,
+    1620,
+    1040
+  ],
+  "capture": {
+    "file": "/mnt/data/user/agent-state/the-traveler/windows-resume-20261010/cold66-intel-dda120d6187a44049089c4e3dc9c2815/lifecycle/349bce64fb45459084db587504cebc51.png",
+    "captureMode": "visible-screen-region",
+    "targetPixelsVerified": false,
+    "visualStateVerified": false,
+    "visualPending": true
+  },
+  "captureSHA256": "bab18949ac0f154fb6dc78ae0ac94696959bc9cd2401a9a3be436aa8ef76c2fd",
+  "capturedAtUtc": "2026-10-10T16:13:34.208869Z",
+  "visualVerified": false,
+  "smokeVerified": false
+}

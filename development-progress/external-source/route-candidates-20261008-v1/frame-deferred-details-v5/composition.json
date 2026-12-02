@@ -1,0 +1,25 @@
+{
+  "kind": "private-explicit-route-policy-candidate",
+  "baseline": "/tmp/witcher-audit/planner-manual-input-parity-v3/source/ui/MapMenu.as",
+  "baselineSHA256": "541de015f7b2bb2d8e7f78598ced84b901c96795ebb59c34443d2d3bdc399ed6",
+  "output": "/tmp/traveler-route-policy-map-v5-details/source/ui/MapMenu.as",
+  "outputSHA256": "8b96c1c8fbd220baabfd2e49a04dac444438dc7c03332e66aa5ae1688fa6f2ff",
+  "sourceCompileOrder": [
+    "TravelerJournalBrowser.as",
+    "TravelerManualSelection.as",
+    "TravelerRouteEligibility.as",
+    "TravelerRouteCandidateAdapter.as"
+  ],
+  "changedMethods": [
+    "SetMapSettings",
+    "setCurrentArea",
+    "wjClose",
+    "wjInit",
+    "wmBind",
+    "wmClose"
+  ],
+  "allWpMethodsUnchanged": true,
+  "existingRouteMethodsUnchanged": true,
+  "nativeRuntimeVerified": false,
+  "liveFilesChanged": false
+}

@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "purpose": "Isolated native67 post-Save catalogue identity fix and two UI fixes, official imported assets",
+  "files": [
+    {
+      "path": "workspace/gameplay/gui_new/swf/worldmap/panel_worldmap.redswf",
+      "source": "/mnt/data/user/agent-state/the-traveler/windows-resume-20261010/import66-intel-map-two-fixes/worldmap/panel_worldmap.redswf",
+      "sourceSHA256": "62aca9b9531b5868d1c7b54b167a4a9fa1170acb400bfb39f5538a5e7d24ee66",
+      "expectedBeforeSHA256": "1122c1a55b90a6d1a9449f952faa0cdfb5b4f613044c0b1bbd09cc6c94c6a8cb",
+      "expectNew": false,
+      "utf8BOM": false
+    },
+    {
+      "path": "workspace/gameplay/gui_new/swf/mainmenu/panel_ingamemenu.redswf",
+      "source": "/mnt/data/user/agent-state/the-traveler/windows-resume-20261010/import66-intel/ingamemenu/panel_ingamemenu.redswf",
+      "sourceSHA256": "5687c15486d7c215ae57612811216126ca9e524cecabca36c98b3ef85321b9cf",
+      "expectedBeforeSHA256": "a5e2e5bef37b1a25a679f42ffc0b894588a048f94a193129fd6f236403034ec6",
+      "expectNew": false,
+      "utf8BOM": false
+    },
+    {
+      "path": "workspace/scripts/local/travelerprobes/traveler_isolated_persistence.ws",
+      "source": "/mnt/data/user/agent-state/the-traveler/windows-resume-20261010/native67-v2/source/traveler_isolated_persistence.ws",
+      "sourceSHA256": "fa280eaea8191588d11c1b031206dd1c5fa99b51e6a5669e5330f803e0d83eeb",
+      "expectedBeforeSHA256": "f08cec987a62692d1e306aa3388d07fda1f4f21e55286ed8d59f2170da12b2e8",
+      "expectNew": false,
+      "utf8BOM": true
+    }
+  ]
+}

@@ -1,0 +1,87 @@
+{
+  "recordedAtUtc": "2026-10-08T03:50:37.126246+00:00",
+  "kind": "isolated-native-manual-selection-bridge-v3",
+  "officialCompilerExitCode": 0,
+  "sourceCount": 6,
+  "sourceHashes": {
+    "mod-development/native-ui-probe/source/planner_journal_catalogue.ws": "23efaa3237430a9e49809d234cdd6ef306085e3185921866eb249a2d34706dcd",
+    "mod-development/native-ui-probe/source/planner_journal_browser_owner.ws": "5b4511dbf87db507121fca8a2ecadd59249f48907f48f4e6ac3e6fd8f6bbf9e8",
+    "mod-development/native-ui-probe/source/planner_objective_details.ws": "859e1601a0dae1662bcba626c5934c5a1522aca438fb8b8f20c3df771417b566",
+    "mod-development/native-ui-probe/source/planner_manual_selection.ws": "fe9dafe0b84e60293ff4e90520b3b93f04bfacd2c3b5dba56203d933eeb5fc87",
+    "mod-development/native-ui-probe/source/planner_manual_selection_bridge.ws": "66d436404771cdfa1853270d8d50901f7a59d8c24af92ab30ed6a4f33fcc4021",
+    "mod-development/verification/probes/traveler_manual_selection_probe.ws": "7e29317ca65f3a8bd7bd34a46730143b6b4872c0287ee2c05beba4ba3e1efc7a"
+  },
+  "blob": {
+    "path": "/mnt/data/user/agent-state/the-traveler/manual-selection-bridge-20261008-v1/blob.rsblob",
+    "sha256": "19deaafc458316f314f6d9ee16f9e4229bc0b76c2d85489b41e9bf6a982c43bc",
+    "bytes": 53043
+  },
+  "baseCodeNodes": 1366489,
+  "patchCodeNodes": 13786,
+  "patchCompileErrorCount": 0,
+  "missingScriptSourceAssertCount": 70,
+  "otherBootstrapErrorCount": 26,
+  "errorChannels": {
+    "Core": 15,
+    "Engine": 2,
+    "Assertion": 4,
+    "RedIO": 1,
+    "Wwise_Global": 3,
+    "SoundFileLoader": 1,
+    "Assert": 70
+  },
+  "gameLaunchRequested": false,
+  "runtimeVerified": false,
+  "earlierFailures": [
+    {
+      "version": 1,
+      "exitCode": 1,
+      "reason": "Optional argument default = string rejected; corrected to native optional bridgeContext:string declaration.",
+      "receipt": {
+        "path": "/mnt/data/user/agent-state/the-traveler/manual-selection-bridge-20261008-v1/compile-manual-selection-bridge-v1-receipt.json",
+        "sha256": "6517c6f9e51c426264409d2c7c2d3d82035b6b5643dda9fbfae2756f7eb17b5a",
+        "bytes": 748
+      }
+    },
+    {
+      "version": 2,
+      "exitCode": 1,
+      "reason": "Handle != NULL type comparison rejected; replaced only with early !GUI handle guard.",
+      "receipt": {
+        "path": "/mnt/data/user/agent-state/the-traveler/manual-selection-bridge-20261008-v1/compile-manual-selection-bridge-v2-receipt.json",
+        "sha256": "570ee6b1d4c8d4d4f0dfaf67eb9e0dd3f482d1f8f223a7e7de46e1f800f7df9a",
+        "bytes": 748
+      }
+    }
+  ],
+  "tests": {
+    "bridgeActualSource": 33,
+    "bridgeMutations": 8,
+    "originalActualSource": 46,
+    "originalMutations": 13,
+    "independentExitCode": 0
+  },
+  "proof": [
+    {
+      "path": "/mnt/data/user/agent-state/the-traveler/manual-selection-bridge-20261008-v1/compile-manual-selection-bridge-v3-receipt.json",
+      "sha256": "3cb4a2d9adc85173bff56863226ec862170d5b5679bc79fde4d9974dc3fdbc5c",
+      "bytes": 747
+    },
+    {
+      "path": "/mnt/data/user/agent-state/the-traveler/manual-selection-bridge-20261008-v1/compile-manual-selection-bridge-v3-stdout.txt",
+      "sha256": "bba1ca5cd3687fb48e00545b8d3b625ccece924130076da99c24b18e159d6625",
+      "bytes": 73538
+    },
+    {
+      "path": "/mnt/data/user/agent-state/the-traveler/manual-selection-bridge-20261008-v1/compile-manual-selection-bridge-v3-stderr.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "/mnt/data/user/agent-state/the-traveler/manual-selection-bridge-20261008-v1/compile-source-hashes.json",
+      "sha256": "57003817277c302df0a27db0fc7a651712244a14e3b7604f0f782d0706497361",
+      "bytes": 860
+    }
+  ],
+  "caveat": "Official compiler emitted blob but bootstrap/settings/database errors and missing-source assertions remain; not an error-free native run or Flash/native-default runtime proof."
+}

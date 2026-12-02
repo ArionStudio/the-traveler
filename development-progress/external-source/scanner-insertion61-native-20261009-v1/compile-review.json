@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "receipt": {
+    "Name": "compile-native-storage-scanner-insertion61",
+    "Executable": "C:\\WitcherMod\\verification\\g0-isolated\\toolkit\\bin\\x64_RedKit\\wcc_lite.exe",
+    "GameLaunchRequested": false,
+    "ProcessId": 17472,
+    "StartedUtc": "2026-10-09T17:58:13.9784113Z",
+    "Status": "exited",
+    "ExitCode": 0,
+    "Arguments": "compilescripts C:/WitcherMod/verification/g0-isolated/depot/scripts -patch=C:/WitcherMod/verification/native-storage-scanner-insertion61-20261009-d2d76a1b603648b6b9a69453cabfc7d9/source -out=C:/WitcherMod/verification/native-storage-scanner-insertion61-20261009-d2d76a1b603648b6b9a69453cabfc7d9/outputs/v1/ -agreetoterms -noninteractivecrash -uncookDir C:/WitcherMod/verification/g0-isolated/depot/ -workspaceDir C:/WitcherMod/verification/native-storage-scanner-insertion61-20261009-d2d76a1b603648b6b9a69453cabfc7d9/workspace/"
+  },
+  "compilerErrorLines": [],
+  "errorCategories": {
+    "Core": 16,
+    "Engine": 2,
+    "Assertion": 4,
+    "RedIO": 1,
+    "Wwise_Global": 3,
+    "SoundFileLoader": 1,
+    "Net": 1,
+    "Assert": 529
+  },
+  "warningTaggedLines": 362,
+  "sourceCount": 61,
+  "sourceManifestSHA256": "1324c7a8c22376b4564cfa0b8480389dbe875d23a12a84439bc8c3b08a77f191",
+  "blobSHA256": "38c3fba1515d13dccb2e2f48b063e2ab3cfd044859d92a74e301233048b291c5",
+  "nativeRuntimeVerified": false
+}

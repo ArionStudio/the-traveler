@@ -1,0 +1,562 @@
+{
+  "format": "witcher-achievement-feasibility-v1",
+  "atUtc": "2026-10-06T12:11:29.251127+00:00",
+  "gameFileVersion": "5.0.0.1044392(Build Machine)",
+  "sourceEvidence": [
+    {
+      "file": "scripts/engine/game.ws",
+      "sha256": "bd08072a0d58b33cde9ee67d32193491989a4a4becaaa3988868e69262137af4",
+      "lines": [
+        221
+      ],
+      "symbol": "GetUnlockedAchievements("
+    },
+    {
+      "file": "scripts/engine/game.ws",
+      "sha256": "bd08072a0d58b33cde9ee67d32193491989a4a4becaaa3988868e69262137af4",
+      "lines": [
+        223
+      ],
+      "symbol": "GetAllAchievements("
+    },
+    {
+      "file": "scripts/engine/game.ws",
+      "sha256": "bd08072a0d58b33cde9ee67d32193491989a4a4becaaa3988868e69262137af4",
+      "lines": [
+        225
+      ],
+      "symbol": "IsAchievementUnlocked("
+    },
+    {
+      "file": "scripts/game/commonGame.ws",
+      "sha256": "38e17aa1dcba7a7c86cba504e19bbcac3014fcff425db1f2be78242c5350cffa",
+      "lines": [
+        310
+      ],
+      "symbol": "GetAchievementsDisabled("
+    },
+    {
+      "file": "scripts/game/gamerProfile.ws",
+      "sha256": "3d08076eec974bf564696f2179bd79c65604c7bb81dccdb241171cb0ad47f50b",
+      "lines": [
+        194
+      ],
+      "symbol": "public function GetStatValue("
+    },
+    {
+      "file": "scripts/game/gamerProfile.ws",
+      "sha256": "3d08076eec974bf564696f2179bd79c65604c7bb81dccdb241171cb0ad47f50b",
+      "lines": [
+        253
+      ],
+      "symbol": "FactsQuerySum(statName)"
+    },
+    {
+      "file": "scripts/game/gui/main_menu/ingamemenu/igmUtilities.ws",
+      "sha256": "1e61ddcf0d7c55828b104294afc15e976dbfabe9b738c6f159a552c47097b059",
+      "lines": [
+        64,
+        89,
+        125
+      ],
+      "symbol": "SetMemberFlashBool(\"trophiesDisabled\""
+    },
+    {
+      "file": "r4data/scripts/game/types.ws",
+      "sha256": "8a387448d700912379bdf30beaa1dbf5e56372773ed9b1943ba1123e88bb9ba7",
+      "origin": "Installed REDkit read-only SSH"
+    },
+    {
+      "file": "r4data/dlc/ep1/data/gameplay/abilities/achievements_ep1.xml",
+      "sha256": "4f13ac4b0b8d43763dc573318ab55dbec38221962a2e6e0249a2c1acf9b6dedd",
+      "origin": "Installed REDkit read-only SSH"
+    },
+    {
+      "file": "r4data/dlc/ep1/data/gameplay/abilities_plus/achievements_ep1.xml",
+      "sha256": "4f13ac4b0b8d43763dc573318ab55dbec38221962a2e6e0249a2c1acf9b6dedd",
+      "origin": "Installed REDkit read-only SSH"
+    },
+    {
+      "file": "r4data/dlc/ep1/data/game/achievements_ep1.xml",
+      "sha256": "0a7dcd4c2df43f797e7de0180dc4283a30bc288a5d72947aa5b8c89eabb5f9dc",
+      "origin": "Installed REDkit read-only SSH"
+    },
+    {
+      "file": "r4data/dlc/bob/data/game/achievements.xml",
+      "sha256": "4ae22df8c78e50569cfa8404d969a9bc19c268644f58c7c8d5a45d4981bd53bd",
+      "origin": "Installed REDkit read-only SSH"
+    }
+  ],
+  "officialSources": [
+    {
+      "url": "https://support.cdprojektred.com/en/witcher-3/pc/gameplay/issue/3001/cross-platform-mod-support-how-to",
+      "observed": "CDPR documents achievement/trophy blocking for modded console saves. This is not a runtime test of our Steam mod."
+    },
+    {
+      "url": "https://partner.steamgames.com/doc/api/ISteamUserStats#GetAchievement",
+      "observed": "Steam defines unlock status for the current user; this is separate from progress in a particular save/branch. Native game wrappers should be tried first. Direct SDK calls from WitcherScript are not established."
+    }
+  ],
+  "findings": {
+    "nativeReadSurface": "Current copied sources declare achievement enumeration, unlock-state read and disabled-state read.",
+    "pcModCompatibility": "Installed save-menu code disables trophies for modded saves only outside Platform_PC and Platform_PC_GDK. Together with CDPR FAQ this supports PC compatibility, pending actual native runtime proof.",
+    "statCounters": "W3GamerProfile.GetStatValue reads supported statistics via FactsDB; unavailable counters may return -1. Thresholds are read from the native achievements custom definition. Complete per-achievement progress coverage is unproven.",
+    "statusScopes": "Platform/account unlock status and current-run/branch requirement completion must stay separate. Loading an older save does not imply the account achievement becomes locked again.",
+    "localization": "Official achievement names/descriptions/icons require mapping to native resources. Steam exposes localized metadata in its SDK, but WitcherScript access to those SDK metadata functions is not proved.",
+    "counterContinuity": "InitStat skips registration when the mapped fact sum equals -1. This strengthens the unknown-state requirement; the cause and repeat-run coverage require native tests.",
+    "repeatTarget": "Accepted optional repeated requirements for account-complete achievements. Do not call ResetStat/ClearAllAchievements/LockAchievement/UnlockAchievement; own evidence must track the current branch independently and retain unknown prior data."
+  },
+  "plannedIntegration": [
+    "Multiple selected run goals may include native achievements.",
+    "Map verified achievement-related tasks onto existing quest/location/action IDs; do not create duplicate route stops just for an achievement.",
+    "Show verified required choices/cutoffs and progress counters where available; unknown remains unknown.",
+    "Reuse map mission/progress views; no added combat preparation helper.",
+    "Observe native unlock state; normal game code remains responsible for platform unlocks. Planner completion is not platform confirmation."
+  ],
+  "notProven": [
+    "Native Steam read results and data-readiness/failure semantics",
+    "All achievement thresholds/conditions and missable routes",
+    "Full localization/icon metadata access",
+    "Current-branch reconstruction for already-unlocked account achievements",
+    "Natural unlock with our compiled mod enabled"
+  ],
+  "nativeRuntimeTested": false,
+  "gameOrSteamChanged": false,
+  "nativeModInstalled": false,
+  "counterAudit": {
+    "atUtc": "2026-10-06T12:17:14.059071+00:00",
+    "sourceSha256": "3d08076eec974bf564696f2179bd79c65604c7bb81dccdb241171cb0ad47f50b",
+    "explicitRegisteredPairs": 17,
+    "pairs": [
+      {
+        "statistic": "ES_CharmedNPCKills",
+        "achievement": "EA_EnemyOfMyFriend",
+        "line": 57,
+        "thresholdKnown": true,
+        "updateSemanticsVerified": false,
+        "currentRunRecoverabilityVerified": false,
+        "statisticFact": "statistic_charmed_kills",
+        "factMappingKnown": true,
+        "definitionName": "EnemyOfMyFriend",
+        "sourceRequiredValue": 20,
+        "thresholdSource": "r4data/gameplay/abilities/achievements.xml",
+        "effectiveRuntimeValueVerified": false
+      },
+      {
+        "statistic": "ES_AardFallKills",
+        "achievement": "EA_FusSthSth",
+        "line": 58,
+        "thresholdKnown": true,
+        "updateSemanticsVerified": false,
+        "currentRunRecoverabilityVerified": false,
+        "statisticFact": "statistic_aardfall_kills",
+        "factMappingKnown": true,
+        "definitionName": "FusSomethingSomething",
+        "sourceRequiredValue": 10,
+        "thresholdSource": "r4data/gameplay/abilities/achievements.xml",
+        "effectiveRuntimeValueVerified": false
+      },
+      {
+        "statistic": "ES_EnvironmentKills",
+        "achievement": "EA_EnvironmentUnfriendly",
+        "line": 59,
+        "thresholdKnown": true,
+        "updateSemanticsVerified": false,
+        "currentRunRecoverabilityVerified": false,
+        "statisticFact": "statistic_environment_kills",
+        "factMappingKnown": true,
+        "definitionName": "EnvironmentUnfriendly",
+        "sourceRequiredValue": 50,
+        "thresholdSource": "r4data/gameplay/abilities/achievements.xml",
+        "effectiveRuntimeValueVerified": false
+      },
+      {
+        "statistic": "ES_CounterattackChain",
+        "achievement": "EA_TrainedInKaerMorhen",
+        "line": 60,
+        "thresholdKnown": true,
+        "updateSemanticsVerified": false,
+        "currentRunRecoverabilityVerified": false,
+        "statisticFact": "statistic_counterattack_chain",
+        "factMappingKnown": true,
+        "definitionName": "TrainedInKaerMorhen",
+        "sourceRequiredValue": 10,
+        "thresholdSource": "r4data/gameplay/abilities/achievements.xml",
+        "effectiveRuntimeValueVerified": false
+      },
+      {
+        "statistic": "ES_DragonsDreamTriggers",
+        "achievement": "EA_TheEvilestThing",
+        "line": 61,
+        "thresholdKnown": true,
+        "updateSemanticsVerified": false,
+        "currentRunRecoverabilityVerified": false,
+        "statisticFact": "statistic_burning_gas_triggers",
+        "factMappingKnown": true,
+        "definitionName": "TheEvilestThing",
+        "sourceRequiredValue": 10,
+        "thresholdSource": "r4data/gameplay/abilities/achievements.xml",
+        "effectiveRuntimeValueVerified": false
+      },
+      {
+        "statistic": "ES_KnownPotionRecipes",
+        "achievement": "EA_BreakingBad",
+        "line": 62,
+        "thresholdKnown": true,
+        "updateSemanticsVerified": false,
+        "currentRunRecoverabilityVerified": false,
+        "statisticFact": "statistic_known_potions",
+        "factMappingKnown": true,
+        "definitionName": "BreakingBad",
+        "sourceRequiredValue": 12,
+        "thresholdSource": "r4data/gameplay/abilities/achievements.xml",
+        "effectiveRuntimeValueVerified": false
+      },
+      {
+        "statistic": "ES_KnownBombRecipes",
+        "achievement": "EA_Bombardier",
+        "line": 63,
+        "thresholdKnown": true,
+        "updateSemanticsVerified": false,
+        "currentRunRecoverabilityVerified": false,
+        "statisticFact": "statistic_known_bombs",
+        "factMappingKnown": true,
+        "definitionName": "Bombardier",
+        "sourceRequiredValue": 6,
+        "thresholdSource": "r4data/gameplay/abilities/achievements.xml",
+        "effectiveRuntimeValueVerified": false
+      },
+      {
+        "statistic": "ES_BleedingBurnedPoisoned",
+        "achievement": "EA_Rage",
+        "line": 64,
+        "thresholdKnown": true,
+        "updateSemanticsVerified": false,
+        "currentRunRecoverabilityVerified": false,
+        "statisticFact": "statistic_bleed_burn_poison",
+        "factMappingKnown": true,
+        "definitionName": "Rage",
+        "sourceRequiredValue": 10,
+        "thresholdSource": "r4data/gameplay/abilities/achievements.xml",
+        "effectiveRuntimeValueVerified": false
+      },
+      {
+        "statistic": "ES_HeadShotKills",
+        "achievement": "EA_TechnoProgress",
+        "line": 65,
+        "thresholdKnown": true,
+        "updateSemanticsVerified": false,
+        "currentRunRecoverabilityVerified": false,
+        "statisticFact": "statistic_head_shot_kills",
+        "factMappingKnown": true,
+        "definitionName": "TechnologicalProgress",
+        "sourceRequiredValue": 50,
+        "thresholdSource": "r4data/gameplay/abilities/achievements.xml",
+        "effectiveRuntimeValueVerified": false
+      },
+      {
+        "statistic": "ES_ReadBooks",
+        "achievement": "EA_Bookworm",
+        "line": 66,
+        "thresholdKnown": true,
+        "updateSemanticsVerified": false,
+        "currentRunRecoverabilityVerified": false,
+        "statisticFact": "statistic_read_books",
+        "factMappingKnown": true,
+        "definitionName": "Bookworm",
+        "sourceRequiredValue": 30,
+        "thresholdSource": "r4data/gameplay/abilities/achievements.xml",
+        "effectiveRuntimeValueVerified": false
+      },
+      {
+        "statistic": "ES_DestroyedNests",
+        "achievement": "EA_FireInTheHole",
+        "line": 67,
+        "thresholdKnown": true,
+        "updateSemanticsVerified": false,
+        "currentRunRecoverabilityVerified": false,
+        "statisticFact": "statistic_destroyed_nests",
+        "factMappingKnown": true,
+        "definitionName": "FireInTheHole",
+        "sourceRequiredValue": 10,
+        "thresholdSource": "r4data/gameplay/abilities/achievements.xml",
+        "effectiveRuntimeValueVerified": false
+      },
+      {
+        "statistic": "ES_FundamentalsFirstKills",
+        "achievement": "EA_FundamentalsFirst",
+        "line": 68,
+        "thresholdKnown": true,
+        "updateSemanticsVerified": false,
+        "currentRunRecoverabilityVerified": false,
+        "statisticFact": "statistic_fundamentals_kills",
+        "factMappingKnown": true,
+        "definitionName": "FundamentalsFirst",
+        "sourceRequiredValue": 2,
+        "thresholdSource": "r4data/gameplay/abilities/achievements.xml",
+        "effectiveRuntimeValueVerified": false
+      },
+      {
+        "statistic": "ES_FinesseKills",
+        "achievement": "EA_Finesse",
+        "line": 69,
+        "thresholdKnown": true,
+        "updateSemanticsVerified": false,
+        "currentRunRecoverabilityVerified": false,
+        "statisticFact": "statistic_finesse_kills",
+        "factMappingKnown": true,
+        "definitionName": "Finesse",
+        "sourceRequiredValue": 5,
+        "thresholdSource": "r4data/gameplay/abilities/achievements.xml",
+        "effectiveRuntimeValueVerified": false
+      },
+      {
+        "statistic": "ES_SelfArrowKills",
+        "achievement": "EA_FeatherStrongerThanSword",
+        "line": 70,
+        "thresholdKnown": true,
+        "updateSemanticsVerified": false,
+        "currentRunRecoverabilityVerified": false,
+        "statisticFact": "statistic_self_arrow_kills",
+        "factMappingKnown": true,
+        "definitionName": "FeatherStrongerThanSword",
+        "sourceRequiredValue": 3,
+        "thresholdSource": "r4data/dlc/ep1/data/gameplay/abilities/achievements_ep1.xml",
+        "effectiveRuntimeValueVerified": false
+      },
+      {
+        "statistic": "ES_ActivePotions",
+        "achievement": "EA_Thirst",
+        "line": 71,
+        "thresholdKnown": true,
+        "updateSemanticsVerified": false,
+        "currentRunRecoverabilityVerified": false,
+        "statisticFact": "statistic_active_potions",
+        "factMappingKnown": true,
+        "definitionName": "Thirst",
+        "sourceRequiredValue": 7,
+        "thresholdSource": "r4data/dlc/ep1/data/gameplay/abilities/achievements_ep1.xml",
+        "effectiveRuntimeValueVerified": false
+      },
+      {
+        "statistic": "ES_KilledCows",
+        "achievement": "EA_WantedDeadOrBovine",
+        "line": 72,
+        "thresholdKnown": true,
+        "updateSemanticsVerified": false,
+        "currentRunRecoverabilityVerified": false,
+        "statisticFact": "statistic_killed_cows",
+        "factMappingKnown": true,
+        "definitionName": "WantedDeadOrBovine",
+        "sourceRequiredValue": 20,
+        "thresholdSource": "r4data/dlc/ep1/data/gameplay/abilities/achievements_ep1.xml",
+        "effectiveRuntimeValueVerified": false
+      },
+      {
+        "statistic": "ES_SlideTime",
+        "achievement": "EA_Slide",
+        "line": 73,
+        "thresholdKnown": true,
+        "updateSemanticsVerified": false,
+        "currentRunRecoverabilityVerified": false,
+        "statisticFact": "statistic_slide_time",
+        "factMappingKnown": true,
+        "definitionName": "Slide",
+        "sourceRequiredValue": 10,
+        "thresholdSource": "r4data/dlc/ep1/data/gameplay/abilities/achievements_ep1.xml",
+        "effectiveRuntimeValueVerified": false
+      }
+    ],
+    "boundedEvidence": "These are mappings registered in this copied class, not a complete achievement catalogue. Native definitions, event producers and all game conditions still need inspection.",
+    "sentinelEvidence": {
+      "unavailableReadLines": [
+        194,
+        199,
+        200
+      ],
+      "registrationSkippedWhenFactSumMinusOne": [
+        318,
+        322,
+        323
+      ],
+      "effect": "Do not normalize -1 to zero or show a fabricated completion percentage.",
+      "runtimeCauseVerified": false
+    },
+    "thresholdSource": "Base and Hearts of Stone custom XML plus enum mapping now prove source thresholds for all 17 explicitly registered pairs. Effective runtime definitions, producer/reset semantics and checkpoint recovery remain unverified.",
+    "counterMeaning": "Kinds differ. Actual r4Player source increments ES_CounterattackChain during successful counter handling and resets it when TestParryAndCounter returns parried. This is a chain, not lifetime counter; other producers/resets still need audit.",
+    "thresholdKnownRegisteredPairCount": 17,
+    "counterattackChainProducerSource": {
+      "file": "scripts/game/player/r4Player.ws",
+      "sha256": "1c5b4a33875d68f03a07e6b35a031345f68c334794ac798ab4284a99ca40c15a",
+      "incrementLine": 1987,
+      "resetLine": 9684,
+      "runtimeTested": false
+    }
+  },
+  "updatedAtUtc": "2026-10-06T13:38:30.050562+00:00",
+  "customThresholdDefinitions": {
+    "source": "Read-only SSH from installed REDkit raw depot, not game runtime.",
+    "files": [
+      {
+        "file": "r4data/gameplay/abilities/achievements.xml",
+        "sha256": "255036e0c6669a70d2971aecb18f8e1b3b741749ae56342204b76aadfe8cc43a"
+      },
+      {
+        "file": "r4data/gameplay/abilities_plus/achievements.xml",
+        "sha256": "255036e0c6669a70d2971aecb18f8e1b3b741749ae56342204b76aadfe8cc43a"
+      }
+    ],
+    "normalAndPlusByteIdentical": true,
+    "definitions": [
+      {
+        "definitionName": "Bombardier",
+        "achievementEnum": "EA_Bombardier",
+        "requiredValue": 6,
+        "source": "r4data/gameplay/abilities/achievements.xml",
+        "enumMappingKnown": true
+      },
+      {
+        "definitionName": "Bookworm",
+        "achievementEnum": "EA_Bookworm",
+        "requiredValue": 30,
+        "source": "r4data/gameplay/abilities/achievements.xml",
+        "enumMappingKnown": true
+      },
+      {
+        "definitionName": "BreakingBad",
+        "achievementEnum": "EA_BreakingBad",
+        "requiredValue": 12,
+        "source": "r4data/gameplay/abilities/achievements.xml",
+        "enumMappingKnown": true
+      },
+      {
+        "definitionName": "Comet",
+        "achievementEnum": null,
+        "requiredValue": 15,
+        "source": "r4data/gameplay/abilities/achievements.xml",
+        "enumMappingKnown": false
+      },
+      {
+        "definitionName": "EnemyOfMyFriend",
+        "achievementEnum": "EA_EnemyOfMyFriend",
+        "requiredValue": 20,
+        "source": "r4data/gameplay/abilities/achievements.xml",
+        "enumMappingKnown": true
+      },
+      {
+        "definitionName": "EnvironmentUnfriendly",
+        "achievementEnum": "EA_EnvironmentUnfriendly",
+        "requiredValue": 50,
+        "source": "r4data/gameplay/abilities/achievements.xml",
+        "enumMappingKnown": true
+      },
+      {
+        "definitionName": "Finesse",
+        "achievementEnum": "EA_Finesse",
+        "requiredValue": 5,
+        "source": "r4data/gameplay/abilities/achievements.xml",
+        "enumMappingKnown": true
+      },
+      {
+        "definitionName": "FireInTheHole",
+        "achievementEnum": "EA_FireInTheHole",
+        "requiredValue": 10,
+        "source": "r4data/gameplay/abilities/achievements.xml",
+        "enumMappingKnown": true
+      },
+      {
+        "definitionName": "FundamentalsFirst",
+        "achievementEnum": "EA_FundamentalsFirst",
+        "requiredValue": 2,
+        "source": "r4data/gameplay/abilities/achievements.xml",
+        "enumMappingKnown": true
+      },
+      {
+        "definitionName": "FusSomethingSomething",
+        "achievementEnum": "EA_FusSthSth",
+        "requiredValue": 10,
+        "source": "r4data/gameplay/abilities/achievements.xml",
+        "enumMappingKnown": true
+      },
+      {
+        "definitionName": "Rage",
+        "achievementEnum": "EA_Rage",
+        "requiredValue": 10,
+        "source": "r4data/gameplay/abilities/achievements.xml",
+        "enumMappingKnown": true
+      },
+      {
+        "definitionName": "TechnologicalProgress",
+        "achievementEnum": "EA_TechnoProgress",
+        "requiredValue": 50,
+        "source": "r4data/gameplay/abilities/achievements.xml",
+        "enumMappingKnown": true
+      },
+      {
+        "definitionName": "TheEvilestThing",
+        "achievementEnum": "EA_TheEvilestThing",
+        "requiredValue": 10,
+        "source": "r4data/gameplay/abilities/achievements.xml",
+        "enumMappingKnown": true
+      },
+      {
+        "definitionName": "TrailOfGrasses",
+        "achievementEnum": "EA_TrialOfGrasses",
+        "requiredValue": 2,
+        "source": "r4data/gameplay/abilities/achievements.xml",
+        "enumMappingKnown": true
+      },
+      {
+        "definitionName": "TrainedInKaerMorhen",
+        "achievementEnum": "EA_TrainedInKaerMorhen",
+        "requiredValue": 10,
+        "source": "r4data/gameplay/abilities/achievements.xml",
+        "enumMappingKnown": true
+      },
+      {
+        "definitionName": "FeatherStrongerThanSword",
+        "achievementEnum": "EA_FeatherStrongerThanSword",
+        "requiredValue": 3,
+        "source": "r4data/dlc/ep1/data/gameplay/abilities/achievements_ep1.xml",
+        "enumMappingKnown": true
+      },
+      {
+        "definitionName": "Thirst",
+        "achievementEnum": "EA_Thirst",
+        "requiredValue": 7,
+        "source": "r4data/dlc/ep1/data/gameplay/abilities/achievements_ep1.xml",
+        "enumMappingKnown": true
+      },
+      {
+        "definitionName": "WantedDeadOrBovine",
+        "achievementEnum": "EA_WantedDeadOrBovine",
+        "requiredValue": 20,
+        "source": "r4data/dlc/ep1/data/gameplay/abilities/achievements_ep1.xml",
+        "enumMappingKnown": true
+      },
+      {
+        "definitionName": "Slide",
+        "achievementEnum": "EA_Slide",
+        "requiredValue": 10,
+        "source": "r4data/dlc/ep1/data/gameplay/abilities/achievements_ep1.xml",
+        "enumMappingKnown": true
+      },
+      {
+        "definitionName": "KilledIt",
+        "achievementEnum": "EA_KilledIt",
+        "requiredValue": 187,
+        "source": "r4data/dlc/ep1/data/gameplay/abilities/achievements_ep1.xml",
+        "enumMappingKnown": true
+      }
+    ],
+    "meaning": "These are the custom achievements/requiredValue declarations consumed by the observed W3GamerProfile loader. Enum aliases and registration mapping require source validation; they are not automatically all platform unlock conditions.",
+    "hardcodedCase": "TrailOfGrasses maps to EA_TrialOfGrasses but its custom value 2 is not one of the 17 registered stat pairs. CheckTrialOfGrasses directly checks four equipped slots. Use the actual condition, not the unrelated custom value, for the planner requirement.",
+    "notProven": [
+      "Running-game definition selection and overlays/modifications.",
+      "Complete enum-to-name mapping, event producers, reset behavior and current-branch recoverability."
+    ],
+    "nativeRuntimeTested": false,
+    "normalAndPlusDlcByteIdentical": true,
+    "enumMapping": "REDkit scripts/game/types.ws AchievementNameToEnum; 19 of 20 custom declaration names map. Comet has no case in this observed function, so is skipped as EA_Undefined by the observed loader."
+  }
+}

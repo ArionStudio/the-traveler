@@ -1,0 +1,96 @@
+{
+  "schemaVersion": 1,
+  "scope": "native minimap verified local geometry and independent display preferences",
+  "files": {
+    "mod-development/native-ui-probe/source/TravelerMinimapRoute.as": "cfb90d904ad82688ddd2f09a5ce40efc4a76c46e1192ccd2e0a61163498142e8",
+    "mod-development/native-ui-probe/source/PlannerMinimapGuidance.as.inc": "7fbecf7261e925498037133efa62e53bba9c33adebcaf41803244a5100351447",
+    "mod-development/native-ui-probe/source/PlannerMinimapNativeQuest.as.inc": "9d7424d59972fe0c8dfff48e8f7142111ef7631ccc15e9ff7674b68fccfed913",
+    "mod-development/native-ui-probe/source/planner_minimap_guidance.ws": "fd00234aa4547b59db9c11682af30bc5bd910da886d08bf40f8164544d99ec21",
+    "mod-development/native-ui-probe/compose-minimap-guidance.py": "400d3cec3702f25eda09749a96281c29c90fa1354e9d63c7c5ff93fe34e1d556",
+    "mod-development/native-ui-probe/test-minimap-guidance.py": "5ad2bd20cceee3dd0f54b291976837a81e0e4d8cf43cc0d6eb810d34afe4d58d",
+    "mod-development/native-ui-probe/test-minimap-publisher.py": "2898c8f9a4f54d56b301509220b3c05b25e076eb34a38d30dee0361b65e5824a",
+    "mod-development/native-ui-probe/test-minimap-ground-pipeline.py": "0a5cc9dfa03791ee93b1412908fe2755ca6dcb421ce79b21209fe5b05512ca66",
+    "mod-development/native-ui-probe/VerifyMinimapGuidance.java": "a65c3bb01f49cbe298d7037b246b32a428c2e7866969b271647b092d75118d71",
+    "mod-development/native-ui-probe/MINIMAP-GUIDANCE.md": "04702b59f104e4838675cd45feae26cb2d616273f70e73469d10d4089f45b9f2"
+  },
+  "candidate": "/tmp/witcher-audit/planner-minimap-guidance-v10-array-bounds/hud_minimap2.candidate.swf",
+  "candidateSHA256": "7dd9e851fbac157be57d57e6101cde72918d779dba3323c64d6008171c1fcda6",
+  "currentNativePackage": "/tmp/witcher-audit/planner-minimap-guidance-v10-array-bounds",
+  "gate": {
+    "nativeAssetTagsByteIdentical": 523,
+    "unownedNativeBodiesByteIdentical": 1274,
+    "structuralGate": {
+      "schemaVersion": 1,
+      "valid": true,
+      "methodsChecked": 88,
+      "instructionsChecked": 4629,
+      "reachableInstructions": 4629,
+      "exceptionMethods": 2,
+      "exceptionHandlersSupported": true,
+      "exceptionEdgesConservative": true,
+      "typeVerification": false,
+      "nativeRuntimeVerified": false,
+      "failureCount": 0,
+      "failures": []
+    }
+  },
+  "sourceChecks": {
+    "AS": 29,
+    "ASMutations": 14,
+    "nativePublisher": 15,
+    "nativePublisherMutations": 8,
+    "rawNativeOnTickDeclarationPositiveNegative": true,
+    "actualGroundProducerToHUDToAS": 8,
+    "pipelineMutations": 3,
+    "emittedASBehaviorChecks": 29,
+    "rawNativeConfiguredEventReturnPositiveNegative": true,
+    "actualStreamed128MetreProducerToHUDToAS": true
+  },
+  "nativeProducerSource": {
+    "path": "mod-development/native-ui-probe/source/planner_ground_guidance.ws",
+    "sha256": "8a33fd09da7f94aa249e5c3764570692d16dbc1d4d65b76d3d8ca21b3bf7cb83"
+  },
+  "independentNativeAdapterReview": {
+    "reviewer": "journal_adapter",
+    "approvedSourceSHA256": "d9360df022f2421ccfaa216e273434708c800d22ad8437516b5f4e9551dfcbf2",
+    "sourceOnly": true,
+    "laterEventReturnRepairPendingReview": true
+  },
+  "nativeCompilationVerified": true,
+  "nativeImportVerified": false,
+  "nativeRenderingVerified": false,
+  "actualFullItineraryXYZProducerAvailable": false,
+  "globalRouteAvailable": false,
+  "worldSpaceTrailImplemented": false,
+  "interiorGeometryAvailable": false,
+  "nativeConstraints": [
+    "OnTick is a native event with implicit bool; wrapper omits explicit return type and calls wrappedMethod exactly once",
+    "CommonMap existing26method source preserved; that class is recompiled and structurally checked,1274othernativebodies remain byte-identical",
+    "Future itinerary visit IDs cannot be fabricated from the game-owned local corridor",
+    "Ground guidance lifetime and navigation validation belong to actual native producer; HUD publication checks final pure serial intent",
+    "Native arrow artwork and affine clipping need actual pixels/native acceptance",
+    "Configured event explicit void annotation is implicitly bool: early exits false, successful exit true; ordinary function void remains unchanged"
+  ],
+  "supersedesSourceReport": {
+    "path": "/mnt/data/user/agent-state/the-traveler/minimap-guidance-20261009-v3/report.json",
+    "sha256": "66c91259325daad99cd58124e0ba4ea388f201c4308a62cdc1b8e1e060584eed"
+  },
+  "independentRendererReview": {
+    "reviewer": "preview_context",
+    "approvedModelSHA256": "cfb90d904ad82688ddd2f09a5ce40efc4a76c46e1192ccd2e0a61163498142e8",
+    "sourceOnly": true,
+    "artifactReviewPending": false,
+    "artifactSourceAndReadbackApproved": true,
+    "artifactEvidence": "/tmp/witcher-audit/planner-minimap-guidance-v10-array-bounds/independent-gate-assets.json"
+  },
+  "nativeCompileEvidence": {
+    "path": "/mnt/data/user/agent-state/the-traveler/completion-native-compile-20261009-v1/report.json",
+    "sha256": "9fb436b0a8ae1e273d04deeddb19d65a8db4a9ca199ee9553d60f6ced5dd11a3",
+    "sourceCount": 37,
+    "exitCode": 0,
+    "scriptErrors": 0,
+    "compilerErrors": 0,
+    "unrelatedAssertionsAndWarningsPresent": true,
+    "nativeGameplayVerified": false
+  }
+}

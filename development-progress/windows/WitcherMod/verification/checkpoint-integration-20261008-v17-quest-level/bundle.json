@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "baselineSourceCount": 21,
+  "candidateSourceCount": 23,
+  "baselineManifestSHA256": "4b6065f799bf4608977c385ac1facf3c75eb945298ca867e1f766d008b786898",
+  "all21BaselineSourceHashesPreserved": true,
+  "utf8BomStagingOnly": true,
+  "baselineNoise": {
+    "scriptCompiledCodeAssertions": 192,
+    "errorTaggedLines": 218,
+    "warningTaggedLines": 362,
+    "scriptCompiledCodeFileMentions": 192
+  },
+  "remoteRoot": "C:/WitcherMod/verification/checkpoint-integration-20261008-v17-quest-level",
+  "remoteExecutionPerformed": false,
+  "nativeCompilationVerified": false,
+  "previousNativeCompileFailed": true,
+  "previousFailureScope": "v16 String baseName assigned to CName targetName and mismatched NotEqual; no deployment"
+}

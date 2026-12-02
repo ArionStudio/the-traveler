@@ -1,0 +1,212 @@
+{
+  "atUtc": "2026-10-06T11:42:44.895806+00:00",
+  "fixture": "saves/ManualSave_10034b_7ea49400_15683dd.sav",
+  "saveSha256": "ca4224a3be7703f13fc735e8dbacafc348cdc442f477cc1fa1fe8eccc932ffb9",
+  "arrays": {
+    "craftingSchematics": {
+      "offset": 3260728,
+      "count": 84,
+      "items": [
+        "Blasting powder schematic",
+        "Blunt Bolt schematic",
+        "Boots 1 schematic",
+        "Boots 4 schematic",
+        "Broadhead Bolt schematic",
+        "Copper ingot schematic",
+        "Copper ore schematic",
+        "Copper plate schematic",
+        "Cupronickel ore schematic",
+        "Dark iron ingot schematic",
+        "Dark iron plate schematic",
+        "Dark steel ingot schematic",
+        "Dark steel ingot schematic 1",
+        "Dark steel plate schematic",
+        "Draconide infused leather schematic",
+        "Draconide leather schematic",
+        "Dwimeryte enriched ingot schematic",
+        "Dwimeryte enriched ore schematic",
+        "Dwimeryte enriched plate schematic",
+        "Dwimeryte ingot schematic",
+        "Dwimeryte ingot schematic 1",
+        "Dwimeryte ore schematic",
+        "Dwimeryte plate schematic",
+        "Explosive Bolt schematic",
+        "Gloves 1 schematic",
+        "Gloves 4 schematic",
+        "Glowing ingot schematic",
+        "Green gold ingot schematic",
+        "Green gold ore schematic",
+        "Green gold ore schematic 1",
+        "Green gold plate schematic",
+        "Haft schematic",
+        "Hardened leather schematic",
+        "Hardened timber schematic",
+        "Harpy schematic",
+        "Infused crystal schematic",
+        "Infused dust schematic",
+        "Infused shard schematic",
+        "Iron ingot schematic",
+        "Leather schematic",
+        "Leather squares schematic",
+        "Light Armor 1 schematic",
+        "Light Armor 2 schematic",
+        "Light Armor 3 schematic",
+        "Light Armor 4 schematic",
+        "Light Armor 6 schematic",
+        "Linen schematic",
+        "Meteorite ingot schematic",
+        "Meteorite silver ingot schematic",
+        "Meteorite silver plate schematic",
+        "Netflix Armor schematic",
+        "Netflix Boots schematic",
+        "Netflix Gloves schematic",
+        "Netflix Pants schematic",
+        "Netflix silver sword schematic",
+        "Netflix steel sword schematic",
+        "Nickel ore schematic",
+        "No Mans Land sword 1 schematic",
+        "No Mans Land sword 2 schematic",
+        "Orichalcum ingot schematic",
+        "Orichalcum ore schematic",
+        "Orichalcum ore schematic 1",
+        "Orichalcum plate schematic",
+        "Pants 1 schematic",
+        "Resin schematic",
+        "Short sword 1 schematic",
+        "Short sword 2 schematic",
+        "Silk schematic",
+        "Silver ingot schematic",
+        "Silver ingot schematic 1",
+        "Silver ore schematic",
+        "Silver plate schematic",
+        "Silver sword 1 schematic",
+        "Silver sword 2 schematic",
+        "Split Bolt schematic",
+        "Starting Armor Upgrade schematic 1",
+        "Steel ingot schematic",
+        "Steel ingot schematic 1",
+        "Steel plate schematic",
+        "String schematic",
+        "Target Point Bolt schematic",
+        "Thread schematic",
+        "Viper Silver sword schematic",
+        "Viper Steel sword schematic"
+      ],
+      "ownerLineageRuntimeCompared": false
+    },
+    "alchemyRecipes": {
+      "offset": 3261078,
+      "count": 47,
+      "items": [
+        "Recipe for Albedo",
+        "Recipe for Alcohest 1",
+        "Recipe for Beast Oil 2",
+        "Recipe for Cat 1",
+        "Recipe for Dancing Star 1",
+        "Recipe for Devils Puffball 1",
+        "Recipe for Dragons Dream 1",
+        "Recipe for Dwarven spirit 1",
+        "Recipe for Grapeshot 1",
+        "Recipe for Greater mutagen blue",
+        "Recipe for Greater mutagen green",
+        "Recipe for Greater mutagen red",
+        "Recipe for Magicals Oil 1",
+        "Recipe for Mutagen 1",
+        "Recipe for Mutagen 10",
+        "Recipe for Mutagen 11",
+        "Recipe for Mutagen 12",
+        "Recipe for Mutagen 13",
+        "Recipe for Mutagen 15",
+        "Recipe for Mutagen 2",
+        "Recipe for Mutagen 20",
+        "Recipe for Mutagen 21",
+        "Recipe for Mutagen 22",
+        "Recipe for Mutagen 24",
+        "Recipe for Mutagen 26",
+        "Recipe for Mutagen 27",
+        "Recipe for Mutagen 28",
+        "Recipe for Mutagen 4",
+        "Recipe for Mutagen 5",
+        "Recipe for Mutagen 6",
+        "Recipe for Mutagen 9",
+        "Recipe for Mutagen blue",
+        "Recipe for Mutagen green",
+        "Recipe for Mutagen red",
+        "Recipe for Necrophage Oil 1",
+        "Recipe for Nigredo",
+        "Recipe for Petris Philtre 1",
+        "Recipe for Quebrith",
+        "Recipe for Rebis",
+        "Recipe for Rubedo",
+        "Recipe for Samum 1",
+        "Recipe for Signs Enhancement",
+        "Recipe for Specter Oil 1",
+        "Recipe for Swallow 1",
+        "Recipe for Thunderbolt 1",
+        "Recipe for White Gull 1",
+        "Recipe for White Honey 1"
+      ],
+      "ownerLineageRuntimeCompared": false
+    }
+  },
+  "questThreadBlocks": 2442,
+  "nativeQuestGraphMeaningNotYetAudited": true,
+  "readOnly": true,
+  "viperFacts": {
+    "BookReadState_Viper_Steel sword schematic": {
+      "headerRaw": 0,
+      "events": [
+        {
+          "value": 1,
+          "timeRaw": 6467.7705078125,
+          "expiryRaw": -1.0
+        }
+      ],
+      "permanentSum": 1
+    },
+    "th1003_fdb_viper_complete": {
+      "headerRaw": 0,
+      "events": [
+        {
+          "value": 1,
+          "timeRaw": 13350.251953125,
+          "expiryRaw": -1.0
+        }
+      ],
+      "permanentSum": 1
+    },
+    "BookReadState_Viper_Silver sword schematic": {
+      "headerRaw": 0,
+      "events": [
+        {
+          "value": 1,
+          "timeRaw": 13350.142578125,
+          "expiryRaw": -1.0
+        }
+      ],
+      "permanentSum": 1
+    },
+    "BookReadState_th1001_journal_viper_part1": {
+      "headerRaw": 0,
+      "events": [
+        {
+          "value": 1,
+          "timeRaw": 6469.75146484375,
+          "expiryRaw": -1.0
+        }
+      ],
+      "permanentSum": 1
+    },
+    "BookReadState_th1001_journal_viper_part2": {
+      "headerRaw": 0,
+      "events": [
+        {
+          "value": 1,
+          "timeRaw": 13570.91796875,
+          "expiryRaw": -1.0
+        }
+      ],
+      "permanentSum": 1
+    }
+  }
+}

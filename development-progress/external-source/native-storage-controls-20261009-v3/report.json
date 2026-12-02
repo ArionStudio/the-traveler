@@ -1,0 +1,37 @@
+{
+  "schemaVersion": 1,
+  "sourceToken": "native-storage-controls-v3",
+  "packageManifestSHA256": "2d20f8cd6b15c3961a1d6861e8ccd8aaa2ba45a035918bf28da26f2092db32b5",
+  "sourceReviewApproved": true,
+  "reviewer": "preview_context",
+  "pythonTests": 11,
+  "meaningfulMutants": 7,
+  "matchedAMD64CharacterInputs": 70,
+  "stringAndVMEmulationBoundariesStubbed": true,
+  "helperSubstitutions": {
+    "CRLFAndTab": 9,
+    "space": 5
+  },
+  "unchangedCompileSources": 58,
+  "compileSourceCount": 60,
+  "compileSourceManifestSHA256": "87d000d6847a52321e7d70e7938a498694c3cb1eccca6e87088b2e12ad9b8e48",
+  "native60Observation": {
+    "path": "/mnt/data/user/agent-state/the-traveler/completion-20261008/cold-complete60-6dd2b08ec0d7411fa3be22bb9a88ad59/lifecycle/codec-322002.log",
+    "sha256": "d38ab5010e60dc3345b6d541178e7408f5bb3b8f6a5a00a59712721898acfd5f",
+    "literalTabLength": 2,
+    "literalUnicodeLength": 6,
+    "nativeStrCharUnicodeTruncated": true,
+    "literalUnicodeRoundtrip": true,
+    "literalSpaceEncodedObserved": "probe1:v2:",
+    "emptyLiteralSpaceCauseVerified": false
+  },
+  "nativeWindowsExecutedByReviewAgent": false,
+  "officialCandidateCompileVerified": false,
+  "nativeCandidateControlDeliveryVerified": false,
+  "nativeCandidateUTF8RoundtripVerified": false,
+  "nativeCandidateStandaloneSpaceVerified": false,
+  "bankMigrationImplemented": false,
+  "compatibilityLimit": "Prior buggy v2 literal backslash+r/n/t encoded as control tokens cannot retain that older intent automatically. Legacy native v1 remains supported; no old-bank migration claim.",
+  "active60SourceChanged": false,
+  "diskDurabilityVerified": false
+}

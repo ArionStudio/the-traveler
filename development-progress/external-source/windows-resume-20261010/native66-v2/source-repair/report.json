@@ -1,0 +1,26 @@
+{
+  "base": "/mnt/data/user/agent-state/the-traveler/combined66-choice-diagnostics-20261010-v1",
+  "sourceCount": 66,
+  "preservedSourceFiles": 64,
+  "changedFiles": {
+    "planner_source_citation.ws": {
+      "beforeSHA256": "867f7bfbcd557dd44dcac677b8dd0092982e069f4362f8f3024172940a4a4b46",
+      "afterSHA256": "f8acc10fb8cd2f06039fd9037f366d734d54aabf0f87506958eddb0e78ff681d"
+    },
+    "planner_decision_diagnostic.ws": {
+      "beforeSHA256": "6ad85c7c2564ea7f89016e2ce0a202a9fa50cdb9e817fe0a8c192cb25c5c685d",
+      "afterSHA256": "dc1318e25e683deafb00dbe45b1ee6f2376f8777acf74919d68fd32d8b3271fd"
+    }
+  },
+  "change": "Only unquoted identifier quest renamed to nativeQuest; comments and literal strings preserved; UTF-8 BOM preserved",
+  "tests": {
+    "diagnosticSourceCases": 10,
+    "diagnosticMutants": 5,
+    "citationAndDetailsCases": 51,
+    "citationMutants": 1,
+    "offlineDiagnosticCases": 12,
+    "reservedTokenDeclarationMutants": 2
+  },
+  "officialNativeCompilePending": true,
+  "remoteOperations": false
+}

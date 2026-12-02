@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "atUtc": "2026-10-08T06:46:42.507215+00:00",
+  "result": "all_three_missing_files_now_exactly_recoverable_and_privately_archived",
+  "scope": "One bounded normal-read followup: existing shadowfiles, current-userRecycleBin metadata, knownFileHistory/OneDrive paths. No Windows GUI, writes, restoration, mounts, shadowcreation, adminchanges, credentials or rawdisk.",
+  "shadowEvidence": "existing-shadow-target-read.json",
+  "availabilityEvidence": "backup-system-availability.json",
+  "recycleAndHistoryEvidence": "recycle-filehistory-onedrive-readonly.json",
+  "shadowFindings": "Existing Cvolume shadows5,6,7 each contain matching SAV/PNG; shadow8 has FileNotFound for both. Exact files read directly with ordinary FileStream, no volume mounted. Private bytes downloaded from shadow7.",
+  "currentUserRecycleMetadataExamined": 31,
+  "recycleHits": 0,
+  "knownFileHistoryConfigPresent": false,
+  "knownFileHistoryRootPresent": false,
+  "knownOneDriveDocumentsBackupPresent": false,
+  "copies": [
+    {
+      "source": "\\\\?\\GLOBALROOT\\Device\\HarddiskVolumeShadowCopy7\\Users\\user\\Documents\\The Witcher 3\\gamesaves\\AutoSave_108d8d_7ea49400_14aee0b.sav",
+      "privateCopy": "/mnt/data/user/agent-state/the-traveler/windows-resume-20261008/save-forensics-cycle18/recoverable-exact-AutoSave_108d8d_7ea49400_14aee0b.sav",
+      "bytes": 1146429,
+      "sha256": "3dde55e0f28c952058041b8059c9684efb1ee47a2a35204b0f16cbf337b79a42",
+      "exactExpected": true
+    },
+    {
+      "source": "\\\\?\\GLOBALROOT\\Device\\HarddiskVolumeShadowCopy7\\Users\\user\\Documents\\The Witcher 3\\gamesaves\\AutoSave_108d8d_7ea49400_14aee0b.png",
+      "privateCopy": "/mnt/data/user/agent-state/the-traveler/windows-resume-20261008/save-forensics-cycle18/recoverable-exact-AutoSave_108d8d_7ea49400_14aee0b.png",
+      "bytes": 41819,
+      "sha256": "956b7385b711e3e9221bbe4f6cb93a95eeb1492d59ab9e288359dbcc98593107",
+      "exactExpected": true
+    },
+    {
+      "source": "C:/WitcherMod/verification/desktop-runner-v1/baseline/gamesaves/CheckPoint_fa7a8_7ea49400_ebe1a3.json",
+      "privateCopy": "/mnt/data/user/agent-state/the-traveler/windows-resume-20261008/save-forensics-cycle18/recoverable-exact-AutoSave_108d8d_7ea49400_14aee0b.json",
+      "bytes": 423,
+      "sha256": "e816b1f03eaadf2723386b2b0c9f2305b6cb31117899c9f50856e3410488bbd0",
+      "exactExpected": true
+    }
+  ],
+  "liveGamesavesRestored": false,
+  "liveWindowsFilesChanged": false,
+  "limits": [
+    "This followup establishes recoverable matching bytes; root must authorize and verify any later restoration after nativegame/editorclose.",
+    "No timestamp-zone inference from CIM formattedInstallDate text.",
+    "No remote Steam Cloud queries or unknownbackup expansion performed."
+  ],
+  "regularSearchFindingsRemainHistorical": "findings.json covers ordinarybackupscopes only; shadowfollowup extends recoverycoverage."
+}

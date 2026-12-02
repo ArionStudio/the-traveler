@@ -1,0 +1,120 @@
+{
+  "kind": "native-local-route-probe-build-v2",
+  "atUtc": "2026-10-07T14:59:06.939343+00:00",
+  "source": "mod-development/verification/probes/traveler_local_route.ws",
+  "sourceSHA256": "9967cf5269eab2e401467821444eced3fc5c42f8e333273a41e27886b14ba0b5",
+  "stagedSourceSHA256": "eed6a02f90f4007981dc85043e663ddf607059040cfafb1e8ff3761142c4f2f6",
+  "nativeSignaturesMatched": 11,
+  "offlineBehaviorChecksPassed": 71,
+  "deliberateRegressionsDetected": [
+    "adopt false native edge",
+    "ignore endpoint Z",
+    "accept missing native height",
+    "remove local clock budget"
+  ],
+  "bounds": {
+    "nodes": 25,
+    "spacingMeters": 2,
+    "originalZBandMeters": 1,
+    "maxAdjacentDeltaZMeters": 0.6,
+    "radiusMeters": 0.4,
+    "nativeCalls": {
+      "ComputeZ": 25,
+      "CircleTest": 25,
+      "directedLineTest": 80,
+      "total": 130
+    },
+    "engineBudgetSeconds": 0.025,
+    "localBudgetMilliseconds": 25,
+    "dijkstraIterations": 25,
+    "maxUniqueRoutePoints": 25
+  },
+  "officialCompile": {
+    "Name": "compile-traveler-local-route-v2",
+    "ProcessId": 14108,
+    "Executable": "C:\\WitcherMod\\verification\\g0-isolated\\toolkit\\bin\\x64_RedKit\\wcc_lite.exe",
+    "Arguments": "compilescripts C:\\WitcherMod\\verification\\g0-isolated\\depot\\scripts -patch=C:\\WitcherMod\\verification\\native-map-slice-v1\\source\\traveler-local-route-v2 -out=C:\\WitcherMod\\verification\\native-map-slice-v1\\outputs\\traveler-local-route-v2\\ -agreetoterms -noninteractivecrash -uncookDir C:\\WitcherMod\\verification\\g0-isolated\\depot\\ -workspaceDir C:\\WitcherMod\\verification\\native-map-slice-v1\\workspace\\",
+    "StartedUtc": "2026-10-07T14:57:11.9569832Z",
+    "EndedUtc": "2026-10-07T14:57:31.0994182Z",
+    "Status": "exited",
+    "ExitCode": 0,
+    "GameLaunchRequested": false
+  },
+  "previousCompile": {
+    "receipt": "/mnt/data/user/agent-state/the-traveler/native-route-proof-20261007/local-route-v1/compile-receipt.json",
+    "exitCode": 1,
+    "reason": "Reserved WS keyword parent used as scalar name; renamed predecessor before v2."
+  },
+  "ownCodeNodes": 2192,
+  "patchBlobSaved": true,
+  "probeInstalled": true,
+  "liveProjectChanged": true,
+  "gameLaunched": false,
+  "guiControlled": false,
+  "nativeRuntimeVerified": true,
+  "groundRoutingVerified": false,
+  "privateEvidence": "/mnt/data/user/agent-state/the-traveler/native-route-proof-20261007/local-route-v2",
+  "next": "Verify local solver obstacle response at previously sampled wall using same installed command; native detour, map handoff and full-route coverage remain pending.",
+  "limitations": [
+    "Owned-source mock execution is not REDkit VM execution.",
+    "Individual synchronous native calls cannot be preempted by these guards.",
+    "Both native clocks and their pause behavior require runtime measurement.",
+    "The local grid is not road-network routing, correct-floor proof or actor traversal proof.",
+    "Publication begins only after complete caching and a final budget check; logging is not preempted mid-route.",
+    "Tool logs include unrelated bootstrap errors and existing sourceFile.Empty assertions; successful owned-source load does not imply an error-free log."
+  ],
+  "installation": {
+    "Status": "installed",
+    "Target": "C:/WitcherMod/project/the_traveler/workspace/scripts/local/travelerprobes/traveler_local_route.ws",
+    "SHA256": "eed6a02f90f4007981dc85043e663ddf607059040cfafb1e8ff3761142c4f2f6",
+    "FilesAdded": 1,
+    "ProtectedFilesUnchanged": true,
+    "ProtectedFilesCount": 10,
+    "Backup": "C:/WitcherMod/verification/native-map-slice-v1/backups/local-route-v2-20261007T150101Z",
+    "EditorProcessAbsent": true,
+    "GameLaunched": false,
+    "NativeRuntimeVerified": false,
+    "AtUtc": "2026-10-07T15:01:01.5906577Z"
+  },
+  "firstNativeTrial": {
+    "atUtc": "2026-10-07T15:03:57.506763+00:00",
+    "screenshot": "/home/user/.t3/userdata/attachments/f376a793-9ace-4eef-a4f9-d3bda59fff28-a98bc92e-ffea-4a88-bdde-3916666cca4e.png",
+    "logEvidence": "/mnt/data/user/agent-state/the-traveler/native-route-proof-20261007/local-route-v2/native-first-local-route-log.txt",
+    "logSHA256": "5abd098255f8d30bef188226ac80c3c6a7d47eede1f5f4234a8d5de442d1a550",
+    "command": "traveler_probe_local_route(2,0)",
+    "world": "levels\\novigrad\\novigrad.w2w",
+    "status": "complete",
+    "points": [
+      {
+        "x": 801.562988,
+        "y": 1781.900024,
+        "z": 9.862042
+      },
+      {
+        "x": 803.562988,
+        "y": 1781.900024,
+        "z": 9.823882
+      },
+      {
+        "x": 805.562988,
+        "y": 1781.900024,
+        "z": 9.765099
+      }
+    ],
+    "nodeIds": [
+      12,
+      13,
+      14
+    ],
+    "lengthMeters": 4.001228,
+    "nativeCalls": 114,
+    "engineSeconds": 0.0,
+    "localMilliseconds": 1,
+    "nativeLocalRouteExecutionVerified": true,
+    "nativeDetourVerified": false,
+    "nativeLineObstacleRejectionVerified": false,
+    "floorIdentityVerified": false,
+    "fullGroundRoutingVerified": false,
+    "notes": "A native local path was returned after guarded source validates each used directed cardinal edge. This open-area path does not prove detours, floor identity, mounted traversal, map rendering or full-world routing. Engine clock remained unchanged while local clock advanced1ms in this invocation."
+  }
+}

@@ -1,0 +1,197 @@
+{
+  "schemaVersion": 1,
+  "title": "Controller entry without reserved shortcuts",
+  "status": "source-path-blocked; v8 unchanged",
+  "scope": "ordinary controller, existing MapMenu header entry and plain click-only product actions",
+  "finding": "The inspected map has no established native controller-focus route to its header actions. Making a new control focusable does not establish entry. Existing native D-pad, sticks, shoulders and trigger operations must remain owned by stock code.",
+  "facts": [
+    {
+      "path": "/tmp/witcher-feasibility-current/redkit/r4data/gameplay/gui_new/actionscript/scaleform/clik/managers/FocusHandler.as",
+      "line": 137,
+      "claim": "CLIK rejects a UIComponent with focusable=false."
+    },
+    {
+      "path": "/tmp/witcher-feasibility-current/redkit/r4data/gameplay/gui_new/actionscript/scaleform/clik/managers/FocusHandler.as",
+      "line": 343,
+      "claim": "Default focus traversal returns when there is no current/system/actual UIComponent focus."
+    },
+    {
+      "path": "/tmp/witcher-feasibility-current/redkit/r4data/gameplay/gui_new/actionscript/scaleform/clik/managers/FocusHandler.as",
+      "line": 299,
+      "claim": "A consumed or prevented native event returns before default focus search."
+    },
+    {
+      "path": "/tmp/witcher-feasibility-current/redkit/r4data/gameplay/gui_new/actionscript/scaleform/clik/controls/Button.as",
+      "line": 382,
+      "claim": "An explicitly focused native Button handles ENTER equivalent down/up, preserving unrelated navigation."
+    },
+    {
+      "path": "/tmp/witcher-feasibility-current/redkit/r4data/gameplay/gui_new/actionscript/red/core/CoreMenu.as",
+      "line": 281,
+      "claim": "CoreMenu disables tabEnabled and tabChildren on the menu."
+    },
+    {
+      "path": "/tmp/witcher-feasibility-current/redkit/r4data/gameplay/gui_new/actionscript/red/core/CoreMenu.as",
+      "line": 550,
+      "claim": "CoreMenu module navigation discovers CoreMenuModule children, not arbitrary header hints; dynamic registration is available but does not independently prove safe entry."
+    },
+    {
+      "path": "/tmp/witcher-feasibility-current/redkit/r4data/gameplay/gui_new/actionscript/red/game/witcher3/controls/InputFeedbackButton.as",
+      "line": 126,
+      "claim": "InputFeedbackButton disables focus in its constructor."
+    },
+    {
+      "path": "/tmp/witcher-feasibility-current/redkit/r4data/gameplay/gui_new/actionscript/red/game/witcher3/menus/worldmap/MapMenu.as",
+      "line": 213,
+      "claim": "MapMenu manually forwards to UniverseMap, HubMap and InteriorMap; header hints are not controller focus modules."
+    },
+    {
+      "path": "/tmp/witcher-feasibility-current/redkit/r4data/gameplay/gui_new/actionscript/red/game/witcher3/menus/worldmap/MapMenu.as",
+      "line": 995,
+      "claim": "MapMenu handles active user-pin modal, category panel, quest tracker, then native map actions."
+    },
+    {
+      "path": "/tmp/witcher-feasibility-current/redkit/r4data/gameplay/gui_new/actionscript/red/game/witcher3/menus/worldmap/HubMapPinPanel.as",
+      "line": 604,
+      "claim": "D-pad already selects native categories/pins and expands the filter list."
+    },
+    {
+      "path": "/tmp/witcher-feasibility-current/redkit/r4data/gameplay/gui_new/actionscript/red/game/witcher3/menus/worldmap/HubMap.as",
+      "line": 343,
+      "claim": "L3 centers quest/player, left stick pans, right stick zooms."
+    },
+    {
+      "path": "/tmp/witcher-feasibility-current/redkit/r4data/gameplay/gui_new/actionscript/red/game/witcher3/menus/common_menu/TopBarNew.as",
+      "line": 552,
+      "claim": "L1/R1 select native previous/next CommonMenu tab."
+    },
+    {
+      "path": "/tmp/witcher-feasibility-current/ground-route-full-imports/scripts/game/gui/menus/commonMenu.ws",
+      "line": 1195,
+      "claim": "CommonMenu DefineMenuItem builds native named tabs, but is a private native script function."
+    },
+    {
+      "path": "/tmp/witcher-feasibility-current/ground-route-full-imports/scripts/game/gui/menus/commonMenu.ws",
+      "line": 2361,
+      "claim": "Native HaxGetPanelStateName is an explicit state whitelist; TravelerPlanner returns empty unchanged."
+    }
+  ],
+  "checks": {
+    "result": {
+      "checks": 22,
+      "sourceExecution": true,
+      "nativeRuntime": false
+    },
+    "mutationControlsRejected": 4,
+    "sources": [
+      {
+        "path": "/tmp/witcher-feasibility-current/redkit/r4data/gameplay/gui_new/actionscript/scaleform/clik/managers/FocusHandler.as",
+        "sha256": "8f3119c874f714f92a5d5ed688176fe9815bae6eda14c92649b2c9bdecc6fd8d"
+      },
+      {
+        "path": "/tmp/witcher-feasibility-current/redkit/r4data/gameplay/gui_new/actionscript/scaleform/clik/controls/Button.as",
+        "sha256": "fb524a7cc7cf38d4139dcef93729c2a5f9be995fba59aa7a5b4298dbd9e531c1"
+      },
+      {
+        "path": "/tmp/witcher-feasibility-current/ground-route-full-imports/scripts/game/gui/menus/commonMenu.ws",
+        "sha256": "65182abd51d8116343eda68e2d46b40a6c653e24ae2b1f7fd8788b7a17290331"
+      }
+    ],
+    "lowering": "comments/type annotations removed; AS casts preserve instanceof semantics; dispatch/focus lookup/display geometry mocked; actual source method bodies unchanged"
+  },
+  "options": [
+    {
+      "option": "A real Planner tab in the native CommonMenu navigation",
+      "status": "recommended next route investigation; not implemented",
+      "why": "Native L1/R1 would retain their existing tab-navigation role, with an added real destination rather than being intercepted by MapMenu.",
+      "requiredProof": [
+        "Exact distinct menu/resource registration or safe same-MapMenu state bridge. Current state converter rejects unknown states.",
+        "Native tab population/restrictions and current saved menu state behavior preserved, including Ciri/fast-travel/merchant contexts.",
+        "Native/controller focus and return to unchanged MapMenu proved.",
+        "Inside Planner, explicit focus navigation reaches Next/Follow/Settings and current rows without automatic tracking."
+      ]
+    },
+    {
+      "option": "Append a Planner destination to native map category navigation",
+      "status": "not approved as a minimal repair",
+      "why": "Categories represent map filters; an action would need a new explicit item type and behavior. The current wraparound/select-category contract changes, and no separate safe action seam was established."
+    },
+    {
+      "option": "User-explicit new native action allocation",
+      "status": "possible alternative only after real registration/binding proof",
+      "why": "Must use an explicitly chosen allocation and remapping-aware conflict checks. No combination or ordinary button was assumed free."
+    },
+    {
+      "option": "Controller pointer/mouse pathway",
+      "status": "platform-specific existing pathway; not ordinary-pad parity",
+      "why": "Mouse/tap entry remains functional. A controller pointer feature or external mapping is not proven available for the ordinary physical controller."
+    }
+  ],
+  "rejectedShortcuts": [
+    "P DebugInput",
+    "N Meditation",
+    "R1 native tabs",
+    "L2/R2 tracked quest/objective",
+    "F tracked quest",
+    "C native map zoom",
+    "L3 center quest/player",
+    "R3 quest tracker",
+    "D-pad map categories/pins"
+  ],
+  "notImplemented": [
+    "No automatic focus at map initialization",
+    "No borrowed global/reserved key or controller shortcut",
+    "No fake category/filter item",
+    "No claimed physical-controller access or native focus geometry proof"
+  ],
+  "changes": "New private experiment and evidence only; no repository/source/resource/Windows mutations.",
+  "sources": [
+    {
+      "path": "/tmp/witcher-feasibility-current/redkit/r4data/gameplay/gui_new/actionscript/scaleform/clik/managers/FocusHandler.as",
+      "sha256": "8f3119c874f714f92a5d5ed688176fe9815bae6eda14c92649b2c9bdecc6fd8d"
+    },
+    {
+      "path": "/tmp/witcher-feasibility-current/redkit/r4data/gameplay/gui_new/actionscript/scaleform/clik/controls/Button.as",
+      "sha256": "fb524a7cc7cf38d4139dcef93729c2a5f9be995fba59aa7a5b4298dbd9e531c1"
+    },
+    {
+      "path": "/tmp/witcher-feasibility-current/redkit/r4data/gameplay/gui_new/actionscript/red/core/CoreMenu.as",
+      "sha256": "71526258449120a43e14438debb2c401f3be8632b2d0fb083c6bcda97f31e1c0"
+    },
+    {
+      "path": "/tmp/witcher-feasibility-current/redkit/r4data/gameplay/gui_new/actionscript/red/game/witcher3/controls/InputFeedbackButton.as",
+      "sha256": "6349ad44879fb3b8915c30c6fdfb554c8343440f74a828f80b2115e8c2bc4d54"
+    },
+    {
+      "path": "/tmp/witcher-feasibility-current/redkit/r4data/gameplay/gui_new/actionscript/red/game/witcher3/menus/worldmap/MapMenu.as",
+      "sha256": "38e324e14746c344b3d44aa81af182a45c0ed021e0cb54ecf909b96d52bef825"
+    },
+    {
+      "path": "/tmp/witcher-feasibility-current/redkit/r4data/gameplay/gui_new/actionscript/red/game/witcher3/menus/worldmap/HubMap.as",
+      "sha256": "4c1b664fab16525be2b9fcc4dc220631b8ede52c5069085b77c8fa21b18e21a3"
+    },
+    {
+      "path": "/tmp/witcher-feasibility-current/redkit/r4data/gameplay/gui_new/actionscript/red/game/witcher3/menus/worldmap/HubMapPinPanel.as",
+      "sha256": "da5cd4c4cc1501557fdb7b2adc56b494604281287a17c8ee7fd94ed2de113897"
+    },
+    {
+      "path": "/tmp/witcher-feasibility-current/redkit/r4data/gameplay/gui_new/actionscript/red/game/witcher3/menus/common_menu/TopBarNew.as",
+      "sha256": "30852a7e548c9ae37a2cf9d6f85dcac9d0f4a1139a3a7d59eebd7d492c52edf8"
+    },
+    {
+      "path": "/tmp/witcher-feasibility-current/ground-route-full-imports/scripts/game/gui/menus/commonMenu.ws",
+      "sha256": "65182abd51d8116343eda68e2d46b40a6c653e24ae2b1f7fd8788b7a17290331"
+    }
+  ],
+  "followupValidationGate": [
+    "Source-backed native entry registration first, then standalone candidate source/bytecode tests.",
+    "Cold native map test preserves occupied controls before/after panel, followed by physical-controller focus/actions/Back testing.",
+    "Render evidence and controller device changes are separate from syntax-only behavior tests."
+  ],
+  "existingV8Regression": {
+    "actualControlCases": 55,
+    "mutationControlsRejected": 32,
+    "fragmentSHA256": "7cd58fd88403273352ff193816e2c65f3627a24863ef086bd1e18b9e2a80a247",
+    "nativeRuntime": false
+  }
+}

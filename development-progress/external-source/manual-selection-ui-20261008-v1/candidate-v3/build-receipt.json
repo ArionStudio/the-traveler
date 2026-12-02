@@ -1,0 +1,46 @@
+{
+  "kind": "private-manual-ui-ffdec-candidate-v3",
+  "hashes": {
+    "mod-development/native-ui-probe/source/PlannerManualSelection.as.inc": "4783e73c30c92e95dcd8ff5e72a2432ab54931b4b79f86309cbf60732f8a8ed3",
+    "mod-development/native-ui-probe/compose-manual-selection.py": "21dc4de31ad32e3d5c03f77e4f252ce1167dd93c8b8bc540ce5bb2d252845f1d",
+    "mod-development/native-ui-probe/test-manual-selection-ui.py": "689c089afbcd961d98fa360fbea27b19964ec3ad5b35504e80ec5f9f2b660cd1",
+    "/tmp/witcher-audit/planner-manual-selection-v3/source/ui/MapMenu.as": "59ad3e34de4503ab11750dacd0eb4a90139eb133e9dbc48e625d1017d880d6be",
+    "/tmp/witcher-audit/planner-manual-selection-v3/panel_worldmap.candidate.swf": "2ca58dedefc25ddc91038a0057a4c6c2eb414683c1b181d668c4704549943c91"
+  },
+  "baselineSourceSHA256": "d30ec56a77621cc5d0b278f4a9e4d7237bc008c11e7e67e918ebd9a9951f9ed2",
+  "baselineSWFSHA256": "c650260370207ac2794ba830111cc7a36d890adad68452b32d45ef9b6ef6a826",
+  "supportArtifact": "../TravelerManualSelection.abc",
+  "supportClasses": 2,
+  "supportBodies": 57,
+  "compileExitCode": 0,
+  "readbackExitCode": 0,
+  "nativeNonABCTagsByteIdentical": 852,
+  "classCounts": {
+    "Browser": 1,
+    "ManualSelection": 1,
+    "MapMenu": 1
+  },
+  "manualTraits": 52,
+  "actualOwnedControlCases": 22,
+  "behavioralMutants": 8,
+  "independentSourceReview": "journal_adapter passed frozen hashes and private three-counterexample harness",
+  "formatterUnchanged": true,
+  "routeMethodsUnchanged": true,
+  "requiredLocalizationSHA256": "9f92a090b55fa08a3838f32509e6fe1f19d05f0035f208e9d53307742af41fdc",
+  "nativeImportVerified": false,
+  "nativeRenderingVerified": false,
+  "nativeRuntimeVerified": false,
+  "windowsActions": false,
+  "originalProjectFilesChanged": false,
+  "buildCommand": [
+    "java",
+    "-jar",
+    "/tmp/witcher-audit/ffdec/ffdec-cli.jar",
+    "-onerror",
+    "abort",
+    "-importScript",
+    "/tmp/witcher-audit/planner-manual-selection-v2/with-manual.swf",
+    "/tmp/witcher-audit/planner-manual-selection-v3/panel_worldmap.candidate.swf",
+    "/tmp/witcher-audit/planner-manual-selection-v3/scripts"
+  ]
+}

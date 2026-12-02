@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "offlineCases": 16,
+  "exactDeltaVerified": true,
+  "WindowsOperationsPerformedByPreparer": false,
+  "failedImportPreserved": true,
+  "timeoutStatusRejected": true,
+  "helperReview": "Local helper reads both pipes asynchronously before bounded WaitForExit; no synchronous pipe-fill wait found.",
+  "logReview": "Imported file logged at11 seconds. Init.bnk fatal startup assertions also appear in4 prior imports that exited0. These messages do not establish the timeout cause.",
+  "initialTemporaryDirectoryFailure": "Root filesystem full; tests repeated successfully with TMPDIR under /mnt/data.",
+  "pins": {
+    "worldmap/import-candidate.py": "a8d06baf35cd60e94477d0a201805a6cd6403a1e5e9ea85ab607bbff64845473",
+    "ingamemenu/import-candidate.py": "a40faad3d9cb1760b228c9f67e1e73ee682024b14124f87202a565bafbb2bd66",
+    "prepare-deployment.py": "c97aee1ef429ca4a1c10cf9dd190ad10c342d5d41376ebb590b9c46ab26a212a",
+    "test-preparation.py": "85cd71405be27e21e43695071c8ca6d4d3eb456475ec00705c0b1ca6aec41e46",
+    "preparation.json": "88de2be48d86c9cfb942621ed3e985d302dd3c33274ee3915dba5857fe8b8dda"
+  }
+}

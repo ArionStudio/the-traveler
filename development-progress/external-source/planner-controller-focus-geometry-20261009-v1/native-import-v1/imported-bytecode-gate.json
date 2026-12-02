@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "valid": true,
+  "methodsChecked": 332,
+  "instructionsChecked": 33539,
+  "reachableInstructions": 33534,
+  "exceptionMethods": 1,
+  "exceptionHandlersSupported": true,
+  "exceptionEdgesConservative": true,
+  "typeVerification": false,
+  "nativeRuntimeVerified": false,
+  "failureCount": 0,
+  "failures": [],
+  "artifact": "/mnt/data/user/agent-state/the-traveler/planner-controller-focus-geometry-20261009-v1/native-import-v1/panel_worldmap.gfx",
+  "artifactSHA256": "b5b5fe71c1210b034eadb241283e22d522be8293ad9ddd5fca494fe492cee3bc",
+  "validatorSourceSHA256": "5a6907979f5ad256c389ff8e57acfa02a49b7d4fa6a6bfc87992f9cd7ec91915",
+  "ffdecJarSHA256": "2e368522ea8ae2b5644851a5dad3ead4053d978b247af3d4a3b1ae152817592d",
+  "ownedClasses": [
+    "TravelerJournalBrowser",
+    "TravelerManualSelection",
+    "TravelerRouteCandidateAdapter",
+    "TravelerRouteEligibility",
+    "TravelerNextDestination",
+    "TravelerDeferredStops"
+  ],
+  "ownedMapPrefixes": [
+    "wp",
+    "wm",
+    "wj",
+    "nd",
+    "rp",
+    "ep",
+    "rs",
+    "df",
+    "cf",
+    "pt",
+    "Configure",
+    "Request",
+    "Get",
+    "Open",
+    "ApplyTraveler"
+  ]
+}

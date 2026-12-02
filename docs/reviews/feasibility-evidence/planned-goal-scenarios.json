@@ -1,0 +1,133 @@
+{
+  "format": "witcher-planned-goal-scenarios-v1",
+  "atUtc": "2026-10-06T12:19:26.339661+00:00",
+  "scope": "Synthetic acceptance cases for accepted goal requirements and unresolved interactions. No claim these identifiers name real game quests.",
+  "executionStatus": "not-run",
+  "nativeRuntimeTested": false,
+  "parentProbes": [
+    "G2-run-goals",
+    "G1-achievement-read",
+    "G2-achievement-goals"
+  ],
+  "cases": [
+    {
+      "id": "full-scope-default",
+      "input": "Eligible world actions A, B, C; selected goal requires B.",
+      "expected": "Default retains A, B, C, prioritizes B subject to dependencies, level and cutoff constraints.",
+      "status": "not-run",
+      "contractStatus": "planned"
+    },
+    {
+      "id": "explicit-goal-only",
+      "input": "Same world and selected goal; player changes scope to goals only.",
+      "expected": "Route contains B and its required actions; A/C remain unfinished and ordinary map markers obey visibility settings.",
+      "status": "not-run",
+      "contractStatus": "planned"
+    },
+    {
+      "id": "same-action-many-goals",
+      "input": "Two compatible goals both require the same action A.",
+      "expected": "One action and compatible visit, two goal links. No duplicate completion.",
+      "status": "not-run",
+      "contractStatus": "planned"
+    },
+    {
+      "id": "verified-goal-conflict",
+      "input": "Selected G1 requires option X; new G2 requires mutually exclusive option Y.",
+      "expected": "Reject G2 addition with G1 and verified conflicting choice explanation; selected goals and planned route remain unchanged.",
+      "status": "not-run",
+      "contractStatus": "planned"
+    },
+    {
+      "id": "uncertain-goal-conflict",
+      "input": "Rules omit a relevant choice path, no verified incompatibility proof.",
+      "expected": "Label incomplete compatibility/reachability evidence. No fabricated hard conflict or confirmed feasibility.",
+      "status": "not-run",
+      "contractStatus": "planned"
+    },
+    {
+      "id": "auto-plan-required-choices",
+      "input": "Add a goal with verified necessary future option X.",
+      "expected": "Set X as planned, update conditional route. No executed dialogue or actual completion.",
+      "status": "not-run",
+      "contractStatus": "planned"
+    },
+    {
+      "id": "multiple-valid-paths",
+      "input": "Goal supports verified alternatives X or Y, neither alone is necessary.",
+      "expected": "Preserve verified alternatives and any compatible existing plan; do not present one option as uniquely compulsory.",
+      "status": "not-run",
+      "contractStatus": "planned"
+    },
+    {
+      "id": "actual-choice-overrides-plan",
+      "input": "Planned X, game records verified actual Y.",
+      "expected": "Actual Y drives availability/routing; goal consequences explained, planned X is not fact.",
+      "status": "not-run",
+      "contractStatus": "planned"
+    },
+    {
+      "id": "branch-goal-copy",
+      "input": "Fork on a verified actual consequential divergence.",
+      "expected": "Child initially gets independent copy of goals; changing child goal does not change parent plan or copy later parent completion as fact.",
+      "status": "not-run",
+      "contractStatus": "planned"
+    },
+    {
+      "id": "old-save-account-unlocked",
+      "input": "Steam account unlocked achievement, loaded older snapshot lacks current requirements.",
+      "expected": "Account status stays unlocked; active snapshot requirements are not automatically complete.",
+      "status": "not-run",
+      "contractStatus": "planned"
+    },
+    {
+      "id": "counter-minus-one",
+      "input": "Native statistic read is -1 or registration unavailable.",
+      "expected": "Show unavailable/unknown, no 0-percent or guessed progress.",
+      "status": "not-run",
+      "contractStatus": "planned"
+    },
+    {
+      "id": "counter-streak-reset",
+      "input": "Verified streak counter is incremented then reset by normal game logic.",
+      "expected": "Read current verified semantics; do not call an earlier peak accumulated lifetime progress or change native counter.",
+      "status": "not-run",
+      "contractStatus": "planned"
+    },
+    {
+      "id": "empty-route-nonspatial",
+      "input": "Goal requires a combat streak or difficulty condition with no currently required world stop.",
+      "expected": "Explain non-location requirement; empty route does not imply achievement or goal completion.",
+      "status": "not-run",
+      "contractStatus": "planned"
+    },
+    {
+      "id": "level-and-deadline",
+      "input": "Goal-related stop exceeds player level+5 and has verified approaching cutoff.",
+      "expected": "Postpone high-level stop, retain risk explanation and offer cutoff detour; destination changes only on acceptance.",
+      "status": "not-run",
+      "contractStatus": "planned"
+    },
+    {
+      "id": "native-unlock-only",
+      "input": "Planner knows verified tasks are fulfilled, but Steam read is unavailable/unready.",
+      "expected": "Requirements and platform status remain separate; do not invoke unlock or certify Steam achievement.",
+      "status": "not-run",
+      "contractStatus": "planned"
+    },
+    {
+      "id": "goal-removal-planned-choice-origin",
+      "input": "Remove goal G that produced planned choice X also used by G2 or edited manually.",
+      "expected": "During goal deletion show related planned choices, manual edits and shared-goal dependencies; player selects keep/remove. Cancel changes nothing. Actual decisions are not removable.",
+      "status": "not-run",
+      "contractStatus": "accepted"
+    },
+    {
+      "id": "past-choice-unattainable-goal",
+      "input": "User inspects a goal that a verified actual past choice has made unavailable.",
+      "expected": "Keep description and verified actual-choice reason visible; reject active addition for current branch. If an already-selected goal later becomes unavailable, retain it visibly with the reason, no fictitious route.",
+      "status": "not-run",
+      "contractStatus": "accepted"
+    }
+  ]
+}

@@ -1,0 +1,1010 @@
+[
+  {
+    "offset": "0x0",
+    "address": "0x7ffae7e32773",
+    "module": {
+      "name": "C:\\Windows\\System32\\KERNELBASE.dll",
+      "rva": "0x22773",
+      "base": "0x7ffae7e10000"
+    }
+  },
+  {
+    "offset": "0x2f0",
+    "address": "0x7ffae7e32641",
+    "module": {
+      "name": "C:\\Windows\\System32\\KERNELBASE.dll",
+      "rva": "0x22641",
+      "base": "0x7ffae7e10000"
+    }
+  },
+  {
+    "offset": "0x330",
+    "address": "0x7ffae95712b0",
+    "module": {
+      "name": "C:\\Windows\\System32\\kernel32.dll",
+      "rva": "0x512b0",
+      "base": "0x7ffae9520000"
+    }
+  },
+  {
+    "offset": "0x370",
+    "address": "0x7ffae81bd9a0",
+    "module": {
+      "name": "C:\\Windows\\System32\\KERNELBASE.dll",
+      "rva": "0x3ad9a0",
+      "base": "0x7ffae7e10000"
+    }
+  },
+  {
+    "offset": "0x408",
+    "address": "0x7ffae80f52f0",
+    "module": {
+      "name": "C:\\Windows\\System32\\KERNELBASE.dll",
+      "rva": "0x2e52f0",
+      "base": "0x7ffae7e10000"
+    }
+  },
+  {
+    "offset": "0x4a8",
+    "address": "0x7ffae9520000",
+    "module": {
+      "name": "C:\\Windows\\System32\\kernel32.dll",
+      "rva": "0x0",
+      "base": "0x7ffae9520000"
+    }
+  },
+  {
+    "offset": "0x4b0",
+    "address": "0x7ffae9598d45",
+    "module": {
+      "name": "C:\\Windows\\System32\\kernel32.dll",
+      "rva": "0x78d45",
+      "base": "0x7ffae9520000"
+    }
+  },
+  {
+    "offset": "0x4e0",
+    "address": "0x7ffae80f52f0",
+    "module": {
+      "name": "C:\\Windows\\System32\\KERNELBASE.dll",
+      "rva": "0x2e52f0",
+      "base": "0x7ffae7e10000"
+    }
+  },
+  {
+    "offset": "0x500",
+    "address": "0x7ffae7f1f0dc",
+    "module": {
+      "name": "C:\\Windows\\System32\\KERNELBASE.dll",
+      "rva": "0x10f0dc",
+      "base": "0x7ffae7e10000"
+    }
+  },
+  {
+    "offset": "0x550",
+    "address": "0x7ff6ee276133",
+    "module": {
+      "name": "C:\\WitcherMod\\verification\\desktop-runner-v1\\runtime\\568ae3db125749a98cd6387147e5eaf9\\bin\\x64_RedKit\\editor.exe",
+      "rva": "0x4176133",
+      "base": "0x7ff6ea100000"
+    }
+  },
+  {
+    "offset": "0x5d8",
+    "address": "0x7ffaeaa20000",
+    "module": {
+      "name": "C:\\Windows\\System32\\ntdll.dll",
+      "rva": "0x0",
+      "base": "0x7ffaeaa20000"
+    }
+  },
+  {
+    "offset": "0x5f0",
+    "address": "0x7ffaeab89ba0",
+    "module": {
+      "name": "C:\\Windows\\System32\\ntdll.dll",
+      "rva": "0x169ba0",
+      "base": "0x7ffaeaa20000"
+    }
+  },
+  {
+    "offset": "0x5f8",
+    "address": "0x7ffaeabcff28",
+    "module": {
+      "name": "C:\\Windows\\System32\\ntdll.dll",
+      "rva": "0x1aff28",
+      "base": "0x7ffaeaa20000"
+    }
+  },
+  {
+    "offset": "0x600",
+    "address": "0x7ffaeabcff34",
+    "module": {
+      "name": "C:\\Windows\\System32\\ntdll.dll",
+      "rva": "0x1aff34",
+      "base": "0x7ffaeaa20000"
+    }
+  },
+  {
+    "offset": "0x620",
+    "address": "0x7ffaeab44703",
+    "module": {
+      "name": "C:\\Windows\\System32\\ntdll.dll",
+      "rva": "0x124703",
+      "base": "0x7ffaeaa20000"
+    }
+  },
+  {
+    "offset": "0x630",
+    "address": "0x7ffaeabfc494",
+    "module": {
+      "name": "C:\\Windows\\System32\\ntdll.dll",
+      "rva": "0x1dc494",
+      "base": "0x7ffaeaa20000"
+    }
+  },
+  {
+    "offset": "0x668",
+    "address": "0x7ffaeaaccaec",
+    "module": {
+      "name": "C:\\Windows\\System32\\ntdll.dll",
+      "rva": "0xacaec",
+      "base": "0x7ffaeaa20000"
+    }
+  },
+  {
+    "offset": "0x680",
+    "address": "0x7ffaeabfc494",
+    "module": {
+      "name": "C:\\Windows\\System32\\ntdll.dll",
+      "rva": "0x1dc494",
+      "base": "0x7ffaeaa20000"
+    }
+  },
+  {
+    "offset": "0x690",
+    "address": "0x7ffaeab854ff",
+    "module": {
+      "name": "C:\\Windows\\System32\\ntdll.dll",
+      "rva": "0x1654ff",
+      "base": "0x7ffaeaa20000"
+    }
+  },
+  {
+    "offset": "0x6b0",
+    "address": "0x7ffaeabfc494",
+    "module": {
+      "name": "C:\\Windows\\System32\\ntdll.dll",
+      "rva": "0x1dc494",
+      "base": "0x7ffaeaa20000"
+    }
+  },
+  {
+    "offset": "0x6c0",
+    "address": "0x7ffaeaaebd25",
+    "module": {
+      "name": "C:\\Windows\\System32\\ntdll.dll",
+      "rva": "0xcbd25",
+      "base": "0x7ffaeaa20000"
+    }
+  },
+  {
+    "offset": "0x6d8",
+    "address": "0x7ffaeaaccaec",
+    "module": {
+      "name": "C:\\Windows\\System32\\ntdll.dll",
+      "rva": "0xacaec",
+      "base": "0x7ffaeaa20000"
+    }
+  },
+  {
+    "offset": "0x6e0",
+    "address": "0x7ffaeabfc494",
+    "module": {
+      "name": "C:\\Windows\\System32\\ntdll.dll",
+      "rva": "0x1dc494",
+      "base": "0x7ffaeaa20000"
+    }
+  },
+  {
+    "offset": "0x898",
+    "address": "0x7ff6f0640b78",
+    "module": {
+      "name": "C:\\WitcherMod\\verification\\desktop-runner-v1\\runtime\\568ae3db125749a98cd6387147e5eaf9\\bin\\x64_RedKit\\editor.exe",
+      "rva": "0x6540b78",
+      "base": "0x7ff6ea100000"
+    }
+  },
+  {
+    "offset": "0x9e0",
+    "address": "0x7ffa0095f064",
+    "module": {
+      "name": "C:\\WitcherMod\\verification\\desktop-runner-v1\\runtime\\568ae3db125749a98cd6387147e5eaf9\\bin\\x64_RedKit\\D3D12_0\\D3D12Core.dll",
+      "rva": "0xf064",
+      "base": "0x7ffa00950000"
+    }
+  },
+  {
+    "offset": "0xa70",
+    "address": "0x7ff6eb8cf630",
+    "module": {
+      "name": "C:\\WitcherMod\\verification\\desktop-runner-v1\\runtime\\568ae3db125749a98cd6387147e5eaf9\\bin\\x64_RedKit\\editor.exe",
+      "rva": "0x17cf630",
+      "base": "0x7ff6ea100000"
+    }
+  },
+  {
+    "offset": "0xa80",
+    "address": "0x7ff6eb8f1ccf",
+    "module": {
+      "name": "C:\\WitcherMod\\verification\\desktop-runner-v1\\runtime\\568ae3db125749a98cd6387147e5eaf9\\bin\\x64_RedKit\\editor.exe",
+      "rva": "0x17f1ccf",
+      "base": "0x7ff6ea100000"
+    }
+  },
+  {
+    "offset": "0xab0",
+    "address": "0x7ff6edaddc46",
+    "module": {
+      "name": "C:\\WitcherMod\\verification\\desktop-runner-v1\\runtime\\568ae3db125749a98cd6387147e5eaf9\\bin\\x64_RedKit\\editor.exe",
+      "rva": "0x39ddc46",
+      "base": "0x7ff6ea100000"
+    }
+  },
+  {
+    "offset": "0xac0",
+    "address": "0x7ff6eb90165e",
+    "module": {
+      "name": "C:\\WitcherMod\\verification\\desktop-runner-v1\\runtime\\568ae3db125749a98cd6387147e5eaf9\\bin\\x64_RedKit\\editor.exe",
+      "rva": "0x180165e",
+      "base": "0x7ff6ea100000"
+    }
+  },
+  {
+    "offset": "0xad0",
+    "address": "0x7ff6eb8c155a",
+    "module": {
+      "name": "C:\\WitcherMod\\verification\\desktop-runner-v1\\runtime\\568ae3db125749a98cd6387147e5eaf9\\bin\\x64_RedKit\\editor.exe",
+      "rva": "0x17c155a",
+      "base": "0x7ff6ea100000"
+    }
+  },
+  {
+    "offset": "0xae0",
+    "address": "0x7ff6ee1d16ae",
+    "module": {
+      "name": "C:\\WitcherMod\\verification\\desktop-runner-v1\\runtime\\568ae3db125749a98cd6387147e5eaf9\\bin\\x64_RedKit\\editor.exe",
+      "rva": "0x40d16ae",
+      "base": "0x7ff6ea100000"
+    }
+  },
+  {
+    "offset": "0xaf0",
+    "address": "0x7ff6ee1c4f24",
+    "module": {
+      "name": "C:\\WitcherMod\\verification\\desktop-runner-v1\\runtime\\568ae3db125749a98cd6387147e5eaf9\\bin\\x64_RedKit\\editor.exe",
+      "rva": "0x40c4f24",
+      "base": "0x7ff6ea100000"
+    }
+  },
+  {
+    "offset": "0xb00",
+    "address": "0x7ff6eb8c3a14",
+    "module": {
+      "name": "C:\\WitcherMod\\verification\\desktop-runner-v1\\runtime\\568ae3db125749a98cd6387147e5eaf9\\bin\\x64_RedKit\\editor.exe",
+      "rva": "0x17c3a14",
+      "base": "0x7ff6ea100000"
+    }
+  },
+  {
+    "offset": "0xb20",
+    "address": "0x7ffaeac0a578",
+    "module": {
+      "name": "C:\\Windows\\System32\\ntdll.dll",
+      "rva": "0x1ea578",
+      "base": "0x7ffaeaa20000"
+    }
+  },
+  {
+    "offset": "0xb28",
+    "address": "0x7ffaeac0a578",
+    "module": {
+      "name": "C:\\Windows\\System32\\ntdll.dll",
+      "rva": "0x1ea578",
+      "base": "0x7ffaeaa20000"
+    }
+  },
+  {
+    "offset": "0xb30",
+    "address": "0x7ffaeaaec1ea",
+    "module": {
+      "name": "C:\\Windows\\System32\\ntdll.dll",
+      "rva": "0xcc1ea",
+      "base": "0x7ffaeaa20000"
+    }
+  },
+  {
+    "offset": "0xb50",
+    "address": "0x7ff6ee1d6bae",
+    "module": {
+      "name": "C:\\WitcherMod\\verification\\desktop-runner-v1\\runtime\\568ae3db125749a98cd6387147e5eaf9\\bin\\x64_RedKit\\editor.exe",
+      "rva": "0x40d6bae",
+      "base": "0x7ff6ea100000"
+    }
+  },
+  {
+    "offset": "0xb90",
+    "address": "0x7ffaeaaebfe9",
+    "module": {
+      "name": "C:\\Windows\\System32\\ntdll.dll",
+      "rva": "0xcbfe9",
+      "base": "0x7ffaeaa20000"
+    }
+  },
+  {
+    "offset": "0xbc0",
+    "address": "0x7ffaeaaeba43",
+    "module": {
+      "name": "C:\\Windows\\System32\\ntdll.dll",
+      "rva": "0xcba43",
+      "base": "0x7ffaeaa20000"
+    }
+  },
+  {
+    "offset": "0xbd0",
+    "address": "0x7ff6eb8bd950",
+    "module": {
+      "name": "C:\\WitcherMod\\verification\\desktop-runner-v1\\runtime\\568ae3db125749a98cd6387147e5eaf9\\bin\\x64_RedKit\\editor.exe",
+      "rva": "0x17bd950",
+      "base": "0x7ff6ea100000"
+    }
+  },
+  {
+    "offset": "0xbf0",
+    "address": "0x7ff6f0c17810",
+    "module": {
+      "name": "C:\\WitcherMod\\verification\\desktop-runner-v1\\runtime\\568ae3db125749a98cd6387147e5eaf9\\bin\\x64_RedKit\\editor.exe",
+      "rva": "0x6b17810",
+      "base": "0x7ff6ea100000"
+    }
+  },
+  {
+    "offset": "0xc10",
+    "address": "0x7ff6eb8be331",
+    "module": {
+      "name": "C:\\WitcherMod\\verification\\desktop-runner-v1\\runtime\\568ae3db125749a98cd6387147e5eaf9\\bin\\x64_RedKit\\editor.exe",
+      "rva": "0x17be331",
+      "base": "0x7ff6ea100000"
+    }
+  },
+  {
+    "offset": "0xc38",
+    "address": "0x7ffaeab44670",
+    "module": {
+      "name": "C:\\Windows\\System32\\ntdll.dll",
+      "rva": "0x124670",
+      "base": "0x7ffaeaa20000"
+    }
+  },
+  {
+    "offset": "0xc40",
+    "address": "0x7ffaeabcff34",
+    "module": {
+      "name": "C:\\Windows\\System32\\ntdll.dll",
+      "rva": "0x1aff34",
+      "base": "0x7ffaeaa20000"
+    }
+  },
+  {
+    "offset": "0xc50",
+    "address": "0x7ffaeaa20000",
+    "module": {
+      "name": "C:\\Windows\\System32\\ntdll.dll",
+      "rva": "0x0",
+      "base": "0x7ffaeaa20000"
+    }
+  },
+  {
+    "offset": "0xc88",
+    "address": "0x7ffaeaaccaec",
+    "module": {
+      "name": "C:\\Windows\\System32\\ntdll.dll",
+      "rva": "0xacaec",
+      "base": "0x7ffaeaa20000"
+    }
+  },
+  {
+    "offset": "0xc90",
+    "address": "0x7ffaeaa20000",
+    "module": {
+      "name": "C:\\Windows\\System32\\ntdll.dll",
+      "rva": "0x0",
+      "base": "0x7ffaeaa20000"
+    }
+  },
+  {
+    "offset": "0xc98",
+    "address": "0x7ffaeabfc494",
+    "module": {
+      "name": "C:\\Windows\\System32\\ntdll.dll",
+      "rva": "0x1dc494",
+      "base": "0x7ffaeaa20000"
+    }
+  },
+  {
+    "offset": "0xcb8",
+    "address": "0x7ffaeab44670",
+    "module": {
+      "name": "C:\\Windows\\System32\\ntdll.dll",
+      "rva": "0x124670",
+      "base": "0x7ffaeaa20000"
+    }
+  },
+  {
+    "offset": "0xcc0",
+    "address": "0x7ffaeabcff34",
+    "module": {
+      "name": "C:\\Windows\\System32\\ntdll.dll",
+      "rva": "0x1aff34",
+      "base": "0x7ffaeaa20000"
+    }
+  },
+  {
+    "offset": "0xd00",
+    "address": "0x7ffaeaaccac0",
+    "module": {
+      "name": "C:\\Windows\\System32\\ntdll.dll",
+      "rva": "0xacac0",
+      "base": "0x7ffaeaa20000"
+    }
+  },
+  {
+    "offset": "0xd08",
+    "address": "0x7ffaeaaccb1c",
+    "module": {
+      "name": "C:\\Windows\\System32\\ntdll.dll",
+      "rva": "0xacb1c",
+      "base": "0x7ffaeaa20000"
+    }
+  },
+  {
+    "offset": "0xd10",
+    "address": "0x7ffaeaa20000",
+    "module": {
+      "name": "C:\\Windows\\System32\\ntdll.dll",
+      "rva": "0x0",
+      "base": "0x7ffaeaa20000"
+    }
+  },
+  {
+    "offset": "0xd18",
+    "address": "0x7ffaeabfc494",
+    "module": {
+      "name": "C:\\Windows\\System32\\ntdll.dll",
+      "rva": "0x1dc494",
+      "base": "0x7ffaeaa20000"
+    }
+  },
+  {
+    "offset": "0xe20",
+    "address": "0x7ffaeab84e3e",
+    "module": {
+      "name": "C:\\Windows\\System32\\ntdll.dll",
+      "rva": "0x164e3e",
+      "base": "0x7ffaeaa20000"
+    }
+  },
+  {
+    "offset": "0xe40",
+    "address": "0x7ffa00b762e0",
+    "module": {
+      "name": "C:\\WitcherMod\\verification\\desktop-runner-v1\\runtime\\568ae3db125749a98cd6387147e5eaf9\\bin\\x64_RedKit\\D3D12_0\\D3D12Core.dll",
+      "rva": "0x2262e0",
+      "base": "0x7ffa00950000"
+    }
+  },
+  {
+    "offset": "0xf20",
+    "address": "0x7ffaeaaccaec",
+    "module": {
+      "name": "C:\\Windows\\System32\\ntdll.dll",
+      "rva": "0xacaec",
+      "base": "0x7ffaeaa20000"
+    }
+  },
+  {
+    "offset": "0xf98",
+    "address": "0x7ff6f0640b78",
+    "module": {
+      "name": "C:\\WitcherMod\\verification\\desktop-runner-v1\\runtime\\568ae3db125749a98cd6387147e5eaf9\\bin\\x64_RedKit\\editor.exe",
+      "rva": "0x6540b78",
+      "base": "0x7ff6ea100000"
+    }
+  },
+  {
+    "offset": "0x10d0",
+    "address": "0x7ff6ee288eb5",
+    "module": {
+      "name": "C:\\WitcherMod\\verification\\desktop-runner-v1\\runtime\\568ae3db125749a98cd6387147e5eaf9\\bin\\x64_RedKit\\editor.exe",
+      "rva": "0x4188eb5",
+      "base": "0x7ff6ea100000"
+    }
+  },
+  {
+    "offset": "0x10f0",
+    "address": "0x7ff6f1cda810",
+    "module": {
+      "name": "C:\\WitcherMod\\verification\\desktop-runner-v1\\runtime\\568ae3db125749a98cd6387147e5eaf9\\bin\\x64_RedKit\\editor.exe",
+      "rva": "0x7bda810",
+      "base": "0x7ff6ea100000"
+    }
+  },
+  {
+    "offset": "0x1190",
+    "address": "0x7ffa00b187ad",
+    "module": {
+      "name": "C:\\WitcherMod\\verification\\desktop-runner-v1\\runtime\\568ae3db125749a98cd6387147e5eaf9\\bin\\x64_RedKit\\D3D12_0\\D3D12Core.dll",
+      "rva": "0x1c87ad",
+      "base": "0x7ffa00950000"
+    }
+  },
+  {
+    "offset": "0x1220",
+    "address": "0x7ffa0097532e",
+    "module": {
+      "name": "C:\\WitcherMod\\verification\\desktop-runner-v1\\runtime\\568ae3db125749a98cd6387147e5eaf9\\bin\\x64_RedKit\\D3D12_0\\D3D12Core.dll",
+      "rva": "0x2532e",
+      "base": "0x7ffa00950000"
+    }
+  },
+  {
+    "offset": "0x1230",
+    "address": "0x7ff9f5b374d3",
+    "module": {
+      "name": "C:\\Windows\\System32\\DriverStore\\FileRepository\\u0204590.inf_amd64_0754b25bda73969e\\B026564\\amdxc64.dll",
+      "rva": "0x4d74d3",
+      "base": "0x7ff9f5660000"
+    }
+  },
+  {
+    "offset": "0x1250",
+    "address": "0x7ff9f5a4035b",
+    "module": {
+      "name": "C:\\Windows\\System32\\DriverStore\\FileRepository\\u0204590.inf_amd64_0754b25bda73969e\\B026564\\amdxc64.dll",
+      "rva": "0x3e035b",
+      "base": "0x7ff9f5660000"
+    }
+  },
+  {
+    "offset": "0x1280",
+    "address": "0x7ff9f580a421",
+    "module": {
+      "name": "C:\\Windows\\System32\\DriverStore\\FileRepository\\u0204590.inf_amd64_0754b25bda73969e\\B026564\\amdxc64.dll",
+      "rva": "0x1aa421",
+      "base": "0x7ff9f5660000"
+    }
+  },
+  {
+    "offset": "0x12b0",
+    "address": "0x7ffa009d5cef",
+    "module": {
+      "name": "C:\\WitcherMod\\verification\\desktop-runner-v1\\runtime\\568ae3db125749a98cd6387147e5eaf9\\bin\\x64_RedKit\\D3D12_0\\D3D12Core.dll",
+      "rva": "0x85cef",
+      "base": "0x7ffa00950000"
+    }
+  },
+  {
+    "offset": "0x1328",
+    "address": "0x7ff6ee2831cd",
+    "module": {
+      "name": "C:\\WitcherMod\\verification\\desktop-runner-v1\\runtime\\568ae3db125749a98cd6387147e5eaf9\\bin\\x64_RedKit\\editor.exe",
+      "rva": "0x41831cd",
+      "base": "0x7ff6ea100000"
+    }
+  },
+  {
+    "offset": "0x13b8",
+    "address": "0x7ff6ee2831cd",
+    "module": {
+      "name": "C:\\WitcherMod\\verification\\desktop-runner-v1\\runtime\\568ae3db125749a98cd6387147e5eaf9\\bin\\x64_RedKit\\editor.exe",
+      "rva": "0x41831cd",
+      "base": "0x7ff6ea100000"
+    }
+  },
+  {
+    "offset": "0x1440",
+    "address": "0x7ffa00b35364",
+    "module": {
+      "name": "C:\\WitcherMod\\verification\\desktop-runner-v1\\runtime\\568ae3db125749a98cd6387147e5eaf9\\bin\\x64_RedKit\\D3D12_0\\D3D12Core.dll",
+      "rva": "0x1e5364",
+      "base": "0x7ffa00950000"
+    }
+  },
+  {
+    "offset": "0x14e0",
+    "address": "0x7ffa009c1d08",
+    "module": {
+      "name": "C:\\WitcherMod\\verification\\desktop-runner-v1\\runtime\\568ae3db125749a98cd6387147e5eaf9\\bin\\x64_RedKit\\D3D12_0\\D3D12Core.dll",
+      "rva": "0x71d08",
+      "base": "0x7ffa00950000"
+    }
+  },
+  {
+    "offset": "0x14f0",
+    "address": "0x7ff6ee1b5d67",
+    "module": {
+      "name": "C:\\WitcherMod\\verification\\desktop-runner-v1\\runtime\\568ae3db125749a98cd6387147e5eaf9\\bin\\x64_RedKit\\editor.exe",
+      "rva": "0x40b5d67",
+      "base": "0x7ff6ea100000"
+    }
+  },
+  {
+    "offset": "0x1550",
+    "address": "0x7ff6ee2831ab",
+    "module": {
+      "name": "C:\\WitcherMod\\verification\\desktop-runner-v1\\runtime\\568ae3db125749a98cd6387147e5eaf9\\bin\\x64_RedKit\\editor.exe",
+      "rva": "0x41831ab",
+      "base": "0x7ff6ea100000"
+    }
+  },
+  {
+    "offset": "0x1620",
+    "address": "0x7ff6ee283514",
+    "module": {
+      "name": "C:\\WitcherMod\\verification\\desktop-runner-v1\\runtime\\568ae3db125749a98cd6387147e5eaf9\\bin\\x64_RedKit\\editor.exe",
+      "rva": "0x4183514",
+      "base": "0x7ff6ea100000"
+    }
+  },
+  {
+    "offset": "0x1668",
+    "address": "0x7ff6f54b1d80",
+    "module": {
+      "name": "C:\\WitcherMod\\verification\\desktop-runner-v1\\runtime\\568ae3db125749a98cd6387147e5eaf9\\bin\\x64_RedKit\\editor.exe",
+      "rva": "0xb3b1d80",
+      "base": "0x7ff6ea100000"
+    }
+  },
+  {
+    "offset": "0x1680",
+    "address": "0x7ff6ee2428fb",
+    "module": {
+      "name": "C:\\WitcherMod\\verification\\desktop-runner-v1\\runtime\\568ae3db125749a98cd6387147e5eaf9\\bin\\x64_RedKit\\editor.exe",
+      "rva": "0x41428fb",
+      "base": "0x7ff6ea100000"
+    }
+  },
+  {
+    "offset": "0x16c0",
+    "address": "0x7ff6ee22b458",
+    "module": {
+      "name": "C:\\WitcherMod\\verification\\desktop-runner-v1\\runtime\\568ae3db125749a98cd6387147e5eaf9\\bin\\x64_RedKit\\editor.exe",
+      "rva": "0x412b458",
+      "base": "0x7ff6ea100000"
+    }
+  },
+  {
+    "offset": "0x16f8",
+    "address": "0x7ff6f1cc44c0",
+    "module": {
+      "name": "C:\\WitcherMod\\verification\\desktop-runner-v1\\runtime\\568ae3db125749a98cd6387147e5eaf9\\bin\\x64_RedKit\\editor.exe",
+      "rva": "0x7bc44c0",
+      "base": "0x7ff6ea100000"
+    }
+  },
+  {
+    "offset": "0x17c0",
+    "address": "0x7ff6f5f22a00",
+    "module": {
+      "name": "C:\\WitcherMod\\verification\\desktop-runner-v1\\runtime\\568ae3db125749a98cd6387147e5eaf9\\bin\\x64_RedKit\\editor.exe",
+      "rva": "0xbe22a00",
+      "base": "0x7ff6ea100000"
+    }
+  },
+  {
+    "offset": "0x17d0",
+    "address": "0x7ff6ea5ba8fe",
+    "module": {
+      "name": "C:\\WitcherMod\\verification\\desktop-runner-v1\\runtime\\568ae3db125749a98cd6387147e5eaf9\\bin\\x64_RedKit\\editor.exe",
+      "rva": "0x4ba8fe",
+      "base": "0x7ff6ea100000"
+    }
+  },
+  {
+    "offset": "0x1810",
+    "address": "0x7ff6edadfed9",
+    "module": {
+      "name": "C:\\WitcherMod\\verification\\desktop-runner-v1\\runtime\\568ae3db125749a98cd6387147e5eaf9\\bin\\x64_RedKit\\editor.exe",
+      "rva": "0x39dfed9",
+      "base": "0x7ff6ea100000"
+    }
+  },
+  {
+    "offset": "0x1840",
+    "address": "0x7ff6ee17400f",
+    "module": {
+      "name": "C:\\WitcherMod\\verification\\desktop-runner-v1\\runtime\\568ae3db125749a98cd6387147e5eaf9\\bin\\x64_RedKit\\editor.exe",
+      "rva": "0x407400f",
+      "base": "0x7ff6ea100000"
+    }
+  },
+  {
+    "offset": "0x1900",
+    "address": "0x7ff6ee28689e",
+    "module": {
+      "name": "C:\\WitcherMod\\verification\\desktop-runner-v1\\runtime\\568ae3db125749a98cd6387147e5eaf9\\bin\\x64_RedKit\\editor.exe",
+      "rva": "0x418689e",
+      "base": "0x7ff6ea100000"
+    }
+  },
+  {
+    "offset": "0x1910",
+    "address": "0x7ff6eb8e7c7a",
+    "module": {
+      "name": "C:\\WitcherMod\\verification\\desktop-runner-v1\\runtime\\568ae3db125749a98cd6387147e5eaf9\\bin\\x64_RedKit\\editor.exe",
+      "rva": "0x17e7c7a",
+      "base": "0x7ff6ea100000"
+    }
+  },
+  {
+    "offset": "0x1940",
+    "address": "0x7ff6eb8d1af9",
+    "module": {
+      "name": "C:\\WitcherMod\\verification\\desktop-runner-v1\\runtime\\568ae3db125749a98cd6387147e5eaf9\\bin\\x64_RedKit\\editor.exe",
+      "rva": "0x17d1af9",
+      "base": "0x7ff6ea100000"
+    }
+  },
+  {
+    "offset": "0x1960",
+    "address": "0x7ff6eb8f1ccf",
+    "module": {
+      "name": "C:\\WitcherMod\\verification\\desktop-runner-v1\\runtime\\568ae3db125749a98cd6387147e5eaf9\\bin\\x64_RedKit\\editor.exe",
+      "rva": "0x17f1ccf",
+      "base": "0x7ff6ea100000"
+    }
+  },
+  {
+    "offset": "0x1980",
+    "address": "0x7ff6f585b4b0",
+    "module": {
+      "name": "C:\\WitcherMod\\verification\\desktop-runner-v1\\runtime\\568ae3db125749a98cd6387147e5eaf9\\bin\\x64_RedKit\\editor.exe",
+      "rva": "0xb75b4b0",
+      "base": "0x7ff6ea100000"
+    }
+  },
+  {
+    "offset": "0x1988",
+    "address": "0x7ff6ea100000",
+    "module": {
+      "name": "C:\\WitcherMod\\verification\\desktop-runner-v1\\runtime\\568ae3db125749a98cd6387147e5eaf9\\bin\\x64_RedKit\\editor.exe",
+      "rva": "0x0",
+      "base": "0x7ff6ea100000"
+    }
+  },
+  {
+    "offset": "0x19d0",
+    "address": "0x7ff6edfab85e",
+    "module": {
+      "name": "C:\\WitcherMod\\verification\\desktop-runner-v1\\runtime\\568ae3db125749a98cd6387147e5eaf9\\bin\\x64_RedKit\\editor.exe",
+      "rva": "0x3eab85e",
+      "base": "0x7ff6ea100000"
+    }
+  },
+  {
+    "offset": "0x1a00",
+    "address": "0x7ff6f5f22a00",
+    "module": {
+      "name": "C:\\WitcherMod\\verification\\desktop-runner-v1\\runtime\\568ae3db125749a98cd6387147e5eaf9\\bin\\x64_RedKit\\editor.exe",
+      "rva": "0xbe22a00",
+      "base": "0x7ff6ea100000"
+    }
+  },
+  {
+    "offset": "0x1a28",
+    "address": "0x7ff6ea100000",
+    "module": {
+      "name": "C:\\WitcherMod\\verification\\desktop-runner-v1\\runtime\\568ae3db125749a98cd6387147e5eaf9\\bin\\x64_RedKit\\editor.exe",
+      "rva": "0x0",
+      "base": "0x7ff6ea100000"
+    }
+  },
+  {
+    "offset": "0x1a30",
+    "address": "0x7ff6efe0d3fb",
+    "module": {
+      "name": "C:\\WitcherMod\\verification\\desktop-runner-v1\\runtime\\568ae3db125749a98cd6387147e5eaf9\\bin\\x64_RedKit\\editor.exe",
+      "rva": "0x5d0d3fb",
+      "base": "0x7ff6ea100000"
+    }
+  },
+  {
+    "offset": "0x1a70",
+    "address": "0x7ff6edfacf9b",
+    "module": {
+      "name": "C:\\WitcherMod\\verification\\desktop-runner-v1\\runtime\\568ae3db125749a98cd6387147e5eaf9\\bin\\x64_RedKit\\editor.exe",
+      "rva": "0x3eacf9b",
+      "base": "0x7ff6ea100000"
+    }
+  },
+  {
+    "offset": "0x1ad0",
+    "address": "0x7ff6edfb096a",
+    "module": {
+      "name": "C:\\WitcherMod\\verification\\desktop-runner-v1\\runtime\\568ae3db125749a98cd6387147e5eaf9\\bin\\x64_RedKit\\editor.exe",
+      "rva": "0x3eb096a",
+      "base": "0x7ff6ea100000"
+    }
+  },
+  {
+    "offset": "0x1b00",
+    "address": "0x7ff6ee00ce4b",
+    "module": {
+      "name": "C:\\WitcherMod\\verification\\desktop-runner-v1\\runtime\\568ae3db125749a98cd6387147e5eaf9\\bin\\x64_RedKit\\editor.exe",
+      "rva": "0x3f0ce4b",
+      "base": "0x7ff6ea100000"
+    }
+  },
+  {
+    "offset": "0x1be0",
+    "address": "0x7ff6ede7634f",
+    "module": {
+      "name": "C:\\WitcherMod\\verification\\desktop-runner-v1\\runtime\\568ae3db125749a98cd6387147e5eaf9\\bin\\x64_RedKit\\editor.exe",
+      "rva": "0x3d7634f",
+      "base": "0x7ff6ea100000"
+    }
+  },
+  {
+    "offset": "0x1c30",
+    "address": "0x7ff6eb108da7",
+    "module": {
+      "name": "C:\\WitcherMod\\verification\\desktop-runner-v1\\runtime\\568ae3db125749a98cd6387147e5eaf9\\bin\\x64_RedKit\\editor.exe",
+      "rva": "0x1008da7",
+      "base": "0x7ff6ea100000"
+    }
+  },
+  {
+    "offset": "0x1c80",
+    "address": "0x7ff6eb15520c",
+    "module": {
+      "name": "C:\\WitcherMod\\verification\\desktop-runner-v1\\runtime\\568ae3db125749a98cd6387147e5eaf9\\bin\\x64_RedKit\\editor.exe",
+      "rva": "0x105520c",
+      "base": "0x7ff6ea100000"
+    }
+  },
+  {
+    "offset": "0x1ce0",
+    "address": "0x7ff6ea5bd47f",
+    "module": {
+      "name": "C:\\WitcherMod\\verification\\desktop-runner-v1\\runtime\\568ae3db125749a98cd6387147e5eaf9\\bin\\x64_RedKit\\editor.exe",
+      "rva": "0x4bd47f",
+      "base": "0x7ff6ea100000"
+    }
+  },
+  {
+    "offset": "0x1d68",
+    "address": "0x7ff6f0643ce8",
+    "module": {
+      "name": "C:\\WitcherMod\\verification\\desktop-runner-v1\\runtime\\568ae3db125749a98cd6387147e5eaf9\\bin\\x64_RedKit\\editor.exe",
+      "rva": "0x6543ce8",
+      "base": "0x7ff6ea100000"
+    }
+  },
+  {
+    "offset": "0x1d80",
+    "address": "0x7ff6eb0cc079",
+    "module": {
+      "name": "C:\\WitcherMod\\verification\\desktop-runner-v1\\runtime\\568ae3db125749a98cd6387147e5eaf9\\bin\\x64_RedKit\\editor.exe",
+      "rva": "0xfcc079",
+      "base": "0x7ff6ea100000"
+    }
+  },
+  {
+    "offset": "0x1dd0",
+    "address": "0x7ff6eb08463b",
+    "module": {
+      "name": "C:\\WitcherMod\\verification\\desktop-runner-v1\\runtime\\568ae3db125749a98cd6387147e5eaf9\\bin\\x64_RedKit\\editor.exe",
+      "rva": "0xf8463b",
+      "base": "0x7ff6ea100000"
+    }
+  },
+  {
+    "offset": "0x1e00",
+    "address": "0x7ff6eb068453",
+    "module": {
+      "name": "C:\\WitcherMod\\verification\\desktop-runner-v1\\runtime\\568ae3db125749a98cd6387147e5eaf9\\bin\\x64_RedKit\\editor.exe",
+      "rva": "0xf68453",
+      "base": "0x7ff6ea100000"
+    }
+  },
+  {
+    "offset": "0x1e10",
+    "address": "0x7ff6eb0cc079",
+    "module": {
+      "name": "C:\\WitcherMod\\verification\\desktop-runner-v1\\runtime\\568ae3db125749a98cd6387147e5eaf9\\bin\\x64_RedKit\\editor.exe",
+      "rva": "0xfcc079",
+      "base": "0x7ff6ea100000"
+    }
+  },
+  {
+    "offset": "0x1e90",
+    "address": "0x7ff6eb0cbf0d",
+    "module": {
+      "name": "C:\\WitcherMod\\verification\\desktop-runner-v1\\runtime\\568ae3db125749a98cd6387147e5eaf9\\bin\\x64_RedKit\\editor.exe",
+      "rva": "0xfcbf0d",
+      "base": "0x7ff6ea100000"
+    }
+  },
+  {
+    "offset": "0x21e0",
+    "address": "0x7ff6edfde7ff",
+    "module": {
+      "name": "C:\\WitcherMod\\verification\\desktop-runner-v1\\runtime\\568ae3db125749a98cd6387147e5eaf9\\bin\\x64_RedKit\\editor.exe",
+      "rva": "0x3ede7ff",
+      "base": "0x7ff6ea100000"
+    }
+  },
+  {
+    "offset": "0x2280",
+    "address": "0x7ff6ede58f2d",
+    "module": {
+      "name": "C:\\WitcherMod\\verification\\desktop-runner-v1\\runtime\\568ae3db125749a98cd6387147e5eaf9\\bin\\x64_RedKit\\editor.exe",
+      "rva": "0x3d58f2d",
+      "base": "0x7ff6ea100000"
+    }
+  },
+  {
+    "offset": "0x22c0",
+    "address": "0x7ff6edfce7f3",
+    "module": {
+      "name": "C:\\WitcherMod\\verification\\desktop-runner-v1\\runtime\\568ae3db125749a98cd6387147e5eaf9\\bin\\x64_RedKit\\editor.exe",
+      "rva": "0x3ece7f3",
+      "base": "0x7ff6ea100000"
+    }
+  },
+  {
+    "offset": "0x23b0",
+    "address": "0x7ff6eb8c58f0",
+    "module": {
+      "name": "C:\\WitcherMod\\verification\\desktop-runner-v1\\runtime\\568ae3db125749a98cd6387147e5eaf9\\bin\\x64_RedKit\\editor.exe",
+      "rva": "0x17c58f0",
+      "base": "0x7ff6ea100000"
+    }
+  },
+  {
+    "offset": "0x23f0",
+    "address": "0x7ff6ee4b6353",
+    "module": {
+      "name": "C:\\WitcherMod\\verification\\desktop-runner-v1\\runtime\\568ae3db125749a98cd6387147e5eaf9\\bin\\x64_RedKit\\editor.exe",
+      "rva": "0x43b6353",
+      "base": "0x7ff6ea100000"
+    }
+  },
+  {
+    "offset": "0x2420",
+    "address": "0x7ffae954cd87",
+    "module": {
+      "name": "C:\\Windows\\System32\\kernel32.dll",
+      "rva": "0x2cd87",
+      "base": "0x7ffae9520000"
+    }
+  },
+  {
+    "offset": "0x2450",
+    "address": "0x7ffaeaaccaec",
+    "module": {
+      "name": "C:\\Windows\\System32\\ntdll.dll",
+      "rva": "0xacaec",
+      "base": "0x7ffaeaa20000"
+    }
+  },
+  {
+    "offset": "0x2480",
+    "address": "0x7ffae7f1ed90",
+    "module": {
+      "name": "C:\\Windows\\System32\\KERNELBASE.dll",
+      "rva": "0x10ed90",
+      "base": "0x7ffae7e10000"
+    }
+  }
+]

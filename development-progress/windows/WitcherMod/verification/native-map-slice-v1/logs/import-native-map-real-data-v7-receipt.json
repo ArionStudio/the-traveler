@@ -1,0 +1,8 @@
+{
+    "Name":  "import-native-map-real-data-v7",
+    "ProcessId":  8352,
+    "StartedUtc":  "2026-10-06T23:03:39.9425290Z",
+    "Status":  "exited",
+    "ExitCode":  0,
+    "Arguments":  "import -depot=local -file=C:\\WitcherMod\\verification\\native-map-slice-v1/source/planner-real-data/panel_worldmap.swf -out=C:\\WitcherMod\\verification\\native-map-slice-v1/outputs/panel_worldmap-real-data-v7.redswf -agreetoterms -noninteractivecrash -uncookDir C:\\WitcherMod\\verification\\g0-isolated\\depot/ -workspaceDir C:\\WitcherMod\\verification\\native-map-slice-v1/workspace/"
+}

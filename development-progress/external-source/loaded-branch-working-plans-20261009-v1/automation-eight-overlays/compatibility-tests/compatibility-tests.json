@@ -1,0 +1,16 @@
+{
+  "scope": "private compatibility expectations only",
+  "sourceTestSHA256": {
+    "test_isolated_relaunch.py": "ee2953f11aae1ee7c986617790aad754375e8c7c9fae0f4bce30a75dbf5a60c9",
+    "test_isolated_cold_prepare.py": "aa54ef7e66878399d63fbe82e1bc0e9e2e0be56eceabcef768d1a72c4925fba7",
+    "test_library_runtime_overlays.py": "a8e88bf8d93542be8a2aed358c986ab6849d959ec7bfea0332d4baff834bda4f",
+    "test_preset_runtime_overlays.py": "39ae469f3824c9b65ee2f4a8df2ebd2288e502afa939f677d37047a37f0f275a"
+  },
+  "candidateTestSHA256": {
+    "test_isolated_relaunch.py": "ee2953f11aae1ee7c986617790aad754375e8c7c9fae0f4bce30a75dbf5a60c9",
+    "test_isolated_cold_prepare.py": "a02c0a511db7cb9c620c55770cd265ceb655013e7e3b1c2d3a788ac465a7d79f",
+    "test_library_runtime_overlays.py": "e33f862e47a7b7627dee0b5de46f515c3afa2bb5aad54301263722a40e0e6ea6",
+    "test_preset_runtime_overlays.py": "387a4d3bdb922c77a4083440f2ddfed7fa77865beac26b65c0fd77637605b322"
+  },
+  "sharedTestsEdited": false
+}

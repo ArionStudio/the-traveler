@@ -1,0 +1,37 @@
+{
+  "recordedAtUtc": "2026-10-11T12:03:38.344739+00:00",
+  "checks": {
+    "identity": {
+      "exitCode": 0,
+      "command": [
+        "python3",
+        "mod-development/native-ui-probe/test-authored-catalogue.py"
+      ]
+    },
+    "pages": {
+      "exitCode": 0,
+      "command": [
+        "python3",
+        "mod-development/native-ui-probe/test-authored-catalogue-pages.py"
+      ]
+    },
+    "ui": {
+      "exitCode": 0,
+      "command": [
+        "python3",
+        "mod-development/native-ui-probe/test-authored-catalogue-ui.py"
+      ]
+    },
+    "focus": {
+      "exitCode": 1,
+      "command": [
+        "python3",
+        "mod-development/native-ui-probe/test-tab-focus-deferrals.py",
+        "--candidate",
+        "/mnt/data/user/agent-state/the-traveler/completion-20261011/native71-authored-v1"
+      ]
+    }
+  },
+  "allPassed": false,
+  "nativeRuntimeClaimed": false
+}

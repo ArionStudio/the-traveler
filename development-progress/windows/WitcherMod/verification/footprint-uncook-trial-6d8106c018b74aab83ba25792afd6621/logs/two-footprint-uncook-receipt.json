@@ -1,0 +1,10 @@
+{
+    "Name":  "two-footprint-uncook",
+    "Executable":  "C:\\WitcherMod\\verification\\g0-isolated\\toolkit\\bin\\x64_RedKit\\wcc_lite.exe",
+    "GameLaunchRequested":  false,
+    "ProcessId":  19084,
+    "StartedUtc":  "2026-10-09T15:48:38.2439633Z",
+    "Status":  "exited",
+    "ExitCode":  0,
+    "Arguments":  "uncook -indir=C:/WitcherMod/verification/footprint-uncook-trial-6d8106c018b74aab83ba25792afd6621/bundled-empty/ -outdir=C:/WitcherMod/verification/footprint-uncook-trial-6d8106c018b74aab83ba25792afd6621/unbundled/ -uncookonly -uncookext=xbm -imgfmt=tga -agreetoterms -noninteractivecrash -uncookDir C:/WitcherMod/verification/g0-isolated/depot/ -workspaceDir C:/WitcherMod/verification/footprint-uncook-trial-6d8106c018b74aab83ba25792afd6621/workspace/"
+}

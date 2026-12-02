@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "sourceToken": "branch-plans-registration-v1",
+  "phase": "staged",
+  "group": "the_traveler_branch_plans",
+  "fields": 131,
+  "registryRecordsBound": 16,
+  "decodedPayloadBound": 262144,
+  "registryBanks": 2,
+  "discovery": {
+    "mode": "observed_directory_candidate",
+    "observationSHA256": "f51dfce9af4fa774e5d97d1f9789835dd105754b34fef4ecd7635b8fa7895364",
+    "completeListingDeclared": true,
+    "observedFiles": 76,
+    "matrixPath": "r4game/user_config_matrix/",
+    "nativeAutomaticXMLDiscoveryVerified": false,
+    "filelistsCreated": false
+  },
+  "files": [
+    {
+      "path": "bin/config/base/the_traveler_branch_plans.ini",
+      "sha256": "049ee86cba6d96a3875a1b433bb136dfb03e4d42036293241b199c7e51188453",
+      "bytes": 2098
+    },
+    {
+      "path": "bin/config/r4game/user_config_matrix/pc/the_traveler_branch_plans.xml",
+      "sha256": "cdbad9d24719bad962841396929d459f95c0982a15a1bc9c783ff7a00d529bc0",
+      "bytes": 275
+    }
+  ],
+  "nativeSaveBytesWritten": false,
+  "originalSaveMembershipWritten": false,
+  "registryColdDurabilityVerified": false,
+  "nativeGroupRegistered": false,
+  "nativeEffectiveConfigRootVerified": false,
+  "profileFilesWritten": false,
+  "coldRestartRequired": true
+}

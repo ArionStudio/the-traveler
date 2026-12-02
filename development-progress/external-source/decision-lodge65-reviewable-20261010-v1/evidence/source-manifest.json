@@ -1,0 +1,449 @@
+{
+  "atUtc": "2026-10-06T18:52:34.306021+00:00",
+  "method": "Read-only SSH ReadAllBytes; selected source files copied into private Linux temporary storage. No native tools, Windows writes or game launch. Filename-based candidates are verified separately by native journal GUID targets.",
+  "sourceOwner": "official installed REDkit",
+  "runtimeIdentityVerified": false,
+  "files": [
+    {
+      "relative": "quests/part_1/q302_mafia.w2phase",
+      "source": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3 REDkit\\r4data\\quests\\part_1\\q302_mafia.w2phase",
+      "bytes": 626692,
+      "sha256": "4dc03f54e8f58561c33fd40020d613ba34f40790493c401b1fbfb625c0d63194",
+      "method": "Reused previously read-only copied source; no second Windows read."
+    },
+    {
+      "relative": "quests/part_1/q303_treasure.w2phase",
+      "source": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3 REDkit\\r4data\\quests\\part_1\\q303_treasure.w2phase",
+      "bytes": 1002225,
+      "sha256": "31882f56c7582e2c56350f2f316b73faad791caed87d88b6e83c5c355444d29e",
+      "method": "Reused previously read-only copied source; no second Windows read."
+    },
+    {
+      "relative": "quests/part_3/q310_pregeels_new.w2phase",
+      "source": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3 REDkit\\r4data\\quests\\part_3\\q310_pregeels_new.w2phase",
+      "bytes": 2051415,
+      "sha256": "335eec3f8ad9bff0bbc5768fe5ee9ea2859523ed114c35965df413b4bd190a2a",
+      "method": "Reused previously read-only copied source; no second Windows read."
+    },
+    {
+      "relative": "quests/sidequests/no_mans_land/sq106_killbill.w2phase",
+      "source": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3 REDkit\\r4data\\quests\\sidequests\\no_mans_land\\sq106_killbill.w2phase",
+      "bytes": 264673,
+      "sha256": "44afcbbcaaa86a8ec18e7112c0fda4ea02e13309a99f379420fc54a88edde60e",
+      "method": "Reused previously read-only copied source; no second Windows read."
+    },
+    {
+      "relative": "quests/minor_quests/novigrad/mq3005_bad_alley.w2phase",
+      "source": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3 REDkit\\r4data\\quests\\minor_quests\\novigrad\\mq3005_bad_alley.w2phase",
+      "bytes": 112192,
+      "sha256": "fd8a8098928edf5a0a8283a9f2159023306be9ecc708d1bb0af511ba0289d3ee",
+      "method": "Reused previously read-only copied source; no second Windows read."
+    },
+    {
+      "relative": "quests/minor_quests/novigrad/mq3012_jade_statuettes.w2phase",
+      "source": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3 REDkit\\r4data\\quests\\minor_quests\\novigrad\\mq3012_jade_statuettes.w2phase",
+      "bytes": 97462,
+      "sha256": "729039822f7a222a77ed9637267effe8433a7bcf0023845d54f99bd5281af586",
+      "method": "Reused previously read-only copied source; no second Windows read."
+    },
+    {
+      "relative": "quests/minor_quests/skellige/mq2020_flesh_for_cash_business.w2phase",
+      "source": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3 REDkit\\r4data\\quests\\minor_quests\\skellige\\mq2020_flesh_for_cash_business.w2phase",
+      "bytes": 204309,
+      "sha256": "fa86472b73ef57838dd39c3f4dcb3aa9dc9676319907ac9cd5ed5d6132e7008b",
+      "method": "Reused previously read-only copied source; no second Windows read."
+    },
+    {
+      "relative": "quests/part_1/part_1_sidequests.w2phase",
+      "source": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3 REDkit\\r4data\\quests\\part_1\\part_1_sidequests.w2phase",
+      "bytes": 368100,
+      "sha256": "e7536ee89c75ef29bb5f90d961eff6ce2a7d7be7142c1d0cb959781a3a72e271",
+      "method": "Reused previously read-only copied source; no second Windows read."
+    },
+    {
+      "relative": "quests/main_npcs/default_dialogues/triss_default.w2scene",
+      "source": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3 REDkit\\r4data\\quests\\main_npcs\\default_dialogues\\triss_default.w2scene",
+      "bytes": 227142,
+      "sha256": "4bf87fe5b8dd9d5b6735c61ff19131f1e6347272712b951e6a6e14d5a82c163d",
+      "method": "Reused previously read-only copied source; no second Windows read."
+    },
+    {
+      "relative": "quests/part_3/q210_precanaris.w2phase",
+      "source": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3 REDkit\\r4data\\quests\\part_3\\q210_precanaris.w2phase",
+      "bytes": 795080,
+      "sha256": "324362b1593b70d123a3e34dfe1ab147a729553c1aeb1461766a8af72e402f34",
+      "method": "Reused previously read-only copied source; no second Windows read."
+    },
+    {
+      "relative": "quests/part_1/quest_files/q302_mafia/phases/cleaver.w2phase",
+      "source": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3 REDkit\\r4data\\quests\\part_1\\quest_files\\q302_mafia\\phases\\cleaver.w2phase",
+      "bytes": 85433,
+      "sha256": "0f01ec7798fb5966133dd4cf062ab18f4d1f6f4441a7d0691b0c5e871e6f8ddf",
+      "method": "Reused previously read-only copied source; no second Windows read."
+    },
+    {
+      "relative": "quests/part_1/quest_files/q302_mafia/phases/camp.w2phase",
+      "source": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3 REDkit\\r4data\\quests\\part_1\\quest_files\\q302_mafia\\phases\\camp.w2phase",
+      "bytes": 56156,
+      "sha256": "8ce4e789eff0cc13d10c54e7b4fda911e5898dd80656c5ce9abd99bcf50cdf62",
+      "method": "Reused previously read-only copied source; no second Windows read."
+    },
+    {
+      "relative": "quests/part_1/quest_files/q303_treasure/phases/q303_triss_outside_outpost.w2phase",
+      "source": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3 REDkit\\r4data\\quests\\part_1\\quest_files\\q303_treasure\\phases\\q303_triss_outside_outpost.w2phase",
+      "bytes": 74275,
+      "sha256": "ed3cae846b97203c56bb371aac7ae47be29bf73e579618895f579ac2f43e907c",
+      "method": "Reused previously read-only copied source; no second Windows read."
+    },
+    {
+      "relative": "quests/sidequests/no_mans_land/quest_files/sq106_killbill/scenes/sq106_04_lambert_before_vienne.w2scene",
+      "source": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3 REDkit\\r4data\\quests\\sidequests\\no_mans_land\\quest_files\\sq106_killbill\\scenes\\sq106_04_lambert_before_vienne.w2scene",
+      "bytes": 115641,
+      "sha256": "d3434a70fb0769075bbe8ad19bd246d47d3f79046b9fb35e9621534f5ed7455e",
+      "method": "Reused previously read-only copied source; no second Windows read."
+    },
+    {
+      "relative": "quests/sidequests/no_mans_land/quest_files/sq106_killbill/phases/sq106_hammond.w2phase",
+      "source": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3 REDkit\\r4data\\quests\\sidequests\\no_mans_land\\quest_files\\sq106_killbill\\phases\\sq106_hammond.w2phase",
+      "bytes": 49898,
+      "sha256": "af1c1ae0b68d1f47f57c9d3f0a58cbe1e8bb141de6557c65a6b7c0ae8122f055",
+      "method": "Reused previously read-only copied source; no second Windows read."
+    },
+    {
+      "relative": "quests/minor_quests/prologue_village/mq0001_missing_brother.w2phase",
+      "source": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3 REDkit\\r4data\\quests\\minor_quests\\prologue_village\\mq0001_missing_brother.w2phase",
+      "bytes": 407138,
+      "sha256": "f40a92b3d36078f0b6a302d56ad73b2f96374d1c14aa897d2f1d741329708a2a",
+      "method": "ReadAllBytes over SSH, no remote write."
+    },
+    {
+      "relative": "quests/minor_quests/prologue_village/mq0003_freshwater.w2phase",
+      "source": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3 REDkit\\r4data\\quests\\minor_quests\\prologue_village\\mq0003_freshwater.w2phase",
+      "bytes": 558574,
+      "sha256": "49a88df4faae047df9ed7e39bb96db2d9acd2dbb2f5f1632733117868a7e0f4b",
+      "method": "ReadAllBytes over SSH, no remote write."
+    },
+    {
+      "relative": "quests/minor_quests/prologue_village/mq0005_dwarven_blacksmith.w2phase",
+      "source": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3 REDkit\\r4data\\quests\\minor_quests\\prologue_village\\mq0005_dwarven_blacksmith.w2phase",
+      "bytes": 302091,
+      "sha256": "b5b61ae4bcfe78ef0a7b28092b42784d6b149f3cb54e5497c4f2e6b6ff656491",
+      "method": "ReadAllBytes over SSH, no remote write."
+    },
+    {
+      "relative": "quests/minor_quests/no_mans_land/mq1015_lynch.w2phase",
+      "source": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3 REDkit\\r4data\\quests\\minor_quests\\no_mans_land\\mq1015_lynch.w2phase",
+      "bytes": 80872,
+      "sha256": "8bf13394fa2a88f3b71c15f88f1d3a0116bc57c51137bb0c5e950a6a1b2f4075",
+      "method": "ReadAllBytes over SSH, no remote write."
+    },
+    {
+      "relative": "quests/minor_quests/novigrad/mq3035_emhyr.w2phase",
+      "source": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3 REDkit\\r4data\\quests\\minor_quests\\novigrad\\mq3035_emhyr.w2phase",
+      "bytes": 20007,
+      "sha256": "211f4c7dc965568d6e015f2ba57022a9cac34e65a984f3b9b152e798e57fc4b6",
+      "method": "ReadAllBytes over SSH, no remote write."
+    },
+    {
+      "relative": "quests/minor_quests/novigrad/mq3036_rosa_romance.w2phase",
+      "source": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3 REDkit\\r4data\\quests\\minor_quests\\novigrad\\mq3036_rosa_romance.w2phase",
+      "bytes": 160873,
+      "sha256": "9c75143f5750d09d8278a3ce400bc49443235a0e96e9f665bb4ef8cfe2ce2762",
+      "method": "ReadAllBytes over SSH, no remote write."
+    },
+    {
+      "relative": "quests/minor_quests/kaer_morhen/mq4005_sword.w2phase",
+      "source": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3 REDkit\\r4data\\quests\\minor_quests\\kaer_morhen\\mq4005_sword.w2phase",
+      "bytes": 57431,
+      "sha256": "b935c2cf6aff953f5cded51ddc9b5f4224794e3143171445d2fb0c79178f3453",
+      "method": "ReadAllBytes over SSH, no remote write."
+    },
+    {
+      "relative": "quests/prologue/q001_beginning.w2phase",
+      "source": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3 REDkit\\r4data\\quests\\prologue\\q001_beginning.w2phase",
+      "bytes": 918004,
+      "sha256": "525273426b4b7f3222b7f855fb9c1197aac909f6b2fb1177d045e7a5511a46f9",
+      "method": "ReadAllBytes over SSH, no remote write."
+    },
+    {
+      "relative": "quests/prologue/q002_emhyr.w2phase",
+      "source": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3 REDkit\\r4data\\quests\\prologue\\q002_emhyr.w2phase",
+      "bytes": 808310,
+      "sha256": "bce172e1ecd9627ef7bf98c74f36eaeb1f616e0ca72e1a58552b0a33a2cef3df",
+      "method": "ReadAllBytes over SSH, no remote write."
+    },
+    {
+      "relative": "quests/part_1/q103_daughter.w2phase",
+      "source": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3 REDkit\\r4data\\quests\\part_1\\q103_daughter.w2phase",
+      "bytes": 2624462,
+      "sha256": "c2a88301654693d006683b319cb516f510e6c569908e2aece073df629a7f069e",
+      "method": "ReadAllBytes over SSH, no remote write."
+    },
+    {
+      "relative": "quests/part_1/q104_mine.w2phase",
+      "source": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3 REDkit\\r4data\\quests\\part_1\\q104_mine.w2phase",
+      "bytes": 1500031,
+      "sha256": "3705ec94f4cb4ed696708963b71aa07300c18f0b9f92c9ad134cf7d8e3589f13",
+      "method": "ReadAllBytes over SSH, no remote write."
+    },
+    {
+      "relative": "quests/part_2/q106_tower.w2phase",
+      "source": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3 REDkit\\r4data\\quests\\part_2\\q106_tower.w2phase",
+      "bytes": 421385,
+      "sha256": "12464bca317ad92e429de0cb5917786a8b6df6f1af710e6b1524e0e01c5a65f8",
+      "method": "ReadAllBytes over SSH, no remote write."
+    },
+    {
+      "relative": "quests/part_2/q107_swamps.w2phase",
+      "source": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3 REDkit\\r4data\\quests\\part_2\\q107_swamps.w2phase",
+      "bytes": 424795,
+      "sha256": "5fd6fa966ae496131f93b6d42c5b3bac74ea76e3d3e33fd7f7ebe490de537bee",
+      "method": "ReadAllBytes over SSH, no remote write."
+    },
+    {
+      "relative": "quests/part_2/q109_wrapup.w2phase",
+      "source": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3 REDkit\\r4data\\quests\\part_2\\q109_wrapup.w2phase",
+      "bytes": 138614,
+      "sha256": "717b449304cca44363152a6279dcc9bde60a35668c186a854b09adea022b11ed",
+      "method": "ReadAllBytes over SSH, no remote write."
+    },
+    {
+      "relative": "quests/part_1/q203_him.w2phase",
+      "source": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3 REDkit\\r4data\\quests\\part_1\\q203_him.w2phase",
+      "bytes": 624053,
+      "sha256": "f768889ba4968c9bbbac0d82426b9c327ce91d854df86d9543f99f2179c9e77e",
+      "method": "ReadAllBytes over SSH, no remote write."
+    },
+    {
+      "relative": "quests/part_2/q206_berserkers.w2phase",
+      "source": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3 REDkit\\r4data\\quests\\part_2\\q206_berserkers.w2phase",
+      "bytes": 929587,
+      "sha256": "9bf1c81ebd03a807b84bbcafc99d1fbc2036c73b9b97adf18534234743060d74",
+      "method": "ReadAllBytes over SSH, no remote write."
+    },
+    {
+      "relative": "quests/part_2/q208_heroesmead.w2phase",
+      "source": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3 REDkit\\r4data\\quests\\part_2\\q208_heroesmead.w2phase",
+      "bytes": 156861,
+      "sha256": "327770694bc4b33a3d764c5ae1823fb0f7c2318d6e55f3628c97ab2f23573386",
+      "method": "ReadAllBytes over SSH, no remote write."
+    },
+    {
+      "relative": "quests/part_2/q308_psycho.w2phase",
+      "source": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3 REDkit\\r4data\\quests\\part_2\\q308_psycho.w2phase",
+      "bytes": 934828,
+      "sha256": "9e6cdfb791d7500ff38247070f779898ca11c9b46f5c52a9247934c6e9b2d7cf",
+      "method": "ReadAllBytes over SSH, no remote write."
+    },
+    {
+      "relative": "quests/part_2/q309_casablanca.w2phase",
+      "source": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3 REDkit\\r4data\\quests\\part_2\\q309_casablanca.w2phase",
+      "bytes": 1289413,
+      "sha256": "a5c77277b2e55a8580aa41c461be4e6c6c6be7175f5b428a671e0b5d549360a1",
+      "method": "ReadAllBytes over SSH, no remote write."
+    },
+    {
+      "relative": "quests/part_1/q401_konsylium.w2phase",
+      "source": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3 REDkit\\r4data\\quests\\part_1\\q401_konsylium.w2phase",
+      "bytes": 1691492,
+      "sha256": "227bcbc9bbd2098c96fb4c19398924e9db5f6db53c268296d258acd07580d9eb",
+      "method": "ReadAllBytes over SSH, no remote write."
+    },
+    {
+      "relative": "quests/part_2/q402_ciri.w2phase",
+      "source": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3 REDkit\\r4data\\quests\\part_2\\q402_ciri.w2phase",
+      "bytes": 418979,
+      "sha256": "00c20486f324282d178f292ac215add6318aeb2b1960e9ca9b2fc228cec3d198",
+      "method": "ReadAllBytes over SSH, no remote write."
+    },
+    {
+      "relative": "quests/part_2/q403_battle.w2phase",
+      "source": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3 REDkit\\r4data\\quests\\part_2\\q403_battle.w2phase",
+      "bytes": 1845308,
+      "sha256": "e86cee2746996af2cbc2510890dfbd8b4b83c409e3c5504d206c6a9a7ab72214",
+      "method": "ReadAllBytes over SSH, no remote write."
+    },
+    {
+      "relative": "quests/part_3/q501_eredin.w2phase",
+      "source": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3 REDkit\\r4data\\quests\\part_3\\q501_eredin.w2phase",
+      "bytes": 623571,
+      "sha256": "fb81f5a87a09574b24ef9814f3d988dd9cb1a80c3ce0638a159bf11885b8fbb5",
+      "method": "ReadAllBytes over SSH, no remote write."
+    },
+    {
+      "relative": "dlc/ep1/data/quests/q602_wedding.w2phase",
+      "source": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3 REDkit\\r4data\\dlc\\ep1\\data\\quests\\q602_wedding.w2phase",
+      "bytes": 1973950,
+      "sha256": "27c166b2fb9a7349c3a0666bfa0740983aa21ba40ec5cc054adc3efb27a46c55",
+      "method": "ReadAllBytes over SSH, no remote write."
+    },
+    {
+      "relative": "dlc/ep1/data/quests/q603_bank.w2phase",
+      "source": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3 REDkit\\r4data\\dlc\\ep1\\data\\quests\\q603_bank.w2phase",
+      "bytes": 1716919,
+      "sha256": "8b3ae5ccb14f2406a41faef8a520fc07527a3a80608be8fd499dc87345e88e92",
+      "method": "ReadAllBytes over SSH, no remote write."
+    },
+    {
+      "relative": "dlc/bob/data/quests/main_quests/q702_hunt.w2phase",
+      "source": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3 REDkit\\r4data\\dlc\\bob\\data\\quests\\main_quests\\q702_hunt.w2phase",
+      "bytes": 2280071,
+      "sha256": "e06cb25c33a63101d0bb7242f8aa745ab3d9174fca3514e709de4a90d8cfff2d",
+      "method": "ReadAllBytes over SSH, no remote write."
+    },
+    {
+      "relative": "dlc/bob/data/quests/main_quests/q703_all_for_one.w2phase",
+      "source": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3 REDkit\\r4data\\dlc\\bob\\data\\quests\\main_quests\\q703_all_for_one.w2phase",
+      "bytes": 3142877,
+      "sha256": "e0d6b4f7c1d29e310a536c1bf16f97cd17563c69576cc296a84c49d7df7d46ef",
+      "method": "ReadAllBytes over SSH, no remote write."
+    },
+    {
+      "relative": "dlc/bob/data/quests/main_quests/q704_truth.w2phase",
+      "source": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3 REDkit\\r4data\\dlc\\bob\\data\\quests\\main_quests\\q704_truth.w2phase",
+      "bytes": 96131,
+      "sha256": "eea38820b1e5107643f64890fedb331da9357e4258948e500c2ff012ea1dd17c",
+      "method": "ReadAllBytes over SSH, no remote write."
+    },
+    {
+      "relative": "dlc/bob/data/quests/main_quests/q705_epilog.w2phase",
+      "source": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3 REDkit\\r4data\\dlc\\bob\\data\\quests\\main_quests\\q705_epilog.w2phase",
+      "bytes": 841688,
+      "sha256": "21abe8916494186732b8144b031b91360a5f3ca215e3c6352b43994373140e36",
+      "method": "ReadAllBytes over SSH, no remote write."
+    },
+    {
+      "relative": "quests/sidequests/no_mans_land/sq101_keira.w2phase",
+      "source": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3 REDkit\\r4data\\quests\\sidequests\\no_mans_land\\sq101_keira.w2phase",
+      "bytes": 302396,
+      "sha256": "0edc0665ed03298d5525600937fb0028978008f60f92d0a6d2fcc2967e00e231",
+      "method": "ReadAllBytes over SSH, no remote write."
+    },
+    {
+      "relative": "quests/sidequests/no_mans_land/sq102_letho.w2phase",
+      "source": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3 REDkit\\r4data\\quests\\sidequests\\no_mans_land\\sq102_letho.w2phase",
+      "bytes": 576394,
+      "sha256": "ced9a2d42756c68708f40fb9da60f1840ba23c21cca4ee403fd0bf61fd3c6998",
+      "method": "ReadAllBytes over SSH, no remote write."
+    },
+    {
+      "relative": "quests/sidequests/skellige/sq202_yen.w2phase",
+      "source": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3 REDkit\\r4data\\quests\\sidequests\\skellige\\sq202_yen.w2phase",
+      "bytes": 650549,
+      "sha256": "57bbbaebee740b71dafca3813c1d421e7cdc5eb339acc4063057743f05e8406c",
+      "method": "ReadAllBytes over SSH, no remote write."
+    },
+    {
+      "relative": "quests/sidequests/skellige/sq209_weregild.w2phase",
+      "source": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3 REDkit\\r4data\\quests\\sidequests\\skellige\\sq209_weregild.w2phase",
+      "bytes": 702296,
+      "sha256": "b4854e0ddb0a71b1e13661b2702b59e628616462c47c30aabd52a1b7f9676445",
+      "method": "ReadAllBytes over SSH, no remote write."
+    },
+    {
+      "relative": "quests/sidequests/novigrad/sq301_triss.w2phase",
+      "source": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3 REDkit\\r4data\\quests\\sidequests\\novigrad\\sq301_triss.w2phase",
+      "bytes": 868929,
+      "sha256": "41de5795de6f24d76d3c45040a57618d5c084b8439591da3d11b3fea1661070c",
+      "method": "ReadAllBytes over SSH, no remote write."
+    },
+    {
+      "relative": "quests/sidequests/novigrad/sq302_philippa.w2phase",
+      "source": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3 REDkit\\r4data\\quests\\sidequests\\novigrad\\sq302_philippa.w2phase",
+      "bytes": 406884,
+      "sha256": "246cfd4a3592037c50d0f39c09602393c8c8ca8c0611d81b077527083354e0bc",
+      "method": "ReadAllBytes over SSH, no remote write."
+    },
+    {
+      "relative": "quests/sidequests/novigrad/sq303_brothel.w2phase",
+      "source": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3 REDkit\\r4data\\quests\\sidequests\\novigrad\\sq303_brothel.w2phase",
+      "bytes": 504671,
+      "sha256": "f86ac0d6a2801f4e9d010c4c03ac536c3c0dca6f8f53ee7a483d6df1e1696420",
+      "method": "ReadAllBytes over SSH, no remote write."
+    },
+    {
+      "relative": "quests/sidequests/novigrad/sq310_dangerous_game.w2phase",
+      "source": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3 REDkit\\r4data\\quests\\sidequests\\novigrad\\sq310_dangerous_game.w2phase",
+      "bytes": 512693,
+      "sha256": "952d55633183d00c085abb689c180a656de7f30ee2d9c917794c7ff6ecb7e379",
+      "method": "ReadAllBytes over SSH, no remote write."
+    },
+    {
+      "relative": "quests/sidequests/novigrad/sq315_talar.w2phase",
+      "source": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3 REDkit\\r4data\\quests\\sidequests\\novigrad\\sq315_talar.w2phase",
+      "bytes": 14146,
+      "sha256": "78abe30938e49f3ba6648744c9765ba747f7a7b4bf4a889ffa8ad5dbf31ccdf3",
+      "method": "ReadAllBytes over SSH, no remote write."
+    },
+    {
+      "relative": "dlc/bob/data/quests/sidequests/sq701_tournament.w2phase",
+      "source": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3 REDkit\\r4data\\dlc\\bob\\data\\quests\\sidequests\\sq701_tournament.w2phase",
+      "bytes": 2133883,
+      "sha256": "cc10d5b5833c4d9e6da66b7719c8013d36fe81cac67437aeb834b87fbf8a2847",
+      "method": "ReadAllBytes over SSH, no remote write."
+    },
+    {
+      "relative": "quests/part_1/q202_giant.w2phase",
+      "source": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3 REDkit\\r4data\\quests\\part_1\\q202_giant.w2phase",
+      "bytes": 2366271,
+      "sha256": "091e4a90f2726d93e4878f6a448b436137417902ca9e263ea9dff4c93c583af0",
+      "method": "ReadAllBytes over SSH, no remote write."
+    },
+    {
+      "relative": "quests/sidequests/novigrad/quest_files/sq312_ves/phases/sq312_camp.w2phase",
+      "source": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3 REDkit\\r4data\\quests\\sidequests\\novigrad\\quest_files\\sq312_ves\\phases\\sq312_camp.w2phase",
+      "bytes": 19422,
+      "sha256": "41c692ddacd8e94e80afc20fc18333a8c7007289f40505b1c5ae76a8d175ac0e",
+      "method": "ReadAllBytes over SSH, no remote write."
+    },
+    {
+      "relative": "quests/sidequests/novigrad/quest_files/sq312_ves/phases/sq312_kill.w2phase",
+      "source": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3 REDkit\\r4data\\quests\\sidequests\\novigrad\\quest_files\\sq312_ves\\phases\\sq312_kill.w2phase",
+      "bytes": 175957,
+      "sha256": "1d836f3bf26125f210678cd5a9558edc9029ee052f0ba84587f40c21f76e6f7d",
+      "method": "ReadAllBytes over SSH, no remote write."
+    },
+    {
+      "relative": "quests/sidequests/novigrad/quest_files/sq312_ves/phases/sq312_quest.w2phase",
+      "source": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3 REDkit\\r4data\\quests\\sidequests\\novigrad\\quest_files\\sq312_ves\\phases\\sq312_quest.w2phase",
+      "bytes": 40387,
+      "sha256": "35316538d6a3efcd90e8aa0f0064a9984828518cbf1c395c6cde38107974574c",
+      "method": "ReadAllBytes over SSH, no remote write."
+    },
+    {
+      "relative": "dlc/bob/data/living_world/quests/lw_wine_wars/lw_wine_wars.w2phase",
+      "source": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3 REDkit\\r4data\\dlc\\bob\\data\\living_world\\quests\\lw_wine_wars\\lw_wine_wars.w2phase",
+      "bytes": 860701,
+      "sha256": "dc4b2291993e03eca3b3798502866eb37093544ae3d0611e76c7ca132584de87",
+      "method": "ReadAllBytes over SSH, no remote write."
+    },
+    {
+      "relative": "dlc/bob/data/quests/sidequests/sq703_wine_wars.w2phase",
+      "source": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3 REDkit\\r4data\\dlc\\bob\\data\\quests\\sidequests\\sq703_wine_wars.w2phase",
+      "bytes": 2305308,
+      "sha256": "c178a21b97581b1dd67b0da5a2dd8f024bd466b32e7403bbb3ae67c7e5fa3505",
+      "method": "ReadAllBytes over SSH, no remote write."
+    },
+    {
+      "relative": "dlc/ep1/data/living_world/quests/ep1_poi_26/ep1_poi_26.w2phase",
+      "source": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3 REDkit\\r4data\\dlc\\ep1\\data\\living_world\\quests\\ep1_poi_26\\ep1_poi_26.w2phase",
+      "bytes": 40352,
+      "sha256": "1f99861a3ef58cdd77b43a3d7c0942b6b758de2793d9df720ec5042488c75046",
+      "method": "ReadAllBytes over SSH, no remote write."
+    },
+    {
+      "relative": "quests/part_3/quest_files/q310_pregeels/scenes/q310_43_ciri_to_sorceress_talk.w2scene",
+      "source": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3 REDkit\\r4data\\quests\\part_3\\quest_files\\q310_pregeels\\scenes\\q310_43_ciri_to_sorceress_talk.w2scene",
+      "bytes": 59542,
+      "sha256": "5be1df6b52fac44306b5a61e144a16d6201b87cd12ad9aa39f7e832a5ae204b7",
+      "method": "ReadAllBytes over SSH, no remote write."
+    },
+    {
+      "relative": "quests/part_3/quest_files/q310_pregeels/scenes/q310_44_wait_for_lodge.w2scene",
+      "source": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\The Witcher 3 REDkit\\r4data\\quests\\part_3\\quest_files\\q310_pregeels\\scenes\\q310_44_wait_for_lodge.w2scene",
+      "bytes": 835542,
+      "sha256": "74d96ee1fbb64ac43c53293bc1e8dc4aa5c7e6506f89a1b5b2c1dff14ff6565d",
+      "method": "ReadAllBytes over SSH, no remote write."
+    }
+  ]
+}

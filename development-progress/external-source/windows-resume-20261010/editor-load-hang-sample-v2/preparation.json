@@ -1,0 +1,19 @@
+{
+  "preparedOnly": true,
+  "remoteExecuted": false,
+  "pid": 2448,
+  "expectedStartUtc": "2026-10-10T12:47:28.2947636Z",
+  "samples": 2,
+  "threadsPerSample": 3,
+  "separation": "3000ms after completion of preceding sample",
+  "budget": "15s cooperative checkpoints, native API calls not forcibly interrupted",
+  "contextSourceUnchanged": false,
+  "files": {
+    "OwnedThreadContext.cs": "fd5f78b6c83a573e7d1ceb3bf4408359b0d05b18e35852baba1b1e73b9387a1b",
+    "sample.ps1": "85298075967bd57f68cc20ad6ffdddfef8657771253edeb1301f93f516171d2a"
+  },
+  "selection": "earliest-created thread plus two other highest cumulative CPU threads; earliest is a main-thread candidate, not proven main",
+  "stackBytesPerThread": 512,
+  "delta": "Only stack buffer/read/length bound 256 to 512; source hash pins and receipt metadata updated",
+  "parent": "/mnt/data/user/agent-state/the-traveler/windows-resume-20261010/editor-load-hang-sample-v1"
+}

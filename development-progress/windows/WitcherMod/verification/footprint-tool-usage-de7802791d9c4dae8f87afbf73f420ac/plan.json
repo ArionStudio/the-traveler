@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "operationId": "de7802791d9c4dae8f87afbf73f420ac",
+  "root": "C:/WitcherMod/verification/footprint-tool-usage-de7802791d9c4dae8f87afbf73f420ac",
+  "toolPath": "C:/WitcherMod/verification/g0-isolated/toolkit/bin/x64_RedKit/wcc_lite.exe",
+  "toolSHA256": "37ac28519adc8bc234653fcf973ba76935096aea50003b0f3a03af4007788f7d",
+  "command": "powershell.exe -NoProfile -ExecutionPolicy Bypass -File C:/WitcherMod/verification/footprint-tool-usage-de7802791d9c4dae8f87afbf73f420ac/read-tool-usage.ps1 -NotAfterUtc <fresh UTC cutoff>",
+  "sourceOnlyRead": true,
+  "nativeToolExecuted": false,
+  "maxBinaryBytes": 536870912,
+  "maxMilliseconds": 180000,
+  "maxBlockBytes": 32768,
+  "maxOverlapBytes": 2048,
+  "maxHits": 256,
+  "maxHitsPerTerm": 16,
+  "maxContextCharacters": 512,
+  "maxReceiptBytes": 2097152,
+  "uncookFlagsApproved": false,
+  "nativeResourceParserVerified": false,
+  "nativeCookVerified": false,
+  "nativeRenderVerified": false,
+  "unpreemptibleIOAndCompilerLimitation": true
+}

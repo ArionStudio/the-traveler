@@ -1,0 +1,21 @@
+{
+  "timestampUtc": "2026-10-08T03:36:27.769435+00:00",
+  "stage": "native_handle_bool_guard_corrected_offline_passed",
+  "previousCompile": "compile-manual-selection-bridge-v2-stdout.txt",
+  "previousCompileResult": "Native type checker rejected GUI handle != NULL at line71; no deployment.",
+  "correction": "Pure IntentMatches uses if(!GUIhandle)returnfalse; remaining exact binding checks unchanged.",
+  "hashes": {
+    "mod-development/native-ui-probe/source/planner_manual_selection_bridge.ws": "66d436404771cdfa1853270d8d50901f7a59d8c24af92ab30ed6a4f33fcc4021",
+    "mod-development/native-ui-probe/source/planner_manual_selection.ws": "fe9dafe0b84e60293ff4e90520b3b93f04bfacd2c3b5dba56203d933eeb5fc87",
+    "mod-development/native-ui-probe/test-manual-selection.py": "fdf3dcc2b2c2ccb8571dabbb6e57b6ae474f991b98ecb5a349a583eba6582d5a",
+    "mod-development/native-ui-probe/test-manual-selection-bridge.py": "681b8ced936294a47ef9538b4f998813ff76f260f8086c35e3415b5b4ca0cbff"
+  },
+  "tests": {
+    "bridge": 33,
+    "bridgeMutationControls": 8,
+    "original": 46,
+    "originalMutationControls": 13
+  },
+  "nativeV3CompileVerified": false,
+  "runtimeVerified": false
+}

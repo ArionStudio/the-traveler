@@ -1,0 +1,103 @@
+{
+  "sourceBaseline": {
+    "bootstrap_chain.py": "110950dcdb76da9c049ea2dfd53aa5a3ed181a7873a864d0c4fa5776ebe5c9f7",
+    "created_save_chain.py": "c1b916e7401f28bea5447ffad6692e954faaf6518dbc2a035df91e3b825417c0",
+    "created_save_load.py": "db909e0ccdcc9c3876e3e1d11fba644fa428fe2dce3c5c3ed3176087ebc5c581",
+    "created_save_loader.py": "37a6f1df92108ef5b7cae2471758a9524f7a25d9861b460213f74646ff4ebc50",
+    "created_save_operation.py": "386b73053229c06f242b0084ba555438c9329ba0b45f76e31b2dd788d81b4698",
+    "isolated_cold_prepare.py": "63d5e9343f7dafd707943375f82c4272b96a014d74c5070d9c9d2239173fa3bc",
+    "isolated_relaunch.py": "a63b9e5fe999f241353d5a2c98486c3f9ab5a788e703c9fa9c04a0ece0a1fd38",
+    "lifecycle.py": "76e37de1c534e56337f97b93e526b15c2e329f09e40995dc42afd71dab6ea939"
+  },
+  "sourceManifestSHA256": "f6f910499cc4c1822136371c9047b56fee6234edeaa8654f69c16a7e491afb22",
+  "files": {
+    "bootstrap_chain.py": "c6746259ea206d9d983e449b5506ce748424eeed8201f9598d6efe14f1fcf646",
+    "created_save_chain.py": "90715220e77ab7d221af70802cc2da766264b7cbf3fa4514d17ec304dd6bcf1e",
+    "created_save_load.py": "38f233a3ed856cbf730d3e8fcbea0a6eebaea748df28a82d9010f3eb34e87102",
+    "created_save_loader.py": "37a6f1df92108ef5b7cae2471758a9524f7a25d9861b460213f74646ff4ebc50",
+    "created_save_operation.py": "1bdd35c9411f1d2b377f9c26fc95c9cc55795858e1cdd5cb895b9f2d284c241d",
+    "isolated_cold_prepare.py": "78b4da7bbf97ea7674be2d37c62a6a27c853caf92456b30678aa365df82d4545",
+    "isolated_relaunch.py": "6fe293e0aea4db4601a25bb3ff4cdc2325f51135fcebdc54c6d844de823d5bcd",
+    "lifecycle.py": "76e37de1c534e56337f97b93e526b15c2e329f09e40995dc42afd71dab6ea939",
+    "created_save_intermediary.py": "146457cdf73f6314bacbf83aff8219788542e1d74d97a21838c27f7b27c69fd8",
+    "isolated_persistence.py": "8f2806153129b0ceaf2ea35251d9897f7dd3af80454415b124e060a16c471960",
+    "worker.ps1": "9639e72d70c03b1a06898b0543f6b5e99dc5739453a47c330a1d400f3e2ddb13"
+  },
+  "nativeExecuted": false,
+  "runningPackageChanged": false,
+  "changedFunctions": [
+    "created_save_load.observed_receipts",
+    "created_save_chain.validate_selection",
+    "created_save_operation.HistorySnapshot.__init__",
+    "created_save_operation.ContextSnapshot.__init__",
+    "created_save_operation._selection",
+    "bootstrap_chain.MODULES"
+  ],
+  "nativeMemoRewritten": false,
+  "phase4Fabricated": false,
+  "parentManifestSHA256": "e241a4603042e77f6615f053e0a02f0f7c89e432976b2b807c75623ed0209654",
+  "parentFiles": {
+    "bootstrap_chain.py": "c6746259ea206d9d983e449b5506ce748424eeed8201f9598d6efe14f1fcf646",
+    "created_save_chain.py": "d0a6c541988d7d57051ab0e6f5e2af37540a134820d1ec595cdbfbf1a6a728d2",
+    "created_save_load.py": "38f233a3ed856cbf730d3e8fcbea0a6eebaea748df28a82d9010f3eb34e87102",
+    "created_save_loader.py": "37a6f1df92108ef5b7cae2471758a9524f7a25d9861b460213f74646ff4ebc50",
+    "created_save_operation.py": "b0a9e3b6b2ee850fd9d358b1e9f04144f489f04e2559d4cfa47273099f0392d8",
+    "isolated_cold_prepare.py": "63d5e9343f7dafd707943375f82c4272b96a014d74c5070d9c9d2239173fa3bc",
+    "isolated_relaunch.py": "eee018df362e56cbf3539ec29901db53dafb24626b3a8c5e8894ed34f5783d22",
+    "lifecycle.py": "76e37de1c534e56337f97b93e526b15c2e329f09e40995dc42afd71dab6ea939",
+    "created_save_intermediary.py": "146457cdf73f6314bacbf83aff8219788542e1d74d97a21838c27f7b27c69fd8",
+    "isolated_persistence.py": "9f9f8728c7d4ce5bc450cee3d96ddacd36b2f56bf79713b2a7856b71847b1076",
+    "worker.ps1": "9639e72d70c03b1a06898b0543f6b5e99dc5739453a47c330a1d400f3e2ddb13"
+  },
+  "overlayExtension": {
+    "beforeSHA256": "49784f6b5302e297bf3a36b2630964b5704864cd8f516d1253cc684ad9f6cede",
+    "afterSHA256": "b05b486f345513f75cdafb40314e303d05d63cc14f355078457c382205cd01d1",
+    "exactCounts": [
+      0,
+      2,
+      4,
+      6,
+      8,
+      10
+    ],
+    "changedSeams": [
+      "overlay_constants",
+      "prepare_spec_exact_overlay_sets"
+    ],
+    "workerSourceSHA256": "9639e72d70c03b1a06898b0543f6b5e99dc5739453a47c330a1d400f3e2ddb13"
+  },
+  "nativeReadBroker": {
+    "sourceSHA256": "1ae87a8de44ebdff6c2c44405a6f848d3a373ec20a3e0a0a7170ca5667c91f11",
+    "changedSeams": [
+      "bounded_hash_pinned_native_worker_extraction"
+    ]
+  },
+  "historicalHelpersUnchanged": false,
+  "saveProvenanceUnchanged": true,
+  "confirmedIntermediaryExtension": true,
+  "maxHistoricalPins": 13,
+  "existingSavePhase9Preserved": true,
+  "nativeCloseInvented": false,
+  "checkpointRestorationVerified": false,
+  "diskDurabilityVerified": false,
+  "clientInventoryFreshness": {
+    "changedModules": [
+      "isolated_cold_prepare.py",
+      "isolated_relaunch.py",
+      "isolated_persistence.py",
+      "created_save_operation.py"
+    ],
+    "previousSHA256": {
+      "isolated_cold_prepare.py": "63d5e9343f7dafd707943375f82c4272b96a014d74c5070d9c9d2239173fa3bc",
+      "isolated_relaunch.py": "eee018df362e56cbf3539ec29901db53dafb24626b3a8c5e8894ed34f5783d22",
+      "isolated_persistence.py": "9f9f8728c7d4ce5bc450cee3d96ddacd36b2f56bf79713b2a7856b71847b1076",
+      "created_save_operation.py": "7544030d453bc1133b463a8725fe0e4f2b6a70eeb39f4634be82acc487337b8d"
+    },
+    "maximumSeconds": 120,
+    "remoteTimestampPreserved": true,
+    "typedInProcessReceipt": true,
+    "responseHashAndAttemptBound": true,
+    "workerUnchanged": true,
+    "coldProfileMaximumSeconds": 30
+  }
+}

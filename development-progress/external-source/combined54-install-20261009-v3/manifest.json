@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "files": [
+    {
+      "path": "workspace/scripts/local/witcherplanner/planner_ground_lookahead.ws",
+      "source": "/tmp/witcher-audit/journey-ground-window-deferral-persistence-20261009-v1/source/planner_ground_lookahead.ws",
+      "sourceSHA256": "602061609cd0787a2e5d507d5865e5474ee10876407ac546d229cc16d430bbd6",
+      "utf8BOM": true,
+      "expectNew": true,
+      "expectedBeforeSHA256": null
+    },
+    {
+      "path": "workspace/scripts/local/witcherplanner/planner_ground_lookahead_search.ws",
+      "source": "/tmp/witcher-audit/journey-ground-window-deferral-persistence-20261009-v1/source/planner_ground_lookahead_search.ws",
+      "sourceSHA256": "ffc998331f82daa33988642486aed816b197b9dc4ebb230f3f41f0d72e7d499b",
+      "utf8BOM": true,
+      "expectNew": true,
+      "expectedBeforeSHA256": null
+    },
+    {
+      "path": "workspace/scripts/local/witcherplanner/planner_journey_ground_window.ws",
+      "source": "/tmp/witcher-audit/journey-ground-window-deferral-persistence-20261009-v1/source/planner_journey_ground_window.ws",
+      "sourceSHA256": "64df9ea0a10213c23c10f167ed8808b9bb10def2342fee2b3005da6e76aa378f",
+      "utf8BOM": true,
+      "expectNew": true,
+      "expectedBeforeSHA256": null
+    },
+    {
+      "path": "workspace/scripts/local/witcherplanner/planner_settings_presets.ws",
+      "source": "/tmp/witcher-audit/journey-ground-window-deferral-persistence-20261009-v1/source/planner_settings_presets.ws",
+      "sourceSHA256": "66df953b9a4b53cf96f8902b90827cba4c3cca607bbcc5c843666ad36e580d2e",
+      "utf8BOM": true,
+      "expectNew": true,
+      "expectedBeforeSHA256": null
+    },
+    {
+      "path": "workspace/scripts/local/travelerprobes/traveler_isolated_persistence.ws",
+      "source": "/tmp/witcher-audit/journey-ground-window-deferral-persistence-20261009-v1/source/traveler_isolated_persistence.ws",
+      "sourceSHA256": "4aba1289fb5df00e61162b246267b9a036ff202047afdebeac6810c535cf43de",
+      "utf8BOM": true,
+      "expectNew": false,
+      "expectedBeforeSHA256": "d495fe3f8f967e8cbcfcddc45740f470d00fb05ee5335b0b35a7ed9ae2caa016"
+    },
+    {
+      "path": "workspace/gameplay/gui_new/swf/worldmap/panel_worldmap.redswf",
+      "source": "/mnt/data/user/agent-state/the-traveler/import-traveler-combined-v3-worldmap-20261009-df5d3f8c98744c1891e2f2902e33276b/panel_worldmap.redswf",
+      "sourceSHA256": "7c9a834884aa6ef9ddd02c607c199fa63c3eb6dc4f330b0ea62abf4213c68b67",
+      "utf8BOM": false,
+      "expectNew": false,
+      "expectedBeforeSHA256": "30f23fb2953fe2dadb8ccdf352c07ac24f279ce4e0bfd93b6257005e2ec5d4a1"
+    },
+    {
+      "path": "workspace/gameplay/gui_new/swf/mainmenu/panel_ingamemenu.redswf",
+      "source": "/mnt/data/user/agent-state/the-traveler/import-traveler-combined-v3-ingamemenu-20261009-29506d6a7c6241c180b6d390bbc92812/panel_ingamemenu.redswf",
+      "sourceSHA256": "88875a03a930c512d722c61c91b4a68b0c7578823d3393459b83c774157ae85d",
+      "utf8BOM": false,
+      "expectNew": false,
+      "expectedBeforeSHA256": "ddbd47c1613c7909c72e8bcad140c02f0a7028ea22abc2884572815f69dbfafa"
+    },
+    {
+      "path": "LocalEditorStringDataBaseW3_UTF8_mod.db",
+      "source": "/tmp/witcher-audit/journey-ground-window-deferral-persistence-20261009-v1/presets-integration/localization/LocalEditorStringDataBaseW3_UTF8_mod.db",
+      "sourceSHA256": "4ce9c45018b36ad6fe528df00335e3db87ea494f1b914999fa4ea11490274afb",
+      "utf8BOM": false,
+      "expectNew": false,
+      "expectedBeforeSHA256": "db442a2a36d696a7c3f7d9ef46cb5ad718f18c71be58b4ca92f4ee9103ec6ec1"
+    }
+  ]
+}

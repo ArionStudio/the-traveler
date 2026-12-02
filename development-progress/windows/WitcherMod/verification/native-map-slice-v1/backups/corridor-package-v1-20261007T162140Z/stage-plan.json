@@ -1,0 +1,34 @@
+{
+    "base":  "C:/WitcherMod/project/the_traveler/",
+    "backupRoot":  "C:/WitcherMod/verification/native-map-slice-v1/backups/corridor-package-v1-",
+    "rows":  [
+                 {
+                     "relative":  "workspace/scripts/local/travelerprobes/traveler_map_route_bridge.ws",
+                     "local":  "/mnt/data/user/agent-state/the-traveler/native-route-proof-20261007/map-route-v5/traveler_map_route_bridge.ws",
+                     "source":  "C:/WitcherMod/verification/native-map-slice-v1/source/traveler-corridor-package-v1/traveler_map_route_bridge.ws",
+                     "old":  "3d533257b23892f2f191452108472eab7dedf4f2d36a340738001397946265d6",
+                     "new":  "c8b26138dab57f5a64b0501e15c49b2c051897a356f1a54538c7694cdd6fa3c8"
+                 },
+                 {
+                     "relative":  "workspace/scripts/local/travelerprobes/traveler_map_route_corridor_library.ws",
+                     "local":  "/mnt/data/user/agent-state/the-traveler/native-route-proof-20261007/map-route-v5/traveler_map_route_corridor_library.ws",
+                     "source":  "C:/WitcherMod/verification/native-map-slice-v1/source/traveler-corridor-package-v1/traveler_map_route_corridor_library.ws",
+                     "old":  "",
+                     "new":  "16111cb5855b8d301b56331cdaa1bf295c4b8cddd3848aee36755a63793c55fd"
+                 }
+             ],
+    "protected":  [
+                      "C:/WitcherMod/project/the_traveler/the_traveler.w3edit",
+                      "C:/WitcherMod/project/the_traveler/LocalEditorStringDataBaseW3_UTF8_mod.db",
+                      "C:/WitcherMod/project/the_traveler/workspace/scripts/local/witcherplanner/planner_map_focus.ws",
+                      "C:/WitcherMod/project/the_traveler/source/ui/MapMenu.as",
+                      "C:/WitcherMod/project/the_traveler/source/ui/panel_worldmap.swf",
+                      "C:/WitcherMod/project/the_traveler/workspace/gameplay/gui_new/swf/worldmap/panel_worldmap.redswf",
+                      "C:/WitcherMod/project/the_traveler/workspace/scripts/local/travelerprobes/traveler_authored_path.ws",
+                      "C:/WitcherMod/project/the_traveler/workspace/scripts/local/travelerprobes/traveler_ground_surface.ws",
+                      "C:/WitcherMod/project/the_traveler/workspace/scripts/local/travelerprobes/traveler_local_route.ws",
+                      "C:/WitcherMod/project/the_traveler/workspace/scripts/local/travelerprobes/traveler_map_route_library.ws",
+                      "C:/Users/user/Documents/The Witcher 3/user.settings",
+                      "C:/Users/user/Documents/The Witcher 3/dx12user.settings"
+                  ]
+}

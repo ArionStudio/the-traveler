@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "scope": "New disposable owned save for current 12 preferences and snapshot schema2; Linux preparation only",
+  "currentPid": 9716,
+  "candidate": "/mnt/data/user/agent-state/the-traveler/created-save-success-v12",
+  "constructor": "from isolated_persistence import ColdIsolatedPersistenceDriver\nobs=directory/'observations/73bc15c8c27046f78d5a1f9c61717a0c'\nbroker=ColdIsolatedPersistenceDriver(life,m,read(obs/'proof.json'),read(BASE/'isolated-runtime/568ae3db125749a98cd6387147e5eaf9/verified-copy.json'),relaunch_spec=read(directory/'spec.json'),owner=read(directory/'launched.json'),profile_observation=read(obs/'owned-profile-current.json'),authorize_isolated_save_trial=True)",
+  "steps": [
+    "Finish UI Apply and verify selected checkpoint initialized with 1..64 stops.",
+    "Close Planner, capture and review empty console; issue fresh guarded Begin with new token. Existing 660001 Begin health is stale. Retain existing pause/lock.",
+    "Export fresh before checkpoint through checkpoint-snapshot-v4/run-snapshot.py export_checkpoint(life,proof,NEW_BEGIN_TOKEN,NEW_SNAPSHOT_TOKEN). Require len(savedContent[\"preferences\"])==12 and the \"plannedChoiceIntents\" key, which proves schema2 decoding; no production mappings means the current intent list is empty.",
+    "Create broker using constructor. Separately capture/review fresh proof; broker.execute_persistence(\"arm\",proof,token=SAVE_TOKEN,session_token=NEW_BEGIN_TOKEN,slot=-1,timeout=120). Require armed.",
+    "Archive immutable state-before-save.json before Save. Fresh proof then broker.execute_persistence(\"save\",proof,token=SAVE_TOKEN,timeout=120). Require save_completed before any Load. Archive result, accepted state, both dispatched events, Save inspection/native bytes and every new save/sidecar.",
+    "Fresh proof then broker.execute_persistence(\"load\",proof,token=SAVE_TOKEN,timeout=120). Require load_submitted and visible safe loaded state. Fresh proof then broker.execute_persistence(\"verify\",proof,token=SAVE_TOKEN,timeout=120). Require restoration_matched.",
+    "Only after Verify collect independent protected-session health and a new snapshot. Compare before/after savedContent via v4 parser; require all12 preferences, ordered stops, metadata/deferrals and choices equal; loadSerial newer. No old31-field receipt substitutes.",
+    "Prepare accepted_created_save descriptor using archived successful Save evidence. Protected normal closure; exact closed session and cleanClose result. Restart through existing cold.run_cycle(... created_save=descriptor) in a NEW interpreter using v12, retain Intel launch; fresh Begin and schema2 snapshot compare afterward."
+  ],
+  "healthRenewal": "Only while armed/save_completed: broker.renew_protection(proof,token=SAVE_TOKEN,request_token=NEW_TOKEN,timeout=90). No unrelated Begin/Status between persistence stages.",
+  "selectionPreparation": "created_save_success.prepare_successful(before_save,state,reservation,save_result,inspection,native_log,typed,entered,files_directory,output)",
+  "selectionEvidence": "Use Save-stage inspection before Load/Status/close. native_log must equal inspection.nativeLog bytes, adding UTF-8 BOM only when nativeLogSnapshot.capturedBytes proves it. Preserve all current .sav and same-stem sidecars. state may be frozen accepted phase4 or later phase6; no invented phase.",
+  "failureHandling": "Any uncertain Save/Load is not replayable. Existing prepare_observed applies only to its exact native-success/catalogue-delta phase9 sequence. Protection or memo loss prevents in-process continuation; preserve evidence and close normally.",
+  "coldAdapterLimits": "One cold restart from accepted Save only. Repeated confirmed-load chaining for this new kind remains unsupported. Cold durability requires created-file provenance plus new-process snapshot equality; adapter alone always reports false."
+}

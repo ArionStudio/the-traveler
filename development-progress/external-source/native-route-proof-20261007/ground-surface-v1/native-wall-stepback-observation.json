@@ -1,0 +1,19 @@
+{
+  "atUtc": "2026-10-07T14:48:50.620610+00:00",
+  "screenshot": "/home/user/.t3/userdata/attachments/f376a793-9ace-4eef-a4f9-d3bda59fff28-5558a761-cdd1-4c29-b093-27775d05e69c.png",
+  "logEvidence": "/mnt/data/user/agent-state/the-traveler/native-route-proof-20261007/ground-surface-v1/native-wall-stepback-log.txt",
+  "originalPosition": {
+    "x": 798.480408,
+    "y": 1771.623169,
+    "z": 9.335437
+  },
+  "horizontalDistanceFromPreviousBlockedCenter": 5.099949976191692,
+  "sampleMaximumHorizontalRadius": 2.8284271247461903,
+  "status": "complete",
+  "nativeHeightSuccessCount": 9,
+  "nativeCircleSuccessCount": 9,
+  "nativeLineSuccessCount": 8,
+  "lineObstacleRejectionVerified": false,
+  "groundRouteVerified": false,
+  "inference": "Previous blocked center is outside every current segment footprint. Exact wall geometry is not known; this clear sample does not prove wall-crossing rejection."
+}

@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "id": "62b86ea0c04047c28b933e7dd4bf12c3",
+  "scope": "verification-clone-only",
+  "cloneRoot": "C:/WitcherMod/verification/desktop-runner-v1/project/traveler_automation",
+  "notAfterUtc": "2026-10-08T08:00:00+00:00",
+  "startedUtc": "2026-10-08T04:15:51.021084+00:00",
+  "phase": "complete",
+  "complete": true,
+  "outcomeUncertain": false,
+  "editorAbsentVerified": true,
+  "files": [
+    {
+      "source": "/home/user/projects/private/the-traveler/mod-development/verification/desktop-runner/traveler_test_map_lifecycle.ws",
+      "path": "workspace/scripts/local/travelerprobes/traveler_test_map_lifecycle.ws",
+      "sourceSHA256": "e2121af735667a82e9ada1d75197190607708f4b332e10b3a9df5d808c870d26",
+      "expectedBeforeSHA256": "3ce0bbf30517b38a1182e24a0c046fc5c3d7d53f545d0ab7767bf9f753d97eeb",
+      "expectNew": false,
+      "utf8BOM": true,
+      "installedSHA256": "25cb645fe9bac3c0d59fb6bb441729a504e234f9ddfcd74ae43466e67f0e1e7b",
+      "destination": "C:/WitcherMod/verification/desktop-runner-v1/project/traveler_automation/workspace/scripts/local/travelerprobes/traveler_test_map_lifecycle.ws",
+      "beforeSHA256": "3ce0bbf30517b38a1182e24a0c046fc5c3d7d53f545d0ab7767bf9f753d97eeb",
+      "temporary": "C:/WitcherMod/verification/desktop-runner-v1/project/traveler_automation/workspace/scripts/local/travelerprobes/traveler_test_map_lifecycle.ws.traveler-deploy-62b86ea0c04047c28b933e7dd4bf12c3.tmp",
+      "backup": "/mnt/data/user/agent-state/the-traveler/windows-resume-20261008/clone-map-helper-v3-deploy/00-4108e41ff2176990.before",
+      "state": "verified",
+      "payloadBytes": 17356,
+      "beforeBytes": 13668
+    }
+  ],
+  "finishedUtc": "2026-10-08T04:15:58.584119+00:00"
+}

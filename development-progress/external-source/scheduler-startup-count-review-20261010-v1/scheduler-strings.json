@@ -1,0 +1,318 @@
+[
+  {
+    "rva": "0x4ce3118",
+    "text": "Fatal: index < config.roleThreadCount"
+  },
+  {
+    "rva": "0x4ce3268",
+    "text": "numCores > 0"
+  },
+  {
+    "rva": "0x4fda7f0",
+    "text": "Quest threads: BCS = Block count table, NLB = No loading blocker, CTCS = Child thread count stable, CTS = Child threads stable"
+  },
+  {
+    "rva": "0x520c9b0",
+    "text": "GTaskManager"
+  },
+  {
+    "rva": "0x5258020",
+    "text": "Initializing Task Manager..."
+  },
+  {
+    "rva": "0x5258040",
+    "text": "Unable to create task manager"
+  },
+  {
+    "rva": "0x5258070",
+    "text": "-forcedeterminism"
+  },
+  {
+    "rva": "0x5258088",
+    "text": "Unable to initialize task manager"
+  },
+  {
+    "rva": "0x5258850",
+    "text": "TaskManager"
+  },
+  {
+    "rva": "0x5258860",
+    "text": "TaskManager"
+  },
+  {
+    "rva": "0x52a1ea0",
+    "text": "TaskManager"
+  },
+  {
+    "rva": "0x52a1ed8",
+    "text": "TaskManager"
+  },
+  {
+    "rva": "0x52a2018",
+    "text": "TaskManager"
+  },
+  {
+    "rva": "0x52a2050",
+    "text": "TaskManager"
+  },
+  {
+    "rva": "0x52a2080",
+    "text": "TaskManager"
+  },
+  {
+    "rva": "0x52a20b8",
+    "text": "TaskManager"
+  },
+  {
+    "rva": "0x52b4678",
+    "text": "-forcedeterminism"
+  },
+  {
+    "rva": "0x52dd8e8",
+    "text": "Task manager"
+  },
+  {
+    "rva": "0x5360200",
+    "text": "Task Manager"
+  },
+  {
+    "rva": "0x55408f0",
+    "text": "E:\\Main.Lava\\dev\\src\\common\\engine\\pathlibTaskManager.cpp"
+  },
+  {
+    "rva": "0x5540948",
+    "text": "E:\\Main.Lava\\dev\\src\\common\\engine\\pathlibTaskManager.cpp"
+  },
+  {
+    "rva": "0x55409c0",
+    "text": "E:\\Main.Lava\\dev\\src\\common\\engine\\pathlibTaskManager.cpp"
+  },
+  {
+    "rva": "0x5540a18",
+    "text": "E:\\Main.Lava\\dev\\src\\common\\engine\\pathlibTaskManager.cpp"
+  },
+  {
+    "rva": "0x5540a68",
+    "text": "E:\\Main.Lava\\dev\\src\\common\\engine\\pathlibTaskManager.cpp"
+  },
+  {
+    "rva": "0x5557bd8",
+    "text": "TaskManagerTick"
+  },
+  {
+    "rva": "0x5559c5f",
+    "text": "@Task manager"
+  },
+  {
+    "rva": "0x5559c98",
+    "text": "Task manager %i"
+  },
+  {
+    "rva": "0x5595ac0",
+    "text": "##TaskManagerJobsTable"
+  },
+  {
+    "rva": "0x5596f40",
+    "text": "Task Manager"
+  },
+  {
+    "rva": "0x5596fe8",
+    "text": "TaskManagerTick"
+  },
+  {
+    "rva": "0x562ca28",
+    "text": "numThreads"
+  },
+  {
+    "rva": "0x562ca38",
+    "text": "numThreads"
+  },
+  {
+    "rva": "0x562ca80",
+    "text": "numThreads"
+  },
+  {
+    "rva": "0x5657720",
+    "text": "Fatal: threadConfig.roleThreadCount > 0"
+  },
+  {
+    "rva": "0x5657b78",
+    "text": "GTaskManager"
+  },
+  {
+    "rva": "0x5657bb8",
+    "text": "GTaskManager"
+  },
+  {
+    "rva": "0x565ad08",
+    "text": "E:\\Main.Lava\\dev\\src\\common\\core\\taskManager.cpp"
+  },
+  {
+    "rva": "0x565ad50",
+    "text": "E:\\Main.Lava\\dev\\src\\common\\core\\taskManager.cpp"
+  },
+  {
+    "rva": "0x565ad98",
+    "text": "E:\\Main.Lava\\dev\\src\\common\\core\\taskManager.cpp"
+  },
+  {
+    "rva": "0x565ade0",
+    "text": "E:\\Main.Lava\\dev\\src\\common\\core\\taskManager.cpp"
+  },
+  {
+    "rva": "0x565ae30",
+    "text": "E:\\Main.Lava\\dev\\src\\common\\core\\taskManager.cpp"
+  },
+  {
+    "rva": "0x565ae68",
+    "text": "! GTaskManager"
+  },
+  {
+    "rva": "0x565ae78",
+    "text": "E:\\Main.Lava\\dev\\src\\common\\core\\taskManager.cpp"
+  },
+  {
+    "rva": "0x566fc60",
+    "text": "NumThreads"
+  },
+  {
+    "rva": "0x5679e20",
+    "text": "GTaskManager"
+  },
+  {
+    "rva": "0x567c1f8",
+    "text": "E:\\Main.Lava\\dev\\src\\common\\core\\taskScheduler.cpp"
+  },
+  {
+    "rva": "0x567c258",
+    "text": "E:\\Main.Lava\\dev\\src\\common\\core\\taskScheduler.cpp"
+  },
+  {
+    "rva": "0x567c290",
+    "text": "CTaskScheduler initializing with %u task threads"
+  },
+  {
+    "rva": "0x567c2f0",
+    "text": "E:\\Main.Lava\\dev\\src\\common\\core\\taskScheduler.cpp"
+  },
+  {
+    "rva": "0x567c358",
+    "text": "E:\\Main.Lava\\dev\\src\\common\\core\\taskScheduler.cpp"
+  },
+  {
+    "rva": "0x567c3a0",
+    "text": "E:\\Main.Lava\\dev\\src\\common\\core\\taskScheduler.cpp"
+  },
+  {
+    "rva": "0x567c3f0",
+    "text": "E:\\Main.Lava\\dev\\src\\common\\core\\taskScheduler.cpp"
+  },
+  {
+    "rva": "0x567c468",
+    "text": "E:\\Main.Lava\\dev\\src\\common\\core\\taskScheduler.cpp"
+  },
+  {
+    "rva": "0x567c4b0",
+    "text": "E:\\Main.Lava\\dev\\src\\common\\core\\taskScheduler.cpp"
+  },
+  {
+    "rva": "0x567c508",
+    "text": "E:\\Main.Lava\\dev\\src\\common\\core\\taskScheduler.cpp"
+  },
+  {
+    "rva": "0x567c570",
+    "text": "E:\\Main.Lava\\dev\\src\\common\\core\\taskScheduler.cpp"
+  },
+  {
+    "rva": "0x567c5e8",
+    "text": "E:\\Main.Lava\\dev\\src\\common\\core\\taskScheduler.cpp"
+  },
+  {
+    "rva": "0x567c658",
+    "text": "E:\\Main.Lava\\dev\\src\\common\\core\\taskScheduler.cpp"
+  },
+  {
+    "rva": "0x569cf20",
+    "text": "NumThreads"
+  },
+  {
+    "rva": "0x7b30f38",
+    "text": "ApexScene::TaskManager::startSimulation"
+  },
+  {
+    "rva": "0x7d4ea28",
+    "text": "Unable to create scene. Task manager creation failed."
+  },
+  {
+    "rva": "0x7d50d10",
+    "text": "TaskManager"
+  },
+  {
+    "rva": "0x7d5dc80",
+    "text": "E:\\Main.Lava\\dev\\external\\PhysX3\\Source\\pxtask\\src\\TaskManager.cpp"
+  },
+  {
+    "rva": "0x7d5dcc8",
+    "text": "PxTaskManager"
+  },
+  {
+    "rva": "0x7df3310",
+    "text": "[NUMTHREADS(64, 1, 1)]"
+  },
+  {
+    "rva": "0x7e3b990",
+    "text": "Creating PSOs from cache done! Num threads: %d. Num entries: %d. Time spent: %f s "
+  },
+  {
+    "rva": "0x885a84e",
+    "text": "CreateThreadpoolTimer"
+  },
+  {
+    "rva": "0x885a866",
+    "text": "SetThreadpoolTimer"
+  },
+  {
+    "rva": "0x885a87c",
+    "text": "WaitForThreadpoolTimerCallbacks"
+  },
+  {
+    "rva": "0x885a89e",
+    "text": "CloseThreadpoolTimer"
+  },
+  {
+    "rva": "0x885a8b6",
+    "text": "CreateThreadpoolWait"
+  },
+  {
+    "rva": "0x885a8ce",
+    "text": "SetThreadpoolWait"
+  },
+  {
+    "rva": "0x885a8e2",
+    "text": "CloseThreadpoolWait"
+  },
+  {
+    "rva": "0x899e888",
+    "text": ".?AVCAsyncTask@CTaskManager@PathLib@@"
+  },
+  {
+    "rva": "0x89d3688",
+    "text": ".?AVCPathLibThread@CTaskManager@PathLib@@"
+  },
+  {
+    "rva": "0x89d63d0",
+    "text": ".?AVCDebugWindowTaskManager@DebugWindows@@"
+  },
+  {
+    "rva": "0x89d6410",
+    "text": ".?AV?$TRedGuiMethodCallback2@AEAVCRedGuiEventPackage@RedGui@@MVCDebugWindowTaskManager@DebugWindows@@P834@EAAXAEAV12@M@Z@RedGui@@"
+  },
+  {
+    "rva": "0x89d64b0",
+    "text": ".?AV?$TRedGuiMethodCallback2@AEAVCRedGuiEventPackage@RedGui@@_NVCDebugWindowTaskManager@DebugWindows@@P834@EAAXAEAV12@_N@Z@RedGui@@"
+  },
+  {
+    "rva": "0x89e53a0",
+    "text": ".?AVCTaskFence@?1??Flush@CTaskScheduler@@QEAAXXZ@"
+  }
+]
